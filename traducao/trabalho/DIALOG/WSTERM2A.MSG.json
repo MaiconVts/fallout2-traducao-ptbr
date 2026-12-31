@@ -1,0 +1,355 @@
+{
+ "arquivo": "DIALOG/WSTERM2A.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A computer terminal.",
+   "pt": "Um terminal de computador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The screen saver is active",
+   "pt": "O protetor de tela está ativo"
+  },
+  {
+   "i": 2,
+   "n": 103,
+   "som": "",
+   "en": "Skynet Security Systems\r\n                                  Intruder Level 2\r\n                                                   Activating Counter Measures Level 2\r\n                        Counter Measures - Stopped Transmitting\r\n                        Activating Automated Repair System",
+   "pt": "Sistemas de Segurança Skynet\r\n                                  Intruso Nível 2\r\n                                                   Ativando Contramedidas Nível 2\r\n                        Contramedidas - Transmissão Interrompida\r\n                        Ativando Sistema de Reparo Automático"
+  },
+  {
+   "i": 3,
+   "n": 104,
+   "som": "",
+   "en": "Skynet Security Systems\r\n                                     Intruder Level 2\r\n                                             Activating Counter Measures Level 2\r\n                            Attempting to reroute power to field generators",
+   "pt": "Sistemas de Segurança Skynet\r\n                                     Intruso Nível 2\r\n                                             Ativando Contramedidas Nível 2\r\n                            Tentando redirecionar energia para os geradores de campo"
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": "Skynet Security Systems\r\n                                 Intruder Level 2\r\n                                                 Activating Counter Measures Level 2",
+   "pt": "Sistemas de Segurança Skynet\r\n                                 Intruso Nível 2\r\n                                                 Ativando Contramedidas Nível 2"
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "Terminate Alarm Level 2 - False Alarm",
+   "pt": "Encerrar Alarme Nível 2 - Alarme Falso"
+  },
+  {
+   "i": 6,
+   "n": 107,
+   "som": "",
+   "en": "[You notice a button on the keyboard labeled help.] Push key.",
+   "pt": "[Você nota um botão no teclado com o nome help.] Apertar a tecla."
+  },
+  {
+   "i": 7,
+   "n": 108,
+   "som": "",
+   "en": "Hack into security systems",
+   "pt": "Invadir os sistemas de segurança"
+  },
+  {
+   "i": 8,
+   "n": 109,
+   "som": "",
+   "en": "Attempt to turn off alarm.",
+   "pt": "Tentar desligar o alarme."
+  },
+  {
+   "i": 9,
+   "n": 110,
+   "som": "",
+   "en": "Exit.",
+   "pt": "Sair."
+  },
+  {
+   "i": 10,
+   "n": 111,
+   "som": "",
+   "en": "Arg! [You slam you fist into the keyboard in frustration.]",
+   "pt": "Argh! [Você soca o teclado de frustração.]"
+  },
+  {
+   "i": 11,
+   "n": 113,
+   "som": "",
+   "en": "Skynet Security Systems\r\n                                         Warning! Intruder Detected Level 1\r\n                                Retina Scanner Activated\r\n                                       Scanning\r\n                                                             Searching Database",
+   "pt": "Sistemas de Segurança Skynet\r\n                                         Atenção! Intruso Detectado Nível 1\r\n                                Leitor de Retina Ativado\r\n                                       Escaneando\r\n                                                             Buscando no Banco de Dados"
+  },
+  {
+   "i": 12,
+   "n": 300,
+   "som": "",
+   "en": " - ID Confirmed",
+   "pt": " - Identificação Confirmada"
+  },
+  {
+   "i": 13,
+   "n": 301,
+   "som": "",
+   "en": "Last Accessed: ",
+   "pt": "Último Acesso: "
+  },
+  {
+   "i": 14,
+   "n": 302,
+   "som": "",
+   "en": "Releasing Elevator Lock",
+   "pt": "Liberando Trava do Elevador"
+  },
+  {
+   "i": 15,
+   "n": 303,
+   "som": "",
+   "en": "Corporal Dixon",
+   "pt": "Cabo Dixon"
+  },
+  {
+   "i": 16,
+   "n": 304,
+   "som": "",
+   "en": "General Clifton",
+   "pt": "General Clifton"
+  },
+  {
+   "i": 17,
+   "n": 305,
+   "som": "",
+   "en": "December 5, 2120",
+   "pt": "5 de dezembro de 2120"
+  },
+  {
+   "i": 18,
+   "n": 306,
+   "som": "",
+   "en": " days ago.",
+   "pt": " dias atrás."
+  },
+  {
+   "i": 19,
+   "n": 114,
+   "som": "",
+   "en": "Skynet Security Systems\r\n                                             Warning! Intruder Detected Level ",
+   "pt": "Sistemas de Segurança Skynet\r\n                                             Atenção! Intruso Detectado Nível "
+  },
+  {
+   "i": 20,
+   "n": 307,
+   "som": "",
+   "en": "Skynet Security Systems\r\n                                     Warning! Intruder Detected Levels: ",
+   "pt": "Sistemas de Segurança Skynet\r\n                                     Atenção! Intruso Detectado Níveis: "
+  },
+  {
+   "i": 21,
+   "n": 115,
+   "som": "",
+   "en": "Activate Alarm System Level 2",
+   "pt": "Ativar Sistema de Alarme Nível 2"
+  },
+  {
+   "i": 22,
+   "n": 116,
+   "som": "",
+   "en": "Run self-diagnostic program.",
+   "pt": "Executar programa de autodiagnóstico."
+  },
+  {
+   "i": 23,
+   "n": 117,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 24,
+   "n": 118,
+   "som": "",
+   "en": "Arg! [You slam you fist into the keyboard in frustration.]",
+   "pt": "Argh! [Você soca o teclado de frustração.]"
+  },
+  {
+   "i": 25,
+   "n": 120,
+   "som": "",
+   "en": "Skynet Security Systems\r\n                                      Access to This Terminal is Denied",
+   "pt": "Sistemas de Segurança Skynet\r\n                                      Acesso a Este Terminal Negado"
+  },
+  {
+   "i": 26,
+   "n": 122,
+   "som": "",
+   "en": "Exit.",
+   "pt": "Sair."
+  },
+  {
+   "i": 27,
+   "n": 124,
+   "som": "",
+   "en": "Error!\r\n                                                                 No program files present\r\n                                            Please reboot",
+   "pt": "Erro!\r\n                                                                 Nenhum arquivo de programa presente\r\n                                            Reinicie"
+  },
+  {
+   "i": 28,
+   "n": 126,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 29,
+   "n": 127,
+   "som": "",
+   "en": "Analyzing Command Please Wait...\r\n                                  Overriding User Command\r\n                                            Access Denied",
+   "pt": "Analisando Comando Aguarde...\r\n                                  Anulando Comando do Usuário\r\n                                            Acesso Negado"
+  },
+  {
+   "i": 30,
+   "n": 128,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 31,
+   "n": 129,
+   "som": "",
+   "en": "To Deactivate Alarm Press - 1\r\n                                    To Run Diagnostic Program Press - 2\r\n                             To Exit Press - 3",
+   "pt": "Para Desativar o Alarme Aperte - 1\r\n                                    Para Executar o Programa de Diagnóstico Aperte - 2\r\n                             Para Sair Aperte - 3"
+  },
+  {
+   "i": 32,
+   "n": 130,
+   "som": "",
+   "en": "Press 1",
+   "pt": "Apertar 1"
+  },
+  {
+   "i": 33,
+   "n": 131,
+   "som": "",
+   "en": "Press 2",
+   "pt": "Apertar 2"
+  },
+  {
+   "i": 34,
+   "n": 132,
+   "som": "",
+   "en": "Press 3",
+   "pt": "Apertar 3"
+  },
+  {
+   "i": 35,
+   "n": 133,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 36,
+   "n": 134,
+   "som": "",
+   "en": "Warning! This program works best if you shut down all\r\n programs. Do you wish to do so now?",
+   "pt": "Atenção! Este programa funciona melhor se você encerrar todos os programas. Deseja fazer isso agora?"
+  },
+  {
+   "i": 37,
+   "n": 135,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 38,
+   "n": 136,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 39,
+   "n": 137,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 40,
+   "n": 138,
+   "som": "",
+   "en": "Shutting Down Skynet Security Program\r\n                         Analyzing Data Structure...\r\n                                     Diagnostic Interrupted\r\n                                    Diagnostic Program Terminated\r\n                                   Reinitiating Security Program\r\n                                    Resetting Alarm\r\n                                                      Skynet Security System - Status Ready",
+   "pt": "Encerrando Programa de Segurança Skynet\r\n                         Analisando Estrutura de Dados...\r\n                                     Diagnóstico Interrompido\r\n                                    Programa de Diagnóstico Encerrado\r\n                                   Reiniciando Programa de Segurança\r\n                                    Redefinindo Alarme\r\n                                                      Sistema de Segurança Skynet - Status: operacional"
+  },
+  {
+   "i": 41,
+   "n": 139,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 42,
+   "n": 140,
+   "som": "",
+   "en": "Access Denied...\r\n                                                  Access Denied...\r\n                                                  Access Granted\r\n                                          Terminating Alarm Systems Level 2",
+   "pt": "Acesso Negado...\r\n                                                  Acesso Negado...\r\n                                                  Acesso Concedido\r\n                                          Encerrando Sistemas de Alarme Nível 2"
+  },
+  {
+   "i": 43,
+   "n": 141,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 44,
+   "n": 142,
+   "som": "",
+   "en": "Unauthorized Access\r\n                                        Initiating Security Lock-Out of this Terminal",
+   "pt": "Acesso Não Autorizado\r\n                                        Iniciando Bloqueio de Segurança deste Terminal"
+  },
+  {
+   "i": 45,
+   "n": 143,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 46,
+   "n": 144,
+   "som": "",
+   "en": "Analyzing Command Please Wait...\r\n                           Terminate al...\r\n                                                         Override By Skynet Code 667\r\n                                      Access to this Terminal is Terminated.",
+   "pt": "Analisando Comando Aguarde...\r\n                           Encerrar al...\r\n                                                         Anulado pelo Código 667 da Skynet\r\n                                      O Acesso a este Terminal foi Encerrado."
+  },
+  {
+   "i": 47,
+   "n": 145,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 48,
+   "n": 146,
+   "som": "",
+   "en": "Exiting Diagnostic Program.",
+   "pt": "Saindo do Programa de Diagnóstico."
+  },
+  {
+   "i": 49,
+   "n": 147,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  }
+ ]
+}

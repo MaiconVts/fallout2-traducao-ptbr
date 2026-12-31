@@ -1,0 +1,1174 @@
+{
+ "arquivo": "DIALOG/OCGORIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a robed figure.",
+   "pt": "Você vê uma figura de manto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Goris the scholar.",
+   "pt": "Você vê Goris, o estudioso."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a humanoid figure wearing a long sleeved, hooded robe. There is something unnatural\r\n about his stance, but you're not sure exactly what it is.",
+   "pt": "Você vê uma figura humanoide usando um manto de mangas compridas com capuz. Há algo de antinatural na postura dele, mas não dá pra saber exatamente o quê."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello, I'm Goris. I don't recognize you; are you new here?",
+   "pt": "Olá, eu sou Goris. Não estou reconhecendo você; chegou agora?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Me",
+   "pt": "Mim"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Mim ir."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yeah, so what?",
+   "pt": "Tá, e daí?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hi. I'm",
+   "pt": "Oi. Eu sou"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hello, Goris. Gruthar said I should look you up. He seems to think you're the man with the\r\n answers.",
+   "pt": "Olá, Goris. O Gruthar disse que eu devia te procurar. Ele parece achar que é você quem tem as respostas."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Can I ask you some questions?",
+   "pt": "Posso te fazer umas perguntas?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Sorry, gotta go.",
+   "pt": "Desculpa, preciso ir."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "It's a pleasure to meet you,",
+   "pt": "É um prazer conhecer você,"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "So you've talked with Gruthar. He has a rather inflated opinion of me. I don't really know half\r\n as much as he thinks I do. Anyway...",
+   "pt": "Então você falou com o Gruthar. Ele tem uma opinião bem exagerada sobre mim. Eu não sei nem metade do que ele acha que sei. Enfim..."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "So you're an outsider! I've seen a few like you; some are staying here in the vault, but you\r\n look different. You appear to be more 'seasoned,' if you know what I mean. I'll bet you've been around\r\n a bit and accomplished things. Am I right?",
+   "pt": "Então você é de fora! Já vi alguns como você; tem uns morando aqui no refúgio, mas você é diferente. Parece ter mais 'tempero', se é que me entende. Aposto que já rodou um bocado e realizou coisas. Acertei?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Uh... 'seasoned'?",
+   "pt": "Ahn... 'tempero'?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Mim ir."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Sorry, but I think I'll be leaving.",
+   "pt": "Desculpa, mas acho que vou indo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Yes, I've had some adventures. Say, if you wouldn't mind answering some questions for me, I\r\n could tell you some of my adventures in return.",
+   "pt": "Sim, já tive umas aventuras. Olha, se você não se importar de responder umas perguntas, em troca eu te conto algumas delas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Mind if I ask you some questions?",
+   "pt": "Se importa se eu te fizer umas perguntas?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "It's a deal! I would love to hear anything you can tell me.",
+   "pt": "Fechado! Eu adoraria ouvir tudo o que você puder contar."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Besides, I couldn't refuse a friend of Gruthar.",
+   "pt": "Além do mais, eu não poderia dizer não a quem o Gruthar mandou."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What would you like to know.",
+   "pt": "O que você gostaria de saber?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Are you a prisoner here?",
+   "pt": "Você é prisioneiro aqui?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "How long have you been here?",
+   "pt": "Há quanto tempo você está aqui?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What can you tell me about the deathclaws here?",
+   "pt": "O que você pode me contar sobre os destroçadores daqui?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Do you know what happened to the people who used to live here in the vault?",
+   "pt": "Você sabe o que aconteceu com as pessoas que moravam aqui no refúgio?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "What can you tell me about Gruthar?",
+   "pt": "O que você pode me contar sobre o Gruthar?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Do you think the deathclaws are a threat to humans?",
+   "pt": "Você acha que os destroçadores são uma ameaça pros humanos?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Do you have any information on this Enclave you spoke of?",
+   "pt": "Você tem alguma informação sobre esse Enclave de que falou?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "What do you know about this virus?",
+   "pt": "O que você sabe sobre esse vírus?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You mentioned you wanted to do some traveling. How about joining me?",
+   "pt": "Você disse que queria viajar um pouco. Que tal vir comigo?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Sorry, but I've got to go now.",
+   "pt": "Desculpa, mas preciso ir agora."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hmm... I'm surprised Gruthar didn't tell you about me. Oh well. ",
+   "pt": "Hmm... me surpreende o Gruthar não ter falado de mim. Enfim. "
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I'm a student of sorts. I'm trying to learn as much as I can about the world and the different\r\n cultures that have developed. Right now I'm studying the culture the deathclaws are forming and\r\n comparing it to human development along similar lines. I've acquired just about all the information I\r\n need here. It would help my research a great deal if I could do some traveling. However, I don't want\r\n to go it alone, if you know what I mean.",
+   "pt": "Sou uma espécie de estudante. Estou tentando aprender o máximo possível sobre o mundo e as diferentes culturas que se formaram. No momento, estudo a cultura que os destroçadores estão criando e comparo com o desenvolvimento humano em linhas parecidas. Já consegui quase toda a informação de que preciso aqui. Ajudaria muito na minha pesquisa se eu pudesse viajar. Mas não quero ir sozinho, se é que me entende."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Interesting. Can I ask you some more questions?",
+   "pt": "Interessante. Posso fazer mais umas perguntas?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "So, you're a scholar. That's quite an accomplishment in today's world.",
+   "pt": "Então você é um estudioso. É um grande feito no mundo de hoje."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "How boring. Oh, well... it's your life to waste as you see fit. I need more info, though.",
+   "pt": "Que chatice. Enfim... a vida é sua, desperdiça como quiser. Mas preciso de mais informação."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "No, I can leave any time I like. I haven't done so because I don't want to travel alone. I'm\r\n pretty tough and can take care of myself, but I would still be one person alone in the desert if\r\n anything happened.",
+   "pt": "Não, posso ir embora quando quiser. Não fui ainda porque não quero viajar sozinho. Sou bem durão e sei me cuidar, mas continuaria sendo uma pessoa só no deserto se acontecesse alguma coisa."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendo."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Ah, too much of a wimp to make it on your own. I got it.",
+   "pt": "Ah, é frouxo demais pra se virar sozinho. Saquei."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I don't like traveling alone either, so I can't blame you.",
+   "pt": "Eu também não gosto de viajar sem companhia, então não posso te culpar."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Uh... a few months actually. I came here from the coast a while back.",
+   "pt": "Ahn... alguns meses, na verdade. Vim do litoral faz um tempo."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Wow, you're pretty new here yourself. If you don't mind, I need to know more.",
+   "pt": "Uau, você também chegou há pouco. Se não se importar, preciso saber mais."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You weren't long on that answer. Care to tell me more?",
+   "pt": "Você não se esticou nessa resposta. Quer me contar mais?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I see. I need to ask a couple more questions.",
+   "pt": "Entendo. Preciso fazer mais umas perguntas."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "These aren't your average deathclaws, as I'm sure you noticed. They've had their intelligence\r\n enhanced by some means not understood by them. It was done by a group of humans known as 'The\r\n Enclave.' It seems this Enclave needed an army and they chose deathclaws because of their ferocity,\r\n physical prowess, and... well, you get the picture. Anyway, the only thing lacking in deathclaws was\r\n their intelligence. They needed to be smart enough to understand complex commands, but not so smart\r\n that they'd be a threat to 'those in charge.'",
+   "pt": "Esses não são destroçadores comuns, como você deve ter notado. A inteligência deles foi ampliada por algum meio que eles não entendem. Quem fez isso foi um grupo de humanos conhecido como 'o Enclave'. Parece que esse Enclave precisava de um exército e escolheu os destroçadores pela ferocidade, pela força física e... bom, você entendeu. Enfim, a única coisa que faltava nos destroçadores era inteligência. Eles precisavam ser espertos o bastante pra entender ordens complexas, mas não tão espertos a ponto de ameaçar 'quem está no comando'."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "That sounds like the biggest crock of shit I've ever heard in my life!",
+   "pt": "Isso parece a maior baboseira que já ouvi na vida!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "That's incredible. You seem very knowledgeable. Can I ask you more?",
+   "pt": "Que incrível. Você parece saber muita coisa. Posso perguntar mais?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Hmm... Okay.",
+   "pt": "Hmm... tá."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "::sigh::) They were captured by The Enclave. Gruthar and the pack were forced to aid in their\r\n capture. They had no choice since they were slaves at the time. The fate of the humans has weighed\r\n heavily on Gruthar's mind. He's never really forgiven himself for his complicity in the affair. The\r\n humans were taken alive, but who knows what has happened to them since?",
+   "pt": "::suspiro::) Foram capturados pelo Enclave. O Gruthar e a matilha foram forçados a ajudar na captura. Não tiveram escolha, já que na época eram escravos. O destino dos humanos tem pesado muito na cabeça do Gruthar. Ele nunca se perdoou de verdade pela participação nisso. Os humanos foram levados vivos, mas quem sabe o que aconteceu com eles desde então?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "(Sigh) They were captured by a group called 'The Enclave.' Gruthar and the pack were forced to\r\n aid in their capture. They had no choice since they were slaves at the time. The fate of the humans has\r\n weighed heavily on Gruthar's mind. He's never really forgiven himself for his complicity in the\r\n affair. The humans were taken alive, but who knows what has happened to them since.",
+   "pt": "(Suspiro) Foram capturados por um grupo chamado 'o Enclave'. O Gruthar e a matilha foram forçados a ajudar na captura. Não tiveram escolha, já que na época eram escravos. O destino dos humanos tem pesado muito na cabeça do Gruthar. Ele nunca se perdoou de verdade pela participação nisso. Os humanos foram levados vivos, mas quem sabe o que aconteceu com eles desde então?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Hmm... I need to ask some more questions.",
+   "pt": "Hmm... preciso fazer mais umas perguntas."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I knew the damn deathclaws were responsible somehow! I need some more information, though.",
+   "pt": "Eu sabia que os malditos destroçadores tinham culpa de algum jeito! Mas preciso de mais informação."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Sometimes we're forced into doing distasteful things by situations outside of our control.\r\n Gruthar should learn to forgive himself.",
+   "pt": "Às vezes somos forçados a fazer coisas repugnantes por situações fora do nosso controle. O Gruthar devia aprender a se perdoar."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Gruthar is not the monster that he appears to be. He genuinely cares about all of us here, and\r\n is doing everything he can to ensure our safety and survival. All of us trust him with our lives. I\r\n don't know what else I can say about him. You would have to get to know him and judge for yourself.",
+   "pt": "O Gruthar não é o monstro que parece. Ele se importa de verdade com todos nós aqui e está fazendo tudo o que pode pra garantir nossa segurança e sobrevivência. Todos nós confiamos nossas vidas a ele. Não sei mais o que dizer sobre ele. Você teria que conhecê-lo e julgar por conta própria."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I'll not make any snap decisions about him. He deserves better.",
+   "pt": "Não vou tirar conclusões precipitadas sobre ele. Ele merece mais que isso."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Sure. Let's talk about some other things.",
+   "pt": "Claro. Vamos falar de outras coisas."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "He's a deathclaw. I find it hard to believe that he can have any redeeming qualities.",
+   "pt": "Ele é um destroçador. Acho difícil acreditar que possa ter alguma qualidade que o redima."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Well... the potential is there, especially when you take their new intelligence into account.\r\n However, I don't think that Gruthar and his pack pose a threat. They all seem to respect life and\r\n personal freedom above all else. Now, I don't expect you to take my word on this. I would ask you to\r\n judge for yourself. There are others who live here whom you can ask your questions.",
+   "pt": "Bom... o potencial existe, principalmente quando se leva em conta a nova inteligência deles. Mas não acho que o Gruthar e a matilha representem uma ameaça. Todos parecem respeitar a vida e a liberdade pessoal acima de tudo. Agora, não espero que você acredite só na minha palavra. Peço que julgue por conta própria. Há outras pessoas morando aqui a quem você pode fazer suas perguntas."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Only a dumbass would fail to see the threat potential of these deathclaws!",
+   "pt": "Só um idiota não veria o potencial de ameaça desses destroçadores!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Thanks for the advice; I will ask around. Can I ask you a few more questions, though?",
+   "pt": "Valeu pelo conselho; vou perguntar por aí. Mas posso te fazer mais umas perguntas?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Hmm... Okay, how about a few more questions?",
+   "pt": "Hmm... tá, que tal mais umas perguntas?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "No, only what I've told you. Wait, there is one other thing. The Enclave showed an interest in some ruins to the west of here. Why, I don't know. That's about it.",
+   "pt": "Não, só o que já te contei. Espera, tem mais uma coisa. O Enclave demonstrou interesse por umas ruínas a oeste daqui. Por quê, eu não sei. É mais ou menos isso."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Well, every little bit of information helps, and I thank you for it.",
+   "pt": "Bom, toda informaçãozinha ajuda, e eu te agradeço por ela."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "This happens to be a very important subject to me and you've let me down!",
+   "pt": "Este é um assunto muito importante pra mim e você me decepcionou!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendo."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I think it's called the FEV virus. The Enclave is, or was, doing extensive research on it. I'm\r\n sorry, but I don't know anything more.",
+   "pt": "Acho que se chama vírus FEV. O Enclave está, ou estava, fazendo muita pesquisa com ele. Sinto muito, mas não sei mais nada."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "That's okay; on to other things.",
+   "pt": "Tudo bem; vamos pra outras coisas."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "You should be sorry. I was told you were a font of knowledge!",
+   "pt": "Pois devia sentir mesmo. Me disseram que você era uma fonte de conhecimento!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "You've been more than helpful, Goris.",
+   "pt": "Você ajudou demais, Goris."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I've kept my part of our bargain and answered all of your questions. Now, how about those\r\n adventure stories you promised?",
+   "pt": "Cumpri minha parte do nosso trato e respondi a todas as suas perguntas. Agora, que tal aquelas histórias de aventura que você prometeu?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Gladly. It's a pleasure to talk to you.",
+   "pt": "Com prazer. É um prazer falar com você."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Promise? What promise?",
+   "pt": "Prometer? Que promessa?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Yeah, sure.",
+   "pt": "Tá, claro."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "(Goris hesitates and you get the feeling you are being carefully scrutinized.) I would be\r\n honored to join you!",
+   "pt": "(Goris hesita, e você tem a sensação de que ele está te examinando com cuidado.) Seria uma honra me juntar a você!"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "(Goris hesitates and you get the feeling you are being carefully scrutinized.) I'm sorry, but I\r\n don't think that you and I share the same ideals. A joint venture would not be in our best interest.",
+   "pt": "(Goris hesita, e você tem a sensação de que ele está te examinando com cuidado.) Sinto muito, mas não acho que você e eu tenhamos os mesmos ideais. Uma jornada juntos não seria do nosso interesse."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Okay, you lose.",
+   "pt": "Tá, azar o seu."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "I understand. Perhaps you'll reconsider later.",
+   "pt": "Entendo. Talvez você reconsidere mais tarde."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "What? I'm not good enough for your company? Screw you!",
+   "pt": "O quê? Não sirvo pra te fazer companhia? Vai se ferrar!"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Ok, I understand.",
+   "pt": "Tá, entendo."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I have nothing to say to you. Do not bother me again.",
+   "pt": "Não tenho nada a te dizer. Não me incomode de novo."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I asked you not to bother me again. Perhaps violence is the only language you understand.",
+   "pt": "Pedi pra você não me incomodar de novo. Talvez violência seja a única língua que você entende."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Yeah, you know, well traveled... knowledgeable... experienced... You don't have a clue what I'm\r\n talking about, do you? ",
+   "pt": "É, sabe, gente viajada... que sabe das coisas... com experiência... Você não faz a menor ideia do que estou falando, né? "
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Food seasoned, not me.",
+   "pt": "Comida ter tempero, mim não."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Mim ir agora."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Uh huh. Well, your IQ may be smaller than your shoe size, but you obviously have something\r\n going for you to have survived in the world this long... Ok, let's try this. Me want leave this place.\r\n Me want travel with you. Ok?",
+   "pt": "Aham. Bom, o seu QI pode ser menor que o número do seu sapato, mas é óbvio que você tem alguma coisa a seu favor pra ter sobrevivido tanto tempo neste mundo... Tá, vamos tentar assim. Mim querer sair deste lugar. Mim querer viajar com você. Tá?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Uh huh. Well, your IQ may be smaller than your shoe size but you obviously have something going\r\n for you to have survived in the world this long... it must be that mean streak I can sense in you. Oh,\r\n well. Good-bye.",
+   "pt": "Aham. Bom, o seu QI pode ser menor que o número do seu sapato, mas é óbvio que você tem alguma coisa a seu favor pra ter sobrevivido tanto tempo neste mundo... deve ser essa maldade que eu sinto em você. Enfim. Adeus."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Uh... Okay.",
+   "pt": "Ahn... tá."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Mim ir."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "I'm sorry, I didn't mean to pry into your private affairs.",
+   "pt": "Desculpa, eu não quis me meter na sua vida."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Yeah, well, see that you don't do it again!",
+   "pt": "É, pois trate de não fazer de novo!"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Whatever. I need some information from you, though.",
+   "pt": "Tanto faz. Mas preciso de umas informações suas."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "I'm sorry, Goris. I'm a bit jumpy today. I wanted to ask you a few questions, if you don't mind.",
+   "pt": "Desculpa, Goris. Tô meio pilhado hoje. Eu queria te fazer umas perguntas, se você não se importar."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "You have had some interesting times. You are the stuff that heroes are made from, and I\r\n envy you. Thanks for telling me everything.",
+   "pt": "Você viveu uns tempos interessantes. É da mesma matéria de que se fazem os heróis, e eu te invejo. Valeu por me contar tudo."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Well... you are a walking quest for carnage, and I think I'll be going now. Thanks, and bye!",
+   "pt": "Bom... você é uma cruzada ambulante de carnificina, e acho que vou indo agora. Valeu, e tchau!"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "You're welcome, Goris.",
+   "pt": "De nada, Goris."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Hello again. What's up?",
+   "pt": "Olá de novo. E aí?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "You come me?",
+   "pt": "Você vir mim?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Uh... me lost. Me go.",
+   "pt": "Ahn... mim perder. Mim ir."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Just thought I'd stop by and say hello. See ya later.",
+   "pt": "Só pensei em passar pra dar um oi. Até mais."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Hey, I'm looking for a traveling companion. You up for it?",
+   "pt": "Ei, tô procurando companhia de viagem. Topa?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "What can I do for you,",
+   "pt": "O que posso fazer por você,"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "You bad thing! Why no tell?",
+   "pt": "Você coisa ruim! Por que não contar?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "You're a deathclaw? Is there a reason you didn't mention this to me?",
+   "pt": "Você é um destroçador? Tem algum motivo pra não ter me contado isso?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "How do I put this... Bad thing you kill, no talk. Me not tell you so you see me good thing. Not\r\n kill me. Okay me stay with you?",
+   "pt": "Como dizer... Coisa ruim você matar, sem conversa. Mim não contar pra você ver mim coisa boa. Não matar mim. Tá, mim ficar com você?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "I'm sorry to have deceived you, but humans have a habit of shooting deathclaws on sight. I felt\r\n that it would be to my advantage to hide my identity until you could see for yourself that I am on your\r\n side in this venture. If you want me to leave, I'll do so. But I would rather stay and help you on your\r\n quest. I want to show that humans and deathclaws can work together as friends, not enemies.",
+   "pt": "Sinto muito ter enganado você, mas os humanos têm o hábito de atirar em destroçadores assim que os veem. Achei que seria melhor esconder minha identidade até você poder ver por conta própria que estou do seu lado nesta empreitada. Se quiser que eu vá embora, eu vou. Mas eu preferia ficar e te ajudar na sua jornada. Quero mostrar que humanos e destroçadores podem trabalhar juntos como amigos, não inimigos."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Me not like, you go.",
+   "pt": "Mim não gostar, você ir."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Okay, you stay.",
+   "pt": "Tá, você ficar."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "I'm sorry, but I don't like being deceived. You should leave.",
+   "pt": "Sinto muito, mas não gosto que me enganem. É melhor você ir embora."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "I understand why you felt it necessary to hide your identity. I think we can work together, so\r\n please stay -- but don't deceive me again, Goris.",
+   "pt": "Entendo por que você achou necessário esconder sua identidade. Acho que podemos trabalhar juntos, então fica, por favor -- mas não me engane de novo, Goris."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": ". Me new here.",
+   "pt": ". Mim chegar agora."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": ". Yes, I'm from outside the vault.",
+   "pt": ". Sim, sou de fora do refúgio."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "So, the Enclave started messing with a virus, or some such thing, and injected the deathclaws\r\n with it. This virus was known to mutate humans into some sort of super beings, so the Enclave wanted\r\n to see what it would do to deathclaws. Well, the result was a breed of deathclaws so smart that they\r\n could see they were destined for slavery. So, they played dumb until they could gain their freedom.\r\n And here they are!",
+   "pt": "Então o Enclave começou a mexer com um vírus, ou algo assim, e injetou nos destroçadores. Sabia-se que esse vírus transformava humanos numa espécie de super-seres, então o Enclave quis ver o que faria com destroçadores. Bom, o resultado foi uma raça de destroçadores tão espertos que perceberam que estavam destinados à escravidão. Aí se fizeram de burros até conseguirem a liberdade. E aqui estão eles!"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "I am against attacking any deathclaw.",
+   "pt": "Sou contra atacar qualquer destroçador."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "I suddenly sense that my pack is in trouble. I am sorry to leave you, but I must check on my brothers.",
+   "pt": "De repente sinto que a minha matilha está em apuros. Lamento deixar você, mas preciso ver como estão meus irmãos."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "The security cameras recorded what has happened. You should go check it.",
+   "pt": "As câmeras de segurança gravaram o que aconteceu. Você devia ir lá ver."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "You see a gray deathclaw. It's Goris.",
+   "pt": "Você vê um destroçador cinzento. É o Goris."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "You see a humanoid figure wearing a long sleeved, hooded robe. It's Goris.",
+   "pt": "Você vê uma figura humanoide usando um manto de mangas compridas com capuz. É o Goris."
+  },
+  {
+   "i": 124,
+   "n": 1064,
+   "som": "",
+   "en": "You stay close.",
+   "pt": "Você ficar perto."
+  },
+  {
+   "i": 125,
+   "n": 1065,
+   "som": "",
+   "en": "You no get far away.",
+   "pt": "Você não ir longe."
+  },
+  {
+   "i": 126,
+   "n": 1066,
+   "som": "",
+   "en": "You too close. Spread out.",
+   "pt": "Você perto demais. Espalhar."
+  },
+  {
+   "i": 127,
+   "n": 1073,
+   "som": "",
+   "en": "Stay close to me.",
+   "pt": "Fica perto de mim."
+  },
+  {
+   "i": 128,
+   "n": 1074,
+   "som": "",
+   "en": "Don't get too far away.",
+   "pt": "Não vá muito longe."
+  },
+  {
+   "i": 129,
+   "n": 1075,
+   "som": "",
+   "en": "We should spread out a bit.",
+   "pt": "É melhor a gente se espalhar um pouco."
+  },
+  {
+   "i": 130,
+   "n": 1001,
+   "som": "",
+   "en": "You heal you self.",
+   "pt": "Você curar você."
+  },
+  {
+   "i": 131,
+   "n": 1002,
+   "som": "",
+   "en": "You wait here. I be back and get.",
+   "pt": "Você esperar aqui. Mim voltar buscar."
+  },
+  {
+   "i": 132,
+   "n": 1003,
+   "som": "",
+   "en": "Uh... no weapon now. Okay?",
+   "pt": "Ahn... sem arma agora. Tá?"
+  },
+  {
+   "i": 133,
+   "n": 1167,
+   "som": "",
+   "en": "Me think you need to move different.",
+   "pt": "Mim achar você precisar mexer diferente."
+  },
+  {
+   "i": 134,
+   "n": 1167,
+   "som": "",
+   "en": "Me think you need to move different.",
+   "pt": "Mim achar você precisar mexer diferente."
+  },
+  {
+   "i": 135,
+   "n": 1008,
+   "som": "",
+   "en": "You D'claw? Why you no tell?",
+   "pt": "Você Destroçador? Por que não contar?"
+  },
+  {
+   "i": 136,
+   "n": 1009,
+   "som": "",
+   "en": "Me done.",
+   "pt": "Mim acabar."
+  },
+  {
+   "i": 137,
+   "n": 1010,
+   "som": "",
+   "en": "You should heal yourself now.",
+   "pt": "É melhor você se curar agora."
+  },
+  {
+   "i": 138,
+   "n": 1011,
+   "som": "",
+   "en": "I need you to wait here until I come back.",
+   "pt": "Preciso que você espere aqui até eu voltar."
+  },
+  {
+   "i": 139,
+   "n": 1012,
+   "som": "",
+   "en": "Make sure you don't have a weapon ready, Okay?",
+   "pt": "Não deixe arma em punho, tá?"
+  },
+  {
+   "i": 140,
+   "n": 1166,
+   "som": "",
+   "en": "Lets change up the distance between us.",
+   "pt": "Vamos mudar a distância entre nós."
+  },
+  {
+   "i": 141,
+   "n": 1016,
+   "som": "",
+   "en": "Let's go.",
+   "pt": "Vamos."
+  },
+  {
+   "i": 142,
+   "n": 1017,
+   "som": "",
+   "en": "You're a deathclaw? Is there a reason you didn't mention this to me before?",
+   "pt": "Você é um destroçador? Tem algum motivo pra não ter me contado isso antes?"
+  },
+  {
+   "i": 143,
+   "n": 1018,
+   "som": "",
+   "en": "That's it for now.",
+   "pt": "Por enquanto é só."
+  },
+  {
+   "i": 144,
+   "n": 1000,
+   "som": "",
+   "en": "Yes,",
+   "pt": "Sim,"
+  },
+  {
+   "i": 145,
+   "n": 1156,
+   "som": "",
+   "en": "? ",
+   "pt": "? "
+  },
+  {
+   "i": 146,
+   "n": 1019,
+   "som": "",
+   "en": "I'm healed and ready to go,",
+   "pt": "Estou curado e pronto pra ir,"
+  },
+  {
+   "i": 147,
+   "n": 1020,
+   "som": "",
+   "en": "I'm almost completely healed,",
+   "pt": "Estou quase totalmente curado,"
+  },
+  {
+   "i": 148,
+   "n": 1021,
+   "som": "",
+   "en": "I'm mostly healed, but I could use some assistance when we get the chance,",
+   "pt": "Estou curado em boa parte, mas uma ajuda viria bem quando der,"
+  },
+  {
+   "i": 149,
+   "n": 1022,
+   "som": "",
+   "en": "I've healed myself as much as I can, but I'm still pretty badly hurt,",
+   "pt": "Curei o que pude, mas ainda estou bem machucado,"
+  },
+  {
+   "i": 150,
+   "n": 1157,
+   "som": "",
+   "en": ". ",
+   "pt": ". "
+  },
+  {
+   "i": 151,
+   "n": 1041,
+   "som": "",
+   "en": "I'll be waiting here for you when you get back,",
+   "pt": "Estarei aqui esperando você voltar,"
+  },
+  {
+   "i": 152,
+   "n": 1060,
+   "som": "",
+   "en": "I do my best to look inconspicuous,",
+   "pt": "Faço o possível pra passar despercebido,"
+  },
+  {
+   "i": 153,
+   "n": 1079,
+   "som": "",
+   "en": "I'll stay as close as I can,",
+   "pt": "Vou ficar o mais perto que puder,"
+  },
+  {
+   "i": 154,
+   "n": 1078,
+   "som": "",
+   "en": "That's it for now.",
+   "pt": "Por enquanto é só."
+  },
+  {
+   "i": 155,
+   "n": 1098,
+   "som": "",
+   "en": "I'll move out a bit and give you room to breathe,",
+   "pt": "Vou me afastar um pouco e te dar espaço pra respirar,"
+  },
+  {
+   "i": 156,
+   "n": 1117,
+   "som": "",
+   "en": "I'll hang back and give you some room,",
+   "pt": "Vou ficar mais atrás e te dar um pouco de espaço,"
+  },
+  {
+   "i": 157,
+   "n": 1136,
+   "som": "",
+   "en": "I'm sorry,",
+   "pt": "Sinto muito,"
+  },
+  {
+   "i": 158,
+   "n": 1158,
+   "som": "",
+   "en": ", but you've got too many people with you now. I'll wait here until a position opens.",
+   "pt": ", mas tem gente demais com você agora. Vou esperar aqui até abrir uma vaga."
+  },
+  {
+   "i": 159,
+   "n": 1159,
+   "som": "",
+   "en": "I think I will do better on my own.",
+   "pt": "Acho que vou me sair melhor por conta própria."
+  },
+  {
+   "i": 160,
+   "n": 1160,
+   "som": "",
+   "en": "Your not anyone I want to be around I am leaving.",
+   "pt": "Você não é alguém que eu queira por perto. Vou embora."
+  },
+  {
+   "i": 161,
+   "n": 1137,
+   "som": "",
+   "en": "I've learned a lot from our travels together. I'll gladly come with you, ",
+   "pt": "Aprendi muito nas nossas viagens juntos. Vou com você de bom grado, "
+  },
+  {
+   "i": 162,
+   "n": 1161,
+   "som": "",
+   "en": "I wish to avenge my brethren.",
+   "pt": "Quero vingar os meus irmãos."
+  },
+  {
+   "i": 163,
+   "n": 1162,
+   "som": "",
+   "en": "All right. Let's do it.",
+   "pt": "Certo. Vamos nessa."
+  },
+  {
+   "i": 164,
+   "n": 1163,
+   "som": "",
+   "en": "Maybe you should do this one on your own.",
+   "pt": "Talvez seja melhor você fazer isso por conta própria."
+  },
+  {
+   "i": 165,
+   "n": 1164,
+   "som": "",
+   "en": "You right we kill.",
+   "pt": "Você certo, a gente matar."
+  },
+  {
+   "i": 166,
+   "n": 1165,
+   "som": "",
+   "en": "You go alone.",
+   "pt": "Você ir sem mim."
+  }
+ ]
+}

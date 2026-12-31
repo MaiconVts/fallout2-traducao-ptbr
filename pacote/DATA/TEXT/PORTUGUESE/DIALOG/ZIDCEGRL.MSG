@@ -1,0 +1,182 @@
+# 0. QUICK LOOK
+{100}{}{Você vê uma crupiê.}
+{101}{}{Você vê uma mesa de dados.}
+# has no gambling skill messages
+{110}{}{Você vê uma garota.}
+{111}{}{Você vê uma mesa.}
+
+# 0. EXAMINES
+# table
+{140}{}{Você vê uma mesa de jogo de dados.}
+# no skill
+{141}{}{Você vê uma mesa com umas coisas em cima.}
+
+# dealer
+{150}{}{Você vê uma das crupiês do cassino.}
+{151}{}{Você vê uma das crupiês do cassino. Ela faz sinal para você chegar e jogar.}
+{152}{}{Você vê uma das crupiês do cassino. O vestido mal cobre o corpo.}
+{153}{}{Você vê uma das crupiês do cassino. Ela tem um belo par de pernas.}
+{154}{}{Você vê uma das crupiês do cassino. Ela dá uma piscadinha para você.}
+{155}{}{Você vê uma das crupiês do cassino. Ela tem um cheiro muuuito bom.}
+# no skill
+{160}{}{Você vê uma mulher bonita.}
+{161}{}{Ela está acenando para você chegar mais.}
+{162}{}{O vestido dela é meio pequeno.}
+{163}{}{Ela tem um belo par de pernas.}
+{164}{}{Ela dá uma piscadinha para você.}
+{165}{}{Ela tem um cheiro muuito bom.}
+
+# use gambling skill on dealer
+# dealer dice amounts are screwed up
+{175}{}{SEM DADOS!!!}
+{176}{}{DADOS DEMAIS!!!}
+# dealer has loaded dice planted by player
+{177}{}{As chances parecem certas desde que você trocou os dados.}
+{178}{}{As chances não parecem muito certas.}
+{179}{}{Não dá para avaliar as chances com certeza.}
+# dealer has regular dice
+{185}{}{As chances parecem mais ou menos certas.}
+{186}{}{Não dá para avaliar as chances com certeza.}
+{187}{}{As chances não parecem muito certas.}
+
+# 2. FLOAT [ENCLAVE_DESTROYED == TRUE]
+{200}{}{::Gritos de viva::}
+{201}{}{::Aplausos::}
+{202}{}{::Assobios::}
+{203}{}{}
+{204}{}{Achei que você tinha esquecido da gente enquanto salvava o mundo.}
+
+# 3. FLOAT [MADE MAN, SAME CASINO] (WTG)
+{215}{}{Olá, }
+{216}{}{Se estiver querendo companhia mais tarde…}
+{217}{}{Ei, você…[pisca]…quer jogar?}
+{218}{}{Ele tem um ar tão…[arrepio]…perigoso.}
+{219}{}{Boas-vindas ao cassino, }
+{220}{}{Fala bem de mim para o chefe?}
+{221}{}{Olá, senhora. Se eu puder ajudar em alguma coisa, é só falar.}
+{222}{}{Quer jogar, senhora?}
+{223}{}{Ela tem um ar tão…[arrepio]…perigoso.}
+
+# 5. FLOAT [MADE MAN, WRONG CASINO] (WTG)
+{235}{}{Pelo jeito, esse aí já está apostando a própria vida.}
+{236}{}{Hã, acho que ele entrou no cassino errado…}
+{237}{}{Se ele não for embora antes que os rapazes o vejam…}
+{238}{}{Ih. Vai dar problema…}
+{239}{}{Pelo jeito, essa aí já está apostando a própria vida.}
+{240}{}{Hã, acho que ela entrou no cassino errado…}
+{241}{}{Se ela não for embora antes que os rapazes a vejam…}
+
+# 7. FLOAT [MALE, PRIZEFIGHTER] (WTG)
+{250}{}{Ei, fortão. Quer gastar umas fichas?}
+{251}{}{Ei, campeão…[pisca]…quer jogar?}
+{252}{}{Ei, campeão…[sorri]…quer arriscar a sorte?}
+{253}{}{Se estiver querendo companhia mais tarde…}
+{254}{}{Será que eu devia falar com ele…}
+{255}{}{Ei, }
+{256}{}{Se quer ganhar umas fichas, veio ao lugar certo.}
+{257}{}{A Dona Sorte está na casa hoje…só vai dar vencedor!}
+{258}{}{Chega mais, }
+{259}{}{Quer mais um drinque?}
+{260}{}{Boas-vindas ao cassino, }
+{261}{}{Olá, }
+{262}{}{Quer jogar, }
+{263}{}{Boas-vindas ao cassino, }
+
+# 9. FLOAT [PORN STAR] (WTG)
+{270}{}{Ei, astro do cinema. Quer gastar umas fichas?}
+{271}{}{Ei, }
+{272}{}{Ei, }
+{273}{}{Se quer ganhar umas fichas, }
+{274}{}{A Dona Sorte está na casa hoje…só vai dar vencedor!}
+{275}{}{Chega mais, }
+{276}{}{Quer mais um drinque?}
+{277}{}{Boas-vindas ao cassino, }
+{278}{}{Ei, estrela de cinema. Veio gastar o cachê?}
+{279}{}{Vai dançar hoje à noite?}
+
+# 11. FLOAT [MALE, NO REP] (WTG)
+{290}{}{Ei, docinho. Quer gastar umas fichas?}
+{291}{}{Ei, docinho…[pisca]…quer jogar?}
+{292}{}{Ei, docinho…[sorri]…quer arriscar a sorte?}
+{293}{}{Se quer ganhar umas fichas, veio ao lugar certo.}
+{294}{}{A Dona Sorte está na casa hoje…só vai dar vencedor!}
+{295}{}{Chega mais, venha ganhar umas fichas.}
+{296}{}{Quer mais um drinque, meu bem?}
+{297}{}{Boas-vindas ao cassino, meu bem.}
+{298}{}{Esta mesa está livre, se quiser jogar…}
+{299}{}{Ei, meu bem. Quer gastar umas fichas?}
+{300}{}{Quer jogar, meu bem?}
+{301}{}{Boas-vindas ao cassino, meu bem.}
+
+# 13.  PLACE YOUR BETS (WTG)
+{320}{}{[A crupiê olha para você com nervosismo e morde o lábio.] Hum, façam suas apostas…aposta mínima de $}
+{321}{}{Faça a sua aposta, senhor. Aposta mínima de $}
+{322}{}{Faça a sua aposta, senhora. Aposta mínima de $}
+{323}{}{Façam suas apostas, aposta mínima de $}
+{324}{}{Eu apostá melhor que ocê}
+{325}{}{Eu jogá craps na calça}
+{326}{}{Que jogo esse? Pode apostá couro de lagartixa?  Eu tem lagar…aaah…luzinha bonita! [Sair andando.]}
+{327}{}{[Você tem $}
+{328}{}{Apostar $}
+{329}{}{Nossa, é muita areia para o meu caminhãozinho.}
+{330}{}{Sem apostas hoje, valeu.}
+{331}{}{Hããã, foi mal, não sei jogar esses jogos doidos.}
+
+# 14.  RETARD (14)
+{340}{}{Hum…ouvi dizer que estão dando cérebro de graça lá nos fundos. Quem sabe você vai lá conferir.}
+{341}{}{Hã, muito bem, senhor. Volte sempre.}
+{342}{}{Hã, muito bem, senhora. Volte sempre.}
+{343}{}{Tchaaau-tchaaau}
+{344}{}{Ebaaa. }
+{345}{}{Hã…cérebro…que isso?! Eu ir ver!}
+
+# 15. POOR MAN (13)
+{350}{}{Muito bem, senhor. Volte sempre.}
+{351}{}{Muito bem, senhora. Volte sempre.}
+{352}{}{[A crupiê levanta uma sobrancelha.] $}
+{354}{}{Volto, valeu.}
+{355}{}{Quem sabe.}
+
+# 16. LOOOOOOSER (13)
+{400}{}{Foi mal, mais sorte da próxima vez.}
+{401}{}{Sinto muito, senhor. Mais sorte da próxima vez.}
+{402}{}{Sinto muito, senhora. Mais sorte da próxima vez.}
+
+{410}{}{Empate.}
+{411}{}{Empate. Vai tentar de novo, senhor?}
+{412}{}{Empate. Vai tentar de novo, senhora?}
+
+{420}{}{Ganhou! O seu dinheiro dobrou!}
+{421}{}{Ganhou! O seu dinheiro dobrou! Muito bem, senhor!}
+{422}{}{Ganhou! O seu dinheiro dobrou! Muito bem, senhora!}
+
+{430}{}{Ganhou! O seu dinheiro triplicou!}
+{431}{}{Ganhou! O seu dinheiro triplicou! A sorte está na casa hoje! Muito bem, senhor!}
+{432}{}{Ganhou! O seu dinheiro triplicou! A sorte está na casa hoje! Muito bem, senhor!}
+
+{440}{}{Encerrar o dia.}
+{441}{}{Encerrar a noite.}
+
+#17. TABLE TAMPER
+{450}{}{Foi mal, esta mesa foi fechada. Alguém andou mexendo nos dados.}
+{451}{}{Sinto muito, senhor, esta mesa foi fechada. Alguém andou mexendo nos dados.}
+{452}{}{Sinto muito, senhora, esta mesa foi fechada. Alguém andou mexendo nos dados.}
+{453}{}{Hããã, OK.}
+{454}{}{Que pena. Valeu.}
+
+# message parts
+{2203}{}{! Boas-vindas ao cassino, lenda!}
+{2215}{}{. Posso ajudar com…*qualquer coisa?*}
+{2219}{}{.}
+{2255}{}{. Quer gastar umas fichas?}
+{2258}{}{, venha ganhar umas fichas.}
+{2260}{}{.}
+{2261}{}{. Se eu puder ajudar em alguma coisa, é só falar.}
+{2262}{}{?}
+{2263}{}{.}
+{2321}{}{. Façam suas apostas…}
+{2327}{}{.] }
+{2328}{}{.}
+{2344}{}{ nunca dispensa um item novo no inventário [Sair.]}
+{2352}{}{? 'Muita areia para o seu caminhãozinho?' [Bufa com desdém.] Chapa, você está na cidade errada.}
+{2353}{}{? 'Muita areia para o seu caminhãozinho?' [Bufa com desdém.] Garota, você está na cidade errada.}

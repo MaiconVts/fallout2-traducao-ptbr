@@ -1,0 +1,69 @@
+# MAP ENTEREANCE MESSAGE
+{100}{}{Você chegou a uma planície desértica nos arredores de New Reno.}
+
+# 0. QUICK LOOK, BOXES (WTG)
+{110}{}{Você vê vários caixotes cheios de produtos químicos.}
+
+# 0. LOOK, BOXES (WTG)
+{120}{}{Você vê vários caixotes cheios de produtos químicos. Não dá para identificar quais são, mas foram embalados com MUITO cuidado.}
+
+# 1. QUICK LOOK, VERTIBIRD (WTG)
+{130}{}{Você vê um Vertibird.}
+
+# 1. QUICK LOOK, VERTIBIRD (WTG)
+{140}{}{Você vê um Vertibird... um tipo avançado de helicóptero. Infelizmente, você não faz ideia de como operá-lo.}
+
+# 1. QUICK LOOK, VERTIBIRD (WTG)
+{150}{}{Você não faz ideia de como operá-lo.}
+
+# 2. NORMAL ACTION SEQUENCE (WTG)
+{200}{}{(Esses caras me dão arrepio...)}
+{201}{}{(Cala a boca. Lá vêm eles.)}
+{202}{}{*Zztttt* Vocês estão com a carga que solicitamos? *Zzzttt*}
+{203}{}{Sim, os produtos químicos estão todos aqui. Podem conferir se quiserem.}
+{204}{}{*Zztttt* Isso não será necessário. *Zzzttt*}
+{205}{}{*Zztttt* Vocês sabem o que acontecerá se os produtos não atenderem às especificações que solicitamos. *Zzzttt*}
+{206}{}{Certo, claro. Ahn, e vocês trouxeram os lança-luz...?}
+{207}{}{*Zztttt* As armas laser estão no nosso compartimento de carga. *Zzzttt**}
+{208}{}{*Zztttt* Para garantir a cooperação de vocês, transmitiremos a sequência de ativação assim que os produtos forem embarcados. *Zzzttt*}
+{209}{}{Ahn... bom... tudo bem, então. Carreguem ela, rapazes --}
+{210}{}{*Zztttt* Não. *Zzzttt*}
+{211}{}{*Zztttt* Nós carregaremos a carga. *Zzzttt*}
+{212}{}{Ahn, certo... certo. Claro. Abram espaço pra eles, rapazes.}
+{213}{}{Beleza; tudo certo aqui. O resto dos guardas volta pra Reno. A gente encontra vocês.}
+
+# 3. FLOAT SEQUENCE: INTRUDER (WTG)
+{250}{}{Olha! Tinha alguém vigiando a gente!}
+{251}{}{Matem!}
+{252}{}{Parece que temos um espião...!}
+{253}{}{*Zztttt* Missão abortada. Sequência de segurança da carga acionada. *Zzzttt*}
+{254}{}{*Zztttt* Eliminar os hostis e retornar à base. *Zzzttt*}
+
+# 4. FLOAT SEQUENCE: OUT OF POSITION WARNING (WTG)
+{300}{}{Não chega perto desses caras blindados. Eles te retalham.}
+{301}{}{Volta pro seu posto.}
+{302}{}{Para de se mexer... esses blindados não gostam muito disso.}
+
+# 5. FLOAT SEQUENCE: OUT OF POSITION, FINAL (WTG)
+{350}{}{Droga! O que você tá fazendo, seu merda?!}
+{351}{}{Volta pro seu posto! Que porra você tá faze --?!}
+{352}{}{*Zztttt* Missão abortada. Sequência de segurança da carga acionada. *Zzzttt*}
+{353}{}{*Zztttt* Eliminar os hostis e retornar à base. *Zzzttt*}
+
+# 6. VERTIBIRD SEQUENCE: (WTG)
+{400}{}{[Parece que há uma porta. Abrir e entrar?]}
+{401}{}{Sim}
+{402}{}{Sair andando à toa}
+{403}{}{Embarcar no Vertibird.}
+{404}{}{Deixar pra lá.}
+
+# 7. VERTIBIRD: TAKE OFF (7)
+{450}{}{[A porta se fecha atrás de você, e o Vertibird decola! Você não consegue abrir a porta!]}
+{451}{}{Ih, rapaz}
+{452}{}{Ah, merda...}
+
+# 8. DISPLAY TEXT: BOXES (WTG)
+{500}{}{Estes caixotes estão cheios de tambores de metal pesado. Pelo cuidado com que foram embalados, você suspeita que contenham algum tipo de substância química perigosa.}
+
+# GENERAL TALK
+{550}{}{Agora provavelmente não é a melhor hora para puxar conversa.}

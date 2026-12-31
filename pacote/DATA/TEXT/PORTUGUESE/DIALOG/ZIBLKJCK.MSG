@@ -1,0 +1,60 @@
+{100}{}{Você vê uma mesa de Blackjack.}
+{101}{}{Você vê um crupiê de Blackjack.}
+# Care to play some Black Jack? Minimum bet is $(money amount).
+{102}{}{Quer jogar um Blackjack? A aposta mínima é de $}
+{103}{}{.}
+{104}{}{Claro.}
+{105}{}{Não, valeu.}
+{106}{}{Que blek djek?}
+{107}{}{Foi mal, parece que você não tem a aposta mínima. Volte quando tiver mais dinheiro.}
+{108}{}{Certo, todas as apostas mínimas estão feitas.}
+{109}{}{[dar as cartas]}
+#This is a Black Jack table. Minimum bet is $(dollar amount).
+{110}{}{Esta é uma mesa de Blackjack. A aposta mínima é de $}
+{111}{}{.}
+# You draw a (card face like #201-213) of (card suit like #251-254), a
+#    (card face like #201-213) of (card suit like #251-254) and a
+#    (card face like #201-213) of (card suit like #251-254) for
+#    (Black Jack, a bust, or the total of the cards ranging from 15-21)
+{112}{}{Você tira }
+{113}{}{ de }
+{114}{}{, }
+{115}{}{ e }
+{116}{}{ num total de }
+{117}{}{. Blackjack}
+{118}{}{. Estourou}
+{119}{}{.}
+# this is to replace the first part of the previous dialogs with the dealer
+#    instead, it just replaces #112
+{120}{}{A banca tem }
+{121}{}{[mais]}
+{122}{}{[enquanto embaralha] Quer jogar de novo?}
+{123}{}{Foi mal, acho que você atingiu o seu limite por aqui. Vou ter que pedir que se retire.}
+{124}{}{Você ganha a mão.}
+{125}{}{A banca ganha a mão.}
+{126}{}{Empate.}
+{127}{}{Claro, sem problema.}
+{128}{}{Vou te mostrar qual é o meu limite.}
+{129}{}{Você não pode mais jogar aqui. Retire-se, por favor.}
+{130}{}{Aaah, foi mal.}
+{131}{}{Você ganha $}
+{132}{}{.}
+
+{201}{}{ás}
+{202}{}{dois}
+{203}{}{três}
+{204}{}{quatro}
+{205}{}{cinco}
+{206}{}{seis}
+{207}{}{sete}
+{208}{}{oito}
+{209}{}{nove}
+{210}{}{dez}
+{211}{}{valete}
+{212}{}{dama}
+{213}{}{rei}
+
+{251}{}{Copas}
+{252}{}{Ouros}
+{253}{}{Espadas}
+{254}{}{Paus}

@@ -1,0 +1,1671 @@
+{
+ "arquivo": "DIALOG/QHPRZRCH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man in a suit. He's staring into space. Like he's lookin' at you but he ain't lookin' at you.",
+   "pt": "Você vê um homem de terno. Ele olha pro nada. Tipo, tá olhando pra você, mas não tá olhando pra você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the head of the free world, the President of the United States.",
+   "pt": "Você vê o líder do mundo livre, o Presidente dos Estados Unidos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a thin, nervous, older man who looks as tired and frayed as the suit he's wearing.",
+   "pt": "Você vê um homem mais velho, magro e nervoso, que parece tão cansado e surrado quanto o terno que veste."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "prs1a",
+   "en": "You there, what are you doing outside of the reconditioning center?",
+   "pt": "Ei, você aí, o que está fazendo fora do centro de recondicionamento?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "prs1b",
+   "en": "Do I know you? What project are you on?",
+   "pt": "Eu conheço você? Em que projeto está trabalhando?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "prs1c",
+   "en": "And who do you think you are barging into my office?",
+   "pt": "E quem você pensa que é para invadir o meu escritório?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Nuh.",
+   "pt": "Nã."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Bye-bye.",
+   "pt": "Tchau-tchau."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "prs2a",
+   "en": "Ah, affected by the test serums, I see. Um, I'll get you some help. Guards!",
+   "pt": "Ah, efeito dos soros de teste, pelo visto. Hum, vou chamar ajuda para você. Guardas!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "prs2b",
+   "en": "Doctor, I think you've been exposed to the F.E.V. Poor soul, I'll get you some help. Guards!",
+   "pt": "Acho que alguém do laboratório se expôs ao FEV. Pobre alma, vou chamar ajuda para você. Guardas!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "prs2c",
+   "en": "Be a good mutant and stay put. Guards!",
+   "pt": "Comporte-se, mutante, e não saia daí. Guardas!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "OK.",
+   "pt": "Tá."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Uh uh. Bye bye.",
+   "pt": "Nã-não. Tchau tchau."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Just wait right here. ",
+   "pt": "É só esperar aqui. "
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Uh, stay calm. Someone will be right along. ",
+   "pt": "Hã, mantenha a calma. Já vem alguém. "
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Everything is fine.",
+   "pt": "Está tudo bem."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Damn it! Will somebody come and get this...person?",
+   "pt": "Droga! Alguém quer vir buscar essa... pessoa?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Oh, guards! There's an idiot in my office... No, not the veep.",
+   "pt": "Ô, guardas! Tem uma anta no meu escritório... Não, não é o vice."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "prs4",
+   "en": "Hello, there. I'm President Richardson and I'm damn proud to meet you. Uh, Vault 13, I see. You've been doing your country an invaluable service.",
+   "pt": "Ora, olá. Sou o Presidente Richardson e é um orgulho danado conhecer você. Hã, Refúgio Treze, pelo que vejo. Você vem prestando um serviço inestimável ao seu país."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "President? Who are you anyway?",
+   "pt": "Presidente? Quem é você, afinal?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "A service to my country? Just what's going on here anyway?",
+   "pt": "Um serviço ao meu país? O que é que está acontecendo aqui, afinal?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Uh, I guess I took a wrong turn on my way to the lab. Sorry, sir. Goodbye.",
+   "pt": "Hã, acho que errei o caminho do laboratório. Desculpe, senhor. Adeus."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "prs5a",
+   "en": "Hello, doctor. Do you have a report? Good news, I hope. Our salvation is in your team's hands.",
+   "pt": "Olá. Do laboratório, certo? Tem algum relatório? Boas notícias, eu espero. A nossa salvação está nas mãos da sua equipe."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "prs5b",
+   "en": "You there, shouldn't you be working on the Project? Mankind's salvation depends on you.",
+   "pt": "Ei, você aí, não devia estar trabalhando no Projeto? A salvação da humanidade depende de você."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Who're you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Salvation? Just what's going on here?",
+   "pt": "Salvação? O que está acontecendo aqui?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Sorry, sir. Wrong turn on my way back to the lab. Goodbye.",
+   "pt": "Desculpe, senhor. Errei o caminho de volta ao laboratório. Adeus."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "prs6",
+   "en": "Oh, that's quite all right. All those inoculation shots would disorient anyone.",
+   "pt": "Ah, não tem problema nenhum. Tanta injeção de inoculação deixaria qualquer um desorientado."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Inoculation shots? What do you mean?",
+   "pt": "Injeções de inoculação? Como assim?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I guess I do feel a bit groggy. But knowing that I'm helping my country makes it all seem worthwhile.",
+   "pt": "Acho que estou mesmo um pouco grogue. Mas saber que estou ajudando o meu país faz tudo valer a pena."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You can say that again. Well, I better get going.",
+   "pt": "Nem me fale. Bom, é melhor eu ir."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "prs7",
+   "en": "Let me get one of the Secret Service to escort you back.",
+   "pt": "Deixe-me chamar alguém do Serviço Secreto para acompanhar você de volta."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "That's kind of you but I think I can make it on my own. Goodbye.",
+   "pt": "É muita gentileza, mas acho que consigo ir por conta própria. Adeus."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "That would be nice of you. Thanks.",
+   "pt": "Seria muita gentileza. Valeu."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "prs8",
+   "en": "It's no problem at all. (talking to intercom) Hello. I could use a little assistance here.",
+   "pt": "Não é incômodo nenhum. [falando no interfone] Alô. Estou precisando de uma ajudinha aqui."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Uh. Gee, thanks sir.",
+   "pt": "Hã. Puxa, valeu, senhor."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You better not call your guards if you want to leave this room alive.",
+   "pt": "É melhor não chamar os seus guardas, se quiser sair vivo desta sala."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "prs9",
+   "en": "Ah...well. I'm sure we can work something out. What's on your mind?",
+   "pt": "Ah... bem. Tenho certeza de que podemos chegar a um acordo. O que tem em mente?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I want to know what's going on here.",
+   "pt": "Quero saber o que está acontecendo aqui."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I just want to leave quietly. Keep your hand off the alarm until I'm out of here. Or else….",
+   "pt": "Só quero sair sem alarde. Fique com a mão longe do alarme até eu ir embora. Senão..."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I'm leaving here and taking you as a hostage to make sure my people get out safely.",
+   "pt": "Vou sair daqui e levar você como refém, pra garantir que o meu povo saia em segurança."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "prs10",
+   "en": "Do you really think you can intimidate the President of the United States?",
+   "pt": "Você acha mesmo que consegue intimidar o Presidente dos Estados Unidos?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Without a doubt.",
+   "pt": "Sem a menor dúvida."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Maybe not, but I suggest you stay out of my way until I leave.",
+   "pt": "Talvez não, mas sugiro que fique fora do meu caminho até eu sair."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "prs11a_a",
+   "en": "For your information, the guards have orders to shoot me rather than let anyone or anything endanger the Project. I... wouldn't be of any use as a hostage.",
+   "pt": "Para a sua informação, os guardas têm ordens de atirar em mim antes de deixar qualquer um, ou qualquer coisa, pôr o Projeto em risco. Eu... não serviria de nada como refém."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "prs11b",
+   "en": "You don't really expect that to work do you? Ha! If you try it, my guards have orders to shoot me rather than let anything, or anyone, endanger the Project. I'm staying right here. Now, are you going to shoot me or not?",
+   "pt": "Você não espera mesmo que isso funcione, espera? Rá! Se tentar, os meus guardas têm ordens de atirar em mim antes de deixar qualquer coisa, ou qualquer um, pôr o Projeto em risco. Eu fico bem aqui. E então, vai atirar em mim ou não?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Maybe not, but I'm leaving. Don't touch that buzzer.",
+   "pt": "Talvez não, mas estou indo embora. Não toque nessa campainha."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "The Project? What Project?",
+   "pt": "O Projeto? Que Projeto?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Yes, it will. I'll enjoy it.",
+   "pt": "Vou, sim. E vou gostar."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "prs12",
+   "en": "Uh, now, now, now. Now, let's...let's... Uh, Wh-wh-what is it you want, anyway?",
+   "pt": "Hã, ora, ora, ora. Vamos... vamos... Hã, o q-que é que você quer, afinal?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I want to know what's going on here.",
+   "pt": "Quero saber o que está acontecendo aqui."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I want to know just who the hell you are.",
+   "pt": "Quero saber quem diabos é você."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I want you dead.",
+   "pt": "Quero você morto."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "prs13",
+   "en": "Okay, okay, whatever you say. I'll just sit here quietly. It's, uh, nice to meet you. Goodbye.",
+   "pt": "Está bem, está bem, o que você quiser. Vou ficar aqui sentado, sem dar um pio. Foi, hã, um prazer conhecer você. Adeus."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "That's too easy. Before I go, I'd like to know just what you're doing here.",
+   "pt": "Fácil demais. Antes de ir, quero saber o que vocês estão fazendo aqui."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Watch yourself.",
+   "pt": "Olhe lá o que vai fazer."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Nice to meet you, Mr. President. Goodbye.",
+   "pt": "Prazer em conhecê-lo, senhor Presidente. Adeus."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "prs14",
+   "en": "Ahhh. Ahhh. Guards? Guards!",
+   "pt": "Ahhh. Ahhh. Guardas? Guardas!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Say goodnight, Mr. President.",
+   "pt": "Diga boa-noite, senhor Presidente."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "prs15",
+   "en": "I am the President of the United States of America. The Vice-President is in the office outside. If you belonged here you'd know that.  Who are you and what are you doing here?",
+   "pt": "Eu sou o Presidente dos Estados Unidos da América. O Vice-Presidente está na sala ali fora. Se você fosse daqui, saberia disso. Quem é você e o que está fazendo aqui?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "You're the President of what United States?",
+   "pt": "Presidente de que Estados Unidos?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You're a loony.",
+   "pt": "Você é pirado."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Vice-President? You mean that drooling idiot next door?",
+   "pt": "Vice-Presidente? Aquele idiota babão da sala ao lado?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "What a coincidence, I'm Emperor of the planet Quetzl, here for the surrender of Earth.",
+   "pt": "Que coincidência, eu comando o Império do planeta Quetzl e vim receber a rendição da Terra."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I'll just let you get back to business Mr., uh, President. Goodbye.",
+   "pt": "Vou deixar o senhor voltar ao trabalho, senhor, hã, Presidente. Adeus."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "prs16",
+   "en": "Ah-ha. Oh, of course, your eminence. Why don't I just call for... some refreshments? We can talk and work things out - can't we all just get along?",
+   "pt": "Ah-rá. Ah, mas é claro, vossa eminência. Que tal eu pedir... uns refrescos? Podemos conversar e nos acertar. Não podemos todos viver em harmonia?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "That sounds just grand.",
+   "pt": "Acho ótimo."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Nice try, Mr. President.",
+   "pt": "Boa tentativa, senhor Presidente."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "prs17",
+   "en": "Uh, well, just one second. (into intercom) Ahh, I'd like refreshments for myself and an *unexpected guest*. A very important - unexpected - guest. Right away?",
+   "pt": "Hã, bem, só um segundo. [no interfone] Ahh, eu queria refrescos para mim e para uma *visita inesperada*. Uma visita muito importante... e inesperada. Agora mesmo, sim?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Thanks. I guess you're not such a bad guy after all.",
+   "pt": "Valeu. Acho que você não é tão mau sujeito, no fim das contas."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "That was stupid. Now someone's going to have to get hurt.",
+   "pt": "Isso foi burrice. Agora alguém vai ter que se machucar."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "prs18",
+   "en": "Somebody's loony here, all right. Oh yeah. Oooooh yeah. ",
+   "pt": "Tem gente pirada aqui, sem dúvida. Ah, tem. Aaaaah, se tem. "
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Don't look at me. I'm not claiming to be the President of a United States that fell long before either of us was born.",
+   "pt": "Não olhe pra mim. Não sou eu que digo ser presidente de uns Estados Unidos que caíram muito antes de nós dois nascermos."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "prs19",
+   "en": "I am the elected representative of the people. The United States does still exist. God bless us, every one. We've just had to adapt in order to survive after the war.",
+   "pt": "Eu sou o representante eleito do povo. Os Estados Unidos ainda existem, sim. Que Deus abençoe a todos nós. Só tivemos que nos adaptar para sobreviver depois da guerra."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I don't understand. What do you mean?",
+   "pt": "Não entendi. Como assim?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "prs20a",
+   "en": "You really don't know, do you? Let me tell you about mankind's salvation.  A little history first...",
+   "pt": "Você não sabe mesmo, não é? Deixe-me falar sobre a salvação da humanidade. Primeiro, um pouco de história..."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "prs20b",
+   "en": "A little history….",
+   "pt": "Um pouco de história..."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Go on, Mr. President….",
+   "pt": "Prossiga, senhor Presidente..."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "First, why do you have a base at Navarro?",
+   "pt": "Primeiro, por que vocês têm uma base em Navarro?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Before you get into that…I saw some of your vertibirds doing some trade with New Reno. What's that all about?",
+   "pt": "Antes de entrar nisso... vi uns Vertibirds de vocês fazendo negócio com New Reno. Que história é essa?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "I don't have time for this lunacy now. Goodbye.",
+   "pt": "Não tenho tempo pra essa maluquice agora. Adeus."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "prs21a",
+   "en": "Well, hello there. Glad to make time for one of our gallant troopers. But, I am rather busy. So, uh, what can the President of the United States of America do for you?",
+   "pt": "Ora, olá. É um prazer arranjar um tempo para alguém da nossa valorosa tropa. Mas estou um tanto ocupado. Então, hã, o que o Presidente dos Estados Unidos da América pode fazer por você?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "prs21b",
+   "en": "You're back? What is it you want?",
+   "pt": "Você de novo? O que é que você quer?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "You can tell me just what's going on here.",
+   "pt": "Pode me contar o que está acontecendo aqui."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I, uh, I'm just checking this area, sir. Security check. Yeah. Everything's fine here. Uh, goodbye.",
+   "pt": "Eu, hã, só estou verificando esta área, senhor. Checagem de segurança. É. Está tudo em ordem. Hã, adeus."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "prs22a",
+   "en": "Hello. I'm the President of the United States of America, and you are…?",
+   "pt": "Olá. Eu sou o Presidente dos Estados Unidos da América, e você é...?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "prs22b",
+   "en": "Hello there. I'm the President of the United States of America and I must say I've seldom seen a stranger, or sorrier, delegation of misfits in all my life. Just who are you to barge in on me this way?",
+   "pt": "Ora, olá. Eu sou o Presidente dos Estados Unidos da América e devo dizer que poucas vezes na vida vi uma delegação de desajustados tão esquisita, ou tão lamentável. Quem são vocês para irem entrando desse jeito?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "I'm damn curious as to what's going on here.",
+   "pt": "Estou numa curiosidade danada pra saber o que se passa aqui."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "I'm your executioner.",
+   "pt": "Vim executar você."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "The President? What are you talking about?",
+   "pt": "Presidente? Do que você está falando?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I'm lost. I can see you're a busy man Mr. President. I'll just be leaving now. Goodbye.",
+   "pt": "Me perdi. Dá pra ver que é um homem ocupado, senhor Presidente. Já estou de saída. Adeus."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "prs23",
+   "en": "That's a shame. A conversation with a genuine mutant like you? It'd certainly paint me a picture of what life's like in that radioactive hell on the mainland.",
+   "pt": "Que pena. Uma conversa com um genuíno exemplar mutante como você? Certamente me daria uma ideia de como é a vida naquele inferno radioativo do continente."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Mutant? Why are you calling me a mutant?",
+   "pt": "Mutante? Por que está me chamando de mutante?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Radioactive hell? You don't get out much, do you?",
+   "pt": "Inferno radioativo? Você não sai muito, né?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "That's it. Enough talk. Time to die.",
+   "pt": "Chega. Acabou a conversa. Hora de morrer."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Yeah, well, we all have to learn to live with disappointment. Goodbye.",
+   "pt": "É, bom, todo mundo tem que aprender a lidar com a decepção. Adeus."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "prs24",
+   "en": "There was a great war long before we were born. Our gallant soldiers fought from the Yukon to the Yangtze.",
+   "pt": "Houve uma grande guerra muito antes de nascermos. Nossos valorosos soldados lutaram do Yukon ao Yangtzé."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Yeah, I knew about that part. Go on.",
+   "pt": "É, essa parte eu já sabia. Continue."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "prs26",
+   "en": "Vice-President Bird may look like a drooling idiot, but I'll have you know that man's a national hero.",
+   "pt": "O Vice-Presidente Bird pode parecer um idiota babão, mas saiba que aquele homem é um herói nacional."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "To you, probably.",
+   "pt": "Pra vocês, deve ser."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "prs27",
+   "en": "He's one of the bravest men I know. He volunteered to try one of the early versions of the F.E.V. toxin antidote. (sigh) Unfortunately, it didn't quite work out the way we'd hoped.",
+   "pt": "É um dos homens mais corajosos que conheço. Ofereceu-se para testar uma das primeiras versões do antídoto contra a toxina FEV. [suspiro] Infelizmente, não saiu bem como esperávamos."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "You mean that wasn't what you'd hoped for?",
+   "pt": "Quer dizer que aquilo não era o que vocês esperavam?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "prs28",
+   "en": "It's tiny mocking minds like yours that prove the superiority of real humans over mutants.",
+   "pt": "São mentezinhas debochadas como a sua que provam a superioridade dos humanos de verdade sobre os mutantes."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "He's still a gibbering idiot.",
+   "pt": "Ele continua sendo um idiota balbuciante."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Why are you calling me a mutant?",
+   "pt": "Por que está me chamando de mutante?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "prs29",
+   "en": "He may yet come around. In fact, there may even be some unforeseen benefits. His spelling ability has actually improved.",
+   "pt": "Ele ainda pode se recuperar. Aliás, pode até haver alguns benefícios imprevistos. A ortografia dele melhorou bastante."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "I'm happy for you. But why  did you call me a mutant?",
+   "pt": "Que bom pra vocês. Mas por que você me chamou de mutante?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "prs30",
+   "en": "Because you are. Your tribe's DNA has changed since your ancestor left the vault. Unavoidable. All that background radiation you've been exposed to.",
+   "pt": "Porque é o que você é. O DNA da sua tribo mudou desde que o seu ancestral saiu do Refúgio. Inevitável. Toda aquela radiação de fundo a que vocês se expuseram."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "OK, so I'm a mutant. Guess what smart guy, you're about to become a dead pure-strain human.",
+   "pt": "Tá, então sou mutante. Adivinha só, espertalhão: você está prestes a virar um humano de linhagem pura morto."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "So we're mutants. So what.",
+   "pt": "Então somos mutantes. E daí?"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Creatures change all the time. It's called evolution. Without that change you and I would still be two bits of protoplasmic goo.",
+   "pt": "Os seres vivos mudam o tempo todo. Chama-se evolução. Sem essa mudança, você e eu ainda seríamos duas gosmas de protoplasma."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "prs31",
+   "en": "We try to keep ourselves safe and secure from radiation. That's what separates humans - like me - from mutants like you.",
+   "pt": "Nós procuramos nos manter a salvo da radiação. É isso que separa humanos, como eu, de mutantes como você."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Why do you keep calling me a mutant?",
+   "pt": "Por que você insiste em me chamar de mutante?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Enough talk. Time for you to face that great electoral college in the sky.",
+   "pt": "Chega de papo. Hora de você encarar o grande colégio eleitoral lá do céu."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "I've killed men for less than that. But I'm in a hurry today. Goodbye.",
+   "pt": "Já matei gente por menos que isso. Mas hoje estou com pressa. Adeus."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "prs32",
+   "en": "We were winning, too. And then those damn Reds launched everything they had. We barely got our birds up.",
+   "pt": "E estávamos ganhando. Aí aqueles malditos Vermelhos lançaram tudo o que tinham. Mal conseguimos pôr os nossos mísseis no ar."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Doesn't seem as though it helped us much.",
+   "pt": "Pelo jeito, não adiantou muito pra gente."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "prs33",
+   "en": "Well, no it didn't. But at least it knocked the damn Red menace back into the stone age.",
+   "pt": "Bem, não, não adiantou. Mas pelo menos mandou a maldita ameaça Vermelha de volta para a idade da pedra."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "And us with it.",
+   "pt": "E nós junto."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "prs34",
+   "en": "Well, no. No... not quite. You see, we had planned ahead. We were ready. ",
+   "pt": "Bem, não. Não... não exatamente. Veja, nós tínhamos nos planejado. Estávamos prontos. "
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "prs35",
+   "en": "We had a number of sanctuaries that would enable the glorious American civilization to endure. These facilities - the vaults  - were part of the great plan.",
+   "pt": "Tínhamos vários santuários que permitiriam à gloriosa civilização americana perdurar. Essas instalações, os Refúgios, faziam parte do grande plano."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Those damn vaults didn't work the way they were supposed to. A lot of people in them died.",
+   "pt": "Aqueles malditos Refúgios não funcionaram como deviam. Muita gente morreu dentro deles."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "prs36",
+   "en": "Actually, they worked almost exactly the way they were supposed to. You might call it a social experiment on a grand scale. ",
+   "pt": "Na verdade, funcionaram quase exatamente como deviam. Pode-se dizer que foi um experimento social em grande escala. "
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "An experiment?",
+   "pt": "Um experimento?"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "prs36a",
+   "en": "The vaults were set up to test humanity. Some had not enough food synthesizers, others had only men in them, yet others were designed to open after only 6 months. They each had a unique set of circumstances designed to test the occupants.",
+   "pt": "Os Refúgios foram criados para testar a humanidade. Alguns não tinham sintetizadores de comida suficientes, outros só abrigavam homens, outros ainda foram feitos para abrir depois de apenas seis meses. Cada um tinha um conjunto único de circunstâncias, pensado para testar os ocupantes."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "What about Vault 13? What was it's purpose?",
+   "pt": "E o Refúgio 13? Qual era o propósito dele?"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "prs37",
+   "en": "Ahh. Vault 13 was a special case. It was supposed to remain closed until the subjects were needed. Vault 13 was, in scientific parlance, a control group.",
+   "pt": "Ahh. O Refúgio Treze era um caso especial. Devia permanecer fechado até que as cobaias fossem necessárias. O Refúgio Treze era, no jargão científico, um grupo de controle."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "But they would all have died if my ancestor didn't get them a replacement water chip. That doesn't seem to fit in with your plan.",
+   "pt": "Mas todos teriam morrido se o meu ancestral não tivesse arranjado um chip de água novo. Isso não parece se encaixar no seu plano."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "prs38",
+   "en": "An unfortunate, and unforeseen, accident. However, as it turns out, a rather fortuitous one.",
+   "pt": "Um acidente lamentável e imprevisto. No entanto, como se viu depois, bastante oportuno."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "prs39",
+   "en": "As it turns out we needed test subjects from untainted, pre-war, human stock - your ancestors in Vault 13 - and some freshly mutated stock - the villagers from Arroyo.",
+   "pt": "Acontece que precisávamos de cobaias de uma linhagem humana intocada, de antes da guerra, os seus ancestrais do Refúgio Treze, e de uma linhagem de mutação recente, os aldeões de Arroyo."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "prs39a",
+   "en": "For the Project. It's almost ready. Humanity's salvation is almost at hand and the United States of America will be the progenitor of that rebirth.",
+   "pt": "Para o Projeto. Está quase pronto. A salvação da humanidade está quase ao alcance, e os Estados Unidos da América serão o pai desse renascimento."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Rebirth? What do you mean?",
+   "pt": "Renascimento? Como assim?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "prs40a",
+   "en": "The only way for true humans, and democracy, to be safe is to cleanse the mutants from the globe. We humans will take back that which is rightfully ours.",
+   "pt": "A única forma de os humanos de verdade, e a democracia, ficarem em segurança é limpar o globo dos mutantes. Nós, humanos, vamos retomar o que é nosso por direito."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "prs40b",
+   "en": "The Project will cleanse all the mutants from our fair land - and the rest of the globe. Once again, America will be the world's policeman.",
+   "pt": "O Projeto vai limpar todos os mutantes da nossa bela terra, e do resto do globo. Mais uma vez, a América será a polícia do mundo."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "I'm a true human, too.",
+   "pt": "Eu também sou um ser humano de verdade."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "Cleanse the mutants? That sounds a bit drastic. How are you going to do that?",
+   "pt": "Limpar os mutantes? Isso parece meio drástico. Como vocês pretendem fazer isso?"
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "prs41",
+   "en": "We found a research facility in operational shape about 70 years ago. A former military base that had been used to research a special virus.",
+   "pt": "Há cerca de setenta anos, encontramos um complexo de pesquisas em condições de funcionar. Uma antiga base militar que tinha sido usada para pesquisar um vírus especial."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "A virus?",
+   "pt": "Um vírus?"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "prs42",
+   "en": "Yes, the F.E.V. virus. It was originally developed to turn soldiers into super-warriors but it failed. The warriors were tough and strong, but far too stupid. However, our brilliant Chemical Corps altered it.",
+   "pt": "Sim, o vírus FEV. Foi desenvolvido originalmente para transformar soldados em superguerreiros, mas fracassou. Os guerreiros eram durões e fortes, porém burros demais. Contudo, o nosso brilhante Corpo Químico o modificou."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Altered the virus? Why?",
+   "pt": "Modificaram o vírus? Por quê?"
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "prs43",
+   "en": "To turn it into a staggeringly effective killer. Any humanoid that isn't inoculated against its effects before its release, will die. That is the Project.",
+   "pt": "Para transformá-lo em um assassino de uma eficácia estarrecedora. Todo humanoide que não for inoculado contra os efeitos antes da liberação vai morrer. Esse é o Projeto."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "That's insane.",
+   "pt": "Isso é insano."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "prs43a",
+   "en": "No, no. That's humanity's last, best, hope. That's what we've been working towards all these years.",
+   "pt": "Não, não. É a última e a maior esperança da humanidade. É para isso que trabalhamos todos esses anos."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "Great, so you have all this poison and no way to spread it around.",
+   "pt": "Ótimo, então vocês têm todo esse veneno e nenhum jeito de espalhar."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "prs44",
+   "en": "We've run short of certain critical chemicals. We can get them from the drug labs of New Reno. If the mutant-mobsters use our guns to kill each other, just saves us the trouble.",
+   "pt": "Estamos com falta de certos produtos químicos essenciais. Podemos consegui-los nos laboratórios de drogas de New Reno. Se os mafiosos mutantes usarem as nossas armas para se matar, só nos poupam o trabalho."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Everything works in your favor, huh? Tell me the rest of the story.",
+   "pt": "Tudo sai a seu favor, hein? Conte o resto da história."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "prs45",
+   "en": "Simple. Navarro is an isolated base. Our vertibirds have a limited range. They refuel there.",
+   "pt": "Simples. Navarro é uma base isolada. Nossos Vertibirds têm alcance limitado. Eles reabastecem lá."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "Makes sense.",
+   "pt": "Faz sentido."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "prs46a",
+   "en": "I'm sure you think so. But tests performed on your tribesmen have all shown that you are guilty of mutation. It's a damn good thing the Project is ready.",
+   "pt": "Tenho certeza de que você acha. Mas todos os testes feitos na gente da sua tribo mostraram que vocês são culpados de mutação. É uma sorte danada que o Projeto esteja pronto."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "prs46b",
+   "en": "Some of the members of your tribe are showing some extremely interesting changes. If the danger to true humanity weren't so great I would think about studying them. But that's not to be.",
+   "pt": "Alguns membros da sua tribo estão apresentando mudanças extremamente interessantes. Se o perigo para a verdadeira humanidade não fosse tão grande, eu pensaria em estudá-los. Mas não vai ser possível."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "Not to be? Why not?",
+   "pt": "Não vai ser possível? Por que não?"
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "prs47",
+   "en": "Oh, but that's one of the advantages of the F.E.V. virus. We can release it right here and the jetstream will carry it worldwide. It'll have plenty of time to cleanse every nook and cranny of the globe.",
+   "pt": "Ah, mas essa é uma das vantagens do vírus FEV. Podemos soltá-lo bem aqui, e a corrente de jato o levará ao mundo inteiro. Terá tempo de sobra para limpar cada cantinho do globo."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "OK. Then why did you have to kidnap my villagers and the people from Vault 13?",
+   "pt": "Tá. Então por que vocês tiveram que sequestrar o povo da minha aldeia e o pessoal do Refúgio 13?"
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "prs48",
+   "en": "Test subjects. Your villagers are all descended from vault stock and we had to make sure that the F.E.V. toxin was still effective. The subjects from Vault 13 test that and an inoculation against the FEV.",
+   "pt": "Cobaias. Os seus aldeões descendem todos da linhagem do Refúgio, e tínhamos que garantir que a toxina FEV continuava eficaz. As cobaias do Refúgio Treze servem para testar isso e uma inoculação contra o FEV."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "You're not testing the inoculation on my people?",
+   "pt": "Vocês não estão testando a inoculação no meu povo?"
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "prs48a",
+   "en": "It's hardly necessary. I'm sure we could and it would work, but there's no reason to do so.",
+   "pt": "Não há necessidade. Tenho certeza de que poderíamos, e funcionaria, mas não há motivo para isso."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "Did it ever occur to you that what you're doing is wrong?",
+   "pt": "Já passou pela sua cabeça que o que vocês estão fazendo é errado?"
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "prs49",
+   "en": "Never. Part of the president's job is to make the tough decisions. A lot of near-humans will sacrifice their lives for the return of humanity. Humans will prevail.",
+   "pt": "Nunca. Parte do trabalho do presidente é tomar as decisões difíceis. Muitos quase-humanos vão sacrificar a vida pelo retorno da humanidade. Os humanos vão prevalecer."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "There's no way in hell that I can let you do this.",
+   "pt": "Não tem a menor chance de eu deixar você fazer isso."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "Just because everyone out there doesn't have an exact copy of your DNA that doesn't give you a license to exterminate them.",
+   "pt": "Só porque o pessoal lá fora não tem uma cópia exata do seu DNA, isso não te dá licença pra exterminar todo mundo."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "prs50",
+   "en": "You can't stop it. The tests are complete and the toxin is ready for release. In hours, your villagers will be the first to make the ultimate sacrifice. The other mutants will follow. An unfortunate footnote in the continuing history of the human race.",
+   "pt": "Você não pode impedir. Os testes terminaram e a toxina está pronta para ser liberada. Em poucas horas, os seus aldeões serão os primeiros a fazer o sacrifício supremo. Os outros mutantes virão em seguida. Uma lamentável nota de rodapé na história sem fim da raça humana."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "Why don't we start that footnote off with your epitaph, Mr. President?",
+   "pt": "Que tal começar essa nota de rodapé com o seu epitáfio, senhor Presidente?"
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "prs51",
+   "en": "Oh, I don't relish this decision. If there was another way- but there isn't. No price is too high for the survival of the human race. If you were human, you'd feel the same way.",
+   "pt": "Ah, essa decisão não me dá prazer algum. Se houvesse outro jeito... mas não há. Nenhum preço é alto demais para a sobrevivência da raça humana. Se você fosse um ser humano, pensaria como eu."
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "You really believe that, don't you?",
+   "pt": "Você acredita mesmo nisso, não é?"
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "prs53",
+   "en": "Yes, I do. Even killing me won't help you. There's nothing you can do to stop the release.",
+   "pt": "Sim, acredito. Nem me matar vai adiantar. Não há nada que você possa fazer para impedir a liberação."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "Maybe I'll just figure out a way to give you a taste of your own medicine.",
+   "pt": "Talvez eu dê um jeito de fazer você provar do próprio veneno."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "We'll just see about that. I've got things to do. Goodbye, President Richardson.",
+   "pt": "Isso é o que vamos ver. Tenho o que fazer. Adeus, Presidente Richardson."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "I disagree, Mr. President. I think killing you will help. I'll feel a lot better.",
+   "pt": "Discordo, senhor Presidente. Acho que matar você vai adiantar, sim. Vou me sentir bem melhor."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "prs54",
+   "en": "You could try, I suppose, but soon the staff of the Enclave and Navarro will be inoculated.",
+   "pt": "Pode tentar, suponho, mas em breve o pessoal do Enclave e de Navarro estará inoculado."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "They aren't already?",
+   "pt": "Ainda não estão?"
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "prs55",
+   "en": "We just have to distribute the supplies. A matter of hours. Besides, the Enclave is a sealed unit. No air or contaminants get in or get out.",
+   "pt": "Só falta distribuir o material. Questão de horas. Além disso, o Enclave é uma unidade selada. Nem ar nem contaminantes entram ou saem."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "We'll see. In the meantime, I'm taking you out of the picture, personally.",
+   "pt": "Veremos. Enquanto isso, vou tirar você do jogo, pessoalmente."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "prs56",
+   "en": "You might find that tougher than you think. If you do, I'll go to my reward knowing that I died a patriot and a servant of humanity.",
+   "pt": "Talvez ache isso mais difícil do que pensa. Se conseguir, irei receber a minha recompensa sabendo que morri como um patriota e um servidor da humanidade."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "Time for your reward.",
+   "pt": "Hora da sua recompensa."
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "Right now, I'll let you think about your coming death. Don't touch the alarm. Goodbye.",
+   "pt": "Por ora, vou deixar você pensar na sua morte que vem aí. Não toque no alarme. Adeus."
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "prs57",
+   "en": "Very moving. But the radical changes your villagers and other mutants show is a far cry from the gradual changes of natural evolution. ",
+   "pt": "Muito comovente. Mas as mudanças radicais que os seus aldeões e outros mutantes apresentam estão muito longe das mudanças graduais da evolução natural. "
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "",
+   "en": "Maybe we're changing into a better version of the human race. Did you ever think of that?",
+   "pt": "Talvez a gente esteja virando uma versão melhor da raça humana. Já pensou nisso?"
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "prs58",
+   "en": "Very possible, indeed. In which case, our mission is even more vital to the survival of the human race. ",
+   "pt": "Muito possível, de fato. Nesse caso, a nossa missão é ainda mais vital para a sobrevivência da raça humana. "
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "Huh? What do you mean by that?",
+   "pt": "Hã? O que quer dizer com isso?"
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "prs59",
+   "en": "That's the spirit. God bless America. You should probably get back to your isolation ward now, though.",
+   "pt": "É assim que se fala. Deus abençoe a América. Mas agora é melhor você voltar para a sua ala de isolamento."
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "Uh, yes, sir. Whatever you say, sir.",
+   "pt": "Hã, sim, senhor. O que o senhor mandar, senhor."
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "Oh, I'll be able to find my own way back, sir. Goodbye.",
+   "pt": "Ah, eu acho o caminho de volta, senhor. Adeus."
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "prs60",
+   "en": "Why, against the F.E.V. toxin, of course. Damn brave sacrifice you and the other members of Vault 13 are making. On behalf of the United States government, and all humanity, I thank you. Now, we better get you back to your ward.",
+   "pt": "Ora, contra a toxina FEV, é claro. É um sacrifício danado de corajoso o que você e o resto do Refúgio Treze estão fazendo. Em nome do governo dos Estados Unidos, e de toda a humanidade, eu agradeço. Agora, é melhor levarmos você de volta para a sua ala."
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "",
+   "en": "F.E.V. toxin? What the hell are you talking about? What's going on here?",
+   "pt": "Toxina FEV? Do que diabos você está falando? O que está acontecendo aqui?"
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": "Uh, yes sir. Whatever you say, sir.",
+   "pt": "Hã, sim, senhor. O que o senhor mandar, senhor."
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "",
+   "en": "Oh, I'll be able to find my own way back, sir. Goodbye.",
+   "pt": "Ah, eu acho o caminho de volta, senhor. Adeus."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "prs61",
+   "en": "So what? If your kind is allowed to flourish it'll mean the end of the human race as we know it. We can't allow radioactive freaks to squeeze humans into extinction.",
+   "pt": "E daí? Se deixarmos a sua laia prosperar, será o fim da raça humana como a conhecemos. Não podemos permitir que aberrações radioativas empurrem os humanos para a extinção."
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "",
+   "en": "I think you're overestimating things a bit.",
+   "pt": "Acho que você está exagerando um pouco."
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "prs62",
+   "en": "Not at all. Look to the future. Sure muties and men could get along for a while, but before you know it, the numeric pressure of your kind would tell. No, a line must be drawn in the sand - the buck stops here.",
+   "pt": "De forma alguma. Olhe para o futuro. Claro que mutantes e homens poderiam conviver por um tempo, mas, quando menos se esperasse, o peso dos números da sua laia se faria sentir. Não, é preciso traçar um limite na areia, e a responsabilidade é minha."
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "",
+   "en": "What do you intend to do about this so called threat?",
+   "pt": "O que você pretende fazer sobre essa suposta ameaça?"
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "",
+   "en": "I don't have time to listen to your bigoted, mad ravings. Goodbye.",
+   "pt": "Não tenho tempo pra ouvir os seus delírios de louco preconceituoso. Adeus."
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "prs63",
+   "en": "The government of the United States of America has been working towards a solution for quite some time.",
+   "pt": "O governo dos Estados Unidos da América vem trabalhando numa solução há um bom tempo."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "",
+   "en": "How so? What are you doing here?",
+   "pt": "Como assim? O que vocês estão fazendo aqui?"
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "prs64",
+   "en": "I assure you, I'm quite sane, as is everyone on the Project. We're dedicated to the salvation of the human race. You can call single-minded dedication to a cause madness, I suppose, but if so, it's divine madness.",
+   "pt": "Garanto que estou em perfeito juízo, assim como todos no Projeto. Estamos empenhados na salvação da raça humana. Pode chamar de loucura a dedicação total a uma causa, suponho, mas, se for, é uma loucura divina."
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "",
+   "en": "What are you talking about? What are you doing here?",
+   "pt": "Do que você está falando? O que vocês estão fazendo aqui?"
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "",
+   "en": "How about my single-minded dedication to killing you right now?",
+   "pt": "Que tal a minha dedicação total a matar você agora mesmo?"
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "",
+   "en": "You're mad. I don't have time for your lunacy right now. Goodbye.",
+   "pt": "Você é louco. Não tenho tempo pra sua maluquice agora. Adeus."
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "prs65",
+   "en": "I don't think this tired old planet's big enough for two top dogs. If it's us or you…. Well, I'm going to choose us.",
+   "pt": "Não creio que este velho planeta cansado seja grande o bastante para dois donos do pedaço. Se for entre nós e vocês... Bem, eu escolho o nosso lado."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "",
+   "en": "I don't think you get to make that kind of choice.",
+   "pt": "Acho que não cabe a você fazer esse tipo de escolha."
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "prs66",
+   "en": "As the embodiment of the executive branch, I bear the burden of ensuring the survival and prosperity of the United States and of humanity itself. A heavy burden and yet if it means the return of the earth to our children and to their children, I bear it gladly.",
+   "pt": "Como a encarnação do Poder Executivo, carrego o fardo de garantir a sobrevivência e a prosperidade dos Estados Unidos e da própria humanidade. É um fardo pesado, mas, se isso significa devolver a Terra aos nossos filhos, e aos filhos deles, eu o carrego com alegria."
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "",
+   "en": "How do you intend to do that? What are you doing here?",
+   "pt": "Como pretende fazer isso? O que vocês estão fazendo aqui?"
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "",
+   "en": "Let me remove your burden. Permanently.",
+   "pt": "Deixa eu te livrar desse fardo. Pra sempre."
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "",
+   "en": "It must be nice in your dimension. See you later,  Mr. Nutcake.",
+   "pt": "Deve ser legal na sua dimensão. Até mais, Senhor Pirado."
+  },
+  {
+   "i": 208,
+   "n": 308,
+   "som": "",
+   "en": "To the North",
+   "pt": "Ao norte"
+  },
+  {
+   "i": 209,
+   "n": 309,
+   "som": "",
+   "en": "To the Northwest",
+   "pt": "A noroeste"
+  },
+  {
+   "i": 210,
+   "n": 310,
+   "som": "",
+   "en": "To the West",
+   "pt": "A oeste"
+  },
+  {
+   "i": 211,
+   "n": 311,
+   "som": "",
+   "en": "To the Southwest",
+   "pt": "A sudoeste"
+  },
+  {
+   "i": 212,
+   "n": 312,
+   "som": "",
+   "en": "To the South",
+   "pt": "Ao sul"
+  },
+  {
+   "i": 213,
+   "n": 313,
+   "som": "",
+   "en": "To the Southeast",
+   "pt": "A sudeste"
+  },
+  {
+   "i": 214,
+   "n": 314,
+   "som": "",
+   "en": "To the East of here",
+   "pt": "A leste daqui"
+  },
+  {
+   "i": 215,
+   "n": 315,
+   "som": "",
+   "en": "To the Northeast",
+   "pt": "A nordeste"
+  },
+  {
+   "i": 216,
+   "n": 316,
+   "som": "",
+   "en": "Yes",
+   "pt": "Sim"
+  },
+  {
+   "i": 217,
+   "n": 317,
+   "som": "",
+   "en": "No",
+   "pt": "Não"
+  },
+  {
+   "i": 218,
+   "n": 318,
+   "som": "",
+   "en": "Ouch",
+   "pt": "Ai"
+  },
+  {
+   "i": 219,
+   "n": 319,
+   "som": "",
+   "en": "(cry of pain)",
+   "pt": "[grito de dor]"
+  },
+  {
+   "i": 220,
+   "n": 320,
+   "som": "",
+   "en": "Why are you talking to me like that?",
+   "pt": "Por que está falando assim comigo?"
+  },
+  {
+   "i": 221,
+   "n": 321,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 222,
+   "n": 322,
+   "som": "",
+   "en": "You're not very nice.",
+   "pt": "Você não é nada legal."
+  },
+  {
+   "i": 223,
+   "n": 323,
+   "som": "",
+   "en": "Thank-you. ",
+   "pt": "Agradeço. "
+  },
+  {
+   "i": 224,
+   "n": 324,
+   "som": "",
+   "en": "This is good.",
+   "pt": "Isso é bom."
+  },
+  {
+   "i": 225,
+   "n": 325,
+   "som": "",
+   "en": "This isn't good.",
+   "pt": "Isso não é bom."
+  },
+  {
+   "i": 226,
+   "n": 326,
+   "som": "",
+   "en": "I have a good feeling about this.",
+   "pt": "Estou com um bom pressentimento."
+  },
+  {
+   "i": 227,
+   "n": 327,
+   "som": "",
+   "en": "I have a bad feeling about this.",
+   "pt": "Estou com um mau pressentimento."
+  },
+  {
+   "i": 228,
+   "n": 328,
+   "som": "",
+   "en": "You people are crazy.",
+   "pt": "Vocês são malucos."
+  },
+  {
+   "i": 229,
+   "n": 329,
+   "som": "",
+   "en": "What are you talking about?",
+   "pt": "Do que você está falando?"
+  },
+  {
+   "i": 230,
+   "n": 330,
+   "som": "",
+   "en": "Is everyone else crazy here?",
+   "pt": "Todo mundo aqui é maluco?"
+  },
+  {
+   "i": 231,
+   "n": 331,
+   "som": "",
+   "en": "There must be another way.",
+   "pt": "Tem que haver outro jeito."
+  },
+  {
+   "i": 232,
+   "n": 332,
+   "som": "",
+   "en": "Come here.",
+   "pt": "Vem cá."
+  },
+  {
+   "i": 233,
+   "n": 333,
+   "som": "",
+   "en": "I don't understand.",
+   "pt": "Não entendi."
+  },
+  {
+   "i": 234,
+   "n": 334,
+   "som": "",
+   "en": "I don't know.",
+   "pt": "Não sei."
+  },
+  {
+   "i": 235,
+   "n": 335,
+   "som": "",
+   "en": "That hurts.",
+   "pt": "Isso dói."
+  },
+  {
+   "i": 236,
+   "n": 336,
+   "som": "",
+   "en": "That really hurts.",
+   "pt": "Isso dói pra valer."
+  },
+  {
+   "i": 237,
+   "n": 337,
+   "som": "",
+   "en": "That's got to hurt.",
+   "pt": "Essa deve ter doído."
+  }
+ ]
+}

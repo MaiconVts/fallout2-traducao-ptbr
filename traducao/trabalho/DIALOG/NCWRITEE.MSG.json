@@ -1,0 +1,1027 @@
+{
+ "arquivo": "DIALOG/NCWRITEE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of Wright's sons.",
+   "pt": "Você vê um dos filhos do Wright."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see one of Wright's daughters.",
+   "pt": "Você vê uma das filhas do Wright."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "You see a young man with an angry expression. He's trying hard to look tough.",
+   "pt": "Você vê um rapaz com cara de raiva. Ele se esforça para parecer durão."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "You see one of Wright's sons. He looks like he's packing a few weapons and looks a little too young to know what to be doing with them.",
+   "pt": "Você vê um dos filhos do Wright. Parece carregar algumas armas e ter pouca idade para saber o que fazer com elas."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "You see one of Wright's sons. He glares at you unsuccessfully.",
+   "pt": "Você vê um dos filhos do Wright. Ele tenta te encarar feio, sem sucesso."
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "You see one of Wright's sons. He looks like he'd rather be off doing something…anything…else.",
+   "pt": "Você vê um dos filhos do Wright. Ele parece que preferia estar fazendo outra coisa... qualquer coisa... em outro lugar."
+  },
+  {
+   "i": 6,
+   "n": 160,
+   "som": "",
+   "en": "You see a young woman with a stern expression. She's trying to look tough.",
+   "pt": "Você vê uma moça com expressão severa. Ela tenta parecer durona."
+  },
+  {
+   "i": 7,
+   "n": 161,
+   "som": "",
+   "en": "You see one of Wright's daughters. She's packing a few weapons and looks a little too young to know what to be doing with them.",
+   "pt": "Você vê uma das filhas do Wright. Ela carrega algumas armas e parece ter pouca idade para saber o que fazer com elas."
+  },
+  {
+   "i": 8,
+   "n": 162,
+   "som": "",
+   "en": "You see one of Wright's daughters. She ignores you, but drops her hand to her holster meaningfully.",
+   "pt": "Você vê uma das filhas do Wright. Ela te ignora, mas baixa a mão até o coldre de modo significativo."
+  },
+  {
+   "i": 9,
+   "n": 163,
+   "som": "",
+   "en": "You see one of Wright's daughters. She looks meaner than a rattler.",
+   "pt": "Você vê uma das filhas do Wright. Ela parece mais brava que uma cascavel."
+  },
+  {
+   "i": 10,
+   "n": 164,
+   "som": "",
+   "en": "You see one of Wright's daughters. She looks meaner than a rattler. For some reason, that excites you.",
+   "pt": "Você vê uma das filhas do Wright. Ela parece mais brava que uma cascavel. Por algum motivo, isso te excita."
+  },
+  {
+   "i": 11,
+   "n": 200,
+   "som": "",
+   "en": "::Cheers::",
+   "pt": "::Comemora::"
+  },
+  {
+   "i": 12,
+   "n": 201,
+   "som": "",
+   "en": "::Claps::",
+   "pt": "::Bate palmas::"
+  },
+  {
+   "i": 13,
+   "n": 202,
+   "som": "",
+   "en": "::Whistles::",
+   "pt": "::Assobia::"
+  },
+  {
+   "i": 14,
+   "n": 203,
+   "som": "",
+   "en": "(Sings.) \"We don't need another hero, we don't need to know the way home…\"",
+   "pt": "(Canta.) \"We don't need another hero, we don't need to know the way home...\""
+  },
+  {
+   "i": 15,
+   "n": 204,
+   "som": "",
+   "en": "Hey! ",
+   "pt": "Ei! "
+  },
+  {
+   "i": 16,
+   "n": 1204,
+   "som": "",
+   "en": "! Way to kick the Enclave's ass…er, butt!",
+   "pt": "! Que surra no traseiro do Enclave... quer dizer, na bunda!"
+  },
+  {
+   "i": 17,
+   "n": 205,
+   "som": "",
+   "en": "Way to smash the Enclave, ",
+   "pt": "Que jeito de arrebentar o Enclave, "
+  },
+  {
+   "i": 18,
+   "n": 1205,
+   "som": "",
+   "en": ". That took some serious guts.",
+   "pt": ". Isso exigiu muita coragem."
+  },
+  {
+   "i": 19,
+   "n": 206,
+   "som": "",
+   "en": "You must have been tougher than Tommy the Balls to break the Enclave like you did.",
+   "pt": "Você deve ter precisado de mais força que o Tommy the Balls pra quebrar o Enclave daquele jeito."
+  },
+  {
+   "i": 20,
+   "n": 207,
+   "som": "",
+   "en": "Those Enclave fellas sound like real bastards.",
+   "pt": "Esses caras do Enclave parecem uns filhos da mãe de verdade."
+  },
+  {
+   "i": 21,
+   "n": 208,
+   "som": "",
+   "en": "They were gonna dump some new VIRUS into the air? Bastards. Hope you shot a few for me.",
+   "pt": "Eles iam soltar um VÍRUS novo no ar? Desgraçados. Tomara que você tenha metido bala em uns por mim."
+  },
+  {
+   "i": 22,
+   "n": 209,
+   "som": "",
+   "en": "I thought the President was a myth, a boogeyman used to scare children.",
+   "pt": "Achei que o Presidente fosse um mito, um bicho-papão pra assustar criança."
+  },
+  {
+   "i": 23,
+   "n": 210,
+   "som": "",
+   "en": "You look like you've been through hell and back. Relax for a while. You deserve it.",
+   "pt": "Você tá com cara de quem foi até o inferno e voltou. Relaxa um pouco. Você merece."
+  },
+  {
+   "i": 24,
+   "n": 211,
+   "som": "",
+   "en": "You gonna replay the game as a different character? I recommend an Outdoorsman type.",
+   "pt": "Vai jogar o jogo de novo com outro personagem? Recomendo um tipo explorador."
+  },
+  {
+   "i": 25,
+   "n": 212,
+   "som": "",
+   "en": "F.E.V.? What's that?",
+   "pt": "F.E.V.? O que é isso?"
+  },
+  {
+   "i": 26,
+   "n": 213,
+   "som": "",
+   "en": "New Reno was designed by Chris Avellone and scripted by Tom French. Tom plays in a band. Chris plays with himself.",
+   "pt": "New Reno foi projetada por Chris Avellone e roteirizada por Tom French. O Tom toca numa banda. O Chris toca sozinho."
+  },
+  {
+   "i": 27,
+   "n": 214,
+   "som": "",
+   "en": "I hope I get to be a major character in Fallout 3, like Tandi or Ian. Bein' a thug sucks.",
+   "pt": "Tomara que eu seja um personagem importante no Fallout 3, tipo a Tandi ou o Ian. Ser capanga é um saco."
+  },
+  {
+   "i": 28,
+   "n": 215,
+   "som": "",
+   "en": "Heard you busted up that Enclave down South. You're pretty brave.",
+   "pt": "Ouvi dizer que você arrebentou aquele Enclave lá no Sul. Quanta coragem."
+  },
+  {
+   "i": 29,
+   "n": 225,
+   "som": "",
+   "en": "How do you go to the bathroom with that thing on?",
+   "pt": "Como é que você vai ao banheiro com essa coisa?"
+  },
+  {
+   "i": 30,
+   "n": 230,
+   "som": "",
+   "en": "Keep that weapon outta sight around the youngsters, okay?",
+   "pt": "Deixa essa arma fora da vista das crianças, tá?"
+  },
+  {
+   "i": 31,
+   "n": 231,
+   "som": "",
+   "en": "Don't be flashin' that weapon 'round the youngsters, okay?",
+   "pt": "Não fica exibindo essa arma perto das crianças, tá?"
+  },
+  {
+   "i": 32,
+   "n": 235,
+   "som": "",
+   "en": "You nearly scart the devil outta me, sneakin' around like that!",
+   "pt": "Você quase me mata de susto, chegando de fininho desse jeito!"
+  },
+  {
+   "i": 33,
+   "n": 236,
+   "som": "",
+   "en": "Why're you skulkin' around like that?",
+   "pt": "Por que você tá se esgueirando desse jeito?"
+  },
+  {
+   "i": 34,
+   "n": 237,
+   "som": "",
+   "en": "Whoa! Stop tryin' ta make like a shadow…I almost shot you, fer Chrissakes! Sheesh.",
+   "pt": "Opa! Para de tentar virar sombra... quase atirei em você, pelo amor de Deus! Ai, ai."
+  },
+  {
+   "i": 35,
+   "n": 240,
+   "som": "",
+   "en": "Howdy, ",
+   "pt": "Fala, "
+  },
+  {
+   "i": 36,
+   "n": 1240,
+   "som": "",
+   "en": ". What you been up to?",
+   "pt": ". O que anda aprontando?"
+  },
+  {
+   "i": 37,
+   "n": 241,
+   "som": "",
+   "en": "Damn hot, innit,",
+   "pt": "Calor danado, né,"
+  },
+  {
+   "i": 38,
+   "n": 1241,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 39,
+   "n": 242,
+   "som": "",
+   "en": "Howdy, ",
+   "pt": "Fala, "
+  },
+  {
+   "i": 40,
+   "n": 1242,
+   "som": "",
+   "en": ". How's things?",
+   "pt": ". Como vão as coisas?"
+  },
+  {
+   "i": 41,
+   "n": 245,
+   "som": "",
+   "en": "It's one of the ",
+   "pt": "É um da família "
+  },
+  {
+   "i": 42,
+   "n": 1245,
+   "som": "",
+   "en": " family! And he's armed! Call the others!",
+   "pt": " - e tá armado! Chama os outros!"
+  },
+  {
+   "i": 43,
+   "n": 250,
+   "som": "",
+   "en": "It's one of the ",
+   "pt": "É um da família "
+  },
+  {
+   "i": 44,
+   "n": 1250,
+   "som": "",
+   "en": " family! And she's armed! Call the others!",
+   "pt": " - e tá armada! Chama os outros!"
+  },
+  {
+   "i": 45,
+   "n": 255,
+   "som": "",
+   "en": "It's one of the ",
+   "pt": "É um da família "
+  },
+  {
+   "i": 46,
+   "n": 1255,
+   "som": "",
+   "en": " family sneakin' around! Call the others!",
+   "pt": " se esgueirando por aí! Chama os outros!"
+  },
+  {
+   "i": 47,
+   "n": 260,
+   "som": "",
+   "en": "Get outta here, 'fore we fill you full of holes!",
+   "pt": "Some daqui antes que a gente te encha de buraco!"
+  },
+  {
+   "i": 48,
+   "n": 261,
+   "som": "",
+   "en": "Get outta here! You n' yer family ain't welcome here!",
+   "pt": "Some daqui! Você e a sua família não têm nada que fazer aqui!"
+  },
+  {
+   "i": 49,
+   "n": 265,
+   "som": "",
+   "en": "Drop the weapon, slaver, or we'll shoot!",
+   "pt": "Larga a arma, escravagista, ou a gente atira!"
+  },
+  {
+   "i": 50,
+   "n": 270,
+   "som": "",
+   "en": "What th' hell you sneakin' around for? You lookin' to get shot, slaver?",
+   "pt": "Por que diabos você tá se esgueirando? Tá querendo levar tiro, escravagista?"
+  },
+  {
+   "i": 51,
+   "n": 275,
+   "som": "",
+   "en": "Drop the weapon! Now!",
+   "pt": "Larga a arma! Agora!"
+  },
+  {
+   "i": 52,
+   "n": 276,
+   "som": "",
+   "en": "Put that weapon down, or we'll shoot!",
+   "pt": "Abaixa essa arma, ou a gente atira!"
+  },
+  {
+   "i": 53,
+   "n": 277,
+   "som": "",
+   "en": "Put that weapon away, or we'll shoot!",
+   "pt": "Guarda essa arma, ou a gente atira!"
+  },
+  {
+   "i": 54,
+   "n": 280,
+   "som": "",
+   "en": "What're you sneakin' around for? That'll get you shot.",
+   "pt": "Por que você tá se esgueirando? Assim vai levar tiro."
+  },
+  {
+   "i": 55,
+   "n": 281,
+   "som": "",
+   "en": "What th' hell…er, heck, you sneakin' around for? You lookin' to get shot?",
+   "pt": "Por que diabos... quer dizer, por que raios você tá se esgueirando? Tá querendo levar tiro?"
+  },
+  {
+   "i": 56,
+   "n": 285,
+   "som": "",
+   "en": "Is that some kind of slot machine that's followin' you around?",
+   "pt": "Isso é algum tipo de caça-níquel que tá te seguindo?"
+  },
+  {
+   "i": 57,
+   "n": 286,
+   "som": "",
+   "en": "Is that a robo-slot machine?",
+   "pt": "Isso é um robô caça-níquel?"
+  },
+  {
+   "i": 58,
+   "n": 287,
+   "som": "",
+   "en": "Is that a brain inside that robot thing? Yechhh.",
+   "pt": "Tem um cérebro dentro desse robô? Eca."
+  },
+  {
+   "i": 59,
+   "n": 288,
+   "som": "",
+   "en": "That some kind of rovin' brain display case you got with you?",
+   "pt": "Isso aí é algum tipo de vitrine ambulante de cérebro?"
+  },
+  {
+   "i": 60,
+   "n": 289,
+   "som": "",
+   "en": "That a robot? I ain't never seen one of those before.",
+   "pt": "Isso é um robô? Nunca vi um desses antes."
+  },
+  {
+   "i": 61,
+   "n": 295,
+   "som": "",
+   "en": "Tell me that ain't a mutant.",
+   "pt": "Me diz que aquilo não é um mutante."
+  },
+  {
+   "i": 62,
+   "n": 296,
+   "som": "",
+   "en": "That a mutant?",
+   "pt": "Isso é um mutante?"
+  },
+  {
+   "i": 63,
+   "n": 297,
+   "som": "",
+   "en": "Holy brahmin turds. Mutants in New Reno. Must mean trouble…",
+   "pt": "Puta merda de brahmin. Mutante em New Reno. Só pode ser encrenca..."
+  },
+  {
+   "i": 64,
+   "n": 298,
+   "som": "",
+   "en": "That mutant is one big mutha.",
+   "pt": "Esse mutante é um baita de um desgraçado de grande."
+  },
+  {
+   "i": 65,
+   "n": 299,
+   "som": "",
+   "en": "That mutant o' yours better watch himself round here, y'hear me?",
+   "pt": "É melhor esse seu mutante se cuidar por aqui, ouviu?"
+  },
+  {
+   "i": 66,
+   "n": 305,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 67,
+   "n": 306,
+   "som": "",
+   "en": "Help you with somethin'?",
+   "pt": "Precisa de alguma coisa?"
+  },
+  {
+   "i": 68,
+   "n": 307,
+   "som": "",
+   "en": "Damn hot…",
+   "pt": "Calor danado..."
+  },
+  {
+   "i": 69,
+   "n": 308,
+   "som": "",
+   "en": "New Reno gets uglier every day…",
+   "pt": "New Reno fica mais feia a cada dia..."
+  },
+  {
+   "i": 70,
+   "n": 309,
+   "som": "",
+   "en": "What're you doing round here?",
+   "pt": "O que você tá fazendo por aqui?"
+  },
+  {
+   "i": 71,
+   "n": 310,
+   "som": "",
+   "en": "If you're lookin' for alcohol, head on over to the train station in the north part of town…we don't sell it here.",
+   "pt": "Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui."
+  },
+  {
+   "i": 72,
+   "n": 311,
+   "som": "",
+   "en": "Watch yer step around here, friend. This here's Wright Family territory.",
+   "pt": "Cuidado onde pisa por aqui, parceiro. Isto é território da Família Wright."
+  },
+  {
+   "i": 73,
+   "n": 320,
+   "som": "",
+   "en": "You should go play with the youngsters with that armor on. They'd love it.",
+   "pt": "Você devia ir brincar com as crianças usando essa armadura. Elas iam adorar."
+  },
+  {
+   "i": 74,
+   "n": 321,
+   "som": "",
+   "en": "Don't step on any of the little ones with that armor on, y'hear?",
+   "pt": "Não pisa em nenhum dos pequenos com essa armadura, ouviu?"
+  },
+  {
+   "i": 75,
+   "n": 322,
+   "som": "",
+   "en": "Aren't you hot in there?",
+   "pt": "Não tá com calor aí dentro?"
+  },
+  {
+   "i": 76,
+   "n": 323,
+   "som": "",
+   "en": "A walking refrigerator. Now I've seen everything.",
+   "pt": "Uma geladeira ambulante. Agora já vi de tudo."
+  },
+  {
+   "i": 77,
+   "n": 324,
+   "som": "",
+   "en": "You lookin' for a car wash?",
+   "pt": "Tá procurando um lava-jato?"
+  },
+  {
+   "i": 78,
+   "n": 325,
+   "som": "",
+   "en": "You look like you belong in a battle mech computer game. This is Fallout 2. Maybe you opened the\r\n wrong folder on your hard drive?",
+   "pt": "Você parece que saiu de um jogo de robôs de combate. Este é o Fallout 2. Será que você abriu a pasta errada no HD?"
+  },
+  {
+   "i": 79,
+   "n": 326,
+   "som": "",
+   "en": "How do you go to the bathroom with that thing on?",
+   "pt": "Como é que você vai ao banheiro com essa coisa?"
+  },
+  {
+   "i": 80,
+   "n": 335,
+   "som": "",
+   "en": "How're you, ",
+   "pt": "Como vai, "
+  },
+  {
+   "i": 81,
+   "n": 1335,
+   "som": "",
+   "en": "? Run into any trouble with anybody in town?",
+   "pt": "? Teve problema com alguém na cidade?"
+  },
+  {
+   "i": 82,
+   "n": 336,
+   "som": "",
+   "en": "Good to have you in the family, uh, even though you aren't family, y'know? Uh…nevermind.",
+   "pt": "Bom ter você na família, ahn, mesmo que você não seja da família, sabe? Ahn... deixa pra lá."
+  },
+  {
+   "i": 83,
+   "n": 337,
+   "som": "",
+   "en": "I heard Tommy the Balls was back in town. Scary.",
+   "pt": "Ouvi que o Tommy the Balls tá de volta na cidade. Que medo."
+  },
+  {
+   "i": 84,
+   "n": 338,
+   "som": "",
+   "en": "We Wrights are the strongest family 'cause we ARE family.",
+   "pt": "Nós, os Wright, somos a família mais forte porque SOMOS família."
+  },
+  {
+   "i": 85,
+   "n": 339,
+   "som": "",
+   "en": "Shame about my lil' brother. He was a good kid, but Jet's all over this town, hard to avoid it…",
+   "pt": "Pena o que aconteceu com meu irmãozinho. Era um bom menino, mas tem Jet na cidade inteira, difícil escapar..."
+  },
+  {
+   "i": 86,
+   "n": 340,
+   "som": "",
+   "en": "Dad said he'd strangle us if he ever hears about us takin' Jet.",
+   "pt": "O pai disse que vai esganar a gente se um dia souber que usamos Jet."
+  },
+  {
+   "i": 87,
+   "n": 341,
+   "som": "",
+   "en": "Dad's still upset, so be careful when you talk to him, y'hear?",
+   "pt": "O pai ainda tá abalado, então toma cuidado quando for falar com ele, ouviu?"
+  },
+  {
+   "i": 88,
+   "n": 342,
+   "som": "",
+   "en": "Chris's gonna get a whippin' if he keeps sneakin' inta the whorehouse.",
+   "pt": "O Chris vai levar uma surra se continuar se enfiando no puteiro."
+  },
+  {
+   "i": 89,
+   "n": 343,
+   "som": "",
+   "en": "Damn hot…",
+   "pt": "Calor danado..."
+  },
+  {
+   "i": 90,
+   "n": 344,
+   "som": "",
+   "en": "Ain't seen Mom for a while. If you see her, don't mention nothin' about the stills, 'kay?",
+   "pt": "Faz um tempo que não vejo a mãe. Se ver ela, não fala nada dos alambiques, tá?"
+  },
+  {
+   "i": 91,
+   "n": 345,
+   "som": "",
+   "en": "Keith took apart the piano last week and put it back together. Smart kid.",
+   "pt": "O Keith desmontou o piano semana passada e montou de volta. Menino esperto."
+  },
+  {
+   "i": 92,
+   "n": 346,
+   "som": "",
+   "en": "We're going huntin' for radscoroions again in a few days.",
+   "pt": "A gente vai caçar escorpião radioativo de novo daqui a uns dias."
+  },
+  {
+   "i": 93,
+   "n": 347,
+   "som": "",
+   "en": "If you're lookin' for alcohol, head on over to the train station in the north part of town…we don't sell it here.",
+   "pt": "Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui."
+  },
+  {
+   "i": 94,
+   "n": 348,
+   "som": "",
+   "en": "Watch out for the kids around here, they're always underfoot.",
+   "pt": "Cuidado com as crianças por aqui, elas vivem se enfiando no meio das pernas."
+  },
+  {
+   "i": 95,
+   "n": 349,
+   "som": "",
+   "en": "Can you teach me to fight, too?",
+   "pt": "Pode me ensinar a lutar também?"
+  },
+  {
+   "i": 96,
+   "n": 350,
+   "som": "",
+   "en": "Yer that fighter, ",
+   "pt": "É você que luta, "
+  },
+  {
+   "i": 97,
+   "n": 1350,
+   "som": "",
+   "en": ", aincha? Yer good in the ring, best I ever seen in these parts.",
+   "pt": ", né? Você manda bem no ringue, nunca vi igual por estas bandas."
+  },
+  {
+   "i": 98,
+   "n": 351,
+   "som": "",
+   "en": "You fight good. You should talk to Dad…er, the boss, about a job.",
+   "pt": "Você luta bem. Devia falar com o pai... quer dizer, com o chefe, sobre um serviço."
+  },
+  {
+   "i": 99,
+   "n": 352,
+   "som": "",
+   "en": "We could use a strong arm around town, if yer interested.",
+   "pt": "Um braço forte cairia bem na cidade, se você tiver interesse."
+  },
+  {
+   "i": 100,
+   "n": 353,
+   "som": "",
+   "en": "When you gonna fight again?",
+   "pt": "Quando você vai lutar de novo?"
+  },
+  {
+   "i": 101,
+   "n": 354,
+   "som": "",
+   "en": "I'd bet on you, but Mom gets so pissed off when we gamble.",
+   "pt": "Eu apostava em você, mas a mãe fica tão puta quando a gente joga."
+  },
+  {
+   "i": 102,
+   "n": 355,
+   "som": "",
+   "en": "They built you tough, no doubt.",
+   "pt": "Te fizeram resistente, sem dúvida."
+  },
+  {
+   "i": 103,
+   "n": 356,
+   "som": "",
+   "en": "Watch out for the Masticator, all right? He's a mean one. Sooner bite your ear off than look at you.",
+   "pt": "Cuidado com o Masticator, tá? Ele é malvado. Arranca sua orelha antes de olhar pra você."
+  },
+  {
+   "i": 104,
+   "n": 360,
+   "som": "",
+   "en": "Mom says yer a tool of the devil. Or that you have a devil's tool. Something like that.",
+   "pt": "A mãe diz que você é uma ferramenta do diabo. Ou que você tem a ferramenta do diabo. Alguma coisa assim."
+  },
+  {
+   "i": 105,
+   "n": 361,
+   "som": "",
+   "en": "Better not stick around…Mom might see you and start preaching.",
+   "pt": "Melhor não ficar por aí... a mãe pode te ver e começar a pregar."
+  },
+  {
+   "i": 106,
+   "n": 362,
+   "som": "",
+   "en": "So what's it like in the movies? Mom won't let me go see your films.",
+   "pt": "E aí, como é fazer filme? A mãe não me deixa ir ver os seus."
+  },
+  {
+   "i": 107,
+   "n": 363,
+   "som": "",
+   "en": "Don't tell the little ones what you do.",
+   "pt": "Não conta pras crianças o que você faz."
+  },
+  {
+   "i": 108,
+   "n": 364,
+   "som": "",
+   "en": "Mom'll throw a fit if she sees you. She's so histrionic.",
+   "pt": "A mãe vai ter um chilique se te ver. Ela é tão histérica."
+  },
+  {
+   "i": 109,
+   "n": 365,
+   "som": "",
+   "en": "If you're lookin' for alcohol, head on over to the train station in the north part of town…we don't sell it here.",
+   "pt": "Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui."
+  },
+  {
+   "i": 110,
+   "n": 366,
+   "som": "",
+   "en": "We Wrights are the strongest family 'cause we ARE family.",
+   "pt": "Nós, os Wright, somos a família mais forte porque SOMOS família."
+  },
+  {
+   "i": 111,
+   "n": 367,
+   "som": "",
+   "en": "Shame about my lil' brother. He was a good kid, but Jet's all over this town, hard to avoid it…",
+   "pt": "Pena o que aconteceu com meu irmãozinho. Era um bom menino, mas tem Jet na cidade inteira, difícil escapar..."
+  },
+  {
+   "i": 112,
+   "n": 368,
+   "som": "",
+   "en": "Dad said he'd strangle us if he ever hears 'bout us takin' Jet.",
+   "pt": "O pai disse que vai esganar a gente se um dia souber que usamos Jet."
+  },
+  {
+   "i": 113,
+   "n": 369,
+   "som": "",
+   "en": "Dad's still upset, so be careful when you talk to him, you hear?",
+   "pt": "O pai ainda tá abalado, então toma cuidado quando for falar com ele, ouviu?"
+  },
+  {
+   "i": 114,
+   "n": 370,
+   "som": "",
+   "en": "Chris's gonna get a whippin' if he keeps sneakin' inta the whorehouse.",
+   "pt": "O Chris vai levar uma surra se continuar se enfiando no puteiro."
+  },
+  {
+   "i": 115,
+   "n": 371,
+   "som": "",
+   "en": "Damn hot…",
+   "pt": "Calor danado..."
+  },
+  {
+   "i": 116,
+   "n": 372,
+   "som": "",
+   "en": "Keith took apart the piano last week and put it back together. Smart kid.",
+   "pt": "O Keith desmontou o piano semana passada e montou de volta. Menino esperto."
+  },
+  {
+   "i": 117,
+   "n": 373,
+   "som": "",
+   "en": "We're going huntin' for radscoroions again in a few days.",
+   "pt": "A gente vai caçar escorpião radioativo de novo daqui a uns dias."
+  },
+  {
+   "i": 118,
+   "n": 374,
+   "som": "",
+   "en": "Are you REALLY talkin' to God when you're havin' sex on stage?",
+   "pt": "Você tá MESMO falando com Deus quando transa no palco?"
+  },
+  {
+   "i": 119,
+   "n": 375,
+   "som": "",
+   "en": "Mom says yer a tool of the devil.",
+   "pt": "A mãe diz que você é uma ferramenta do diabo."
+  },
+  {
+   "i": 120,
+   "n": 376,
+   "som": "",
+   "en": "Mom says yer a harlot. A brazen strumpet. I have no idea what's she goin' on about.",
+   "pt": "A mãe diz que você é uma meretriz. Uma rameira descarada. Não faço ideia do que ela tá falando."
+  },
+  {
+   "i": 121,
+   "n": 385,
+   "som": "",
+   "en": "You here to see Dad about business? Well, good luck, I don't think he's hiring any hands now.",
+   "pt": "Veio ver o pai por causa de negócios? Bom, boa sorte, acho que ele não tá contratando ninguém agora."
+  },
+  {
+   "i": 122,
+   "n": 386,
+   "som": "",
+   "en": "If you're lookin' for alcohol, head on over to the train station in the north part of town…we don't sell it here.",
+   "pt": "Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui."
+  },
+  {
+   "i": 123,
+   "n": 387,
+   "som": "",
+   "en": "Watch yer step around here, friend. This here's Wright Family territory.",
+   "pt": "Cuidado onde pisa por aqui, parceiro. Isto é território da Família Wright."
+  },
+  {
+   "i": 124,
+   "n": 390,
+   "som": "",
+   "en": "Better take off…we don't take kindly to slavers.",
+   "pt": "Melhor dar o fora... a gente não gosta nada de escravagista."
+  },
+  {
+   "i": 125,
+   "n": 391,
+   "som": "",
+   "en": "Don't you even THINK about kidnapping anyone here. You cause any trouble, we'll gut you.",
+   "pt": "Nem PENSE em sequestrar alguém aqui. Se você causar problema, a gente te estripa."
+  },
+  {
+   "i": 126,
+   "n": 392,
+   "som": "",
+   "en": "Just keep your distance, slaver. If you've got business with Pa, do it, then get.",
+   "pt": "Só mantenha distância, escravagista. Se tem negócio com o pai, faça e depois vaza."
+  },
+  {
+   "i": 127,
+   "n": 393,
+   "som": "",
+   "en": "You better not have brought any chems, or else Dad'll kill you. Then I'LL kill you.",
+   "pt": "É bom você não ter trazido narco nenhum, senão o pai te mata. E depois EU te mato."
+  },
+  {
+   "i": 128,
+   "n": 394,
+   "som": "",
+   "en": "I'm watchin' you, slaver, so you watch what you do, hear?",
+   "pt": "Tô de olho em você, escravagista, então cuidado com o que faz, ouviu?"
+  },
+  {
+   "i": 129,
+   "n": 395,
+   "som": "",
+   "en": "You touch any of those kids, slaver, and I'll shoot you so much you'll fly outta your boots.",
+   "pt": "Encosta em alguma dessas crianças, escravagista, e te dou tanto tiro que você sai voando das botas."
+  },
+  {
+   "i": 130,
+   "n": 396,
+   "som": "",
+   "en": "Touch any of those kids, slaver, and I'll kill you.",
+   "pt": "Encosta em alguma dessas crianças, escravagista, e eu te mato."
+  },
+  {
+   "i": 131,
+   "n": 397,
+   "som": "",
+   "en": "If you're lookin' for alcohol, slaver, head on over to the train station in the north part of town…we don't sell it here.",
+   "pt": "Se tá procurando bebida, escravagista, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui."
+  },
+  {
+   "i": 132,
+   "n": 398,
+   "som": "",
+   "en": "You harm any Wright, slaver, and our Family won't rest until yer hide is rotting in Golgotha.",
+   "pt": "Machuque qualquer Wright, escravagista, e a nossa Família não vai sossegar até o seu couro estar apodrecendo em Golgotha."
+  },
+  {
+   "i": 133,
+   "n": 399,
+   "som": "",
+   "en": "You here to see Dad about business? I don't think Dad does business with slavers. You better git.",
+   "pt": "Veio ver o pai por causa de negócios? Acho que o pai não faz negócio com escravagista. Melhor cair fora."
+  },
+  {
+   "i": 134,
+   "n": 410,
+   "som": "",
+   "en": "Better take off…no offense, but Dad doesn't like tribals much.",
+   "pt": "Melhor dar o fora... sem ofensa, mas o pai não gosta muito de tribal."
+  },
+  {
+   "i": 135,
+   "n": 411,
+   "som": "",
+   "en": "Don't you even THINK about causing any trouble. We Wrights outnumber you by…uh, by a lot.",
+   "pt": "Nem PENSE em causar problema. Nós, os Wright, somos mais numerosos que você por... ahn, por muito."
+  },
+  {
+   "i": 136,
+   "n": 412,
+   "som": "",
+   "en": "Just keep your distance. If you've got business, do it, then get.",
+   "pt": "Só mantenha distância. Se tem negócio, faça e depois vaza."
+  },
+  {
+   "i": 137,
+   "n": 413,
+   "som": "",
+   "en": "You better not have brought any chems, or else Dad'll kill you. Then I'LL kill you.",
+   "pt": "É bom você não ter trazido narco nenhum, senão o pai te mata. E depois EU te mato."
+  },
+  {
+   "i": 138,
+   "n": 414,
+   "som": "",
+   "en": "I'm watching you, so you watch what you do, hear?",
+   "pt": "Tô de olho em você, então cuidado com o que faz, ouviu?"
+  },
+  {
+   "i": 139,
+   "n": 415,
+   "som": "",
+   "en": "Where you from? Ain't seen your kind around here in a while.",
+   "pt": "De onde você é? Faz tempo que não vejo gente do seu tipo por aqui."
+  },
+  {
+   "i": 140,
+   "n": 416,
+   "som": "",
+   "en": "If you're lookin' for alcohol, head on over to the train station in the north part of town…we don't sell it here.",
+   "pt": "Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui."
+  },
+  {
+   "i": 141,
+   "n": 417,
+   "som": "",
+   "en": "You harm any Wright, and the Family won't rest until yer hide is rotting in Golgotha.",
+   "pt": "Machuque qualquer Wright, e a Família não vai sossegar até o seu couro estar apodrecendo em Golgotha."
+  },
+  {
+   "i": 142,
+   "n": 418,
+   "som": "",
+   "en": "You here to see Dad 'bout business? Good luck, I don't think he's hiring any hands now.",
+   "pt": "Veio ver o pai por causa de negócios? Boa sorte, acho que ele não tá contratando ninguém agora."
+  },
+  {
+   "i": 143,
+   "n": 425,
+   "som": "",
+   "en": "That ghoul shouldn't be around here. You better send him back to Gecko.",
+   "pt": "Esse necrótico não devia estar por aqui. É melhor mandar ele de volta pra Gecko."
+  },
+  {
+   "i": 144,
+   "n": 426,
+   "som": "",
+   "en": "You better not bring that ghoul around the kids. They might get radiation poisoning.",
+   "pt": "É bom não trazer esse necrótico perto das crianças. Elas podem pegar envenenamento por radiação."
+  },
+  {
+   "i": 145,
+   "n": 427,
+   "som": "",
+   "en": "I suggest you and yer ghoul friend leave before there's trouble.",
+   "pt": "Sugiro que você e o seu amigo necrótico caiam fora antes que dê confusão."
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "arquivo": "DIALOG/ECCVNMST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a caravan master.",
+   "pt": "Você vê um chefe de caravana."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Thank the Maker you got here when you did. It seems it's getting tougher and tougher to get\r\n from one place to the next without getting attacked by someone or something.",
+   "pt": "Graças a Deus você chegou na hora. Parece que está cada vez mais difícil ir de um lugar a outro sem ser atacado por alguém ou por alguma coisa."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "What can I do for you now?",
+   "pt": "O que posso fazer por você agora?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Where are you headed?",
+   "pt": "Pra onde vocês vão?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What's your cargo?",
+   "pt": "Qual é a carga de vocês?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I just picked up a shipment from ",
+   "pt": "Acabei de pegar um carregamento. Origem: "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": " and now I'm headed for ",
+   "pt": " . Destino: "
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 10,
+   "n": 198,
+   "som": "",
+   "en": "New Reno",
+   "pt": "New Reno"
+  },
+  {
+   "i": 11,
+   "n": 199,
+   "som": "",
+   "en": "The Den",
+   "pt": "Den"
+  },
+  {
+   "i": 12,
+   "n": 200,
+   "som": "",
+   "en": "Arroyo",
+   "pt": "Arroyo"
+  },
+  {
+   "i": 13,
+   "n": 201,
+   "som": "",
+   "en": "Redding",
+   "pt": "Redding"
+  },
+  {
+   "i": 14,
+   "n": 202,
+   "som": "",
+   "en": "Vault City",
+   "pt": "Vault City"
+  },
+  {
+   "i": 15,
+   "n": 203,
+   "som": "",
+   "en": "NCR",
+   "pt": "NRC"
+  },
+  {
+   "i": 16,
+   "n": 204,
+   "som": "",
+   "en": "Broken Hills",
+   "pt": "Broken Hills"
+  },
+  {
+   "i": 17,
+   "n": 205,
+   "som": "",
+   "en": "Gecko",
+   "pt": "Gecko"
+  },
+  {
+   "i": 18,
+   "n": 206,
+   "som": "",
+   "en": "San Francisco",
+   "pt": "San Francisco"
+  },
+  {
+   "i": 19,
+   "n": 207,
+   "som": "",
+   "en": "Modoc",
+   "pt": "Modoc"
+  },
+  {
+   "i": 20,
+   "n": 208,
+   "som": "",
+   "en": "Klamath",
+   "pt": "Klamath"
+  },
+  {
+   "i": 21,
+   "n": 209,
+   "som": "",
+   "en": "Vault 15",
+   "pt": "Refúgio 15"
+  },
+  {
+   "i": 22,
+   "n": 110,
+   "som": "",
+   "en": "What's your cargo?",
+   "pt": "Qual é a carga de vocês?"
+  },
+  {
+   "i": 23,
+   "n": 111,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 24,
+   "n": 112,
+   "som": "",
+   "en": "We're carrying ",
+   "pt": "Estamos levando "
+  },
+  {
+   "i": 25,
+   "n": 150,
+   "som": "",
+   "en": "medicine.",
+   "pt": "remédios."
+  },
+  {
+   "i": 26,
+   "n": 151,
+   "som": "",
+   "en": "gold ore.",
+   "pt": "minério de ouro."
+  },
+  {
+   "i": 27,
+   "n": 152,
+   "som": "",
+   "en": "uranium ore.",
+   "pt": "minério de urânio."
+  },
+  {
+   "i": 28,
+   "n": 153,
+   "som": "",
+   "en": "farm goods.",
+   "pt": "produtos agrícolas."
+  },
+  {
+   "i": 29,
+   "n": 154,
+   "som": "",
+   "en": "chems.",
+   "pt": "narcos."
+  },
+  {
+   "i": 30,
+   "n": 155,
+   "som": "",
+   "en": "slaves.",
+   "pt": "escravos."
+  },
+  {
+   "i": 31,
+   "n": 156,
+   "som": "",
+   "en": "stuff.",
+   "pt": "tralhas."
+  },
+  {
+   "i": 32,
+   "n": 113,
+   "som": "",
+   "en": "Do you think I might be able to trade with you?",
+   "pt": "Será que dá pra fazer negócio com vocês?"
+  },
+  {
+   "i": 33,
+   "n": 114,
+   "som": "",
+   "en": "Where are you headed?",
+   "pt": "Pra onde vocês vão?"
+  },
+  {
+   "i": 34,
+   "n": 115,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 35,
+   "n": 116,
+   "som": "",
+   "en": "Well, I don't see why not, considering you helped us out in a pinch and all. Sure, why not.\r\n Here's what I got.",
+   "pt": "Bom, não vejo por que não, já que você nos tirou de um aperto e tudo. Claro, por que não. Olha o que eu tenho."
+  },
+  {
+   "i": 36,
+   "n": 117,
+   "som": "",
+   "en": "[Barter]",
+   "pt": "[Negociar]"
+  },
+  {
+   "i": 37,
+   "n": 118,
+   "som": "",
+   "en": "I changed my mind.",
+   "pt": "Mudei de ideia."
+  },
+  {
+   "i": 38,
+   "n": 119,
+   "som": "",
+   "en": "I know I've seen you somewhere. Holy shit! You're the one on all those wanted posters! Look, we\r\n don't want no trouble. You go your way and we'll go our way. I won't even tell anyone we've seen you.\r\n Now go!",
+   "pt": "Eu sabia que já tinha te visto em algum lugar. Puta merda! É a sua cara naqueles cartazes de procurado! Olha, a gente não quer encrenca. Você segue o seu caminho e a gente segue o nosso. Não vou nem contar que te vi. Agora vai!"
+  },
+  {
+   "i": 39,
+   "n": 120,
+   "som": "",
+   "en": "Hey! You're the one on all those wanted posters. Don't worry, I won't turn you in; as I recall,\r\n I'm wanted in couple places myself. Now, you wanted to trade…",
+   "pt": "Ei! É a sua cara naqueles cartazes de procurado. Relaxa, não vou te entregar; se bem me lembro, também estão me procurando em uns dois lugares. Então, você queria negociar..."
+  },
+  {
+   "i": 40,
+   "n": 121,
+   "som": "",
+   "en": "[Barter]",
+   "pt": "[Negociar]"
+  },
+  {
+   "i": 41,
+   "n": 122,
+   "som": "",
+   "en": "Good enough, then. We got to get going. Don't worry, I won't tell the law I saw you.",
+   "pt": "Então tá bom. A gente tem que ir. Relaxa, não vou contar pra lei que te vi."
+  },
+  {
+   "i": 42,
+   "n": 123,
+   "som": "",
+   "en": "Wait a minute! I've heard of you. You're the do-gooder that's running around saving and helping\r\n people. We don't like your kind, so buzz off!",
+   "pt": "Espera aí! Já ouvi falar de você. É quem anda por aí bancando o herói, salvando e ajudando os outros. A gente não gosta desse tipo, então some!"
+  },
+  {
+   "i": 43,
+   "n": 124,
+   "som": "",
+   "en": "I've heard good things about a person fitting your description. I guess it would be all right\r\n to trade some of our cargo to you. Here's what I got.",
+   "pt": "Ouvi falar bem de alguém com a sua descrição. Acho que não tem problema negociar um pouco da nossa carga com você. Olha o que eu tenho."
+  },
+  {
+   "i": 44,
+   "n": 125,
+   "som": "",
+   "en": "[Barter]",
+   "pt": "[Negociar]"
+  },
+  {
+   "i": 45,
+   "n": 126,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 46,
+   "n": 127,
+   "som": "",
+   "en": "I've heard of you. You're that bad-ass going around raising a ruckus all over the place. I've\r\n been meanin' to meet you so I can shake your hand. Thinking of all the rude and crude rumors about you\r\n just brings a tear to my eye. It would be my honor to trade with you.",
+   "pt": "Já ouvi falar de você. É quem anda botando pra quebrar e armando o maior barraco por todo lado. Eu vinha querendo te conhecer só pra apertar a sua mão. Só de pensar em todos os boatos grosseiros e cabeludos sobre você já me vem lágrima nos olhos. Vai ser uma honra negociar com você."
+  },
+  {
+   "i": 47,
+   "n": 128,
+   "som": "",
+   "en": "[Barter]",
+   "pt": "[Negociar]"
+  },
+  {
+   "i": 48,
+   "n": 129,
+   "som": "",
+   "en": "Bye",
+   "pt": "Tchau"
+  },
+  {
+   "i": 49,
+   "n": 130,
+   "som": "",
+   "en": "Word is you or someone who looks like you has been causing trouble lately. I don't do business\r\n with your kind. Sorry.",
+   "pt": "Dizem que você, ou alguém com a sua cara, anda arrumando confusão ultimamente. Não faço negócio com gente assim. Foi mal."
+  },
+  {
+   "i": 50,
+   "n": 131,
+   "som": "",
+   "en": "I don't know what you're wanted for and I don't rightly care. We don't do business with your\r\n type.",
+   "pt": "Não sei por que estão te procurando e nem quero saber. A gente não faz negócio com gente do seu tipo."
+  },
+  {
+   "i": 51,
+   "n": 132,
+   "som": "",
+   "en": "Why don't you…'do good' somewhere else. ",
+   "pt": "Por que você não vai... \"fazer o bem\" em outro canto. "
+  },
+  {
+   "i": 52,
+   "n": 133,
+   "som": "",
+   "en": "I'm sure a person of your reputation can find supplies elsewhere.",
+   "pt": "Com certeza alguém com a sua reputação consegue suprimentos em outro lugar."
+  },
+  {
+   "i": 53,
+   "n": 134,
+   "som": "",
+   "en": "State your business.",
+   "pt": "Diga o que você quer."
+  },
+  {
+   "i": 54,
+   "n": 135,
+   "som": "",
+   "en": "Where are you headed?",
+   "pt": "Pra onde vocês vão?"
+  },
+  {
+   "i": 55,
+   "n": 136,
+   "som": "",
+   "en": "What's your cargo?",
+   "pt": "Qual é a carga de vocês?"
+  },
+  {
+   "i": 56,
+   "n": 137,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 57,
+   "n": 138,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 58,
+   "n": 139,
+   "som": "",
+   "en": "That's…nice. You have a nice day now. ",
+   "pt": "Que... legal. Tenha um bom dia. "
+  },
+  {
+   "i": 59,
+   "n": 300,
+   "som": "",
+   "en": "Thanks for your business.",
+   "pt": "Obrigado pela preferência."
+  }
+ ]
+}

@@ -1,0 +1,726 @@
+{
+ "arquivo": "DIALOG/CCDOCTOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a scientist.",
+   "pt": "Você vê um cientista."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Dr. Schreber.",
+   "pt": "Você vê o Dr. Schreber."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a balding man in a lab coat.",
+   "pt": "Você vê um homem meio careca de jaleco."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I hope you have a good reason for interrupting my work, soldier.",
+   "pt": "Espero que você tenha um bom motivo pra interromper o meu trabalho, soldado."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Me want ask questions.",
+   "pt": "Eu querer perguntar coisa."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No, me come back later.",
+   "pt": "Não, eu voltar depois."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Very well. I have to live with you grunts so I might as well make\r\n an effort to get along with you.",
+   "pt": "Muito bem. Tenho que conviver com vocês, praças, então é melhor eu me esforçar pra me dar bem."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What do you want to know?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Who you?",
+   "pt": "Quem você?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What you do?",
+   "pt": "Que você fazer?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What this place?",
+   "pt": "Que lugar ser este?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Why room made no sound?",
+   "pt": "Por que sala não fazer som?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Why D'claw in other room?",
+   "pt": "Por que Destroçador na outra sala?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Why doggie by door no move? No nothing?",
+   "pt": "Por que cachorrinho perto porta não mexer? Não nada?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Me got go now.",
+   "pt": "Eu ter que ir."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Why is this room soundproofed?",
+   "pt": "Por que esta sala é à prova de som?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Why is there a deathclaw in the other room?",
+   "pt": "Por que tem um destroçador na outra sala?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What's with the dog statue by the door?",
+   "pt": "Qual é a da estátua de cachorro perto da porta?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I must go now.",
+   "pt": "Preciso ir agora."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "My name is Schreber, Dr. Schreber. I'm the base physician among\r\n other things. Don't bother with your name, soldier. All of you grunts look\r\n the same in that armor of yours.",
+   "pt": "Meu nome é Schreber, Dr. Schreber. Sou o médico da base, entre outras coisas. Não precisa dizer o seu nome, soldado. Vocês, praças, são todos iguais dentro dessa armadura."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Got it.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I work as the base physician but that's just a sideline. Actually,\r\n I'm a geneticist.",
+   "pt": "Trabalho como médico da base, mas isso é só um bico. Na verdade, sou geneticista."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What that?",
+   "pt": "Que ser isso?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What's a geneticist?",
+   "pt": "O que é um geneticista?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I really don't think you have the intellectual capacity to\r\n understand my work, soldier. Let's just say that I can 'customize' people\r\n or animals.",
+   "pt": "Realmente não acho que você tenha capacidade intelectual pra entender o meu trabalho, soldado. Digamos apenas que eu posso 'personalizar' pessoas ou animais."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Yeah... sure.",
+   "pt": "É... claro."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Yeah... I need to ask you a couple more things.",
+   "pt": "É... preciso perguntar mais umas coisas."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "This was the base med lab. However, I felt that my experiments\r\n took precedence over the minimal medical needs of the soldiers here so\r\n I had it converted into a lab.",
+   "pt": "Este era o laboratório médico da base. No entanto, achei que os meus experimentos tinham prioridade sobre as mínimas necessidades médicas dos soldados daqui, então mandei transformá-lo num laboratório."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "How... nice.",
+   "pt": "Que... gentil."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "That's nice. So tell me something else.",
+   "pt": "Que bom. Agora me conta outra coisa."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Why room made no sound? Oh, you mean the soundproofing! In the\r\n course of my research I perform... experiments on test subjects.\r\n Sometimes they get a little vocal. The base commander found this to\r\n be disturbing so he had the soundproofing installed.",
+   "pt": "Por que sala não fazer som? Ah, você quer dizer o isolamento acústico! No decorrer da minha pesquisa, eu realizo... experimentos em cobaias. Às vezes elas ficam um pouco barulhentas. O comandante da base achou isso perturbador e mandou instalar o isolamento."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "In the course of my research I perform... experiments on test\r\n subjects. Sometimes they get a little vocal. The base commander found\r\n this to be disturbing so he had the soundproofing installed.",
+   "pt": "No decorrer da minha pesquisa, eu realizo... experimentos em cobaias. Às vezes elas ficam um pouco barulhentas. O comandante da base achou isso perturbador e mandou instalar o isolamento."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Oh...",
+   "pt": "Ah..."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Big, brown, and ugly? It's an experiment that I've recently\r\n completed. It's scheduled for termination.",
+   "pt": "Grande, marrom e feio? É um experimento que concluí há pouco. Está programado para ser encerrado."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What termination mean?",
+   "pt": "Que querer dizer encerrar?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Why are you going to kill it?",
+   "pt": "Por que você vai matá-lo?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Oh my... Aren't you the bright one? Terminate. Kill, put down,\r\n put to sleep, make dead. Get it?",
+   "pt": "Ora, ora... Mas que mente brilhante, hein? Encerrar. Matar, sacrificar, pôr pra dormir, deixar morto. Entendeu?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Me got. Why you want kill D'claw?",
+   "pt": "Eu sacar. Por que você querer matar Destroçador?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "The Enclave has been looking for cheap, expendable soldiers.\r\n We are interested in deathclaws because they have built in armor and\r\n weapons, and they're mean as hell. They just need to be smarter so\r\n they can understand commands but not too smart or they could develop\r\n a will of their own. With me so far?",
+   "pt": "O Enclave vem procurando soldados baratos e descartáveis. Temos interesse nos destroçadores porque eles têm armadura e armas embutidas e são ferozes como o diabo. Só precisam ficar mais inteligentes pra entender comandos, mas não inteligentes demais, ou podem criar vontade própria. Está acompanhando?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Uh... Yeah.",
+   "pt": "Hã... É."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yes, I follow you.",
+   "pt": "Sim, estou acompanhando."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Well we succeeded! We actually managed to increase their\r\n intelligence. However, I began to suspect that we went too far.\r\n That maybe they were a lot smarter than they were letting on. So\r\n when I was transferred here I brought one of them with me so I\r\n could put my theory to the test.",
+   "pt": "Pois conseguimos! Realmente conseguimos aumentar a inteligência deles. Porém, comecei a suspeitar que fomos longe demais. Que talvez eles fossem muito mais espertos do que demonstravam. Então, quando fui transferido pra cá, trouxe um deles comigo pra pôr a minha teoria à prova."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "And?",
+   "pt": "E?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I was right! The deathclaws have apparently been playing\r\n dumb, biding their time, and trying to learn as much as they can\r\n from us. They can even mimic human speech! I've actually had a\r\n conversation with that fellow in the next room.",
+   "pt": "Eu estava certo! Pelo visto, os destroçadores vinham se fazendo de burros, esperando a hora certa e tentando aprender o máximo possível conosco. Eles conseguem até imitar a fala humana! Eu cheguei a conversar com aquele sujeito na sala ao lado."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Anyway. The fact that they were capable of conceiving\r\n this plan and pulling off the deception shows just how dangerous\r\n they are.",
+   "pt": "Enfim. O fato de terem sido capazes de conceber esse plano e levar a farsa adiante mostra o quanto são perigosos."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "So what you plan do now?",
+   "pt": "Então que você planejar fazer agora?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "So what do you plan to do now?",
+   "pt": "E o que você planeja fazer agora?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I'm going to write a report on my findings and have it\r\n transmitted to the Enclave. Of course I'll have to recommend the\r\n extermination of the deathclaw breed. They are much too dangerous\r\n a threat.",
+   "pt": "Vou escrever um relatório sobre as minhas descobertas e transmiti-lo ao Enclave. Claro que terei de recomendar o extermínio da raça dos destroçadores. São uma ameaça perigosa demais."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Me got. Need ask more.",
+   "pt": "Eu sacar. Precisar perguntar mais."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Uh... You sure room soundproof?",
+   "pt": "Hã... Você certeza sala não fazer som?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Me want kill D'claw for you!",
+   "pt": "Eu querer matar Destroçador pra você!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Hey, can I kill the deathclaw for you?",
+   "pt": "Ei, posso matar o destroçador pra você?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Interesting. Can I ask you about some other things?",
+   "pt": "Interessante. Posso perguntar sobre outras coisas?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Say Doc, are you sure this room is soundproof?",
+   "pt": "Me diz, Doc, você tem certeza de que esta sala é à prova de som?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Of course I'm sure. The commander would have a fit otherwise. Why?",
+   "pt": "É claro que tenho. O comandante teria um ataque se não fosse. Por quê?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "No reason.",
+   "pt": "Por nada."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Me not want anyone hear you scream as me kill you!",
+   "pt": "Eu não querer ninguém ouvir você gritar enquanto eu matar você!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I was just curious.",
+   "pt": "Só perguntei por curiosidade."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I don't want anyone to hear your screams as I experiment on you.",
+   "pt": "Não quero que ninguém ouça os seus gritos enquanto faço experimentos em você."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Back again? What can I do for you this time?",
+   "pt": "De volta? O que posso fazer por você desta vez?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "You sure room soundproof?",
+   "pt": "Você certeza sala não fazer som?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Me got more question.",
+   "pt": "Eu ter mais pergunta."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Nothing. Me say hi.",
+   "pt": "Nada. Eu dizer oi."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Are you sure this room is soundproof?",
+   "pt": "Você tem certeza de que esta sala é à prova de som?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I wanted to ask you something else.",
+   "pt": "Eu queria perguntar outra coisa."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Nothing, I just wanted to say 'Hi' again.",
+   "pt": "Nada, só queria dizer 'Oi' de novo."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Of course I'm sure. The commander would have a fit otherwise. Why?",
+   "pt": "É claro que tenho. O comandante teria um ataque se não fosse. Por quê?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "No reason.",
+   "pt": "Por nada."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Me not want anyone hear you scream as me kill you!",
+   "pt": "Eu não querer ninguém ouvir você gritar enquanto eu matar você!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "I was just curious.",
+   "pt": "Só perguntei por curiosidade."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I don't want anyone to hear your screams as I experiment on you.",
+   "pt": "Não quero que ninguém ouça os seus gritos enquanto faço experimentos em você."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Be my guest. It's in the next room.",
+   "pt": "Fique à vontade. Está na sala ao lado."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "That is K-9, my dog. I decided to see if I could cyber\r\n enhance his intelligence. It worked but he developed a bad case of\r\n morals. He decided he didn't like my work or me much, and he bit me.",
+   "pt": "Esse é o K-9, o meu cachorro. Resolvi ver se conseguia aumentar a inteligência dele com cibernética. Funcionou, mas ele desenvolveu um sério caso de moral. Decidiu que não gostava do meu trabalho nem muito de mim, e me mordeu."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "As punishment I disabled his legs but left him pretty much\r\n functional otherwise. Now he gets to sit there and watch every\r\n distasteful thing I do.",
+   "pt": "Como castigo, desativei as pernas dele, mas deixei o resto praticamente funcionando. Agora ele tem que ficar ali sentado assistindo a cada coisa repugnante que eu faço."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Oh...",
+   "pt": "Ah..."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "He be fixed?",
+   "pt": "Ele ter conserto?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Can he be fixed?",
+   "pt": "Ele pode ser consertado?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Oh yes. I removed his motivator circuit and gave it to\r\n Raul up in maintenance. It could always be put back in... Maybe\r\n I'll do that someday just to see if he's changed his attitude.",
+   "pt": "Ah, sim. Tirei o circuito motivador dele e entreguei ao Raul, lá na manutenção. Sempre dá pra recolocar... Talvez eu faça isso um dia, só pra ver se ele mudou de atitude."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Are you a civilian?",
+   "pt": "Você é civil?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "This is the med lab. The armory is down the hall on your left.",
+   "pt": "Este é o laboratório médico. O arsenal fica no fim do corredor, à sua esquerda."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Why are you out of uniform?",
+   "pt": "Por que você está sem uniforme?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Holy shit! We're being invaded! Alert!",
+   "pt": "Puta merda! Estamos sendo invadidos! Alerta!"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Intruders! Call the guard!",
+   "pt": "Intrusos! Chamem a guarda!"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Guard! Intruders in the med lab!",
+   "pt": "Guarda! Intrusos no laboratório médico!"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "What's up? Are we under attack?",
+   "pt": "O que houve? Estamos sendo atacados?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Why the alert? What's happening?",
+   "pt": "Por que o alerta? O que está acontecendo?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "What the hell's going on?",
+   "pt": "Que diabos está acontecendo?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "I'm not a hostile, don't shoot me.",
+   "pt": "Não sou hostil, não atire em mim."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I didn't sign up for combat, so leave me alone.",
+   "pt": "Não me alistei pra combate, então me deixem em paz."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Damn it! I'm a doctor not a soldier!",
+   "pt": "Droga! Sou médico, não soldado!"
+  },
+  {
+   "i": 99,
+   "n": 200,
+   "som": "",
+   "en": "[More]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 100,
+   "n": 201,
+   "som": "",
+   "en": "I wanted to ask you some questions.",
+   "pt": "Eu queria fazer umas perguntas."
+  },
+  {
+   "i": 101,
+   "n": 202,
+   "som": "",
+   "en": "Not right now. Sorry to bother you.",
+   "pt": "Agora não. Desculpa o incômodo."
+  },
+  {
+   "i": 102,
+   "n": 800,
+   "som": "",
+   "en": "You killed Doctor Schreber.",
+   "pt": "Você matou o Doutor Schreber."
+  }
+ ]
+}

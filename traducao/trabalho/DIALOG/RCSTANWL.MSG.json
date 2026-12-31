@@ -1,0 +1,418 @@
+{
+ "arquivo": "DIALOG/RCSTANWL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man dressed in armor. He looks at you speculatively.",
+   "pt": "Você vê um homem de armadura. Ele olha para você como quem avalia."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Stanwell, the caravan master for the Redding-NCR run.",
+   "pt": "Você vê Stanwell, o chefe da caravana da rota Redding-NRC."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a tall, muscular man in armor. His gear looks worn but well maintained.",
+   "pt": "Você vê um homem alto e musculoso, de armadura. O equipamento parece gasto, mas bem cuidado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "The NCR doesn't take kindly to quitters. Get out of here.",
+   "pt": "A NRC não gosta muito de quem abandona o serviço. Cai fora daqui."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You know what I think about your kind. Just get out of my sight.",
+   "pt": "Você sabe o que eu acho da sua laia. Some da minha frente."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hee-yah! Head 'em out.",
+   "pt": "Iá-rá! Toca pra frente."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Okay, Let's go.",
+   "pt": "Certo, vamos nessa."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm Stanwell. I run the caravan between Redding and the New California Republic. Brahmin for\r\n gold. We could use an extra guard, and we're ready to leave right now. ",
+   "pt": "Eu sou Stanwell. Cuido da caravana entre Redding e a Nova República da Califórnia. Brahmin em troca de ouro. A gente está precisando de mais um guarda, e já vamos partir agora mesmo. "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "People call me Stanwell. I run the caravan between Redding and the New California Republic.\r\n Brahmin for gold. Can usually use an extra hand or two. We leave town on the 11th day of every month.\r\n If you want to sign on, make sure you're here then.",
+   "pt": "Me chamam de Stanwell. Cuido da caravana entre Redding e a Nova República da Califórnia. Brahmin em troca de ouro. Normalmente cabe mais um ou dois braços. A gente sai da cidade no dia 11 de cada mês. Se quiser entrar, esteja aqui nesse dia."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Something else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Moo-moos?",
+   "pt": "Mu-mus?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You need a guard, huh?",
+   "pt": "Você precisa de um guarda, é?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What does this caravan transport?",
+   "pt": "O que essa caravana transporta?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Why are you waiting until the 11th?",
+   "pt": "Por que vocês vão esperar até o dia 11?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I don't think that's for me. Goodbye.",
+   "pt": "Acho que isso não é pra mim. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Damn. I hate it when that happens.",
+   "pt": "Droga. Odeio quando isso acontece."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Same job. Different day.",
+   "pt": "Mesmo serviço. Outro dia."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Nothing's ever easy.",
+   "pt": "Nada nunca é fácil."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Where's a Ranger when you need one?",
+   "pt": "Cadê um Vigia quando a gente precisa?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Every damn trip these days.",
+   "pt": "Toda santa viagem, ultimamente."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You're the worst excuse for a guard I've ever seen. You couldn't keep your word if your life\r\n depended on it.",
+   "pt": "Você é a pior desculpa de guarda que eu já vi. Não cumpriria a palavra nem pra salvar a própria vida."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Get the hell out of here. You should know better.",
+   "pt": "Some daqui, porra. Você devia saber que não é assim."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Did you really think that I'd reward a thief? You're lucky I didn't lynch you on the trail.\r\n I'm certainly not paying you anything. Now get out.",
+   "pt": "Você achou mesmo que eu ia recompensar quem me rouba? Sorte sua eu não ter te linchado na trilha. Não vou pagar coisa nenhuma, pode ter certeza. Agora cai fora."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "A thief? I resemble that remark, you damn ingrate. I'm leaving. Goodbye.",
+   "pt": "Ladrão? Me reconheço nessa ofensa, seu ingrato de merda. Tô indo embora. Tchau."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Someday soon, you'll regret crossing me. Goodbye.",
+   "pt": "Um dia desses você vai se arrepender de ter me contrariado. Tchau."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "We got so torn up out there that I don't have enough money to pay you. Of course, if you'd done\r\n your job better, things would be different.",
+   "pt": "A gente apanhou tanto lá fora que não tenho dinheiro suficiente pra te pagar. Claro que, se você tivesse feito o serviço direito, a história seria outra."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You cheap bastard! You'll pay for stiffing me. Goodbye.",
+   "pt": "Mão de vaca desgraçado! Você vai pagar por me dar calote. Tchau."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Well, sometimes you just get luckier than others. This was one of the unlucky times. Goodbye.",
+   "pt": "Bom, às vezes a gente tem mais sorte, às vezes menos. Essa foi das de azar. Tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "We didn't quite lose everything we had...but we lost more than I can afford. If you'd done your\r\n job right, you'd be getting more than this $500.",
+   "pt": "A gente não chegou a perder tudo... mas perdeu mais do que eu aguento. Se você tivesse feito o serviço direito, ia receber mais que estes $500."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Well, something is better than nothing, I guess. Goodbye.",
+   "pt": "Bom, melhor alguma coisa do que nada, né. Tchau."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You lousy bastard! Nobody could have done a better job. You'll regret stiffing me. Goodbye.",
+   "pt": "Desgraçado safado! Ninguém faria um serviço melhor. Você vai se arrepender de me dar calote. Tchau."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "That wasn't too bad at all. Here's your $2000. Come on back if you need more work sometime.",
+   "pt": "Até que não foi nada mal. Toma os seus $2000. Volta aqui se precisar de mais serviço um dia."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I don't think I ever want to spend so much time looking at the ass-end of a brahmin again. Goodbye.",
+   "pt": "Acho que nunca mais quero passar tanto tempo olhando pra traseira de um brahmin. Tchau."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "That wasn't too bad at all. See you later. Goodbye.",
+   "pt": "Até que não foi nada mal. A gente se vê. Tchau."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "That was a good run. Might not have worked out that way if you weren't along. Here's your $2000,\r\n plus a $500 bonus for the great job. Thanks again.",
+   "pt": "Foi uma boa viagem. Talvez não tivesse sido assim sem você junto. Toma os seus $2000, mais um bônus de $500 pelo ótimo serviço. Valeu de novo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Nice to find someone who appreciates quality when he sees it. See you around, maybe. Goodbye.",
+   "pt": "Bom encontrar alguém que sabe dar valor à qualidade. A gente se vê, quem sabe. Tchau."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Always glad to make some extra money. Thanks, and goodbye.",
+   "pt": "É sempre bom ganhar um dinheiro extra. Valeu, e tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I can't leave until we get a full load of ore. It'll all be ready to move on the 11th. Early in\r\n the day is best. Stop back then if you want a job.",
+   "pt": "Não posso sair enquanto não juntar um carregamento cheio de minério. Vai estar tudo pronto pra seguir no dia 11. De preferência bem cedo. Passa aqui nesse dia se quiser serviço."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "We need to get the brahmin in from the outlying settlements before we can get going. We'll be\r\n ready to move early on the 11th. Stop back on then if you want a job.",
+   "pt": "A gente precisa trazer os brahmin dos povoados afastados antes de partir. Vamos estar prontos pra sair bem cedo no dia 11. Passa aqui nesse dia se quiser serviço."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What did you say you usually transport?",
+   "pt": "O que vocês disseram que costumam transportar?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Quero perguntar outra coisa."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Thanks, I'll do that. Goodbye",
+   "pt": "Valeu, vou fazer isso. Tchau"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "We're usually looking for caravan guards but, like I said, we won't be ready to go until the 11th\r\n of the month. If you still want a job with us, come back then.",
+   "pt": "A gente costuma procurar guarda pra caravana, mas, como eu disse, só vai estar pronto pra sair no dia 11 do mês. Se ainda quiser serviço com a gente, volta nesse dia."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "When on the 11th?",
+   "pt": "Que horas no dia 11?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "What does this caravan transport?",
+   "pt": "O que essa caravana transporta?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Okay, thanks. Goodbye.",
+   "pt": "Certo, valeu. Tchau."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Sorry, pal, we've already got enough throwbacks working in this caravan.",
+   "pt": "Foi mal, já tem brucutu demais trabalhando nesta caravana."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Oh, okay.",
+   "pt": "Ah, tá."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "We trade NCR's best brahmin for gold ore in Redding. Straight and simple - just the way I like\r\n things.",
+   "pt": "A gente troca o melhor brahmin da NRC por minério de ouro em Redding. Simples e direto, do jeito que eu gosto."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Gotcha. You said you're looking for guards?",
+   "pt": "Entendi. Você disse que está procurando guardas?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Quero perguntar outra coisa."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Oh, okay. Goodbye.",
+   "pt": "Ah, tá. Tchau."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You came along at a good time. We're ready to go right now. The job pays $2000, but I'm only\r\n paying you for the job since I only need one more guard. Ready to join us?",
+   "pt": "Você chegou em boa hora. A gente vai sair agora mesmo. O serviço paga $2000, mas só estou te pagando pelo trabalho porque só falta um guarda. Quer vir com a gente?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You came along at a good time. We're ready to go right now. The job pays $2000. Ready to join us?",
+   "pt": "Você chegou em boa hora. A gente vai sair agora mesmo. O serviço paga $2000. Quer vir com a gente?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Sounds great. I'm ready. Let's go.",
+   "pt": "Ótimo. Tô dentro. Vamos."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I can come up with better ways to spend my time than eating brahmin dust all day. Goodbye.",
+   "pt": "Consigo pensar em jeitos melhores de passar o tempo do que comer poeira de brahmin o dia inteiro. Tchau."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Well, you got free eats and a safe trip here. Now get out of here, you moron.",
+   "pt": "Bom, você ganhou comida de graça e uma viagem segura até aqui. Agora some, sua anta."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Gerg? Bye bye.",
+   "pt": "Gerg? Tchau-tchau."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Grrrr! Me want blood!",
+   "pt": "Grrrr! Mim querer sangue!"
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "arquivo": "DIALOG/VCVLTGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a diligent-looking guard. The guard is outfitted in metal armor\r\n and is carrying a powerful shotgun.",
+   "pt": "Você vê um guarda de aparência diligente. Ele usa armadura de metal e carrega uma escopeta potente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Vault City guard.",
+   "pt": "Você vê um guarda de Vault City."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Yes? What is it?",
+   "pt": "Sim? O que foi?"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Me go inta big HOL in side of hill",
+   "pt": "Eu ir em BURACÃO no lado do morro"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I’d like to enter the Vault.",
+   "pt": "Eu queria entrar no Refúgio."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nothing, sorry to bother you.",
+   "pt": "Nada, desculpe o incômodo."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "It is past 6 PM. You need to leave.",
+   "pt": "Já passou das 6 da tarde. Você precisa sair."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Okay. I’m leaving.",
+   "pt": "Tudo bem. Estou saindo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Okay. I just need another minute.",
+   "pt": "Tudo bem. Só preciso de mais um minuto."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I got things to do. I’ll go when I’m ready to.",
+   "pt": "Tenho coisas para fazer. Vou quando eu quiser."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Umag Nak!?! Umag NAK!",
+   "pt": "Umag Nak!?! Umag NAK!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I will summon some of the guards to escort you out.",
+   "pt": "Vou chamar alguns guardas para escoltar você para fora."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Okay. Let’s go.",
+   "pt": "Tudo bem. Vamos."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Brog Frup",
+   "pt": "Brog Frup"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Don't bother. I can find my own way.",
+   "pt": "Não se incomode. Eu acho o caminho sem ajuda."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I apologize, but these are my orders.",
+   "pt": "Peço desculpas, mas são as minhas ordens."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Okay... but I’m not happy about it. I may be forced to file a formal\r\n complain--",
+   "pt": "Tudo bem... mas não estou nada feliz. Talvez eu tenha que apresentar uma queixa for--"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well, I’m staying.",
+   "pt": "Pois eu vou ficar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I do not want to use force, but I will if necessary. Do not make this any\r\n more difficult than this has to be.",
+   "pt": "Não quero usar a força, mas usarei se for preciso. Não torne isso mais difícil do que precisa ser."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Okay, fine, fine... I’ll go.",
+   "pt": "Tá, tudo bem, tudo bem... eu vou."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You so much as touch me, and you'll be wearing your ass as a hat.",
+   "pt": "Se encostar um dedo em mim, vai usar o próprio traseiro de chapéu."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Hello, Citizen. May I help you?",
+   "pt": "Olá. Posso ajudar?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I’d like to enter the Vault.",
+   "pt": "Eu queria entrar no Refúgio."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "go inta HOL in side of hill",
+   "pt": "ir em BURACO no lado do morro"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Nothing right now.",
+   "pt": "Nada, por enquanto."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I'm sorry, only Citizens are permitted to enter the Vault. I'm sure you\r\n understand.",
+   "pt": "Sinto muito, mas só Cidadãos podem entrar no Refúgio. Tenho certeza de que entende."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Only Citizens may enter. Now leave.",
+   "pt": "Só Cidadãos podem entrar. Agora vá embora."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Umgh",
+   "pt": "Umgh"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Of course. Please pass through.",
+   "pt": "Claro. Pode passar."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Thankee!",
+   "pt": "Brigadu!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Yes? May I help you?",
+   "pt": "Sim? Posso ajudar?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I’d like to enter the Vault.",
+   "pt": "Eu queria entrar no Refúgio."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Nothing, sorry to disturb you.",
+   "pt": "Nada, desculpe o incômodo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I apologize, but only Citizens may enter the Vault.",
+   "pt": "Peço desculpas, mas só Cidadãos podem entrar no Refúgio."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I *am* a Citizen.",
+   "pt": "Eu TENHO Cidadania."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'm sorry... I don't recognize you. I'm under orders to only let Citizens I know into the Vault.\r\n Perhaps First Citizen Lynette can help you. Good day.",
+   "pt": "Sinto muito... não reconheço você. Tenho ordens de só deixar entrar no Refúgio Cidadãos que eu conheço. Talvez a Primeira Cidadã Lynette possa ajudar. Bom dia."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Hello, Captain. Can I help you?",
+   "pt": "Olá, Comandante. Posso ajudar?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Oh, okay.",
+   "pt": "Ah, tudo bem."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Oh, sure. I was just looking.",
+   "pt": "Ah, claro. Só estava olhando."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Umgh",
+   "pt": "Umgh"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Yeah, whatever, Mungoth. Talk to the hand.",
+   "pt": "Tá, tanto faz, Mungoth. Fala com a minha mão."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You there! What is that ghoul doing here in Vault City?!",
+   "pt": "Ei, você! O que esse necrótico está fazendo aqui em Vault City?!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You there! What is that mutant doing here in Vault City?!",
+   "pt": "Ei, você! O que esse mutante está fazendo aqui em Vault City?!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Breep-oop foop foop",
+   "pt": "Brip-up fup fup"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "A ghoul? Where?",
+   "pt": "Um necrótico? Onde?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "A mutant? Where?",
+   "pt": "Um mutante? Onde?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "He's with me.",
+   "pt": "Está comigo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "He's traveling with me. If any of you racists have a problem with that, maybe we should settle it right here and now.",
+   "pt": "Está viajando comigo. Se algum de vocês, racistas, tem problema com isso, a gente pode resolver aqui e agora."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "If that creature is with you, then you both belong back out in the Courtyard, not in the Vault City streets.",
+   "pt": "Se essa criatura está com você, então o lugar de vocês é lá fora no Pátio, não nas ruas de Vault City."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "All right, we'll go peacefully.",
+   "pt": "Tudo bem, vamos sair numa boa."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Why don't you try to escort us out of here? I guarantee it'll be an educational experience.",
+   "pt": "Por que não tentam nos escoltar para fora? Garanto que vai ser uma experiência educativa."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "How do these Outworlders get in here in the first place...?",
+   "pt": "Como é que essa gente de fora consegue entrar aqui, afinal...?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "That creature there.",
+   "pt": "Aquela criatura ali."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "You both belong back out in the Courtyard, not in the Vault City streets.",
+   "pt": "O lugar de vocês é lá fora no Pátio, não nas ruas de Vault City."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "ME NO GOH HIM FREN! U NO FREN!",
+   "pt": "EU NÃO IR ELE AMIGO! VOCÊ NÃO AMIGO!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "We go we go quiet-lee",
+   "pt": "A gente ir a gente ir quietinho"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "All right, we'll go peacefully.",
+   "pt": "Tudo bem, vamos sair numa boa."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "He's traveling with me. If any of you racists have a problem with that, maybe we should settle it right here and now.",
+   "pt": "Está viajando comigo. Se algum de vocês, racistas, tem problema com isso, a gente pode resolver aqui e agora."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Guards! Intruders in the City!",
+   "pt": "Guardas! Intrusos na Cidade!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Hrnghhhhhhhh!",
+   "pt": "Hrnghhhhhhhh!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You're going to be dead before those friends of yours show up.",
+   "pt": "Você vai morrer antes que os seus amiguinhos apareçam."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Hey! You're the one who defeated the Enclave!",
+   "pt": "Ei! Foi você quem derrotou o Enclave!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Look, it's the one who defeated the Enclave!",
+   "pt": "Olha, é quem derrotou o Enclave!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Welcome to Vault City.",
+   "pt": "Boas-vindas a Vault City."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Your battle against the Enclave impressed even the First Citizen.",
+   "pt": "A sua batalha contra o Enclave impressionou até a Primeira Cidadã."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I heard you've traveled as far south as San Francisco. Is that true?",
+   "pt": "Ouvi dizer que você já viajou até San Francisco, lá no sul. É verdade?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Is it true that the U.S. was still fighting the war?",
+   "pt": "É verdade que os EUA ainda estavam lutando na guerra?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You should catalog your travels in the Vault City computer.",
+   "pt": "Você devia catalogar as suas viagens no computador de Vault City."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "You're welcome to stay in Vault City as long as you want.",
+   "pt": "Pode ficar em Vault City o quanto quiser."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "You should catalog your exploits against the Enclave and put it up on the List Server.",
+   "pt": "Você devia catalogar as suas façanhas contra o Enclave e colocar no Servidor de Listas."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Captain.",
+   "pt": "Comandante."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Vault City prevails, Captain.",
+   "pt": "Vault City prevalece, Comandante."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Hello, Captain.",
+   "pt": "Olá, Comandante."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Vault City prevails, Citizen.",
+   "pt": "Vault City prevalece."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Citizen.",
+   "pt": "Salve."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Hello, Citizen.",
+   "pt": "Olá."
+  }
+ ]
+}

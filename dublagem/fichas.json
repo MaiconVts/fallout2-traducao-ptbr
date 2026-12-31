@@ -1,0 +1,162 @@
+{
+ "_nota": "Fichas fixas de voz. Toda requisição fixa o voiceName do falante e envia a ficha, o ritmo global e o estilo da fala.",
+ "idioma": "pt-BR",
+ "ritmoGlobal": "ritmo que acompanha o sentido de cada fala: solene e com respiro antes das viradas, natural no resto; nunca arrastado e nunca acelerado para caber no tempo; sempre voz plena falada, nunca sussurro",
+ "pronuncia": "Vault, Arroyo, Klamath, Den, Broken Hills, Gecko, Navarro, Enclave e demais nomes próprios em inglês: pronunciar em inglês; G.E.C.K. se diz 'guék', como uma palavra; FEV se diz letra por letra",
+ "personagens": {
+  "narrador": {
+   "nome": "Narrador",
+   "sexo": "masculino",
+   "idadeAparente": "45 a 60 anos",
+   "tom": "grave, solene e cansado; documental, sem melodrama; SEMPRE em voz plena",
+   "timbre": "grave e encorpado, levemente rouco, voz de peito, dicção clara",
+   "ritmo": "lento e firme, com pausas curtas nas viradas",
+   "voiceName": "Algenib",
+   "personalidade": "O cronista que conta, depois de tudo, o destino de cada povoado e as mortes do jogador. Já viu o mundo acabar e não se espanta; julga sem levantar a voz; nas mortes tem ironia seca e fria.",
+   "diferencial": "A única voz fora da história: documental, impessoal, nunca conversa nem interpreta personagem."
+  },
+  "harold": {
+   "nome": "Harold",
+   "sexo": "masculino",
+   "idadeAparente": "velho",
+   "tom": "rabugento e bem-humorado; SEMPRE em voz plena",
+   "timbre": "áspero, arranhado e cansado, com chiado",
+   "ritmo": "de contador de causos, irregular, acelera quando se empolga",
+   "voiceName": "Enceladus",
+   "personalidade": "Necrótico velhíssimo com uma árvore crescendo na cabeça, o mesmo do Fallout 1. Tagarela, rabugento e espirituoso; xinga e zomba de quem o irrita, conta causos, perde o fio por causa da idade e ri da própria desgraça. No fundo é prestativo.",
+   "diferencial": "O único velho cômico: voz soprada e quebrada, cheia de altos e baixos e risadinhas; nunca solene como o xamã nem grave como o Narrador."
+  },
+  "tandi": {
+   "nome": "Tandi",
+   "sexo": "feminino",
+   "idadeAparente": "idosa, cerca de 80 anos",
+   "tom": "firme, esperta, calorosa por baixo",
+   "timbre": "médio e claro, com a leve rouquidão da idade avançada",
+   "ritmo": "vivo para a idade, de conversa franca",
+   "voiceName": "Leda",
+   "personalidade": "Presidente da Nova República da Califórnia, a mesma Tandi do Fallout 1, agora com cerca de oitenta anos. Política vivida, pragmática e direta, desconfia antes de confiar, solta um humor seco e às vezes um \"droga\"; tem saudade da aventura que não viveu.",
+   "diferencial": "Idosa enérgica e informal de gabinete: rápida de raciocínio. Não é solene nem tribal como a Anciã, nem fria e empolada como Lynette."
+  },
+  "marcus": {
+   "nome": "Marcus",
+   "sexo": "masculino",
+   "idadeAparente": "maduro, supermutante",
+   "tom": "calmo, firme, humor seco",
+   "timbre": "muito grave, enorme, quente e encorpado",
+   "ritmo": "pausado, sem pressa nenhuma",
+   "voiceName": "Orus",
+   "personalidade": "Supermutante, xerife e cofundador de Broken Hills. Sereno, paciente, justo; fala simples e franca, avisa uma vez só e cumpre; lembra com afeto do amigo Jacob e reflete sobre o Mestre com melancolia.",
+   "diferencial": "Gigante manso: muito grave e redondo, calmo. Nada da raiva martelada de Frank Horrigan."
+  },
+  "hakunin": {
+   "nome": "Hakunin",
+   "sexo": "masculino",
+   "idadeAparente": "velho",
+   "tom": "místico, terno, aflito",
+   "timbre": "idoso, fino e rouco, um pouco trêmulo",
+   "ritmo": "cadenciado, como quem recita visões",
+   "voiceName": "Charon",
+   "personalidade": "Xamã velho de Arroyo que fala por imagens, cuida da horta e aparece nos sonhos do jogador pedindo socorro. Afetuoso, místico, distraído e, no fim, ferido e desesperado.",
+   "diferencial": "Velho de encantamento: cantado, etéreo e arrastado nas vogais; nada do deboche de Harold."
+  },
+  "frank": {
+   "nome": "Frank Horrigan",
+   "sexo": "masculino",
+   "idadeAparente": "adulto, gigante mutante em armadura",
+   "tom": "furioso, cruel, de desprezo absoluto",
+   "timbre": "muito grave, áspero e metálico, de caixa torácica enorme",
+   "ritmo": "curto, martelado, cada frase como um golpe",
+   "voiceName": "Alnilam",
+   "personalidade": "Frank Horrigan, agente do Serviço Secreto dos Estados Unidos, um colosso mutado preso numa armadura. Fanático, brutal, odeia mutantes, não negocia: ameaça, debocha e mata.",
+   "diferencial": "A voz mais violenta do elenco: rosnado de comando, sempre agressivo, o oposto do gigante calmo Marcus."
+  },
+  "sulik": {
+   "nome": "Sulik",
+   "sexo": "masculino",
+   "idadeAparente": "25 a 35 anos",
+   "tom": "bem-humorado, caloroso, às vezes místico",
+   "timbre": "médio-grave, quente e relaxado",
+   "ritmo": "gingado, de bate-papo",
+   "voiceName": "Umbriel",
+   "personalidade": "Guerreiro tribal de osso no nariz que conversa com o espírito do Vovô Osso e procura a irmã levada por escravagistas. Leal, otimista, brincalhão, supersticioso e valente; fala um português torto de propósito (\"nós e eu\").",
+   "diferencial": "Jovem solto e musical, com ginga e sorriso na voz; os erros de gramática são ditos com naturalidade, sem corrigir. Nada da solenidade do xamã. Leia ao pé da letra: 'tá' não vira 'está', 'pra' não vira 'para', e a concordância errada fica como está escrita.", "lembrete": "erros como escritos"
+  },
+  "myron": {
+   "nome": "Myron",
+   "sexo": "masculino",
+   "idadeAparente": "jovem de 20 anos",
+   "tom": "arrogante e debochado; esganiçado quando com medo",
+   "timbre": "agudo, fino e nasal",
+   "ritmo": "muito rápido, atropelado",
+   "voiceName": "Puck",
+   "personalidade": "Químico de uns vinte anos que criou o Jet. Gênio vaidoso, cantada barata, deboche e reclamação o tempo todo; covarde quando a coisa aperta, aí gagueja e choraminga.",
+   "diferencial": "O mais agudo e adolescente dos homens: nasal, estridente, irritante de propósito."
+  },
+  "lynette": {
+   "nome": "Lynette",
+   "sexo": "feminino",
+   "idadeAparente": "45 a 55 anos",
+   "tom": "altivo, frio, sarcástico; sobe o tom quando se ofende",
+   "timbre": "médio-agudo, cortante e polido",
+   "ritmo": "preciso, escandido, com pausas de desdém",
+   "voiceName": "Kore",
+   "personalidade": "Primeira Cidadã de Vault City. Aristocrata burocrata, pedante, condescendente com Forasteiros, vocabulário rebuscado; indigna-se com facilidade e enfatiza as palavras com veneno.",
+   "diferencial": "Mulher de meia-idade de dicção impecável e gelada; empolada. Não tem o calor de Tandi nem o peso tribal da Anciã."
+  },
+  "presidente": {
+   "nome": "Presidente Richardson",
+   "sexo": "masculino",
+   "idadeAparente": "55 a 65 anos",
+   "tom": "cordial, otimista, patriótico; trêmulo só quando ameaçado",
+   "timbre": "liso, caloroso e redondo",
+   "ritmo": "de discurso e entrevista, sem pressa",
+   "voiceName": "Algieba",
+   "personalidade": "Presidente do Enclave. Sorriso de campanha permanente: afável, paternal e prestativo enquanto descreve extermínio como se fosse obra pública; só fica nervoso com uma arma na cara.",
+   "diferencial": "Único tom de palanque: macio, aveludado e simpático. A maldade nunca aparece na voz."
+  },
+  "anciao": {
+   "nome": "Anciã",
+   "sexo": "feminino",
+   "idadeAparente": "idosa",
+   "tom": "solene, duro, maternal por baixo",
+   "timbre": "grave, gasto e firme",
+   "ritmo": "lento, solene, com silêncios",
+   "voiceName": "Gacrux",
+   "personalidade": "Anciã líder de Arroyo. Severa, orgulhosa e protetora; carrega o peso de um povo morrendo; exige respeito, mas chama o jogador de criança com carinho contido. Em algumas falas repete palavras bem devagar para quem entende pouco.",
+   "diferencial": "Idosa grave e ritual, a voz feminina mais baixa e pesada do elenco."
+  },
+  "oficial_enclave": {
+   "nome": "Oficial do Enclave",
+   "sexo": "masculino",
+   "idadeAparente": "30 a 45 anos",
+   "tom": "protocolar, impaciente, desconfiado",
+   "timbre": "médio, claro, um pouco anasalado de rádio",
+   "ritmo": "corrido, de quem quer encerrar a chamada",
+   "voiceName": "Iapetus",
+   "personalidade": "Oficial de comunicações do Enclave atendendo o rádio. Entediado e burocrático no começo, vai ficando desconfiado e depois irritado e grosseiro.",
+   "diferencial": "Voz de rádio de plantão: clara, média e sem corpo militar; irrita-se sem berrar como o sargento."
+  },
+  "sargento": {
+   "nome": "Sargento instrutor",
+   "sexo": "masculino",
+   "idadeAparente": "35 a 45 anos",
+   "tom": "aos berros, agressivo e debochado",
+   "timbre": "forte, rasgado e potente",
+   "ritmo": "rápido, martelado, de ordem unida",
+   "voiceName": "Sadachbia",
+   "personalidade": "Sargento instrutor Dornan, de Navarro. Explosivo, teatral na humilhação, cria apelidos, não admite erro de recruta.",
+   "diferencial": "O único que GRITA o tempo quase todo: voz rasgada de quartel, muita energia."
+  },
+  "guarda_portao": {
+   "nome": "Guarda do portão",
+   "sexo": "masculino",
+   "idadeAparente": "25 a 35 anos",
+   "tom": "seco, formal, alerta",
+   "timbre": "médio e firme, jovem",
+   "ritmo": "curto e direto",
+   "voiceName": "Achird",
+   "personalidade": "Soldado raso de sentinela no portão de Navarro. Segue o regulamento, desconfiado, um pouco entediado, aliviado quando está tudo certo.",
+   "diferencial": "Homem jovem e comum, sem teatralidade: bem mais contido que o sargento e menos nasal que o oficial do rádio."
+  }
+ }
+}

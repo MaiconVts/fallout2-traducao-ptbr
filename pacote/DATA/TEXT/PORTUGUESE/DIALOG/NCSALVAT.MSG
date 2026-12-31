@@ -1,0 +1,260 @@
+# 0. QUICK LOOK
+{100}{}{Você vê Louis Salvatore.}
+
+# 0. LOOK
+{150}{}{Você vê um senhor idoso e bem vestido. Ele carrega um tanque de oxigênio e parece respirar com dificuldade.}
+{151}{}{Você vê Louis Salvatore. Ele carrega um tanque de oxigênio e parece respirar com dificuldade.}
+
+# 1. FLOAT (WTG)
+{200}{}{*Cof*}
+{201}{}{::Chiado::}
+{202}{}{*Cof* *Cof*}
+
+# 2. FLOAT: INTRUDER (WTG)
+{210}{}{Guardas! Gu... *cof* *cof*... Guardas!}
+
+# 3. PERMISSION = FALSE (WTG, 5)
+{215}{}{(Salvatore vira-se para você com o rosto de pedra. Estuda você por uma fração de segundo e faz um gesto estranho com a mão. No mesmo instante, um alarme dispara pelo cassino.)}
+{216}{}{Aiiiii! Abaixa barulho! Dói orelha! DÓI ORELHA!}
+{217}{}{MIM NÃO CONSEGUE FALAR COM BARULHO. DESLIGA, A GENTE FALA}
+{218}{}{Vou ALEIJAR você, velho! Nunca mais vai andar!}
+{219}{}{Eu sabia que devia ter pedido permissão antes...}
+{220}{}{Merda!}
+{221}{}{Ahn, por favor me diga que foi o serviço de quarto.}
+
+# 4. MAIN DIALOGUE INTRO (WTG)
+{230}{}{(O velho ergue os olhos para você. O rosto é encovado e coberto de manchas senis. Ele segura uma máscara de respiração ligada a um tanque de oxigênio ao lado.) O que... você quer de mim?}
+{231}{}{Mim quer... mim não sabe o que quer}
+{232}{}{Mim quer}
+{233}{}{Mim }
+{234}{}{Sair andando à toa}
+{235}{}{Tenho uma informação pra você.}
+{236}{}{Tenho uma informação para o senhor, Sr. Salvatore.}
+{237}{}{Estou procurando trabalho.}
+{238}{}{Sr. Salvatore, o senhor tem fama de forte e justo. Quero trabalhar para o senhor.}
+{239}{}{Queria saber onde o senhor arranja os lança-luz.}
+{240}{}{Dizem que o senhor mandou envenenar o filho do Sr. Wright. Por quê?}
+{241}{}{Acho que entrei na sala errada. Com licença.}
+
+# 5. RETARD DEATH WARRANT/TOO MANY QUESTIONS (4, 6, 7, 13, 14, 17, 19, 20, 21, 28, 29, 30, 43)
+{250}{}{Eu já lhe disse por que o garoto foi morto. Isso não sairá desta sala. (Salvatore faz um gesto estranho com a mão. No mesmo instante, um alarme dispara pelo cassino.)}
+{251}{}{(Salvatore estuda você por uma fração de segundo com nojo e faz um gesto estranho com a mão. No mesmo instante, um alarme dispara pelo cassino.)}
+{254}{}{Vou ALEIJAR você, velho! Nunca mais vai andar!}
+
+# 6. INFORMATION (4)
+{270}{}{(Respira fundo na máscara e balança a cabeça.) Você não tem nada... que eu precise saber, }
+{271}{}{Hum, não me lembro de ter me apresentado. Como sabe o meu nome?}
+{272}{}{Ahn, tá. Bom, então, estou procurando trabalho.}
+{276}{}{Na verdade, parece que entrei na sala errada. Com licença.}
+
+# 7. HOW DO YOU KNOW ME? (6)
+{290}{}{(Olha para você em silêncio por um minuto. Pode estar achando graça da pergunta ou irritado... é difícil dizer.) Mais uma vez, }
+{291}{}{Ahn... hmmm. Bom, ahn, estou procurando trabalho.}
+
+# 8. I'M LOOKING FOR A JOB (IMPOLITE) . . . (4, 6, 7)
+{305}{}{(Respira na máscara de oxigênio e dá um leve sorriso.) É... claro que está. E POR QUE eu deveria contratar você?}
+{306}{}{Bom, por que não? Diga um serviço que eu faço. Trabalho duro e tenho o necessário pra resolver as coisas.}
+{307}{}{Opa. Eu disse que estava procurando trabalho? Quis dizer que estou de saída.}
+
+# 9. I'M LOOKING FOR A JOB (POLITE) . . . (4, 6, 7, 10)
+{315}{}{(Respira na máscara de oxigênio e dá um leve sorriso.) É... claro. Mas eu exijo uma... prova da sua boa-fé. Uma amostra da sua... disposição para trabalhar para mim.}
+{316}{}{O que quer que eu faça?}
+{317}{}{O que o senhor quer que eu faça, Sr. Salvatore?}
+
+# 10. I'M HARDWORKING, WELL-ARMED . . . (8)
+{325}{}{(Balança levemente a cabeça.) Sua ingenuidade não tem... lugar aqui. Palavras não bastam: você deseja trabalhar para Louis Salvatore? Então preciso saber o quanto posso contar com você.}
+{326}{}{Olha, pode CONTAR comigo.}
+{327}{}{Me deixe provar, Sr. Salvatore. Me dê uma tarefa.}
+
+# 11. WHAT WOULD YOU HAVE ME DO? (9, 10)
+{335}{}{(Respira fundo na máscara de oxigênio.) Há... um homem... que usou sua... habilidade com as cartas para me roubar. A quantia é... trivial. O insulto não é. Quero-o morto e o dinheiro roubado devolvido.}
+{336}{}{Quem é o ladrão?}
+{338}{}{Quanto ele roubou?}
+{339}{}{Pode ser um serviço pesado: posso ficar com uma daquelas armas laser que sua família usa?}
+{340}{}{Ahn, eu não mato por encomenda. Vou indo.}
+
+# 12. ANY QUESTION FROM ABOVE (11)
+{350}{}{Mason terá... os detalhes. (Indica a saída com a cabeça.) Vá agora.}
+{351}{}{Tudo bem.}
+{352}{}{Agradeço, Sr. Salvatore. Vou perguntar ao Mason.}
+
+# 13. PUSS-OUT (8, 9, 10, 11, 12, 24, 25, 33, 34, 35, 37)
+{360}{}{Então você não me... serve para nada. Saia agora.}
+{361}{}{Ahn, peraí um minutinho... mudei de ideia. Eu faço.}
+{362}{}{Sair discretamente.}
+
+# 14. CAN I HAVE ONE OF THOSE LASER WEAPONS? (11, 34)
+{370}{}{(Aperta os olhos. As palavras seguintes saem num sibilo rouco.) ::Você ainda não PROVOU o seu valor.:: Agora vá ver o Mason. Ele terá os... detalhes da sua tarefa.}
+{371}{}{Tá bom, então. Esqueça as pistolas por enquanto.}
+{372}{}{Entendo, Sr. Salvatore. Perdoe a pergunta. Vou falar com o Mason.}
+{373}{}{Olha: se não vai me armar direito, não posso continuar trabalhando pra você.}
+
+# 15. MISSION IS ASSIGNED (WTG)
+{380}{}{Fale com Mason. Ele terá os... detalhes da sua tarefa.}
+
+# 16. LLOYD MISSION ACCOMPLISHED (WTG)
+{385}{}{(Salvatore ergue os olhos para você e respira na máscara.) Você... deu cabo do ladrão?}
+{386}{}{Nada... o Lloyd saiu da cidade com o dinheiro.}
+{387}{}{Aham. Os urubus devem estar cagando os pedaços dele agora mesmo.}
+{388}{}{Ainda não.}
+{389}{}{Não, Sr. Salvatore. O Lloyd saiu da cidade com o dinheiro.}
+{390}{}{Sim. Fiz dele um exemplo, Sr. Salvatore.}
+{391}{}{Ainda não, Sr. Salvatore.}
+
+# 17. LIE (16)
+{400}{}{No entanto... você disse a Mason que tinha cumprido a tarefa.}
+{401}{}{Bom, sim, mas...}
+
+# 18. AND THE MONEY? (16)
+{405}{}{(Junta as pontas dos dedos.) E... o dinheiro. Foi recuperado?}
+{406}{}{Não, não consegui achar o dinheiro.}
+{407}{}{Não, o Lloyd já gastou o dinheiro.}
+{408}{}{Sim.}
+{410}{}{Não, Sr. Salvatore, não consegui achar o dinheiro.}
+{411}{}{Não, Sr. Salvatore, o Lloyd já gastou o dinheiro.}
+{412}{}{Sim, Sr. Salvatore.}
+
+# 19. NO, NO MONEY (18)
+{420}{}{Suas instruções eram recuperar o dinheiro que ele roubou. Você não fez isso?}
+{421}{}{Bom, não, porque --}
+{422}{}{Ahn, estou com o dinheiro --}
+{423}{}{Bom, sabe, eu não --}
+
+# 20. YES (18, 19)
+{430}{}{Vou receber o dinheiro agora.}
+{431}{}{Bom, não estou com ele aqui...}
+{432}{}{Entregar 250 fichas.}
+{433}{}{Entregar 500 fichas.}
+{434}{}{Entregar 750 fichas.}
+{435}{}{Entregar 1000 fichas.}
+{436}{}{Entregar 1000 fichas. (Esta é a quantia certa.)}
+{437}{}{(Sair correndo.)}
+
+# 21. WRONG AMOUNT (20)
+{450}{}{Esta quantia... não é a quantia que me roubaram. Talvez você não saiba quanto me roubaram. Ou talvez esteja escondendo algo de mim. De um jeito ou de outro...}
+{451}{}{Ah, bom, devo ter contado errado...}
+
+# 22. CORRECT AMOUNT (20)
+{455}{}{(Salvatore assente enquanto você entrega o dinheiro, mas ergue as mãos no meio da transação.) A... metade restante é sua.}
+{456}{}{Opa, valeu.}
+{468}{}{Agradeço, Sr. Salvatore.}
+
+# 24. I HAVE ANOTHER JOB FOR YOU (22, 23)
+{475}{}{(O Sr. Salvatore respira na máscara.) Tenho outro... assunto que requer sua atenção.}
+{476}{}{Claro, por que não? Qual é o serviço -- outro de matar e buscar?}
+{477}{}{Tenho interesse no serviço, Sr. Salvatore. O que quer que eu faça?}
+{478}{}{Não, chega de matar por encomenda. Vou cortar de vez.}
+{479}{}{Chega de serviços pra mim, Sr. Salvatore. Preciso ir.}
+
+# 25 MISSION TWO: EXTORTION (24)
+{485}{}{Um contribuinte do meu... distrito não me pagou o... tributo... pelos serviços que presto. Recolha-o. Se ele objetar, informe que você é meu... representante neste assunto. Fale com Mason para saber os detalhes.}
+{487}{}{Sim, Sr. Salvatore. Vou falar com ele.}
+{488}{}{Não, valeu, não faço extorsão.}
+
+# 26. CAUGHT IN LIE (16)
+{495}{}{Você está... mentindo para mim. Sei que ele ainda vive.}
+
+# 27. TRIBUTE (WTG)
+{500}{}{Fez o que pedi?}
+{501}{}{Sim, Sr. Salvatore, estou com o tributo que o senhor me mandou recolher.}
+{502}{}{É, o "tributo" está bem aqui.}
+{503}{}{Ainda não. Não consegui fazer o velho soltar a grana.}
+{504}{}{Ainda não, Sr. Salvatore. Quando eu voltar, terei o tributo comigo.}
+
+# 28. NO, NO MONEY (27, 29)
+{515}{}{Você disse a Mason que tinha recolhido meu tributo. Não fez isso?}
+
+# 29. I HAVE THE TRIBUTE (27, 28)
+{525}{}{Muito bem. (Ele espera.)}
+{527}{}{Entregar 900 fichas.}
+{528}{}{Entregar 800 fichas.}
+{529}{}{Na verdade, não estou COM o tributo aqui...}
+
+# 30. WRONG AMOUNT (29)
+{540}{}{Esta quantia... não é a quantia que me roubaram. Talvez você não saiba de quanto é o tributo exigido. Ou talvez esteja escondendo algo de mim. De um jeito ou de outro...}
+
+# 31. CORRECT AMOUNT (29)
+{545}{}{(Salvatore assente enquanto você entrega o dinheiro.) Você se saiu... bem. Ganhou 25% da parte.}
+{546}{}{(Salvatore assente enquanto você entrega o dinheiro.) Você se saiu... satisfatoriamente. Ganhou 10% da parte.}
+
+# 32. COLD REFUSAL (22, 23, 31, WTG)
+{555}{}{(Respira na máscara.) Você... fez o que pedi. Não preciso mais dos seus... serviços. (Aponta a saída.) Saia agora.}
+{556}{}{Ahn... tá.}
+{557}{}{Posso levar uma daquelas pistolas laser como parte do pagamento antes de ir?}
+
+# 33. I HAVE ANOTHER JOB FOR YOU (31)
+{565}{}{(Respira fundo na máscara.) Tenho outro... assunto no qual sua ajuda me seria útil.}
+{566}{}{Claro, por que não? Qual é o serviço - mais extorsão?}
+{568}{}{Não, chega de extorsão. Vou cortar de vez.}
+
+# 34. MISSION THREE: GUARD ASSIGNMENT (33)
+{575}{}{Uma... transação delicada acontecerá em breve. Preciso de um guarda... a mais para garantir que ela corra sem problemas. Você falará com Mason e fará o que ele mandar.}
+{576}{}{Que transação é essa?}
+{577}{}{Onde vai ser essa transação?}
+{578}{}{Posso ficar com uma daquelas armas laser que vocês usam?}
+{579}{}{Não posso fazer essa missão agora, Sr. Salvatore. Preciso ir.}
+
+# 35. WHAT IS THIS TRANSACTION (34)
+{585}{}{Mason terá... os detalhes. Vá agora.}
+
+# 36. CAN I HAVE ONE OF THOSE LASER WEAPONS? (YES) (34)
+{595}{}{Simmm. Desta vez, sim. Mas você levará outros armamentos também. Fale com Mason sobre os detalhes. Ele lhe dará um dos lança-luz.}
+{596}{}{Certo, então.}
+
+# 37. MADE MAN? (YES) (WTG)
+{605}{}{Sente-se, }
+{607}{}{Seria uma honra, Sr. Salvatore.}
+{608}{}{Não posso. Tenho outras obrigações. Mas agradeço a oferta.}
+{610}{}{Seria uma honra, Sr. Salvatore, mas não posso. Tenho outros deveres com outra família... em especial, com a minha mãe.}
+
+# 37a. MADE MAN NO
+{615}{}{Isso é... lamentável. Não posso correr o risco de você não ficar... calado sobre o que viu no deserto. Adeus, }
+{616}{}{Opa! Espera um minuto...!}
+{617}{}{Ah, é? Manda ver, que eu massacro a sua família inteira, um por um.}
+
+# 38. MADE MAN? (CHOOSE) (37)
+{620}{}{Muito bem. Você precisa escolher um nome...}
+{621}{}{Que tal...}
+
+# 39. MADE MAN? (CHOOSE) (38)
+{630}{}{(Assente) É um... bom nome. Agora vá falar com Mason. Ele terá... algo para você.}
+
+# 40. MADE MAN? (AFTER THE FACT) (WTG)
+{640}{}{Saudações, }
+
+# 41. SALVATORE_DONE = TRUE (AFTER THE FACT) (WTG)
+{645}{}{Não preciso mais dos seus serviços, }
+
+# 42. SALVATORE CHOKING TO DEATH (WTG)
+{650}{}{...}
+{651}{}{...hurkkk...}
+{652}{}{...*arf*... eu... *cof*... *chiado*...}
+{653}{}{...não... eu... *hurrkkk*}
+{654}{}{...socorro... *arf*... por favor...}
+{655}{}{...tenha... piedade...}
+{656}{}{*chiado*}
+{657}{}{...eu...}
+{658}{}{...eu...}
+{659}{}{::Para de respirar.::}
+{660}{}{He-he. Adoro matar velhinho.}
+
+# 43. MR. WRIGHT'S SON POISONED (4, 6, 7)
+{675}{}{(O Sr. Salvatore olha para você por um longo tempo em silêncio e então fala.) Nós, Salvatore... governaremos New Reno. Se uma criança precisar morrer para garantir isso, assim... será. Não há outra razão.}
+{676}{}{O que matar o filho do Wright tem a ver com governar New Reno? Isso não faz SENTIDO.}
+{677}{}{Você assassinou o FILHO de alguém, Salvatore. Foi o mesmo que assinar a própria sentença de morte...}
+{678}{}{Tá bom, então. Eu só queria saber por que você fez isso.}
+
+{800}{}{Você assassinou o Chefe Salvatore.}
+{825}{}{Você apagou o Chefe Salvatore.}
+{850}{}{Você resolveu a "situação" do Lloyd.}
+{875}{}{Você recolheu o tributo do Sr. Salvatore.}
+{900}{}{Você virou membro batizado da família Salvatore.}
+{925}{}{Você concluiu com sucesso a transação secreta.}
+
+# END LINES
+{5233}{}{! Quem vucê}
+{5270}{}{. Agora... o que você QUER de mim?}
+{5290}{}{: O que... você QUER de mim?}
+{5605}{}{. Você fez... tudo o que pedi. Gostaria que entrasse para a Família Salvatore e se tornasse... um membro batizado.}
+{5640}{}{.}
+{5645}{}{.}

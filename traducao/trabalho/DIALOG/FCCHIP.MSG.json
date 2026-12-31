@@ -1,0 +1,712 @@
+{
+ "arquivo": "DIALOG/FCCHIP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a bald punk.",
+   "pt": "Você vê um punk careca."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Chip. He looks better.",
+   "pt": "Você vê Chip. Ele parece melhor."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a bald punk. He seems much recovered.",
+   "pt": "Você vê um punk careca. Ele parece bem recuperado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Ooh, my guts... ow, ow, ow.",
+   "pt": "Ai, minhas tripas... ai, ai, ai."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Duts?",
+   "pt": "Tripa?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Owie?",
+   "pt": "Dodói?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What's the matter with you?",
+   "pt": "Qual é o seu problema?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You're in pain? Ha ha ha.",
+   "pt": "Está com dor? Ha ha ha."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Do you have any information for me about my people?",
+   "pt": "Tem alguma informação pra mim sobre o meu povo?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oooh, my guts. I'm in pain. Please leave me alone.",
+   "pt": "Aiii, minhas tripas. Tô com dor. Me deixa em paz, por favor."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Okey-dokey.",
+   "pt": "Tá bom, tá bom."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What's the matter with me? I'll tell you: It's that I got drunk last week, started gambling with Lao Chou, and lost. I was so blind drunk that I bet my spleen.  Now he has it, and I need it back.",
+   "pt": "Qual é o meu problema? Vou te contar: enchi a cara semana passada, fui jogar com o Lao Chou e perdi. Eu tava tão chapado que apostei o meu baço.  Agora ele tá com o baço, e eu preciso dele de volta."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You SOLD your spleen?",
+   "pt": "Você VENDEU o seu baço?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "That's too bad.",
+   "pt": "Que pena."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What a dummy you must be.",
+   "pt": "Que anta você deve ser."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Yeah, well, I need some information instead of your bellyaching.",
+   "pt": "Tá, mas eu preciso de informação, não da sua choradeira."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "::he gasps for air:: Fuck you.",
+   "pt": "::ele puxa o ar com dificuldade:: Vai se foder."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "::he gasps for air:: Piss off.",
+   "pt": "::ele puxa o ar com dificuldade:: Vai se catar."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yeah, whatever.",
+   "pt": "Tá, que seja."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hey, I changed my mind. I want to help.",
+   "pt": "Ei, mudei de ideia. Quero ajudar."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Yeah, I sold it. I was drunk! Plus, I think Lao Chou slipped some Jet in my drink. I need my spleen back because I'm getting infections now.",
+   "pt": "É, vendi. Eu tava bêbado! Além disso, acho que o Lao Chou botou Jet na minha bebida. Preciso do meu baço de volta porque tô começando a pegar infecção."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hey, you lost it. It's your problem. You deal with it.",
+   "pt": "Ei, você perdeu. O problema é seu. Se vire."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Well, hell, I'll take a look for it.",
+   "pt": "Bom, que diabos, vou procurar pra você."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Yes, it is. I need my spleen back because I'm getting infections now.",
+   "pt": "É, sim. Preciso do meu baço de volta porque tô começando a pegar infecção."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Hey, you lost it. It's your problem. You deal with it.",
+   "pt": "Ei, você perdeu. O problema é seu. Se vire."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Well, hell, I'll take a look for it.",
+   "pt": "Bom, que diabos, vou procurar pra você."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I really appreciate this. Go talk to Lao Chou, the merchant, and tell him I need my spleen back.",
+   "pt": "Valeu mesmo. Vai falar com o Lao Chou, o comerciante, e diz que eu preciso do meu baço de volta."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'll be back.",
+   "pt": "Eu volto."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'm Chip. And I'm in a lot of pain.",
+   "pt": "Eu sou o Chip. E tô com muita dor."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What's the matter with you?",
+   "pt": "Qual é o seu problema?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You're in pain? Ha ha ha.",
+   "pt": "Está com dor? Ha ha ha."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "That's too bad. So long.",
+   "pt": "Que pena. Até mais."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Information? I'm in pain and you want information?",
+   "pt": "Informação? Eu tô com dor e você quer informação?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "What's the matter with you?",
+   "pt": "Qual é o seu problema?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You're in pain? Ha ha ha.",
+   "pt": "Está com dor? Ha ha ha."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Have you found my spleen yet?",
+   "pt": "Já achou o meu baço?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Yes. Dr. Wong Yi Tze has it, and he'll give it back to you. Go talk to him about it.",
+   "pt": "Sim. O Dr. Wong Yi Tze está com ele e vai devolver. Vá falar com ele sobre isso."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yes. Go check out Dr. Wong's corpse.",
+   "pt": "Sim. Vá dar uma olhada no cadáver do Dr. Wong."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Kind of. Dr. Wong Yi Tze has it. He doesn't want to give it to me.",
+   "pt": "Mais ou menos. O Dr. Wong Yi Tze está com ele. Não quer me entregar."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I found out where it is, but I think Dr. Wong has eaten it.",
+   "pt": "Descobri onde está, mas acho que o Dr. Wong comeu."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "No, not yet. But I will.",
+   "pt": "Não, ainda não. Mas vou achar."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "No. Actually, I'm not looking.",
+   "pt": "Não. Na verdade, nem estou procurando."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "All right. ::pant:: Before I do, maybe we ought to set up a way to get it back in me. Talk to Dr. Fung about that, right? Thanks.",
+   "pt": "Beleza. ::ofega:: Antes disso, acho que a gente tem que dar um jeito de botar ele de volta em mim. Fala com o Dr. Fung sobre isso, pode ser? Valeu."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I really appreciate what you're doing for me. I won't forget it.",
+   "pt": "Valeu mesmo pelo que você tá fazendo por mim. Não vou esquecer."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No prob.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Dude, I can't really get places without a lot of effort.  If you can't help me, I'm screwed.",
+   "pt": "Cara, não consigo ir a lugar nenhum sem um baita esforço.  Se você não puder me ajudar, tô ferrado."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Fine. I'll go talk to Fung.",
+   "pt": "Tá. Vou falar com o Fung."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Fine. I don't give a crap about you anyway.",
+   "pt": "Tá. Não dou a mínima pra você mesmo."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "If you could do something about it... kill him, or talk some sense into him, or something... I'll die without it.",
+   "pt": "Se você pudesse fazer alguma coisa... matar o sujeito, ou botar juízo na cabeça dele, sei lá... vou morrer sem o baço."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I'll see what I can do.",
+   "pt": "Vou ver o que posso fazer."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Sorry, man... I think you're screwed. I can't help.",
+   "pt": "Foi mal, cara... acho que você está ferrado. Não posso ajudar."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "With no spleen, I'm going to die. Thanks for your help anyway.",
+   "pt": "Sem baço, eu vou morrer. Valeu pela ajuda mesmo assim."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I found it. Go over to Dr. Wong's place.",
+   "pt": "Achei. Vá até a casa do Dr. Wong."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Oh, I'll cover you. Get over to Fung's.",
+   "pt": "Ah, eu pago pra você. Vá até o Fung."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "No prob. Good luck.",
+   "pt": "Sem problema. Boa sorte."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Did you talk to Fung?",
+   "pt": "Falou com o Fung?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Yeah, and he says he'll stick it in you for free.",
+   "pt": "Sim, e ele disse que vai enfiar o baço de volta de graça."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Yeah, and he's charging me $1,000.",
+   "pt": "Sim, e ele vai me cobrar $1.000."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Wow. You have some serious connections. Come back in a day and I'll see what help I can give you.",
+   "pt": "Uau. Você tem uns contatos de peso. Volta daqui a um dia que eu vejo em que posso te ajudar."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You got it.",
+   "pt": "Pode deixar."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Can you cover me?",
+   "pt": "Você pode pagar pra mim?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Yeah, I suppose.",
+   "pt": "É, acho que sim."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I really appreciate this. Come back in a day and I'll see what help I can give you.",
+   "pt": "Valeu mesmo. Volta daqui a um dia que eu vejo em que posso te ajudar."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You better.",
+   "pt": "Acho bom."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I can't afford to do this on my own. I guess I'm going to die.",
+   "pt": "Não tenho como bancar isso sem ajuda. Acho que vou morrer."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Oh, fine, I'll cover you.",
+   "pt": "Ah, tá, eu pago pra você."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Tough. I'm broke.",
+   "pt": "Azar o seu. Estou sem grana."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I can't tell you how much better I feel. Now, what was it you wanted from me?",
+   "pt": "Nem sei dizer como me sinto melhor. Agora, o que é que você queria de mim?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "How do I run this boat?",
+   "pt": "Como faço este barco andar?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Where are my people? Do you know?",
+   "pt": "Onde está o meu povo? Você sabe?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I need some computer work done.",
+   "pt": "Preciso de um serviço de computador."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Nothing right now, thanks. Bye.",
+   "pt": "Nada por enquanto, valeu. Tchau."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Check with the Captain. He lives in the captain's office upstairs.",
+   "pt": "Vê com o Capitão. Ele mora na sala do capitão, lá em cima."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Thanks. More questions...",
+   "pt": "Valeu. Mais perguntas..."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Word has it they got taken west, across the water. Your best bet in getting there is getting this tub running.",
+   "pt": "Dizem que foram levados pro oeste, pro outro lado do mar. A sua melhor chance de chegar lá é botar esta banheira pra andar."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Thanks. More questions...",
+   "pt": "Valeu. Mais perguntas..."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Computer work? If you can't get it from the Shi or the Hubologists, you'll want to talk to Badger. He's a whiz.",
+   "pt": "Serviço de computador? Se não conseguir com os Shi nem com os hubologistas, fala com o Badger. Ele é fera."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Thanks. More questions...",
+   "pt": "Valeu. Mais perguntas..."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Shit. Talk to the Hubologists or the Shi. With Badger dead, I have no idea.",
+   "pt": "Merda. Fala com os hubologistas ou com os Shi. Com o Badger morto, não faço ideia."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Thanks. More questions...",
+   "pt": "Valeu. Mais perguntas..."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Scumbag.",
+   "pt": "Canalha."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "You're going to need some painkillers.",
+   "pt": "Você vai precisar de uns analgésicos."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Dirtball. I'm going to work you over.",
+   "pt": "Verme. Vou acabar com você."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "You see a bald punk.",
+   "pt": "Você vê um punk careca."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "You see Chip. He appears to be in a lot of pain.",
+   "pt": "Você vê Chip. Ele parece estar com muita dor."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "You see a bald punk. He is holding his side and gasping in pain.",
+   "pt": "Você vê um punk careca. Ele segura a lateral do corpo e arfa de dor."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "All right. I will talk to Fung.",
+   "pt": "Tudo bem. Vou falar com o Fung."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Any more luck with my spleen?",
+   "pt": "Alguma sorte com o meu baço?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Yeah, and he wanted $1000 - but I paid for it.",
+   "pt": "Sim, e ele queria $1000 - mas eu paguei."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Thanks for all your help, buddy.",
+   "pt": "Valeu por toda a ajuda, parça."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Dude, I heard you found my spleen. Did you know to talk to Dr. Fung about putting it back in me?",
+   "pt": "Cara, ouvi dizer que você achou o meu baço. Você sabia que tem que falar com o Dr. Fung pra botar ele de volta em mim?"
+  }
+ ]
+}

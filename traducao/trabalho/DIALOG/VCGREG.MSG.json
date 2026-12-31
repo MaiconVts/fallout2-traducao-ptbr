@@ -1,0 +1,894 @@
+{
+ "arquivo": "DIALOG/VCGREG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Proconsul Gregory.",
+   "pt": "Você vê o Procônsul Gregory."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a grim-looking bureaucrat with a narrow face and thick eyebrows.",
+   "pt": "Você vê um burocrata de cara amarrada, rosto fino e sobrancelhas grossas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Proconsul Gregory.",
+   "pt": "Você vê o Procônsul Gregory."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a grim-looking bureaucrat with a narrow face and thick eyebrows.",
+   "pt": "Você vê um burocrata de cara amarrada, rosto fino e sobrancelhas grossas."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "For your act of bravery, you have been granted full access to Vault City. Oh... the First Citizen said she wanted to see you.",
+   "pt": "Pelo seu ato de bravura, você recebeu acesso total a Vault City. Ah... a Primeira Cidadã disse que queria te ver."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "An intruder! Guards! Guards!",
+   "pt": "Invasão! Guardas! Guardas!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Wh-?! A mutant! GUARDS! GUARDS!",
+   "pt": "O q-?! Um mutante! GUARDAS! GUARDAS!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Wh-? A ghoul! GUARDS! GUARDS!",
+   "pt": "O q-? Um necrótico! GUARDAS! GUARDAS!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Good day, Captain.",
+   "pt": "Bom dia, Comandante."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Vault City prevails, Captain.",
+   "pt": "Vault City prevalece, Comandante."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Good day, Citizen.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Vault City prevails, Citizen.",
+   "pt": "Vault City prevalece."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Lists, lists, lists... how I love lists!",
+   "pt": "Listas, listas, listas... como eu amo listas!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Compile form 5632 into the list server...",
+   "pt": "Compilar o formulário 5632 no servidor de listas..."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Make a list of lists 43A through 121B... then enter them into the List Archive...",
+   "pt": "Fazer uma lista das listas 43A até 121B... e depois lançar no Arquivo de Listas..."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "It's a beautiful day to be compiling lists.",
+   "pt": "Um lindo dia pra compilar listas."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Still need to finish these lists before I retire for the evening...",
+   "pt": "Ainda preciso terminar estas listas antes de me recolher por hoje..."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Come back in the morning. I should be done with these lists by then.",
+   "pt": "Volte de manhã. Até lá devo ter terminado estas listas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Filthy mutant...",
+   "pt": "Mutante imundo..."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I don't know how you became a Citizen. You're nothing but a mutant to me. If only someone would believe me...",
+   "pt": "Não sei como você conseguiu cidadania. Pra mim você não passa de uma criatura mutante. Se ao menos alguém acreditasse em mim..."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I don't know how you became Captain. You're nothing but a mutant to me. If only someone would believe me...",
+   "pt": "Não sei como você chegou a Comandante. Pra mim você não passa de uma criatura mutante. Se ao menos alguém acreditasse em mim..."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'm sorry... can I help you?",
+   "pt": "Com licença... posso ajudar?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hep yew.",
+   "pt": "Aju dar cê."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sair arrastando os pés"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Just looking around, thanks.",
+   "pt": "Só dando uma olhada, valeu."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Yet ANOTHER Servant that has strayed from his rounds?! I'll put Barkus on report if he keeps letting them wander about... now, you... Shoo! Shoo!",
+   "pt": "MAIS UM Serviçal que se desviou da ronda?! Vou denunciar o Barkus se ele continuar deixando essa gente perambular... agora, você... Xô! Xô!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "SHOOT yew? Ok-ay.",
+   "pt": "ATIRÁ no cê? Tá bão."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sair arrastando os pés"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "*Tchh* Those Servants seem to get stupider every day.",
+   "pt": "*Tsc* Esses Serviçais parecem ficar mais burros a cada dia."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I am Proconsul Gregory. Is the office you were looking for, or...?",
+   "pt": "Sou o Procônsul Gregory. É este o escritório que você procurava, ou...?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "\"Proconsul?\" What the hell is a \"Proconsul?\"",
+   "pt": "\"Procônsul\"? Que diabo é um \"Procônsul\"?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Just looking around, thanks.",
+   "pt": "Só dando uma olhada, valeu."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I am the ASSISTANT to the First Citizen. I schedule her appointments, administer the Citizenship test to potential applicants, and update all the lists on the Vault City server. No small task, I assure you.",
+   "pt": "Sou ASSISTENTE da Primeira Cidadã. Marco os compromissos dela, aplico o teste de cidadania a quem se candidata e atualizo todas as listas no servidor de Vault City. Não é pouca coisa, posso garantir."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "The Citizenship test?",
+   "pt": "O teste de cidadania?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Speaking of the Citizenship test, I want to take it again.",
+   "pt": "Falando no teste de cidadania, quero fazer de novo."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Can I ask you some questions?",
+   "pt": "Posso fazer umas perguntas?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I see. Well, I have to be going.",
+   "pt": "Entendi. Bom, preciso ir."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yes, there is the RIGHT way... you can become a Citizen by taking the Citizenship test.",
+   "pt": "Sim, existe o jeito CERTO... você pode conseguir cidadania fazendo o teste de cidadania."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Yes, I am responsible for administering the Citizenship test to anyone who wishes to become a Citizen of Vault City.",
+   "pt": "Sim, sou responsável por aplicar o teste de cidadania a quem quiser obter cidadania em Vault City."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "What is the test, exactly?",
+   "pt": "Como é o teste, exatamente?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I want to take the test again.",
+   "pt": "Quero fazer o teste de novo."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "What's the benefits of being a Citizen?",
+   "pt": "Quais são as vantagens de ter cidadania?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I see. Maybe we'll talk again later.",
+   "pt": "Entendi. Quem sabe a gente conversa de novo depois."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Benefits? Why, look around you... Vault City is the safest, richest city in all the wastes. Citizens receive free medical treatment, food and water is plentiful, and there is no crime or disease to speak of.",
+   "pt": "Vantagens? Ora, olhe em volta... Vault City é a cidade mais segura e rica de todos os Ermos. Quem tem cidadania recebe tratamento médico gratuito, há comida e água em abundância e não existe crime nem doença dignos de nota."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "What is the test exactly?",
+   "pt": "Como é o teste, exatamente?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Sounds good. I'd like to take the test again.",
+   "pt": "Parece bom. Gostaria de fazer o teste de novo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I see. Maybe we'll talk again later.",
+   "pt": "Entendi. Quem sabe a gente conversa de novo depois."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "It is a comprehensive exam, divided into several parts...advanced mathematics, spatial relations, deductive reasoning, language comprehension... oh, and there is also a thorough physical examination.",
+   "pt": "É um exame abrangente, dividido em várias partes... matemática avançada, relações espaciais, raciocínio dedutivo, compreensão de linguagem... ah, e há também um exame físico completo."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Wh... advanced math-ma-what? Uh, isn't there some object I can get or someone I can fight to get Citizenship?",
+   "pt": "O q... matema-o-quê avançada? Ãhn, não tem um objeto que eu possa pegar ou alguém em quem eu possa bater pra conseguir cidadania?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Sounds... complicated. Uh, can I take the test?",
+   "pt": "Parece... complicado. Ãhn, posso fazer o teste?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Sounds difficult. I'd like to take the test, if I can.",
+   "pt": "Parece difícil. Gostaria de fazer o teste, se possível."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Sounds elementary. I'd like to take this Citizenship Test.",
+   "pt": "Parece elementar. Gostaria de fazer esse teste de cidadania."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You aren't testing the subject's visual acuity or logic skills? Hmmm. Well, perhaps you would consider revising this test in the future... after I take it.",
+   "pt": "Vocês não testam a acuidade visual nem as habilidades de lógica? Hmmm. Bom, talvez fosse bom rever esse teste no futuro... depois que eu fizer."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I see. Can I ask you some other questions?",
+   "pt": "Entendi. Posso fazer outras perguntas?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Interesting. Thanks for your time.",
+   "pt": "Interessante. Valeu pelo seu tempo."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Well, if you finish that task for the First Citizen she will give you your Citizenship, not that you'd deserve it. I suppose she has her reasons.",
+   "pt": "Bom, se você terminar essa tarefa pra Primeira Cidadã, ela vai te dar a cidadania, não que você mereça. Suponho que ela tenha os motivos dela."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "No. If you wish to become a Citizen, you must take the test.",
+   "pt": "Não. Se quer obter cidadania, tem que fazer o teste."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "You disapprove of her offering me Citizenship for that?",
+   "pt": "Você desaprova ela me oferecer cidadania por isso?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I'll give the test a shot then.",
+   "pt": "Então vou tentar o teste."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I'll give the test again, then.",
+   "pt": "Então vou fazer o teste de novo."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Hmmm. Can I ask you some other questions?",
+   "pt": "Hmmm. Posso fazer outras perguntas?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Thanks for your time. Goodbye.",
+   "pt": "Valeu pelo seu tempo. Adeus."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You wish to take the test? Excellent, excellent! Nothing pleases me more than testing potential applicants...but I must warn you, the test is several hours long. Do you wish to take it now?",
+   "pt": "Quer fazer o teste? Excelente, excelente! Nada me agrada mais do que testar candidaturas... mas devo avisar: o teste dura várias horas. Quer fazer agora?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Well, anyone may take the test. I think in your case, however, it would be a waste of time... for both of us. Someone of your caliber is simply not Citizen material.",
+   "pt": "Bom, qualquer pessoa pode fazer o teste. Mas, no seu caso, acho que seria perda de tempo... pra nós dois. Gente do seu nível simplesmente não tem perfil pra cidadania."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Not now. Can I ask you some other questions?",
+   "pt": "Agora não. Posso fazer outras perguntas?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Maybe some other time.",
+   "pt": "Quem sabe outra hora."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I'd like to take the test anyway.",
+   "pt": "Gostaria de fazer o teste mesmo assim."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Just give me the damn test.",
+   "pt": "Me dá logo a porra do teste."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Forget it then. Can I ask you some other questions?",
+   "pt": "Então esquece. Posso fazer outras perguntas?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Whatever. I'm outta here.",
+   "pt": "Tanto faz. Tô indo."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Very well.",
+   "pt": "Muito bem."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Hmmm. Well, that is your right, though I doubt it will matter.",
+   "pt": "Hmmm. Bom, é um direito seu, embora eu duvide que vá fazer diferença."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Here are forms 5028, 6112, and the Pip Boy answer console. Please be sure to fill in each circle COMPLETELY. Now, if you would take a seat over here...",
+   "pt": "Aqui estão os formulários 5028, 6112 e o console de respostas do Pip-Boy. Por favor, não deixe de preencher cada círculo POR COMPLETO. Agora, se puder se sentar ali..."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tá certo."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Finished already? Are you certain you don't want to double-check your answers?",
+   "pt": "Já acabou? Tem certeza de que não quer conferir as respostas?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "All right, time's up. Let's see your form.",
+   "pt": "Muito bem, acabou o tempo. Vamos ver o seu formulário."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Already did. Here.",
+   "pt": "Já acabei. Toma."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Wait! Just a minute more... oh, forget it. Here.",
+   "pt": "Espera! Só mais um minuto... ah, deixa pra lá. Toma."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Hmmm... no, no... that's wrong... that's not right, either... a divide by zero error here... hmmm... needed to carry the two... oh my, your vocabulary is sadly lacking as well, I see.",
+   "pt": "Hmmm... não, não... isso está errado... isso também não está certo... um erro de divisão por zero aqui... hmmm... faltou levar o dois... minha nossa, o seu vocabulário também deixa muito a desejar, pelo que vejo."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Let's see... I see you missed spotting the sub-derivative equation...and you missed the essential meaning of paragraph seven, both parts...  and the pyramid in this diagram can be crossed eight times, not three.",
+   "pt": "Vejamos... vejo que você deixou passar a equação de subderivada... e perdeu o sentido essencial do parágrafo sete, as duas partes... e a pirâmide deste diagrama pode ser atravessada oito vezes, não três."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Well, the answers you DID manage to put down seem fine... it's the timeliness in which you took the test... and the glaring grammatical errors and...",
+   "pt": "Bom, as respostas que você CONSEGUIU escrever parecem corretas... é o tempo que levou pra fazer o teste... e os erros gramaticais gritantes e..."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "So...?",
+   "pt": "Então...?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Well, I regret to inform you I cannot grant you Citizenship at this time.",
+   "pt": "Bom, lamento informar que não posso conceder cidadania a você desta vez."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Frankly, you don't seem to have the intelligence necessary to grasp higher mathematics. ",
+   "pt": "Francamente, você não parece ter a inteligência necessária pra compreender a matemática superior. "
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "If I may say so, your grasp of spatial relations borders on imperceptive.",
+   "pt": "Se me permite, a sua noção de relações espaciais beira a falta de percepção."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "If I may say so, you don't seem to test well. Perhaps you'll have better luck next time.",
+   "pt": "Se me permite, você não parece se sair bem em testes. Quem sabe tenha mais sorte da próxima vez."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Maybe some other time then.",
+   "pt": "Então quem sabe outra hora."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Well, let's take a look... first, let's see if... oh, very good, I see you got that one, how about... why yes, you carried the two, very clever, very clever... but why did you... oh, you applied the derivative to #5... brilliant!",
+   "pt": "Bom, vamos dar uma olhada... primeiro, vamos ver se... ah, muito bem, vejo que acertou essa, e quanto a... ora, sim, você levou o dois, muito inteligente, muito inteligente... mas por que você... ah, você aplicou a derivada na #5... brilhante!"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Of COURSE it was brilliant.",
+   "pt": "É CLARO que foi brilhante."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Why... you've passed! Congratulations.",
+   "pt": "Ora... você passou! Parabéns."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Great. So I'm a Citizen?",
+   "pt": "Ótimo. Então agora tenho cidadania?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Well, we still have to perform the physical examination. Fortunately, I have all the equipment right here. You might want to take off your boots.",
+   "pt": "Bom, ainda temos que fazer o exame físico. Felizmente, tenho todo o equipamento aqui mesmo. Talvez queira tirar as botas."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "You... you have a sixth toe! You're a mutant! How dare you even TRY to become one of us... you... you abomination! Get out! Out! And never come back!",
+   "pt": "Você... você tem um sexto dedo no pé! É uma criatura mutante! Como ousa sequer TENTAR virar um de nós... sua... sua abominação! Fora! Fora! E não volte nunca mais!"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Here comes the part when I lose my patience and kill every Citizen in Vault City for the fun of it. Starting with you.",
+   "pt": "Agora vem a parte em que eu perco a paciência e mato todo mundo com cidadania em Vault City só por diversão. Começando por você."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "I'm leaving, I'm leaving!",
+   "pt": "Já vou, já vou!"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Your blood pressure looks good, no communicable diseases that I can find... congratulations, Citizen. Welcome to Vault City.",
+   "pt": "A sua pressão está boa, não encontrei nenhuma doença transmissível... parabéns pela cidadania. Boas-vindas a Vault City."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Thanks. It's good to be here.",
+   "pt": "Valeu. É bom estar aqui."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "You again. Can I help you?",
+   "pt": "Você de novo. Posso ajudar?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "I suppose... what is it you would like to know?",
+   "pt": "Suponho que sim... o que você quer saber?"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "What is it you do here again?",
+   "pt": "O que é mesmo que você faz aqui?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Can I take the Citizenship test?",
+   "pt": "Posso fazer o teste de cidadania?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Can I take the Citizenship test again?",
+   "pt": "Posso fazer o teste de cidadania de novo?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "What can you tell me about Gecko?",
+   "pt": "O que pode me contar sobre Gecko?"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Never mind. Maybe we'll talk again later.",
+   "pt": "Deixa pra lá. Quem sabe a gente conversa de novo depois."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Well, if you finish that task for the First Citizen she will give you your Citizenship, not that you'd deserve it. I suppose she has her reasons.",
+   "pt": "Bom, se você terminar essa tarefa pra Primeira Cidadã, ela vai te dar a cidadania, não que você mereça. Suponho que ela tenha os motivos dela."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Is there another way to become a Citizen?",
+   "pt": "Existe outra maneira de obter cidadania?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "You disapprove of her offering me Citizenship for that?",
+   "pt": "Você desaprova ela me oferecer cidadania por isso?"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Hmm. Goodbye.",
+   "pt": "Hmm. Adeus."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "It is not my place to question the First Citizen's actions.",
+   "pt": "Não cabe a mim questionar os atos da Primeira Cidadã."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Is there another way to become a Citizen?",
+   "pt": "Existe outra maneira de obter cidadania?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Never mind then.",
+   "pt": "Então deixa pra lá."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Gecko? It's a filthy shantytown to the north, inhabited by those creatures, those... \"ghouls.\" They're responsible for poisoning our groundwater, you know! It's an obvious act of terrorism against Vault City!",
+   "pt": "Gecko? É uma favela imunda ao norte, habitada por aquelas criaturas, aqueles... \"necróticos\". São eles que estão envenenando a nossa água subterrânea, sabia? É um evidente ato de terrorismo contra Vault City!"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "How are they poisoning the water?",
+   "pt": "Como eles estão envenenando a água?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Hmmm. Can I ask you some other questions?",
+   "pt": "Hmmm. Posso fazer outras perguntas?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Thank you, goodbye.",
+   "pt": "Valeu, adeus."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Their shantytown is built around the remains of an old atomic power plant... a plant they SOMEHOW started up again and that is now leaking radiation! Those creatures need to be driven out and that plant shut down!",
+   "pt": "A favela deles foi construída em volta dos restos de uma velha usina nuclear... uma usina que eles DE ALGUM JEITO botaram pra funcionar de novo e que agora está vazando radiação! Aquelas criaturas precisam ser expulsas e aquela usina, desligada!"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Hmmm. Can I ask you some other questions?",
+   "pt": "Hmmm. Posso fazer outras perguntas?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Thanks for the information. Goodbye.",
+   "pt": "Valeu pela informação. Adeus."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "You have passed the Citizenship test and become a Citizen of Vault City.",
+   "pt": "Você passou no teste de cidadania e agora tem cidadania em Vault City."
+  }
+ ]
+}

@@ -1,0 +1,999 @@
+{
+ "arquivo": "DIALOG/HCDOC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a wizened old man wearing a doctor’s coat. ",
+   "pt": "Você vê um velho encarquilhado de jaleco de médico. "
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Doc Holliday.",
+   "pt": "Você vê Doc Holliday."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a wizened old man in a slightly bloody doctor’s coat. The man radiates an air of\r\n knowledge. He also seems slightly sickly.",
+   "pt": "Você vê um velho encarquilhado num jaleco de médico levemente ensanguentado. O homem irradia um ar de sabedoria. Também parece um pouco doente."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "::wheeze:: Hi there. I’m Doc Holliday. How can I help you?",
+   "pt": "::chiado:: Olá. Eu sou Doc Holliday. Como posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Now what do you want?",
+   "pt": "E agora, o que você quer?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Ouchie!",
+   "pt": "Dodói!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I’m hurt and need healing.",
+   "pt": "Me machuquei e preciso de tratamento."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "One of my friends is hurt and needs healing.",
+   "pt": "Alguém do meu grupo está ferido e precisa de tratamento."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Tell me about the town.",
+   "pt": "Me fale sobre a cidade."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Any gossip?",
+   "pt": "Alguma fofoca?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Just sell me some stimpacks.",
+   "pt": "Só me venda uns Stimpaks."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Forget it. Sorry.",
+   "pt": "Esquece. Foi mal."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Let me take a look at that. I can heal you, but it’ll cost.",
+   "pt": "Deixa eu dar uma olhada nisso. Posso te curar, mas vai custar."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Yes, I can heal this… ::wheeze:: for a price.",
+   "pt": "Sim, posso curar isso... ::chiado:: por um preço."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What do I do here? You’re in a hospital. I’m wearing a doctor’s coat. I’m covered with blood.\r\n There are sharp, pointy things lying all around. Either I’m a successful killer or a fair doctor. Take your pick.",
+   "pt": "O que eu faço aqui? Você está num hospital. Estou usando um jaleco de médico. Estou coberto de sangue. Há coisas pontudas e afiadas espalhadas por todo lado. Ou sou um assassino bem-sucedido ou um médico razoável. Escolha."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I guess I can call you a doctor.",
+   "pt": "Acho que posso chamar você de médico."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Don’t get smart with me, old man.",
+   "pt": "Não banque o engraçadinho comigo, velhote."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "A really good doctor wouldn’t be getting blood all over himself.",
+   "pt": "Um médico bom de verdade não se sujaria todo de sangue."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Let’s see. I was born here years ago. Place was just getting started. I picked up when I was a\r\n teen and tooled around the place for a while. Met a woman. Fell in love. She died of sickness. I\r\n decided then that I was going to become a doctor.",
+   "pt": "Deixa ver. Nasci aqui faz anos. O lugar estava só começando. Fui embora na adolescência e rodei por aí um tempo. Conheci uma mulher. Me apaixonei. Ela morreu de doença. Decidi então que ia ser médico."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Yeah? Go on.",
+   "pt": "É? Continua."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "We were talking about Broken Hills, not your history.",
+   "pt": "A gente estava falando de Broken Hills, não da sua história."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You’d be surprised what people say when they’re in pain.",
+   "pt": "Você se surpreenderia com o que as pessoas dizem quando estão com dor."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Oh yeah? Like what?",
+   "pt": "É mesmo? Tipo o quê?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I changed my mind. I’d rather ask other questions.",
+   "pt": "Mudei de ideia. Prefiro fazer outras perguntas."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "That’ll cost you $50.",
+   "pt": "Isso vai te custar $50."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "For wounds like that, you’ll be losing $100.",
+   "pt": "Pra ferimentos assim, você vai perder $100."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "That looks like it must have hurt. Going to hurt your wallet, too... $150.",
+   "pt": "Isso parece que deve ter doído. Vai doer no bolso também... $150."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Ouch! You’re going to need some serious patching. $200.",
+   "pt": "Ai! Você vai precisar de um remendo sério. $200."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Whew… friend, this is going to hurt you a lot. $300 and you’re good as new.",
+   "pt": "Ufa... camarada, isso vai te doer bastante. $300 e você fica novo em folha."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "He should be okay after a little help from me… ::wheeze:: to the tune of $50.",
+   "pt": "Ele deve ficar bem depois de uma ajudinha minha... ::chiado:: pela bagatela de $50."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You been seeing some action? I remember back when I was a little spitfire. Got plenty of holes\r\n in me, too. This misadventure will cost you $100.",
+   "pt": "Andou em combate, é? Lembro de quando eu era um pestinha esquentado. Também levei um monte de buracos. Essa desventura vai te custar $100."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Kid, do you take care of your friends? ::cough:: If you’re going to take care of this friend,\r\n you’ll need to pay $150.",
+   "pt": "Menino, você cuida dos seus amigos? ::tosse:: Se vai cuidar deste amigo, vai ter que pagar $150."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You must be pretty good to inspire loyalty like this from your friends. I hope you’re good...\r\nbecause this is going to cost ::cough:: $200.",
+   "pt": "Você deve ter muito valor pra inspirar tanta lealdade nos amigos. Tomara que tenha como pagar... porque isso vai custar ::tosse:: $200."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Ouch! I’ll need to put a cast on that or something. For my extensive medical knowledge, you’ll\r\n be parting with $300.",
+   "pt": "Ai! Vou ter que engessar isso ou coisa assim. Pelo meu vasto conhecimento médico, você vai se despedir de $300."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I’ll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Friend, you don’t have that kind of money. I can sell you some stimpacks if you like, but with\r\n the healing you’re looking for, you can’t afford what I can afford to give you.",
+   "pt": "Camarada, você não tem esse dinheiro todo. Posso te vender uns Stimpaks se quiser, mas pro tratamento que você quer, o que você pode pagar não cobre o que eu posso dar."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Give me the stimpacks.",
+   "pt": "Me dá os Stimpaks."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "It’s been a pleasure.",
+   "pt": "Foi um prazer."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "That’s not acceptable.",
+   "pt": "Isso não é aceitável."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "How about this?",
+   "pt": "Que tal isto?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "It’s all I want to offer. So long.",
+   "pt": "É tudo o que quero oferecer. Até mais."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "::wheeze:: Are you hurt? Let me take a look at that. Do you have money?",
+   "pt": "::chiado:: Se machucou? Deixa eu dar uma olhada. Você tem dinheiro?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Mo-ney?",
+   "pt": "Din-nheiro?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "‘Es!",
+   "pt": "'Im!"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Let me take a look at your bag. (he looks through your bag and takes something) Okay. Now, this\r\n may hurt a little bit.",
+   "pt": "Deixa eu olhar a sua bolsa. (ele revira a sua bolsa e pega alguma coisa) Pronto. Agora, isso pode doer um pouquinho."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Hurt?",
+   "pt": "Dói?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Yes. Now… There! We’re done. Good luck to you, okay? Don’t get hurt!",
+   "pt": "Sim. Agora... Pronto! Terminamos. Boa sorte, viu? Não vá se machucar!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Tanks!",
+   "pt": "Bigado!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "That’s right. I’m a doctor. Good to see that intelligence is alive and well in the post-nuclear\r\n world.",
+   "pt": "Isso mesmo. Sou médico. Bom ver que a inteligência está viva e passa bem no mundo pós-nuclear."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Ha! And it’s kicking around inside the body of a 70-year-old man!",
+   "pt": "Ha! E está dando pulos dentro do corpo de um homem de 70 anos!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I don’t want to be taking shit from you, old man.",
+   "pt": "Não quero ouvir merda sua, velhote."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Ummm.. Yeah. I had more questions.",
+   "pt": "Hmm.. É. Eu tinha mais perguntas."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Threaten the only doctor in town. Good thinking. ::cough:: Friend, if you want something, you\r\n can ask politely. Otherwise, get the hell out of my hospital.",
+   "pt": "Ameaçar o único médico da cidade. Bem pensado. ::tosse:: Camarada, se você quer alguma coisa, pode pedir com educação. Senão, saia já do meu hospital."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Bite me, old man. Get ready to die.",
+   "pt": "Vai se ferrar, velhote. Prepare-se pra morrer."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Yeah. Whatever.",
+   "pt": "Tá. Que seja."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Sorry. Bad day.",
+   "pt": "Foi mal. Dia ruim."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I was just kidding around.",
+   "pt": "Eu só estava brincando."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Stripling,  you have a lot to learn about respect.",
+   "pt": "Fedelho, você tem muito que aprender sobre respeito."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Child, you have a lot to learn about humor.",
+   "pt": "Criança, você tem muito que aprender sobre humor."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Yeah, all right.",
+   "pt": "Tá, tudo bem."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Okay, you’ve pissed me off. Now you’re going to need to heal yourself.",
+   "pt": "Pronto, você me irritou. Agora vai ter que se curar por conta própria."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "(You can see a glint of laughter in his eyes behind his glasses.) Don’t see it too many other\r\n places these days. The young of the world, for example…",
+   "pt": "(Dá pra ver um brilho de riso nos olhos dele por trás dos óculos.) Não se vê isso em muitos outros lugares hoje em dia. Os jovens do mundo, por exemplo..."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Hey!",
+   "pt": "Ei!"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Old man, don’t push me.",
+   "pt": "Velhote, não me provoca."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "...are the repository of what our elders once knew...",
+   "pt": "...são o repositório do que os nossos anciãos um dia souberam..."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Yeah, yeah, yeah… I gotta go.",
+   "pt": "Tá, tá, tá... tenho que ir."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Relax, kid. Just joking around with you.",
+   "pt": "Relaxa, menino. Só estou brincando com você."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Yeah, I know. So… ummm… ",
+   "pt": "É, eu sei. Então... hmm... "
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "… and what we refuse to tell you little bastards! (he bursts out laughing) Kid, the next time\r\n you need to see me for some medical help, it’s on the house.",
+   "pt": "... e do que a gente se recusa a contar pra vocês, pestinhas! (ele cai na gargalhada) Menino, da próxima vez que precisar de ajuda médica comigo, é por conta da casa."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "I had some other questions.",
+   "pt": "Eu tinha outras perguntas."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Thanks. I’ll see you around.",
+   "pt": "Valeu. Te vejo por aí."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "You’re hurt? Let me fix that.",
+   "pt": "Você se machucou? Deixa eu dar um jeito nisso."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Umm…",
+   "pt": "Hmm..."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Thanks. See ya!",
+   "pt": "Valeu. Até mais!"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Who’s hurt? Oh, just line up and I'll take care of the lot of ya.",
+   "pt": "Quem se feriu? Ah, façam fila que eu cuido de todo mundo."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "One more thing…",
+   "pt": "Mais uma coisa..."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Thanks! Bye!",
+   "pt": "Valeu! Tchau!"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Surprisingly little. Sorry, but when I’m concentrating on healing someone, I don’t usually pay\r\n attention to their innermost secrets.",
+   "pt": "Surpreendentemente pouco. Desculpe, mas quando estou concentrado em curar alguém, não costumo prestar atenção nos segredos mais íntimos da pessoa."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Oh. Will you answer more questions?",
+   "pt": "Ah. Você responde mais perguntas?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "So then I traveled to San Francisco and studied under the Chinese there… an old gentleman by\r\n the name of Mr. Fung taught me everything I know about medicine. He also taught me some wisdom.",
+   "pt": "Então viajei até San Francisco e estudei com os chineses de lá... um senhor de idade chamado Sr. Fung me ensinou tudo o que sei de medicina. Também me ensinou um pouco de sabedoria."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "So then what happened?",
+   "pt": "E aí, o que aconteceu?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "And this ties into Broken Hills how?",
+   "pt": "E o que isso tem a ver com Broken Hills?"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "I’m getting to that! Kids these days… so impatient.",
+   "pt": "Já vou chegar lá! Essa garotada de hoje... tão impaciente."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Sorry. Go on.",
+   "pt": "Foi mal. Continua."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "This sucks. I’m outta here.",
+   "pt": "Que saco. Vou embora."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Then, I came back here and watched Marcus build the town from the shanties I remember from my\r\n youth into the \"sprawling metropolis\" you see before you. I saw people attracted by promises of\r\n wealth. I saw people grow up and die. I saw the currents of history.",
+   "pt": "Depois voltei pra cá e vi o Marcus transformar os barracos que eu lembrava da juventude na \"metrópole esparramada\" que você vê. Vi gente atraída por promessas de riqueza. Vi gente crescer e morrer. Vi as correntes da história."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "So that means…",
+   "pt": "Então isso quer dizer..."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "That means that I don’t know most of the new people these days. Most of my memories are just\r\n that -- memories.",
+   "pt": "Isso quer dizer que hoje em dia não conheço a maioria dos recém-chegados. Quase tudo que me lembro são só isso... lembranças."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Oh. Well, thanks for the story.",
+   "pt": "Ah. Bom, valeu pela história."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "You jerk! You made me wait that long for nothing?",
+   "pt": "Seu babaca! Me fez esperar esse tempo todo por nada?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "No, thank you for listening to me ramble. Next time you’re here and need healing, it’s on the\r\n house.",
+   "pt": "Não, eu que agradeço por ouvir as minhas divagações. Da próxima vez que vier aqui precisando de tratamento, é por conta da casa."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Thanks! So anyway…",
+   "pt": "Valeu! Mas então..."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Thanks. So long!",
+   "pt": "Valeu. Até mais!"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Yeah. Hope it was worth it! (he cackles)",
+   "pt": "É. Espero que tenha valido a pena! (ele gargalha)"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "No. Not really. Tell me something else.",
+   "pt": "Não. Na verdade, não. Me conta outra coisa."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "No. You shriveled old jerk. Bye.",
+   "pt": "Não. Seu velho babaca enrugado. Tchau."
+  },
+  {
+   "i": 123,
+   "n": 300,
+   "som": "",
+   "en": "Who would you like me to heal?",
+   "pt": "Quem você quer que eu cure?"
+  },
+  {
+   "i": 124,
+   "n": 301,
+   "som": "",
+   "en": "Vic.",
+   "pt": "Vic."
+  },
+  {
+   "i": 125,
+   "n": 302,
+   "som": "",
+   "en": "Myron.",
+   "pt": "Myron."
+  },
+  {
+   "i": 126,
+   "n": 303,
+   "som": "",
+   "en": "Marcus.",
+   "pt": "Marcus."
+  },
+  {
+   "i": 127,
+   "n": 304,
+   "som": "",
+   "en": "MacRae.",
+   "pt": "MacRae."
+  },
+  {
+   "i": 128,
+   "n": 305,
+   "som": "",
+   "en": "Sulik.",
+   "pt": "Sulik."
+  },
+  {
+   "i": 129,
+   "n": 306,
+   "som": "",
+   "en": "Lenny.",
+   "pt": "Lenny."
+  },
+  {
+   "i": 130,
+   "n": 307,
+   "som": "",
+   "en": "Cyberdog.",
+   "pt": "Cibercão."
+  },
+  {
+   "i": 131,
+   "n": 308,
+   "som": "",
+   "en": "Doc.",
+   "pt": "Doc."
+  },
+  {
+   "i": 132,
+   "n": 309,
+   "som": "",
+   "en": "Goris.",
+   "pt": "Goris."
+  },
+  {
+   "i": 133,
+   "n": 310,
+   "som": "",
+   "en": "Davin.",
+   "pt": "Davin."
+  },
+  {
+   "i": 134,
+   "n": 311,
+   "som": "",
+   "en": "Miria.",
+   "pt": "Miria."
+  },
+  {
+   "i": 135,
+   "n": 312,
+   "som": "",
+   "en": "Robobrain.",
+   "pt": "Robomente."
+  },
+  {
+   "i": 136,
+   "n": 313,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 137,
+   "n": 314,
+   "som": "",
+   "en": "You’re hurt? Let me fix that. I'll take care of your companions too.",
+   "pt": "Você se machucou? Deixa eu dar um jeito nisso. Vou cuidar do seu pessoal também."
+  },
+  {
+   "i": 138,
+   "n": 315,
+   "som": "",
+   "en": "There ya' go. All better.",
+   "pt": "Pronto. Tudo melhor."
+  },
+  {
+   "i": 139,
+   "n": 316,
+   "som": "",
+   "en": "[continue]",
+   "pt": "[continuar]"
+  },
+  {
+   "i": 140,
+   "n": 400,
+   "som": "",
+   "en": "Dogmeat.",
+   "pt": "Dogmeat."
+  },
+  {
+   "i": 141,
+   "n": 401,
+   "som": "",
+   "en": "K9.",
+   "pt": "K9."
+  }
+ ]
+}

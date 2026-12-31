@@ -1,0 +1,691 @@
+{
+ "arquivo": "DIALOG/GCLUMPY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a very glum-looking human.",
+   "pt": "Você vê um humano de cara muito amarrada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Lumpy, Skeeter’s friend and assistant.",
+   "pt": "Você vê Lumpy, amigo e assistente do Skeeter."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a very thin, saggy-eyed, and unhappy-looking human.",
+   "pt": "Você vê um humano muito magro, de olhos caídos e ar infeliz."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "You’re in worse shape than I am. Poor moron.",
+   "pt": "Você tá pior do que eu. Que dó, que anta."
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "I don’t have time enough to spend talking to morons.",
+   "pt": "Não tenho tempo pra ficar de papo com anta."
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "You ain’t much smarter than the brahmin I watch.",
+   "pt": "Você não é muito mais esperto que as brahmin que eu cuido."
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "You don’t quite have a full deck, do ya?",
+   "pt": "Tá faltando carta no seu baralho, hein?"
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "By God, you are just as dumb as you look.",
+   "pt": "Meu Deus, a sua burrice é do tamanho que parece."
+  },
+  {
+   "i": 8,
+   "n": 120,
+   "som": "",
+   "en": "Hello there. My name’s Lumpy.",
+   "pt": "Olá. Meu nome é Lumpy."
+  },
+  {
+   "i": 9,
+   "n": 121,
+   "som": "",
+   "en": "That’s sort of an unusual name. How did you come by it?",
+   "pt": "É um nome meio diferente. Como você arrumou ele?"
+  },
+  {
+   "i": 10,
+   "n": 122,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 11,
+   "n": 123,
+   "som": "",
+   "en": "That’s nice, Lumpy. Uh, I’ve got to be going now.",
+   "pt": "Que bom, Lumpy. Ahn, preciso ir agora."
+  },
+  {
+   "i": 12,
+   "n": 130,
+   "som": "",
+   "en": "Well, my real name’s John -- but everyone here just call me Lumpy.",
+   "pt": "Bom, meu nome de verdade é John -- mas todo mundo aqui me chama de Lumpy."
+  },
+  {
+   "i": 13,
+   "n": 131,
+   "som": "",
+   "en": "Why Lumpy?",
+   "pt": "Por que Lumpy?"
+  },
+  {
+   "i": 14,
+   "n": 132,
+   "som": "",
+   "en": "Well, who can blame them. Goodbye.",
+   "pt": "Bom, quem pode culpar eles. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 140,
+   "som": "",
+   "en": "Hello there. Ever notice that each brahmin has its own personality? Well, if you watch them as\r\n long as I have, you sure notice.",
+   "pt": "Olá. Já reparou que cada brahmin tem a sua personalidade? Bom, se você ficar olhando elas tanto tempo quanto eu, repara mesmo."
+  },
+  {
+   "i": 16,
+   "n": 141,
+   "som": "",
+   "en": "Yup. Downright fascinating. That’s what they are.",
+   "pt": "É. Fascinante de verdade. É isso que elas são."
+  },
+  {
+   "i": 17,
+   "n": 142,
+   "som": "",
+   "en": "Moo moos.",
+   "pt": "Muu-muus."
+  },
+  {
+   "i": 18,
+   "n": 143,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 19,
+   "n": 144,
+   "som": "",
+   "en": "That’s really interesting. Who are you?",
+   "pt": "Muito interessante. Quem é você?"
+  },
+  {
+   "i": 20,
+   "n": 145,
+   "som": "",
+   "en": "I’m curious about some things.",
+   "pt": "Estou curioso sobre umas coisas."
+  },
+  {
+   "i": 21,
+   "n": 146,
+   "som": "",
+   "en": "Nice to meet you, Lumpy. Goodbye.",
+   "pt": "Prazer, Lumpy. Tchau."
+  },
+  {
+   "i": 22,
+   "n": 150,
+   "som": "",
+   "en": "Hello there. You’re probably here to see Skeeter. I don’t really take care of the technical\r\n stuff. I’m just here to help out.",
+   "pt": "Olá. Você deve ter vindo ver o Skeeter. Eu não cuido muito da parte técnica. Só estou aqui pra ajudar."
+  },
+  {
+   "i": 23,
+   "n": 151,
+   "som": "",
+   "en": "Keeter. Heh, heh, heh.",
+   "pt": "Kíter. He, he, he."
+  },
+  {
+   "i": 24,
+   "n": 152,
+   "som": "",
+   "en": "Who’re you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 25,
+   "n": 153,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 26,
+   "n": 154,
+   "som": "",
+   "en": "I have some questions for you.",
+   "pt": "Tenho umas perguntas pra você."
+  },
+  {
+   "i": 27,
+   "n": 155,
+   "som": "",
+   "en": "Oh, okay. I’ll talk to Skeeter then. Thanks.",
+   "pt": "Ah, tá. Então vou falar com o Skeeter. Valeu."
+  },
+  {
+   "i": 28,
+   "n": 160,
+   "som": "",
+   "en": "Hello there. Since you’ve already invited yourself in -— what can I do for you?",
+   "pt": "Olá. Já que você se convidou a entrar -- o que posso fazer por você?"
+  },
+  {
+   "i": 29,
+   "n": 161,
+   "som": "",
+   "en": "Me hungry.",
+   "pt": "Mim com fome."
+  },
+  {
+   "i": 30,
+   "n": 162,
+   "som": "",
+   "en": "Uh, I was wondering where Skeeter is?",
+   "pt": "Ahn, queria saber onde está o Skeeter."
+  },
+  {
+   "i": 31,
+   "n": 163,
+   "som": "",
+   "en": "I have some questions for you.",
+   "pt": "Tenho umas perguntas pra você."
+  },
+  {
+   "i": 32,
+   "n": 164,
+   "som": "",
+   "en": "Oh, sorry. I didn’t mean to barge in. Goodbye.",
+   "pt": "Ah, desculpa. Não queria ir entrando assim. Tchau."
+  },
+  {
+   "i": 33,
+   "n": 170,
+   "som": "",
+   "en": "I guard the brahmin or help Skeeter in his workshop.",
+   "pt": "Eu vigio as brahmin ou ajudo o Skeeter na oficina dele."
+  },
+  {
+   "i": 34,
+   "n": 171,
+   "som": "",
+   "en": "Who’s Skeeter?",
+   "pt": "Quem é Skeeter?"
+  },
+  {
+   "i": 35,
+   "n": 172,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 36,
+   "n": 173,
+   "som": "",
+   "en": "I think that’s all I need to know for now. Goodbye, Lumpy.",
+   "pt": "Acho que é só isso que preciso saber por enquanto. Tchau, Lumpy."
+  },
+  {
+   "i": 37,
+   "n": 180,
+   "som": "",
+   "en": "Well, it’s sort of a joke. You see, they usually call people like you and me smoothskins. But I\r\n was treated so poorly by other Smoothskins down in Vault City that everyone here figured that I must\r\n be more lumpy than they are.",
+   "pt": "Bom, é meio que uma piada. Veja, costumam chamar gente como eu e você de pele lisa. Mas os outros peles lisas lá de Vault City me trataram tão mal que o povo aqui achou que eu devo ser mais \"lumpy\", cheio de calombo, do que eles."
+  },
+  {
+   "i": 38,
+   "n": 181,
+   "som": "",
+   "en": "Why were you treated poorly in Vault City?",
+   "pt": "Por que te tratavam mal em Vault City?"
+  },
+  {
+   "i": 39,
+   "n": 182,
+   "som": "",
+   "en": "That explains a lot. Goodbye.",
+   "pt": "Isso explica muita coisa. Tchau."
+  },
+  {
+   "i": 40,
+   "n": 190,
+   "som": "",
+   "en": "Well, Skeeter’s sort of a mechanic. He’ll take apart almost anything that you bring him. Gets\r\n most of them back together too, sooner or later. Sometimes things end up working better than they did\r\n before.",
+   "pt": "Bom, o Skeeter é meio que um mecânico. Ele desmonta quase qualquer coisa que você levar. E monta a maioria de volta também, cedo ou tarde. Às vezes a coisa acaba funcionando melhor do que antes."
+  },
+  {
+   "i": 41,
+   "n": 191,
+   "som": "",
+   "en": "Where can I find Skeeter?",
+   "pt": "Onde eu acho o Skeeter?"
+  },
+  {
+   "i": 42,
+   "n": 192,
+   "som": "",
+   "en": "Interesting. Let me ask you something else.",
+   "pt": "Interessante. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 43,
+   "n": 193,
+   "som": "",
+   "en": "I guess that’s all I need to know for now. Goodbye.",
+   "pt": "Acho que é só isso que preciso saber por enquanto. Tchau."
+  },
+  {
+   "i": 44,
+   "n": 200,
+   "som": "",
+   "en": "Well, they said I wasn’t human enough for them. I’m sorta radiation resistant -— perfect for\r\n here. But they didn’t like it. Treated me like dirt.",
+   "pt": "Bom, disseram que eu não era humano o bastante pra eles. Sou meio resistente à radiação -- perfeito pra cá. Mas eles não gostaram. Me trataram que nem lixo."
+  },
+  {
+   "i": 45,
+   "n": 201,
+   "som": "",
+   "en": "Really?",
+   "pt": "Sério?"
+  },
+  {
+   "i": 46,
+   "n": 210,
+   "som": "",
+   "en": "One day I just couldn’t take it anymore. I figured that dying out in the Wastes was better than\r\n living with those assholes in Vault City.",
+   "pt": "Um dia eu não aguentei mais. Achei que morrer lá nos Ermos era melhor do que viver com aqueles babacas de Vault City."
+  },
+  {
+   "i": 47,
+   "n": 211,
+   "som": "",
+   "en": "How’d you end up here, then?",
+   "pt": "E como você veio parar aqui?"
+  },
+  {
+   "i": 48,
+   "n": 220,
+   "som": "",
+   "en": "Well, a caravan from Broken Hills found me and brought me here. I’ve been here ever since. One\r\n thing about the ghouls here is that they care more about what kind of person you are inside. It’s like\r\n a big family.",
+   "pt": "Bom, uma caravana de Broken Hills me achou e me trouxe pra cá. Tô aqui desde então. Uma coisa dos necróticos daqui é que eles ligam mais pro tipo de pessoa que você é por dentro. É que nem uma grande família."
+  },
+  {
+   "i": 49,
+   "n": 221,
+   "som": "",
+   "en": "Broken Hills? Where are those?",
+   "pt": "Broken Hills? Onde é isso?"
+  },
+  {
+   "i": 50,
+   "n": 222,
+   "som": "",
+   "en": "Interesting. Let me ask you something else, though.",
+   "pt": "Interessante. Mas deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 51,
+   "n": 223,
+   "som": "",
+   "en": "It’s great that you’re happy here. Goodbye.",
+   "pt": "Que ótimo que você é feliz aqui. Tchau."
+  },
+  {
+   "i": 52,
+   "n": 224,
+   "som": "",
+   "en": "A family of freaks. I don’t think I want to hear anything else from you. Goodbye.",
+   "pt": "Uma família de aberrações. Acho que não quero ouvir mais nada de você. Tchau."
+  },
+  {
+   "i": 53,
+   "n": 230,
+   "som": "",
+   "en": "Broken Hills is where we get all the uranium that we need for the atomic reactor from. From what\r\n I understand, the uranium is mined by mutants down there. But they have humans trade the stuff for\r\n them.",
+   "pt": "É de Broken Hills que vem todo o urânio que a gente precisa pro reator atômico. Pelo que entendi, o urânio é minerado por mutantes lá. Mas eles botam humanos pra negociar o troço por eles."
+  },
+  {
+   "i": 54,
+   "n": 231,
+   "som": "",
+   "en": "Why do they have humans trade the stuff for them?",
+   "pt": "Por que eles botam humanos pra negociar o troço por eles?"
+  },
+  {
+   "i": 55,
+   "n": 240,
+   "som": "",
+   "en": "What do you want to know?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 56,
+   "n": 241,
+   "som": "",
+   "en": "Aren’t you the curious one? Well, okay. What do you want to know?",
+   "pt": "Você é de uma curiosidade, hein? Bom, tá. O que quer saber?"
+  },
+  {
+   "i": 57,
+   "n": 242,
+   "som": "",
+   "en": "What do you want to know now?",
+   "pt": "O que você quer saber agora?"
+  },
+  {
+   "i": 58,
+   "n": 243,
+   "som": "",
+   "en": "What’s all that junk in the yard?",
+   "pt": "O que é aquela tralha toda no quintal?"
+  },
+  {
+   "i": 59,
+   "n": 244,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 60,
+   "n": 245,
+   "som": "",
+   "en": "Who’s Skeeter?",
+   "pt": "Quem é Skeeter?"
+  },
+  {
+   "i": 61,
+   "n": 246,
+   "som": "",
+   "en": "Anything unusual going on around here?",
+   "pt": "Tem alguma coisa estranha acontecendo por aqui?"
+  },
+  {
+   "i": 62,
+   "n": 250,
+   "som": "",
+   "en": "Well, because they trade uranium to Vault City, too. Vault City treats anyone that’s not a pure\r\n strain human just like lepers. So, Broken Hills uses human traders. Some guy named Chad, I think.",
+   "pt": "Bom, porque eles vendem urânio pra Vault City também. Vault City trata todo mundo que não é humano puro que nem leproso. Então Broken Hills usa negociantes humanos. Um cara chamado Chad, eu acho."
+  },
+  {
+   "i": 63,
+   "n": 251,
+   "som": "",
+   "en": "Chad, huh? I’ll keep that in mind. Let me ask you something else.",
+   "pt": "Chad, é? Vou guardar isso. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 64,
+   "n": 252,
+   "som": "",
+   "en": "I guess that’s all I need to know for now. Goodbye.",
+   "pt": "Acho que é só isso que preciso saber por enquanto. Tchau."
+  },
+  {
+   "i": 65,
+   "n": 260,
+   "som": "",
+   "en": "Well, some of this junk is left over from when they were building the reactor -— before the war.\r\n The rest of this stuff? I just don’t know. Skeeter collects all kinds of stuff.",
+   "pt": "Bom, parte dessa tralha sobrou de quando estavam construindo o reator -- antes da guerra. O resto? Sei lá. O Skeeter coleciona todo tipo de coisa."
+  },
+  {
+   "i": 66,
+   "n": 261,
+   "som": "",
+   "en": "Who’s Skeeter?",
+   "pt": "Quem é Skeeter?"
+  },
+  {
+   "i": 67,
+   "n": 262,
+   "som": "",
+   "en": "Interesting. I have another question for you.",
+   "pt": "Interessante. Tenho outra pergunta pra você."
+  },
+  {
+   "i": 68,
+   "n": 263,
+   "som": "",
+   "en": "I guess that’s all I need to know. Goodbye.",
+   "pt": "Acho que é só isso que preciso saber. Tchau."
+  },
+  {
+   "i": 69,
+   "n": 270,
+   "som": "",
+   "en": "Well he’s right here. Just open your eyes and look around a bit. Sheesh.",
+   "pt": "Bom, ele tá bem aqui. É só abrir os olhos e olhar em volta. Ai, ai."
+  },
+  {
+   "i": 70,
+   "n": 271,
+   "som": "",
+   "en": "Well, Skeeter’s usually in his workshop. Just south of the unfinished reactor. Can’t almost\r\n never drag him out of there.",
+   "pt": "Bom, o Skeeter geralmente tá na oficina dele. Logo ao sul do reator inacabado. Quase nunca dá pra arrastar ele de lá."
+  },
+  {
+   "i": 71,
+   "n": 272,
+   "som": "",
+   "en": "Oh, thanks. Goodbye.",
+   "pt": "Ah, valeu. Tchau."
+  },
+  {
+   "i": 72,
+   "n": 273,
+   "som": "",
+   "en": "I don't know where Skeeter's been recently.",
+   "pt": "Não sei por onde o Skeeter andou ultimamente."
+  },
+  {
+   "i": 73,
+   "n": 280,
+   "som": "",
+   "en": "Well, I mostly stick to my business, but sometimes I think I hear things late at night.",
+   "pt": "Bom, eu mais fico na minha, mas às vezes acho que ouço umas coisas tarde da noite."
+  },
+  {
+   "i": 74,
+   "n": 281,
+   "som": "",
+   "en": "Hear things? Like what?",
+   "pt": "Ouve coisas? Tipo o quê?"
+  },
+  {
+   "i": 75,
+   "n": 282,
+   "som": "",
+   "en": "Aw, come on. You can tell me what you heard. I won’t tell anybody.",
+   "pt": "Ah, vai. Pode me contar o que você ouviu. Não conto pra ninguém."
+  },
+  {
+   "i": 76,
+   "n": 283,
+   "som": "",
+   "en": "Me too, but I figure they’re just voices inside my head.",
+   "pt": "Eu também, mas acho que são só vozes dentro da minha cabeça."
+  },
+  {
+   "i": 77,
+   "n": 290,
+   "som": "",
+   "en": "Well, I’m not sure, mind you. But I think I’ve heard people, at least I thought it was people.\r\n Coming and going from the reactor pit late at night.",
+   "pt": "Bom, não tenho certeza, veja bem. Mas acho que ouvi gente, pelo menos achei que fosse gente. Indo e vindo do poço do reator tarde da noite."
+  },
+  {
+   "i": 78,
+   "n": 291,
+   "som": "",
+   "en": "People? Every night?",
+   "pt": "Gente? Toda noite?"
+  },
+  {
+   "i": 79,
+   "n": 292,
+   "som": "",
+   "en": "Interesting. Let me ask you something else.",
+   "pt": "Interessante. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 80,
+   "n": 300,
+   "som": "",
+   "en": "I can’t tell you. People would think I’m nuts. Probably just the wind blowing through the junk,\r\n anyway.",
+   "pt": "Não posso te contar. Iam achar que pirei. Deve ser só o vento batendo na tralha, de qualquer jeito."
+  },
+  {
+   "i": 81,
+   "n": 301,
+   "som": "",
+   "en": "I tell you I didn’t hear anything. Now stop pestering me about it.",
+   "pt": "Tô dizendo que não ouvi nada. Agora para de me encher com isso."
+  },
+  {
+   "i": 82,
+   "n": 302,
+   "som": "",
+   "en": "Okay. Let me ask you something else, then.",
+   "pt": "Tá. Então deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 83,
+   "n": 310,
+   "som": "",
+   "en": "(Looks closely into your eyes) You hear voices inside your head? Do they tell you how much\r\n better you are than everyone else? Do they tell you that someday people will kneel before your\r\n greatness? (smiles and nods)",
+   "pt": "(Olha bem nos seus olhos) Você ouve vozes dentro da cabeça? Elas te dizem o quanto você é melhor que todo mundo? Te dizem que um dia as pessoas vão se ajoelhar diante da sua grandeza? (sorri e assente)"
+  },
+  {
+   "i": 84,
+   "n": 311,
+   "som": "",
+   "en": "Uh, no. Not really.",
+   "pt": "Ahn, não. Não muito."
+  },
+  {
+   "i": 85,
+   "n": 312,
+   "som": "",
+   "en": "Uh, yeah. Sure I do. Doesn’t everyone?",
+   "pt": "Ahn, é. Claro que ouço. Não é todo mundo?"
+  },
+  {
+   "i": 86,
+   "n": 320,
+   "som": "",
+   "en": "Good thing. I was really beginning to worry about you.",
+   "pt": "Ainda bem. Eu já tava começando a me preocupar com você."
+  },
+  {
+   "i": 87,
+   "n": 321,
+   "som": "",
+   "en": "Well, thanks for your concern. Let me ask you some questions.",
+   "pt": "Bom, valeu pela preocupação. Deixa eu te fazer umas perguntas."
+  },
+  {
+   "i": 88,
+   "n": 322,
+   "som": "",
+   "en": "Uh, yeah. Well, I think I need to be moving on. Goodbye.",
+   "pt": "Ahn, é. Bom, acho que preciso ir andando. Tchau."
+  },
+  {
+   "i": 89,
+   "n": 330,
+   "som": "",
+   "en": "I kinda had you pegged for that type when I first saw you, but I wasn’t sure. Get out of here,\r\n you frigging nutcase!",
+   "pt": "Some daqui, com esse miolo mole do cacete!"
+  },
+  {
+   "i": 90,
+   "n": 331,
+   "som": "",
+   "en": "Uh, yeah. Whatever. Goodbye.",
+   "pt": "Ahn, é. Tanto faz. Tchau."
+  },
+  {
+   "i": 91,
+   "n": 332,
+   "som": "",
+   "en": "Well, one of us is a nutcase -— I just think you’re confused as to which one of us it is.",
+   "pt": "Bom, um de nós tem um parafuso solto -- só acho que você está confundindo qual de nós é."
+  },
+  {
+   "i": 92,
+   "n": 340,
+   "som": "",
+   "en": "Well, I don’t know if they were people or what, but usually it’s just every couple of nights.\r\n Noises coming and going from the reactor pit. I don’t know what’s going on, and I don’t want to know,\r\n either.",
+   "pt": "Bom, não sei se era gente ou o quê, mas geralmente é só de duas em duas noites. Barulho indo e vindo do poço do reator. Não sei o que tá acontecendo, e também não quero saber."
+  },
+  {
+   "i": 93,
+   "n": 341,
+   "som": "",
+   "en": "I guess I can’t blame you. No telling what might be down there.",
+   "pt": "Acho que não dá pra te culpar. Vai saber o que tem lá embaixo."
+  },
+  {
+   "i": 94,
+   "n": 342,
+   "som": "",
+   "en": "Thanks for the information. Goodbye.",
+   "pt": "Valeu pela informação. Tchau."
+  },
+  {
+   "i": 95,
+   "n": 343,
+   "som": "",
+   "en": "Isn’t the reactor pit too radioactive for anything to live in it?",
+   "pt": "O poço do reator não é radioativo demais pra qualquer coisa viver ali?"
+  },
+  {
+   "i": 96,
+   "n": 350,
+   "som": "",
+   "en": "No, this part of the reactor wasn’t completed when the war started.",
+   "pt": "Não, essa parte do reator não tinha sido terminada quando a guerra começou."
+  },
+  {
+   "i": 97,
+   "n": 351,
+   "som": "",
+   "en": "Oh, I see. Hmm, tell me something else, then.",
+   "pt": "Ah, entendi. Hmm, então me conta outra coisa."
+  }
+ ]
+}

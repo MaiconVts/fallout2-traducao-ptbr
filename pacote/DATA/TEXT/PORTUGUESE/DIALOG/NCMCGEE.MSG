@@ -1,0 +1,180 @@
+# QUICK LOOK
+{100}{}{Você vê um homem idoso.}
+{101}{}{Você vê o Velho McGee.}
+
+# LOOK
+{150}{}{Você vê um homem idoso. Ele parece zangado e resmunga sozinho.}
+{151}{}{Você vê o Velho McGee. Ele parece zangado e resmunga sozinho.}
+
+# 1. FLOAT [McGEE = JACKPOT, MALE] (WTG)
+{200}{}{Seu fidumaégua! Ocê levô toda a minha sorte!}
+{201}{}{Vou te matá! Toma essa, seu saqueadô!}
+{202}{}{Tá achando que num tenho fibra, fedelho? Então vem!}
+{203}{}{Cachorro e fio duma cachorra!}
+{204}{}{Vou te tirá o fôlego, enfiá ele de volta, e depois chutá ele pra fora de novo.}
+{205}{}{Quer um pouco do Véio McGee, fedelho?}
+{206}{}{Já saquei a tua, seu boqueteiro de merda.}
+{207}{}{Vou te descê a lenha até ocê uivá.}
+{208}{}{Quer um pouco de mim, é isso? Vou te dá um jeito.}
+{209}{}{Vou te arrancá o couro, camarada.}
+{210}{}{Vou te capá que nem um brahmin.}
+
+# 2. FLOAT (McGEE = JACKPOT, FEMALE] (WTG)
+{225}{}{Sua puta de garrafa! Ocê robô a minha sorte!}
+{226}{}{Já saquei a tua, sua vagabundinha.}
+{227}{}{Tá querendo levá um murro, mocinha?}
+{228}{}{Vou te dá uns tapa, mocinha.}
+
+# 3. FLOAT (SLOT MACHINE) (WTG)
+{235}{}{Pedaço de bosta de brahmin dos diabo!}
+{236}{}{Bandido maneta da peste! Paga o véio McGee!}
+{237}{}{Para de segurá o do véio McGee, benzinho...}
+{238}{}{A casa tá contra mim de novo!}
+{239}{}{Vamo lá, menina, seja boazinha com o McGee...}
+{240}{}{Me dá um carinho, docinho.}
+{241}{}{Já pedi o pagamento, vamo logo!}
+{242}{}{Só mais uma puxada...}
+{243}{}{Vou PEGÁ minhas ficha dos diabo, nem que leve o ano todo...}
+{244}{}{Praga no teu couro, seu caça-níquel maneta!}
+{245}{}{Quem sabe hoje eu tenho uma chance...}
+{246}{}{O manhã tem que tê a cara mais bonita.}
+{247}{}{Hoje eu vou ganhá. A Dona Sorte diz que é quase certo.}
+{248}{}{::Bate na máquina::}
+
+# 4. FLOAT (McGEE WARNING] (WTG)
+{255}{}{Mexe na minha máquina de novo, e eu vejo teu couro apodrecê no Golgotha.}
+{256}{}{É melhor ocê ficá longe da minha máquina, se sabe o que é bom pra ocê...}
+
+# 5. FLOAT (McGEE BROKE] (WTG)
+{260}{}{Diacho! Tô liso de novo!}
+{261}{}{A casa tá contra mim de novo!}
+{262}{}{Tenho que arrumá mais umas ficha...}
+{263}{}{Máquina dos diabo! Fica engolindo todas as minha ficha...}
+
+# 6. FLOAT (McGEE APOLOGIZES] (WTG)
+{270}{}{Peço desculpa, visitante.  Que a sorte te acompanhe.}
+{271}{}{Desculpa que perdi a cabeça. O sol do deserto faz a gente dizê umas coisa feia.}
+{272}{}{::Toca um chapéu imaginário::}
+
+# 7. JACKPOT, ATTACK (WTG)
+{275}{}{}
+{276}{}{}
+{277}{}{Ocê! É ocê que ganhou o prêmio na MINHA máquina! A que eu venho jogando há *cinco ano maldito* e nunca tirei uma ficha dos diabo!}
+{278}{}{Hãnnn?}
+{279}{}{Agora, peraí...}
+
+# 8. JACKPOT, CHANCE TO TALK (7)
+{285}{}{Enfiei a economia da minha vida toda naquela vagabundinha maneta e ela nem me dava bom-dia. Aí chega OCÊ e leva tudo! }
+{286}{}{Já saquei a tua, seu boqueteiro de merda!}
+{287}{}{Já saquei a tua, sua vagabundinha de dez centavo!}
+{288}{}{Hã? Pequeno boqueteiro? Mim GRANDE boqueteiro}
+{289}{}{Hã? Cadê vagabunda? Mim ter moeda}
+{290}{}{Não mim boqueteiro. Mim }
+{291}{}{Não mim vagabunda. Mim }
+{292}{}{Calma, Sr. McGee. Podemos conversar sobre isso?}
+{293}{}{Calma, senhor. Podemos conversar sobre isso?}
+{294}{}{Olha, eu ganhei o dinheiro honestamente.}
+{295}{}{Espere um minuto. Que tal se eu te der o dinheiro que ganhei?}
+{296}{}{Boqueteiro? BOQUETEIRO?! Vovô, você vai precisar de cirurgia pra tirar a minha bota do rabo.}
+{297}{}{Vagabunda? VAGABUNDA? Vovô, você vai precisar de cirurgia pra tirar a minha bota do rabo.}
+{298}{}{Tanto faz. Estou indo.}
+
+# 9. JACKPOT, McGEE NEGOTIATING (8)
+{305}{}{Conversá?! CONVERSÁ?! Que DIABO a gente tem pra conversá, seu ladrão maldito!}
+{307}{}{Olha, eu ganhei o dinheiro honestamente, vovô. Não gostou? Problema SEU.}
+{309}{}{Ladrão? Vovô, é melhor cuidar da língua antes que eu a enfie goela abaixo.}
+{310}{}{Então esquece. Estou indo.}
+
+# 10. JACKPOT, McGEE COMBAT (8)
+{315}{}{Moleque, a gente não vai conversá PORRA nenhuma. A única coisa que ocê vai fazê é pegá bala.}
+{316}{}{Mocinha, a gente não vai conversá PORRA nenhuma. A única coisa que ocê vai fazê é pegá bala.}
+{317}{}{(Vai pegar o rifle e agarra o ar.) Hein? Cadê o meu rifle, diacho...?}
+{318}{}{Deixa eu te mostrar...}
+
+# 11. JACKPOT, SQUARE AND FAIR (8, 9)
+{325}{}{Honestamente, uma OVA! Moleque, ocê acaba de assiná a própria sentença de morte!}
+{326}{}{Honestamente, uma OVA! Mocinha, ocê acaba de assiná a própria sentença de morte!}
+
+# 12. RECOMPENSATE McGEE . . .? (8, 9)
+{335}{}{Quê? (Pisca.) Ocê tá falando de devolvê os meus ganho? Todas as 473 ficha?}
+{336}{}{Ahn, que tal 250 fichas?}
+{337}{}{Claro. Todas as 473 fichas. Toma.}
+{338}{}{Bom, ainda não dá. Não tenho tudo isso comigo.}
+{339}{}{Esquece. Estou indo.}
+
+# 13. GIVE McGEE BACK ½ (12)
+{345}{}{}
+{346}{}{}
+{347}{}{Hmmmmmm. Óia, então... isso num chega nem perto do que perdi naquela máquina, mas num parece um mau negócio, não. }
+{348}{}{Tá certo então, moleque. 250 ficha, e tá tudo resolvido direitinho.}
+{349}{}{Tá certo então, mocinha. 250 ficha, e tá tudo resolvido direitinho.}
+{350}{}{Tudo bem, então.}
+
+# 14. McGEE SAYS NO DICE (12, 9)
+{355}{}{Nem pensá, moleque. Vou pegá os meus ganho de volta agora mesmo.}
+{356}{}{Nem pensá, mocinha. Vou pegá os meus ganho de volta agora mesmo.}
+
+# 15. PAY McGEE BACK EVERYTHING (12)
+{365}{}{}
+{366}{}{}
+{367}{}{(Pisca enquanto as fichas mudam de mão.) Bom, óia... diacho, num sei o que dizê. }
+{368}{}{Foi muita bondade sua, menino... é, senhor. Eu...}
+{369}{}{Foi muita bondade sua, menina... é, moça. Eu...}
+{370}{}{Pois não?}
+
+# 16. TURN BACK ON McGEE (8, 12, 9)
+{375}{}{Num se ATREVA a me dá as costa, moleque!}
+{376}{}{Num se ATREVA a me dá as costa, mocinha!}
+
+# 17. McGEE INTRO (WTG)
+{385}{}{}
+{386}{}{}
+{387}{}{Hein? Que que ocê qué, moleque?}
+{388}{}{Hein? Que que ocê qué, mocinha?}
+{389}{}{Hein? Que diacho ocê qué agora, moleque?}
+{390}{}{Hein? Que diacho ocê qué agora, mocinha?}
+{391}{}{Quem tu}
+{392}{}{ quer jogar máquina}
+{393}{}{Sair andando}
+{394}{}{Quem é você?}
+{395}{}{O que está fazendo?}
+{396}{}{Se importa se eu der uma puxada?}
+{397}{}{Nada. Desculpe incomodar.}
+
+# 18. BOTHERING McGEE (17)
+{405}{}{(Uma série de símbolos gira no caça-níquel, e vem um *bzzzzt*.) Diaaacho! Máquina teimosa! Qualqué dia desses vou pegá minhas ficha de volta...}
+{407}{}{ ir agora! Tchaaau}
+{409}{}{Ahn... há quanto tempo está fazendo isso?}
+{410}{}{Deixa pra lá. Desculpe incomodar.}
+
+# 19. McGEE's REASON FOR LIVING (18)
+{415}{}{}
+{416}{}{}
+{417}{}{Vai fazê cinco ano... acho que qualqué dia desses essa máquina tem que quebrá, e quando quebrá... Mina de ouro! He-he!}
+{418}{}{Ahn, boa sorte pra você então.}
+{419}{}{Ótimo. A gente se fala depois então.}
+
+# 20. McGEE JEALOUS (17, 18)
+{425}{}{}
+{426}{}{}
+{427}{}{(Cara de desprezo.) Deixá ocê mexê na minha máquina? E me dá azar?! Nem que a vaca tussa! Some daqui!}
+{428}{}{Tudo bem, então...}
+
+# 21. RETARDED vs. McGEE (8)
+{435}{}{Anta babona dos diabo! Vou pegá aquele dinheiro de volta agora!}
+
+# 22. McGEE LOSES TEMPER, VOL. 56 (9, 12)
+{445}{}{Parece que vou tirá meu dinheiro do teu cadáver então, moleque! Se prepara pra comê chumbo!}
+{446}{}{Parece que vou tirá meu dinheiro do teu cadáver então, mocinha! Se prepara pra comê chumbo!}
+
+# 23. JACKPOT, ATTACK 2 (7)
+{455}{}{Enfiei a economia da minha vida toda naquela vagabundinha maneta e ela nem me dava bom-dia. Aí chega OCÊ e leva tudo!}
+
+# 24. PAY McGEE BACK EVERYTHING (15)
+{465}{}{O sol do deserto faz a gente dizê umas coisa muito feia, e peço desculpa aqui e agora. (Toca um chapéu imaginário em sinal de respeito.) }
+{466}{}{Que a sorte te acompanhe, senhor.}
+{467}{}{Que a sorte te acompanhe, moça.}
+{468}{}{Tudo bem, então. Desculpas aceitas.}
+
+# end lines
+{1290}{}{.}

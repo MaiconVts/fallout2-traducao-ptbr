@@ -1,0 +1,915 @@
+{
+ "arquivo": "DIALOG/VCRANDAL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Randal, the Chief Amenities Officer.",
+   "pt": "Você vê Randal, o Chefe de Comodidades."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a middle-aged man with thinning black hair.",
+   "pt": "Você vê um homem de meia-idade, de cabelo preto ralo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Randal, the Chief Amenities Officer.",
+   "pt": "Você vê Randal, o Chefe de Comodidades."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a middle-aged man with thinning black hair.",
+   "pt": "Você vê um homem de meia-idade, de cabelo preto ralo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Congratulations, ",
+   "pt": "Meus parabéns, "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Way to put those Enclave assh-... er, jerks, in their place!",
+   "pt": "Belo jeito de botar aqueles cuzões... hã, idiotas, do Enclave no lugar deles!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I heard you kicked some major tail down south. Way to go.",
+   "pt": "Ouvi dizer que você chutou uns bons traseiros lá no sul. Mandou bem."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "An intruder! Guards! Guards!",
+   "pt": "Um intruso! Guardas! Guardas!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Wh-?! A mutant! Guards!",
+   "pt": "O qu-?! Um mutante! Guardas!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Wh-? A ghoul! Guards!",
+   "pt": "O qu-? Um necrótico! Guardas!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Good day, Captain.",
+   "pt": "Bom dia, Comandante."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Vault City prevails, Captain.",
+   "pt": "Vault City prevalece, Comandante."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Good day, Citizen.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Vault City prevails, Citizen.",
+   "pt": "Vault City prevalece."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Need to send distribution charts to Sub-Amenities Offices A and B...",
+   "pt": "Preciso mandar os quadros de distribuição para os Subescritórios de Comodidades A e B..."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Need to compile the latest stock inventories and put them on the list server...",
+   "pt": "Preciso compilar os inventários de estoque mais recentes e colocar no servidor de listas..."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I miss DOS. This new operating system makes it harder to enter lists.",
+   "pt": "Que saudade do DOS. Este sistema operacional novo dificulta a inserção de listas."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "The First Citizen still needs those inventory lists...",
+   "pt": "A Primeira Cidadã ainda precisa daquelas listas de inventário..."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sorry, we're closed for the evening. Come back in the morning.",
+   "pt": "Desculpe, já fechamos por hoje. Volte pela manhã."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "We're closed. I'm just compiling these lists before I head home.",
+   "pt": "Estamos fechados. Só estou compilando estas listas antes de ir para casa."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hello there, stranger. Always a pleasure to see a new face. Name's Randal...I'm the Chief Amenities Officer. Need something?",
+   "pt": "Olá, visitante. É sempre um prazer ver um rosto novo. Meu nome é Randal... sou o Chefe de Comodidades. Precisa de alguma coisa?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Gechkk",
+   "pt": "Gechkk"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Nooooooooo-pe",
+   "pt": "Nãããããooo"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Well, it depends. What is this place?",
+   "pt": "Bem, depende. Que lugar é este?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Nothing today, actually.",
+   "pt": "Hoje nada, na verdade."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "A GECK? That's a Garden of Eden Creation Kit, a kind of gray suitcase looking thing, right? I haven't heard anyone mention one of those in... well, since... almost forever.",
+   "pt": "Um G.E.C.K.? É um Gerador do Éden Contido em Kit, um negócio com cara de maleta cinza, não é? Não ouço ninguém falar disso desde... bem, desde... quase uma eternidade."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "NEED Gechkkk",
+   "pt": "PRECISA Gechkkk"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Do you have one?",
+   "pt": "Você tem um?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Mind if I ask you something else?",
+   "pt": "Se importa se eu perguntar outra coisa?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Well, never mind then.",
+   "pt": "Bem, então deixa pra lá."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Hate to break it to you, friend, but we don't have ours anymore. Used it up to make Vault City...*poof.* All gone.",
+   "pt": "Sinto te dizer, mas não temos mais o nosso. Usamos tudo para construir Vault City... *puf.* Acabou."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "NEED Gechkkk.",
+   "pt": "PRECISA Gechkkk."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Oh...well, do you know of any place that might have one?",
+   "pt": "Ah... bem, você sabe de algum lugar que possa ter um?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Mind if I ask you something else?",
+   "pt": "Se importa se eu perguntar outra coisa?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Well, nevermind then.",
+   "pt": "Bem, então deixa pra lá."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Well, hmmm. Here's your problem, as I see it: the GECK's an old piece of tech... pre-war tech, in fact. You just can't \"find\" them anymore. They were only issued to Vaults.",
+   "pt": "Olha, hmmm. O seu problema, a meu ver, é o seguinte: o G.E.C.K. é uma tecnologia velha... de antes da guerra, aliás. Não dá mais para simplesmente \"achar\" um. Eles só foram entregues aos Refúgios."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "NEED Valt.",
+   "pt": "PRECISA Fúgio."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Do you know where I could find any other Vaults?",
+   "pt": "Sabe onde posso encontrar outros Refúgios?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Mind if I ask you something else?",
+   "pt": "Se importa se eu perguntar outra coisa?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Well, never mind then.",
+   "pt": "Bem, então deixa pra lá."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You could go scan the Vault Central Computer, see if it has any coordinates for any other Vaults. I doubt it, but no harm in checking.",
+   "pt": "Você podia vasculhar o Computador Central do Refúgio, ver se ele tem coordenadas de outros Refúgios. Duvido, mas não custa olhar."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Well, if you had access to our Vault Central Computer, you might be able to find some mention of some other Vaults. But only Citizens are allowed in the Vault.",
+   "pt": "Bem, se você tivesse acesso ao nosso Computador Central do Refúgio, talvez encontrasse alguma menção a outros Refúgios. Mas só quem tem Cidadania pode entrar no Refúgio."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Tanks",
+   "pt": "Brigado"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Mind if I ask you something else?",
+   "pt": "Se importa se eu perguntar outra coisa?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Hey there, welcome back. Anything I can do for you?",
+   "pt": "Opa, que bom ver você de volta. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Sure. What's on your mind?",
+   "pt": "Claro. O que manda?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Gechkk?",
+   "pt": "Gechkk?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "What is this place again?",
+   "pt": "Que lugar é este mesmo?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Do you happen to have a GECK in stock?",
+   "pt": "Por acaso você tem um G.E.C.K. em estoque?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Valerie over at the maintenance shed could use a new wrench and some pliers.",
+   "pt": "A Valerie, lá no galpão de manutenção, bem que precisa de uma chave inglesa nova e um alicate."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Councillor McClure said you'd have a... uh, hydro-magneto-thingie that I could have for the Gecko power plant.",
+   "pt": "O Conselheiro McClure disse que você teria um... hã, treco hidro-magnético que eu podia levar para a usina de Gecko."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Councillor McClure said you'd have a hydroelectric magnetosphere regulator in stock that I could have.",
+   "pt": "O Conselheiro McClure disse que você teria em estoque um Regulador Hidrelétrico de Magnetosfera que eu podia levar."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "The First Citizen sent me here to claim my reward.",
+   "pt": "A Primeira Cidadã me mandou aqui para buscar a minha recompensa."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Nothing today, actually.",
+   "pt": "Hoje nada, na verdade."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "This is the Amenities Office. Got your typical stock... basic living necessities, some books, \"how to\" manuals, some tools, stimpacks, medical supplies, this and that.",
+   "pt": "Este é o Escritório de Comodidades. Temos o estoque de sempre... itens básicos de sobrevivência, alguns livros, manuais de \"como fazer\", umas ferramentas, stimpaks, suprimentos médicos, isso e aquilo."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Sounds great. Can I see what you have in stock?",
+   "pt": "Parece ótimo. Posso ver o que você tem em estoque?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Do you have a GECK?",
+   "pt": "Você tem um G.E.C.K.?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Valerie over at the maintenance shed could use a new wrench and some pliers.",
+   "pt": "A Valerie, lá no galpão de manutenção, bem que precisa de uma chave inglesa nova e um alicate."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Councillor McClure said you'd have a... uh, hydro-magneto-thingie that I could have for the Gecko power plant.",
+   "pt": "O Conselheiro McClure disse que você teria um... hã, treco hidro-magnético que eu podia levar para a usina de Gecko."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Councillor McClure said you'd have a hydroelectric magnetosphere regulator in stock that I could have.",
+   "pt": "O Conselheiro McClure disse que você teria em estoque um Regulador Hidrelétrico de Magnetosfera que eu podia levar."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "The First Citizen sent me here to claim my reward.",
+   "pt": "A Primeira Cidadã me mandou aqui para buscar a minha recompensa."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Mind if I ask you some other questions?",
+   "pt": "Se importa se eu fizer outras perguntas?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I may be back some other time.",
+   "pt": "Talvez eu volte outra hora."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Well, sorry to break it to you, but I'm only authorized to do transactions with Citizens. No offense to you, but it's the rule, you know? You might try Happy Harry's out in the Courtyard.",
+   "pt": "Bem, sinto dizer, mas só tenho autorização para negociar com Cidadãos. Nada pessoal, mas é a regra, sabe? Você pode tentar o Happy Harry's, lá no Pátio."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Well, sorry to break it to you, but I'm only authorized to do transactions with Citizens. No offense to you, but it's the rule, you know? You might try Happy Harry's out in the Courtyard.",
+   "pt": "Bem, sinto dizer, mas só tenho autorização para negociar com Cidadãos. Nada pessoal, mas é a regra, sabe? Você pode tentar o Happy Harry's, lá no Pátio."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "How can I become a Citizen?",
+   "pt": "Como consigo a Cidadania?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "But... uh, I am a Citizen. Don't you remember me?",
+   "pt": "Mas... hã, eu tenho Cidadania. Não lembra de mim?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Look, my money's just as good as any Citizen's.",
+   "pt": "Olha, o meu dinheiro vale tanto quanto o de qualquer Cidadão."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Councillor McClure said you'd have a hydroelectric magentosphere regulator in stock that I could have.",
+   "pt": "O Conselheiro McClure disse que você teria em estoque um Regulador Hidrelétrico de Magnetosfera que eu podia levar."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "The First Citizen sent me here to claim my reward.",
+   "pt": "A Primeira Cidadã me mandou aqui para buscar a minha recompensa."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Mind if I ask you some other questions?",
+   "pt": "Se importa se eu fizer outras perguntas?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Fine. Goodbye.",
+   "pt": "Beleza. Tchau."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You can take the Citizenship test. Proconsul Gregory gives it to any Outsider who wants to become a Citizen. You should probably talk to First Citizen Lynette first, though. She kind of runs the show around here.",
+   "pt": "Você pode fazer o teste de Cidadania. O Procônsul Gregory aplica o teste a qualquer pessoa de fora que queira a Cidadania. Mas é bom falar com a Primeira Cidadã Lynette antes. É meio que ela quem manda por aqui."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "All right. Where is she?",
+   "pt": "Tudo bem. Onde ela está?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I see. Mind if I ask you another question?",
+   "pt": "Entendo. Se importa se eu perguntar outra coisa?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Thanks for the information. I'll go look for her.",
+   "pt": "Valeu pela informação. Vou procurar por ela."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "She's in the Council Building... head out the building here, make a right, and keep heading down the street past the park. You should run right smack into it.",
+   "pt": "Ela fica no Prédio do Conselho... saia deste prédio, vire à direita e siga rua abaixo, passando o parque. Você vai dar de cara com ele."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I see. Mind if I ask you another question?",
+   "pt": "Entendo. Se importa se eu perguntar outra coisa?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Thanks for the information. I'll go look for her.",
+   "pt": "Valeu pela informação. Vou procurar por ela."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Really? Can't say I recall you. You got any papers on you? Might clear up the matter.",
+   "pt": "Sério? Não posso dizer que me lembro de você. Está com algum documento aí? Talvez esclareça a questão."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "No, I don't have them on me right now.",
+   "pt": "Não, não estou com eles agora."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Yes. Here you go.",
+   "pt": "Estou. Aqui está."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Never mind. I'll talk to you later.",
+   "pt": "Deixa pra lá. Depois a gente se fala."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Well, let me run it through the reader here, and we'll just make sure everything's on the up and up. Won't take but a moment.",
+   "pt": "Bom, deixa eu passar no leitor aqui, só para garantir que está tudo nos conformes. É rapidinho."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Wh-?! Whoa! Give those papers back!",
+   "pt": "O qu-?! Opa! Devolva esses documentos!"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Uh... actually, I don't have time to buy anything right now. Let me have the papers back, and I'll be on my way.",
+   "pt": "Hã... na verdade, não tenho tempo de comprar nada agora. Me devolva os documentos, e eu sigo o meu caminho."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "All right. I'm sure everything's in order.",
+   "pt": "Tudo bem. Tenho certeza de que está tudo em ordem."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Well... uh, all right.",
+   "pt": "Bem... hã, tudo bem."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Mind if I ask you some questions?",
+   "pt": "Se importa se eu fizer umas perguntas?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "I'll see you later.",
+   "pt": "Até mais tarde."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Everything checks out. Here's your papers back. What can I do for you?",
+   "pt": "Tudo certo. Aqui estão os seus documentos. O que posso fazer por você?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Let me see what you have in stock.",
+   "pt": "Deixa eu ver o que você tem em estoque."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Actually, do you mind if I ask you some questions instead?",
+   "pt": "Na verdade, se importa se eu fizer umas perguntas em vez disso?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Nothing today, actually.",
+   "pt": "Hoje nada, na verdade."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "So... you're Citizen ",
+   "pt": "Então... o nome na Cidadania é "
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Yeah, he said you'd be stopping by... ",
+   "pt": "É, ele disse que você ia passar aqui... "
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Actually, never mind, I'll come back later for it.",
+   "pt": "Na verdade, deixa pra lá, volto depois para buscar."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Okay, here you go. One Hy-Mag. Kinda looks like a lava lamp, doesn't it? Oh, don't drop it... it's pretty fragile.",
+   "pt": "Pronto, aqui está. Um Hy-Mag. Parece meio uma luminária de lava, né? Ah, não deixa cair... é bem frágil."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Say, what else do you have in stock?",
+   "pt": "Escuta, o que mais você tem em estoque?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Mind if I ask you some questions?",
+   "pt": "Se importa se eu fizer umas perguntas?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Thanks. I might stare at this for a few hours before taking it to the Gecko plant.",
+   "pt": "Valeu. Acho que vou ficar olhando para isto por umas horas antes de levar para a usina de Gecko."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Got it. Thanks for the part.",
+   "pt": "Peguei. Valeu pela peça."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Yeah, the First Citizen said you'd be stopping by... Captain. (Winks.) Let me tell you, Captain, you've got a BEAUTY waiting for you.",
+   "pt": "É, a Primeira Cidadã disse que você ia passar aqui... Comandante. (Pisca.) Vou te contar, Comandante: tem uma BELEZINHA esperando por você."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Yeah, the First Citizen said you'd be stopping by. Well, let me tell you, friend, you got a BEAUTY waiting for you.",
+   "pt": "É, a Primeira Cidadã disse que você ia passar aqui. Vou te contar: tem uma BELEZINHA esperando por você."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "What is it?",
+   "pt": "O que é?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Actually, keep it for me. I'll pick it up later.",
+   "pt": "Na verdade, guarde para mim. Pego depois."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Nothing less than a Heckler and Koch G11, one of the best assault weapons ever made...(hefts weapon, passes it to you)...fires a 4.7 mm caseless cartridge, 50-round magazine. When it talks, people listen.",
+   "pt": "Nada menos que um Heckler and Koch G11, uma das melhores armas de assalto já feitas... (sopesa a arma e passa para você)... dispara munição 4,7 mm sem estojo, pente de 50 tiros. Quando ela fala, o povo escuta."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "I'll bet. Thanks.",
+   "pt": "Aposto que sim. Valeu."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "No problem. Plus, here... have a couple of frag grenades on me. Consider it my thanks for wiping out those raiders.",
+   "pt": "Sem problema. E olha... leva também umas granadas de fragmentação por minha conta. É o meu agradecimento por ter acabado com aqueles saqueadores."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Great. Can I see what else you have in stock?",
+   "pt": "Ótimo. Posso ver o que mais você tem em estoque?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Thanks. I'll put them to good use.",
+   "pt": "Valeu. Vou fazer bom uso delas."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "That'll do it for you, then?",
+   "pt": "Então é só isso?"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Mind if I ask you some other questions?",
+   "pt": "Se importa se eu fizer outras perguntas?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Yeah, that'll be it for today.",
+   "pt": "É, por hoje é só."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Yeah, I know. I'm still waiting for the requisition lists to clear the server, but it's going to be a while. Don't know what to say. Things just take time.",
+   "pt": "É, eu sei. Ainda estou esperando as listas de requisição passarem pelo servidor, mas vai demorar. Não sei o que dizer. As coisas levam tempo."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "I see. Mind if I ask you some other questions?",
+   "pt": "Entendo. Se importa se eu fizer outras perguntas?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Maybe I can go find those tools somewhere else, then.",
+   "pt": "Então talvez eu possa procurar essas ferramentas em outro lugar."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": ", huh? Wait one minute, and I'll go get you the Hydroelectric Magneto...uh, the Hy-Mag.",
+   "pt": ", é isso? Espere um minuto, que vou buscar o Regulador Hidrelétrico de Magneto... hã, o Hy-Mag."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": ", right? Wait one minute, and I'll go get you the Hydroelectric Magneto...uh, the Hy-Mag.",
+   "pt": ", certo? Espere um minuto, que vou buscar o Regulador Hidrelétrico de Magneto... hã, o Hy-Mag."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "[continue]",
+   "pt": "[continuar]"
+  }
+ ]
+}

@@ -1,0 +1,803 @@
+{
+ "arquivo": "DIALOG/WSTERM4C.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A computer terminal.",
+   "pt": "Um terminal de computador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Bio Storage Control Terminal.",
+   "pt": "Terminal de Controle do Armazenamento Biológico."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You are unable to read what's on the monitor.",
+   "pt": "Você não consegue ler o que está no monitor."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Bio Storage Facility\r\n                                              Main Menu\r\n                                                            Retrieve\r\n                                                                Store",
+   "pt": "Instalação de Armazenamento Biológico\r\n                                              Menu Principal\r\n                                                            Recuperar\r\n                                                                Armazenar"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Retrieve",
+   "pt": "Recuperar"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Store",
+   "pt": "Armazenar"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "[You are unable to read what's on the monitor.]",
+   "pt": "[Você não consegue ler o que está no monitor.]"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "This terminal is Out of Order\r\n                                Please contact network administrator for further details.",
+   "pt": "Este terminal está Fora de Operação\r\n                                Contate a administração da rede para mais detalhes."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Urg",
+   "pt": "Urg"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Main Retrieval Menu\r\n                                                  Virus\r\n                                                              Organs\r\n                                                             Cadaver",
+   "pt": "Menu Principal de Recuperação\r\n                                                  Vírus\r\n                                                              Órgãos\r\n                                                             Cadáver"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Select Virus",
+   "pt": "Selecionar Vírus"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Select Organs",
+   "pt": "Selecionar Órgãos"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Select Cadavers",
+   "pt": "Selecionar Cadáveres"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Virus Menu\r\n                                                            Anthrax\r\n                                                             Black Plague (Strain 238)\r\n                                          Small Pox (Strain 1025)\r\n                                              Ebola\r\n                                                                   Hantavirus (Strain 304)",
+   "pt": "Menu de Vírus\r\n                                                            Antraz\r\n                                                             Peste Negra (Cepa 238)\r\n                                          Varíola (Cepa 1025)\r\n                                              Ebola\r\n                                                                   Hantavírus (Cepa 304)"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Retrieve Anthrax",
+   "pt": "Recuperar Antraz"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Retrieve Black Plague",
+   "pt": "Recuperar Peste Negra"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Retrieve Small Pox",
+   "pt": "Recuperar Varíola"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Retrieve Ebola",
+   "pt": "Recuperar Ebola"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Retrieve Hantavirus",
+   "pt": "Recuperar Hantavírus"
+  },
+  {
+   "i": 36,
+   "n": 137,
+   "som": "",
+   "en": "Return to Main Retrieval Menu",
+   "pt": "Voltar ao Menu Principal de Recuperação"
+  },
+  {
+   "i": 37,
+   "n": 138,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 38,
+   "n": 139,
+   "som": "",
+   "en": "[You watch as the robot proceeds down the aisles of stored biological materials, and return with a small vial which it promptly deposits into an opening in the wall. You watch in fascination as the vial is transferred from the sealed environment of the storage area to the room you're standing in. Your fascination turns to horror as the vial drops to the floor and breaks. Running seems like a good idea.]",
+   "pt": "[Você observa o robô avançar pelos corredores de materiais biológicos armazenados e voltar com um frasquinho, que ele logo deposita numa abertura na parede. Você acompanha, com fascínio, o frasco passar do ambiente selado do depósito para a sala em que você está. O fascínio vira horror quando o frasco cai no chão e quebra. Correr parece uma boa ideia.]"
+  },
+  {
+   "i": 39,
+   "n": 140,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 40,
+   "n": 141,
+   "som": "",
+   "en": "Organ Menu\r\n                                                           Heart\r\n                                                                Brain\r\n                                                                Kidney\r\n                                                                 Liver\r\n                                                                  Lung",
+   "pt": "Menu de Órgãos\r\n                                                           Coração\r\n                                                                Cérebro\r\n                                                                Rim\r\n                                                                 Fígado\r\n                                                                  Pulmão"
+  },
+  {
+   "i": 41,
+   "n": 142,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 42,
+   "n": 143,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 43,
+   "n": 144,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 44,
+   "n": 145,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 45,
+   "n": 146,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 46,
+   "n": 147,
+   "som": "",
+   "en": "Retrieve Heart",
+   "pt": "Recuperar Coração"
+  },
+  {
+   "i": 47,
+   "n": 148,
+   "som": "",
+   "en": "Retrieve Brain",
+   "pt": "Recuperar Cérebro"
+  },
+  {
+   "i": 48,
+   "n": 149,
+   "som": "",
+   "en": "Retrieve Kidney",
+   "pt": "Recuperar Rim"
+  },
+  {
+   "i": 49,
+   "n": 150,
+   "som": "",
+   "en": "Retrieve Liver",
+   "pt": "Recuperar Fígado"
+  },
+  {
+   "i": 50,
+   "n": 151,
+   "som": "",
+   "en": "Retrieve Lung",
+   "pt": "Recuperar Pulmão"
+  },
+  {
+   "i": 51,
+   "n": 152,
+   "som": "",
+   "en": "Return to Main Retrieval Menu",
+   "pt": "Voltar ao Menu Principal de Recuperação"
+  },
+  {
+   "i": 52,
+   "n": 153,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 53,
+   "n": 154,
+   "som": "",
+   "en": "Warning! Storage apparatus malfunction.\r\n                        [According to the readout, the storage devices for these organs failed a long time ago. Unless you plan to make soup, retrieval would be pointless.]",
+   "pt": "Atenção! Defeito no aparelho de armazenamento.\r\n                        [Segundo o mostrador, os dispositivos de armazenamento destes órgãos falharam há muito tempo. A não ser que você pretenda fazer sopa, recuperá-los não adiantaria nada.]"
+  },
+  {
+   "i": 54,
+   "n": 155,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 55,
+   "n": 156,
+   "som": "",
+   "en": "Return to Organ Menu",
+   "pt": "Voltar ao Menu de Órgãos"
+  },
+  {
+   "i": 56,
+   "n": 157,
+   "som": "",
+   "en": "Return to Main Retrieval Menu",
+   "pt": "Voltar ao Menu Principal de Recuperação"
+  },
+  {
+   "i": 57,
+   "n": 158,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 58,
+   "n": 159,
+   "som": "",
+   "en": "Warning! Storage apparatus malfunction.\r\n                         Storage tanks 101 - 104\r\n                                      Settings Correction Requested\r\n                                  [A highly precise set of calculations is needed to save the brains. A stream of formulas and measurements stream across the screen. It all looks highly scientific to you.]",
+   "pt": "Atenção! Defeito no aparelho de armazenamento.\r\n                         Tanques de armazenamento 101 - 104\r\n                                      Correção de Ajustes Solicitada\r\n                                  [É preciso um conjunto de cálculos de altíssima precisão para salvar os cérebros. Uma torrente de fórmulas e medidas corre pela tela. Tudo parece muito científico para você.]"
+  },
+  {
+   "i": 59,
+   "n": 160,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 60,
+   "n": 161,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 61,
+   "n": 162,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 62,
+   "n": 163,
+   "som": "",
+   "en": "Attempt to make adjustments",
+   "pt": "Tentar fazer os ajustes"
+  },
+  {
+   "i": 63,
+   "n": 164,
+   "som": "",
+   "en": "Return to Main Retrieval Menu",
+   "pt": "Voltar ao Menu Principal de Recuperação"
+  },
+  {
+   "i": 64,
+   "n": 165,
+   "som": "",
+   "en": "Try later.",
+   "pt": "Tentar mais tarde."
+  },
+  {
+   "i": 65,
+   "n": 166,
+   "som": "",
+   "en": "[Due to your ineptitude, all the brains die. Maybe raising the temperature to 98.6 Celsius was a little too much. Science never was your strong point.]",
+   "pt": "[Por causa da sua inépcia, todos os cérebros morrem. Talvez subir a temperatura para 98,6 graus Celsius tenha sido um pouco demais. Ciência nunca foi o seu forte.]"
+  },
+  {
+   "i": 66,
+   "n": 167,
+   "som": "",
+   "en": "Exit.",
+   "pt": "Sair."
+  },
+  {
+   "i": 67,
+   "n": 168,
+   "som": "",
+   "en": "[Trial and error seems to be the key to your approach to this problem. You manage to save one out of four brains. Science is for nerds anyway.]",
+   "pt": "[Tentativa e erro parece ser a chave da sua abordagem do problema. Você consegue salvar um dos quatro cérebros. Ciência é coisa de nerd mesmo.]"
+  },
+  {
+   "i": 68,
+   "n": 169,
+   "som": "",
+   "en": "Retrieve Brain",
+   "pt": "Recuperar Cérebro"
+  },
+  {
+   "i": 69,
+   "n": 170,
+   "som": "",
+   "en": "[Using the law of averages you manage to save fifty percent of the brains. A scientist you are not.]",
+   "pt": "[Usando a lei das médias, você consegue salvar cinquenta por cento dos cérebros. Cientista você não é.]"
+  },
+  {
+   "i": 70,
+   "n": 171,
+   "som": "",
+   "en": "Retrieve Brain",
+   "pt": "Recuperar Cérebro"
+  },
+  {
+   "i": 71,
+   "n": 172,
+   "som": "",
+   "en": "[Obviously, you know what you're doing. With the exception of one error, you are able to save 3 out of 4 brains. You knew reading all those science journals would come in handy.]",
+   "pt": "[É evidente que você sabe o que está fazendo. Com exceção de um erro, você consegue salvar 3 de 4 cérebros. Você sabia que ler todas aquelas revistas científicas ia servir para alguma coisa.]"
+  },
+  {
+   "i": 72,
+   "n": 173,
+   "som": "",
+   "en": "Retrieve Brain",
+   "pt": "Recuperar Cérebro"
+  },
+  {
+   "i": 73,
+   "n": 174,
+   "som": "",
+   "en": "[With a few quick keystrokes the crisis is averted and all the brains are saved. Science is definitely more than a hobby for you.]",
+   "pt": "[Com alguns toques rápidos no teclado, a crise é evitada e todos os cérebros são salvos. Ciência, definitivamente, é mais que um passatempo para você.]"
+  },
+  {
+   "i": 74,
+   "n": 175,
+   "som": "",
+   "en": "Retrieve Brain",
+   "pt": "Recuperar Cérebro"
+  },
+  {
+   "i": 75,
+   "n": 176,
+   "som": "",
+   "en": "Brain Retrieval Menu\r\n                                               Abnormal Brain\r\n                                                        Chimpanzee Brain\r\n                                                      Human Brain\r\n                                                        Cybernetic Brain",
+   "pt": "Menu de Recuperação de Cérebros\r\n                                               Cérebro Anormal\r\n                                                        Cérebro de Chimpanzé\r\n                                                      Cérebro Humano\r\n                                                        Cérebro Cibernético"
+  },
+  {
+   "i": 76,
+   "n": 177,
+   "som": "",
+   "en": "Brain Retrieval Menu\r\n                                               Abnormal Brain\r\n                                                        Chimpanzee Brain\r\n                                                      Human Brain\r\n                                                        Cybernetic Brain - Dead",
+   "pt": "Menu de Recuperação de Cérebros\r\n                                               Cérebro Anormal\r\n                                                        Cérebro de Chimpanzé\r\n                                                      Cérebro Humano\r\n                                                        Cérebro Cibernético - Morto"
+  },
+  {
+   "i": 77,
+   "n": 178,
+   "som": "",
+   "en": "Brain Retrieval Menu\r\n                                               Abnormal Brain\r\n                                                        Chimpanzee Brain\r\n                                                      Human Brain - Dead\r\n                                                 Cybernetic Brain - Dead",
+   "pt": "Menu de Recuperação de Cérebros\r\n                                               Cérebro Anormal\r\n                                                        Cérebro de Chimpanzé\r\n                                                      Cérebro Humano - Morto\r\n                                                 Cérebro Cibernético - Morto"
+  },
+  {
+   "i": 78,
+   "n": 179,
+   "som": "",
+   "en": "Brain Retrieval Menu\r\n                                               Abnormal Brain\r\n                                                        Chimpanzee Brain - Dead\r\n                                            Human Brain - Dead\r\n                                          Cybernetic Brain - Dead",
+   "pt": "Menu de Recuperação de Cérebros\r\n                                               Cérebro Anormal\r\n                                                        Cérebro de Chimpanzé - Morto\r\n                                            Cérebro Humano - Morto\r\n                                          Cérebro Cibernético - Morto"
+  },
+  {
+   "i": 79,
+   "n": 180,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 80,
+   "n": 185,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 81,
+   "n": 189,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 82,
+   "n": 193,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 83,
+   "n": 196,
+   "som": "",
+   "en": "Abnormal Brain",
+   "pt": "Cérebro Anormal"
+  },
+  {
+   "i": 84,
+   "n": 197,
+   "som": "",
+   "en": "Chimpanzee Brain",
+   "pt": "Cérebro de Chimpanzé"
+  },
+  {
+   "i": 85,
+   "n": 198,
+   "som": "",
+   "en": "Human Brain",
+   "pt": "Cérebro Humano"
+  },
+  {
+   "i": 86,
+   "n": 199,
+   "som": "",
+   "en": "Cybernetic Brain",
+   "pt": "Cérebro Cibernético"
+  },
+  {
+   "i": 87,
+   "n": 200,
+   "som": "",
+   "en": "[Although readings indicate this brain is alive, neural output levels are way below normal.]\r\n                           Retrieve?",
+   "pt": "[Embora as leituras indiquem que este cérebro está vivo, os níveis de atividade neural estão muito abaixo do normal.]\r\n                           Recuperar?"
+  },
+  {
+   "i": 88,
+   "n": 201,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 89,
+   "n": 202,
+   "som": "",
+   "en": "Yes",
+   "pt": "Sim"
+  },
+  {
+   "i": 90,
+   "n": 203,
+   "som": "",
+   "en": "No",
+   "pt": "Não"
+  },
+  {
+   "i": 91,
+   "n": 204,
+   "som": "",
+   "en": "[The brain waves are active, but differ from those of a human brain.]\r\n                                                          Retrieve?",
+   "pt": "[As ondas cerebrais estão ativas, mas diferem das de um cérebro humano.]\r\n                                                          Recuperar?"
+  },
+  {
+   "i": 92,
+   "n": 208,
+   "som": "",
+   "en": "[Brain activity is that of an average human.]\r\n                   Retrieve?",
+   "pt": "[A atividade cerebral é a de um ser humano mediano.]\r\n                   Recuperar?"
+  },
+  {
+   "i": 93,
+   "n": 212,
+   "som": "",
+   "en": "[Brain activity is off the charts! By the looks of it the signals are of both digital and human origin.]\r\n           Retrieve?",
+   "pt": "[A atividade cerebral estoura os gráficos! Pelo visto, os sinais são de origem tanto digital quanto humana.]\r\n           Recuperar?"
+  },
+  {
+   "i": 94,
+   "n": 216,
+   "som": "",
+   "en": "[The robot quickly leaves to retrieve your brain. Upon returning you notice that the robot appears to be having problems. The observation is driven home when the robot explodes suddenly. Luckily for you, it managed to deliver the brain before it expired.]",
+   "pt": "[O robô sai depressa para buscar o seu cérebro. Quando ele volta, você nota que o robô parece estar com problemas. A impressão se confirma quando o robô explode de repente. Para a sua sorte, ele conseguiu entregar o cérebro antes de expirar.]"
+  },
+  {
+   "i": 95,
+   "n": 217,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 96,
+   "n": 218,
+   "som": "",
+   "en": "Cadaver Retrieval Menu\r\n                                          Private Dobbs",
+   "pt": "Menu de Recuperação de Cadáveres\r\n                                          Soldado Dobbs"
+  },
+  {
+   "i": 97,
+   "n": 219,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 98,
+   "n": 220,
+   "som": "",
+   "en": "Retrieve Private Dobbs",
+   "pt": "Recuperar Soldado Dobbs"
+  },
+  {
+   "i": 99,
+   "n": 221,
+   "som": "",
+   "en": "Return to Main Retrieval Menu",
+   "pt": "Voltar ao Menu Principal de Recuperação"
+  },
+  {
+   "i": 100,
+   "n": 222,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 101,
+   "n": 223,
+   "som": "",
+   "en": "[According to the readings, Private Dobbs is alive! He's located in the Experimental Biomed Gel regeneration tank.]\r\n   Retrieve?",
+   "pt": "[Segundo as leituras, o Soldado Dobbs está vivo! Ele está no tanque experimental de regeneração com Gel Biomédico.]\r\n   Recuperar?"
+  },
+  {
+   "i": 102,
+   "n": 224,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 103,
+   "n": 225,
+   "som": "",
+   "en": "Yes",
+   "pt": "Sim"
+  },
+  {
+   "i": 104,
+   "n": 226,
+   "som": "",
+   "en": "No",
+   "pt": "Não"
+  },
+  {
+   "i": 105,
+   "n": 227,
+   "som": "",
+   "en": "[The body of Private Dobbs is now lying at your feet, but to your surprise, he stands up and starts talking to you. Funny, he doesn't look dead.]",
+   "pt": "[O corpo do Soldado Dobbs agora está caído aos seus pés, mas, para sua surpresa, ele se levanta e começa a falar com você. Engraçado, ele não parece morto.]"
+  },
+  {
+   "i": 106,
+   "n": 228,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 107,
+   "n": 229,
+   "som": "",
+   "en": "There are no cadavers currently in storage.",
+   "pt": "Não há cadáveres armazenados no momento."
+  },
+  {
+   "i": 108,
+   "n": 230,
+   "som": "",
+   "en": "Return to Main Retrieval Menu",
+   "pt": "Voltar ao Menu Principal de Recuperação"
+  },
+  {
+   "i": 109,
+   "n": 231,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 110,
+   "n": 232,
+   "som": "",
+   "en": "[Even though you can plainly see empty storage units, the readout says they are all full. Must be an error in the program. Oh well.]",
+   "pt": "[Mesmo vendo claramente unidades de armazenamento vazias, o mostrador diz que todas estão cheias. Deve ser um erro no programa. Paciência.]"
+  },
+  {
+   "i": 111,
+   "n": 233,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 112,
+   "n": 234,
+   "som": "",
+   "en": "Exit ",
+   "pt": "Sair "
+  },
+  {
+   "i": 113,
+   "n": 300,
+   "som": "",
+   "en": " is unable to read what's on the monitor.",
+   "pt": " não consegue ler o que está no monitor."
+  }
+ ]
+}

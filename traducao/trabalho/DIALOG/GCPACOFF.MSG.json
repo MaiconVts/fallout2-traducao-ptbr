@@ -1,0 +1,698 @@
+{
+ "arquivo": "DIALOG/GCPACOFF.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "powr1",
+   "en": "ENCLAVE here. Why isn’t your video feed working?",
+   "pt": "Aqui é o Enclave. Por que o seu sinal de vídeo não está funcionando?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Uh, it’s working just fine. I can see you.",
+   "pt": "Hã, está funcionando muito bem. Estou vendo você."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "It’s broken.",
+   "pt": "Está quebrado."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "We’re working on the visual link right now. I just wanted to test it.",
+   "pt": "Estamos consertando o link de vídeo agora mesmo. Eu só queria testar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "(Logoff.)",
+   "pt": "[Desconectar.]"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "powr2",
+   "en": "Who the hell is this?",
+   "pt": "Quem diabos está falando?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Uh, we’re all fine here. How are you?",
+   "pt": "Hã, está tudo bem por aqui. E você, como vai?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This is caau, rit, sss, pu-, -ear me. Over.",
+   "pt": "Aqui é caau, rit, sss, es-, -cutando. Câmbio."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I’m the Chosen One, so you just better watch your language.",
+   "pt": "Eu sou a Alma Escolhida, então é bom você medir as palavras."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "This is Unit Three reporting in.",
+   "pt": "Aqui é a Unidade Três se apresentando."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "powr3_c",
+   "en": "Well, your unit still doesn’t appear to be operational, Pal. Who is this?",
+   "pt": "Bom, a sua unidade ainda não parece estar funcionando, colega. Quem está falando?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "powr3a",
+   "en": "That didn’t make a damn bit of difference. I’m still not gettin' a damn thing. Who are you?",
+   "pt": "Isso não fez porra de diferença nenhuma. Continuo sem receber merda nenhuma. Quem é você?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Please repeat. Over.",
+   "pt": "Favor repetir. Câmbio."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I could tell you but then I’d have to kill you.",
+   "pt": "Eu até podia contar, mas aí teria que te matar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I’m the Chosen One.",
+   "pt": "Eu sou a Alma Escolhida."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Well, that’s not unusual, is it? Nothing works right anymore.",
+   "pt": "Bom, isso não é novidade, né? Nada mais funciona direito."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "That’s for me to know and you to find out. Goodbye.",
+   "pt": "Isso eu sei e você que descubra. Adeus."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "powr3b_b",
+   "en": "What are you talking about? Who-who is this?",
+   "pt": "Do que você está falando? Quem... quem está falando?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I could tell you but then I’d have to kill you.",
+   "pt": "Eu até podia contar, mas aí teria que te matar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I’m the Chosen One.",
+   "pt": "Eu sou a Alma Escolhida."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Well, that’s not unusual, is it? Nothing works right anymore.",
+   "pt": "Bom, isso não é novidade, né? Nada mais funciona direito."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "That’s for me to know and you to find out. Goodbye.",
+   "pt": "Isso eu sei e você que descubra. Adeus."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "powr4a_a",
+   "en": "The President! I, uh...",
+   "pt": "O Presidente! Eu, hã..."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "powr4b_b",
+   "en": "Oh? A wise guy, huh? Look, I’m tracing you right now, pal. We’ll see how smart you feel with internal security all over your fricking ass. Dickhead!",
+   "pt": "Ah, é? Fazendo gracinha, é? Olha aqui, estou rastreando você agora mesmo, colega. Quero ver essa esperteza toda quando a segurança interna estiver fungando na porra do seu cangote. Babaca!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "powr4c_a",
+   "en": "Now, I’ve had enough of your bullshit. How would you like to play dodge-the-plasma with the Assault Squad? Huh?",
+   "pt": "Olha, já enchi o saco dessa sua palhaçada de merda. Que tal brincar de desviar do plasma com o Esquadrão de Assalto? Hein?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Hey, I’m sorry, I didn’t mean to upset you.",
+   "pt": "Ei, desculpa, eu não queria te irritar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I’ve got your trace for you, and I can show you just where to shove it.",
+   "pt": "Tenho um rastreio pra você, e posso mostrar exatamente onde enfiar."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You’re putting a trace on me? Well, I’m putting a trace on you too, pal.",
+   "pt": "Você está me rastreando? Pois eu estou te rastreando também, colega."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I’d love to stick around and talk to all of your pals about that bridal shower you’ve been planning but I've got better things to do with my time. Goodbye.",
+   "pt": "Eu adoraria ficar e conversar com os seus coleguinhas sobre o chá de panela que você anda organizando, mas tenho coisa melhor pra fazer. Adeus."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Well, I, uh, I’ve got to be going. Goodbye.",
+   "pt": "Bom, eu, hã, tenho que ir. Adeus."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "powr5_a",
+   "en": "Try the gain.",
+   "pt": "Tenta mexer no ganho."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "There… that should do it. Any better?",
+   "pt": "Pronto... deve resolver. Melhorou?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Gain? What am I’m supposed to gain? I keep pretty active, I don’t think I can gain anything.",
+   "pt": "Ganho? O que é que eu vou ganhar? Eu me mexo bastante, acho que não dá pra ganhar nada, nem peso."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I’ll just try back later. Goodbye.",
+   "pt": "Tento de novo mais tarde. Adeus."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "powr6_a",
+   "en": "Chosen One, huh? Well, uh, pardon me for not blowing sunshine up your ass, but I’m a little too busy for this bullshit.",
+   "pt": "Alma Escolhida, é? Bom, hã, desculpa não ficar lambendo o seu rabo, mas estou meio sem tempo pra essa merda."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Kneel before me and I may spare your life. Gee, I like the sound of that.",
+   "pt": "Ajoelhe-se diante de mim e talvez eu poupe a sua vida. Nossa, adorei como isso soa."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I no longer insist upon genuflecting. A slight bow to kiss my ring should be sufficient.",
+   "pt": "Não exijo mais genuflexões. Uma leve reverência para beijar o meu anel já basta."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Uh, I meant I was the one *chosen* to fix the comm-unit. Seems like nothing works anymore.",
+   "pt": "Hã, eu quis dizer que fui a pessoa *escolhida* pra consertar o comunicador. Parece que nada mais funciona."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Well, I think I’ve had just about enough of your insolence. Goodbye, peasant.",
+   "pt": "Bom, acho que já aturei insolência demais. Adeus, plebeu."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "powr7_a",
+   "en": "Unit Three? I thought you were still at Navarro base?",
+   "pt": "Unidade Três? Pensei que vocês ainda estavam na base de Navarro."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Navarro base? Oh yeah, Navarro base. That’s where we are. Sure. I knew that.",
+   "pt": "Base de Navarro? Ah, é, a base de Navarro. É lá que a gente está. Claro. Eu sabia."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "No, we had to get out of there.",
+   "pt": "Não, a gente teve que sair de lá."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Your signal’s breaking up. Goodbye.",
+   "pt": "O seu sinal está falhando. Adeus."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "powr8_a",
+   "en": "Huh, ain’t it the truth. Just don’t let anyone who’s got the President’s ear hear that. You’ll be making cattle-runs to New Reno ‘til the end of time, pal.",
+   "pt": "Pois é, é a pura verdade. Só não deixa ninguém que tenha o ouvido do Presidente escutar isso. Você vai ficar fazendo corrida de gado pra New Reno até o fim dos tempos, colega."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "The President?",
+   "pt": "O Presidente?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Only got two legs. I’d be pretty tired by the time I got there.",
+   "pt": "Só tenho duas pernas pra correr. Ia chegar lá um caco."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Well, no rest for the wicked. I better get back to fixing this. Goodbye.",
+   "pt": "Bom, não tem descanso pra quem não presta. Melhor eu voltar a consertar isso. Adeus."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "powr9_a",
+   "en": "Yeah, that’s a new one. Since my video’s working you can see I’m rolling on the floor here. It does seem like everything’s a damn secret though, huh?. All the special ops on the mainland. I don’t see how anything gets done.",
+   "pt": "É, essa é nova. Como o meu vídeo está funcionando, dá pra você ver que estou rolando no chão de rir. Mas parece mesmo que tudo é segredo nessa porcaria, né? Todas essas operações especiais no continente. Não sei como alguém consegue fazer alguma coisa."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "On the mainland? Why, where are you?",
+   "pt": "No continente? Ué, onde você está?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Well, it’s like that all over.",
+   "pt": "Bom, é assim em todo lugar."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "powr10_a",
+   "en": "Yeah, you know how unhappy he gets when people complain. He takes it personal, like it’s a loyalty thing. Maybe that just goes with being the President of the United States. Or what’s left of ‘em.",
+   "pt": "É, você sabe como ele fica contrariado quando reclamam. Leva pro lado pessoal, como se fosse questão de lealdade. Vai ver isso vem junto com o cargo de Presidente dos Estados Unidos. Ou do que sobrou deles."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "The President of the United States?",
+   "pt": "O Presidente dos Estados Unidos?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I didn’t vote for him. I thought he was too interested in getting laid. I prefer a candidate that’s too old to get it up anymore—keeps their mind on the job more.",
+   "pt": "Não votei nele. Achei que ele só pensava em transar. Prefiro um candidato velho demais pra ficar de pau duro: assim se concentra mais no serviço."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Maybe so. You know, I better get back to work. Goodbye.",
+   "pt": "Pode ser. Sabe, melhor eu voltar ao trabalho. Adeus."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "powr11",
+   "en": "Oh, very funny. But you’d have a great place to recover from your run — at least from what I hear.",
+   "pt": "Ah, muito engraçado. Mas você teria um ótimo lugar pra descansar da corrida, pelo menos é o que dizem."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "So you’re not in New Reno then?",
+   "pt": "Então você não está em New Reno?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Well, I better get back to work. Gotta get this link fixed. Goodbye.",
+   "pt": "Bom, melhor eu voltar ao trabalho. Tenho que consertar esse link. Adeus."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "powr12",
+   "en": "The President of the United-fucking-States-of-America. Who’d you think I was talking about? Who the fu - Who is - What - I should kick your fucking ass, who is this?",
+   "pt": "O Presidente dos Estados-porra-Unidos da América. De quem você achou que eu estava falando? Quem, car... Quem é... O que... Eu devia te encher de porrada, quem está falando, caralho?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I’m the Chosen One. Kiss my...feet.",
+   "pt": "Eu sou a Alma Escolhida. Beije os meus... pés."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I’m the Chosen One.",
+   "pt": "Eu sou a Alma Escolhida."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I’m the President. You’re in a heap of trouble.",
+   "pt": "Aqui quem fala é a Presidência. Você se meteu numa encrenca daquelas."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You’re not important enough for that information.",
+   "pt": "Você não tem importância suficiente pra receber essa informação."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Uh, I better be going. Lots of work to do here. Goodbye.",
+   "pt": "Hã, melhor eu ir. Muito trabalho por aqui. Adeus."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "powr13",
+   "en": "This is ENCLAVE main comm. ...But you should know that. Who are you?",
+   "pt": "Aqui é a central de comunicações do Enclave. ...Mas você devia saber disso. Quem é você?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Oh, I’m just…hey, you ever notice that cooked gecko tastes kind of like brahmin butt. ",
+   "pt": "Ah, eu só estou... ei, já reparou que lagartixa assada tem um gosto meio de bunda de brahmin? "
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I’m the Chosen One and you’ll learn to remember that.",
+   "pt": "Eu sou a Alma Escolhida e você vai aprender a se lembrar disso."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Nobody important. Goodbye.",
+   "pt": "Ninguém importante. Adeus."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "powr14",
+   "en": "Ah, a few more moments and I’ll have your sorry ass in a sling. Hey, wait a minute. This can’t be right... I’ve got you somewhere on the mainland.",
+   "pt": "Ah, mais uns instantes e eu te pego pelo rabo. Ei, espera aí. Isso não pode estar certo... Está dando que você está em algum lugar no continente."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "That’s right, sucker. Right where you can’t get me.",
+   "pt": "Isso mesmo, otário. Bem onde você não me alcança."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "That can’t be right. I’m at the comm desk right across the hall from you....Made you look. What a rube.",
+   "pt": "Não pode estar certo. Estou na mesa de comunicações, do outro lado do corredor... Te fiz olhar. Que mané."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Yeah, I’m at the Poseidon Oil power plant number 12. Come and get me.",
+   "pt": "É, estou na usina número 12 da Poseidon Oil. Vem me pegar."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "powr15",
+   "en": "I’ve got you, at Poseidon Oil, reactor number 5. Ah, well, why don’t you just sit tight and I’ll order up a little celebration for ya. Including fireworks.",
+   "pt": "Te achei, na Poseidon Oil, reator número cinco. Ah, bom, por que você não fica aí sem se mexer, que eu vou encomendar uma festinha pra você? Com fogos de artifício e tudo."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Oh, goodie. I just lo-ove fireworks. Send me a lot.",
+   "pt": "Oba. Eu a-do-ro fogos. Manda um montão."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I’m the Chosen One. You just better make sure you say that with a smile.",
+   "pt": "Eu sou a Alma Escolhida. E é bom você dizer isso sorrindo."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I’m not anyone important. I’m going to go now. Goodbye.",
+   "pt": "Não sou ninguém importante. Vou indo. Adeus."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "powr16_a",
+   "en": "Yeah well, whoever you are, I just dispatched a verti-assault team to your location. Have a nice day.",
+   "pt": "Tá, bom, seja você quem for, acabei de despachar uma equipe de assalto de Vertibird pra sua localização. Tenha um bom dia."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Gee, if the video worked you could see me tremble.",
+   "pt": "Puxa, se o vídeo funcionasse, você ia me ver tremendo."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "And what are they going to do?",
+   "pt": "E o que eles vão fazer?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Well, I better get going then. I’d hate for them to show up before I get the red carpet all unrolled. Goodbye.",
+   "pt": "Bom, então é melhor eu ir. Seria chato eles chegarem antes de eu estender o tapete vermelho. Adeus."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "powr17",
+   "en": "Usually they just go in shooting. They let someone else sift through the ashes to figure out what was going on.",
+   "pt": "Normalmente eles já chegam atirando. Depois deixam outra pessoa peneirar as cinzas pra descobrir o que estava acontecendo."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Yeah, well, they aren’t going to catch me.",
+   "pt": "Tá, mas eles não vão me pegar."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Oh, now you’ve got me all scared. I need to change my undies.",
+   "pt": "Ai, agora me deu medo. Preciso trocar a roupa de baixo."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Well, I’d hate to think I spent all day yesterday polishing my guns for nothing.",
+   "pt": "Bom, seria uma pena ter passado o dia de ontem inteiro polindo as minhas armas à toa."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Yeah, sure. I’ve killed better. Goodbye.",
+   "pt": "Tá, sei. Já matei gente melhor. Adeus."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "powr18",
+   "en": "Goodbye. Next news on you will be when I read the after-action report.",
+   "pt": "Adeus. A próxima notícia que vou ter de você é quando eu ler o relatório pós-ação."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "What? You can read!",
+   "pt": "O quê? Você sabe ler!"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Yeah, sure whatever.",
+   "pt": "Tá, sei, tanto faz."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Hey, you just went on my list.",
+   "pt": "Ei, você acabou de entrar na minha lista."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "powr19_a",
+   "en": "You had to get out? Why? You’re on the coast. You got great defenses. I didn’t hear anything about that....Hey, who the hell is this anyway?",
+   "pt": "Tiveram que sair? Por quê? Vocês estão no litoral. Têm defesas ótimas. Não ouvi nada sobre isso... Ei, afinal, quem diabos está falando?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "I am the great and powerful Willie. Kneel before me and entreat my forgiveness and I may yet spare thee.",
+   "pt": "Eu sou Willie, o grande e poderoso. Ajoelhe-se diante de mim e implore o meu perdão, e talvez eu ainda te poupe."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Nobody important. Where’s this Navarro again?",
+   "pt": "Ninguém importante. Onde é que fica essa tal de Navarro mesmo?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Yeah, well, we took Navarro and I found those nude pictures of your mother. Or was that just your dad cross-dressing again? No wonder you’re so fucking ugly. Goodbye, asshole.",
+   "pt": "É, pois é, a gente tomou Navarro e eu achei aquelas fotos da sua mãe pelada. Ou era o seu pai vestido de mulher outra vez? Não admira você ter essa cara feia pra caralho. Adeus, babaca."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "powr20",
+   "en": "Yeah, you can say that again. And everything’s always tighter out here at ENCLAVE and the fuckin' President's watching us like a hawk.",
+   "pt": "É, nem me fale. E aqui no Enclave é tudo sempre mais rígido, e a porra do Presidente fica de olho na gente que nem um gavião."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "The President?",
+   "pt": "O Presidente?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Out here? Where are you exactly?",
+   "pt": "Aqui? Onde você está exatamente?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Well, that’s how things go. Well, I better get back to work. Goodbye.",
+   "pt": "Bom, é assim que as coisas são. Melhor eu voltar ao trabalho. Adeus."
+  }
+ ]
+}

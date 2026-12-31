@@ -1,0 +1,1867 @@
+{
+ "arquivo": "DIALOG/DCVIC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a slave.",
+   "pt": "Você vê um escravo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Vic.",
+   "pt": "Você vê Vic."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "This slave seems to be kept under tight surveillance.",
+   "pt": "Este escravo parece estar sob vigilância cerrada."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "This is Vic.",
+   "pt": "Este é Vic."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "[TALK]",
+   "pt": "[FALAR]"
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "Would you tell him I can't... wait. Who are you? You're not a\r\n slaver. What are you doing here?",
+   "pt": "Diz pra ele que eu não consigo... espera. Quem é você? Você não é escravagista. O que está fazendo aqui?"
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "My name is ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": ". I’m here to get you out.",
+   "pt": ". Vim te tirar daqui."
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": ", but why have you been locked in this room?",
+   "pt": ", mas por que trancaram você nesta sala?"
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "Can you tell me where Vault 13 is?",
+   "pt": "Pode me dizer onde fica o Refúgio 13?"
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "I’m ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": ". I'll be right back.",
+   "pt": ". Já volto."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "Dubba iba ",
+   "pt": "Dubba iba "
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "Metzger's still quite upset with me, even though we fixed his darn radio.\r\n He's threatening to sell me off! I'll do anything you ask if you can get me out\r\n of this mess.",
+   "pt": "O Metzger ainda está muito bravo comigo, mesmo a gente tendo consertado a porcaria do rádio dele. Ele está ameaçando me vender! Faço o que você pedir se me tirar desta enrascada."
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "OK, I will.",
+   "pt": "Certo, vou tirar."
+  },
+  {
+   "i": 17,
+   "n": 165,
+   "som": "",
+   "en": "Sorry, I can't. Bye.",
+   "pt": "Desculpa, não posso. Tchau."
+  },
+  {
+   "i": 18,
+   "n": 166,
+   "som": "",
+   "en": "Whoo.",
+   "pt": "Uau."
+  },
+  {
+   "i": 19,
+   "n": 167,
+   "som": "",
+   "en": "Oh, hi again. This darn radio isn't going to repair it's self. How does\r\n he expect me to fix it?",
+   "pt": "Ah, oi de novo. Essa porcaria de rádio não vai se consertar sozinha. Como ele quer que eu conserte?"
+  },
+  {
+   "i": 20,
+   "n": 168,
+   "som": "",
+   "en": "Where can I get the parts?",
+   "pt": "Onde consigo as peças?"
+  },
+  {
+   "i": 21,
+   "n": 169,
+   "som": "",
+   "en": "Maybe I can repair it.",
+   "pt": "Talvez eu consiga consertar."
+  },
+  {
+   "i": 22,
+   "n": 170,
+   "som": "",
+   "en": "Can you use this radio I found?",
+   "pt": "Dá pra usar este rádio que eu achei?"
+  },
+  {
+   "i": 23,
+   "n": 171,
+   "som": "",
+   "en": "I’ll see what I can do.",
+   "pt": "Vou ver o que posso fazer."
+  },
+  {
+   "i": 24,
+   "n": 172,
+   "som": "",
+   "en": "Spa pa?",
+   "pt": "Spa pa?"
+  },
+  {
+   "i": 25,
+   "n": 173,
+   "som": "",
+   "en": "I know I can do it, I just need the spare parts. There is an old radio in\r\n my shack back in Klamath that has exactly what I need. You been to the Dunton's?\r\n My shack's... well, it was just east of their place.",
+   "pt": "Eu sei que consigo, só preciso das peças de reposição. Tem um rádio velho no meu barraco lá em Klamath que tem exatamente o que eu preciso. Já esteve na casa dos Dunton? Meu barraco fica... bem, ficava logo a leste da casa deles."
+  },
+  {
+   "i": 26,
+   "n": 174,
+   "som": "",
+   "en": "Do you mean this radio?",
+   "pt": "É este rádio aqui?"
+  },
+  {
+   "i": 27,
+   "n": 175,
+   "som": "",
+   "en": "I’ll go look for it.",
+   "pt": "Vou lá procurar."
+  },
+  {
+   "i": 28,
+   "n": 176,
+   "som": "",
+   "en": "Hmmm...  I’ll be back.",
+   "pt": "Hmmm... Já volto."
+  },
+  {
+   "i": 29,
+   "n": 206,
+   "som": "",
+   "en": "It's right here. [pointing to a map]",
+   "pt": "É bem aqui. [apontando para um mapa]"
+  },
+  {
+   "i": 30,
+   "n": 177,
+   "som": "",
+   "en": "That's great! I'll have the radio fixed in no time.",
+   "pt": "Que ótimo! Conserto o rádio num instante."
+  },
+  {
+   "i": 31,
+   "n": 178,
+   "som": "",
+   "en": "Okay, I'll talk to Metzger.",
+   "pt": "Certo, vou falar com o Metzger."
+  },
+  {
+   "i": 32,
+   "n": 179,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 33,
+   "n": 180,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 34,
+   "n": 181,
+   "som": "",
+   "en": "Pardon? I'm sorry but I don't understand.",
+   "pt": "Como é? Desculpa, mas não entendi."
+  },
+  {
+   "i": 35,
+   "n": 182,
+   "som": "",
+   "en": "hurm.",
+   "pt": "hurm."
+  },
+  {
+   "i": 36,
+   "n": 183,
+   "som": "",
+   "en": "Thank you! I'm forever in your debt. What can I do to repay you?",
+   "pt": "Valeu mesmo! Vou te dever essa pra sempre. O que posso fazer pra retribuir?"
+  },
+  {
+   "i": 37,
+   "n": 184,
+   "som": "",
+   "en": "Tell me where Vault 13 is.",
+   "pt": "Me diz onde fica o Refúgio 13."
+  },
+  {
+   "i": 38,
+   "n": 186,
+   "som": "",
+   "en": "Come with me, I could use a hand.",
+   "pt": "Vem comigo, uma ajuda cairia bem."
+  },
+  {
+   "i": 39,
+   "n": 187,
+   "som": "",
+   "en": "It was nothing. Good bye.",
+   "pt": "Não foi nada. Tchau."
+  },
+  {
+   "i": 40,
+   "n": 188,
+   "som": "",
+   "en": "Candy?",
+   "pt": "Doce?"
+  },
+  {
+   "i": 41,
+   "n": 189,
+   "som": "",
+   "en": "Vault 13? There’s a Vault City east of here. I trade there,\r\n sometimes.",
+   "pt": "Refúgio 13? Tem uma Vault City a leste daqui. Às vezes faço negócio lá."
+  },
+  {
+   "i": 42,
+   "n": 190,
+   "som": "",
+   "en": "Want to go there with me?",
+   "pt": "Quer ir lá comigo?"
+  },
+  {
+   "i": 43,
+   "n": 191,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 44,
+   "n": 192,
+   "som": "",
+   "en": "Sure, I’ll join up with you! This old fart has one big adventure left\r\n in him. I’m sure of it! I'm pretty good at repairing things too, despite what\r\n Metzger says.",
+   "pt": "Claro, eu vou com você! Este velho peidorreiro ainda tem uma grande aventura pela frente. Tenho certeza! E também sou muito bom em consertar coisas, apesar do que o Metzger diz."
+  },
+  {
+   "i": 45,
+   "n": 193,
+   "som": "",
+   "en": "Great, let’s go.",
+   "pt": "Ótimo, vamos."
+  },
+  {
+   "i": 46,
+   "n": 194,
+   "som": "",
+   "en": "Welcome aboard.",
+   "pt": "Que bom ter você na turma."
+  },
+  {
+   "i": 47,
+   "n": 195,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Tanto faz."
+  },
+  {
+   "i": 48,
+   "n": 196,
+   "som": "",
+   "en": "Vic me bess frend.",
+   "pt": "Vic meu mió amigu."
+  },
+  {
+   "i": 49,
+   "n": 197,
+   "som": "",
+   "en": "Want to join me on my search?",
+   "pt": "Quer se juntar a mim na minha busca?"
+  },
+  {
+   "i": 50,
+   "n": 198,
+   "som": "",
+   "en": "Great! Thanks.",
+   "pt": "Ótimo! Valeu."
+  },
+  {
+   "i": 51,
+   "n": 203,
+   "som": "",
+   "en": "Vault City is east of here. I’ll point it out on that map of yours.",
+   "pt": "Vault City fica a leste daqui. Vou marcar nesse seu mapa."
+  },
+  {
+   "i": 52,
+   "n": 204,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 53,
+   "n": 220,
+   "som": "",
+   "en": "Darn it. That's close, but I need the radio from my shack in Klamath. I know that one has the parts I need.",
+   "pt": "Droga. Quase, mas preciso do rádio do meu barraco em Klamath. Sei que aquele tem as peças que eu preciso."
+  },
+  {
+   "i": 54,
+   "n": 300,
+   "som": "",
+   "en": "Yeah, I can probably help you, but you've got to get me out of here first.",
+   "pt": "É, acho que posso te ajudar, mas primeiro você tem que me tirar daqui."
+  },
+  {
+   "i": 55,
+   "n": 301,
+   "som": "",
+   "en": "I told you. If you can get me out of here, I'll help you with anything you want.",
+   "pt": "Eu já disse. Se me tirar daqui, eu te ajudo com o que você quiser."
+  },
+  {
+   "i": 56,
+   "n": 302,
+   "som": "",
+   "en": "How do we do that?",
+   "pt": "E como a gente faz isso?"
+  },
+  {
+   "i": 57,
+   "n": 303,
+   "som": "",
+   "en": "You're on you own then.",
+   "pt": "Então se vira sem mim."
+  },
+  {
+   "i": 58,
+   "n": 304,
+   "som": "",
+   "en": "Okay, I'll see what I can do.",
+   "pt": "Certo, vou ver o que posso fazer."
+  },
+  {
+   "i": 59,
+   "n": 350,
+   "som": "",
+   "en": "You think you can help me out?",
+   "pt": "Acha que consegue me ajudar?"
+  },
+  {
+   "i": 60,
+   "n": 351,
+   "som": "",
+   "en": "Metzger still won't let me leave.",
+   "pt": "O Metzger ainda não me deixa sair."
+  },
+  {
+   "i": 61,
+   "n": 352,
+   "som": "",
+   "en": "I can't take much more of this.",
+   "pt": "Não aguento muito mais disso."
+  },
+  {
+   "i": 62,
+   "n": 353,
+   "som": "",
+   "en": "I'll do anything for you if you help me.",
+   "pt": "Faço qualquer coisa por você se me ajudar."
+  },
+  {
+   "i": 63,
+   "n": 354,
+   "som": "",
+   "en": "I'll earn back any expenses you may incur!",
+   "pt": "Eu pago de volta qualquer despesa que você tiver!"
+  },
+  {
+   "i": 64,
+   "n": 400,
+   "som": "",
+   "en": "You haven't been by my place yet have you? I really need that radio,\r\n Metzger's getting angrier with me by the day.",
+   "pt": "Você ainda não passou lá em casa, né? Eu preciso mesmo daquele rádio, o Metzger está cada dia mais bravo comigo."
+  },
+  {
+   "i": 65,
+   "n": 450,
+   "som": "",
+   "en": "Where did you get this water flask?",
+   "pt": "Onde você arranjou este cantil?"
+  },
+  {
+   "i": 66,
+   "n": 451,
+   "som": "",
+   "en": "I had a water flask that had a big yellow 13 on it. Do you remember where you got it?",
+   "pt": "Eu tinha um cantil com um 13 amarelo bem grande. Lembra onde você arranjou?"
+  },
+  {
+   "i": 67,
+   "n": 500,
+   "som": "",
+   "en": "Oh, yeah. I remember that. I bought that from Ed. He's a brahmin dealer over in Vault City.",
+   "pt": "Ah, é. Lembro, sim. Comprei do Ed. Ele é um negociante de brahmin lá em Vault City."
+  },
+  {
+   "i": 68,
+   "n": 501,
+   "som": "",
+   "en": "Water Flask? Oh, wait. Yea, I had a few dozen of'm. Sold pretty well. I got'm from Ed. A\r\n brahmin dealer over in Vault City.",
+   "pt": "Cantil? Ah, peraí. É, eu tive umas dezenas deles. Vendiam bem. Comprei do Ed. Um negociante de brahmin lá em Vault City."
+  },
+  {
+   "i": 69,
+   "n": 502,
+   "som": "",
+   "en": "Vault City?",
+   "pt": "Vault City?"
+  },
+  {
+   "i": 70,
+   "n": 550,
+   "som": "",
+   "en": "Would you stop calling me Boss?",
+   "pt": "Dá pra parar de me chamar de Chefe?"
+  },
+  {
+   "i": 71,
+   "n": 600,
+   "som": "",
+   "en": "Sure thing, Chief!",
+   "pt": "Pode deixar, Comandante!"
+  },
+  {
+   "i": 72,
+   "n": 601,
+   "som": "",
+   "en": "I mean it STOP IT!",
+   "pt": "Tô falando sério, PARA COM ISSO!"
+  },
+  {
+   "i": 73,
+   "n": 602,
+   "som": "",
+   "en": "I guess that'll have to do.",
+   "pt": "Acho que vai ter que servir."
+  },
+  {
+   "i": 74,
+   "n": 650,
+   "som": "",
+   "en": "You got it, Sport!",
+   "pt": "Pode deixar, Craque!"
+  },
+  {
+   "i": 75,
+   "n": 651,
+   "som": "",
+   "en": "Uggg!",
+   "pt": "Uggg!"
+  },
+  {
+   "i": 76,
+   "n": 700,
+   "som": "",
+   "en": "Bee my friend.",
+   "pt": "Sê meu amigu."
+  },
+  {
+   "i": 77,
+   "n": 710,
+   "som": "",
+   "en": "Would you tell him I can't fix this without the parts. I don't know... wait.\r\n Who are you? Some new recruit? He didn't send you here to ruff me up again did\r\n he? It's not going to make any difference. I can't fix it here.",
+   "pt": "Diz pra ele que não dá pra consertar sem as peças. Sei lá... espera. Quem é você? Algum recruta novo? Ele não mandou você aqui pra me dar outra surra, né? Não vai adiantar nada. Aqui eu não tenho como consertar."
+  },
+  {
+   "i": 78,
+   "n": 750,
+   "som": "",
+   "en": "Wow! You'd do that for me? I'd do anything if you could get me out this mess.\r\n Only problem is that Metzger's got me locked up here until I fix this radio and\r\n I don't have the parts I need.",
+   "pt": "Uau! Você faria isso por mim? Eu faria qualquer coisa se você me tirasse desta enrascada. O problema é que o Metzger me deixou trancado aqui até eu consertar o rádio, e não tenho as peças de que preciso."
+  },
+  {
+   "i": 79,
+   "n": 753,
+   "som": "",
+   "en": "Where can I get the parts you need?",
+   "pt": "Onde consigo as peças de que você precisa?"
+  },
+  {
+   "i": 80,
+   "n": 754,
+   "som": "",
+   "en": "I'll see what I can do.",
+   "pt": "Vou ver o que posso fazer."
+  },
+  {
+   "i": 81,
+   "n": 760,
+   "som": "",
+   "en": "It's a long story. I guess you could say that Metzger's keeping me here until\r\n I fix this darn radio. The crystal's shot and I don't have any spare parts. How does\r\n he expect me to fix it?.",
+   "pt": "É uma longa história. Dá pra dizer que o Metzger vai me manter aqui até eu consertar essa porcaria de rádio. O cristal pifou e não tenho peça de reposição. Como ele quer que eu conserte?"
+  },
+  {
+   "i": 82,
+   "n": 761,
+   "som": "",
+   "en": "Well, I'm here to get you out.",
+   "pt": "Bom, eu vim te tirar daqui."
+  },
+  {
+   "i": 83,
+   "n": 764,
+   "som": "",
+   "en": "Don't know. See ya.",
+   "pt": "Sei lá. Até mais."
+  },
+  {
+   "i": 84,
+   "n": 800,
+   "som": "",
+   "en": "I've got to get this radio fixed. If you can help me do that, then maybe we can reason with him.",
+   "pt": "Tenho que consertar este rádio. Se você me ajudar nisso, talvez a gente consiga conversar com ele."
+  },
+  {
+   "i": 85,
+   "n": 801,
+   "som": "",
+   "en": "Where can I get the parts?",
+   "pt": "Onde consigo as peças?"
+  },
+  {
+   "i": 86,
+   "n": 803,
+   "som": "",
+   "en": "I doubt it. Good luck.",
+   "pt": "Duvido. Boa sorte."
+  },
+  {
+   "i": 87,
+   "n": 810,
+   "som": "",
+   "en": "Why'd you kill poor Mom… I guess you had your reasons… I'm sorry, Boss. It's not my place to question you. This is a pretty bad town. I'm sure she did something pretty bad.",
+   "pt": "Por que você matou a coitada da Mom... Acho que você teve seus motivos... Desculpa, Chefe. Não é meu papel questionar você. Esta é uma cidade bem barra-pesada. Com certeza ela fez alguma coisa bem ruim."
+  },
+  {
+   "i": 88,
+   "n": 811,
+   "som": "",
+   "en": "Hey, Boss. Thanks for getting me out of that mess with Metzger. You need anything? Mom's been kind enough to feed me while you've been gone. I help her around the place….",
+   "pt": "Ei, Chefe. Valeu por me tirar daquela enrascada com o Metzger. Precisa de alguma coisa? A Mom teve a bondade de me dar comida enquanto você estava fora. Eu ajudo ela aqui no lugar..."
+  },
+  {
+   "i": 89,
+   "n": 812,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 90,
+   "n": 813,
+   "som": "",
+   "en": "Oooh.",
+   "pt": "Oooh."
+  },
+  {
+   "i": 91,
+   "n": 814,
+   "som": "",
+   "en": "Beiye",
+   "pt": "Xau"
+  },
+  {
+   "i": 92,
+   "n": 823,
+   "som": "",
+   "en": "Where is your friend Ed, again?",
+   "pt": "Onde mesmo está o seu amigo Ed?"
+  },
+  {
+   "i": 93,
+   "n": 830,
+   "som": "",
+   "en": "I would if I could, but you're just not looking good. I'd only be a burden. Now that Mom's gone, I think I'll just head out. Don't know where… maybe we'll see each other again. Thank you for everything you've done for me.",
+   "pt": "Eu iria se pudesse, mas você não está com uma cara boa. Eu só ia ser um peso. Agora que a Mom se foi, acho que vou seguir meu rumo. Não sei pra onde... quem sabe a gente se vê de novo. Valeu por tudo que você fez por mim."
+  },
+  {
+   "i": 94,
+   "n": 831,
+   "som": "",
+   "en": "I would if I could, but you're just not looking good. Looks like you can barely take care of yourself. I'd only be a burden. I'll just wait here, Mom's cooking reminds me of my ex-wife….",
+   "pt": "Eu iria se pudesse, mas você não está com uma cara boa. Parece que mal consegue cuidar de si. Eu só ia ser um peso. Vou esperar aqui mesmo, a comida da Mom me lembra a minha ex-mulher..."
+  },
+  {
+   "i": 95,
+   "n": 832,
+   "som": "",
+   "en": "I would, honest. I'd do almost anything for you. It's just that you don't look like you're in any shape to lead anyone. I'd only be a burden. I'll just head over to Mom's, in a bit… until you can work things out. I haven't had her home cooking on a long time.",
+   "pt": "Eu iria, de verdade. Faria quase tudo por você. É que você não parece em condições de liderar ninguém. Eu só ia ser um peso. Daqui a pouco vou lá pra Mom... até você se ajeitar. Faz tempo que não como a comida caseira dela."
+  },
+  {
+   "i": 96,
+   "n": 833,
+   "som": "",
+   "en": "Sorry, Boss. Looks like you're pretty crowded. Now that Mom's gone, I think I'll just head out. Don't know where… maybe we'll see each other again. Thank you for everything you've done for me.",
+   "pt": "Foi mal, Chefe. Parece que já está bem cheio aí. Agora que a Mom se foi, acho que vou seguir meu rumo. Não sei pra onde... quem sabe a gente se vê de novo. Valeu por tudo que você fez por mim."
+  },
+  {
+   "i": 97,
+   "n": 834,
+   "som": "",
+   "en": "You're looking a bit crowded, Boss. I'll just wait here for you until you've worked things out. Mom's cooking reminds me of my ex-wife… not sure if that's a good thing or bad thing….",
+   "pt": "Você está com a turma meio cheia, Chefe. Vou ficar aqui esperando até você se ajeitar. A comida da Mom me lembra a minha ex-mulher... não sei se isso é bom ou ruim..."
+  },
+  {
+   "i": 98,
+   "n": 835,
+   "som": "",
+   "en": "I would love to, Boss. It's just that you don't look like you have any more room. I'll just head over to Mom's. I haven't been there in a while. Just come get me if you find some room for me.",
+   "pt": "Eu adoraria, Chefe. É que não parece ter mais vaga aí. Vou lá pra Mom. Faz um tempo que não vou lá. É só ir me buscar se arranjar uma vaga pra mim."
+  },
+  {
+   "i": 99,
+   "n": 840,
+   "som": "",
+   "en": "Ed's over at Vault City. He's a Brahmin Dealer. He was just one of my many suppliers. Vault City's not to far from here.",
+   "pt": "O Ed está lá em Vault City. Ele é um negociante de brahmin. Era só um dos meus muitos fornecedores. Vault City não fica muito longe daqui."
+  },
+  {
+   "i": 100,
+   "n": 845,
+   "som": "",
+   "en": "I told you, it's over here. [Vic points to a location on your PIPBoy2000.]",
+   "pt": "Eu já disse, é bem aqui. [Vic aponta um local no seu Pip-Boy 2000.]"
+  },
+  {
+   "i": 101,
+   "n": 900,
+   "som": "",
+   "en": "You learned about Vic being a trader.",
+   "pt": "Você descobriu que Vic era comerciante."
+  },
+  {
+   "i": 102,
+   "n": 1000,
+   "som": "",
+   "en": "I need to ask you something.",
+   "pt": "Preciso te perguntar uma coisa."
+  },
+  {
+   "i": 103,
+   "n": 1100,
+   "som": "",
+   "en": "Fully healed, Boss. Anything else?",
+   "pt": "Cem por cento curado, Chefe. Mais alguma coisa?"
+  },
+  {
+   "i": 104,
+   "n": 1200,
+   "som": "",
+   "en": "Almost perfect condition, Boss.",
+   "pt": "Quase em perfeitas condições, Chefe."
+  },
+  {
+   "i": 105,
+   "n": 1300,
+   "som": "",
+   "en": "I'm mostly heled up, Boss, but I've been better.",
+   "pt": "Tô quase todo curado, Chefe, mas já estive melhor."
+  },
+  {
+   "i": 106,
+   "n": 1400,
+   "som": "",
+   "en": "I tried, Boss, but I'm not doing so hot. I'll do what I can though.",
+   "pt": "Eu tentei, Chefe, mas não tô lá essas coisas. Mas vou fazer o que der."
+  },
+  {
+   "i": 107,
+   "n": 1500,
+   "som": "",
+   "en": "What ever you say, Boss.",
+   "pt": "Você é quem manda, Chefe."
+  },
+  {
+   "i": 108,
+   "n": 1501,
+   "som": "",
+   "en": "Here? Right here? Okay, you're the, Boss.",
+   "pt": "Aqui? Bem aqui? Tá, você é que manda, Chefe."
+  },
+  {
+   "i": 109,
+   "n": 1502,
+   "som": "",
+   "en": "Right. I'll stay here until you come back, Boss. You will come back, right?",
+   "pt": "Certo. Fico aqui até você voltar, Chefe. Você vai voltar, né?"
+  },
+  {
+   "i": 110,
+   "n": 1503,
+   "som": "",
+   "en": "As long as you want. I'm not going anywhere.",
+   "pt": "Pelo tempo que quiser. Não vou a lugar nenhum."
+  },
+  {
+   "i": 111,
+   "n": 1504,
+   "som": "",
+   "en": "Of course, Boss.",
+   "pt": "Claro, Chefe."
+  },
+  {
+   "i": 112,
+   "n": 1600,
+   "som": "",
+   "en": "If you say so.",
+   "pt": "Se você diz."
+  },
+  {
+   "i": 113,
+   "n": 1601,
+   "som": "",
+   "en": "Good call Boss.",
+   "pt": "Boa, Chefe."
+  },
+  {
+   "i": 114,
+   "n": 1602,
+   "som": "",
+   "en": "Great thinking, Boss.",
+   "pt": "Ótima ideia, Chefe."
+  },
+  {
+   "i": 115,
+   "n": 1603,
+   "som": "",
+   "en": "Sure, Boss. Anything else?",
+   "pt": "Claro, Chefe. Mais alguma coisa?"
+  },
+  {
+   "i": 116,
+   "n": 1604,
+   "som": "",
+   "en": "Away it is, Boss.",
+   "pt": "Vou guardar, Chefe."
+  },
+  {
+   "i": 117,
+   "n": 1605,
+   "som": "",
+   "en": "No problem, Boss.",
+   "pt": "Sem problema, Chefe."
+  },
+  {
+   "i": 118,
+   "n": 1606,
+   "som": "",
+   "en": "Done, Boss.",
+   "pt": "Pronto, Chefe."
+  },
+  {
+   "i": 119,
+   "n": 1700,
+   "som": "",
+   "en": "Sure, Boss.",
+   "pt": "Claro, Chefe."
+  },
+  {
+   "i": 120,
+   "n": 1701,
+   "som": "",
+   "en": "Close it is, Boss.",
+   "pt": "De perto, então, Chefe."
+  },
+  {
+   "i": 121,
+   "n": 1702,
+   "som": "",
+   "en": "You know best, Boss.",
+   "pt": "Você sabe o que faz, Chefe."
+  },
+  {
+   "i": 122,
+   "n": 1703,
+   "som": "",
+   "en": "I'm right behind ya, Boss.",
+   "pt": "Tô bem atrás de você, Chefe."
+  },
+  {
+   "i": 123,
+   "n": 1704,
+   "som": "",
+   "en": "Like glue, Boss.",
+   "pt": "Feito cola, Chefe."
+  },
+  {
+   "i": 124,
+   "n": 1705,
+   "som": "",
+   "en": "If you say so, Boss.",
+   "pt": "Se você diz, Chefe."
+  },
+  {
+   "i": 125,
+   "n": 1706,
+   "som": "",
+   "en": "Oh. Okay, Boss.",
+   "pt": "Ah. Tá bom, Chefe."
+  },
+  {
+   "i": 126,
+   "n": 1800,
+   "som": "",
+   "en": "OK, I'll keep my distance, but not to far, Boss.",
+   "pt": "Tá, vou manter distância, mas não muito longe, Chefe."
+  },
+  {
+   "i": 127,
+   "n": 1801,
+   "som": "",
+   "en": "Okay, I won't, Boss.",
+   "pt": "Tá, não vou, Chefe."
+  },
+  {
+   "i": 128,
+   "n": 1802,
+   "som": "",
+   "en": "I'll just stay back a little then, Boss.",
+   "pt": "Então vou ficar um pouquinho mais pra trás, Chefe."
+  },
+  {
+   "i": 129,
+   "n": 1803,
+   "som": "",
+   "en": "Sure, Boss.",
+   "pt": "Claro, Chefe."
+  },
+  {
+   "i": 130,
+   "n": 1900,
+   "som": "",
+   "en": "Right Boss. I'll hang way back.",
+   "pt": "Certo, Chefe. Vou ficar bem lá atrás."
+  },
+  {
+   "i": 131,
+   "n": 1901,
+   "som": "",
+   "en": "What ever you say, Boss.",
+   "pt": "Você é quem manda, Chefe."
+  },
+  {
+   "i": 132,
+   "n": 1902,
+   "som": "",
+   "en": "There you go, Boss.",
+   "pt": "Prontinho, Chefe."
+  },
+  {
+   "i": 133,
+   "n": 1903,
+   "som": "",
+   "en": "Standing back, Boss.",
+   "pt": "Ficando pra trás, Chefe."
+  },
+  {
+   "i": 134,
+   "n": 1904,
+   "som": "",
+   "en": "Backing away, Boss.",
+   "pt": "Recuando, Chefe."
+  },
+  {
+   "i": 135,
+   "n": 1905,
+   "som": "",
+   "en": "Spreading out, Boss.",
+   "pt": "Espalhando, Chefe."
+  },
+  {
+   "i": 136,
+   "n": 1906,
+   "som": "",
+   "en": "Okay, Boss.",
+   "pt": "Certo, Chefe."
+  },
+  {
+   "i": 137,
+   "n": 2000,
+   "som": "",
+   "en": "Uh, Boss? You seem a bit crowded. I'll just keep waiting here for ya.",
+   "pt": "Ahn, Chefe? A turma parece meio cheia. Vou continuar aqui esperando você."
+  },
+  {
+   "i": 138,
+   "n": 2100,
+   "som": "",
+   "en": "You're scaring me, Boss. What's happened to you? You look... well,\r\n scary. I think I'll just hang out here for a while...",
+   "pt": "Você está me assustando, Chefe. O que aconteceu com você? Você está com uma cara... bom, de dar medo. Acho que vou ficar por aqui um tempo..."
+  },
+  {
+   "i": 139,
+   "n": 2200,
+   "som": "",
+   "en": "You bet, Boss!",
+   "pt": "Pode apostar, Chefe!"
+  },
+  {
+   "i": 140,
+   "n": 2201,
+   "som": "",
+   "en": "Darn right I will, Boss.",
+   "pt": "Vou mesmo, Chefe, pode crer."
+  },
+  {
+   "i": 141,
+   "n": 2202,
+   "som": "",
+   "en": "Sure thing, Boss.",
+   "pt": "Pode deixar, Chefe."
+  },
+  {
+   "i": 142,
+   "n": 2203,
+   "som": "",
+   "en": "Ready to go when you are, Boss.",
+   "pt": "É só falar que a gente vai, Chefe."
+  },
+  {
+   "i": 143,
+   "n": 2204,
+   "som": "",
+   "en": "Great! Let's go.",
+   "pt": "Ótimo! Vamos."
+  },
+  {
+   "i": 144,
+   "n": 2205,
+   "som": "",
+   "en": "Great!",
+   "pt": "Ótimo!"
+  },
+  {
+   "i": 145,
+   "n": 2206,
+   "som": "",
+   "en": "You're the best, Boss!",
+   "pt": "Você é demais, Chefe!"
+  },
+  {
+   "i": 146,
+   "n": 2207,
+   "som": "",
+   "en": "You won't be disappointed. No more mistakes!",
+   "pt": "Você não vai se decepcionar. Chega de erros!"
+  },
+  {
+   "i": 147,
+   "n": 2208,
+   "som": "",
+   "en": "I'll be careful this time, don't you worry!",
+   "pt": "Desta vez vou tomar cuidado, não se preocupe!"
+  },
+  {
+   "i": 148,
+   "n": 2209,
+   "som": "",
+   "en": "I knew you would forgive me for that… um. So, uh, Boss. What's the plan?",
+   "pt": "Eu sabia que você ia me perdoar por aquilo... hum. Então, ahn, Chefe. Qual é o plano?"
+  },
+  {
+   "i": 149,
+   "n": 2210,
+   "som": "",
+   "en": "I won't let you down, Boss!",
+   "pt": "Não vou te deixar na mão, Chefe!"
+  },
+  {
+   "i": 150,
+   "n": 2211,
+   "som": "",
+   "en": "You're super, Boss!",
+   "pt": "Você é o máximo, Chefe!"
+  },
+  {
+   "i": 151,
+   "n": 2212,
+   "som": "",
+   "en": "I knew I wasn't too old for this. Those were just bad odds! Right, Boss?",
+   "pt": "Eu sabia que não estava velho demais pra isso. Aquilo foi só azar! Né, Chefe?"
+  },
+  {
+   "i": 152,
+   "n": 2300,
+   "som": "",
+   "en": "From Ed. He's a brahmin dealer over in Vault City. You been there before?\r\n Let me show you on that map thing of yours.",
+   "pt": "Do Ed. Ele é um negociante de brahmin lá em Vault City. Já esteve lá? Deixa eu mostrar nesse seu negócio de mapa."
+  },
+  {
+   "i": 153,
+   "n": 2305,
+   "som": "",
+   "en": "Vault City. Here. Let me show you on that fancy map thing of yours.",
+   "pt": "Vault City. Aqui. Deixa eu mostrar nesse seu mapa chique."
+  },
+  {
+   "i": 154,
+   "n": 2310,
+   "som": "",
+   "en": "He should be around here somewhere.",
+   "pt": "Ele deve estar por aqui em algum lugar."
+  },
+  {
+   "i": 155,
+   "n": 2311,
+   "som": "",
+   "en": "Vault City. Check that fancy map thing of yours.",
+   "pt": "Vault City. Dá uma olhada nesse seu mapa chique."
+  },
+  {
+   "i": 156,
+   "n": 2403,
+   "som": "",
+   "en": "Where did you get the Vault 13 water flask?",
+   "pt": "Onde você arranjou o cantil do Refúgio 13?"
+  },
+  {
+   "i": 157,
+   "n": 2404,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 158,
+   "n": 2500,
+   "som": "",
+   "en": "Sure, Boss.",
+   "pt": "Claro, Chefe."
+  },
+  {
+   "i": 159,
+   "n": 2501,
+   "som": "",
+   "en": "Ask anything, Boss.",
+   "pt": "Pergunte o que quiser, Chefe."
+  },
+  {
+   "i": 160,
+   "n": 2502,
+   "som": "",
+   "en": "I'll help you if I can, Boss.",
+   "pt": "Ajudo se puder, Chefe."
+  },
+  {
+   "i": 161,
+   "n": 2503,
+   "som": "",
+   "en": "I'm not in trouble am I, Boss?",
+   "pt": "Não arrumei encrenca, né, Chefe?"
+  },
+  {
+   "i": 162,
+   "n": 2504,
+   "som": "",
+   "en": "Did I do something wrong, Boss?",
+   "pt": "Fiz alguma coisa errada, Chefe?"
+  },
+  {
+   "i": 163,
+   "n": 2505,
+   "som": "",
+   "en": "Of course.",
+   "pt": "Claro."
+  },
+  {
+   "i": 164,
+   "n": 2600,
+   "som": "",
+   "en": "What'll we do now, Boss?",
+   "pt": "O que a gente faz agora, Chefe?"
+  },
+  {
+   "i": 165,
+   "n": 2601,
+   "som": "",
+   "en": "What's the plan, Boss?",
+   "pt": "Qual é o plano, Chefe?"
+  },
+  {
+   "i": 166,
+   "n": 2602,
+   "som": "",
+   "en": "Doing my best, Boss.",
+   "pt": "Fazendo o meu melhor, Chefe."
+  },
+  {
+   "i": 167,
+   "n": 2603,
+   "som": "",
+   "en": "What can I do for you, Boss?",
+   "pt": "O que posso fazer por você, Chefe?"
+  },
+  {
+   "i": 168,
+   "n": 2604,
+   "som": "",
+   "en": "Change of plans, Boss?",
+   "pt": "Mudança de planos, Chefe?"
+  },
+  {
+   "i": 169,
+   "n": 2605,
+   "som": "",
+   "en": "Different strategy, Boss?",
+   "pt": "Estratégia nova, Chefe?"
+  },
+  {
+   "i": 170,
+   "n": 2700,
+   "som": "",
+   "en": "Boss, they got me good. You've got to get me to a doctor. I don't know if I can\r\n back you up anymore.",
+   "pt": "Chefe, me pegaram de jeito. Você tem que me levar num médico. Não sei se consigo continuar te dando cobertura."
+  },
+  {
+   "i": 171,
+   "n": 2701,
+   "som": "",
+   "en": "I need a doctor, Boss. I'm really messed up. I don't know if I can fight\r\n with you anymore.",
+   "pt": "Preciso de um médico, Chefe. Tô muito mal. Não sei se consigo continuar lutando do seu lado."
+  },
+  {
+   "i": 172,
+   "n": 2702,
+   "som": "",
+   "en": "Boss, I'm really messed up. You got to get Lenny to check me out.",
+   "pt": "Chefe, tô muito mal. Você tem que levar o Lenny pra dar uma olhada em mim."
+  },
+  {
+   "i": 173,
+   "n": 2800,
+   "som": "",
+   "en": "Hey, Boss. You want me to join up with you know?",
+   "pt": "Ei, Chefe. Quer que eu vá com você agora?"
+  },
+  {
+   "i": 174,
+   "n": 2801,
+   "som": "",
+   "en": "Hey, Boss. I don't mind waiting for you. I'm a real patient man.",
+   "pt": "Ei, Chefe. Não ligo de esperar você. Sou um homem muito paciente."
+  },
+  {
+   "i": 175,
+   "n": 2802,
+   "som": "",
+   "en": "We joining up again, Boss? I'll try harder.",
+   "pt": "A gente vai andar junto de novo, Chefe? Vou me esforçar mais."
+  },
+  {
+   "i": 176,
+   "n": 2803,
+   "som": "",
+   "en": "I was afraid you might not come back. It sure is nice to see you again, Boss.",
+   "pt": "Tive medo de que você não voltasse. É muito bom te ver de novo, Chefe."
+  },
+  {
+   "i": 177,
+   "n": 2804,
+   "som": "",
+   "en": "You looking for company again?",
+   "pt": "Procurando companhia de novo?"
+  },
+  {
+   "i": 178,
+   "n": 2805,
+   "som": "",
+   "en": "I'm ready to go, Boss.",
+   "pt": "Tô pronto pra ir, Chefe."
+  },
+  {
+   "i": 179,
+   "n": 2806,
+   "som": "",
+   "en": "I knew you wouldn't leave me.",
+   "pt": "Eu sabia que você não ia me abandonar."
+  },
+  {
+   "i": 180,
+   "n": 2807,
+   "som": "",
+   "en": "Need some back up?",
+   "pt": "Precisa de cobertura?"
+  },
+  {
+   "i": 181,
+   "n": 2808,
+   "som": "",
+   "en": "Need something repaired, don't you? I'm your man, Boss!",
+   "pt": "Precisa consertar alguma coisa, né? Tô aqui pra isso, Chefe!"
+  },
+  {
+   "i": 182,
+   "n": 2809,
+   "som": "",
+   "en": "Don't worry, Boss. Sulik and I'll get along,  honest.",
+   "pt": "Fica sossegado, Chefe. Eu e o Sulik vamos nos dar bem, juro."
+  },
+  {
+   "i": 183,
+   "n": 2810,
+   "som": "",
+   "en": "Let's go.",
+   "pt": "Vamos."
+  },
+  {
+   "i": 184,
+   "n": 2811,
+   "som": "",
+   "en": "Stay here. I'll be right back.",
+   "pt": "Fica aqui. Já volto."
+  },
+  {
+   "i": 185,
+   "n": 2812,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Mim ir."
+  },
+  {
+   "i": 186,
+   "n": 3100,
+   "som": "",
+   "en": "What? Uh… okay, Boss. If you say so.",
+   "pt": "O quê? Ahn... tá bom, Chefe. Se você diz."
+  },
+  {
+   "i": 187,
+   "n": 3101,
+   "som": "",
+   "en": "Can I put something else on, Boss? I'm a little worried.",
+   "pt": "Posso vestir outra coisa, Chefe? Isso tá me preocupando um pouco."
+  },
+  {
+   "i": 188,
+   "n": 3102,
+   "som": "",
+   "en": "Okay… you're not going to leave me here… Are you, Boss?",
+   "pt": "Tá... você não vai me largar aqui... Vai, Chefe?"
+  },
+  {
+   "i": 189,
+   "n": 3103,
+   "som": "",
+   "en": "But… I mean… Of course, Boss. Coming right off.",
+   "pt": "Mas... quer dizer... Claro, Chefe. Tirando já."
+  },
+  {
+   "i": 190,
+   "n": 3200,
+   "som": "",
+   "en": "Well, Boss…. I'm pretty good with small arms. I can handle almost any rifle, shotgun, and most small-medium pistols. I 'can' use knives. I've also got a pretty good throwing arm, but my aim's not the best in the world… actually it's pretty horrible. Sorry, Boss. I'm really trying to get better.",
+   "pt": "Bom, Chefe... Sou bem bom com armas leves. Sei usar quase qualquer rifle, escopeta e a maioria das pistolas pequenas e médias. Eu \"sei\" usar faca. Também tenho um braço bom de arremesso, mas minha pontaria não é das melhores do mundo... na verdade é bem horrível. Foi mal, Chefe. Tô tentando melhorar de verdade."
+  },
+  {
+   "i": 191,
+   "n": 3201,
+   "som": "",
+   "en": "Like I said, Boss, I prefer small arms. I can handle almost any rifle, shotgun, and most of those small-medium pistols. If we're really in a pinch I can try using a knife or even thrown weapons.",
+   "pt": "Como eu falei, Chefe, prefiro armas leves. Sei usar quase qualquer rifle, escopeta e a maioria daquelas pistolas pequenas e médias. Se a coisa apertar mesmo, posso tentar usar faca ou até arma de arremesso."
+  },
+  {
+   "i": 192,
+   "n": 3300,
+   "som": "",
+   "en": "I 'can' use knives and I've got a pretty good throwing arm, but… my aim's not the best in the world. Actually it's pretty horrible. Sorry, Boss. I'm really trying to get better.",
+   "pt": "Eu \"sei\" usar faca e tenho um braço bom de arremesso, mas... minha pontaria não é das melhores do mundo. Na verdade é bem horrível. Foi mal, Chefe. Tô tentando melhorar de verdade."
+  },
+  {
+   "i": 193,
+   "n": 3301,
+   "som": "",
+   "en": "Like I said, Boss. Knives and I've got pretty good throwing arm… I just miss a lot.",
+   "pt": "Como eu falei, Chefe. Faca, e tenho um braço bom de arremesso... só erro muito."
+  },
+  {
+   "i": 194,
+   "n": 3400,
+   "som": "",
+   "en": "I've had it up to here!",
+   "pt": "Pra mim já deu!"
+  },
+  {
+   "i": 195,
+   "n": 3401,
+   "som": "",
+   "en": "I'm going to rip your darn head off! No one hurts my family!",
+   "pt": "Vou arrancar a droga da sua cabeça! Ninguém machuca a minha família!"
+  },
+  {
+   "i": 196,
+   "n": 4000,
+   "som": "",
+   "en": "Over here?",
+   "pt": "Aqui?"
+  },
+  {
+   "i": 197,
+   "n": 4001,
+   "som": "",
+   "en": "This better Boss?",
+   "pt": "Melhor assim, Chefe?"
+  },
+  {
+   "i": 198,
+   "n": 4002,
+   "som": "",
+   "en": "How 'bout here?",
+   "pt": "Que tal aqui?"
+  },
+  {
+   "i": 199,
+   "n": 4003,
+   "som": "",
+   "en": "Yes Boss.",
+   "pt": "Sim, Chefe."
+  },
+  {
+   "i": 200,
+   "n": 4004,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 201,
+   "n": 4005,
+   "som": "",
+   "en": "Where we going?",
+   "pt": "Pra onde a gente vai?"
+  },
+  {
+   "i": 202,
+   "n": 4006,
+   "som": "",
+   "en": "We leaving Boss?",
+   "pt": "Vamos embora, Chefe?"
+  },
+  {
+   "i": 203,
+   "n": 4007,
+   "som": "",
+   "en": "I'm moving.",
+   "pt": "Tô saindo."
+  },
+  {
+   "i": 204,
+   "n": 4008,
+   "som": "",
+   "en": "Sorry Boss.",
+   "pt": "Foi mal, Chefe."
+  },
+  {
+   "i": 205,
+   "n": 4009,
+   "som": "",
+   "en": "Better?",
+   "pt": "Melhorou?"
+  },
+  {
+   "i": 206,
+   "n": 4010,
+   "som": "",
+   "en": "Ooof.",
+   "pt": "Uuuf."
+  },
+  {
+   "i": 207,
+   "n": 4011,
+   "som": "",
+   "en": "How's this Boss?",
+   "pt": "Assim tá bom, Chefe?"
+  },
+  {
+   "i": 208,
+   "n": 4012,
+   "som": "",
+   "en": "I'll stand over here.",
+   "pt": "Vou ficar ali."
+  },
+  {
+   "i": 209,
+   "n": 4013,
+   "som": "",
+   "en": "I'll just move over here now.",
+   "pt": "Vou chegar pra cá, então."
+  },
+  {
+   "i": 210,
+   "n": 4100,
+   "som": "",
+   "en": "Boss! I'm not doing so well here.",
+   "pt": "Chefe! Não tô nada bem."
+  },
+  {
+   "i": 211,
+   "n": 4101,
+   "som": "",
+   "en": "I need a doctor.",
+   "pt": "Preciso de um médico."
+  },
+  {
+   "i": 212,
+   "n": 4102,
+   "som": "",
+   "en": "Oh, boy. This really hurts.",
+   "pt": "Ai, caramba. Isso dói pra valer."
+  },
+  {
+   "i": 213,
+   "n": 4103,
+   "som": "",
+   "en": "Ow!",
+   "pt": "Ai!"
+  },
+  {
+   "i": 214,
+   "n": 4104,
+   "som": "",
+   "en": "Ouch.",
+   "pt": "Ui."
+  },
+  {
+   "i": 215,
+   "n": 4105,
+   "som": "",
+   "en": "Dang it.",
+   "pt": "Que droga."
+  },
+  {
+   "i": 216,
+   "n": 4106,
+   "som": "",
+   "en": "Medic?",
+   "pt": "Médico?"
+  },
+  {
+   "i": 217,
+   "n": 4107,
+   "som": "",
+   "en": "I'm hanging in there… barely.",
+   "pt": "Tô aguentando... por pouco."
+  },
+  {
+   "i": 218,
+   "n": 4200,
+   "som": "",
+   "en": "I never liked this place.",
+   "pt": "Nunca gostei deste lugar."
+  },
+  {
+   "i": 219,
+   "n": 4201,
+   "som": "",
+   "en": "Why is this place so clean?",
+   "pt": "Por que este lugar é tão limpo?"
+  },
+  {
+   "i": 220,
+   "n": 4202,
+   "som": "",
+   "en": "Did you smell something, Boss?",
+   "pt": "Sentiu algum cheiro, Chefe?"
+  },
+  {
+   "i": 221,
+   "n": 4203,
+   "som": "",
+   "en": "You know, Boss. I don't think I'll be coming back here when we're through. I can no longer call it home.",
+   "pt": "Sabe, Chefe. Acho que não vou voltar pra cá quando a gente terminar. Não dá mais pra chamar isto de lar."
+  },
+  {
+   "i": 222,
+   "n": 4204,
+   "som": "",
+   "en": "It sure is a lot dirtier than I remember.",
+   "pt": "Tá bem mais sujo do que eu lembrava."
+  },
+  {
+   "i": 223,
+   "n": 4205,
+   "som": "",
+   "en": "We're not staying here long, are we Boss?",
+   "pt": "A gente não vai ficar muito aqui, vai, Chefe?"
+  },
+  {
+   "i": 224,
+   "n": 4206,
+   "som": "",
+   "en": "This place'll never change.",
+   "pt": "Este lugar não muda nunca."
+  },
+  {
+   "i": 225,
+   "n": 4207,
+   "som": "",
+   "en": "Boss, I'm not going to miss this place.",
+   "pt": "Chefe, não vou sentir falta deste lugar."
+  },
+  {
+   "i": 226,
+   "n": 4208,
+   "som": "",
+   "en": "Thanks again for getting me out of this place, Boss.",
+   "pt": "Valeu de novo por me tirar deste lugar, Chefe."
+  },
+  {
+   "i": 227,
+   "n": 4209,
+   "som": "",
+   "en": "I really owe you one, Boss.",
+   "pt": "Te devo uma de verdade, Chefe."
+  },
+  {
+   "i": 228,
+   "n": 4210,
+   "som": "",
+   "en": "Wow, this place sure has changed.",
+   "pt": "Uau, este lugar mudou pra caramba."
+  },
+  {
+   "i": 229,
+   "n": 4211,
+   "som": "",
+   "en": "I haven't been here in ages.",
+   "pt": "Faz séculos que não venho aqui."
+  },
+  {
+   "i": 230,
+   "n": 4212,
+   "som": "",
+   "en": "I'm going to retire here.",
+   "pt": "Vou me aposentar aqui."
+  },
+  {
+   "i": 231,
+   "n": 4213,
+   "som": "",
+   "en": "I could open a repair shop around here.",
+   "pt": "Eu podia abrir uma oficina por aqui."
+  },
+  {
+   "i": 232,
+   "n": 4300,
+   "som": "",
+   "en": "Ah, a site for sore eyes. This is… was my place, but I guess you knew that. Right, Boss?",
+   "pt": "Ah, um colírio pros olhos. Esta é... era a minha casa, mas acho que você já sabia. Né, Chefe?"
+  },
+  {
+   "i": 233,
+   "n": 4400,
+   "som": "",
+   "en": "Sulik, don't you be looking at me like that.",
+   "pt": "Sulik, não fica me olhando desse jeito."
+  },
+  {
+   "i": 234,
+   "n": 4401,
+   "som": "",
+   "en": "Boss, Sulik's glaring at me again.",
+   "pt": "Chefe, o Sulik tá me encarando de novo."
+  },
+  {
+   "i": 235,
+   "n": 4402,
+   "som": "",
+   "en": "Nice pooch.",
+   "pt": "Belo cachorrinho."
+  },
+  {
+   "i": 236,
+   "n": 4500,
+   "som": "",
+   "en": "La de da…",
+   "pt": "Lá-ri-lá..."
+  },
+  {
+   "i": 237,
+   "n": 4501,
+   "som": "",
+   "en": "Ho hum.",
+   "pt": "Ai, ai."
+  },
+  {
+   "i": 238,
+   "n": 4502,
+   "som": "",
+   "en": "Waiting for the Boss….",
+   "pt": "Esperando o Chefe..."
+  },
+  {
+   "i": 239,
+   "n": 4503,
+   "som": "",
+   "en": "I'm waiting for the Boss.",
+   "pt": "Tô esperando o Chefe."
+  },
+  {
+   "i": 240,
+   "n": 4504,
+   "som": "",
+   "en": "Just waiting.",
+   "pt": "Só esperando."
+  },
+  {
+   "i": 241,
+   "n": 4505,
+   "som": "",
+   "en": "The Boss, sure wouldn't leave me behind….",
+   "pt": "O Chefe não ia me largar pra trás, ia..."
+  },
+  {
+   "i": 242,
+   "n": 4506,
+   "som": "",
+   "en": "Knock Knock… who's there… wait. How'd that go….",
+   "pt": "Toc toc... quem é... peraí. Como era mesmo..."
+  },
+  {
+   "i": 243,
+   "n": 4507,
+   "som": "",
+   "en": "Still waiting.",
+   "pt": "Ainda esperando."
+  },
+  {
+   "i": 244,
+   "n": 4508,
+   "som": "",
+   "en": "What's that smell?",
+   "pt": "Que cheiro é esse?"
+  },
+  {
+   "i": 245,
+   "n": 4509,
+   "som": "",
+   "en": "Anything to repair around here?",
+   "pt": "Alguma coisa pra consertar por aqui?"
+  },
+  {
+   "i": 246,
+   "n": 4510,
+   "som": "",
+   "en": "Here I am… waiting for the Boss.",
+   "pt": "Aqui estou... esperando o Chefe."
+  },
+  {
+   "i": 247,
+   "n": 4511,
+   "som": "",
+   "en": "An old man like me, wasting away his talents, just standing here.",
+   "pt": "Um velho como eu, desperdiçando os talentos, parado aqui."
+  },
+  {
+   "i": 248,
+   "n": 4512,
+   "som": "",
+   "en": "I sure wish I had a stick of gum… it's been decades.",
+   "pt": "Queria um chiclete... faz décadas."
+  },
+  {
+   "i": 249,
+   "n": 4513,
+   "som": "",
+   "en": "I need to get out of the relic business… nothing but trouble.",
+   "pt": "Preciso sair do ramo das relíquias... só dá problema."
+  },
+  {
+   "i": 250,
+   "n": 4514,
+   "som": "",
+   "en": "Why is waiting so tiring….",
+   "pt": "Por que esperar cansa tanto..."
+  },
+  {
+   "i": 251,
+   "n": 4600,
+   "som": "",
+   "en": "Uh, thanks, Boss.",
+   "pt": "Ahn, valeu, Chefe."
+  },
+  {
+   "i": 252,
+   "n": 4601,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 253,
+   "n": 4602,
+   "som": "",
+   "en": "You sure you know what you're doing?",
+   "pt": "Tem certeza de que sabe o que está fazendo?"
+  },
+  {
+   "i": 254,
+   "n": 4603,
+   "som": "",
+   "en": "Can't we just rest instead?",
+   "pt": "Não dá pra gente descansar, em vez disso?"
+  },
+  {
+   "i": 255,
+   "n": 4604,
+   "som": "",
+   "en": "Should we make camp?",
+   "pt": "Vamos montar acampamento?"
+  },
+  {
+   "i": 256,
+   "n": 4605,
+   "som": "",
+   "en": "Am I that bad off?",
+   "pt": "Tô tão mal assim?"
+  },
+  {
+   "i": 257,
+   "n": 4700,
+   "som": "",
+   "en": "Not to much, Boss.",
+   "pt": "Não muito, Chefe."
+  },
+  {
+   "i": 258,
+   "n": 4701,
+   "som": "",
+   "en": "If you insist, Boss.",
+   "pt": "Se você insiste, Chefe."
+  },
+  {
+   "i": 259,
+   "n": 4702,
+   "som": "",
+   "en": "Boss, my head's not going to explode, is it?",
+   "pt": "Chefe, minha cabeça não vai explodir, vai?"
+  },
+  {
+   "i": 260,
+   "n": 4703,
+   "som": "",
+   "en": "Boss, I think I'm starting to like that stuff.",
+   "pt": "Chefe, acho que tô começando a gostar desse troço."
+  },
+  {
+   "i": 261,
+   "n": 4704,
+   "som": "",
+   "en": "I'm feeling a bit funny, Boss.",
+   "pt": "Tô me sentindo meio esquisito, Chefe."
+  },
+  {
+   "i": 262,
+   "n": 4705,
+   "som": "",
+   "en": "You sure you have enough of that to spare.",
+   "pt": "Tem certeza de que está sobrando o bastante pra me dar?"
+  },
+  {
+   "i": 263,
+   "n": 4706,
+   "som": "",
+   "en": "Sure, Boss. I'll take some.",
+   "pt": "Claro, Chefe. Aceito um pouco."
+  },
+  {
+   "i": 264,
+   "n": 4707,
+   "som": "",
+   "en": "Thanks, Boss.",
+   "pt": "Valeu, Chefe."
+  },
+  {
+   "i": 265,
+   "n": 4708,
+   "som": "",
+   "en": "Not bad.",
+   "pt": "Nada mau."
+  }
+ ]
+}

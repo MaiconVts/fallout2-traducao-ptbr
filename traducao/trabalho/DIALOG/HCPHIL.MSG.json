@@ -1,0 +1,873 @@
+{
+ "arquivo": "DIALOG/HCPHIL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul wearing an apron.",
+   "pt": "Você vê um necrótico de avental."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Phil, the bartender. He’s washing a glass.",
+   "pt": "Você vê Phil, o barman. Ele está lavando um copo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a ghoul wearing an apron and washing a glass. Seeing as he’s right behind the bar, you\r\n assume he’s the bartender of this saloon.",
+   "pt": "Você vê um necrótico de avental lavando um copo. Como está bem atrás do balcão, você presume que seja o barman deste saloon."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Howdy, stranger. Welcome to town. What’s your name?",
+   "pt": "E aí, visitante. Boas-vindas à cidade. Qual é o seu nome?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Doi?",
+   "pt": "Dã?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "None of your business, pal.",
+   "pt": "Não é da sua conta, camarada."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Well, I’m kind of undercover right now.",
+   "pt": "Bom, digamos que estou na moita no momento."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Doi’s your name? Ha! Just kidding, pal. Here. Have a Nuka-Cola. Try not to disturb the other\r\n customers.",
+   "pt": "O seu nome é Dã? Ha! Só brincadeira, camarada. Aqui. Toma uma Nuka-Cola. Tenta não incomodar os outros fregueses."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Ganks!",
+   "pt": "Bigado!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": ", eh? Well, pleased to meet you, bucko. Want something to drink?",
+   "pt": ", é? Bom, prazer em te conhecer, criatura. Quer beber alguma coisa?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Grink yes!",
+   "pt": "Bebê sim!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Oh no. No no no no.",
+   "pt": "Ah, não. Não não não não."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": ", pleased to meet you. I’m Phil. I own this place. Now… what’ll it be?",
+   "pt": ", prazer em conhecer. Eu sou o Phil. Sou dono deste lugar. Então... o que vai ser?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Nuka-Cola.",
+   "pt": "Nuka-Cola."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Beer.",
+   "pt": "Cerveja."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Rotgut.",
+   "pt": "Birita."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Nothing, sorry. Bye!",
+   "pt": "Nada, desculpa. Tchau!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Fine, pal. Be that way. I’m Phil. I own this place and run it. What’ll it be?",
+   "pt": "Tá bom, camarada. Que seja assim. Eu sou o Phil. Sou dono e cuido deste lugar. O que vai ser?"
+  },
+  {
+   "i": 21,
+   "n": 126,
+   "som": "",
+   "en": "Undercover, eh? I guess I can understand that. I’m Phil, by the way. What’ll it be?",
+   "pt": "Na moita, é? Acho que dá pra entender. Eu sou o Phil, aliás. O que vai ser?"
+  },
+  {
+   "i": 22,
+   "n": 132,
+   "som": "",
+   "en": "You want beer? Rotgut? Nuka-Cola?",
+   "pt": "Quer cerveja? Birita? Nuka-Cola?"
+  },
+  {
+   "i": 23,
+   "n": 133,
+   "som": "",
+   "en": "Deer!",
+   "pt": "Cerveza!"
+  },
+  {
+   "i": 24,
+   "n": 134,
+   "som": "",
+   "en": "Notblut!",
+   "pt": "Bilita!"
+  },
+  {
+   "i": 25,
+   "n": 135,
+   "som": "",
+   "en": "Gola!",
+   "pt": "Góla!"
+  },
+  {
+   "i": 26,
+   "n": 136,
+   "som": "",
+   "en": "Well, you just let me know when you want something and I’ll get you set up, friend. Try not to\r\n disturb the other customers, all right?",
+   "pt": "Bom, é só me avisar quando quiser alguma coisa que eu te sirvo, camarada. Tenta não incomodar os outros fregueses, tá?"
+  },
+  {
+   "i": 27,
+   "n": 137,
+   "som": "",
+   "en": "O-tay!",
+   "pt": "Tá-bão!"
+  },
+  {
+   "i": 28,
+   "n": 138,
+   "som": "",
+   "en": "One beer it is. That’ll be $3, plus a $1 tip for me. That’s $4, kiddo.",
+   "pt": "Uma cerveja saindo. São $3, mais $1 de gorjeta pra mim. São $4, criança."
+  },
+  {
+   "i": 29,
+   "n": 139,
+   "som": "",
+   "en": "‘Ere!",
+   "pt": "Tó!"
+  },
+  {
+   "i": 30,
+   "n": 140,
+   "som": "",
+   "en": "No have.",
+   "pt": "Num tem."
+  },
+  {
+   "i": 31,
+   "n": 141,
+   "som": "",
+   "en": "Powerful drink, lad! That’s $5, plus a $1 tip for me, which makes it $6.",
+   "pt": "Bebida forte, rapaz! São $5, mais $1 de gorjeta pra mim, o que dá $6."
+  },
+  {
+   "i": 32,
+   "n": 142,
+   "som": "",
+   "en": "Powerful drink, lass! That’s $5, plus a $1 tip for me, which makes it $6.",
+   "pt": "Bebida forte, moça! São $5, mais $1 de gorjeta pra mim, o que dá $6."
+  },
+  {
+   "i": 33,
+   "n": 145,
+   "som": "",
+   "en": "Good for you, good for your skin. That’s $2. I’ll even let you off without tipping me. That’s\r\n $2, straight up.",
+   "pt": "Faz bem pra você, faz bem pra pele. São $2. Até te libero da gorjeta. São $2, sem mais."
+  },
+  {
+   "i": 34,
+   "n": 148,
+   "som": "",
+   "en": ". You need anything else to drink, you come on back to see me.",
+   "pt": ". Se precisar de mais alguma coisa pra beber, volta aqui."
+  },
+  {
+   "i": 35,
+   "n": 149,
+   "som": "",
+   "en": "Otay!",
+   "pt": "Tá-bão!"
+  },
+  {
+   "i": 36,
+   "n": 150,
+   "som": "",
+   "en": "! You want something to drink?",
+   "pt": "! Quer beber alguma coisa?"
+  },
+  {
+   "i": 37,
+   "n": 151,
+   "som": "",
+   "en": "Grink ‘es!",
+   "pt": "Bebê 'im!"
+  },
+  {
+   "i": 38,
+   "n": 152,
+   "som": "",
+   "en": "Grink no!",
+   "pt": "Bebê não!"
+  },
+  {
+   "i": 39,
+   "n": 153,
+   "som": "",
+   "en": "Hey, Doi! Welcome back. Got your seat all warmed up for you back there.",
+   "pt": "Ei, Dã! Que bom te ver de novo. O seu banco está quentinho te esperando ali atrás."
+  },
+  {
+   "i": 40,
+   "n": 154,
+   "som": "",
+   "en": "Anks!",
+   "pt": "Bigado!"
+  },
+  {
+   "i": 41,
+   "n": 155,
+   "som": "",
+   "en": "That’ll be $2.",
+   "pt": "São $2."
+  },
+  {
+   "i": 42,
+   "n": 156,
+   "som": "",
+   "en": "That’ll be $4.",
+   "pt": "São $4."
+  },
+  {
+   "i": 43,
+   "n": 157,
+   "som": "",
+   "en": "That’s $5.",
+   "pt": "São $5."
+  },
+  {
+   "i": 44,
+   "n": 158,
+   "som": "",
+   "en": "There ya go.",
+   "pt": "Prontinho."
+  },
+  {
+   "i": 45,
+   "n": 159,
+   "som": "",
+   "en": "[Give Phil a $1 Tip] Here you go, Phil.",
+   "pt": "[Dar $1 de gorjeta a Phil] Toma, Phil."
+  },
+  {
+   "i": 46,
+   "n": 160,
+   "som": "",
+   "en": "[Give Phil a $2 Tip] Thanks, Phil.",
+   "pt": "[Dar $2 de gorjeta a Phil] Valeu, Phil."
+  },
+  {
+   "i": 47,
+   "n": 161,
+   "som": "",
+   "en": "Oops, I’m tapped. ",
+   "pt": "Ops, estou sem grana. "
+  },
+  {
+   "i": 48,
+   "n": 162,
+   "som": "",
+   "en": "Nothing? Ha. Ha. You don’t park yourself here without drinking something, friend. I gotta pay\r\n the bills, too. Let’s try that again. SO! What’ll it be?",
+   "pt": "Nada? Ha. Ha. Aqui ninguém se planta sem beber alguma coisa, camarada. Também tenho contas pra pagar. Vamos tentar de novo. ENTÃO! O que vai ser?"
+  },
+  {
+   "i": 49,
+   "n": 167,
+   "som": "",
+   "en": "Forget it. I’m out of here.",
+   "pt": "Esquece. Vou embora."
+  },
+  {
+   "i": 50,
+   "n": 168,
+   "som": "",
+   "en": "‘Til you’re buying, I ain’t talking. What’s your pleasure?",
+   "pt": "Enquanto você não comprar, não falo nada. O que vai querer?"
+  },
+  {
+   "i": 51,
+   "n": 173,
+   "som": "",
+   "en": "Forget this and forget your lousy drinks!",
+   "pt": "Dane-se isso e danem-se as suas bebidas vagabundas!"
+  },
+  {
+   "i": 52,
+   "n": 174,
+   "som": "",
+   "en": "Thanks. Anything else?",
+   "pt": "Valeu. Mais alguma coisa?"
+  },
+  {
+   "i": 53,
+   "n": 175,
+   "som": "",
+   "en": "Hey, thanks! Anything else?",
+   "pt": "Ei, valeu! Mais alguma coisa?"
+  },
+  {
+   "i": 54,
+   "n": 176,
+   "som": "",
+   "en": "Wow! Thanks! Anything else I can do for you?",
+   "pt": "Uau! Valeu! Posso fazer mais alguma coisa por você?"
+  },
+  {
+   "i": 55,
+   "n": 177,
+   "som": "",
+   "en": "I want more to drink.",
+   "pt": "Quero mais uma bebida."
+  },
+  {
+   "i": 56,
+   "n": 178,
+   "som": "",
+   "en": "What’s been going on in town?",
+   "pt": "O que anda acontecendo na cidade?"
+  },
+  {
+   "i": 57,
+   "n": 179,
+   "som": "",
+   "en": "What’s there to do around here?",
+   "pt": "O que há pra fazer por aqui?"
+  },
+  {
+   "i": 58,
+   "n": 180,
+   "som": "",
+   "en": "What’s new?",
+   "pt": "Quais são as novidades?"
+  },
+  {
+   "i": 59,
+   "n": 181,
+   "som": "",
+   "en": "Nothing. Forget it.",
+   "pt": "Nada. Esquece."
+  },
+  {
+   "i": 60,
+   "n": 182,
+   "som": "",
+   "en": "Tapped, eh? Too bad. You can stick around here, but don’t bug the customers. I got work to do.\r\n See you.",
+   "pt": "Sem grana, é? Que pena. Pode ficar por aqui, mas não enche os fregueses. Tenho trabalho a fazer. Até."
+  },
+  {
+   "i": 61,
+   "n": 183,
+   "som": "",
+   "en": "Bye!",
+   "pt": "Tchau!"
+  },
+  {
+   "i": 62,
+   "n": 184,
+   "som": "",
+   "en": "Hey! Welcome back. What’ll it be?",
+   "pt": "Ei! Que bom te ver de novo. O que vai ser?"
+  },
+  {
+   "i": 63,
+   "n": 185,
+   "som": "",
+   "en": "Welcome back, pard. What’ll it be?",
+   "pt": "De volta, parceiro. O que vai ser?"
+  },
+  {
+   "i": 64,
+   "n": 186,
+   "som": "",
+   "en": "You again? What’ll it be?",
+   "pt": "Você de novo? O que vai ser?"
+  },
+  {
+   "i": 65,
+   "n": 187,
+   "som": "",
+   "en": "You again? Whaddya want?",
+   "pt": "Você de novo? Que é que você quer?"
+  },
+  {
+   "i": 66,
+   "n": 192,
+   "som": "",
+   "en": "To tell you my name. It’s ",
+   "pt": "Dizer meu nome. É "
+  },
+  {
+   "i": 67,
+   "n": 193,
+   "som": "",
+   "en": "Nothing, sorry. Bye!",
+   "pt": "Nada, desculpa. Tchau!"
+  },
+  {
+   "i": 68,
+   "n": 194,
+   "som": "",
+   "en": "Well, all right then! What’ll it be?",
+   "pt": "Tudo bem, então! O que vai ser?"
+  },
+  {
+   "i": 69,
+   "n": 198,
+   "som": "",
+   "en": "What’s been going on in town? Well… a couple of loons’ve been locked up for spreading hate\r\n propaganda. Mine’s purifiers are down. Caravans all over the place. That’s about normal.",
+   "pt": "O que anda acontecendo na cidade? Bom... uns malucos foram presos por espalhar propaganda de ódio. Os purificadores da mina pifaram. Caravanas pra todo lado. Isso é o normal."
+  },
+  {
+   "i": 70,
+   "n": 199,
+   "som": "",
+   "en": "Thanks. I have more questions. ",
+   "pt": "Valeu. Tenho mais perguntas. "
+  },
+  {
+   "i": 71,
+   "n": 200,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 72,
+   "n": 201,
+   "som": "",
+   "en": "What to do, what to do… let’s see…",
+   "pt": "O que fazer, o que fazer... deixa ver..."
+  },
+  {
+   "i": 73,
+   "n": 202,
+   "som": "",
+   "en": "- more - ",
+   "pt": "- mais - "
+  },
+  {
+   "i": 74,
+   "n": 203,
+   "som": "",
+   "en": "Someone busted those lunatics out of jail!",
+   "pt": "Alguém tirou aqueles lunáticos da cadeia!"
+  },
+  {
+   "i": 75,
+   "n": 204,
+   "som": "",
+   "en": "Someone destroyed the mine! The town is doomed!",
+   "pt": "Alguém destruiu a mina! A cidade está condenada!"
+  },
+  {
+   "i": 76,
+   "n": 205,
+   "som": "",
+   "en": "All the mutants are dead!",
+   "pt": "Todos os mutantes morreram!"
+  },
+  {
+   "i": 77,
+   "n": 206,
+   "som": "",
+   "en": "Not much.",
+   "pt": "Não muito."
+  },
+  {
+   "i": 78,
+   "n": 207,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho mais perguntas."
+  },
+  {
+   "i": 79,
+   "n": 208,
+   "som": "",
+   "en": "Thanks. See ya.",
+   "pt": "Valeu. Até mais."
+  },
+  {
+   "i": 80,
+   "n": 209,
+   "som": "",
+   "en": "You look like a pretty burly guy. I’m betting you could arm wrestle with Francis. He’s the\r\n mutant sitting over there. Apparently he’s got a prize of some sort. Interested? Go talk to Francis.",
+   "pt": "Você tem cara de gente bem forte. Aposto que conseguiria disputar uma queda de braço com o Francis. É o mutante sentado ali. Parece que ele tem algum tipo de prêmio. Interessa? Vai falar com o Francis."
+  },
+  {
+   "i": 81,
+   "n": 210,
+   "som": "",
+   "en": "Thanks. Is there anything else?",
+   "pt": "Valeu. Mais alguma coisa?"
+  },
+  {
+   "i": 82,
+   "n": 211,
+   "som": "",
+   "en": "Thanks. See ya.",
+   "pt": "Valeu. Até mais."
+  },
+  {
+   "i": 83,
+   "n": 212,
+   "som": "",
+   "en": "There are some people missing. We’re not sure where they are. If you could find them, I’m sure\r\n there’d be something in it for you. Do you want to start with that? Go talk to Marcus.",
+   "pt": "Tem umas pessoas desaparecidas. Não sabemos onde estão. Se você conseguisse achá-las, com certeza ia ganhar alguma coisa. Quer começar por aí? Vai falar com o Marcus."
+  },
+  {
+   "i": 84,
+   "n": 213,
+   "som": "",
+   "en": "Thanks. Anything else?",
+   "pt": "Valeu. Mais alguma coisa?"
+  },
+  {
+   "i": 85,
+   "n": 214,
+   "som": "",
+   "en": "Thanks! Talk to you later.",
+   "pt": "Valeu! A gente se fala."
+  },
+  {
+   "i": 86,
+   "n": 215,
+   "som": "",
+   "en": "Hmm. The mine’s air purifiers are broken. You might want to go talk to Zaius, the mine foreman,\r\n about that.",
+   "pt": "Hmm. Os purificadores de ar da mina estão quebrados. Talvez seja bom falar com o Zaius, o capataz da mina, sobre isso."
+  },
+  {
+   "i": 87,
+   "n": 216,
+   "som": "",
+   "en": "All right. Anything else?",
+   "pt": "Tudo bem. Mais alguma coisa?"
+  },
+  {
+   "i": 88,
+   "n": 217,
+   "som": "",
+   "en": "Thanks. See ya.",
+   "pt": "Valeu. Até mais."
+  },
+  {
+   "i": 89,
+   "n": 218,
+   "som": "",
+   "en": "I understand that you can poke around the mine now. Hell, if you find anything, you might even\r\n get to keep it.",
+   "pt": "Soube que agora dá pra fuçar pela mina. Ora, se achar alguma coisa, talvez até possa ficar com ela."
+  },
+  {
+   "i": 90,
+   "n": 219,
+   "som": "",
+   "en": "You got anything else?",
+   "pt": "Tem mais alguma coisa?"
+  },
+  {
+   "i": 91,
+   "n": 220,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 92,
+   "n": 221,
+   "som": "",
+   "en": "Hell yeah! Find out where those two lunatics Franc and Manson went!",
+   "pt": "Claro que sim! Descubra pra onde foram aqueles dois lunáticos, Franc e Manson!"
+  },
+  {
+   "i": 93,
+   "n": 222,
+   "som": "",
+   "en": "I’m on it.",
+   "pt": "Vou cuidar disso."
+  },
+  {
+   "i": 94,
+   "n": 223,
+   "som": "",
+   "en": "Got it. See ya.",
+   "pt": "Entendi. Até mais."
+  },
+  {
+   "i": 95,
+   "n": 224,
+   "som": "",
+   "en": "There’s always a caravan headed out someplace. If you wanna be part of one of those, you can\r\n talk to the Bill, the Outfitter. Other than that, we haven’t got much to do in this place. Sorry.",
+   "pt": "Sempre tem uma caravana saindo pra algum lugar. Se quiser fazer parte de uma, fale com o Bill, o dono da loja de equipamentos. Fora isso, não tem muito o que fazer neste lugar. Foi mal."
+  },
+  {
+   "i": 96,
+   "n": 225,
+   "som": "",
+   "en": "Thanks! I have a few more questions.",
+   "pt": "Valeu! Tenho mais umas perguntas."
+  },
+  {
+   "i": 97,
+   "n": 226,
+   "som": "",
+   "en": "All right. Well, I’m outta here. See ya.",
+   "pt": "Tudo bem. Bom, vou nessa. Até."
+  },
+  {
+   "i": 98,
+   "n": 227,
+   "som": "",
+   "en": "Yeah? Like what?",
+   "pt": "É? Tipo o quê?"
+  },
+  {
+   "i": 99,
+   "n": 228,
+   "som": "",
+   "en": "I want more to drink.",
+   "pt": "Quero mais uma bebida."
+  },
+  {
+   "i": 100,
+   "n": 229,
+   "som": "",
+   "en": "What’s been going on in town?",
+   "pt": "O que anda acontecendo na cidade?"
+  },
+  {
+   "i": 101,
+   "n": 230,
+   "som": "",
+   "en": "What’s there to do around here?",
+   "pt": "O que há pra fazer por aqui?"
+  },
+  {
+   "i": 102,
+   "n": 231,
+   "som": "",
+   "en": "What’s new?",
+   "pt": "Quais são as novidades?"
+  },
+  {
+   "i": 103,
+   "n": 232,
+   "som": "",
+   "en": "Nothing. Forget it.",
+   "pt": "Nada. Esquece."
+  },
+  {
+   "i": 104,
+   "n": 233,
+   "som": "",
+   "en": "I hope you don’t mind me saying that the folks ‘round here are a little pissed off that you\r\n kept that uranium for yourself. You been warned. Anyway… ready for a drink?",
+   "pt": "Espero que não leve a mal, mas o povo daqui está meio puto porque você ficou com aquele urânio pra você. Fica o aviso. Enfim... quer beber?"
+  },
+  {
+   "i": 105,
+   "n": 234,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 106,
+   "n": 235,
+   "som": "",
+   "en": "No. But I have some questions.",
+   "pt": "Não. Mas tenho umas perguntas."
+  },
+  {
+   "i": 107,
+   "n": 236,
+   "som": "",
+   "en": "Some folks might be a tad pissed off about Chad. You been warned. Ready for a drink?",
+   "pt": "Tem gente que pode estar um tiquinho puta por causa do Chad. Fica o aviso. Quer beber?"
+  },
+  {
+   "i": 108,
+   "n": 237,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 109,
+   "n": 238,
+   "som": "",
+   "en": "No. But I have some questions.",
+   "pt": "Não. Mas tenho umas perguntas."
+  },
+  {
+   "i": 110,
+   "n": 239,
+   "som": "",
+   "en": "All the mutants are dead. Someone blew up the damn mine while they were in it. Some bastard must have\r\n cried wolf and they all just came running to help. I just don’t understand some people. Hell... Can I get you a drink?",
+   "pt": "Todos os mutantes morreram. Alguém explodiu a maldita mina com eles lá dentro. Algum desgraçado deve ter dado alarme falso e todos correram pra ajudar. Não consigo entender certas pessoas. Ora... Posso te servir uma bebida?"
+  },
+  {
+   "i": 111,
+   "n": 240,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 112,
+   "n": 241,
+   "som": "",
+   "en": "No. But I have questions.",
+   "pt": "Não. Mas tenho perguntas."
+  },
+  {
+   "i": 113,
+   "n": 242,
+   "som": "",
+   "en": "Get out of my bar. Now. Scumbag.",
+   "pt": "Saia do meu bar. Agora. Escória."
+  },
+  {
+   "i": 114,
+   "n": 300,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  },
+  {
+   "i": 115,
+   "n": 301,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 116,
+   "n": 302,
+   "som": "",
+   "en": "Well, ",
+   "pt": "Bom, "
+  },
+  {
+   "i": 117,
+   "n": 303,
+   "som": "",
+   "en": "Thanks, ",
+   "pt": "Valeu, "
+  },
+  {
+   "i": 118,
+   "n": 304,
+   "som": "",
+   "en": "Hi again, ",
+   "pt": "Oi de novo, "
+  },
+  {
+   "i": 119,
+   "n": 305,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 120,
+   "n": 306,
+   "som": "",
+   "en": "You again, ",
+   "pt": "Você de novo, "
+  },
+  {
+   "i": 121,
+   "n": 307,
+   "som": "",
+   "en": "No problem, pal. Here's your drink, too. Hey, anything else I can do ya' for?",
+   "pt": "Sem problema, camarada. Aqui está a sua bebida também. Ei, posso fazer mais alguma coisa por você?"
+  },
+  {
+   "i": 122,
+   "n": 308,
+   "som": "",
+   "en": "Hey pal, thanks for all the tips. Lemme' give you one in return. I've heard that Liz, the owner of the General Store,\r\n keeps a stash of weapons in her basement. But you didn't hear it from me.",
+   "pt": "Ei, camarada, valeu por todas as gorjetas. Deixa eu te dar uma em troca. Ouvi dizer que a Liz, dona do Armazém, guarda um estoque de armas no porão. Mas você não ouviu isso de mim."
+  },
+  {
+   "i": 123,
+   "n": 309,
+   "som": "",
+   "en": "Gee, thanks Phil. I'll keep that under my... uh... hat, or something.",
+   "pt": "Puxa, valeu, Phil. Vou guardar isso debaixo do meu... hã... chapéu, ou coisa assim."
+  }
+ ]
+}

@@ -1,0 +1,1335 @@
+{
+ "arquivo": "DIALOG/NCSLOTS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a slot machine.",
+   "pt": "Você vê um caça-níquel."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a glittering slot machine.",
+   "pt": "Você vê um caça-níquel reluzente."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "You see a slot machine. You swear you can see it looking at you out of the corner of your eye.",
+   "pt": "Você vê um caça-níquel. Você jura que ele está te olhando pelo canto do olho."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "You see a slot machine. Its shiny frame and golden handle gleam seductively beneath New Reno's lights.",
+   "pt": "Você vê um caça-níquel. A armação brilhante e a alavanca dourada cintilam sedutoras sob as luzes de New Reno."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "You see a glittering slot machine. It is intended for high-rollers…minimum bet is ",
+   "pt": "Você vê um caça-níquel reluzente. É para quem aposta alto... a aposta mínima é de "
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": " chips.",
+   "pt": " fichas."
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "You see a glittering slot machine.",
+   "pt": "Você vê um caça-níquel reluzente."
+  },
+  {
+   "i": 7,
+   "n": 160,
+   "som": "",
+   "en": "*Come play me for a second, cowboy.*",
+   "pt": "*Vem jogar um pouquinho comigo, cowboy.*"
+  },
+  {
+   "i": 8,
+   "n": 161,
+   "som": "",
+   "en": "*Hello there, sailor.*",
+   "pt": "*Olá, marujo.*"
+  },
+  {
+   "i": 9,
+   "n": 162,
+   "som": "",
+   "en": "*Put in a chip, pull the arm. I'll be nice to you.*",
+   "pt": "*Põe uma ficha, puxa a alavanca. Eu vou ser boazinha.*"
+  },
+  {
+   "i": 10,
+   "n": 163,
+   "som": "",
+   "en": "*Tick…Tick…Tiiiiick…*",
+   "pt": "*Tique... Taque... Tiiiiique...*"
+  },
+  {
+   "i": 11,
+   "n": 164,
+   "som": "",
+   "en": "*Hey there, beautiful. Come play me for a second.*",
+   "pt": "*Ei, coisa linda. Vem jogar um pouquinho comigo.*"
+  },
+  {
+   "i": 12,
+   "n": 165,
+   "som": "",
+   "en": "*Hello there, beautiful.*",
+   "pt": "*Olá, coisa linda.*"
+  },
+  {
+   "i": 13,
+   "n": 166,
+   "som": "",
+   "en": "*Well ain't you a pretty lil' thing. Why don't you come play me?*",
+   "pt": "*Ora, mas você não é uma coisinha linda? Por que não vem jogar comigo?*"
+  },
+  {
+   "i": 14,
+   "n": 175,
+   "som": "",
+   "en": "*Ding*",
+   "pt": "*Ding*"
+  },
+  {
+   "i": 15,
+   "n": 176,
+   "som": "",
+   "en": "*Bing*",
+   "pt": "*Bing*"
+  },
+  {
+   "i": 16,
+   "n": 177,
+   "som": "",
+   "en": "*Kaaa-ching*",
+   "pt": "*Catchiiim*"
+  },
+  {
+   "i": 17,
+   "n": 178,
+   "som": "",
+   "en": "*Zzzzzzz*",
+   "pt": "*Zzzzzzz*"
+  },
+  {
+   "i": 18,
+   "n": 179,
+   "som": "",
+   "en": "*Ring-a-ling*",
+   "pt": "*Trim-lim-lim*"
+  },
+  {
+   "i": 19,
+   "n": 180,
+   "som": "",
+   "en": "*Dingity-ding*",
+   "pt": "*Dinguiri-ding*"
+  },
+  {
+   "i": 20,
+   "n": 185,
+   "som": "",
+   "en": "You see a strange golden metal box with three eyes and one arm. It is one of the prettiest things you have ever seen.",
+   "pt": "Você vê uma estranha caixa de metal dourado com três olhos e um braço. É uma das coisas mais bonitas que você já viu."
+  },
+  {
+   "i": 21,
+   "n": 186,
+   "som": "",
+   "en": "Me ",
+   "pt": "Mim "
+  },
+  {
+   "i": 22,
+   "n": 187,
+   "som": "",
+   "en": " who you",
+   "pt": " quem vucê"
+  },
+  {
+   "i": 23,
+   "n": 188,
+   "som": "",
+   "en": "Me miss MOM. ",
+   "pt": "Mim saudade MÃE. "
+  },
+  {
+   "i": 24,
+   "n": 189,
+   "som": "",
+   "en": " miss ARR-YO. Me want go home",
+   "pt": " saudade ARR-YO. Mim quer ir casa"
+  },
+  {
+   "i": 25,
+   "n": 190,
+   "som": "",
+   "en": "Shake its hand",
+   "pt": "Apertar a mão dela"
+  },
+  {
+   "i": 26,
+   "n": 191,
+   "som": "",
+   "en": "you one strange mutant",
+   "pt": "vucê um mutante estranho"
+  },
+  {
+   "i": 27,
+   "n": 192,
+   "som": "",
+   "en": "Praise the Vault! Praise the Vault!",
+   "pt": "Louvado o Refúgio! Louvado o Refúgio!"
+  },
+  {
+   "i": 28,
+   "n": 193,
+   "som": "",
+   "en": "Are you a water chip?",
+   "pt": "Vucê é chip de água?"
+  },
+  {
+   "i": 29,
+   "n": 194,
+   "som": "",
+   "en": "Wander off, look for other shiny things",
+   "pt": "Sair andando, procurar outras coisas brilhantes"
+  },
+  {
+   "i": 30,
+   "n": 195,
+   "som": "",
+   "en": "Leave.",
+   "pt": "Sair."
+  },
+  {
+   "i": 31,
+   "n": 205,
+   "som": "",
+   "en": "The strange pretty golden metal box with three eyes and one arm does not answer.",
+   "pt": "A estranha e bonita caixa de metal dourado com três olhos e um braço não responde."
+  },
+  {
+   "i": 32,
+   "n": 206,
+   "som": "",
+   "en": "ME ",
+   "pt": "MIM "
+  },
+  {
+   "i": 33,
+   "n": 207,
+   "som": "",
+   "en": " ANSWER ME",
+   "pt": " ME RESPONDE"
+  },
+  {
+   "i": 34,
+   "n": 208,
+   "som": "",
+   "en": "Shake its hand",
+   "pt": "Apertar a mão dela"
+  },
+  {
+   "i": 35,
+   "n": 209,
+   "som": "",
+   "en": "Me child of Vault Dweller You talk to me NOW",
+   "pt": "Mim filho de Habitante do Refúgio Vucê falar com mim AGORA"
+  },
+  {
+   "i": 36,
+   "n": 210,
+   "som": "",
+   "en": "you one strange mutant",
+   "pt": "vucê um mutante estranho"
+  },
+  {
+   "i": 37,
+   "n": 211,
+   "som": "",
+   "en": "Are you a water chip?",
+   "pt": "Vucê é chip de água?"
+  },
+  {
+   "i": 38,
+   "n": 212,
+   "som": "",
+   "en": "Wander off, look for other shiny things",
+   "pt": "Sair andando, procurar outras coisas brilhantes"
+  },
+  {
+   "i": 39,
+   "n": 213,
+   "som": "",
+   "en": "Leave.",
+   "pt": "Sair."
+  },
+  {
+   "i": 40,
+   "n": 220,
+   "som": "",
+   "en": "You grab its arm and shake it warmly. As you do, there is a *bzzzzzzz,* and the box speaks! \"Please…insert…money.\"",
+   "pt": "Você agarra o braço dela e sacode calorosamente. Ao fazer isso, ouve-se um *bzzzzzzz,* e a caixa fala! \"Por favor... insira... dinheiro.\""
+  },
+  {
+   "i": 41,
+   "n": 221,
+   "som": "",
+   "en": "Aighhhhh! Robot! Robot! Runnnnn",
+   "pt": "Aiiiiii! Robô! Robô! Correeeee"
+  },
+  {
+   "i": 42,
+   "n": 222,
+   "som": "",
+   "en": "Leave.",
+   "pt": "Sair."
+  },
+  {
+   "i": 43,
+   "n": 225,
+   "som": "",
+   "en": "You have enough money to play the slots, and you curse your poverty. Perhaps another time…",
+   "pt": "Você não tem dinheiro suficiente para jogar no caça-níquel e amaldiçoa a própria pobreza. Quem sabe outra hora..."
+  },
+  {
+   "i": 44,
+   "n": 226,
+   "som": "",
+   "en": "Leave.",
+   "pt": "Sair."
+  },
+  {
+   "i": 45,
+   "n": 230,
+   "som": "",
+   "en": "You see a slot machine. Its shiny frame and golden handle gleam seductively beneath New Reno's lights. It's coin slot beckons you, and you feel your face flush with anticipation.",
+   "pt": "Você vê um caça-níquel. A armação brilhante e a alavanca dourada cintilam sedutoras sob as luzes de New Reno. A fenda das moedas te chama, e você sente o rosto corar de expectativa."
+  },
+  {
+   "i": 46,
+   "n": 231,
+   "som": "",
+   "en": "(Your hand quivers as you reach for your chips. The machine continues to whisper at you.) *Come on, sugar…that's it…come on now…don't tease…*",
+   "pt": "(Sua mão treme ao pegar as fichas. A máquina continua sussurrando para você.) *Vem, docinho... isso... vem agora... não me provoca...*"
+  },
+  {
+   "i": 47,
+   "n": 232,
+   "som": "",
+   "en": "(Your hand quivers as you reach for your chips. The machine continues to whisper at you.) *Come on, honey…that's it…grab the handle…grip it firmly…come on now…*",
+   "pt": "(Sua mão treme ao pegar as fichas. A máquina continua sussurrando para você.) *Vem, meu bem... isso... pega na alavanca... segura firme... vem agora...*"
+  },
+  {
+   "i": 48,
+   "n": 233,
+   "som": "",
+   "en": "You have ",
+   "pt": "Você tem "
+  },
+  {
+   "i": 49,
+   "n": 234,
+   "som": "",
+   "en": " chip to your name. Risk it all?",
+   "pt": " ficha no seu nome. Arriscar tudo?"
+  },
+  {
+   "i": 50,
+   "n": 235,
+   "som": "",
+   "en": "You have ",
+   "pt": "Você tem "
+  },
+  {
+   "i": 51,
+   "n": 236,
+   "som": "",
+   "en": " chips. Bet ",
+   "pt": " fichas. Apostar "
+  },
+  {
+   "i": 52,
+   "n": 237,
+   "som": "",
+   "en": " chip?",
+   "pt": " ficha?"
+  },
+  {
+   "i": 53,
+   "n": 238,
+   "som": "",
+   "en": "Bet ",
+   "pt": "Apostar "
+  },
+  {
+   "i": 54,
+   "n": 239,
+   "som": "",
+   "en": " chips?",
+   "pt": " fichas?"
+  },
+  {
+   "i": 55,
+   "n": 240,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 56,
+   "n": 241,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 57,
+   "n": 245,
+   "som": "",
+   "en": "The chamber spin, and…come up nothing.",
+   "pt": "Os rolos giram e... não dá nada."
+  },
+  {
+   "i": 58,
+   "n": 246,
+   "som": "",
+   "en": "NOTHING. NOTHING! You hear her laughing, and you become enraged…the Bouncers are forced to pry your screaming body off the machine.",
+   "pt": "NADA. NADA! Você ouve a máquina rindo e perde a cabeça... os seguranças têm que arrancar você dela aos berros."
+  },
+  {
+   "i": 59,
+   "n": 247,
+   "som": "",
+   "en": "(The machine chuckles.) *I got what I want out of this relationship. Sorry, sweetheart. Don't let the casino door hit you in the ass on the way out. Ha ha ha ha ha ha.*",
+   "pt": "(A máquina dá uma risadinha.) *Já consegui o que queria dessa relação. Foi mal, meu bem. Cuidado pra porta do cassino não bater na sua bunda na saída. Ha ha ha ha ha ha.*"
+  },
+  {
+   "i": 60,
+   "n": 248,
+   "som": "",
+   "en": "You now have ",
+   "pt": "Agora restam "
+  },
+  {
+   "i": 61,
+   "n": 249,
+   "som": "",
+   "en": " chips remaining. Chase your losses and keep playing?",
+   "pt": " fichas. Correr atrás do prejuízo e continuar jogando?"
+  },
+  {
+   "i": 62,
+   "n": 250,
+   "som": "",
+   "en": "You have ",
+   "pt": "Restam "
+  },
+  {
+   "i": 63,
+   "n": 251,
+   "som": "",
+   "en": " chip left. Risk it all?",
+   "pt": " ficha. Arriscar tudo?"
+  },
+  {
+   "i": 64,
+   "n": 252,
+   "som": "",
+   "en": "You are broke. You are forced to call it a night.",
+   "pt": "Você está sem um tostão. Hora de encerrar a noite."
+  },
+  {
+   "i": 65,
+   "n": 253,
+   "som": "",
+   "en": "You are broke. You are forced to call it a day.",
+   "pt": "Você está sem um tostão. Hora de encerrar o dia."
+  },
+  {
+   "i": 66,
+   "n": 254,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 67,
+   "n": 255,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 68,
+   "n": 260,
+   "som": "",
+   "en": "Three daggers. You break even.",
+   "pt": "Três adagas. Você empata."
+  },
+  {
+   "i": 69,
+   "n": 261,
+   "som": "",
+   "en": "(The machine continues to whisper at you.) *Come on, sugar…it happens to every one at least once…try again…please…*",
+   "pt": "(A máquina continua sussurrando para você.) *Vem, docinho... acontece com todo mundo pelo menos uma vez... tenta de novo... por favor...*"
+  },
+  {
+   "i": 70,
+   "n": 262,
+   "som": "",
+   "en": "(The machine continues to whisper at you.) *Come on, sweetheart…try it again…grab the handle…grip it firmly…come on now…*",
+   "pt": "(A máquina continua sussurrando para você.) *Vem, meu bem... tenta de novo... pega na alavanca... segura firme... vem agora...*"
+  },
+  {
+   "i": 71,
+   "n": 263,
+   "som": "",
+   "en": "You still have ",
+   "pt": "Você ainda tem "
+  },
+  {
+   "i": 72,
+   "n": 264,
+   "som": "",
+   "en": " chip. Keep playing?",
+   "pt": " ficha. Continuar jogando?"
+  },
+  {
+   "i": 73,
+   "n": 265,
+   "som": "",
+   "en": "You now still have ",
+   "pt": "Agora você ainda tem "
+  },
+  {
+   "i": 74,
+   "n": 266,
+   "som": "",
+   "en": " chips. Keep playing?",
+   "pt": " fichas. Continuar jogando?"
+  },
+  {
+   "i": 75,
+   "n": 267,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 76,
+   "n": 268,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 77,
+   "n": 275,
+   "som": "",
+   "en": "Three Bullets! You double your money!",
+   "pt": "Três balas! Você dobra o dinheiro!"
+  },
+  {
+   "i": 78,
+   "n": 276,
+   "som": "",
+   "en": "(The machine gives a gasp of pleasure.) *That's it, sugah…keep pulling the handle…faster, harder, faster…come on now…*",
+   "pt": "(A máquina solta um suspiro de prazer.) *Isso, docinho... continua puxando a alavanca... mais rápido, mais forte, mais rápido... vem agora...*"
+  },
+  {
+   "i": 79,
+   "n": 277,
+   "som": "",
+   "en": "(The machine gives a groan of pleasure.) *That's it, sweetheart…keep pulling the handle…faster, harder, faster…come on now…*",
+   "pt": "(A máquina solta um gemido de prazer.) *Isso, meu bem... continua puxando a alavanca... mais rápido, mais forte, mais rápido... vem agora...*"
+  },
+  {
+   "i": 80,
+   "n": 278,
+   "som": "",
+   "en": "You now have ",
+   "pt": "Agora você tem "
+  },
+  {
+   "i": 81,
+   "n": 279,
+   "som": "",
+   "en": " chips! Keep playing?",
+   "pt": " fichas! Continuar jogando?"
+  },
+  {
+   "i": 82,
+   "n": 280,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 83,
+   "n": 281,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 84,
+   "n": 290,
+   "som": "",
+   "en": "Three Grenades! Hot damn! You triple your money!",
+   "pt": "Três granadas! Caramba! Você triplica o dinheiro!"
+  },
+  {
+   "i": 85,
+   "n": 291,
+   "som": "",
+   "en": "(The machine squeals in pleasure as the chips clatter into the tray.) *Aieeeeeeee! That's it, sugah! Oh god, yes! Yes! Yes, Again! Faster! Harder! What are you waiting for?! Again!*",
+   "pt": "(A máquina dá gritinhos de prazer enquanto as fichas tilintam na bandeja.) *Aiiiiiiiii! Isso, docinho! Ai meu Deus, sim! Sim! Sim, de novo! Mais rápido! Mais forte! Tá esperando o quê?! De novo!*"
+  },
+  {
+   "i": 86,
+   "n": 292,
+   "som": "",
+   "en": "(The machine grunts in pleasure as the chips clatter into the tray.) *Ennnnghhhh! That's it, sweetheart! Who's your Daddy?! Who's your Daddy?!! Do it again! Yank it harder this time! Harder!*",
+   "pt": "(A máquina grunhe de prazer enquanto as fichas tilintam na bandeja.) *Annnnngh! Isso, meu bem! Quem é o seu paizinho?! Quem é o seu paizinho?!! Faz de novo! Puxa com mais força desta vez! Mais forte!*"
+  },
+  {
+   "i": 87,
+   "n": 293,
+   "som": "",
+   "en": "Do a victory dance, gyrating your hips and throwing your arms up in the air, then take a deep breath and keep playing.",
+   "pt": "Fazer a dancinha da vitória, rebolando e jogando os braços pro alto, depois respirar fundo e continuar jogando."
+  },
+  {
+   "i": 88,
+   "n": 294,
+   "som": "",
+   "en": "C'mon, grenades! Baby needs a new pair of shoes! (Keep playing.)",
+   "pt": "Vamos, granadas! Neném precisa de sapato novo! (Continuar jogando.)"
+  },
+  {
+   "i": 89,
+   "n": 295,
+   "som": "",
+   "en": "You now have ",
+   "pt": "Agora você tem "
+  },
+  {
+   "i": 90,
+   "n": 296,
+   "som": "",
+   "en": " chips. Keep playing?",
+   "pt": " fichas. Continuar jogando?"
+  },
+  {
+   "i": 91,
+   "n": 297,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 92,
+   "n": 298,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 93,
+   "n": 305,
+   "som": "",
+   "en": "(You see a slot machine. Its shiny frame and golden handle gleam seductively beneath New Reno's lights. Its coin slot beckons you, and you feel your face flush with anticipation. As you stare at it, one of its three windows winks at you. From the coin slot you hear a throaty voice.) *Well, my word! Helloooo there, sugah. Show a girl a good time?*",
+   "pt": "(Você vê um caça-níquel. A armação brilhante e a alavanca dourada cintilam sedutoras sob as luzes de New Reno. A fenda das moedas te chama, e você sente o rosto corar de expectativa. Enquanto você encara a máquina, uma das três janelas pisca para você. Da fenda sai uma voz rouca.) *Ora, mas olha só! Olááá, docinho. Vai mostrar pra uma garota o que é diversão?*"
+  },
+  {
+   "i": 94,
+   "n": 306,
+   "som": "",
+   "en": "(You see a slot machine. Its strong, rugged frame and golden handle gleam like a sun god beneath New Reno's lights. Its coin slot beckons you seductively, and you feel your thighs burn with anticipation. As you stare at it, suddenly a heavy male voice whispers from the coin slot.) *Ain't seen a pretty woman like you around before, miss. You looking to take a chance?*",
+   "pt": "(Você vê um caça-níquel. A armação forte e robusta e a alavanca dourada brilham como um deus do sol sob as luzes de New Reno. A fenda das moedas te chama sedutora, e você sente as coxas arderem de expectativa. Enquanto você encara a máquina, de repente uma voz masculina grave sussurra pela fenda.) *Nunca vi uma mulher bonita como você por aqui, moça. Quer arriscar a sorte?*"
+  },
+  {
+   "i": 95,
+   "n": 307,
+   "som": "",
+   "en": "::Pinch self::",
+   "pt": "::Se beliscar::"
+  },
+  {
+   "i": 96,
+   "n": 308,
+   "som": "",
+   "en": "Uh…hello?",
+   "pt": "Ahn... oi?"
+  },
+  {
+   "i": 97,
+   "n": 309,
+   "som": "",
+   "en": "::Take a deep breath, walk away.::",
+   "pt": "::Respirar fundo e sair andando.::"
+  },
+  {
+   "i": 98,
+   "n": 315,
+   "som": "",
+   "en": "*I'm still here, pretty lady.* (The slot machine lowers its voice.) *Look, come on…you want to place a bet?*",
+   "pt": "*Ainda estou aqui, moça bonita.* (O caça-níquel baixa a voz.) *Olha, vamos lá... quer fazer uma aposta?*"
+  },
+  {
+   "i": 99,
+   "n": 316,
+   "som": "",
+   "en": "*Ah'm still here, sugah.* (The slot machine lowers its voice.) *You're one fine hunka man, you know that? Come on now…you wanna stick some chips in lil' old me?*",
+   "pt": "*Ainda tô aqui, docinho.* (O caça-níquel baixa a voz.) *Você é um homão, sabia? Vem agora... quer enfiar umas fichas nesta velha aqui?*"
+  },
+  {
+   "i": 100,
+   "n": 317,
+   "som": "",
+   "en": "Whooo ARE yoooo?",
+   "pt": "Queeeem É vucêê?"
+  },
+  {
+   "i": 101,
+   "n": 318,
+   "som": "",
+   "en": "Surrh I'll plasssh a bet in yooo",
+   "pt": "Claaaro quieu vô apossstá em vucê"
+  },
+  {
+   "i": 102,
+   "n": 319,
+   "som": "",
+   "en": "I think I better leave before I stick something in you I might regret.",
+   "pt": "Acho melhor eu ir embora antes que enfie em você alguma coisa de que me arrependa."
+  },
+  {
+   "i": 103,
+   "n": 320,
+   "som": "",
+   "en": "::Take a deep breath, walk away.::",
+   "pt": "::Respirar fundo e sair andando.::"
+  },
+  {
+   "i": 104,
+   "n": 325,
+   "som": "",
+   "en": "*I'm your ideal man.* (The slot machine gives you a wink.) *Give me some chips, and I'll please you in ways no man has EVER pleased you.*",
+   "pt": "*Sou o seu homem ideal.* (O caça-níquel te dá uma piscadela.) *Me dá umas fichas, e eu te dou prazer como homem NENHUM já deu.*"
+  },
+  {
+   "i": 105,
+   "n": 326,
+   "som": "",
+   "en": "*I'm your ideal woman, sugar. All's ah want is a little attention. Can you help pretty old me? Come on, just a chip or two?*",
+   "pt": "*Sou a sua mulher ideal, docinho. Só quero um pouquinho de atenção. Pode ajudar essa pobre velhinha aqui? Vai, só uma ficha ou duas?*"
+  },
+  {
+   "i": 106,
+   "n": 327,
+   "som": "",
+   "en": "Can't we jusht talk",
+   "pt": "A gente não pode sssó converssá"
+  },
+  {
+   "i": 107,
+   "n": 328,
+   "som": "",
+   "en": "Surrh I'll plasssh a bet in yooo",
+   "pt": "Claaaro quieu vô apossstá em vucê"
+  },
+  {
+   "i": 108,
+   "n": 329,
+   "som": "",
+   "en": "I think I better leave before I stick something in you I might regret.",
+   "pt": "Acho melhor eu ir embora antes que enfie em você alguma coisa de que me arrependa."
+  },
+  {
+   "i": 109,
+   "n": 330,
+   "som": "",
+   "en": "::Take a deep breath, walk away.::",
+   "pt": "::Respirar fundo e sair andando.::"
+  },
+  {
+   "i": 110,
+   "n": 335,
+   "som": "",
+   "en": "*Course we can, sweetheart, course we can.* (The slot machine looks sympathetic.) *What's troubling your pretty little head?*",
+   "pt": "*Claro que pode, meu bem, claro que pode.* (O caça-níquel faz cara de compaixão.) *O que está afligindo essa cabecinha linda?*"
+  },
+  {
+   "i": 111,
+   "n": 336,
+   "som": "",
+   "en": "*Course we can, sugah, course we can.* (The slot machine looks sympathetic.) *What's troubling you, handsome?*",
+   "pt": "*Claro que pode, docinho, claro que pode.* (O caça-níquel faz cara de compaixão.) *O que está te afligindo, bonitão?*"
+  },
+  {
+   "i": 112,
+   "n": 337,
+   "som": "",
+   "en": "Me miss MOM and miss ARROYO and I…canna find the GECK and…*sniff*",
+   "pt": "Mim saudade MÃE e saudade ARROYO e mim... num acha G.E.C.K. e... *snif*"
+  },
+  {
+   "i": 113,
+   "n": 338,
+   "som": "",
+   "en": "Me miss MOM and Arroyo wuz ATTACKED and I…dunna where they are…and…*sniff*",
+   "pt": "Mim saudade MÃE e Arroyo foi ATACADO e mim... num sabe onde tão... e... *snif*"
+  },
+  {
+   "i": 114,
+   "n": 339,
+   "som": "",
+   "en": "Me need to fix big ship…and I dunna know HOW…and muh-muh-my Mom's GONE and…*sniff*",
+   "pt": "Mim precisa consertá navio grande... e mim num sabe COMO... e mi-mi-minha Mãe SUMIU e... *snif*"
+  },
+  {
+   "i": 115,
+   "n": 340,
+   "som": "",
+   "en": "I finsshed the game…anna now I'm jusht wandrin' round and…ah'm worried itz all OVER and…*sniff*",
+   "pt": "Terminei o jogo... i agora tô só andano por aí i... tô com medo de qui ACABÔ tudo i... *snif*"
+  },
+  {
+   "i": 116,
+   "n": 341,
+   "som": "",
+   "en": "It's jusht that Fhallowt tooo doesnt s'port my 3D Fxxxx card an I spend so much *monee* onnit and *sniff*",
+   "pt": "É qui o Fhallowt dois num dá suporte à minha placa 3D Fxxxx i eu gastei tanta *grana* nela i *snif*"
+  },
+  {
+   "i": 117,
+   "n": 342,
+   "som": "",
+   "en": "I tried ta get a good charactrr but I think I spent the pointz all *wrong*…n' now I ave a shitteee charactrr…n'…*sniff*",
+   "pt": "Tentei fazê um bom persssonagem mas acho qui gastei os ponto tudo *errado*... i agora tô com um persssonagem de merrrda... i... *snif*"
+  },
+  {
+   "i": 118,
+   "n": 343,
+   "som": "",
+   "en": "ah'm havinn a conversashun with a slot macheen, ah'm pretty bad off",
+   "pt": "tô conversano cum um caça-níquel, tô bem na pior"
+  },
+  {
+   "i": 119,
+   "n": 344,
+   "som": "",
+   "en": "::Take a deep breath, walk away.::",
+   "pt": "::Respirar fundo e sair andando.::"
+  },
+  {
+   "i": 120,
+   "n": 350,
+   "som": "",
+   "en": "*There, there...don't trouble your pretty little head about it no more…just let me take care of everything. C'mon, rest your head on me. There you go. Let it all out.*",
+   "pt": "*Pronto, pronto... não esquenta mais essa cabecinha linda... deixa que eu cuido de tudo. Vem, encosta a cabeça em mim. Isso. Bota tudo pra fora.*"
+  },
+  {
+   "i": 121,
+   "n": 351,
+   "som": "",
+   "en": "*There, there...don't trouble yourself about it no more, sugah…just let me take care of everything. C'mon, rest your handsome head on me. There you go. Let it all out.*",
+   "pt": "*Pronto, pronto... não se aflige mais, docinho... deixa que eu cuido de tudo. Vem, encosta essa cabeça bonita em mim. Isso. Bota tudo pra fora.*"
+  },
+  {
+   "i": 122,
+   "n": 352,
+   "som": "",
+   "en": "Thanks, slot macheen *sniff* yer the best",
+   "pt": "Valeu, caça-níquel *snif* vucê é o melhó"
+  },
+  {
+   "i": 123,
+   "n": 353,
+   "som": "",
+   "en": "Yooo onlee NICE pershun I met so far everybodee else is so meeen n' tried ta HURT me an' take my monee and…*sniff*",
+   "pt": "Vucê é a ÚNICA pessoa LEGAL qui encontrei até agora todo mundo é tão maaau i tentô me MACHUCÁ i pegá minha grana i... *snif*"
+  },
+  {
+   "i": 124,
+   "n": 354,
+   "som": "",
+   "en": "::Take a deep breath, walk away.::",
+   "pt": "::Respirar fundo e sair andando.::"
+  },
+  {
+   "i": 125,
+   "n": 360,
+   "som": "",
+   "en": "(You rest your weary head on the machine.)",
+   "pt": "(Você encosta a cabeça cansada na máquina.)"
+  },
+  {
+   "i": 126,
+   "n": 361,
+   "som": "",
+   "en": "*You going be all right, sweetheart? I don't feel comfortable letting you go out alone when you're like this.*",
+   "pt": "*Você vai ficar bem, meu bem? Não me sinto bem deixando você ir embora desse jeito, sem companhia.*"
+  },
+  {
+   "i": 127,
+   "n": 362,
+   "som": "",
+   "en": "*You going be all right, sugah? Ah don't feel comfortable letting you go out alone when you're like this.*",
+   "pt": "*Você vai ficar bem, docinho? Não me sinto bem deixando você ir embora desse jeito, sem companhia.*"
+  },
+  {
+   "i": 128,
+   "n": 363,
+   "som": "",
+   "en": "I'll be all rite…thasnk fer talkin' with me, slot macheen I loooove you",
+   "pt": "Vô ficá bem... valeu por converssá comigo, caça-níquel eu te aaaamo"
+  },
+  {
+   "i": 129,
+   "n": 370,
+   "som": "",
+   "en": "(A tear seems to form on one of the windows.)",
+   "pt": "(Uma lágrima parece se formar numa das janelas.)"
+  },
+  {
+   "i": 130,
+   "n": 371,
+   "som": "",
+   "en": "*You're the only heroine we got in this two-bit world of bastards and thieves, ",
+   "pt": "*Você é a única heroína que a gente tem neste mundinho de desgraçados e ladrões, "
+  },
+  {
+   "i": 131,
+   "n": 372,
+   "som": "",
+   "en": ". You take care of yourself now, you hear, sweetheart?* (Turns away.) *You better go fore I start acting unmanly.*",
+   "pt": ". Se cuida, ouviu, meu bem?* (Vira o rosto.) *É melhor você ir antes que eu comece a perder a pose.*"
+  },
+  {
+   "i": 132,
+   "n": 373,
+   "som": "",
+   "en": "*You're the only hero we got in this two-bit world of bastards and thieves, ",
+   "pt": "*Você é o único herói que a gente tem neste mundinho de desgraçados e ladrões, "
+  },
+  {
+   "i": 133,
+   "n": 374,
+   "som": "",
+   "en": ". You…you…take care of yourself now, you hear, sugah?* (Turns away.) *You better go before ah start sobbing.*",
+   "pt": ". Se... se... cuida, ouviu, docinho?* (Vira o rosto.) *É melhor você ir antes que eu caia no choro.*"
+  },
+  {
+   "i": 134,
+   "n": 375,
+   "som": "",
+   "en": "Byeeeee",
+   "pt": "Tchaaaau"
+  },
+  {
+   "i": 135,
+   "n": 380,
+   "som": "",
+   "en": "You see a high-rolling slot machine - minimum bet is ",
+   "pt": "Você vê um caça-níquel para apostas altas - a aposta mínima é de "
+  },
+  {
+   "i": 136,
+   "n": 381,
+   "som": "",
+   "en": " chips. Its glittering frame and golden handle gleam seductively beneath New Reno's lights. It's coin slot beckons you, and you feel your face flush with anticipation.",
+   "pt": " fichas. A armação reluzente e a alavanca dourada cintilam sedutoras sob as luzes de New Reno. A fenda das moedas te chama, e você sente o rosto corar de expectativa."
+  },
+  {
+   "i": 137,
+   "n": 382,
+   "som": "",
+   "en": "(Your hand quivers as you reach for your chips. The machine continues to whisper at you.) *Come on, sugar…that's it…come on now…don't tease…*",
+   "pt": "(Sua mão treme ao pegar as fichas. A máquina continua sussurrando para você.) *Vem, docinho... isso... vem agora... não me provoca...*"
+  },
+  {
+   "i": 138,
+   "n": 383,
+   "som": "",
+   "en": "(Your hand quivers as you reach for your chips. The machine continues to whisper at you.) *Come on, honey…that's it…grab the handle…grip it firmly…come on now…*",
+   "pt": "(Sua mão treme ao pegar as fichas. A máquina continua sussurrando para você.) *Vem, meu bem... isso... pega na alavanca... segura firme... vem agora...*"
+  },
+  {
+   "i": 139,
+   "n": 384,
+   "som": "",
+   "en": "You have ",
+   "pt": "Restam "
+  },
+  {
+   "i": 140,
+   "n": 385,
+   "som": "",
+   "en": " chips left. Risk it all?",
+   "pt": " fichas. Arriscar tudo?"
+  },
+  {
+   "i": 141,
+   "n": 386,
+   "som": "",
+   "en": "You have ",
+   "pt": "Você tem "
+  },
+  {
+   "i": 142,
+   "n": 387,
+   "som": "",
+   "en": " chips. Bet ",
+   "pt": " fichas. Apostar "
+  },
+  {
+   "i": 143,
+   "n": 388,
+   "som": "",
+   "en": " chips?",
+   "pt": " fichas?"
+  },
+  {
+   "i": 144,
+   "n": 389,
+   "som": "",
+   "en": "Bet ",
+   "pt": "Apostar "
+  },
+  {
+   "i": 145,
+   "n": 390,
+   "som": "",
+   "en": " chips?",
+   "pt": " fichas?"
+  },
+  {
+   "i": 146,
+   "n": 391,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 147,
+   "n": 392,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 148,
+   "n": 400,
+   "som": "",
+   "en": "The chamber spin, and…come up nothing.",
+   "pt": "Os rolos giram e... não dá nada."
+  },
+  {
+   "i": 149,
+   "n": 401,
+   "som": "",
+   "en": "NOTHING. NOTHING! You hear her laughing, and you become enraged…the Bouncers are forced to pry your screaming body off the machine.)",
+   "pt": "NADA. NADA! Você ouve a máquina rindo e perde a cabeça... os seguranças têm que arrancar você dela aos berros.)"
+  },
+  {
+   "i": 150,
+   "n": 402,
+   "som": "",
+   "en": "(The machine chuckles.) *I got what I want out of this relationship. Sorry, sweetheart. Don't let the casino door hit you in the ass on the way out. Ha ha ha ha ha ha.*",
+   "pt": "(A máquina dá uma risadinha.) *Já consegui o que queria dessa relação. Foi mal, meu bem. Cuidado pra porta do cassino não bater na sua bunda na saída. Ha ha ha ha ha ha.*"
+  },
+  {
+   "i": 151,
+   "n": 403,
+   "som": "",
+   "en": "You now have ",
+   "pt": "Agora restam "
+  },
+  {
+   "i": 152,
+   "n": 404,
+   "som": "",
+   "en": " chips remaining. Chase your losses and keep playing?",
+   "pt": " fichas. Correr atrás do prejuízo e continuar jogando?"
+  },
+  {
+   "i": 153,
+   "n": 405,
+   "som": "",
+   "en": "You have ",
+   "pt": "Restam "
+  },
+  {
+   "i": 154,
+   "n": 406,
+   "som": "",
+   "en": " chips left. Risk it all?",
+   "pt": " fichas. Arriscar tudo?"
+  },
+  {
+   "i": 155,
+   "n": 407,
+   "som": "",
+   "en": "You can't afford to play any more. You are forced to call it a night.",
+   "pt": "Você não tem mais como bancar o jogo. Hora de encerrar a noite."
+  },
+  {
+   "i": 156,
+   "n": 408,
+   "som": "",
+   "en": "You can't afford to play any more. You are forced to call it a day.",
+   "pt": "Você não tem mais como bancar o jogo. Hora de encerrar o dia."
+  },
+  {
+   "i": 157,
+   "n": 409,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 158,
+   "n": 410,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 159,
+   "n": 415,
+   "som": "",
+   "en": "Three bombs…you break even.",
+   "pt": "Três bombas... você empata."
+  },
+  {
+   "i": 160,
+   "n": 416,
+   "som": "",
+   "en": "(The machine continues to whisper at you.) *Come on, sugar…it happens to every one at least once…try again…please…*",
+   "pt": "(A máquina continua sussurrando para você.) *Vem, docinho... acontece com todo mundo pelo menos uma vez... tenta de novo... por favor...*"
+  },
+  {
+   "i": 161,
+   "n": 417,
+   "som": "",
+   "en": "(The machine continues to whisper at you.) *Come on, sweetheart…try it again…grab the handle…grip it firmly…come on now…*",
+   "pt": "(A máquina continua sussurrando para você.) *Vem, meu bem... tenta de novo... pega na alavanca... segura firme... vem agora...*"
+  },
+  {
+   "i": 162,
+   "n": 418,
+   "som": "",
+   "en": "You still have ",
+   "pt": "Você ainda tem "
+  },
+  {
+   "i": 163,
+   "n": 419,
+   "som": "",
+   "en": " chips. Keep playing?",
+   "pt": " fichas. Continuar jogando?"
+  },
+  {
+   "i": 164,
+   "n": 420,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 165,
+   "n": 421,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 166,
+   "n": 425,
+   "som": "",
+   "en": "Three Nukes! You double your money!",
+   "pt": "Três ogivas nucleares! Você dobra o dinheiro!"
+  },
+  {
+   "i": 167,
+   "n": 426,
+   "som": "",
+   "en": "(The machine gives a gasp of pleasure.) *That's it, sugah…keep pulling the handle…faster, harder, faster…come on now…*",
+   "pt": "(A máquina solta um suspiro de prazer.) *Isso, docinho... continua puxando a alavanca... mais rápido, mais forte, mais rápido... vem agora...*"
+  },
+  {
+   "i": 168,
+   "n": 427,
+   "som": "",
+   "en": "(The machine gives a groan of pleasure.) *That's it, sweetheart…keep pulling the handle…faster, harder, faster…come on now…*",
+   "pt": "(A máquina solta um gemido de prazer.) *Isso, meu bem... continua puxando a alavanca... mais rápido, mais forte, mais rápido... vem agora...*"
+  },
+  {
+   "i": 169,
+   "n": 428,
+   "som": "",
+   "en": "You now have ",
+   "pt": "Agora você tem "
+  },
+  {
+   "i": 170,
+   "n": 429,
+   "som": "",
+   "en": " chips! Keep playing?",
+   "pt": " fichas! Continuar jogando?"
+  },
+  {
+   "i": 171,
+   "n": 430,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 172,
+   "n": 431,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 173,
+   "n": 435,
+   "som": "",
+   "en": "Three Mushroom Clouds! You triple your money!",
+   "pt": "Três cogumelos atômicos! Você triplica o dinheiro!"
+  },
+  {
+   "i": 174,
+   "n": 436,
+   "som": "",
+   "en": "(The machine squeals in pleasure as the chips clatter into the tray.) *Aieeeeee! That's it, sugah! Oh god, yes! Yes! Yes, Again! Faster! Harder! What are you waiting for?! Again!*",
+   "pt": "(A máquina dá gritinhos de prazer enquanto as fichas tilintam na bandeja.) *Aiiiiiii! Isso, docinho! Ai meu Deus, sim! Sim! Sim, de novo! Mais rápido! Mais forte! Tá esperando o quê?! De novo!*"
+  },
+  {
+   "i": 175,
+   "n": 437,
+   "som": "",
+   "en": "(The machine grunts in pleasure as the chips clatter into the tray.) *Ennnnghhhh! That's it, sweetheart! Who's your Daddy?! Who's your Daddy?!! Do it again! Yank it harder this time! Harder!*",
+   "pt": "(A máquina grunhe de prazer enquanto as fichas tilintam na bandeja.) *Annnnngh! Isso, meu bem! Quem é o seu paizinho?! Quem é o seu paizinho?!! Faz de novo! Puxa com mais força desta vez! Mais forte!*"
+  },
+  {
+   "i": 176,
+   "n": 438,
+   "som": "",
+   "en": "Do a victory dance, gyrating your hips and throwing your arms up in the air, then take a deep breath and keep playing.",
+   "pt": "Fazer a dancinha da vitória, rebolando e jogando os braços pro alto, depois respirar fundo e continuar jogando."
+  },
+  {
+   "i": 177,
+   "n": 439,
+   "som": "",
+   "en": "C'mon mushroom clouds! Baby needs a new pair of shoes! (Keep playing.)",
+   "pt": "Vamos, cogumelos atômicos! Neném precisa de sapato novo! (Continuar jogando.)"
+  },
+  {
+   "i": 178,
+   "n": 440,
+   "som": "",
+   "en": "You now have ",
+   "pt": "Agora você tem "
+  },
+  {
+   "i": 179,
+   "n": 441,
+   "som": "",
+   "en": " chips. Keep playing?",
+   "pt": " fichas. Continuar jogando?"
+  },
+  {
+   "i": 180,
+   "n": 442,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 181,
+   "n": 443,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 182,
+   "n": 1000,
+   "som": "",
+   "en": "The odds don't seem quite right.",
+   "pt": "As chances não parecem lá muito certas."
+  },
+  {
+   "i": 183,
+   "n": 1001,
+   "som": "",
+   "en": "Odds look right.",
+   "pt": "As chances parecem certas."
+  },
+  {
+   "i": 184,
+   "n": 1005,
+   "som": "",
+   "en": "You can't gauge the odds for certain.",
+   "pt": "Não dá para avaliar as chances com certeza."
+  },
+  {
+   "i": 185,
+   "n": 1006,
+   "som": "",
+   "en": "Odds seem to be about right.",
+   "pt": "As chances parecem mais ou menos certas."
+  },
+  {
+   "i": 186,
+   "n": 1010,
+   "som": "",
+   "en": "The odds seem right.",
+   "pt": "As chances parecem boas."
+  },
+  {
+   "i": 187,
+   "n": 1011,
+   "som": "",
+   "en": "The odds don't seem right.",
+   "pt": "As chances não parecem boas."
+  },
+  {
+   "i": 188,
+   "n": 1015,
+   "som": "",
+   "en": "The odds seem right.",
+   "pt": "As chances parecem boas."
+  },
+  {
+   "i": 189,
+   "n": 1016,
+   "som": "",
+   "en": "The odds don't seem right.",
+   "pt": "As chances não parecem boas."
+  }
+ ]
+}

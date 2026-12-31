@@ -1,0 +1,262 @@
+# 0. QUICK LOOK
+
+# 0. LOOK
+{150}{}{Você vê um homem magro, com cara de faminto. Ele tem um ar abatido, e uma barba rala cobre o queixo.}
+{151}{}{Você vê Pretty Boy Lloyd.}
+{152}{}{Você vê Pretty Boy Lloyd. Ele observa você com cautela.}
+
+# 1. FLOAT DIALOGUES (WTG)
+{200}{}{Tenho que sair da cidade...}
+
+# 2. INTRODUCTIONS IN IGNORANCE (WTG)
+{210}{}{Quem é você? O que tá fazendo aqui embaixo?!}
+{211}{}{Você de novo?! O que tá fazendo aqui embaixo?!}
+{212}{}{Nada não, benzinho}
+{213}{}{Mim }
+{214}{}{Sair andando}
+{215}{}{O que VOCÊ está fazendo aqui embaixo?}
+{216}{}{Calma, chegado, DEPOIS a gente conversa. Está tudo bem?}
+{217}{}{Você é o Lloyd? Pretty Boy Lloyd?}
+{218}{}{Nada. Só dando uma olhada. Até mais.}
+
+# 3. NUTTIN' HONEY (2)
+{225}{}{Bom, então some daqui. E não vai contar pra ninguém que me viu, ouviu?}
+{226}{}{Mim aqui. Agora mim foi!}
+
+# 4. ME X ME X ME X WHO U/WHO ARE YOU AND WHAT ARE YOU DOING DOWN HERE/CALM DOWN, FRIEND . . . (2, 28)
+{230}{}{Não é da sua conta... colega. Sugiro que volte direto lá pra cima por essa escada e esqueça que a gente se conheceu.}
+{231}{}{Mim esquecer. Es-que-cê, ex-quece... ahn... esquecê o quê?}
+{232}{}{Tá bem}
+{233}{}{Não gostei muito da sua sugestão... colega. Qual é o problema aqui?}
+{234}{}{Você parece um homem encrencado. Talvez eu possa ajudar.}
+{235}{}{Você tem cara de quem preza a privacidade. Pra alguém tão falante quanto eu, esquecer você pode sair bem caro.}
+
+# 5. WHAT SEEMS TO BE THE PROBLEM HERE? [LLOYD NOT AFRAID] (4)
+{245}{}{Problema? O problema tá bem na minha frente. }
+{246}{}{Agora não vou repetir, camarada: Cai fora.}
+{247}{}{Agora não vou repetir, docinho: Cai fora.}
+{248}{}{Você está me *ameaçando*? Pense MUITO bem antes de responder.}
+
+# 6. WHAT SEEMS TO BE THE PROBLEM HERE? [LLOYD AFRAID] (4)
+{255}{}{Problema? Problema nenhum, chegado, nenhunzinho. Só queria um pouco de privacidade, só isso.}
+{256}{}{Problema? Problema nenhum, docinho, nenhum. Só queria um pouco de privacidade, só isso.}
+{257}{}{Problema? De jeito nenhum. Só queria um pouco de privacidade. Ainda assim... FOI grosseria minha mandar embora uma dama tão adorável.}
+{258}{}{Acho que você TEM um problema, sim. Olha, com tanta privacidade, fica difícil alguém ouvir o que rola aqui embaixo. Talvez eu só te mate, hein?}
+{260}{}{Pra alguém tão falante quanto eu, privacidade pode sair bem caro.}
+{261}{}{Tudo bem, então. Desculpe incomodar.}
+{262}{}{Tem razão. FOI grosseria. Já vou indo.}
+
+# 7. YOU THREATENING ME? [BAD, LLOYD NOT AFRAID] (5)
+{270}{}{(Estreita os olhos.) }
+{271}{}{Se você veio aqui embaixo procurando encrenca, tirou a sorte grande, chegado. }
+{272}{}{Se você veio aqui embaixo procurando encrenca, tirou a sorte grande, docinho. }
+{273}{}{Espero que já tenha se despedido...}
+{274}{}{Quer encrenca? Você ARRUMOU encren...}
+
+# 8. YOU THREATENING ME? [LLOYD SCARED SHITLESS] (5)
+{283}{}{Ahn... olha, peraí... não estou ameaçando ninguém e certamente não estou procurando encrenca.}
+{284}{}{Acho que você TEM um problema, sim. Olha, com tanta privacidade, fica difícil alguém ouvir o que rola aqui embaixo. Talvez eu só te mate, hein?}
+{285}{}{Você parece um homem encrencado, e talvez eu possa ajudar. O que me diz?}
+{286}{}{Você tem jeito de homem que preza a privacidade. Pra alguém tão falante quanto eu, esquecer você pode sair bem caro.}
+{287}{}{Tudo bem, então... desculpe incomodar.}
+
+# 9. THREATEN TO KILL LLOYD… [LLOYD NEGOTIATES] (6, 8)
+{295}{}{Ahn... ei, peraí... não, ahn, precisa falar assim. Talvez a gente possa falar de OUTRA coisa: quanto o seu chegado Lloyd pode te ajudar.}
+{296}{}{Tenho interesse. Continue falando.}
+{297}{}{Sem interesse. Vou embora.}
+{298}{}{Esquece, Lloyd. Sua hora chegou. Prepare-se pra morrer.}
+
+# 10. THREATEN TO KILL LLOYD… [LLOYD FREAKS] (6, 8, 12)
+{305}{}{(O rosto do homem empalidece. Ele engole em seco por um segundo... e avança em você!)}
+{306}{}{Filho da p...}
+
+# 11. KEEP TALKING . . . (4, 5, 6, 8, 9)
+{315}{}{Tenho umas fichas... quem sabe um dinheirinho não limpa o clima entre nós e mantém tudo civilizado?}
+{316}{}{Beleza. Me dá tudo o que você tem.}
+{318}{}{Fique com o seu dinheiro. Vou embora.}
+
+# 12. FINE. GIVE ME EVERTHING YOU GOT . . . (11)
+{325}{}{Tá bom, tá bom... (Ele mete a mão no bolso, tira umas fichas e entrega a você.)... agora que tal pegar esse dinheiro, subir lá e se divertir por conta do Lloyd, ouviu?}
+{326}{}{Talvez você seja surdo. Eu DISSE: me dá tudo o que tem.}
+{327}{}{Certo. Bom, depois que eu te matar.}
+{328}{}{Tudo bem, então. Vou embora.}
+
+# 13. I SAID, GIVE ME EVERTHING YOU GOT [LLOYD FRIGHTENED] (12)
+{335}{}{Ahn, olha... isso é tudo o que tenho no mundo, chegado. Não tenho mais; já te dei tudo.}
+{336}{}{Não me enrole, Lloyd. Eu SEI que você tem mais; você é um cara esperto. Última chance: cadê o resto?}
+{337}{}{Veremos, Lloyd. Vou ver o que acho quando revistar o seu cadáver.}
+
+# 14. DON'T FUCK WITH ME LLOYD . . . (4, 5, 6, 8, 13)
+{345}{}{Eu... eu disse... ééé... tá bom, tá bom... eu sei onde você pode achar mais grana... não é minha, sacou, e é mais dor de cabeça do que vale, mas se quiser, é sua.}
+{346}{}{Pode ser que eu saiba onde você acha uma grana... não é minha, sacou, e é mais dor de cabeça do que vale, mas se quiser, é sua.}
+{347}{}{Continue falando, e que seja interessante.}
+{348}{}{Na verdade, eu só estava brincando sobre te dar uma chance, Lloyd. Vou te matar e deixar os espíritos resolverem.}
+{349}{}{Não me interessa essa sua lorota de merda de brahmin. Vou embora.}
+
+# 15. KEEP TALKING AND KEEP IT INTERESTING (14)
+{355}{}{Tá bom, então... tá na planície do Golgotha, ao sul de Reno, enterrada numa das covas. Só eu sei qual é.}
+{357}{}{Conte.}
+{358}{}{Essa é a maior... ah, que se dane, vou te matar, Lloyd, e deixar os espíritos resolverem.}
+{359}{}{Ah, esquece essa palhaçada. Vou embora.}
+
+# 16. TELL ME WHERE THE MONEY IS (15, 24, 25)
+{365}{}{Fique de frente pra placa na encruzilhada do Golgotha, ande pra noroeste até chegar na terceira cova, depois siga pra nordeste até a primeira estaca. É uma cova perto dali, marcada "Arch Stanton". Cave uns dois metros e vai achar.}
+{366}{}{De frente pra placa, três covas pra noroeste, nordeste até a primeira estaca, depois procurar "Arch Stanton"... certo, vamos, Lloyd. Preciso de alguém pra cavar, afinal.}
+{367}{}{Tudo bem, então. Vou embora. Suma daqui. (Deixar o Lloyd ir.)}
+{368}{}{É tudo o que eu precisava saber... de manhã vão te enterrar naquela cova.}
+
+# 17. SHOW ME WHERE THE MONEY IS (15, 16, 24, 25)
+{375}{}{(Lloyd parece que vai dizer alguma coisa, pensa melhor e assente.) Tá bom, então. Pelo visto não tenho escolha. Vamos.}
+{376}{}{Tenho umas coisas pra resolver antes. Espere aqui, volto em uma hora. (Sair, se esconder fora do cômodo, ver se o Lloyd sai e segui-lo.)}
+{377}{}{Tenho umas coisas pra resolver antes. Espere aqui, eu volto.}
+{378}{}{Estou logo atrás de você.}
+
+# 18. YOU LOOK LIKE A MAN IN TROUBLE, AND I MIGHT BE ABLE TO HELP YOU. WHAT DO YOU SAY? (4, 5, 6, 8)
+{385}{}{Hmmmmm. Não te conheço, chegado... mas acho que queria conhecer. Meu nome é Lloyd. Uns me chamam de Pretty Boy Lloyd, mas isso são eles, não eu.}
+{386}{}{Hmmmmm. Não te conheço, docinho... mas acho que queria conhecer. Meu nome é Lloyd. Uns me chamam de Pretty Boy Lloyd, mas isso são eles, não eu.}
+{387}{}{Hmmmmm. Não sou bobo de recusar ajuda de uma mulher bonita. Meu nome é Lloyd. Uns me chamam de Pretty Boy Lloyd, mas isso são eles, não eu.}
+{388}{}{Muito prazer. Então... sobre a minha oferta...?}
+
+# 19. WHAT MISUNDERSTANDING? (36)
+{395}{}{A família Salvatore e eu tivemos um... desentendimento por causa do meu sucesso numa das mesas de jogo deles. Acho que a questão só se resolve comigo o mais longe possível de New Reno.}
+{396}{}{Sucesso nas mesas de jogo deles, é? Quanto você ganhou, Lloyd?}
+{397}{}{Como posso ajudar?}
+{398}{}{O que eu ganho com isso?}
+{399}{}{Acho que não posso ajudar, Lloyd. É melhor a gente esquecer que se conheceu. Tchau.}
+
+# 20. HOW CAN I HELP? (19)
+{405}{}{Hmmmm... você parece ter equipamento pra servir de segurança. Me ajude a sair da cidade. Me escolte até a planície do Golgotha, ao sul, e eu te pago umas fichas pelo incômodo.}
+{407}{}{Fechado. Vamos. (Segui-lo.)}
+
+# 21. SUCCESS AT THEIR GAMBLING TABLES . . . ? (19, 20)
+{415}{}{(Empalidece e depois se recompõe.) O bastante pra deixá-los bravos. A maior parte foi em suborno pra manter os capangas dos Salvatores longe das minhas costas até eu descer aqui e me esconder. Tô com medo de aparecer na cidade...}
+{416}{}{(Parece surpreso, depois se recompõe.) O bastante pra deixá-los bravos. A maior parte foi em suborno pra manter os capangas dos Salvatores longe das minhas costas até eu descer aqui e me esconder. Tô com medo de aparecer na cidade...}
+{417}{}{Eu te ajudo, mas quero metade do dinheiro que você ganhou, Lloyd. Não me passe a perna se tem amor à vida.}
+{418}{}{Me dá metade do que ganhou nas mesas, e eu te ajudo, Lloyd. É uma troca justa pra garantir que você saia da cidade inteiro.}
+{419}{}{Tudo bem, eu te ajudo. Vamos dar o fora. (Segui-lo.)}
+{420}{}{Acho que não posso ajudar, Lloyd. Tchau.}
+
+# 22. GIVE ME HALF (21)
+{425}{}{(Parece que vai dizer alguma coisa, pensa melhor e assente.) Pelo visto não tenho escolha. Vamos.}
+{427}{}{Não, você espera aqui e fica quieto até eu voltar. Tenho que resolver umas coisas, depois volto e a gente faz o nosso passeio.}
+
+# 23. YOU LLOYD? PRETTY BOY LLOYD? (2, 4)
+{435}{}{(Enrijece.) Talvez. Quem é você? Acho que não tive o prazer...}
+{436}{}{(Enrijece e ergue a sobrancelha.) Talvez. Tenho certeza que me lembraria de você, moça. Acho que não tive o prazer...?}
+{437}{}{Deixa de enrolação, Lloyd. Vim pelo dinheiro que você roubou do Sr. Salvatore.}
+{438}{}{Olha, Lloyd, passe a grana e eu TALVEZ esqueça que te vi até você estar bem longe daqui.}
+{439}{}{Lloyd, o Sr. Salvatore me mandou aqui pra pegar o dinheiro de volta e fazer de você um... exemplo. Não precisa ser assim... SE nós dois chegarmos a um acordo.}
+
+# 24. DISPENSE WITH THE BULLSHIT (23, 28, 29, 31, 32, 33)
+{445}{}{Tá bom... tá bom... (Engole em seco.) Tá na planície do Golgotha, ao sul de Reno, enterrada numa das covas. Só eu sei qual é.}
+{446}{}{Me mostre.}
+{448}{}{Essa é a maior... ah, que se dane, vou te matar e achar a grana por conta própria.}
+
+# 25. I MIGHT FORGET I EVER SAW YOU . . . (23)
+{455}{}{Hmmmmmm. Acho que nenhum de nós dois acredita nisso... (Engole em seco.) Mas talvez eu possa confiar em você. O dinheiro tá enterrado na planície do Golgotha, ao sul de Reno, numa das covas. Só eu sei qual é.}
+{459}{}{Ah, esquece essa palhaçada. Vou embora. Fique com a sua grana e o seu segredo e suma da minha frente.}
+
+# 26. ARRANGEMENT . . . (23, 29, 31)
+{465}{}{Hmmmm. Um 'acordo', você diz... tá bom, tá bom... o que você quer?}
+{466}{}{Eu te tiro da cidade por metade do dinheiro que você ganhou do Sr. Salvatore, Lloyd.}
+{467}{}{Eu te tiro da cidade em troca de todo o dinheiro que você ganhou do Sr. Salvatore, Lloyd.}
+{468}{}{Ah, deixa pra lá. Não quero nada - some daqui antes que eu mude de ideia. (Fingir que sai, se esconder e depois segui-lo.)}
+{469}{}{Ah, deixa pra lá. Não quero nada - some daqui antes que eu mude de ideia.}
+
+# 27. THE DEAL (26)
+{475}{}{Bom, olha... hmmmm... pelo visto não tenho escolha. Mas vou ter que te levar até onde o dinheiro tá, senão você não vai achar. Vamos.}
+{476}{}{Tenho umas coisas pra resolver antes. Espere aqui, volto em uma hora. (Fingir que sai, se esconder e depois segui-lo.)}
+{477}{}{Não, você espera aqui até eu voltar. Tenho que resolver umas coisas, depois volto pra te buscar e a gente faz o nosso passeio.}
+{478}{}{Estou logo atrás de você. (Segui-lo.)}
+
+# 35. I'M HERE TO SHOW YOU OUTTA TOWN (WTG)
+{555}{}{(Dá um pulo.) Ahn... vamos indo?}
+{556}{}{Sim. Vamos. (Segui-lo.)}
+{557}{}{Não, você espera aqui até eu voltar. Tenho que resolver umas coisas antes.}
+
+# 36. YOU LOOK LIKE A MAN IN TROUBLE, AND I MIGHT BE ABLE TO HELP YOU. WHAT DO YOU SAY? (18)
+{565}{}{E quanto à sua oferta, eu BEM que ia querer uma ajuda. Olha, preciso sair da cidade, mas as coisas se complicaram por causa de um certo... mal-entendido...}
+{566}{}{Que mal-entendido?}
+
+# 101. FLOAT (WTG)
+{585}{}{Hora de dar o fora de Reno...}
+{586}{}{Maldita caixa...}
+{587}{}{Mais pesada do que eu lembrava...}
+
+# 102. FLOAT (WTG)
+{595}{}{Chegamos...}
+{596}{}{É esta aqui mesmo.}
+
+# 103. HERE'S THE GRAVE (WTG)
+{605}{}{Chegamos... *ufa*... o dinheiro tá nesta... cova aqui.}
+{606}{}{Cave, Lloyd.}
+{607}{}{Deixa eu olhar essa cova primeiro...}
+{609}{}{Bom, afaste-se e deixa que eu cavo...}
+{610}{}{Some daqui, Lloyd. Este dinheiro é meu agora.}
+
+# 104. DIG IT UP, LLOYD (103)
+{615}{}{(Parece sem fôlego.) Como... parte das suas... tarefas de segurança, eu... ficaria grato se você... cavasse.}
+{616}{}{Ahn...}
+{617}{}{Há dois tipos de gente neste mundo, Lloyd. As que têm arma carregada e as que cavam.}
+{620}{}{Tá bom, então, eu cavo...}
+
+# 105. DIG IT UP, LLOYD (104, 109)
+{625}{}{(Lloyd resmunga baixinho e começa a cavar.)}
+{626}{}{(Lloyd resmunga baixinho e começa a cavar... com cuidado. Menos de um minuto depois, tira uma mina terrestre debaixo da terra e a põe de lado. Dá de ombros, sem graça.)}
+{627}{}{Iiiiisso. Você está indo muito bem. Continue assim. Cave um pouco mais rápido.}
+{628}{}{Boa, Lloyd. CONTINUE cavando. Vamos ver o que mais tem aí embaixo.}
+
+# 106. LLOYD KEEPS DIGGING (105, 108)
+{635}{}{(Meia hora depois, Lloyd tirou terra suficiente pra revelar uma pequena tampa de bueiro encravada no chão... você tem certeza de que não a teria achado se Lloyd não tivesse falado dela. Lloyd respira fundo e enxuga a testa.) Velho... abrigo... nuclear.}
+{636}{}{(Meia hora depois, você tirou terra suficiente pra revelar uma pequena tampa de bueiro encravada no chão. Não a teria achado se Lloyd não tivesse dito onde cavar. Enquanto você a destampa, Lloyd fala.) É um velho abrigo nuclear. Achei faz uma semana, vasculhando a área.}
+{637}{}{Bom, deixa eu abrir isto, e a gente vai ao que interessa.}
+{638}{}{Abra o bueiro, Lloyd.}
+
+# 107. EXAMINE THE GRAVE (103, 104)
+{645}{}{(A terra em volta da cova parece ter sido revirada há pouco. Por algum motivo, a distância a que Lloyd está da cova faz você se perguntar se ela não tem uma armadilha.)}
+{646}{}{Acho que você devia cavar, Lloyd.}
+{647}{}{Hmmmm. Deixa eu olhar a cova mais de perto...}
+{648}{}{Afaste-se, Lloyd. Vou começar a cavar.}
+
+# 108. EXAMINE THE GRAVE (103, 104)
+{655}{}{(A terra em volta da cova parece ter sido revirada há pouco. Faria sentido se Lloyd tivesse enterrado as fichas aqui.)}
+
+# 109. LOOK FOR TRAPS (107)
+{665}{}{(Você examina o local e afasta a terra. Ao fazer isso, nota uma mina terrestre enterrada. Você a desarma com cuidado e guarda na mochila.)}
+{666}{}{Esqueceu disto, Lloyd? Vamos ver se esquece DISTO, defunto.}
+{667}{}{Acho que VOCÊ devia cavar, Lloyd. Mãos à obra.}
+{668}{}{Vou deixar passar, Lloyd... desta vez. Agora afaste-se enquanto eu continuo cavando.}
+
+# 110. MANHOLE COVER (106)
+{675}{}{(A tampa do bueiro se abre com um guincho enferrujado, revelando um buraco escuro que leva pra baixo.)}
+{676}{}{Entre aí, Lloyd.}
+{677}{}{Afaste-se, Lloyd. Vou entrar.}
+
+# 111. MANHOLE COVER, LLOYD FIRST (110)
+{685}{}{(Lloyd franze a testa, pensa em fazer um comentário, depois dá de ombros e desce pelo bueiro.)}
+{686}{}{Anda logo, Lloyd.}
+{687}{}{EI, LLOYD, PEGA! (Jogar a mina terrestre no buraco.)}
+{688}{}{Estou descendo atrás de você, Lloyd.}
+
+# 112. WAIT . . . (111)
+{695}{}{(Você ouve Lloyd grunhindo lá embaixo.) Peraí... quase peguei... (Há um raspar de metal, depois silêncio.)}
+{696}{}{Mexa-se, Lloyd. Não temos o dia todo.}
+{698}{}{Estou descendo, Lloyd.}
+
+# 113. MANHOLE COVER (111, 112)
+{706}{}{Só mais um dia de trabalho...}
+
+# 114. LLOYD, TAKE OFF (103, 107, 108, 109)
+{715}{}{Tá, tá... é tudo seu. Sem problema. Tô indo. (Vira-se e vai embora.}
+{716}{}{(Deixá-lo ir.)}
+{717}{}{(Atirar nele pelas costas.)}
+
+# GOLGOTHA ENTRANCE MESSAGE
+{1000}{}{Depois de uma longa caminhada, você chega ao sopé do Golgotha. Lá, Lloyd leva você até uma das covas.}
+{1001}{}{Você segue Lloyd até o Golgotha. Lá, ele desenterra uma das covas.}
+{1002}{}{Você perde Lloyd de vista assim que sai de New Reno.}
+{1050}{}{Você deixa Lloyd ir.}
+
+# END LINES
+{5213}{}{ Mim }
+{7213}{}{Quem tu}

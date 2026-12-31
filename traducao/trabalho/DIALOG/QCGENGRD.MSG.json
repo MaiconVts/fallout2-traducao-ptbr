@@ -1,0 +1,411 @@
+{
+ "arquivo": "DIALOG/QCGENGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a person in powered armor.",
+   "pt": "Você vê alguém de armadura potente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see an Enclave trooper.",
+   "pt": "Você vê um soldado do Enclave."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a person in very advanced-looking powered armor.",
+   "pt": "Você vê alguém com uma armadura potente de aparência muito avançada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Who goes there?",
+   "pt": "Quem vem lá?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Move on.",
+   "pt": "Circulando."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What are you looking at?",
+   "pt": "Tá olhando o quê?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Move along.",
+   "pt": "Vai andando."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "No loitering.",
+   "pt": "Proibido ficar parado."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'll put you on report.",
+   "pt": "Vou registrar você no relatório."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Get back to work.",
+   "pt": "Volte ao trabalho."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Do you have clearance for this section?",
+   "pt": "Você tem autorização para esta seção?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Can't park it here, bub.",
+   "pt": "Aqui não dá pra estacionar, chefia."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Keep on keeping on.",
+   "pt": "Vai tocando o barco."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Button up.",
+   "pt": "Se abotoe."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "This is no drill, repeat, no drill.",
+   "pt": "Isto não é um treinamento, repito, não é um treinamento."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Start containment procedues.",
+   "pt": "Iniciar procedimentos de contenção."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Get yourself into a clear area. Now!",
+   "pt": "Vá para uma área livre. Agora!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "We've got a hazardous situation here.",
+   "pt": "Temos uma situação de perigo aqui."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You better get yourself to cover.",
+   "pt": "É melhor se proteger."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Didn't you notice the alarm?",
+   "pt": "Não percebeu o alarme?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Rads or toxins, what a great day.",
+   "pt": "Radiação ou toxinas, que dia maravilhoso."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Some days it don't pay to get out of bed.",
+   "pt": "Tem dia que não compensa sair da cama."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Every inspection's a parade.",
+   "pt": "Toda inspeção é um desfile."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I love my work.",
+   "pt": "Amo o meu trabalho."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Did you hear something?",
+   "pt": "Ouviu alguma coisa?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "My feet are *killing* me.",
+   "pt": "Os meus pés estão *me matando*."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "So, did you hear the one about the new second louie?",
+   "pt": "E aí, já ouviu a do novo segundo-tenente?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Nothing ever happens here anyway.",
+   "pt": "Nunca acontece nada aqui mesmo."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I sure wish something exciting would happen.",
+   "pt": "Eu bem que queria que acontecesse alguma coisa emocionante."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I hear that the Vice-President's real sick, as in the head.",
+   "pt": "Ouvi dizer que o Vice-Presidente está bem doente, da cabeça."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You aren't asleep are you?",
+   "pt": "Você não está dormindo, está?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Radio check. Check , check. You reading me?",
+   "pt": "Teste de rádio. Teste, teste. Está me ouvindo?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "(Yawwwwn)",
+   "pt": "(Uaaaaah)"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Hey, poker game tonight. Man, do I feel lucky too.",
+   "pt": "Ei, tem pôquer hoje à noite. Cara, e estou com uma sorte."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Stay alert people.",
+   "pt": "Fiquem alertas, pessoal."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Keep sharp.",
+   "pt": "Olho vivo."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "This is no drill.",
+   "pt": "Isto não é um treinamento."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Get the civilians to safety.",
+   "pt": "Levem os civis para um lugar seguro."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Check the perimeter.",
+   "pt": "Verifiquem o perímetro."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "All units report in.",
+   "pt": "Todas as unidades, reportem."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "They're close, I can sense it.",
+   "pt": "Eles estão perto, dá pra sentir."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Stay frosty, people.",
+   "pt": "Cabeça fria, pessoal."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "We've got a job to do here.",
+   "pt": "Temos um trabalho a fazer aqui."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You bet, sarge.",
+   "pt": "Pode deixar, sargento."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Yes, sir.",
+   "pt": "Sim, senhor."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Section B, all clear.",
+   "pt": "Seção B, tudo limpo."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Corridor clear.",
+   "pt": "Corredor limpo."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Returning to duty station.",
+   "pt": "Retornando ao posto."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Bravo team reporting in.",
+   "pt": "Equipe Bravo reportando."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Gamma team reporting in.",
+   "pt": "Equipe Gama reportando."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "./~Shines the name, shines the name, shines the name of Rodger Young ./~",
+   "pt": "./~Brilha o nome, brilha o nome, brilha o nome de Rodger Young ./~"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Awright, who's smacking gum into the headset?",
+   "pt": "Beleza, quem tá mascando chiclete no fone?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Stop stompin' those grapes.",
+   "pt": "Parem de pisar nessas uvas."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "./~ Jody's home now, smokin' grass ./~ Jody's pumpin' your wife's…./~",
+   "pt": "./~ O Jody tá em casa, fumando um mato ./~ O Jody tá traçando a tua mulher.... ./~"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "./~ Sound off, 1-2-3-4, bring it on down ./~",
+   "pt": "./~ Marcando o passo, um-dois-três-quatro, manda ver ./~"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Level 2, all clear.",
+   "pt": "Nível 2, tudo limpo."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Sector 7, clear.",
+   "pt": "Setor 7, limpo."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Holodeck clear.",
+   "pt": "Holodeck limpo."
+  }
+ ]
+}

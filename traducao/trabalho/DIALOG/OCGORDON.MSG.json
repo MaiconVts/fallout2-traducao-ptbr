@@ -1,0 +1,551 @@
+{
+ "arquivo": "DIALOG/OCGORDON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a lean man in long robes.  He appears to be in deep thought.",
+   "pt": "Você vê um homem magro de manto comprido.  Ele parece mergulhado em pensamentos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the Shrine Keeper.",
+   "pt": "Você vê o Guardião do Santuário."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a lean man in long robes.  He is in his late forties, and his features are soft and\r\n unweathered. He appears to be meditating.",
+   "pt": "Você vê um homem magro de manto comprido.  Ele tem quase cinquenta anos, e seus traços são suaves e sem marcas do tempo. Parece estar meditando."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Welcome, traveler. I am called Gordon, and I am the Shrine Keeper. What can I help you with?",
+   "pt": "Boas-vindas, viajante. Meu nome é Gordon, e sou o Guardião do Santuário. Em que posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Shrine?",
+   "pt": "Santuário?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Me ask questions?",
+   "pt": "Mim fazer pergunta?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uh... not remember. Bye.",
+   "pt": "Ahn... não lembrar. Tchau."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "It's a pleasure to meet you, Gordon. I'm",
+   "pt": "É um prazer conhecer você, Gordon. Eu sou"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You call this a shrine? Whoever it's dedicated to must be turning in their grave!",
+   "pt": "Você chama isso de santuário? Seja lá pra quem for, deve estar se revirando no túmulo!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Well, sorry to have disturbed you. I'll be going now.",
+   "pt": "Bom, desculpa ter incomodado. Vou indo agora."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Yes. A shrine is a place of worship that is usually dedicated to a god, a saint, or other being\r\n of power.",
+   "pt": "Sim. Um santuário é um lugar de devoção, normalmente dedicado a um deus, um santo ou outro ser de poder."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Ah. Ok. Me ask questions?",
+   "pt": "Ah. Tá. Mim fazer pergunta?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Okay. Bye.",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Certainly you may.",
+   "pt": "Claro que pode."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What would you like to know?",
+   "pt": "O que você gostaria de saber?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Who shrine for?",
+   "pt": "Santuário pra quem?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "How long you here?",
+   "pt": "Quanto tempo você aqui?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "D'claws bad?",
+   "pt": "Destroçador mau?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Why you stay?",
+   "pt": "Por que você ficar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Mim ir agora."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Who is this shrine dedicated to?",
+   "pt": "A quem este santuário é dedicado?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "How long have you been here?",
+   "pt": "Há quanto tempo você está aqui?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "What can you tell me about the deathclaws?",
+   "pt": "O que você pode me contar sobre os destroçadores?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Why do you stay here?",
+   "pt": "Por que você fica aqui?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Thanks, Gordon. Good-bye.",
+   "pt": "Valeu, Gordon. Adeus."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "This shrine is dedicated to an unnamed hero known only as the Vault Dweller. He, or she, was the\r\n savior of all who lived here several decades ago. We do not know what became of our savior, but he, or\r\n she, lives on in our minds and hearts.",
+   "pt": "Este santuário é dedicado a um herói sem nome, conhecido apenas como o Habitante do Refúgio. Fosse homem ou mulher, foi quem salvou todos os que viviam aqui várias décadas atrás. Não sabemos o que aconteceu com quem nos salvou, mas essa pessoa continua viva em nossas mentes e corações."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "That nice.",
+   "pt": "Isso legal."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Me thank you. Wavy.",
+   "pt": "Mim agradecer. Tchauzinho."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "What a joke! A shrine to someone you can't even remember!",
+   "pt": "Que piada! Um santuário pra alguém de quem vocês nem se lembram!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I see. Well, I have other questions.",
+   "pt": "Entendo. Bom, tenho outras perguntas."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Very comendable, Gordon. Can I ask you some more questions?",
+   "pt": "Muito louvável, Gordon. Posso fazer mais umas perguntas?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I have lived all my life here in this vault. I have been a Shrine Keeper for most of those\r\n years.",
+   "pt": "Vivi a vida inteira aqui neste refúgio. Fui Guardião do Santuário durante a maior parte desses anos."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You here before D'claws?",
+   "pt": "Você aqui antes de Destroçador?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Ah. Need know more.",
+   "pt": "Ah. Precisar saber mais."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Got go now.",
+   "pt": "Ter que ir agora."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You are a very dedicated man. May I ask you some more questions?",
+   "pt": "Você é um homem muito dedicado. Posso fazer mais umas perguntas?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "That's a long time. Can you answer some more questions?",
+   "pt": "É muito tempo. Pode responder mais umas perguntas?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "It's your life to waste as you see fit, bud.",
+   "pt": "A vida é sua, desperdiça como quiser."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Then you were here when the deathclaws took over?",
+   "pt": "Então você estava aqui quando os destroçadores tomaram o lugar?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "No, my friend, I was not. I left a few months ago to visit the statue of the Vault Dweller\r\n erected in the central court of the NCR (the New California Republic east of here). When I returned to\r\n the vault, I found the deathclaws were already here. Needless to say, I was in shock. However, I am\r\n convinced that they are not responsible for what happened to my fellow citizens. If, by chance, you\r\n want more information on this matter, you can seek out Goris in the library.",
+   "pt": "Não, não estava. Parti há alguns meses para visitar a estátua do Habitante do Refúgio erguida no pátio central da NRC (a República da Nova Califórnia, a leste daqui). Quando voltei ao refúgio, os destroçadores já estavam aqui. Nem preciso dizer que fiquei em choque. No entanto, estou convencido de que eles não são responsáveis pelo que aconteceu com os meus concidadãos. Se por acaso você quiser mais informações sobre o assunto, procure Goris na biblioteca."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Okay, bye.",
+   "pt": "Tá, tchau."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I'll keep this in mind.",
+   "pt": "Vou levar isso em conta."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I don't need you telling me where to go or who to see.",
+   "pt": "Não preciso que você me diga aonde ir nem quem procurar."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Thank you for your help. I have more questions, though.",
+   "pt": "Valeu pela ajuda. Mas tenho mais perguntas."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I have lived with the deathclaws for several months now. They seem to be honorable and\r\n forthright in their dealings with me and the other humans who live here. I trust them and, in time, I\r\n think you will as well.",
+   "pt": "Vivo com os destroçadores há vários meses. Eles parecem honrados e francos no trato comigo e com os outros humanos que moram aqui. Eu confio neles e, com o tempo, acho que você também vai confiar."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Uh... Okay.",
+   "pt": "Ahn... tá."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Humph. Me go now.",
+   "pt": "Hunf. Mim ir agora."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I'm willing to give them the benefit of the doubt for now.",
+   "pt": "Por enquanto, topo dar a eles o benefício da dúvida."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "You can trust the lizards if you want to, but I'll reserve my opinion for now, thank you.",
+   "pt": "Pode confiar nos lagartos se quiser, mas, por ora, vou guardar minha opinião, valeu."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Thank you. I need to know more.",
+   "pt": "Valeu. Preciso saber mais."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "My place is here at the Shrine. I will not leave it willingly.",
+   "pt": "Meu lugar é aqui no Santuário. Não vou deixá-lo por vontade própria."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Ah.",
+   "pt": "Ah."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Me leave you now.",
+   "pt": "Mim deixar você agora."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "OK.",
+   "pt": "Tá."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "You are either dedicated or a dumbass. I vote for dumbass!",
+   "pt": "Ou você é dedicado ou é um idiota. Eu voto em idiota!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Your dedication is admirable.",
+   "pt": "Sua dedicação é admirável."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You are a rude and verbally abusive individual. Perhaps if one of the guards were present with\r\n us, you would curb your tongue.",
+   "pt": "Você é uma pessoa grosseira e ofensiva. Talvez, se um dos guardas estivesse aqui conosco, você segurasse a língua."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I warned you earlier that I would not tolerate your abuse. Obviously you have chosen to ignore\r\n that warning. (Gordon looks towards the door) Guards! To the Shrine, please!",
+   "pt": "Avisei antes que não toleraria os seus insultos. Pelo visto, você resolveu ignorar o aviso. (Gordon olha para a porta) Guardas! No Santuário, por favor!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "So you still choose to be an ass. (Gordon motions toward the deathclaw guard) Guard, please take\r\n out the trash.",
+   "pt": "Então você continua escolhendo bancar o babaca. (Gordon faz sinal para o guarda destroçador) Guarda, por favor, leve o lixo pra fora."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Bring on your stooge! I can kick both your asses in the wink of an eye.",
+   "pt": "Pode trazer o seu capanga! Eu chuto a bunda de vocês dois num piscar de olhos."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Sorry, I'll curb my tongue.",
+   "pt": "Desculpa, vou segurar a língua."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "My apologies to you, Gordon. Please forgive my outburst.",
+   "pt": "Minhas desculpas, Gordon. Por favor, perdoe o meu rompante."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I'm sorry. I forgot myself. Please forgive me.",
+   "pt": "Desculpa. Passei dos limites. Por favor, me perdoe."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Ooops, sorry.",
+   "pt": "Ops, desculpa."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I've been looking forward to doing some lizard plinking!",
+   "pt": "Mal podia esperar pra dar uns tiros em lagarto!"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Guards! To the Shrine!",
+   "pt": "Guardas! No Santuário!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "So, you've returned. Well, I had you removed once and I can have you removed again. Guards! To\r\n the Shrine! The trash is back!",
+   "pt": "Então você voltou. Bom, já mandei te tirar daqui uma vez e posso mandar de novo. Guardas! No Santuário! O lixo voltou!"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Hello again. What can I do for you?",
+   "pt": "Olá de novo. O que posso fazer por você?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Ask question?",
+   "pt": "Fazer pergunta?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Me been here before? Sorry. Got go.",
+   "pt": "Mim já estar aqui? Desculpa. Ter que ir."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I wanted to talk with you once again.",
+   "pt": "Eu queria falar com você mais uma vez."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Just saying hello.",
+   "pt": "Só passando pra dar um oi."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": ". Can I ask you some questions?",
+   "pt": ". Posso te fazer umas perguntas?"
+  }
+ ]
+}

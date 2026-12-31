@@ -1,0 +1,168 @@
+{
+ "_proxima_chave": 2,
+ "frank": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Alnilam",
+  "falas": 7,
+  "palavras": 174,
+  "geracao_s": 17.9,
+  "audio_s": 112.2,
+  "status": "ok",
+  "chave": "api-2.key",
+  "quando": "2026-12-09 01:04"
+ },
+ "harold": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Enceladus",
+  "falas": 66,
+  "palavras": 1470,
+  "geracao_s": 51.5,
+  "audio_s": 669.4,
+  "status": "ok",
+  "chave": "api-1.key",
+  "quando": "2026-12-09 01:06"
+ },
+ "marcus": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Orus",
+  "falas": 70,
+  "palavras": 1127,
+  "geracao_s": 43.9,
+  "audio_s": 529.7,
+  "status": "ok",
+  "chave": "api-2.key",
+  "quando": "2026-12-09 01:08"
+ },
+ "sulik": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Umbriel",
+  "falas": 242,
+  "palavras": 2807,
+  "geracao_s": 99.8,
+  "audio_s": 1062.1,
+  "status": "ok",
+  "chave": "api-2.key",
+  "quando": "2026-12-30 14:17"
+ },
+ "myron": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Puck",
+  "falas": 165,
+  "palavras": 2659,
+  "geracao_s": 83.2,
+  "audio_s": 1050.1,
+  "status": "ok",
+  "chave": "api-1.key",
+  "quando": "2026-12-09 01:14"
+ },
+ "lynette": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Kore",
+  "falas": 161,
+  "palavras": 3150,
+  "geracao_s": 113.6,
+  "audio_s": 1540.3,
+  "status": "ok",
+  "chave": "api-2.key",
+  "quando": "2026-12-09 01:17"
+ },
+ "presidente": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Algieba",
+  "falas": 78,
+  "palavras": 1800,
+  "geracao_s": 70.5,
+  "audio_s": 906.6,
+  "status": "ok",
+  "chave": "api.key",
+  "quando": "2026-12-09 01:19"
+ },
+ "oficial_enclave": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Iapetus",
+  "falas": 24,
+  "palavras": 494,
+  "geracao_s": 36.0,
+  "audio_s": 172.9,
+  "status": "ok",
+  "chave": "api-2.key",
+  "quando": "2026-12-31 07:58"
+ },
+ "sargento": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Sadachbia",
+  "falas": 22,
+  "palavras": 594,
+  "geracao_s": 22.8,
+  "audio_s": 251.6,
+  "status": "ok",
+  "chave": "api-2.key",
+  "quando": "2026-12-09 01:21"
+ },
+ "guarda_portao": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Achird",
+  "falas": 14,
+  "palavras": 239,
+  "geracao_s": 12.0,
+  "audio_s": 104.4,
+  "status": "ok",
+  "chave": "api.key",
+  "quando": "2026-12-09 01:23"
+ },
+ "hakunin": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Charon",
+  "falas": 66,
+  "palavras": 1274,
+  "geracao_s": 64.2,
+  "audio_s": 527.1,
+  "status": "ok",
+  "chave": "api-1.key",
+  "quando": "2026-12-30 13:45"
+ },
+ "tandi": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Leda",
+  "falas": 52,
+  "palavras": 1183,
+  "geracao_s": 41.2,
+  "audio_s": 502.4,
+  "status": "ok",
+  "chave": "api.key",
+  "quando": "2026-12-09 01:27"
+ },
+ "anciao": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Gacrux",
+  "falas": 41,
+  "palavras": 1020,
+  "geracao_s": 50.2,
+  "audio_s": 594.5,
+  "status": "ok",
+  "chave": "api-2.key",
+  "quando": "2026-12-09 01:30"
+ },
+ "narrador": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Algenib",
+  "falas": 75,
+  "palavras": 3568,
+  "geracao_s": 143.0,
+  "audio_s": 1674.6,
+  "status": "ok",
+  "chave": "api.key",
+  "quando": "2026-12-09 01:34"
+ },
+ "narrador_extras": {
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "Algenib",
+  "falas": 6,
+  "palavras": 140,
+  "geracao_s": 11.9,
+  "audio_s": 70.2,
+  "status": "ok",
+  "chave": "api-1.key",
+  "quando": "2026-12-09 01:35"
+ }
+}

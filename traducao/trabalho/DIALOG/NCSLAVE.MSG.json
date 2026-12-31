@@ -1,0 +1,796 @@
+{
+ "arquivo": "DIALOG/NCSLAVE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a sickly slave.",
+   "pt": "Você vê um escravo doentio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a chemmed slave.",
+   "pt": "Você vê um escravo dopado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a slave.",
+   "pt": "Você vê um escravo."
+  },
+  {
+   "i": 3,
+   "n": 150,
+   "som": "",
+   "en": "You see a broken looking man. His eyes dart around the area, as if following some invisible insect.",
+   "pt": "Você vê um homem com ar de acabado. Os olhos dele correm pelo lugar, como se seguissem um inseto invisível."
+  },
+  {
+   "i": 4,
+   "n": 151,
+   "som": "",
+   "en": "You see a sickly slave. He looks terribly frightened, and his eyes seem unable to focus on you.",
+   "pt": "Você vê um escravo doentio. Ele parece apavorado, e os olhos não conseguem focar em você."
+  },
+  {
+   "i": 5,
+   "n": 152,
+   "som": "",
+   "en": "You see a sickly slave. His clothes are in tatters, and his skin hangs loosely on his flesh.",
+   "pt": "Você vê um escravo doentio. As roupas estão em farrapos, e a pele pende frouxa sobre a carne."
+  },
+  {
+   "i": 6,
+   "n": 153,
+   "som": "",
+   "en": "You see a sickly slave. He is coughing violently, and his tattered shirt has blood stains on the front of it.",
+   "pt": "Você vê um escravo doentio. Ele tosse violentamente, e a camisa rasgada tem manchas de sangue na frente."
+  },
+  {
+   "i": 7,
+   "n": 154,
+   "som": "",
+   "en": "You see a sickly slave. The smell of dried urine and feces emanates from him.",
+   "pt": "Você vê um escravo doentio. Dele emana um cheiro de urina seca e fezes."
+  },
+  {
+   "i": 8,
+   "n": 155,
+   "som": "",
+   "en": "You see a sickly slave. His teeth have fallen out, and his eyes are bloodshot.",
+   "pt": "Você vê um escravo doentio. Os dentes caíram, e os olhos estão injetados."
+  },
+  {
+   "i": 9,
+   "n": 156,
+   "som": "",
+   "en": "You see a sickly slave. Some sort of rash covers his face and neck, and he scratches occasionally.",
+   "pt": "Você vê um escravo doentio. Algum tipo de erupção cobre o rosto e o pescoço, e ele se coça de vez em quando."
+  },
+  {
+   "i": 10,
+   "n": 160,
+   "som": "",
+   "en": "You see a broken looking woman. She is staring at the ground intently, as if afraid to look up.",
+   "pt": "Você vê uma mulher com ar de acabada. Ela olha fixo para o chão, como se tivesse medo de levantar os olhos."
+  },
+  {
+   "i": 11,
+   "n": 161,
+   "som": "",
+   "en": "You see a sickly slave. She looks terribly frightened, and her eyes seem unable to focus on you.",
+   "pt": "Você vê uma escrava doentia. Ela parece apavorada, e os olhos não conseguem focar em você."
+  },
+  {
+   "i": 12,
+   "n": 162,
+   "som": "",
+   "en": "You see a sickly slave. She doesn't seem to notice the bloodflies that land on her face and arms.",
+   "pt": "Você vê uma escrava doentia. Ela parece nem notar as moscas-de-sangue que pousam no rosto e nos braços."
+  },
+  {
+   "i": 13,
+   "n": 163,
+   "som": "",
+   "en": "You see a sickly slave. Her clothes are in tatters, and her skin hangs loosely on her flesh.",
+   "pt": "Você vê uma escrava doentia. As roupas estão em farrapos, e a pele pende frouxa sobre a carne."
+  },
+  {
+   "i": 14,
+   "n": 164,
+   "som": "",
+   "en": "You see a sickly slave. She is wheezing with every breath, and streams of mucus run from her nose.",
+   "pt": "Você vê uma escrava doentia. Ela chia a cada respiração, e fios de muco escorrem do nariz."
+  },
+  {
+   "i": 15,
+   "n": 165,
+   "som": "",
+   "en": "You see a sickly slave. The smell of dried urine and feces emanates from her.",
+   "pt": "Você vê uma escrava doentia. Dela emana um cheiro de urina seca e fezes."
+  },
+  {
+   "i": 16,
+   "n": 166,
+   "som": "",
+   "en": "You see a sickly slave. She is scratching at some sort of rash that covers her face and neck.",
+   "pt": "Você vê uma escrava doentia. Ela coça uma espécie de erupção que cobre o rosto e o pescoço."
+  },
+  {
+   "i": 17,
+   "n": 167,
+   "som": "",
+   "en": "You see a sickly slave. She looks like she is trying to cry, but no tears will come.",
+   "pt": "Você vê uma escrava doentia. Parece que tenta chorar, mas as lágrimas não vêm."
+  },
+  {
+   "i": 18,
+   "n": 170,
+   "som": "",
+   "en": "You see a sluggish looking man. He is staring straight ahead with a vacant expression.",
+   "pt": "Você vê um homem de ar lerdo. Ele olha fixo para a frente com uma expressão vazia."
+  },
+  {
+   "i": 19,
+   "n": 171,
+   "som": "",
+   "en": "You see a chemmed slave. His eyes dart around the area, never focusing on any one thing.",
+   "pt": "Você vê um escravo dopado. Os olhos correm pelo lugar, sem nunca focar em nada."
+  },
+  {
+   "i": 20,
+   "n": 172,
+   "som": "",
+   "en": "You see a chemmed slave. As you watch, he bites his forearm and peels back some skin with his teeth, slowly chewing it.",
+   "pt": "Você vê um escravo dopado. Enquanto você observa, ele morde o próprio antebraço, arranca um pedaço de pele com os dentes e mastiga devagar."
+  },
+  {
+   "i": 21,
+   "n": 173,
+   "som": "",
+   "en": "You see a chemmed slave. He has a faint smile on his face, but his eyes are glazed and vacant.",
+   "pt": "Você vê um escravo dopado. Tem um leve sorriso no rosto, mas os olhos estão vidrados e vazios."
+  },
+  {
+   "i": 22,
+   "n": 174,
+   "som": "",
+   "en": "You see a chemmed slave. He is gazing vacantly out into space, drool coming from his lips.",
+   "pt": "Você vê um escravo dopado. Ele olha para o nada, com baba escorrendo dos lábios."
+  },
+  {
+   "i": 23,
+   "n": 175,
+   "som": "",
+   "en": "You see a chemmed slave. As he sees you, he winces and gives a painful smile, as if you are too bright to look at.",
+   "pt": "Você vê um escravo dopado. Ao te ver, ele se encolhe e dá um sorriso dolorido, como se você brilhasse demais para ser olhado."
+  },
+  {
+   "i": 24,
+   "n": 180,
+   "som": "",
+   "en": "You see a shivering woman. She is staring at the ground, as if afraid it will go away if she stops looking at it.",
+   "pt": "Você vê uma mulher tremendo. Ela olha fixo para o chão, como se ele fosse sumir caso parasse de olhar."
+  },
+  {
+   "i": 25,
+   "n": 181,
+   "som": "",
+   "en": "You see a chemmed slave. She is giggling to herself, and there are traces of blood on the corners of her mouth.",
+   "pt": "Você vê uma escrava dopada. Ela dá risadinhas sozinha, e há vestígios de sangue nos cantos da boca."
+  },
+  {
+   "i": 26,
+   "n": 182,
+   "som": "",
+   "en": "You see a chemmed slave. There are track marks on her arm intermixed with bruises and lash marks.",
+   "pt": "Você vê uma escrava dopada. Há marcas de agulha no braço, misturadas a hematomas e marcas de chicote."
+  },
+  {
+   "i": 27,
+   "n": 183,
+   "som": "",
+   "en": "You see a chemmed slave. She blinks rapidly, as if her eyes are dry.",
+   "pt": "Você vê uma escrava dopada. Ela pisca rápido, como se os olhos estivessem secos."
+  },
+  {
+   "i": 28,
+   "n": 184,
+   "som": "",
+   "en": "You see a chemmed slave. She is scratching the back her hands, so much so that the skin is tearing off.",
+   "pt": "Você vê uma escrava dopada. Ela coça o dorso das mãos com tanta força que a pele está se soltando."
+  },
+  {
+   "i": 29,
+   "n": 185,
+   "som": "",
+   "en": "You see a chemmed slave. Vomit stains cover the front of her shirt, and she smells faintly of turpentine.",
+   "pt": "Você vê uma escrava dopada. A frente da camisa está coberta de manchas de vômito, e ela cheira levemente a terebintina."
+  },
+  {
+   "i": 30,
+   "n": 190,
+   "som": "",
+   "en": "You see a thin man. Lash marks cover his body, and he stares meekly at the ground, as if waiting for orders.",
+   "pt": "Você vê um homem magro. Marcas de chicote cobrem o corpo, e ele olha submisso para o chão, como quem espera ordens."
+  },
+  {
+   "i": 31,
+   "n": 191,
+   "som": "",
+   "en": "You see a beaten slave.",
+   "pt": "Você vê um escravo surrado."
+  },
+  {
+   "i": 32,
+   "n": 192,
+   "som": "",
+   "en": "You see a thin slave. Lash marks cover his body, and he stares meekly at the ground, as if waiting for orders.",
+   "pt": "Você vê um escravo magro. Marcas de chicote cobrem o corpo, e ele olha submisso para o chão, como quem espera ordens."
+  },
+  {
+   "i": 33,
+   "n": 195,
+   "som": "",
+   "en": "You see a shivering woman. Her body is covered with lash marks, and her clothes are in tatters.",
+   "pt": "Você vê uma mulher tremendo. O corpo está coberto de marcas de chicote, e as roupas estão em farrapos."
+  },
+  {
+   "i": 34,
+   "n": 196,
+   "som": "",
+   "en": "You see a female slave.",
+   "pt": "Você vê uma escrava."
+  },
+  {
+   "i": 35,
+   "n": 197,
+   "som": "",
+   "en": "You see a female slave. She is shivering slightly, and her body is covered with lash marks.",
+   "pt": "Você vê uma escrava. Ela treme de leve, e o corpo está coberto de marcas de chicote."
+  },
+  {
+   "i": 36,
+   "n": 200,
+   "som": "",
+   "en": "::Snnnffff::",
+   "pt": "::Snnnffff::"
+  },
+  {
+   "i": 37,
+   "n": 201,
+   "som": "",
+   "en": "::Huhhhhk::",
+   "pt": "::Huhhhhk::"
+  },
+  {
+   "i": 38,
+   "n": 202,
+   "som": "",
+   "en": "::Coughs::",
+   "pt": "::Tosse::"
+  },
+  {
+   "i": 39,
+   "n": 203,
+   "som": "",
+   "en": "::Scratches self.::",
+   "pt": "::Se coça.::"
+  },
+  {
+   "i": 40,
+   "n": 204,
+   "som": "",
+   "en": "::Brushes away flies::",
+   "pt": "::Espanta as moscas::"
+  },
+  {
+   "i": 41,
+   "n": 210,
+   "som": "",
+   "en": "::Snnnffff::",
+   "pt": "::Snnnffff::"
+  },
+  {
+   "i": 42,
+   "n": 211,
+   "som": "",
+   "en": "*Giggle*",
+   "pt": "*Risadinha*"
+  },
+  {
+   "i": 43,
+   "n": 212,
+   "som": "",
+   "en": "Heeeeeeee",
+   "pt": "Heeeeeeee"
+  },
+  {
+   "i": 44,
+   "n": 213,
+   "som": "",
+   "en": "Hee heeeee hee…hee…",
+   "pt": "Hi hiiiii hi... hi..."
+  },
+  {
+   "i": 45,
+   "n": 214,
+   "som": "",
+   "en": "EeeeEEEEeeeeEEEE",
+   "pt": "EeeeEEEEeeeeEEEE"
+  },
+  {
+   "i": 46,
+   "n": 220,
+   "som": "",
+   "en": "::Looks blankly at you::",
+   "pt": "::Olha para você sem expressão::"
+  },
+  {
+   "i": 47,
+   "n": 221,
+   "som": "",
+   "en": "::Cries silently::",
+   "pt": "::Chora em silêncio::"
+  },
+  {
+   "i": 48,
+   "n": 222,
+   "som": "",
+   "en": "::Stares at you blankly::",
+   "pt": "::Fica te olhando sem expressão::"
+  },
+  {
+   "i": 49,
+   "n": 223,
+   "som": "",
+   "en": "::Blinks at you stupidly::",
+   "pt": "::Pisca para você com ar abobalhado::"
+  },
+  {
+   "i": 50,
+   "n": 224,
+   "som": "",
+   "en": "::Gives a wheezing cough::",
+   "pt": "::Dá uma tosse chiada::"
+  },
+  {
+   "i": 51,
+   "n": 225,
+   "som": "",
+   "en": "::Mumbles something that you can't make out.::",
+   "pt": "::Murmura algo que você não consegue entender.::"
+  },
+  {
+   "i": 52,
+   "n": 226,
+   "som": "",
+   "en": "Hnnnnh….hnnn",
+   "pt": "Hnnnnh.... hnnn"
+  },
+  {
+   "i": 53,
+   "n": 227,
+   "som": "",
+   "en": "::Wipes nose::",
+   "pt": "::Limpa o nariz::"
+  },
+  {
+   "i": 54,
+   "n": 228,
+   "som": "",
+   "en": "Hunnnnnh",
+   "pt": "Hunnnnnh"
+  },
+  {
+   "i": 55,
+   "n": 229,
+   "som": "",
+   "en": "Rrrurrr..rr..::Coughs::",
+   "pt": "Rrrurrr..rr..::Tosse::"
+  },
+  {
+   "i": 56,
+   "n": 240,
+   "som": "",
+   "en": "::Rubs eyes::",
+   "pt": "::Esfrega os olhos::"
+  },
+  {
+   "i": 57,
+   "n": 241,
+   "som": "",
+   "en": "::Snorts like a pig::",
+   "pt": "::Ronca como um porco::"
+  },
+  {
+   "i": 58,
+   "n": 242,
+   "som": "",
+   "en": "::Scratches head, then rubs eyes::",
+   "pt": "::Coça a cabeça e depois esfrega os olhos::"
+  },
+  {
+   "i": 59,
+   "n": 243,
+   "som": "",
+   "en": "Hee heeeee hee…hee…",
+   "pt": "Hi hiiiii hi... hi..."
+  },
+  {
+   "i": 60,
+   "n": 244,
+   "som": "",
+   "en": "Hootchie Kootchie Boochie",
+   "pt": "Uti-uti cuti-cuti"
+  },
+  {
+   "i": 61,
+   "n": 245,
+   "som": "",
+   "en": "Foo-fooooo",
+   "pt": "Fu-fuuuuu"
+  },
+  {
+   "i": 62,
+   "n": 246,
+   "som": "",
+   "en": "EeeeEEEEeeeeEEEE",
+   "pt": "EeeeEEEEeeeeEEEE"
+  },
+  {
+   "i": 63,
+   "n": 247,
+   "som": "",
+   "en": "My eyes are big black flies",
+   "pt": "Meus olhos são moscas pretas grandes"
+  },
+  {
+   "i": 64,
+   "n": 248,
+   "som": "",
+   "en": "Boooogety boooo",
+   "pt": "Buuuu-gu-guuuu"
+  },
+  {
+   "i": 65,
+   "n": 249,
+   "som": "",
+   "en": "Hwoo Hwooo",
+   "pt": "Huu Huuuu"
+  },
+  {
+   "i": 66,
+   "n": 250,
+   "som": "",
+   "en": "Moooooooo",
+   "pt": "Muuuuuuuu"
+  },
+  {
+   "i": 67,
+   "n": 251,
+   "som": "",
+   "en": "Me bad me good me bad me good",
+   "pt": "Eu mau eu bom eu mau eu bom"
+  },
+  {
+   "i": 68,
+   "n": 252,
+   "som": "",
+   "en": "Double plus good",
+   "pt": "Duplo mais bom"
+  },
+  {
+   "i": 69,
+   "n": 260,
+   "som": "",
+   "en": "Yes, I am already owned. My master has the papers.",
+   "pt": "Sim, eu já tenho dono. Meu senhor está com os papéis."
+  },
+  {
+   "i": 70,
+   "n": 261,
+   "som": "",
+   "en": "Please leave me be. I am already owned by someone else.",
+   "pt": "Por favor, me deixe em paz. Já pertenço a outra pessoa."
+  },
+  {
+   "i": 71,
+   "n": 262,
+   "som": "",
+   "en": "I beg you: have you seen two children, dark-hair…? They were taken by other slavers two years ago and sold North.",
+   "pt": "Eu te imploro: você viu duas crianças, de cabelo escuro...? Outros escravagistas levaram as duas há dois anos e venderam no Norte."
+  },
+  {
+   "i": 72,
+   "n": 263,
+   "som": "",
+   "en": "Please…I am not allowed to speak to anyone.",
+   "pt": "Por favor... não tenho permissão pra falar com ninguém."
+  },
+  {
+   "i": 73,
+   "n": 264,
+   "som": "",
+   "en": "Please…let me be. My master will be back soon.",
+   "pt": "Por favor... me deixe. Meu senhor volta logo."
+  },
+  {
+   "i": 74,
+   "n": 265,
+   "som": "",
+   "en": "If my master catches me talking to a slaver, I will be beaten.",
+   "pt": "Se meu senhor me pegar falando com um escravagista, vou apanhar."
+  },
+  {
+   "i": 75,
+   "n": 266,
+   "som": "",
+   "en": "I already have a master. She will not be happy if you continue to talk to me.",
+   "pt": "Eu já tenho uma dona. Ela não vai gostar se você continuar falando comigo."
+  },
+  {
+   "i": 76,
+   "n": 267,
+   "som": "",
+   "en": "I cannot speak to you. I have duties.",
+   "pt": "Não posso falar com você. Tenho deveres."
+  },
+  {
+   "i": 77,
+   "n": 268,
+   "som": "",
+   "en": "If I am caught speaking to a slaver, they will start testing the chems on me.",
+   "pt": "Se me pegarem falando com um escravagista, vão começar a testar os narcos em mim."
+  },
+  {
+   "i": 78,
+   "n": 269,
+   "som": "",
+   "en": "Please go away, slaver. I don't want any trouble.",
+   "pt": "Por favor, vá embora, escravagista. Não quero confusão."
+  },
+  {
+   "i": 79,
+   "n": 270,
+   "som": "",
+   "en": "Escape? I…have never tried to escape from here. I would not dare disobey my master.",
+   "pt": "Fugir? Eu... nunca tentei fugir daqui. Não ousaria desobedecer meu senhor."
+  },
+  {
+   "i": 80,
+   "n": 280,
+   "som": "",
+   "en": "If they catch me talking to you, they will start testing chems on me.",
+   "pt": "Se me pegarem falando com você, vão começar a testar narcos em mim."
+  },
+  {
+   "i": 81,
+   "n": 281,
+   "som": "",
+   "en": "I used to work with this other slave, but he died of an overdose a few days ago.",
+   "pt": "Eu trabalhava com um outro escravo, mas ele morreu de overdose uns dias atrás."
+  },
+  {
+   "i": 82,
+   "n": 282,
+   "som": "",
+   "en": "They test new chems on us. Some are poisonous.",
+   "pt": "Eles testam narcos novos na gente. Alguns são venenosos."
+  },
+  {
+   "i": 83,
+   "n": 283,
+   "som": "",
+   "en": "My master is...good to me.",
+   "pt": "Meu senhor é... bom comigo."
+  },
+  {
+   "i": 84,
+   "n": 284,
+   "som": "",
+   "en": "My master said not to speak to others.",
+   "pt": "Meu senhor disse para não falar com os outros."
+  },
+  {
+   "i": 85,
+   "n": 285,
+   "som": "",
+   "en": "Please…I am not allowed to speak to you.",
+   "pt": "Por favor... não tenho permissão pra falar com você."
+  },
+  {
+   "i": 86,
+   "n": 286,
+   "som": "",
+   "en": "Please let me be. My master will be back soon.",
+   "pt": "Por favor, me deixe. Meu senhor volta logo."
+  },
+  {
+   "i": 87,
+   "n": 287,
+   "som": "",
+   "en": "If my master catches me talking to you, he will beat me.",
+   "pt": "Se meu senhor me pegar falando com você, ele vai me bater."
+  },
+  {
+   "i": 88,
+   "n": 288,
+   "som": "",
+   "en": "My master is good. He does not beat me often.",
+   "pt": "Meu senhor é bom. Ele não me bate muito."
+  },
+  {
+   "i": 89,
+   "n": 289,
+   "som": "",
+   "en": "I do not miss my family. My master is kind.",
+   "pt": "Não sinto falta da minha família. Meu senhor é gentil."
+  },
+  {
+   "i": 90,
+   "n": 290,
+   "som": "",
+   "en": "I was taken from a tribal village north of here. Life is much…better here.",
+   "pt": "Me tiraram de uma aldeia tribal ao norte daqui. A vida é muito... melhor aqui."
+  },
+  {
+   "i": 91,
+   "n": 291,
+   "som": "",
+   "en": "I was first captured in the Den.",
+   "pt": "Primeiro me capturaram no Den."
+  },
+  {
+   "i": 92,
+   "n": 292,
+   "som": "",
+   "en": "I cannot speak to you. I have work to do.",
+   "pt": "Não posso falar com você. Tenho trabalho a fazer."
+  },
+  {
+   "i": 93,
+   "n": 293,
+   "som": "",
+   "en": "I must finish my duties before my master returns.",
+   "pt": "Preciso terminar meus deveres antes que meu senhor volte."
+  },
+  {
+   "i": 94,
+   "n": 294,
+   "som": "",
+   "en": "Speaking is against the rules.",
+   "pt": "Falar é contra as regras."
+  },
+  {
+   "i": 95,
+   "n": 295,
+   "som": "",
+   "en": "Please go away. I beg you. You're only going to get me in trouble.",
+   "pt": "Por favor, vá embora. Eu imploro. Você só vai me meter em encrenca."
+  },
+  {
+   "i": 96,
+   "n": 296,
+   "som": "",
+   "en": "Escape? There is nowhere to escape TO. The Wastes are filled with horrible monsters that will eat runaways alive.",
+   "pt": "Fugir? Não há PARA onde fugir. Os Ermos estão cheios de monstros horríveis que comem fugitivos vivos."
+  },
+  {
+   "i": 97,
+   "n": 297,
+   "som": "",
+   "en": "Slaves who become sick are usually killed.",
+   "pt": "Escravo que adoece geralmente é morto."
+  },
+  {
+   "i": 98,
+   "n": 298,
+   "som": "",
+   "en": "I was one of the slaves who made it to New Reno. Two others got sick during the trip, so the slavers shot them.",
+   "pt": "Eu estava entre os escravos que chegaram a New Reno. Outros dois adoeceram na viagem, então os escravagistas atiraram neles."
+  },
+  {
+   "i": 99,
+   "n": 299,
+   "som": "",
+   "en": "Yes? How can I help you?",
+   "pt": "Sim? Como posso ajudar?"
+  },
+  {
+   "i": 100,
+   "n": 300,
+   "som": "",
+   "en": "I hear rumors of an underground railroad, but I don't know anyone who escaped.",
+   "pt": "Ouvi boatos sobre uma rota de fuga clandestina, mas não conheço ninguém que tenha escapado."
+  },
+  {
+   "i": 101,
+   "n": 301,
+   "som": "",
+   "en": "Julia escaped, but they caught her in Golgotha the next day. They tied her to a wheel and let her starve to death.",
+   "pt": "A Julia fugiu, mas pegaram ela em Golgotha no dia seguinte. Amarraram ela numa roda e deixaram morrer de fome."
+  },
+  {
+   "i": 102,
+   "n": 302,
+   "som": "",
+   "en": "Runaway slaves are caught and left to die in Golgotha.",
+   "pt": "Escravo fugitivo é capturado e largado para morrer em Golgotha."
+  },
+  {
+   "i": 103,
+   "n": 303,
+   "som": "",
+   "en": "No, I don't know where my family is now. I still think about them sometimes, but not so often anymore.",
+   "pt": "Não, não sei onde minha família está agora. Ainda penso neles às vezes, mas já não tanto."
+  },
+  {
+   "i": 104,
+   "n": 304,
+   "som": "",
+   "en": "New Reno is…well, it is not as bad as the Den. In some ways.",
+   "pt": "New Reno é... bom, não é tão ruim quanto o Den. Em certas coisas."
+  },
+  {
+   "i": 105,
+   "n": 305,
+   "som": "",
+   "en": "::Turns away, frightened.::",
+   "pt": "::Vira o rosto, com medo.::"
+  },
+  {
+   "i": 106,
+   "n": 306,
+   "som": "",
+   "en": "::Ignores you, frightened.::",
+   "pt": "::Te ignora, com medo.::"
+  },
+  {
+   "i": 107,
+   "n": 307,
+   "som": "",
+   "en": "Once you learn your new master's needs, the beatings become less…frequent.",
+   "pt": "Depois que você aprende o que o novo senhor quer, as surras ficam menos... frequentes."
+  },
+  {
+   "i": 108,
+   "n": 308,
+   "som": "",
+   "en": "I was captured by slavers long ago. I barely remember it.",
+   "pt": "Escravagistas me capturaram há muito tempo. Mal me lembro."
+  },
+  {
+   "i": 109,
+   "n": 309,
+   "som": "",
+   "en": "I used to have two children, but they were shipped northwards. I hope they ended up somewhere better than here.",
+   "pt": "Eu tinha dois filhos, mas mandaram eles para o norte. Espero que tenham parado num lugar melhor que este."
+  },
+  {
+   "i": 110,
+   "n": 310,
+   "som": "",
+   "en": "I'm sorry, but I don't have time to talk.",
+   "pt": "Desculpe, mas não tenho tempo pra conversar."
+  },
+  {
+   "i": 111,
+   "n": 311,
+   "som": "",
+   "en": "My master recently has become upset with me. He says he will sell me to the stables if I anger him again.",
+   "pt": "Meu senhor anda zangado comigo ultimamente. Diz que vai me vender para os Stables se eu irritar ele de novo."
+  },
+  {
+   "i": 112,
+   "n": 312,
+   "som": "",
+   "en": "Runaway slaves die on Golgotha or are shipped to the Stables for testing.",
+   "pt": "Escravos fugitivos morrem em Golgotha ou são mandados para os Stables para testes."
+  }
+ ]
+}

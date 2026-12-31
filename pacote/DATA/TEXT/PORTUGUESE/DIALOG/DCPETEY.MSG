@@ -1,0 +1,123 @@
+#############################################################
+#                                                           #
+#  Message File: dcPetey.msg                                #
+#                                                           #
+#  Note: Characters within curly braces (like line 100)     #
+#        will be read in as a message string. Caution       #
+#        should be used when making comments. All comments  #
+#        should be prepended with a pound symbol for        #
+#        visual ease. This does not comment out the line    #
+#        though.                                            #
+#                                                           #
+#  Purpose: This message file contains the dialog for a     #
+#           new character from which is used by the         #
+#           design tool. It will be updated using the       #
+#           the tool. This is just a tool file, and not     #
+#           meant to be used in the game.                   #
+#                                                           #
+#  Log: Please note any changes that have been made to this #
+#       file and comment which lines have changed.          #
+#                                                           #
+#  Created: January 12, 1998                                #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the item when     #
+#  glanced and examined.                                    #
+#############################################################
+
+{100}{}{Você vê um viciado em narcos.}
+{101}{}{Você vê Petey.}
+
+{150}{}{Este aqui é um pobre viciado em narcos.}
+{151}{}{O Petey aqui parece que precisa de ajuda.}
+{152}{}{[falar]}
+{155}{}{[cof, cof] Tem um trocado pro Petey?}
+{156}{}{Claro, toma.}
+{157}{}{Não, sai de perto de mim.}
+{158}{}{Pivete?}
+{159}{}{Você tá pior que eu. [cof] Valeu mesmo assim.}
+{160}{}{Desculpa; tchau.}
+{161}{}{Dã, de nada, ahã, é.}
+{162}{}{Quem sabe da próxima. Valeu mesmo assim. [cof]}
+{163}{}{[Fim]}
+{164}{}{Muito obrigado. [cof] Muito, muito, muito mesmo.}
+{165}{}{De nada.}
+{166}{}{Tá, tá.}
+{167}{}{Senhor, [cof] pode ajudar um pobre homem sem sorte?}
+{168}{}{Toma $5.}
+{169}{}{Hoje não.}
+{170}{}{Vai trabalhar.}
+{171}{}{Gentil senhora, por favor, ajude [cof] um pobre homem faminto que está [cof] doente demais pra trabalhar.}
+{172}{}{Coitado, toma $5.}
+{173}{}{Faço questão de não dar dinheiro a pedinte.}
+{174}{}{Não.}
+
+{200}{}{Ei, cara; me dá um dinheiro?}
+{201}{}{Tem um trocado, bondoso senhor?}
+{202}{}{Ei, pode me dar uma força com uns trocados?}
+{203}{}{Será que dá pra me ajudar com uns dois dólares?}
+{204}{}{Será que dá pra me emprestar uns trocados?}
+{205}{}{Tem um trocado, bondosa senhora?}
+{206}{}{Ei, moça; sobra um dinheiro?}
+
+{220}{}{Por favor, me ajude, senhor.}
+{221}{}{Ahhh, dói.}
+{222}{}{Preciso de ajuda. Dói muito.}
+{223}{}{Moça, pode me arranjar ajuda?}
+
+{225}{}{Agradeço muito.}
+{226}{}{Ei, o que você pensa que está fazendo?}
+
+{230}{}{Que sensação boa.}
+{231}{}{Ahhh...}
+{232}{}{[risadinha]}
+{233}{}{Ei...}
+
+#dealer dead messages
+#tubby dead
+{300}{}{Ahhh, alguém matou a porra do Tubby?}
+{301}{}{Que porra aconteceu com o Tubby?}
+{302}{}{Ah, merda, o Tubby...}
+#generic
+{303}{}{Ahhh...}
+{304}{}{Eu nem gostava daquele babaca.}
+#flick dead
+{305}{}{O Flick morreu? Droga.}
+{306}{}{O que aconteceu com o Flick?}
+{307}{}{Flick...}
+
+#dealer far, ask for assistance
+#ask tubby
+{310}{}{Ei, Tubby, eu, hã, preciso de uma ajuda aqui.}
+{311}{}{EI, TUBBY!}
+#ask any
+{312}{}{Olá.}
+{313}{}{EI!}
+#ask flick
+{314}{}{Ei, Flick, eu, hã, preciso de uma ajuda aqui.}
+{315}{}{EI, FLICK!}
+
+#ask dealer for drug messages
+#from tubby
+{320}{}{Ei, Tubby, pode me arranjar uma? Tenho dinheiro.}
+{321}{}{Hum, Tubby, tenho um dinheiro.}
+#from any
+{322}{}{Ahhh...}
+{323}{}{Preciso de uma dose, cara.}
+#from flick
+{324}{}{Ei, Flick; pode me arranjar uma? Tenho dinheiro.}
+{325}{}{Hum, Flick, tenho um dinheiro.}
+
+#thank dealer for drugs messages
+#thank tubby
+{330}{}{Ahhh... Valeu de novo, Tubby.}
+{331}{}{Você é parceiro, Tubby.}
+#thank generic
+{332}{}{Prometo. Amanhã eu largo.}
+{333}{}{Você é parceiro.}
+#thank flick
+{334}{}{Ahhh... Valeu de novo, Flick.}
+{335}{}{Você é parceiro, Flick.}

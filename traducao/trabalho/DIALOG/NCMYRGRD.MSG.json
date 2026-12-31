@@ -1,0 +1,747 @@
+{
+ "arquivo": "DIALOG/NCMYRGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard.",
+   "pt": "Você vê um guarda."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a bored-looking guard. He looks like he would rather be anywhere else.",
+   "pt": "Você vê um guarda entediado. Parece que ele queria estar em qualquer outro lugar."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see one of Myron's bored-looking guards.",
+   "pt": "Você vê um dos guardas entediados do Myron."
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "You see one of Myron's bored-looking guards. He looks like he would rather be anywhere else.",
+   "pt": "Você vê um dos guardas entediados do Myron. Parece que ele queria estar em qualquer outro lugar."
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "Touch my shit again, and I'll kill you.",
+   "pt": "Mexe nas minhas coisas de novo, e eu te mato."
+  },
+  {
+   "i": 5,
+   "n": 205,
+   "som": "",
+   "en": "Go on in. Everything's cool.",
+   "pt": "Pode entrar. Tá tudo certo."
+  },
+  {
+   "i": 6,
+   "n": 206,
+   "som": "",
+   "en": "Head on in. It's cool.",
+   "pt": "Vai lá. Tá liberado."
+  },
+  {
+   "i": 7,
+   "n": 210,
+   "som": "",
+   "en": "Grab for that door again, and you'll pull away a stump.",
+   "pt": "Encosta nessa porta de novo, e vai voltar com um toco."
+  },
+  {
+   "i": 8,
+   "n": 211,
+   "som": "",
+   "en": "Get away from there.",
+   "pt": "Sai daí."
+  },
+  {
+   "i": 9,
+   "n": 215,
+   "som": "",
+   "en": "Hey, Myron. You takin' a walk?",
+   "pt": "E aí, Myron. Vai dar uma volta?"
+  },
+  {
+   "i": 10,
+   "n": 216,
+   "som": "",
+   "en": "Watch yourself, Myron.",
+   "pt": "Se cuida, Myron."
+  },
+  {
+   "i": 11,
+   "n": 217,
+   "som": "",
+   "en": "Don't get into any trouble, Myron, awright?",
+   "pt": "Não vai se meter em encrenca, Myron, beleza?"
+  },
+  {
+   "i": 12,
+   "n": 218,
+   "som": "",
+   "en": "Don't go too far, Myron.",
+   "pt": "Não vai muito longe, Myron."
+  },
+  {
+   "i": 13,
+   "n": 225,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 14,
+   "n": 5225,
+   "som": "",
+   "en": "! Whazzup?",
+   "pt": "! E aí?"
+  },
+  {
+   "i": 15,
+   "n": 230,
+   "som": "",
+   "en": "It's one of the ",
+   "pt": "É um dos "
+  },
+  {
+   "i": 16,
+   "n": 5230,
+   "som": "",
+   "en": "s! Waste 'em!",
+   "pt": "s! Passa fogo!"
+  },
+  {
+   "i": 17,
+   "n": 235,
+   "som": "",
+   "en": "You got some cojones coming around here. I suggest you lose 'em and walk.",
+   "pt": "Cê tem uns cojones, aparecendo por aqui. Sugiro que perca eles e vá andando."
+  },
+  {
+   "i": 18,
+   "n": 236,
+   "som": "",
+   "en": "You look like a ",
+   "pt": "Cê tá com cara de um "
+  },
+  {
+   "i": 19,
+   "n": 240,
+   "som": "",
+   "en": "Ain't you better be getting back to your ",
+   "pt": "Não era melhor voltar pro teu "
+  },
+  {
+   "i": 20,
+   "n": 241,
+   "som": "",
+   "en": "You look like a ",
+   "pt": "Cê tá com cara de uma "
+  },
+  {
+   "i": 21,
+   "n": 245,
+   "som": "",
+   "en": "Put that weapon away…unless you WANT trouble.",
+   "pt": "Guarda essa arma... a não ser que cê QUEIRA encrenca."
+  },
+  {
+   "i": 22,
+   "n": 250,
+   "som": "",
+   "en": "Intruder!",
+   "pt": "Intruso!"
+  },
+  {
+   "i": 23,
+   "n": 260,
+   "som": "",
+   "en": "Get that rolling trash can outta here.",
+   "pt": "Tira essa lata de lixo com rodas daqui."
+  },
+  {
+   "i": 24,
+   "n": 261,
+   "som": "",
+   "en": "No bots allowed in here. Beat it.",
+   "pt": "Aqui não entra robô. Cai fora."
+  },
+  {
+   "i": 25,
+   "n": 262,
+   "som": "",
+   "en": "That robot's gonna be scrap if it stays.",
+   "pt": "Esse robô vai virar sucata se ficar."
+  },
+  {
+   "i": 26,
+   "n": 270,
+   "som": "",
+   "en": "I *thought* I smelled mutant. Get him outta here 'fore we get mad.",
+   "pt": "*Bem* que eu senti cheiro de mutante. Tira ele daqui antes que a gente se irrite."
+  },
+  {
+   "i": 27,
+   "n": 271,
+   "som": "",
+   "en": "You a mutant lover? His place is OUTSIDE. Or else.",
+   "pt": "Cê é amante de mutante? O lugar dele é LÁ FORA. Senão..."
+  },
+  {
+   "i": 28,
+   "n": 272,
+   "som": "",
+   "en": "That mutant looking to become target practice? Stick around and he'll get his wish.",
+   "pt": "Esse mutante tá querendo virar alvo de treino? Se ficar por aí, vai conseguir o que quer."
+  },
+  {
+   "i": 29,
+   "n": 280,
+   "som": "",
+   "en": "I *thought* I smelled something rotting. Get that ghoul boy o' yours outta here.",
+   "pt": "*Bem* que eu senti cheiro de coisa podre. Tira esse teu necrótico daqui."
+  },
+  {
+   "i": 30,
+   "n": 281,
+   "som": "",
+   "en": "Get that stinky ghoul mother fucker outta here. Now.",
+   "pt": "Tira esse necrótico fedorento filho da puta daqui. Agora."
+  },
+  {
+   "i": 31,
+   "n": 282,
+   "som": "",
+   "en": "That ghoul ain't outta here in a minute, he's gonna be deader than he already is.",
+   "pt": "Se esse necrótico não sair daqui num minuto, vai ficar mais morto do que já tá."
+  },
+  {
+   "i": 32,
+   "n": 290,
+   "som": "",
+   "en": "::Whoa.:: Check THAT out.",
+   "pt": "::Uau.:: Olha SÓ pra ISSO."
+  },
+  {
+   "i": 33,
+   "n": 291,
+   "som": "",
+   "en": "Hey, chica, you looking for some company?",
+   "pt": "Ei, chica, tá procurando companhia?"
+  },
+  {
+   "i": 34,
+   "n": 292,
+   "som": "",
+   "en": "Wanna waste some time with us, chica?",
+   "pt": "Quer perder um tempinho com a gente, chica?"
+  },
+  {
+   "i": 35,
+   "n": 293,
+   "som": "",
+   "en": "::Howls like a wolf when he sees you:: Awooooooo!",
+   "pt": "::Uiva que nem lobo quando te vê:: Auuuuuuu!"
+  },
+  {
+   "i": 36,
+   "n": 300,
+   "som": "",
+   "en": "What the hell do you want, slaver? Slaves are upstairs.",
+   "pt": "Que diabo cê quer, escravagista? Os escravos ficam lá em cima."
+  },
+  {
+   "i": 37,
+   "n": 305,
+   "som": "",
+   "en": "What happened to Myron?",
+   "pt": "Que que aconteceu com o Myron?"
+  },
+  {
+   "i": 38,
+   "n": 310,
+   "som": "",
+   "en": "Myron still sleeping it off?",
+   "pt": "O Myron ainda tá dormindo pra passar o barato?"
+  },
+  {
+   "i": 39,
+   "n": 311,
+   "som": "",
+   "en": "I'm bored.",
+   "pt": "Que tédio."
+  },
+  {
+   "i": 40,
+   "n": 312,
+   "som": "",
+   "en": "Catch the fight last night?",
+   "pt": "Viu a luta ontem à noite?"
+  },
+  {
+   "i": 41,
+   "n": 313,
+   "som": "",
+   "en": "Can't wait until this shift is over.",
+   "pt": "Não vejo a hora desse turno acabar."
+  },
+  {
+   "i": 42,
+   "n": 320,
+   "som": "",
+   "en": "Help you with somthin', amigo? This area's off-limits.",
+   "pt": "Posso ajudar, amigo? Essa área é proibida."
+  },
+  {
+   "i": 43,
+   "n": 321,
+   "som": "",
+   "en": "Well, well, well…we got us a star in our midst. You got an appointment with Myron, chica?",
+   "pt": "Ora, ora, ora... temos uma estrela entre nós. Cê tem hora marcada com o Myron, chica?"
+  },
+  {
+   "i": 44,
+   "n": 322,
+   "som": "",
+   "en": "Help you with somthin', chica? This area's off-limits.",
+   "pt": "Posso ajudar, chica? Essa área é proibida."
+  },
+  {
+   "i": 45,
+   "n": 323,
+   "som": "",
+   "en": "(The guard smiles, looks you up and down.) Got an appointment with Myron, chica?",
+   "pt": "(O guarda sorri e te olha de cima a baixo.) Tem hora marcada com o Myron, chica?"
+  },
+  {
+   "i": 46,
+   "n": 324,
+   "som": "",
+   "en": "Me want world peace",
+   "pt": "Mim querer paz mundial"
+  },
+  {
+   "i": 47,
+   "n": 325,
+   "som": "",
+   "en": "Me want to go past door",
+   "pt": "Mim querer passar da porta"
+  },
+  {
+   "i": 48,
+   "n": 326,
+   "som": "",
+   "en": "Hoo Yoo",
+   "pt": "Quem tu"
+  },
+  {
+   "i": 49,
+   "n": 327,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 50,
+   "n": 328,
+   "som": "",
+   "en": "Off-Limits? What's behind that door?",
+   "pt": "Proibida? O que tem atrás daquela porta?"
+  },
+  {
+   "i": 51,
+   "n": 329,
+   "som": "",
+   "en": "I'm here to see Myron.",
+   "pt": "Vim falar com o Myron."
+  },
+  {
+   "i": 52,
+   "n": 330,
+   "som": "",
+   "en": "I'm here to see Myron. I have a badge.",
+   "pt": "Vim falar com o Myron. Tenho um crachá."
+  },
+  {
+   "i": 53,
+   "n": 331,
+   "som": "",
+   "en": "I'm here to see Myron. Me and him got a \"special appointment,\" see?",
+   "pt": "Vim falar com o Myron. Eu e ele temos um \"compromisso especial\", entende?"
+  },
+  {
+   "i": 54,
+   "n": 332,
+   "som": "",
+   "en": "Sure do. You gonna keep me standing here, handsome, or have your eyes had their fill yet?",
+   "pt": "Tenho, sim. Vai me deixar aqui parada, bonitão, ou já cansou de olhar?"
+  },
+  {
+   "i": 55,
+   "n": 333,
+   "som": "",
+   "en": "I'm sorry? What appointment?",
+   "pt": "Perdão? Que hora marcada?"
+  },
+  {
+   "i": 56,
+   "n": 334,
+   "som": "",
+   "en": "Sorry, wrong room. I'll be going now.",
+   "pt": "Desculpa, sala errada. Já vou indo."
+  },
+  {
+   "i": 57,
+   "n": 350,
+   "som": "",
+   "en": "You escape from your stall, slave? Maybe you better get your ass back upstairs before we put you in one\r\n of the cages.",
+   "pt": "Fugiu da tua baia, é? Melhor voltar com essa bunda lá pra cima antes que a gente te meta numa jaula."
+  },
+  {
+   "i": 58,
+   "n": 351,
+   "som": "",
+   "en": "ME WANT WORLD PEACE ME WANT WORLD PEACE",
+   "pt": "MIM QUERER PAZ MUNDIAL MIM QUERER PAZ MUNDIAL"
+  },
+  {
+   "i": 59,
+   "n": 352,
+   "som": "",
+   "en": "ME SAY ME WANT TO GO PAST DOOR",
+   "pt": "MIM DIZER MIM QUERER PASSAR DA PORTA"
+  },
+  {
+   "i": 60,
+   "n": 353,
+   "som": "",
+   "en": "HOO YOO",
+   "pt": "QUEM TU"
+  },
+  {
+   "i": 61,
+   "n": 354,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sair arrastando os pés"
+  },
+  {
+   "i": 62,
+   "n": 360,
+   "som": "",
+   "en": "(Readies weapon.) I'm gonna enjoy this. I ain't beaten a slave for at least an hour…",
+   "pt": "(Prepara a arma.) Vou adorar isso. Faz pelo menos uma hora que não bato num escravo..."
+  },
+  {
+   "i": 63,
+   "n": 361,
+   "som": "",
+   "en": "(Readies weapon.) I'm gonna enjoy this. I ain't killed no one for two days…",
+   "pt": "(Prepara a arma.) Vou adorar isso. Faz dois dias que não mato ninguém..."
+  },
+  {
+   "i": 64,
+   "n": 362,
+   "som": "",
+   "en": "YOO ONE WHO GET HURT",
+   "pt": "TU QUEM SE MACHUCAR"
+  },
+  {
+   "i": 65,
+   "n": 363,
+   "som": "",
+   "en": " SMASH",
+   "pt": " ESMAGAR"
+  },
+  {
+   "i": 66,
+   "n": 364,
+   "som": "",
+   "en": "Try and run.",
+   "pt": "Tenta correr."
+  },
+  {
+   "i": 67,
+   "n": 365,
+   "som": "",
+   "en": "Pal, you're about to get the ass whipping of a life time.",
+   "pt": "Escuta aqui, cê tá pra levar a maior surra da tua vida."
+  },
+  {
+   "i": 68,
+   "n": 370,
+   "som": "",
+   "en": "(Sneers.) Sorry. \"Need-ta-know\" basis. Now get lost…amigo.",
+   "pt": "(Faz cara de desprezo.) Foi mal. É só \"pra quem precisa saber\". Agora vaza... amigo."
+  },
+  {
+   "i": 69,
+   "n": 371,
+   "som": "",
+   "en": "(Sneers.) Sorry. \"Need-ta-know\" basis. Now get lost, chica.",
+   "pt": "(Faz cara de desprezo.) Foi mal. É só \"pra quem precisa saber\". Agora vaza, chica."
+  },
+  {
+   "i": 70,
+   "n": 374,
+   "som": "",
+   "en": "Let me by. I have to get past that door.",
+   "pt": "Me deixa passar. Tenho que passar daquela porta."
+  },
+  {
+   "i": 71,
+   "n": 375,
+   "som": "",
+   "en": "All right, all right.",
+   "pt": "Tá bom, tá bom."
+  },
+  {
+   "i": 72,
+   "n": 380,
+   "som": "",
+   "en": "Oh, you ARE, are you? Well, goddamn, why didn't you say something earlier? We could have avoided\r\n this talk altogether, and I could have told you to piss off right from the start.",
+   "pt": "Ah, TEM, é? Ora, caramba, por que não falou antes? A gente podia ter pulado essa conversa toda, e eu já podia ter te mandado à merda desde o começo."
+  },
+  {
+   "i": 73,
+   "n": 381,
+   "som": "",
+   "en": "Myron's expecting me. You better let me see him, or you'll hear about it later.",
+   "pt": "O Myron está me esperando. É melhor me deixar falar com ele, ou você vai ouvir falar disso depois."
+  },
+  {
+   "i": 74,
+   "n": 390,
+   "som": "",
+   "en": "Nah. You ain't gonna see him. Now piss off before you make me angry.",
+   "pt": "Naum. Cê não vai falar com ele. Agora vaza antes que cê me irrite."
+  },
+  {
+   "i": 75,
+   "n": 391,
+   "som": "",
+   "en": "Can you at least give him a message for me?",
+   "pt": "Pode pelo menos dar um recado meu pra ele?"
+  },
+  {
+   "i": 76,
+   "n": 400,
+   "som": "",
+   "en": "Nope. Now piss OFF, you little shit.",
+   "pt": "Nada. Agora VAZA, seu merdinha."
+  },
+  {
+   "i": 77,
+   "n": 401,
+   "som": "",
+   "en": "I'm staying until you let me in. In fact, I'd like to see you TRY and move me.",
+   "pt": "Vou ficar aqui até vocês me deixarem entrar. Aliás, queria ver vocês TENTAREM me tirar."
+  },
+  {
+   "i": 78,
+   "n": 402,
+   "som": "",
+   "en": "I'm staying until you let me in. In fact, I'd like to see you sorry sacks of shit TRY and move me.",
+   "pt": "Vou ficar aqui até vocês me deixarem entrar. Aliás, queria ver os seus sacos de merda TENTAREM me tirar."
+  },
+  {
+   "i": 79,
+   "n": 404,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 80,
+   "n": 411,
+   "som": "",
+   "en": "Neither have I…",
+   "pt": "Nem eu..."
+  },
+  {
+   "i": 81,
+   "n": 412,
+   "som": "",
+   "en": "Defend yourself.",
+   "pt": "Defenda-se."
+  },
+  {
+   "i": 82,
+   "n": 425,
+   "som": "",
+   "en": "Yeah? Lemme see. Hmmmm. (Checks badge, shrugs.) All right, but keep it quick. Myron's busy, and he don't\r\n like being disturbed.",
+   "pt": "É? Deixa eu ver. Hmmmm. (Confere o crachá e dá de ombros.) Tá bom, mas seja rápido. O Myron tá ocupado e não gosta de ser incomodado."
+  },
+  {
+   "i": 83,
+   "n": 426,
+   "som": "",
+   "en": "Got it.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 84,
+   "n": 435,
+   "som": "",
+   "en": "(Eyes roam up and down your body.) Yeah, for now…heh heh…though, I might need ANOTHER fill a little\r\n later on. When you're done inside, that is.",
+   "pt": "(Os olhos sobem e descem pelo seu corpo.) É, por enquanto... heh heh... mas pode ser que eu precise de OUTRA enchida um pouco mais tarde. Quando cê terminar lá dentro, quer dizer."
+  },
+  {
+   "i": 85,
+   "n": 436,
+   "som": "",
+   "en": "I'll…keep that in mind. Can I head on in?",
+   "pt": "Vou... lembrar disso. Posso entrar?"
+  },
+  {
+   "i": 86,
+   "n": 437,
+   "som": "",
+   "en": "We'll see, all right?",
+   "pt": "A gente vê, tá?"
+  },
+  {
+   "i": 87,
+   "n": 445,
+   "som": "",
+   "en": "Sure, sweetheart. Head on in.",
+   "pt": "Claro, docinho. Vai lá."
+  },
+  {
+   "i": 88,
+   "n": 446,
+   "som": "",
+   "en": "Yeah, head on in.",
+   "pt": "É, vai lá."
+  },
+  {
+   "i": 89,
+   "n": 447,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 90,
+   "n": 455,
+   "som": "",
+   "en": "You? Ha! Chica, unless Myron suddenly went blind, you ain't going in there. I know his tastes, right?\r\n He ain't interested in any skanky Jet-begging whore.",
+   "pt": "Você? Há! Chica, a não ser que o Myron tenha ficado cego de repente, cê não entra aí. Eu conheço o gosto dele, né? Ele não tem interesse em puta esquisitona mendigando Jet."
+  },
+  {
+   "i": 91,
+   "n": 457,
+   "som": "",
+   "en": "Look, I'm here to see Myron. I have a badge.",
+   "pt": "Olha, vim falar com o Myron. Tenho um crachá."
+  },
+  {
+   "i": 92,
+   "n": 458,
+   "som": "",
+   "en": "I'll be going now.",
+   "pt": "Já vou indo."
+  },
+  {
+   "i": 93,
+   "n": 465,
+   "som": "",
+   "en": "Oh, sorry. Thought you were someone else. What do you want, chica?",
+   "pt": "Ah, foi mal. Achei que era outra pessoa. Que que cê quer, chica?"
+  },
+  {
+   "i": 94,
+   "n": 466,
+   "som": "",
+   "en": "What's behind that door?",
+   "pt": "O que tem atrás daquela porta?"
+  },
+  {
+   "i": 95,
+   "n": 475,
+   "som": "",
+   "en": "Myron expecting you?",
+   "pt": "O Myron tá te esperando?"
+  },
+  {
+   "i": 96,
+   "n": 5476,
+   "som": "",
+   "en": "! Myron's right behind that door. He expecting you?",
+   "pt": "! O Myron tá bem atrás daquela porta. Ele tá te esperando?"
+  },
+  {
+   "i": 97,
+   "n": 477,
+   "som": "",
+   "en": "Yes. Can I head on in? We have business to discuss.",
+   "pt": "Sim. Posso entrar? Temos negócios a tratar."
+  },
+  {
+   "i": 98,
+   "n": 478,
+   "som": "",
+   "en": "No, not right now. Take care, you guys.",
+   "pt": "Não, agora não. Se cuidem, rapazes."
+  },
+  {
+   "i": 99,
+   "n": 485,
+   "som": "",
+   "en": "Myron ain't in.",
+   "pt": "O Myron não tá."
+  },
+  {
+   "i": 100,
+   "n": 5486,
+   "som": "",
+   "en": ", whatzzup? Oh, hey…Myron ain't in.",
+   "pt": ", e aí? Ah, ei... o Myron não tá."
+  },
+  {
+   "i": 101,
+   "n": 487,
+   "som": "",
+   "en": "Can I head in anyway?",
+   "pt": "Posso entrar mesmo assim?"
+  },
+  {
+   "i": 102,
+   "n": 495,
+   "som": "",
+   "en": "(Shrugs.) I don't care. If you wanna wait for him, go ahead. I don't know when he's gonna be back…or if\r\n he is gonna be back.",
+   "pt": "(Dá de ombros.) Pouco me importa. Se quiser esperar ele, vai em frente. Não sei quando ele volta... nem se ele vai voltar."
+  },
+  {
+   "i": 103,
+   "n": 5236,
+   "som": "",
+   "en": " man who don't know when he's about to die.",
+   "pt": " homem que não sabe quando vai morrer."
+  },
+  {
+   "i": 104,
+   "n": 5240,
+   "som": "",
+   "en": " kennel, puta?",
+   "pt": " canil, puta?"
+  },
+  {
+   "i": 105,
+   "n": 5241,
+   "som": "",
+   "en": " bitch who don't know when she's about to die.",
+   "pt": " vadia que não sabe quando vai morrer."
+  }
+ ]
+}

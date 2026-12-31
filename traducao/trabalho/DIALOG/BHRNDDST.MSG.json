@@ -1,0 +1,992 @@
+{
+ "arquivo": "DIALOG/BHRNDDST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You encounter rogues and wolves.",
+   "pt": "Você encontra bandidos e lobos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You encounter rogues.",
+   "pt": "Você encontra bandidos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You encounter wolves.",
+   "pt": "Você encontra lobos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You encounter scorpions.",
+   "pt": "Você encontra escorpiões."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You encounter spore plants.",
+   "pt": "Você encontra plantas de esporos."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You encounter a Unity Patrol fighting rogues.",
+   "pt": "Você encontra uma Patrulha da Unidade lutando contra bandidos."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You encounter a Unity Patrol fighting wolves.",
+   "pt": "Você encontra uma Patrulha da Unidade lutando contra lobos."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You encounter a Unity Patrol.",
+   "pt": "Você encontra uma Patrulha da Unidade."
+  },
+  {
+   "i": 8,
+   "n": 150,
+   "som": "",
+   "en": "You encounter slavers and dogs.",
+   "pt": "Você encontra escravagistas e cães."
+  },
+  {
+   "i": 9,
+   "n": 151,
+   "som": "",
+   "en": "You encounter slavers.",
+   "pt": "Você encontra escravagistas."
+  },
+  {
+   "i": 10,
+   "n": 152,
+   "som": "",
+   "en": "You encounter golden geckos.",
+   "pt": "Você encontra lagartixas douradas."
+  },
+  {
+   "i": 11,
+   "n": 153,
+   "som": "",
+   "en": "You encounter wild dogs.",
+   "pt": "Você encontra cães selvagens."
+  },
+  {
+   "i": 12,
+   "n": 154,
+   "som": "",
+   "en": "You encounter a patrol and dogs fighting slavers.",
+   "pt": "Você encontra uma patrulha com cães lutando contra escravagistas."
+  },
+  {
+   "i": 13,
+   "n": 155,
+   "som": "",
+   "en": "You encounter slavers fighting golden geckos.",
+   "pt": "Você encontra escravagistas lutando contra lagartixas douradas."
+  },
+  {
+   "i": 14,
+   "n": 156,
+   "som": "",
+   "en": "You encounter a patrol fighting slavers.",
+   "pt": "Você encontra uma patrulha lutando contra escravagistas."
+  },
+  {
+   "i": 15,
+   "n": 157,
+   "som": "",
+   "en": "You encounter a patrol fighting golden geckos.",
+   "pt": "Você encontra uma patrulha lutando contra lagartixas douradas."
+  },
+  {
+   "i": 16,
+   "n": 158,
+   "som": "",
+   "en": "You encounter a patrol fighting wild dogs.",
+   "pt": "Você encontra uma patrulha lutando contra cães selvagens."
+  },
+  {
+   "i": 17,
+   "n": 159,
+   "som": "",
+   "en": "You encounter a patrol.",
+   "pt": "Você encontra uma patrulha."
+  },
+  {
+   "i": 18,
+   "n": 200,
+   "som": "",
+   "en": "You are ambushed by raiders.",
+   "pt": "Você cai numa emboscada de invasores."
+  },
+  {
+   "i": 19,
+   "n": 201,
+   "som": "",
+   "en": "You encounter wolves.",
+   "pt": "Você encontra lobos."
+  },
+  {
+   "i": 20,
+   "n": 202,
+   "som": "",
+   "en": "You encounter a caravan fending off raiders.",
+   "pt": "Você encontra uma caravana se defendendo de invasores."
+  },
+  {
+   "i": 21,
+   "n": 203,
+   "som": "",
+   "en": "You encounter a caravan fending off raiders.",
+   "pt": "Você encontra uma caravana se defendendo de invasores."
+  },
+  {
+   "i": 22,
+   "n": 204,
+   "som": "",
+   "en": "You encounter a caravan fending off raiders",
+   "pt": "Você encontra uma caravana se defendendo de invasores."
+  },
+  {
+   "i": 23,
+   "n": 205,
+   "som": "",
+   "en": "You encounter a caravan fending off raiders.",
+   "pt": "Você encontra uma caravana se defendendo de invasores."
+  },
+  {
+   "i": 24,
+   "n": 206,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 25,
+   "n": 207,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 26,
+   "n": 208,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 27,
+   "n": 209,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 28,
+   "n": 250,
+   "som": "",
+   "en": "You encounter marauders.",
+   "pt": "Você encontra saqueadores."
+  },
+  {
+   "i": 29,
+   "n": 251,
+   "som": "",
+   "en": "You encounter wolves.",
+   "pt": "Você encontra lobos."
+  },
+  {
+   "i": 30,
+   "n": 252,
+   "som": "",
+   "en": "You encounter scorpions.",
+   "pt": "Você encontra escorpiões."
+  },
+  {
+   "i": 31,
+   "n": 253,
+   "som": "",
+   "en": "You encounter a caravan fending off marauders.",
+   "pt": "Você encontra uma caravana se defendendo de saqueadores."
+  },
+  {
+   "i": 32,
+   "n": 254,
+   "som": "",
+   "en": "You encounter a caravan fending off marauders.",
+   "pt": "Você encontra uma caravana se defendendo de saqueadores."
+  },
+  {
+   "i": 33,
+   "n": 255,
+   "som": "",
+   "en": "You encounter a caravan fending off wolves.",
+   "pt": "Você encontra uma caravana se defendendo de lobos."
+  },
+  {
+   "i": 34,
+   "n": 256,
+   "som": "",
+   "en": "You encounter a caravan fending off scorpions.",
+   "pt": "Você encontra uma caravana se defendendo de escorpiões."
+  },
+  {
+   "i": 35,
+   "n": 257,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 36,
+   "n": 258,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 37,
+   "n": 259,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 38,
+   "n": 260,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 39,
+   "n": 261,
+   "som": "",
+   "en": "You encounter a traveler.",
+   "pt": "Você encontra alguém de passagem."
+  },
+  {
+   "i": 40,
+   "n": 300,
+   "som": "",
+   "en": "You encounter remnants of the Master's army.",
+   "pt": "Você encontra remanescentes do exército do Mestre."
+  },
+  {
+   "i": 41,
+   "n": 301,
+   "som": "",
+   "en": "You encounter marauders.",
+   "pt": "Você encontra saqueadores."
+  },
+  {
+   "i": 42,
+   "n": 302,
+   "som": "",
+   "en": "You encounter NCR Rangers battling remnants of the Master's army.",
+   "pt": "Você encontra Vigias da NRC lutando contra remanescentes do exército do Mestre."
+  },
+  {
+   "i": 43,
+   "n": 303,
+   "som": "",
+   "en": "You encounter NCR Rangers fighting marauders.",
+   "pt": "Você encontra Vigias da NRC lutando contra saqueadores."
+  },
+  {
+   "i": 44,
+   "n": 304,
+   "som": "",
+   "en": "You encounter farmers fending off remnants of the Master's army.",
+   "pt": "Você encontra fazendeiros se defendendo de remanescentes do exército do Mestre."
+  },
+  {
+   "i": 45,
+   "n": 305,
+   "som": "",
+   "en": "You encounter famers fending off marauders.",
+   "pt": "Você encontra fazendeiros se defendendo de saqueadores."
+  },
+  {
+   "i": 46,
+   "n": 306,
+   "som": "",
+   "en": "You encounter NCR Rangers.",
+   "pt": "Você encontra Vigias da NRC."
+  },
+  {
+   "i": 47,
+   "n": 307,
+   "som": "",
+   "en": "You encounter farmers.",
+   "pt": "Você encontra fazendeiros."
+  },
+  {
+   "i": 48,
+   "n": 350,
+   "som": "",
+   "en": "You encounter a slaver caravan.",
+   "pt": "Você encontra uma caravana de escravagistas."
+  },
+  {
+   "i": 49,
+   "n": 351,
+   "som": "",
+   "en": "You encounter highwaymen and robbers.",
+   "pt": "Você encontra salteadores e ladrões."
+  },
+  {
+   "i": 50,
+   "n": 352,
+   "som": "",
+   "en": "You encounter highwaymen.",
+   "pt": "Você encontra salteadores."
+  },
+  {
+   "i": 51,
+   "n": 353,
+   "som": "",
+   "en": "You encounter robbers.",
+   "pt": "Você encontra ladrões."
+  },
+  {
+   "i": 52,
+   "n": 354,
+   "som": "",
+   "en": "You encounter a caravan fending off highwaymen.",
+   "pt": "Você encontra uma caravana se defendendo de salteadores."
+  },
+  {
+   "i": 53,
+   "n": 355,
+   "som": "",
+   "en": "You encounter a caravan fighting robbers.",
+   "pt": "Você encontra uma caravana lutando contra ladrões."
+  },
+  {
+   "i": 54,
+   "n": 356,
+   "som": "",
+   "en": "You encounter a caravan fighting highwaymen.",
+   "pt": "Você encontra uma caravana lutando contra salteadores."
+  },
+  {
+   "i": 55,
+   "n": 357,
+   "som": "",
+   "en": "You encounter a caravan besieged by robbers.",
+   "pt": "Você encontra uma caravana sob cerco de ladrões."
+  },
+  {
+   "i": 56,
+   "n": 358,
+   "som": "",
+   "en": "You encounter a slave caravan fighting a caravan.",
+   "pt": "Você encontra uma caravana de escravos lutando contra uma caravana."
+  },
+  {
+   "i": 57,
+   "n": 359,
+   "som": "",
+   "en": "You encounter highwaymen fighting robbers.",
+   "pt": "Você encontra salteadores lutando contra ladrões."
+  },
+  {
+   "i": 58,
+   "n": 360,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 59,
+   "n": 361,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 60,
+   "n": 400,
+   "som": "",
+   "en": "You encounter highwaymen.",
+   "pt": "Você encontra salteadores."
+  },
+  {
+   "i": 61,
+   "n": 401,
+   "som": "",
+   "en": "You encounter robbers.",
+   "pt": "Você encontra ladrões."
+  },
+  {
+   "i": 62,
+   "n": 402,
+   "som": "",
+   "en": "You encounter robbers and highwaymen.",
+   "pt": "Você encontra ladrões e salteadores."
+  },
+  {
+   "i": 63,
+   "n": 403,
+   "som": "",
+   "en": "You encounter golden geckos and scorpions.",
+   "pt": "Você encontra lagartixas douradas e escorpiões."
+  },
+  {
+   "i": 64,
+   "n": 404,
+   "som": "",
+   "en": "You encounter golden geckos.",
+   "pt": "Você encontra lagartixas douradas."
+  },
+  {
+   "i": 65,
+   "n": 405,
+   "som": "",
+   "en": "You encounter mole rats and pig rats.",
+   "pt": "Você encontra ratos-toupeira e pig rats."
+  },
+  {
+   "i": 66,
+   "n": 406,
+   "som": "",
+   "en": "You encounter scorpions.",
+   "pt": "Você encontra escorpiões."
+  },
+  {
+   "i": 67,
+   "n": 407,
+   "som": "",
+   "en": "You encounter spore plants.",
+   "pt": "Você encontra plantas de esporos."
+  },
+  {
+   "i": 68,
+   "n": 408,
+   "som": "",
+   "en": "You encounter robbers fighting highwaymen.",
+   "pt": "Você encontra ladrões lutando contra salteadores."
+  },
+  {
+   "i": 69,
+   "n": 409,
+   "som": "",
+   "en": "You encounter a caravan fending off highwaymen.",
+   "pt": "Você encontra uma caravana se defendendo de salteadores."
+  },
+  {
+   "i": 70,
+   "n": 410,
+   "som": "",
+   "en": "You encounter a caravan fending off robbers.",
+   "pt": "Você encontra uma caravana se defendendo de ladrões."
+  },
+  {
+   "i": 71,
+   "n": 411,
+   "som": "",
+   "en": "You encounter a caravan fending off scorpions.",
+   "pt": "Você encontra uma caravana se defendendo de escorpiões."
+  },
+  {
+   "i": 72,
+   "n": 412,
+   "som": "",
+   "en": "You encounter geckos fighting scorpions.",
+   "pt": "Você encontra lagartixas lutando contra escorpiões."
+  },
+  {
+   "i": 73,
+   "n": 413,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 74,
+   "n": 450,
+   "som": "",
+   "en": "You encounter highwaymen and robbers.",
+   "pt": "Você encontra salteadores e ladrões."
+  },
+  {
+   "i": 75,
+   "n": 451,
+   "som": "",
+   "en": "You encounter highwaymen and geckos.",
+   "pt": "Você encontra salteadores e lagartixas."
+  },
+  {
+   "i": 76,
+   "n": 452,
+   "som": "",
+   "en": "You encounter golden geckos.",
+   "pt": "Você encontra lagartixas douradas."
+  },
+  {
+   "i": 77,
+   "n": 453,
+   "som": "",
+   "en": "You encounter scorpions and spore plants.",
+   "pt": "Você encontra escorpiões e plantas de esporos."
+  },
+  {
+   "i": 78,
+   "n": 454,
+   "som": "",
+   "en": "You encounter robbers fighting scorpions.",
+   "pt": "Você encontra ladrões lutando contra escorpiões."
+  },
+  {
+   "i": 79,
+   "n": 455,
+   "som": "",
+   "en": "You encounter scorpions fighting robbers.",
+   "pt": "Você encontra escorpiões lutando contra ladrões."
+  },
+  {
+   "i": 80,
+   "n": 456,
+   "som": "",
+   "en": "You encounter a caravan fending off highwaymen.",
+   "pt": "Você encontra uma caravana se defendendo de salteadores."
+  },
+  {
+   "i": 81,
+   "n": 457,
+   "som": "",
+   "en": "You encounter a caravan fending off robbers.",
+   "pt": "Você encontra uma caravana se defendendo de ladrões."
+  },
+  {
+   "i": 82,
+   "n": 458,
+   "som": "",
+   "en": "You encounter some highwaymen weeding out some spore plants.",
+   "pt": "Você encontra salteadores arrancando umas plantas de esporos."
+  },
+  {
+   "i": 83,
+   "n": 459,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 84,
+   "n": 500,
+   "som": "",
+   "en": "You encounter highwaymen and wild dogs.",
+   "pt": "Você encontra salteadores e cães selvagens."
+  },
+  {
+   "i": 85,
+   "n": 501,
+   "som": "",
+   "en": "You encounter robbers and wild dogs.",
+   "pt": "Você encontra ladrões e cães selvagens."
+  },
+  {
+   "i": 86,
+   "n": 502,
+   "som": "",
+   "en": "You encounter robbers.",
+   "pt": "Você encontra ladrões."
+  },
+  {
+   "i": 87,
+   "n": 503,
+   "som": "",
+   "en": "You encounter highwaymen.",
+   "pt": "Você encontra salteadores."
+  },
+  {
+   "i": 88,
+   "n": 504,
+   "som": "",
+   "en": "You encounter a swarm of mantis and some spore plants.",
+   "pt": "Você encontra um enxame de louva-a-deus e plantas de esporos."
+  },
+  {
+   "i": 89,
+   "n": 505,
+   "som": "",
+   "en": "You encounter dogs and spore plants.",
+   "pt": "Você encontra cães e plantas de esporos."
+  },
+  {
+   "i": 90,
+   "n": 506,
+   "som": "",
+   "en": "You encounter a swarm of mantis.",
+   "pt": "Você encontra um enxame de louva-a-deus."
+  },
+  {
+   "i": 91,
+   "n": 507,
+   "som": "",
+   "en": "You encounter wild dogs.",
+   "pt": "Você encontra cães selvagens."
+  },
+  {
+   "i": 92,
+   "n": 508,
+   "som": "",
+   "en": "You encounter robbers fighting dogs.",
+   "pt": "Você encontra ladrões lutando contra cães."
+  },
+  {
+   "i": 93,
+   "n": 509,
+   "som": "",
+   "en": "You encounter a caravan fending off dogs.",
+   "pt": "Você encontra uma caravana se defendendo de cães."
+  },
+  {
+   "i": 94,
+   "n": 510,
+   "som": "",
+   "en": "You encounter a caravan fending off robbers.",
+   "pt": "Você encontra uma caravana se defendendo de ladrões."
+  },
+  {
+   "i": 95,
+   "n": 511,
+   "som": "",
+   "en": "You encounter a caravan fending off highwaymen.",
+   "pt": "Você encontra uma caravana se defendendo de salteadores."
+  },
+  {
+   "i": 96,
+   "n": 512,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 97,
+   "n": 550,
+   "som": "",
+   "en": "You encounter geckos and wolves.",
+   "pt": "Você encontra lagartixas e lobos."
+  },
+  {
+   "i": 98,
+   "n": 551,
+   "som": "",
+   "en": "You encounter claim jumpers.",
+   "pt": "Você encontra grileiros."
+  },
+  {
+   "i": 99,
+   "n": 552,
+   "som": "",
+   "en": "You encounter wolves.",
+   "pt": "Você encontra lobos."
+  },
+  {
+   "i": 100,
+   "n": 553,
+   "som": "",
+   "en": "You encounter golden geckos.",
+   "pt": "Você encontra lagartixas douradas."
+  },
+  {
+   "i": 101,
+   "n": 554,
+   "som": "",
+   "en": "You encounter prospectors fending off claim jumpers.",
+   "pt": "Você encontra garimpeiros se defendendo de grileiros."
+  },
+  {
+   "i": 102,
+   "n": 555,
+   "som": "",
+   "en": "You encounter trappers hunting geckos.",
+   "pt": "Você encontra armadilheiros caçando lagartixas."
+  },
+  {
+   "i": 103,
+   "n": 556,
+   "som": "",
+   "en": "You encounter bootleggers fighting wolves.",
+   "pt": "Você encontra contrabandistas lutando contra lobos."
+  },
+  {
+   "i": 104,
+   "n": 557,
+   "som": "",
+   "en": "You encounter homesteaders fighting claim jumpers",
+   "pt": "Você encontra colonos lutando contra grileiros."
+  },
+  {
+   "i": 105,
+   "n": 558,
+   "som": "",
+   "en": "You encounter homesteaders fighting wolves.",
+   "pt": "Você encontra colonos lutando contra lobos."
+  },
+  {
+   "i": 106,
+   "n": 559,
+   "som": "",
+   "en": "You encounter bootleggers.",
+   "pt": "Você encontra contrabandistas."
+  },
+  {
+   "i": 107,
+   "n": 560,
+   "som": "",
+   "en": "You encounter trappers.",
+   "pt": "Você encontra armadilheiros."
+  },
+  {
+   "i": 108,
+   "n": 561,
+   "som": "",
+   "en": "You encounter prospectors.",
+   "pt": "Você encontra garimpeiros."
+  },
+  {
+   "i": 109,
+   "n": 600,
+   "som": "",
+   "en": "You encounter deathclaws.",
+   "pt": "Você encontra destroçadores."
+  },
+  {
+   "i": 110,
+   "n": 601,
+   "som": "",
+   "en": "You encounter fire geckos.",
+   "pt": "Você encontra lagartixas de fogo."
+  },
+  {
+   "i": 111,
+   "n": 602,
+   "som": "",
+   "en": "You encounter a caravan fleeing from deathclaws.",
+   "pt": "Você encontra uma caravana fugindo de destroçadores."
+  },
+  {
+   "i": 112,
+   "n": 603,
+   "som": "",
+   "en": "You encounter a caravan fighting deathclaws.",
+   "pt": "Você encontra uma caravana lutando contra destroçadores."
+  },
+  {
+   "i": 113,
+   "n": 604,
+   "som": "",
+   "en": "You encounter a caravan fighting fire geckos.",
+   "pt": "Você encontra uma caravana lutando contra lagartixas de fogo."
+  },
+  {
+   "i": 114,
+   "n": 605,
+   "som": "",
+   "en": "You encounter a caravan fighting fire geckos.",
+   "pt": "Você encontra uma caravana lutando contra lagartixas de fogo."
+  },
+  {
+   "i": 115,
+   "n": 606,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 116,
+   "n": 607,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 117,
+   "n": 608,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 118,
+   "n": 609,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 119,
+   "n": 650,
+   "som": "",
+   "en": "You encounter aliens and deathclaws.",
+   "pt": "Você encontra alienígenas e destroçadores."
+  },
+  {
+   "i": 120,
+   "n": 651,
+   "som": "",
+   "en": "You encounter centaurs and floaters.",
+   "pt": "Você encontra centauros e flutuadores."
+  },
+  {
+   "i": 121,
+   "n": 652,
+   "som": "",
+   "en": "You encounter fire geckos.",
+   "pt": "Você encontra lagartixas de fogo."
+  },
+  {
+   "i": 122,
+   "n": 653,
+   "som": "",
+   "en": "You encounter aliens.",
+   "pt": "Você encontra alienígenas."
+  },
+  {
+   "i": 123,
+   "n": 654,
+   "som": "",
+   "en": "You encounter deathclaws.",
+   "pt": "Você encontra destroçadores."
+  },
+  {
+   "i": 124,
+   "n": 655,
+   "som": "",
+   "en": "You encounter fire geckos.",
+   "pt": "Você encontra lagartixas de fogo."
+  },
+  {
+   "i": 125,
+   "n": 656,
+   "som": "",
+   "en": "You encounter aliens.",
+   "pt": "Você encontra alienígenas."
+  },
+  {
+   "i": 126,
+   "n": 657,
+   "som": "",
+   "en": "You encounter centaurs.",
+   "pt": "Você encontra centauros."
+  },
+  {
+   "i": 127,
+   "n": 658,
+   "som": "",
+   "en": "You encounter floaters.",
+   "pt": "Você encontra flutuadores."
+  },
+  {
+   "i": 128,
+   "n": 700,
+   "som": "",
+   "en": "You encounter some Yakuza.",
+   "pt": "Você encontra membros da Yakuza."
+  },
+  {
+   "i": 129,
+   "n": 701,
+   "som": "",
+   "en": "You encounter a gang.",
+   "pt": "Você encontra uma gangue."
+  },
+  {
+   "i": 130,
+   "n": 702,
+   "som": "",
+   "en": "You encounter some wolves.",
+   "pt": "Você encontra lobos."
+  },
+  {
+   "i": 131,
+   "n": 703,
+   "som": "",
+   "en": "You encounter some mobsters fighting some Yakuza.",
+   "pt": "Você encontra mafiosos lutando contra membros da Yakuza."
+  },
+  {
+   "i": 132,
+   "n": 704,
+   "som": "",
+   "en": "You encounter some mobsters fighting a gang.",
+   "pt": "Você encontra mafiosos lutando contra uma gangue."
+  },
+  {
+   "i": 133,
+   "n": 705,
+   "som": "",
+   "en": "You encounter some mobsters.",
+   "pt": "Você encontra mafiosos."
+  },
+  {
+   "i": 134,
+   "n": 706,
+   "som": "",
+   "en": "You encounter a traveler.",
+   "pt": "Você encontra alguém de passagem."
+  },
+  {
+   "i": 135,
+   "n": 750,
+   "som": "",
+   "en": "You encounter a caravan fending off remnants of the Master's army.",
+   "pt": "Você encontra uma caravana se defendendo de remanescentes do exército do Mestre."
+  },
+  {
+   "i": 136,
+   "n": 751,
+   "som": "",
+   "en": "You encounter a caravan fighting remnants of the master's army.",
+   "pt": "Você encontra uma caravana lutando contra remanescentes do exército do Mestre."
+  },
+  {
+   "i": 137,
+   "n": 752,
+   "som": "",
+   "en": "You encounter a caravan fighting deathclaws.",
+   "pt": "Você encontra uma caravana lutando contra destroçadores."
+  },
+  {
+   "i": 138,
+   "n": 753,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 139,
+   "n": 754,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  },
+  {
+   "i": 140,
+   "n": 755,
+   "som": "",
+   "en": "You encounter a caravan.",
+   "pt": "Você encontra uma caravana."
+  }
+ ]
+}

@@ -1,0 +1,572 @@
+{
+ "arquivo": "DIALOG/FCLAOCHO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man who looks much like a shopkeeper.",
+   "pt": "Você vê um homem com toda a cara de lojista."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Lao Chou, the shopkeeper.",
+   "pt": "Você vê Lao Chou, o lojista."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a man in functional, comfortable clothing.",
+   "pt": "Você vê um homem de roupas práticas e confortáveis."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Greetings! Welcome to my shop, Flying Dragon 8.",
+   "pt": "Saudações! Boas-vindas à minha loja, a Flying Dragon 8."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What can I do for you?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Da aggle oo!",
+   "pt": "Da aggle oo!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Stuff!",
+   "pt": "Coisa!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm looking for some equipment.",
+   "pt": "Estou procurando uns equipamentos."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm looking for some information.",
+   "pt": "Estou procurando umas informações."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You want to buy something?",
+   "pt": "Quer comprar alguma coisa?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "::nod head::",
+   "pt": "::faz que sim com a cabeça::"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "::shake head::",
+   "pt": "::faz que não com a cabeça::"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "This is what we have, then.",
+   "pt": "É isto que temos, então."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "- end -",
+   "pt": "- fim -"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Well, I'm afraid that's all I can do for you. Good day.",
+   "pt": "Bom, receio que isso seja tudo o que posso fazer por você. Passar bem."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I'm Lao Chou. I run this establishment, Flying Dragon 8, a general store. I have been known to trade in... information.",
+   "pt": "Sou Lao Chou. Administro este estabelecimento, a Flying Dragon 8, um armazém. Há quem saiba que também negocio... informações."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What sort of information?",
+   "pt": "Que tipo de informação?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I see. I'd like some equipment.",
+   "pt": "Entendo. Eu queria uns equipamentos."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Little happens in this town that I do not know about. Of course, you must know the right question to ask, yes? What do you need to know?",
+   "pt": "Pouca coisa acontece nesta cidade sem que eu saiba. É claro que é preciso saber fazer a pergunta certa, sim? O que você precisa saber?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'm looking for some upgrades to my equipment.",
+   "pt": "Estou procurando uns aprimoramentos para o meu equipamento."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Where can I find vertibird plans?",
+   "pt": "Onde posso achar as plantas do Vertibird?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I need to find fuel for the PMV Valdez.",
+   "pt": "Preciso achar combustível para o PMV Valdez."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I understand I need a FOB to access the Valdez' computer.",
+   "pt": "Pelo que entendi, preciso de um FOB para acessar o computador do Valdez."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I need some computer parts for the PMV Valdez.",
+   "pt": "Preciso de umas peças de computador para o PMV Valdez."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I'm looking for a spleen.",
+   "pt": "Estou procurando um baço."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I hear some flying machines brought a load of villagers down this way.",
+   "pt": "Ouvi dizer que umas máquinas voadoras trouxeram um monte de aldeões pra estes lados."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Nothing. Bye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Talk to Crocket, over in the Hubologist camp. He is their head scientist.",
+   "pt": "Fale com Crocket, lá no acampamento dos hubologistas. É o cientista-chefe deles."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks. I want more information.",
+   "pt": "Valeu. Quero mais informações."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Look to the north, in Navarro. There is a hidden base near the gas station.",
+   "pt": "Procure ao norte, em Navarro. Há uma base escondida perto do posto de gasolina."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Thanks. I want more information.",
+   "pt": "Valeu. Quero mais informações."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Have you tried looking in the old Vaults? I hear that they are a wealth of information and technology of the ancients.",
+   "pt": "Já tentou procurar nos antigos Refúgios? Dizem que são uma fonte riquíssima de informação e tecnologia dos antigos."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Thanks. I want more information.",
+   "pt": "Valeu. Quero mais informações."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "A spleen? Ha ha! Yes, Chip from the Valdez lost his spleen in a card game the other day. I sold it to Dr. Wong.  He was fascinated by it.",
+   "pt": "Um baço? Ha ha! Sim, o Chip, do Valdez, perdeu o baço num carteado outro dia. Vendi para o Dr. Wong.  Ele ficou fascinado."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Dr. Wong? Where can I find him?",
+   "pt": "Dr. Wong? Onde posso encontrá-lo?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "How do you lose a spleen?",
+   "pt": "Como é que se perde um baço?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Thanks. I have more questions.",
+   "pt": "Valeu. Tenho mais perguntas."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Ah, so. Bye.",
+   "pt": "Ah, pois sim. Tchau."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Dr. Wong is the head scientist in the Steel Palace. Seek him there.",
+   "pt": "O Dr. Wong é o cientista-chefe no Steel Palace. Procure-o lá."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "How do you lose a spleen, incidentally?",
+   "pt": "Aliás, como é que se perde um baço?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Thanks. I want more information.",
+   "pt": "Valeu. Quero mais informações."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "He was drunk. Very, very drunk. He was obsessed with his spleen all night long. And then he bet it.",
+   "pt": "Ele estava bêbado. Muito, muito bêbado. Passou a noite inteira obcecado pelo baço. E então apostou o baço."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "So you took his SPLEEN?",
+   "pt": "E você ficou com o BAÇO dele?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I see. Well, I have more questions.",
+   "pt": "Entendo. Bom, tenho mais perguntas."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Yes. It was a debt. He is an honorable man.",
+   "pt": "Sim. Era uma dívida. Ele é um homem honrado."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I see. I need more information.",
+   "pt": "Entendo. Preciso de mais informações."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You're a sick, rude bastard, aren't you?",
+   "pt": "Você é um belo de um desgraçado doente e grosso, hein?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Right. Bye.",
+   "pt": "Certo. Tchau."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "You are a dishonorable person. I will not have you in my shop. Come back some other time.",
+   "pt": "Você é uma pessoa sem honra. Não quero você na minha loja. Volte outra hora."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Que seja."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "They did not. They came from the north and flew over us, heading out over the sea.",
+   "pt": "Não trouxeram. Vieram do norte e passaram voando por cima de nós, rumo ao mar aberto."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Over the horizon? How the hell do I get there?",
+   "pt": "Além do horizonte? Como diabos vou chegar lá?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Yeah, right they did. Tell me where they are before I open you like a can of sardines.",
+   "pt": "Ah, sei, passaram mesmo. Me diga onde estão antes que eu abra você feito uma lata de sardinha."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Well... none of our boats are capable of that kind of distance.  Unless...",
+   "pt": "Bom... nenhum dos nossos barcos aguenta uma distância dessas.  A não ser que..."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Unless...?",
+   "pt": "A não ser que...?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Thanks for your \"help\". I'm going to get me some real advice.",
+   "pt": "Valeu pela \"ajuda\". Vou arrumar conselho de verdade."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "... unless you can get the old tanker on the docks working. It's an old ship, but probably still functional, if some work is put into it. Ask the punks for more information.",
+   "pt": "... a não ser que você consiga fazer funcionar o velho petroleiro nas docas. É um navio antigo, mas provavelmente ainda funciona, com algum trabalho. Pergunte aos punks para saber mais."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Thanks. I want more information.",
+   "pt": "Valeu. Quero mais informações."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Word has it that the Hubologists have come into a large quantity of fuel recently. Bargain with them.",
+   "pt": "Dizem que os hubologistas arranjaram uma grande quantidade de combustível há pouco. Negocie com eles."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Thanks. I want more information.",
+   "pt": "Valeu. Quero mais informações."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You might try some of the Shi scientists in the Steel Palace. Perhaps they can help you with your fuel needs.",
+   "pt": "Você pode tentar alguns dos cientistas dos Shi no Steel Palace. Talvez possam ajudar com o seu combustível."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Thanks. I want more information.",
+   "pt": "Valeu. Quero mais informações."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You are an enemy of my people. Die!",
+   "pt": "Você ameaça o meu povo. Morra!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You have performed well for my people in slaying AHS-9. I hope that I can be of assistance to you in some way.",
+   "pt": "Você fez um belo serviço pelo meu povo ao matar AHS-9. Espero poder ajudar você de alguma forma."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I'm looking for some equipment.",
+   "pt": "Estou procurando uns equipamentos."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I'm looking for some information.",
+   "pt": "Estou procurando umas informações."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You have already given them to the Hubologists. No?",
+   "pt": "Você já entregou aos hubologistas. Não?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Oh yeah...ah...Can I ask something else?",
+   "pt": "Ah, é... ah... Posso perguntar outra coisa?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Oh yeah...Bye.",
+   "pt": "Ah, é... Tchau."
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+#
+#   Messages from perk.c
+#
+#
+#   PERK NAMES
+#
+{101}{}{Atento}
+{102}{}{Ataques C. a C. Extras}
+{103}{}{Dano C. a C. Extra}
+{104}{}{Movimento Extra}
+{105}{}{Dano à Distância Extra}
+{106}{}{Cadência de Tiro Extra}
+{107}{}{Sequência Antecipada}
+{108}{}{Cura Acelerada}
+{109}{}{Mais Críticos}
+{110}{}{Visão Noturna}
+{111}{}{Presença}
+{112}{}{Resistência à Rad.}
+{113}{}{Robustez}
+{114}{}{Casca-Grossa}
+{115}{}{Atirador de Elite}
+{116}{}{Corrida Silenciosa}
+{117}{}{Sobrevivente}
+{118}{}{Mestre Negociador}
+{119}{}{Instruído}
+{120}{}{Curandeiro}
+{121}{}{Caça-Fortunas}
+{122}{}{Melhores Críticos}
+{123}{}{Empatia}
+{124}{}{Slayer}
+{125}{}{Sniper}
+{126}{}{Morte Silenciosa}
+{127}{}{Homem de Ação}
+{128}{}{Bloqueio Mental}
+{129}{}{Vitalidade}
+{130}{}{Esquivo}
+{131}{}{Come-Cobras}
+{132}{}{Conserta-Tudo}
+{133}{}{Médico}
+{134}{}{Mestre Ladrão}
+{135}{}{Orador}
+{136}{}{Força, Vai!}
+{137}{}{ERRO -- NÃO IMPL.}  # was -- Friendly Foe
+{138}{}{Bater Carteira}
+{139}{}{Fantasma}
+{140}{}{Culto à Personalidade}
+{141}{}{Parasita}
+{142}{}{Explorador}
+{143}{}{Alma Hippie}
+{144}{}{Desbravador}
+{145}{}{Amigo dos Animais}
+{146}{}{Batedor}
+{147}{}{Estranho Misterioso}
+{148}{}{Vigia}
+{149}{}{Bolsos Rápidos}
+{150}{}{Bom de Papo}
+{151}{}{Aprendiz Veloz}
+{152}{}{Marcar!}
+{153}{}{Mutar!}
+{154}{}{Vício em Nuka-Cola}
+{155}{}{Vício em Anabol}
+{156}{}{Vício em Mentats}
+{157}{}{Vício em Psycho}
+{158}{}{Vício em RadAway}
+{159}{}{Arma de Longo Alcance}
+{160}{}{Arma Precisa}
+{161}{}{Arma Perfurante}
+{162}{}{Arma de Repulsão}
+{163}{}{Armadura Potente}
+{164}{}{Arm. de Combate}
+{165}{}{Arma com Luneta}
+{166}{}{Arma de Recarga Rápida}
+{167}{}{Arma com Mira Noturna}
+{168}{}{Arma Flameboy}
+{169}{}{Armadura Avançada I}
+{170}{}{Armadura Avançada II}
+{171}{}{Vício em Jet}
+{172}{}{Vício em Tragic}
+{173}{}{Carisma da Armadura}
+{174}{}{Esfolar Lagartixas}
+{175}{}{Armadura Dérmica Balística}
+{176}{}{Reforço Dérm. Balístico}
+{177}{}{Implantes Fênix}
+{178}{}{Reforço de Ataque Fênix}
+{179}{}{Vacinas de Vault City}
+{180}{}{Surto de Adrenalina}
+{181}{}{Natureza Cautelosa}
+{182}{}{Compreensão}
+{183}{}{Perito em Demolição}
+{184}{}{Apostador}
+{185}{}{Ganhar Força}
+{186}{}{Ganhar Percepção}
+{187}{}{Ganhar Resistência}
+{188}{}{Ganhar Carisma}
+{189}{}{Ganhar Inteligência}
+{190}{}{Ganhar Agilidade}
+{191}{}{Ganhar Sorte}
+{192}{}{Inofensivo}
+{193}{}{Aqui e Agora}
+{194}{}{Esquiva C.a.C.}
+{195}{}{Mestre do Kama Sutra}
+{196}{}{Farol de Karma}
+{197}{}{Passo Leve}
+{198}{}{Anatomia Viva}
+{199}{}{Personalidade Magnética}
+{200}{}{Negociador}
+{201}{}{Acumulador}
+{202}{}{Piromaníaco}
+{203}{}{Recuperação Rápida}
+{204}{}{Vendedor}
+{205}{}{Muralha}
+{206}{}{Ladrão}
+{207}{}{Manejo de Armas}
+{208}{}{Treino de Vault City}
+{209}{}{Álcool aumentou PV}
+{210}{}{Álcool aumentou PV II}
+{211}{}{Álcool reduziu PV}
+{212}{}{Álcool reduziu PV II}
+{213}{}{Autodoc aumentou PV}
+{214}{}{Autodoc aumentou PV II}
+{215}{}{Autodoc reduziu PV}
+{216}{}{Autodoc reduziu PV II}
+{217}{}{Perito em Despachar Esterco}
+{218}{}{Arma de Nocaute Reforçado}
+{219}{}{Azarado}
+
+#
+#   PERK DESCRIPTIONS
+#
+{1101}{}{Com Atento, você recebe informações detalhadas sobre qualquer criatura que examinar. Vê os pontos de vida exatos e informações sobre qualquer arma que ela esteja usando.}
+{1102}{}{Você aprendeu as artes secretas do Oriente, ou simplesmente soca mais rápido. De qualquer forma, seus ataques corpo a corpo custam 1 PA a menos.}
+{1103}{}{A experiência em combate desarmado deu a você vantagem no dano. Você causa +2 pontos de dano em ataques desarmados e corpo a corpo por nível desta Vantagem.}
+{1104}{}{Para cada nível de Movimento Extra, você ganha 2 PA grátis por turno, usáveis só para se mover. Ou seja, anda 2 hexágonos de graça por turno para cada nível desta Vantagem.}
+{1105}{}{Seu treino com armas de fogo e outras armas à distância tornou você mais letal nesse tipo de combate. Cada nível desta Vantagem dá +2 pontos de dano com armas à distância.}
+{1106}{}{Esta Vantagem permite puxar o gatilho um pouco mais rápido mantendo a mesma precisão. Cada ataque com arma à distância custa 1 PA a menos.}
+{1107}{}{É mais provável que você aja antes dos oponentes no combate, pois sua Sequência ganha +2 por nível desta Vantagem.}
+{1108}{}{Cada nível desta Vantagem dá +2 na sua Taxa de Cura. Isso se soma à cura normal, então você se cura mais rápido.}
+{1109}{}{Com esta Vantagem, é mais provável causar acertos críticos em combate. Cada nível de Mais Críticos dá +5% de chance de acerto crítico.}
+{1110}{}{Com a Vantagem Visão Noturna, você enxerga melhor no escuro. A escuridão geral é reduzida em 20%.}
+{1111}{}{Basta entrar numa sala para chamar atenção. A reação inicial das pessoas melhora 10% por nível desta Vantagem.}
+{1112}{}{Você consegue evitar melhor a radiação e seus efeitos nocivos. Cada nível desta Vantagem melhora sua Resistência à Radiação em 15%.}
+{1113}{}{Quem é robusto sofre menos dano. Cada nível desta Vantagem dá +10% na sua resistência geral a dano.}
+{1114}{}{Também conhecida como Mula. Você pode carregar mais 50 libras de equipamento por nível desta Vantagem.}
+{1115}{}{Você tem talento para acertar coisas a longas distâncias. Cada nível desta Vantagem dá +2 em Percepção para calcular os modificadores de alcance. Nunca foi tão fácil matar de longe!}
+{1116}{}{Com esta Vantagem, você consegue se mover rápido sem fazer barulho. Dá para usar Furtividade e correr ao mesmo tempo. Sem ela, correr interromperia a Furtividade.}
+{1117}{}{Você domina a vida ao ar livre. Esta Vantagem permite sobreviver em ambientes hostis e dá +25% de bônus em Natureba.}
+{1118}{}{Você domina um lado da negociação: comprar bem mais barato que o normal. Com esta Vantagem, tem 25% de desconto ao comprar de uma loja ou de outro comerciante.}
+{1119}{}{Cada nível de Instruído dá +2 pontos de perícia quando você sobe de nível. Funciona melhor se escolhida cedo na aventura.}
+{1120}{}{Curar corpos fica mais fácil com esta Vantagem. Cada nível recupera de 4 a 10 pontos de vida a mais ao usar Primeiros Socorros ou Médico.}
+{1121}{}{Você tem talento para achar dinheiro. Encontra dinheiro extra em encontros aleatórios no deserto.}
+{1122}{}{Seus acertos críticos em combate são mais devastadores. Você ganha 20% de bônus na tabela de críticos, o que quase garante mais dano. Isso não afeta a chance de acerto crítico.}
+{1123}{}{Você estudou outros seres humanos e conhece por dentro a reação emocional deles a você. Verá o nível de reação da pessoa com quem estiver numa conversa aprofundada.}
+{1124}{}{O Slayer caminha sobre a terra! No combate corpo a corpo, todos os seus golpes viram acertos críticos, causando destruição e caos.}
+{1125}{}{Você domina a arma de fogo como fonte de dor. Com esta Vantagem, todo acerto em combate com arma à distância vira acerto crítico se você também passar num teste de Sorte.}
+{1126}{}{Usando Furtividade, ao atingir uma criatura pelas costas com um ataque corpo a corpo, você causa dano dobrado. Morte Silenciosa é esse tipo de Vantagem.}
+{1127}{}{Cada nível de Homem de Ação (ou Mulher de Ação, se preferir) dá 1 PA extra para gastar em cada turno de combate. Esses PA podem ser usados em qualquer ação.}
+{1128}{}{Bloqueio Mental é a capacidade de ignorar qualquer interferência mental externa. Você deve ter aprendido isso com um guru de passagem, ou numa noite muito longa num bar.}
+{1129}{}{Cada nível desta Vantagem dá 4 Pontos de Vida a mais toda vez que você sobe de nível. Somam-se aos pontos de vida que você já ganha por causa da Resistência.}
+{1130}{}{Com esta Vantagem, é menos provável que acertem você em combate. Você ganha +5 na Classe de Armadura, além do bônus de CA da armadura usada.}
+{1131}{}{Hmm! Tem gosto de frango. Cada nível desta Vantagem dá +25% na sua Resistência a Veneno.}
+{1132}{}{Esta Vantagem dá um bônus único de +10% nas perícias Consertar e Ciência. Um estudo de última hora nunca fez mal a ninguém, muito menos a você.}
+{1133}{}{A Vantagem Médico dá um bônus único de +10% nas perícias Primeiros Socorros e Médico. Perícias de cura são uma ótima coisa.}
+{1134}{}{Um Mestre Ladrão é hábil em roubar e abrir fechaduras. Você ganha +15 em Roubar e Arrombamento. Tire dos ricos e dê a você.}
+{1135}{}{Ser Orador significa um bônus único de +20% em Oratória. Da boca dos inocentes, e coisa e tal.}
+{1136}{}{Cada nível da Vantagem Força, Vai! dá +2 de Força (até 10) para calcular o alcance, só com armas de arremesso. Não ultrapassa o alcance máximo da arma.}
+{1137}{}{ERRO. NÃO IMPL.!}
+{1138}{}{Você rouba muito melhor que um trapaceiro comum. Pode roubar como os melhores, pois com esta Vantagem ignora os modificadores de tamanho e direção ao roubar de alguém.}
+{1139}{}{Quando o sol se põe ou em lugares mal iluminados, você se move como um fantasma. Sua Furtividade ganha +20% no escuro.}
+{1140}{}{Sua reputação é sempre positiva com as pessoas. Sem esta Vantagem, uma reputação muito negativa pegaria mal com gente de bem. O inverso também vale. Até os maus tratam quem é todo certinho como parte da gangue.}
+{1141}{}{Você acha mais munição que o sobrevivente pós-holocausto comum. Esta Vantagem dobra a munição encontrada em encontros aleatórios.}
+{1142}{}{A marca do Explorador é buscar lugares novos e interessantes. Com esta Vantagem, há mais chance de achar lugares e pessoas especiais.}
+{1143}{}{Com esta Vantagem, é menos provável viciar em narcos (50% menos, na verdade), e a abstinência dura metade do tempo de uma pessoa normal.}
+{1144}{}{O Desbravador acha melhor o caminho mais curto. Com esta Vantagem, o tempo de viagem no Mapa do Mundo cai 25% por nível.}
+{1145}{}{Animais não atacam um amigo, a não ser que sejam ameaçados ou atacados primeiro. O que exatamente é um animal neste mundo é discutível.}
+{1146}{}{Você enxerga melhor lugares distantes, e a área explorada no Mapa do Mundo aumenta um quadrado em cada direção. Também há mais chance de achar encontros especiais.}
+{1147}{}{Com esta Vantagem, você chamou a atenção de um Estranho Misterioso, que aparece para ajudar de vez em quando. Se esse aliado morrer em combate, não espere substituição.}
+{1148}{}{Você ganha +15% na perícia Natureba. Fica mais fácil evitar encontros aleatórios, se quiser, e você tende a achar mais encontros "especiais".}
+{1149}{}{Você aprendeu a arrumar melhor o equipamento. Acessar o inventário em combate custa só 2 Pontos de Ação em vez de 4.}
+{1150}{}{Você aprendeu a ter mais opções de diálogo sem entender do que está falando. Cada nível desta Vantagem aumenta sua Inteligência em um, até 10, só para diálogos.}
+{1151}{}{Você realmente aprende rápido: cada nível dá +5% de bônus em toda experiência ganha. Melhor escolher cedo.}
+{1152}{}{Suas perícias evoluíram a ponto de você poder escolher mais uma Perícia-Chave. Perícias-Chave sobem com o dobro da velocidade.}
+{1153}{}{A radiação dos Ermos mudou você! Um dos seus Traços sofreu mutação e virou outra coisa...}
+{1154}{}{Você não vê a hora de tomar mais uma Nuka-Cola.}
+{1155}{}{Você está com tremedeira.}
+{1156}{}{Você sente tontura.}
+{1157}{}{Você está com a cabeça leve.}
+{1158}{}{Você está com náusea.}
+{1159}{}{Arma de Longo Alcance}
+{1160}{}{Arma Precisa}
+{1161}{}{Arma Perfurante}
+{1162}{}{Arma de Repulsão}
+{1163}{}{Armadura Potente}
+{1164}{}{Arm. de Combate}
+{1165}{}{Arma com Luneta}
+{1166}{}{Arma de Recarga Rápida}
+{1167}{}{Arma com Mira Noturna}
+{1168}{}{Arma Flameboy}
+{1169}{}{Armadura Avançada I}
+{1170}{}{Armadura Avançada II}
+{1171}{}{Tudo está tão lento... você precisa de mais Jet, AGORA!}
+{1172}{}{Você sente uma vontade ardente de abrir mais uma caixa de cartas Tragic.}
+{1173}{}{Carisma da Armadura}
+{1174}{}{Você sabe esfolar lagartixas do jeito certo para tirar o couro.}
+{1175}{}{Você tem proteção natural contra ataques físicos.}     # Dermal Impact Armor
+{1176}{}{Você tem proteção natural extra contra ataques físicos.}  # Dermal Impact Assault Enhancement
+{1177}{}{Você tem proteção natural contra ataques de energia.}     # Phoenix Armor Implants
+{1178}{}{Você tem proteção natural extra contra ataques de energia.}  # Phoenix Assault Enhancement
+{1179}{}{Você ganhou +10% de resistência a veneno e radiação.}  # Vault City Inoculations
+{1180}{}{Com esta Vantagem, você ganha +1 de Força quando fica com menos da metade dos pontos de vida máximos.}  # Adrenaline Rush
+{1181}{}{Você fica mais alerta ao ar livre e é mais difícil os inimigos chegarem sem você notar. Dá +3 de percepção no posicionamento em encontros aleatórios.}  # Cautious Nature
+{1182}{}{Você presta muito mais atenção aos detalhes ao ler. Ganha 50% mais pontos de perícia ao ler livros.}  # Comprehension
+{1183}{}{Você domina a fina arte de lidar com explosivos. Eles sempre explodem na hora certa e ainda causam mais dano.}  # Demolition Expert
+{1184}{}{Você joga como os melhores. Ganha +20% na perícia Apostas.}  # Gambler
+{1185}{}{Com esta Vantagem, você ganha +1 de Força.}     # Gain Strength
+{1186}{}{Com esta Vantagem, você ganha +1 de Percepção.}   # Gain Perception
+{1187}{}{Com esta Vantagem, você ganha +1 de Resistência.}    # Gain Endurance
+{1188}{}{Com esta Vantagem, você ganha +1 de Carisma.}     # Gain Charisma
+{1189}{}{Com esta Vantagem, você ganha +1 de Inteligência.} # Gain Intelligence
+{1190}{}{Com esta Vantagem, você ganha +1 de Agilidade.}      # Gain Agility
+{1191}{}{Com esta Vantagem, você ganha +1 de Sorte.}         # Gain Luck
+{1192}{}{Seu jeito inocente torna um pouco mais fácil roubar as pessoas. Você ganha 20% na perícia Roubar.}  # Harmless
+{1193}{}{Com esta Vantagem, você sobe imediatamente um nível de experiência.}  # Here and Now
+{1194}{}{Se os dois espaços de item estiverem vazios, cada ponto de ação não usado dá +2 em vez de +1 na classe de armadura no fim do turno, mais 1/12 da perícia Desarmado.}  # HtH Evade
+{1195}{}{Quando o assunto é dar prazer na cama, você escreveu o manual.}  # Kama Sutra Master
+{1196}{}{Seu Karma brilha em dobro. Bom ou ruim, ele conta o dobro em qualquer reação ou modificador.}  # Karma Beacon
+{1197}{}{Você tem agilidade, sorte e sempre toma cuidado. Esta vantagem reduz pela metade a chance de disparar uma armadilha.}  # Light Step
+{1198}{}{Você entende melhor os seres vivos, seus pontos fortes e fracos. Ganha um bônus único de +10% em Médico e causa +5 de dano por ataque em seres vivos.}  # Living Anatomy
+{1199}{}{Você ganha 1 vaga a mais no limite de companheiros, mas não esqueça que mais de 5 já é multidão.}  # Magnetic Personality
+{1200}{}{Você negocia muito bem. Além de pechinchar como os melhores, entra e sai de quase qualquer situação na conversa. Ganha +10% em Negociação e Oratória.}  # Negotiator
+{1201}{}{Você organiza bem o inventário. Fica muito mais fácil carregar aquele pouco a mais que sempre faz falta.}  # Pack Rat
+{1202}{}{Você causa dano extra com armas incendiárias, e os inimigos sempre parecem morrer nas chamas do jeito mais doloroso.}  # Pyromaniac
+{1203}{}{Você se recupera rápido quando é derrubado.}  # Quick Recovery
+{1204}{}{Você leva jeito para vender. Ganha +20% na perícia Negociação.}  # Salesman
+{1205}{}{É muito menos provável derrubarem você em combate.}  # Stonewall
+{1206}{}{O sangue de ladrão corre nas suas veias. Você ganha um bônus único de +10% em Furtividade, Arrombamento, Roubar e Armadilhas. Ladrão completo é ladrão vivo.}  # Thief
+{1207}{}{Você consegue usar armas bem maiores que o normal. Ganha +3 de força nos testes de Força para empunhar armas.}  # Weapon Handling
+{1208}{}{Você recebeu o treinamento médico de Vault City.}  # Vault City Training
+{1209}{}{Seus pontos de vida aumentaram um pouco com as bebedeiras repetidas.}  # Alcohol Enhanced hit points
+{1210}{}{Seus pontos de vida aumentaram mais um pouco com as bebedeiras repetidas.}  # Alcohol Enhanced hit points II
+{1211}{}{Seus pontos de vida caíram um pouco com as bebedeiras repetidas.}  # Alcohol Lowered hit points
+{1212}{}{Seus pontos de vida caíram um pouco com as bebedeiras repetidas.}  # Alcohol Lowered hit points II
+{1209}{}{Seus pontos de vida aumentaram um pouco com o uso repetido do autodoc.}  # Autodoc Enhanced hit points
+{1210}{}{Seus pontos de vida aumentaram mais um pouco com o uso repetido do autodoc.}  # Autodoc Enhanced hit points II
+{1211}{}{Seus pontos de vida caíram um pouco com o uso repetido do autodoc.}  # Autodoc Lowered hit points
+{1212}{}{Seus pontos de vida caíram um pouco com o uso repetido do autodoc.}  # Autodoc Lowered hit points II
+{1217}{}{Você enrola os outros como ninguém.}
+{1218}{}{Arma de Nocaute Reforçado}
+{1219}{}{O lado bom é que todos ao seu redor têm mais falhas críticas em combate. O lado ruim é que você também!}

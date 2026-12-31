@@ -1,0 +1,345 @@
+# 0. QUICK LOOK
+{100}{}{Você vê Big Jesus Mordino.}
+
+# 0. LOOK
+{150}{}{Você vê um homem gordo de olhos pretos miúdos. Ele está coberto de suor e respira com dificuldade.}
+{151}{}{Você vê Big Jesus Mordino. Ele está coberto de suor e respira com dificuldade.}
+
+# 1. WARNING FLOAT (WTG)
+{200}{}{Fique longe disso.}
+{201}{}{Isso não... pertence a você.}
+{202}{}{Toque nisso de novo e você vai... morrer em Golgotha.}
+
+# 2. FLOAT (WTG)
+{210}{}{::Chiado::}
+{211}{}{*Cof* *Cof*}
+{212}{}{::Enxuga o suor da testa.::}
+
+# 3. MADE MAN: MORDINO (WTG)
+{220}{}{Você é o... *cof*... mais valioso dos meus homens.}
+{221}{}{O povo de Reno está lhe mostrando... *cof*... o devido respeito?}
+
+# 4. MORDINO HEART ATTACK (WTG)
+{230}{}{Urgggg...}
+{231}{}{...Dios mio...}
+{232}{}{...meu coração...}
+{233}{}{hurrkkkk}
+
+# 5.  NORMAL INTRO (WTG)
+{240}{}{(O homem se vira para você. Parece doente de febre: o suor escorre pelo rosto e mancha as roupas. }
+{241}{}{Ele ignora você e encara Myron; parece estar esperando Myron falar.)}
+{242}{}{Ele está encarando você; parece esperar que você fale.)}
+{243}{}{Encará-lo com o seu olhar mais feroz.}
+{244}{}{Encará-lo com um leve desinteresse.}
+{245}{}{Encará-lo com um olhar de escárnio}
+{246}{}{Encará-lo com um desinteresse afetado}
+{247}{}{Sair andando}
+{248}{}{Quem é você?}
+{249}{}{Você é Jesus Mordino?}
+{250}{}{Desculpe. Entrei na sala errada.}
+
+# 6. STARE BACK AT HIM (WTG, 5, 19, 22, 28, 30, 33)
+{260}{}{Você. (Mordino fuzila Myron com os olhos quando ele entra, faíscas negras no olhar.) Você... abandonou seu posto. Sua UTILIDADE para mim chegou ao... fim. (Faz um gesto, e os guardas levam a mão às armas.)}
+{261}{}{(O olhar do homem escurece. Faz um gesto, e os guardas levam a mão às armas.)}
+{262}{}{(O olhar de Big Jesus fica sombrio. Faz um gesto, e os guardas levam a mão às armas.)}
+{263}{}{Aiiiiiiiiiie!}
+{264}{}{Entrar no jogo!}
+{265}{}{Correr!}
+{266}{}{Opa! Opa...!}
+{267}{}{Ei! Peraí um segundo...!}
+{268}{}{Quer um pouco DISTO, *Gordão?!* QUER UM POUCO de }
+
+# 7. WHO ARE YOU? (WTG, 5)
+{275}{}{(O homem fala com a voz áspera.) Eu... sou Jesus Mordino. Você... vai me chamar de SENHOR Mordino. (Uma gota de suor escorre pela testa.) O que... você quer comigo?}
+{276}{}{Você... voltou. (Uma gota de suor escorre pela testa.) O que... você quer comigo?}
+{277}{}{Estou procurando trabalho.}
+{278}{}{Falei com o seu filho, Senhor Mordino. Estou procurando trabalho.}
+{1278}{}{Falei com o seu filho, Senhor Mordino. Sou escravagista e estou procurando trabalho.}
+{279}{}{Falei com o seu filho, Senhor Mordino. Sou escravagista e estou procurando vender escravos.}
+{280}{}{Sabe alguma coisa sobre a morte do filho do Sr. Wright?}
+{281}{}{O calor está incomodando? Você parece... desconfortável.}
+{282}{}{Nada de negócios hoje. Preciso ir.}
+
+# 8. I'M LOOKING FOR WORK [REFUSE] (7, 12)
+{290}{}{(Estuda você por um bom tempo, depois balança a cabeça.) Você... não parece FORTE o bastante. Não tenho trabalho pra você.}
+{291}{}{(Estuda você por um bom tempo, depois balança a cabeça.) Você... é uma MULHER. O que preciso que façam não é serviço de mulher.}
+{1291}{}{Muito bem. Tem interesse em comprar escravos?}
+{292}{}{Me dá uma chance. Me dá um serviço, qualquer um, que eu dou conta.}
+{293}{}{Me dê uma chance, Senhor Mordino. Me dê um serviço, qualquer um, que eu dou conta.}
+{294}{}{Me deixe provar do que sou capaz. Eu consigo.}
+{295}{}{Me deixe provar do que sou capaz, Senhor Mordino. Eu consigo.}
+{296}{}{Tá bom então. Até mais.}
+
+# 9. I'M LOOKING FOR WORK [SECOND TIME REFUSE] (8, 25, 50)
+{305}{}{(O suor escorre pelo rosto de Mordino. A expressão fica sombria.) Eu já... falei. NÃO tenho trabalho pra você. Saia... e NÃO volte.}
+{306}{}{Vamos, Big Jesus... só uma chance...}
+{307}{}{Tá bom então. Adeus.}
+
+# 10. BAD NEWS (9, 17, 33, 47)
+{315}{}{(Mordino fica em silêncio por um instante, depois fala.) Eu sou Jesus Mordino. Chefe da família Mordino. Você veio ao... meu cassino. Minha casa. Não me mostrou... nenhum respeito. Você vai APRENDER.}
+{316}{}{Acho que é VOCÊ quem vai aprender uma coisinha ou duas...}
+{317}{}{Opa! Peraí... vamos conversar sobre isso! Vamos, ora...}
+{318}{}{Correr para a porta.}
+{319}{}{::Mergulhar atrás de cobertura e sacar as armas em câmera lenta enquanto capangas brotam das paredes.::}
+
+# 11. QUESTION NODE (12, 13, 14, 15, 16, 46, 47, 48, 49)
+{325}{}{(Mordino espera. Você vê outra gota de suor escorrer pelo lado do rosto dele.)}
+{326}{}{Eu queria vender uns escravos...}
+{327}{}{O que sabe sobre a morte de Richard Wright?}
+{329}{}{Deixa pra lá.}
+
+# 12. SLAVER (7, 11)
+{335}{}{(Estuda você.) Eu... não conheço você, mas vou... ouvir. (Enxuga o suor da testa.) }
+{336}{}{Você tem escravos pra vender?}
+{337}{}{Sim, estão aqui comigo. Dê uma olhada e faça uma oferta.}
+{338}{}{Não, não tenho. Na verdade, me enganei. Estou procurando trabalho, não vender escravos.}
+{339}{}{Não... na verdade, tinha umas perguntas pra você.}
+{340}{}{Não, desculpe. Acabei de lembrar que preciso estar em outro lugar.}
+
+# 13. SLAVE DEALINGS? (12, 16)
+{345}{}{(Mordino avalia seus companheiros. O olhar para em Miria, e ele lambe os lábios.) Sua puta parece novinha... dou 250 fichas por ela.}
+{346}{}{(Mordino avalia seus companheiros. O olhar para em Davin.) Embora pareça fraco, fico com aquele menino. 200 fichas por ele.}
+{347}{}{(Mordino avalia seus companheiros. O olhar para em Sulik... e ele franze o nariz.) O da tribo... fede, mas parece forte. Fico com ele por 100 fichas.}
+{348}{}{(Mordino avalia seus companheiros. O olhar para em Vic.) Fico com o velho... parece que ainda tem uns anos de trabalho nele. Levo por 100 fichas.}
+{349}{}{(Mordino avalia seus companheiros. O olhar para em Cassidy.) Fico com o velho... parece que ainda tem uns anos de trabalho nele. Levo por 100 fichas.}
+{350}{}{(O olhar de Mordino para imediatamente no Robocérebro.) Aquela máquina ali. Dou 500 fichas por ele.}
+{351}{}{(O olhar de Mordino para imediatamente no cibercão.) Vou comprar essa... máquina-cachorro de você. Dou 500 fichas por ele.}
+{352}{}{(Mordino avalia seus companheiros e balança a cabeça.) Você não tem nada que eu queira.}
+{353}{}{Senhor Mordino, por favor... o escravo vale MUITO mais que isso. Ainda tem muitos anos de serviço fiel pela frente.}
+{354}{}{É um preço justo. Pode ficar com o escravo.}
+{355}{}{Na verdade, ainda não quero vender esse. Mas tinha umas perguntas pra fazer...}
+{356}{}{Na verdade, não quero vender esse escravo. Vamos negociar outra hora.}
+{357}{}{Muito bem. Mas tinha umas perguntas pra você...}
+{358}{}{Tá bom. Outra hora, então, quando eu tiver mercadoria melhor.}
+
+# 14. SLAVE DEALINGS 2, BARTER FAIL (13)
+{370}{}{Não. Ela fez uma viagem dura e parece cansada... 250 fichas por ela ou nada.}
+{371}{}{O menino parece mole e fraco. Não dou mais que 200 fichas por ele.}
+{372}{}{Não. O da tribo fede e parece ser... difícil. Vai ser duro amansar. 100 fichas.}
+{373}{}{O homem é velho. Levo por 100 fichas.}
+{375}{}{Não. 500 fichas.}
+{377}{}{Senhor Mordino, por favor... o senhor está a ponto de me ofender. Isso é mercadoria de primeira, vale muito mais que isso.}
+
+# 15. SLAVE DEALINGS 2, BARTER SUCCEED (13)
+{390}{}{(Mordino dá a volta em Miria, examina o rosto dela com atenção e lhe dá um tapa na bunda.) Hmmmm. 500 fichas por ela, então.}
+{391}{}{(Mordino dá a volta em Davin, arregaça a manga do menino e examina os músculos, depois confere os olhos procurando uso de narco.) Hmmmm. Parece forte o bastante. 400 fichas por ele, então.}
+{392}{}{(Mordino dá a volta em Sulik, franzindo a testa.) Hmmmm. Parece forte... e tolerante à dor, pra enfiar um osso tão fundo no nariz. 200 fichas por ele.}
+{393}{}{(Mordino dá a volta em Vic, franzindo a testa.) Hmmmmm. Levo por 200 fichas. Nem uma a mais.}
+{394}{}{(Mordino dá a volta em Cassidy, franzindo a testa.) Hmmmmm. Levo por 200 fichas. Nem uma a mais.}
+{395}{}{(Mordino estuda o Robocérebro por alguns minutos.) Mil fichas, então.}
+{396}{}{(Mordino estuda o cibercão por alguns minutos.) Mil fichas, então.}
+
+# 16. SLAVE DEALINGS 2, BARTER SUCCEED (13, 14, 15)
+{410}{}{(Mordino manda levar Miria embora enquanto conta o seu dinheiro.) Aqui está.}
+{411}{}{(Mordino manda levar Davin embora enquanto conta o seu dinheiro.) Aqui está.}
+{412}{}{(Mordino manda levar Sulik embora enquanto conta o seu dinheiro.) Aqui está.}
+{413}{}{(Mordino manda levar Vic embora enquanto conta o seu dinheiro.) Aqui está.}
+{414}{}{(Mordino manda levar Cassidy embora enquanto conta o seu dinheiro.) Aqui está.}
+{415}{}{(Mordino manda levar o Robocérebro embora enquanto conta o seu dinheiro.) Aqui está.}
+{416}{}{(Mordino manda levar o cibercão embora enquanto conta o seu dinheiro.) Aqui está.}
+{417}{}{Quer ver o que mais tenho em estoque?}
+{418}{}{Agradeço, Senhor Mordino. A propósito, tinha umas perguntas pra fazer...}
+{419}{}{Agradeço, Senhor Mordino. Espero que o escravo lhe sirva bem. Adeus.}
+
+# 17. SLAVE DEALINGS 2, PUSH TOO FAR (14, 15)
+{430}{}{(O suor escorre pelo rosto de Mordino. A expressão fica sombria.) Você não passa de um cão, cria de cão. Não compro de gente da sua laia. Saia... e NÃO volte.}
+{431}{}{Senhor Mordino, por favor... reconsidere...}
+{432}{}{(Sair de fininho.)}
+
+# 18. I'M LOOKING FOR WORK [AGREE] (8, 7, 12)
+{440}{}{(Mordino estuda você.) Muito bem. Eu... tenho trabalho pra você. Leve... (Puxa um fôlego fundo e chiado, enxuga o suor da testa.) ...este pacote... até os *Stables*, ao norte de Reno. Entregue a um homem... Ramirez, e volte.}
+{441}{}{Certo. Parece bem fácil.}
+{442}{}{Vou pra lá agora, Senhor Mordino.}
+{443}{}{O que tem no pacote?}
+{444}{}{Ahn, mudei de ideia. Acho que vou passar.}
+
+# 19. WHAT'S IN THE PACKAGE? (18)
+{450}{}{Eu... não lhe pago... pra fazer perguntas.}
+{451}{}{Bom, eu gostaria de saber o que estou carregando antes de entregar. É perigoso?}
+{452}{}{Deixa pra lá. Tô indo.}
+
+# 20. I'LL DO THE DROP (18, 19)
+{460}{}{Suba a Virgin Street, passando pelos cassinos... siga a trilha que leva pra fora da cidade. Você vai... chegar aos Stables. Agora vá.}
+{461}{}{(Seguir as instruções dele...)}
+
+# 21. HAVE YOU DONE AS I ASKED (WTG)
+{470}{}{Você... fez o que pedi?}
+{471}{}{Não, ainda não entreguei o pacote.}
+{472}{}{Sim, entreguei ao Ramirez como o senhor pediu.}
+{473}{}{Sim, fui aos Stables e deixei o seu pacote... sabe o que FAZEM lá? Estão torturando escravos com narco.}
+{474}{}{Sim, entreguei o seu pacote àquele guarda, o Ramirez... sabe que o cara é viciado em Jet? Estava FEDENDO a Jet.}
+
+# 22. HAVE YOU DONE AS I ASKED (21)
+{480}{}{Então... por que está aqui? (Big Jesus enxuga a testa e respira fundo.) POR QUE não entregou o pacote?}
+{481}{}{Bom, eu tinha umas perguntas antes...}
+{482}{}{Vou fazer isso agora mesmo.}
+{483}{}{Ahn, quer saber? Acho que vou cuidar disso agora mesmo...}
+
+# 23. HAVE YOU DONE AS I ASKED - YES (21, 24, 51, 52)
+{490}{}{(Faz que sim.) Muito bem. Aqui está... seu pagamento. Cem... fichas. Por uma... simples entrega... é mais que o bastante.}
+{491}{}{Melhor que nada, eu acho.}
+{492}{}{Agradeço, Senhor Mordino.}
+
+# 24. I'VE BEEN TO THE STABLES (21)
+{500}{}{(Aperta os olhos com raiva. Uma gota de suor escorre pelo lado do rosto.) São... gado. Nada mais.}
+{501}{}{Seu monstro... você acabou de assinar sua própria sentença de morte.}
+{502}{}{Ahn... só conferindo. Sobre o meu pagamento...}
+
+# 25. NO MORE WORK (23, 31, 41)
+{510}{}{Não tenho mais... trabalho pra você. (Indica a porta com a cabeça.) Quero ficar sozinho. Saia agora... e NÃO volte.}
+{511}{}{Ah, vá. Deve ter ALGUM outro serviço que eu possa fazer...}
+{512}{}{Certo.}
+
+# 26. MISSION 2 (23)
+{520}{}{Eu... tenho mais trabalho pra você. Preciso de alguém... (Puxa um fôlego fundo e chiado e enxuga o suor da testa.) ...pra cobrar minha porcentagem dos... Corsican Brothers. Estão ATRASADOS nos pagamentos.}
+{523}{}{Acho que vou passar. Agradeço mesmo assim.}
+
+# 27. MISSION 2, AGREE (X)
+{530}{}{Suba a Virgin Street. Eles ficam em frente à academia... se criarem problema... se derem desculpas... MACHUQUE os dois.}
+{531}{}{Certo. Deixa comigo.}
+{532}{}{Muito bem, Senhor Mordino.}
+
+# 28. CORSICAN BROS DEAD (WTG)
+{540}{}{Eu disse que podia... MACHUCAR os Corsican Brothers. Não lhe dei permissão pra... MATÁ-LOS.}
+{541}{}{Ei, olha... eles começaram a briga e eu só me defendi...}
+{542}{}{Estavam falando mal da sua mãe, Big Jesus. Eu TIVE que matá-los.}
+{543}{}{Ah. Acho que ouvi errado.}
+
+# 29. HAVE YOU DONE AS I ASKED (WTG)
+{551}{}{Ahn... sim, mas não estou com o dinheiro aqui. Me dê um tempo que devolvo.}
+{552}{}{Sim, aqui está o dinheiro.}
+{553}{}{Não, ainda não.}
+{554}{}{Não, ahn, vou cuidar disso agora.}
+
+# 30. HAVE YOU DONE AS I ASKED (29)
+{560}{}{Então... por que está aqui? (Enxuga a testa e respira fundo.) POR QUE não está com o dinheiro?}
+{561}{}{Bom, veja, eu tinha umas perguntas antes...}
+{562}{}{Boa pergunta. Vou fazer isso agora mesmo.}
+
+# 31. HAVE YOU DONE AS I ASKED - YES (29)
+{570}{}{(Faz que sim quando você entrega o dinheiro.) Aqui. Metade... é sua. He. Eles já tinham me pago este mês, mas gosto de manter esses dois... espertos.}
+{571}{}{Ei, valeu, Big Jesus.}
+
+# 32. I'M LOOKING FOR WORK [AGREE] (31)
+{580}{}{(Senhor Mordino olha para você por um bom tempo, depois assente de leve.) Tenho um último serviço pra você. Há... (Puxa um fôlego fundo e chiado, enxuga o suor da testa.) ...um HOMEM que precisa morrer.}
+{581}{}{Considere morto. O defunto tem nome?}
+{582}{}{Quem é esse homem?}
+{583}{}{Quem é esse homem que o senhor quer morto, Senhor Mordino?}
+{584}{}{Opa, ninguém falou em assassinato. Esquece.}
+{585}{}{Não posso aceitar esse serviço, Senhor Mordino, sinto muito. Adeus.}
+
+# 33. REFUSE JOB (18, 19, 26, 32, 35, 36, 52)
+{595}{}{Você vem a mim atrás de trabalho. Eu lhe dou... trabalho e você reclama como uma CRIANÇA. (Respira fundo, com a voz áspera, e tosse.) Você... não é mais bem-vindo aqui... no meu cassino. Saia.}
+{596}{}{Você vem a mim atrás de trabalho. Recusa minha... oferta. (Respira fundo, com a voz áspera, e tosse.) Você... não é mais bem-vindo aqui... no meu cassino. Saia.}
+{597}{}{Antes de ir, tinha umas perguntas pra fazer...}
+{598}{}{Ainda não terminei de FALAR com você, "Big Jesus".}
+{599}{}{Peço desculpas, Senhor Mordino. Vou sair imediatamente.}
+{600}{}{Por que não me FAZ sair?}
+
+# 34. THE CORPSE GOT A NAME? (32)
+{610}{}{Esse homem, Louis Salvatore... matou muitos dos meus homens... muitos homens ORGULHOSOS da família Mordino. Ele... os retalhou na rua como... cães. (A mão se fecha num punho.) É minha vontade que esse homem morra.}
+{611}{}{Se você tem as fichas, ele é um homem morto.}
+{612}{}{Peraí um minuto. Louis Salvatore, o chefe da família Salvatore? Aqueles que têm armas de luz que cortam um homem ao meio?}
+{613}{}{Vou vingar a família Mordino, Senhor Mordino. Volto quando tiver cumprido a tarefa.}
+{614}{}{Não posso aceitar essa missão. Vou embora.}
+{615}{}{Tá bom então. Faço.}
+
+# 35. THE CORPSE GOT A NAME 2? (X)
+{620}{}{Vou lhe pagar... quando Salvatore não respirar mais.}
+{621}{}{Peraí um minuto. Louis Salvatore, o chefe da família Salvatore? Aqueles que têm armas de luz que cortam um homem ao meio?}
+{1621}{}{Bom... tá bom então. Faço.}
+{623}{}{Não arrisco o pescoço por nada. Tô fora.}
+
+# 36. WHOA. SALVATORES? (34, 35)
+{630}{}{(Mordino faz que sim e estuda sua expressão.) Isso... lhe dá medo? Se dá, saia. (Aponta a porta.) A família Mordino não precisa de... covardes.}
+{631}{}{Não, eu faço.}
+{633}{}{Pode me chamar de covarde, mas gosto de respirar. Vou passar esse serviço.}
+
+# 37. I'LL DO IT (34, 35, 36)
+{640}{}{(Faz que sim.) Isso é bom. O homem é velho... um aleijado... se esconde no bar dele, o "Salvatore's", perto do Bishop Casino. É um... covarde e nunca sai do quarto lá em cima. Quando ele estiver... morto, volte.}
+{641}{}{Aleijado?}
+{642}{}{Certo.}
+
+# 38. CRIPPLE? (37)
+{650}{}{(Faz que sim.) As pernas do açougueiro... são fracas. (Jesus enxuga a testa e puxa outro fôlego fraco.) Ele também tem... dificuldade... pra respirar. Recebe ar por um... cilindro de oxigênio.}
+{651}{}{Cilindro de oxigênio, hein? Hmmmm. Certo.}
+{652}{}{Volto quando ele estiver morto, Senhor Mordino.}
+
+# 39. KILL SALVATORES (WTG)
+{660}{}{Louis Salvatore vive. Por que você voltou?}
+{661}{}{(Uma gota de suor escorre pelo lado do rosto de Mordino.) Você fez o que pedi? Louis Salvatore está morto?}
+{662}{}{Está morto. Sua família está vingada, Senhor Mordino.}
+{663}{}{Não, volto quando o tiver matado.}
+{664}{}{Salvatore está protegido demais. Vou ter que desistir desse serviço.}
+
+# 40. TRY AND QUIT SALVATORE JOB (39)
+{670}{}{Se você... fugir deste serviço, mando... MATAR você.}
+{671}{}{Já que coloca assim, volto quando ele estiver morto.}
+{672}{}{Tente alguma coisa e você vai se juntar aos Mordinos que os Salvatores retalharam.}
+
+# 41. SALVATORE JOB, SUCCEED (39)
+{680}{}{Foi o que ouvi. (Faz um aceno respeitoso.) Você se saiu... bem. Minha fé em você não foi em vão. Aqui está... seu pagamento. Quinhentas... fichas. }
+{681}{}{Agradeço.}
+{682}{}{Vai servir... por enquanto.}
+{683}{}{E... uma armadura e uma arma que você talvez ache... úteis.}
+
+# 42. YOU HAVE DONE AS I ASKED. . . (41)
+{690}{}{(Faz que sim.) Seu sucesso... me agrada. Eu receberia você na família Mordino. (Segura você pelos ombros.) Vai entrar para a nossa família? Sua força será... a nossa força.}
+{691}{}{Seria um prazer fazer parte da família Mordino.}
+{692}{}{Não posso entrar para os Mordinos. Mas não me leve a mal, Big Jesus: foi um prazer trabalhar com você.}
+{693}{}{Não quero entrar, mas agradeço. Antes tenho uma aldeia pra salvar.}
+
+# 43. YOU HAVE DONE AS I ASKED. . . (42)
+{700}{}{(Faz que sim.) Lamento que essa seja sua escolha. Como eu disse, seu sucesso me agrada... eu detestaria ver suas habilidades usadas por um dos meus... concorrentes. (Faz sinal aos guardas, que levam a mão às armas.)}
+
+# 44. YOU HAVE DONE AS I ASKED. . . (42)
+{710}{}{Isso é bom. Tem... um nome pelo qual quer ser chamado? Todos os Mordinos... toda Reno... vão conhecer esse nome.}
+{711}{}{Tenho, que tal...}
+
+# 45. CALL ME. . . (44)
+{720}{}{... é um bom nome. (Faz que sim.) O nome Mordino tem... peso em New Reno. Visite... o Cat's Paw... a New Reno Arms... e diga que é da minha família... vão tratar você bem.}
+
+# 46. WHAT ABOUT RICHARD? (7, 11)
+{730}{}{(Encara você por um longo tempo, depois aperta os olhos, confuso.) Por que... me pergunta isso? Eu já... OUVI o que aconteceu. (Enxuga a testa.) O garoto tomou Jet demais e morreu.}
+{731}{}{Esse é o problema. Os Mordinos são os maiores fornecedores de Jet em New Reno. Isso faz de vocês os que vão levar a culpa.}
+{732}{}{Sabe onde ele conseguiu o Jet?}
+{733}{}{Tá bom. Só perguntando. Tinha outras perguntas...}
+{734}{}{Entendi. Acho que é melhor eu ir.}
+
+# 47. YOU'RE GONNA TAKE THE BLAME (46)
+{740}{}{(Chia e enxuga mais suor da testa.) Se os Wright tivessem o... JUÍZO com que nasceram, saberiam... que não somos a única família com Jet em New Reno. Nós... NÃO matamos crianças.}
+{741}{}{Só adultos, hein? Quer dizer, o Jet demora um pouco pra matar alguém, mas funciona, né?}
+{742}{}{Outra pessoa pode matar, e pode sujar o nome dos Mordino. Sabe quem pode ter vendido ao Richard o Jet que o matou?}
+{743}{}{Entendi. Olha, tinha outras perguntas...}
+{744}{}{Agradeço pela informação, Senhor Mordino. Preciso ir agora.}
+
+# 48. YOU KNOW WHO MIGHT HAVE SOLD IT TO HIM? (46, 47)
+{750}{}{(Balança a cabeça.) Eu... sei pouco da vida dos traficantes em Reno. (Puxa um fôlego áspero e tosse de leve.) Você... pode perguntar ao meu filho... no cassino, lá embaixo.}
+{751}{}{Vou fazer isso. Tinha outras perguntas...}
+{752}{}{Vou fazer isso. Agradeço, Senhor Mordino.}
+
+# 49. I HAVE A HEART CONDITION . . . (7, 11)
+{760}{}{A temperatura não... me cai bem. Minha respiração é... às vezes difícil. Em momentos de estresse ou outra atividade física, canso rápido. Às vezes tenho dores no peito.}
+{761}{}{Sério. Bom, ainda bem que não toma metanfetamina nem estimulante, então. Tinha outras perguntas...}
+{762}{}{Entendi. É melhor eu ir agora.}
+
+# 50. I HAVE A HEART CONDITION . . . (7)
+{770}{}{Não conheço você... você me procura... sem a palavra de ninguém pra dar... peso à sua oferta. (Enxuga a testa e puxa um fôlego fundo e rouco.) NÃO tenho trabalho pra você.}
+{771}{}{Vamos, me dê uma chance. Me dê um serviço, qualquer um... eu dou conta.}
+
+# 51. RAMIREZ IS A JET HEAD (24)
+{780}{}{Nem todo mundo nos Stables... SABE que é cobaia.}
+{781}{}{Ahn... como é?}
+{782}{}{Ah. Ahn, sobre o meu pagamento, então...}
+
+# 52. COME AGAIN? (51)
+{790}{}{Ramirez deixou... quatro escravos fugirem no mês passado. (Balança a cabeça de leve.) Isso não é bom. Dentro de uma hora, o Jet que você deu ao Ramirez vai parar o... coração dele. É o CASTIGO.}
+{792}{}{Você me usou pra MATAR aquele cara? Chega, Jesus, tô fora.}
+
+{850}{}{Você recolheu o tributo do Big Jesus.}
+{875}{}{Você assassinou o Big Jesus.}
+{900}{}{Você se tornou um membro jurado da família Mordino.}
+{925}{}{Você cumpriu o contrato de matança do Big Jesus.}
+
+# END LINES
+{5268}{}{?!! Então VEM PEGAR, SEU GORDO FILHO DA P--}

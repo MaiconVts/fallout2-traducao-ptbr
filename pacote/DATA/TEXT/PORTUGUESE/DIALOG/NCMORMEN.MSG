@@ -1,0 +1,276 @@
+# QUICK LOOK
+{100}{}{Você vê um dos homens do Mordino.}
+# RAMIREZ
+{101}{}{Você vê Ramirez.}
+
+# LOOK
+{150}{}{Você vê um homem queimado de sol, com a barba por fazer e a pele descascando. Ele olha em volta, nervoso.}
+{151}{}{Você vê um dos homens do Mordino.}
+{152}{}{Você vê um dos homens do Mordino. Ele parece um pouco agitado.}
+{153}{}{Você vê um dos homens do Mordino. Ele parece nervoso.}
+{154}{}{Você vê um dos homens do Mordino. Ele parece que não dorme há um tempo.}
+# RAMIREZ
+{160}{}{Você vê um homem de ar suspeito, com o cabelo preto espetado. Ele olha em volta, nervoso.}
+
+# 1. FLOAT [ENCLAVE DESTROYED]
+{200}{}{E aí! }
+{201}{}{Caralho, }
+{202}{}{::Faz sinal de joinha pra você::}
+{203}{}{::Assobia::}
+
+# 2. FLOAT [POWER ARMOR]
+{205}{}{Como é que cê mija com esse troço?}
+
+# 3. FLOAT/CLICK [MADE MAN, SAME FAM, ARMED
+{210}{}{Belo trabuco aí, }
+
+# 4. FLOAT/CLICK [MADE MAN, SAME FAMILY, SNEAK]
+{215}{}{Que que cê tá rondando aqui, hein, }
+
+# 5. FLOAT [MADE MAN, SAME FAMILY]
+{220}{}{Tem Jet aí, parça?}
+{221}{}{Ei, }
+{222}{}{Bem que eu queria um trago. Porra...}
+{223}{}{Puta meeerda, que calor.}
+{224}{}{Alguma notícia lá de cima, hein, }
+
+# 7. FLOAT [MADE MAN, NOT SAME FAMILY]
+{230}{}{Ei! Cabrón! Tá procurando o Anjo da Morte? Cai fora!}
+{231}{}{Que por... você! Você, que que cê tá fazendo aqui?}
+{232}{}{Ei! Puta! Tá procurando o Anjo da Morte? Cai fora!}
+
+# 9. FLOAT [MALE, ARMED, RESPECTFUL]
+{235}{}{Ei! Foi mal, hombre, não dá pra andar com isso aqui dentro.}
+{236}{}{Ei! Parça, guarda esse troço antes que comece a deixar o povo nervoso.}
+
+# 10. FLOAT [FEMALE, ARMED, RESPECTFUL]
+{240}{}{Ei! Chica, não dá pra andar com isso aqui dentro.}
+{241}{}{Ei! Chica, guarda esse troço antes que comece a deixar o povo nervoso.}
+
+# 11. FLOAT [MALE, SNEAK, PRIZEFIGHTER]
+{245}{}{Que diabo cê tá se esgueirando aqui, }
+
+# 12. FLOAT [FEMALE, SNEAK, PRIZEFIGHTER]
+{250}{}{Que que cê tá se esgueirando, chica? Com esse gancho de direita, cê devia andar de cabeça erguida.}
+
+# 13. FLOAT/CLICK [PRIZEFIGHTER]
+{255}{}{Onde cê aprendeu a lutar, }
+{256}{}{Cê tem os cojones de um Mordino.}
+{257}{}{A última luta foi coisa de epopeia, hombre.}
+{258}{}{Cuidado com o Masticator. Ele gosta de comer orelha.}
+{259}{}{Voa que nem borboleta, ferroa que nem abelha. Esse é você, bem aí, }
+{260}{}{Eu lutava no ringue, mas machuquei o braço, aí não luto mais, sacou?}
+{261}{}{Sabe, os Mordinos bem que podiam usar um músculo que nem o teu, }
+{262}{}{De onde cê é, pra lutar assim? Cê é bom. Tipo, BOM mesmo.}
+{263}{}{Cê devia falar com o Lil' Jesus sobre um serviço, }
+{264}{}{Apostei em você, o melhor dinheiro que já botei. Cê descia a porrada como ninguém.}
+{265}{}{Te vi lutar no ringue, }
+{266}{}{Quanto cê pega no supino, }
+{267}{}{Onde cê malha, hein?}
+{268}{}{Eu te pagava uma bebida se não tivesse torrado todo o meu dinheiro apostando no teu adversário.}
+{269}{}{Onde cê aprendeu a lutar, chica? Cê é cruel. Cê tem as MANHAS.}
+{270}{}{Cê tem o espírito pra ser um Mordino.}
+{271}{}{A última luta foi coisa de epopeia, chica.}
+{272}{}{Onde cê malha, hein? Precisa de um ajudante no supino?}
+{273}{}{Cuidado com o Masticator. Ele gosta de comer orelha... é um cara bem doente.}
+
+# 15. FLOAT/CLICK [ARMED, PORN STAR, FEMALE]
+{280}{}{Ei, ei, ei! Chica, precisa que eu guarde essa arma pra você?}
+{281}{}{Que foi, quer que eu te reviste pelada e tudo? Vamo, pendura esse ferro antes que eu tenha que engrossar.}
+
+# 16. FLOAT [MALE, SNEAK, PORN STAR]
+{285}{}{Que diabo cê tá se esgueirando aqui, }
+
+# 17. FLOAT/CLICK [SNEAK, PORN STAR, FEMALE]
+{290}{}{Cê não vai passar escondida por um Mordino com um corpo desses, chica.}
+
+# 18. FLOAT [PORN STAR]
+{295}{}{Teu filme não foi ruim, mas é claro que cê precisa de umas dicas minhas.}
+{296}{}{Dá uma moral pra mim com os Irmãos, beleza?}
+{297}{}{Ei, }
+{298}{}{Tô pronto, tô disponível, cê me bota num filme, beleza? Tamo falando de bilheteria, }
+{299}{}{Eu sou o amante latino supremo. Não tem amante latino como eu.}
+{300}{}{Fala de mim pros Irmãos, }
+{301}{}{Ouvi dizer que o Tommy the Balls quer te dar uma sessão privada.}
+{302}{}{Então que tal eu e você fazendo um filme? Vou te tratar direito, chica. Te mostro o que um amante latino sabe fazer.}
+{303}{}{Por que cê não passa aqui depois do expediente?}
+{304}{}{Cê tem alguma amiga?}
+{305}{}{Cê tá fazendo a coisa certa, se enturmando com os Mordinos. A gente vai longe.}
+{306}{}{Precisa de Jet? Eu te arrumo, chica.}
+{307}{}{Chica, não tem nada que eu não faria por você... vamo, vai. Me dá um beijiiinho.}
+{308}{}{Precisa de narco? Birita? Umas fichas? Eu arrumo. Sou co-nectado, sacou?}
+
+# 20. FLOAT/CLICK [ARMED, SLAVER]
+{315}{}{Não fica mostrando ferro por aqui, colega. Guarda isso.}
+
+# 21. FLOAT/CLICK [SNEAK, SLAVER]
+{320}{}{Não fica se esgueirando, escravagista, beleza? Cê tá entre amigos.}
+
+# 22. FLOAT/CLICK [ARMED, NO REP]
+{325}{}{Ei! Cê é burro ou o quê? Guarda esse troço antes que eu tenha que te machucar.}
+{326}{}{Tá procurando uma lobotomia de beco? Guarda esse troço.}
+{327}{}{Ei, chica! Cê é burra ou o quê? Guarda esse troço antes que eu tenha que te machucar.}
+
+# 24. FLOAT/CLICK [SNEAK, MALE, NO REP]
+{330}{}{Que diabo cê tá se esgueirando aqui? Quer levar tiro?}
+
+# 25. FLOAT/CLICK [SNEAK, FEMALE, NO REP]
+{335}{}{Que que cê tá se esgueirando, chica? Quer levar tiro?}
+
+# 26. FLOAT/CLICK [COMPANION: ROBOBRAIN]
+{340}{}{Tira essa lata de lixo com rodas daqui.}
+{341}{}{Aqui não entra robô. Cai fora.}
+{342}{}{Esse robô vai virar sucata se ficar.}
+
+# 27. FLOAT/CLICK [COMPANION: MARCUS]
+{345}{}{BEM que eu senti cheiro de mutante. Tira ele daqui antes que a gente se irrite.}
+{346}{}{Cê é amante de mutante? O lugar dele é LÁ FORA. Senão...}
+{347}{}{Esse mutante tá querendo virar alvo de treino? Se ficar por aí, vai conseguir o que quer.}
+
+# 28. FLOAT/CLICK [COMPANION: LENNY]
+{350}{}{BEM que eu senti cheiro de coisa podre. Tira esse teu necrótico daqui.}
+{351}{}{Tira esse necrótico fedorento daqui. Agora.}
+{352}{}{Se esse necrótico não sair daqui num minuto, vai ficar mais morto do que já tá.}
+
+# 29. FLOAT [ENCLAVE DESTROYED]
+{355}{}{Fiz teste pro papel de um dos NPCs principais, mas só consegui esse papelzinho de NPC. Tomara que não me rotulem.}
+{356}{}{New Reno foi projetada pelo Chris Avellone e roteirizada pelo Tom French. São uns caras bem doentes.}
+{357}{}{E aí! }
+{358}{}{Caralho, }
+{359}{}{Ouvi dizer que os Corsican Brothers tão te procurando.}
+{360}{}{Eu achava que o Presidente era só lenda.}
+{361}{}{Cê tá com cara de quem foi pro inferno e voltou. Relaxa um pouco. Cê merece.}
+{362}{}{Mano, aqueles filhos da puta do Enclave têm sorte de não terem mexido com os Mordinos.}
+
+# 30. FLOAT [MADE MAN, SAME FAMILY]
+{370}{}{Tem Jet aí, parça?}
+{371}{}{Como é que tá pendurado? Pendurado que nem martelo, mano, é isso.}
+{372}{}{Hein? ::Cospe:: E aí, }
+{373}{}{Bom te ver, }
+{374}{}{Bem que eu queria um trago. Porra...}
+{375}{}{Sabe como é, o de sempre, o de sempre. E contigo, }
+{376}{}{Puta meeerda, que calor.}
+{377}{}{O Big Man Mordino tá bem? Fala pra ele que tô de olho por ele, hein, }
+{378}{}{Passei fogo num escorpião ontem à noite. Quase me ferroou, o bicho.}
+{379}{}{Os Bishops mexem com a gente, vão virar comida de verme, né?}
+{380}{}{Alguma notícia lá de cima, hein, }
+{381}{}{Quando é que a gente vai apagar uns Bishops, hein? Meu berro tá enferrujando.}
+{382}{}{Aqueles Salvatores andam por aí como se Reno fosse deles. Precisam levar uma lição, sacou?}
+{383}{}{Ouvi dizer que o Tommy the Balls tá na cidade. Melhor ficar na moita.}
+{384}{}{Tem Jet aí, chica? Tô morrendo aqui.}
+
+# 32. CLICK [MADE MAN, NOT SAME FAMILY]
+{400}{}{Cê tem uns cojones, aparecendo por aqui. Sugiro que perca eles e vá andando.}
+{401}{}{Pela tua cara, tua mãe devia estar num canil.}
+{402}{}{Cê tá com cara de homem que não sabe quando vai morrer.}
+{403}{}{Hijo de puta...}
+{404}{}{Tá falando comigo? Tá falando comigo?}
+{405}{}{Fala comigo de novo, e eu te encho de tanto chumbo que nem o Superman vai enxergar através de você.}
+{406}{}{::Cospe nos seus pés::}
+{407}{}{Cê acha que pode chegar e falar com um Mordino, bater papo? Cai fora.}
+{408}{}{Fala comigo de novo, e eu mato tua família, teu cachorro, depois você. Duas vezes.}
+{409}{}{::Cospe nos seus pés::}
+{410}{}{Cê acha que pode chegar e falar com um Mordino, bater papo? Cai fora.}
+{411}{}{Fala comigo de novo, puta, e eu te encho de tanto chumbo que nem o Superman vai enxergar através de você.}
+{412}{}{Não era melhor voltar pro teu canil, puta?}
+{413}{}{Cê deve ser a puta mais burra do mundo inteiro só de falar comigo.}
+{414}{}{Hija de puta...}
+
+# 34. CLICK [SLAVER]
+{420}{}{Naum, não sou o cara pra falar de escravo... cê devia falar com o Lil' Jesus.}
+{421}{}{Quando é que cê vai trazer uns escravos bonitos pra cá? Safra fraca na última temporada, escravagista. Meia-boca.}
+{422}{}{Mordino não precisa de escravo pra se dar bem. Claro, se cê tiver algum pra desovar...}
+{423}{}{Não sou a pessoa certa pra falar de negócio de escravo.}
+{424}{}{Cê tá fazendo a coisa certa, se enturmando com os Mordinos. A gente vai longe.}
+{425}{}{Como tão as coisas no Den, hein?}
+
+# 35. CLICK [MALE/FEMALE, NO REP, GOOD REACTION]
+{430}{}{Procurando serviço, hein? Fala com o Lil' Jesus.}
+
+# 36. CLICK [NO REP, BAD REACTION]
+{435}{}{Olha, não sou teu compadre, então não fala mais comigo.}
+{436}{}{Mordino não tem amigo, só Mordino. Vaza, tribal.}
+{437}{}{Vaza, tribal.}
+{438}{}{Não tenho TEMPO pra você agora.}
+{439}{}{Some daqui.}
+{440}{}{Lixo tribal...}
+{441}{}{Que diabo VOCÊ quer, tribal?}
+{442}{}{Não tenho TEMPO pra você agora.}
+{443}{}{Vaza.}
+{444}{}{Lixo tribal...}
+{445}{}{Não vou te dar Jet nenhum, por mais que cê implore. Some.}
+{446}{}{Olha, NÃO sou teu irmão, então não fala mais comigo.}
+{447}{}{Olha, se eu precisar de puta, eu compro uma. Agora vaza, chica.}
+{448}{}{Mordino não tem amigo, só Mordino. Vaza, puta.}
+{449}{}{Vaza, puta.}
+
+# RAMIREZ UNIQUE DIALOG
+# 37. CLICK [DELIVERY = ASSIGNED] (WTG)
+{460}{}{(Levanta os olhos quando você chega e faz cara de desprezo.) Tá procurando encrenca, parça?}
+{461}{}{(Levanta os olhos quando você chega e faz cara de desprezo.) Tá procurando encrenca, chica?}
+{462}{}{Você é o Ramirez? O Big Jesus me deu este pacote pra entregar a você.}
+{463}{}{Encrenca nenhuma. Já vou indo.}
+
+# 38. CLICK [DELIVERY = ASSIGNED] (37)
+{470}{}{(Pega a caixa.) Já era hora. A gente tá quase sem Jet. (Funga e tosse de leve.) Não dá pra imaginar onde vai parar tudo... hein?}
+{471}{}{É, bom, se cuida --}
+{472}{}{A julgar pela tua tosse de Jet e pelo jeito que cê esfrega o nariz, não faço ideia de onde vai parar todo o Jet entregue aqui.}
+
+# 39. CLICK [DELIVERY = ASSIGNED] (38)
+{473}{}{O Big J, sacou, ele cuida da gente, hein? Semana passada mesmo, peguei três escravos que foram burros de fugir. Aí ganhei uma recompensa, sacou? Heh. E você não ganha porra nenhuma. Cê só abaixa e busca. Eu, eu sou um GUARDA.}
+{474}{}{É, ótimo. Se cuida.}
+{475}{}{Fico pensando se o Big Jesus percebe como aqueles três escravos podem ter fugido bem debaixo do NARIZ de guardas tão atentos e dependentes de Jet como você.}
+{476}{}{Ramirez... cuidado com o que cê fala pra mim, beleza? Não deixa a tua boca meter a tua bunda em encrenca.}
+
+# 40. CLICK [DELIVERY = ASSIGNED] (39)
+{480}{}{(Pisca.) Hein...? Que que cê disse?}
+{481}{}{Nada que você entenderia ou que eu queira repetir agora. Se cuida, tá?}
+{482}{}{Eu disse: "Fico pensando se o Big Jesus percebe como aqueles escravos podem ter fugido debaixo do NARIZ de guardas tão atentos e dependentes de Jet como você."}
+
+# 41. CLICK [DELIVERY = ASSIGNED] (40)
+{490}{}{(Pisca e sorri, confuso.) Hein? É, é. Sou esperto, sacou... pers-picaz... sou um GUARDA, né?}
+{491}{}{É, você já tinha dito. Se eu fosse você, Ramirez, fazia um favor pra toda a humanidade e tomava essa caixa inteira de Jet de uma vez. Até.}
+{492}{}{Cara, que bom que alguém teve a sabedoria de dar arma automática pra vocês. Me sinto em segurança. Até mais, Ramirez.}
+
+# 42. CLICK [DELIVERY = ASSIGNED] (39)
+{493}{}{(Pisca.) Hein...? Que que cê disse?}
+{494}{}{Esquece. Vai sentar numa arma e puxar o gatilho, beleza?}
+{495}{}{Nada. Se eu fosse você, Ramirez, fazia um favor pra toda a humanidade e tomava essa caixa inteira de Jet de uma vez. Até.}
+{496}{}{(Sair andando.)}
+
+# 43. CLICK [DELIVERY = ASSIGNED] (39, 40, 41, 42)
+{500}{}{(Quando você vira as costas, Ramirez grunhe.) Ei! Essa caixa foi aberta! }
+{501}{}{Tá tirando uma casquinha, parça? }
+{502}{}{Tá tirando uma casquinha, chica? }
+{503}{}{Ninguém mexe com o Ramirez, tá me ouvindo?!}
+{504}{}{É, ouvi. Mas não por muito tempo.}
+{505}{}{Que merda de últimas palavras, Ramirez.}
+
+# delivered box
+{600}{}{Você entregou o pacote do Big Jesus ao Ramirez.}
+
+# END OF LINES
+{1200}{}{! Mandou bem chutando a bunda do Enclave!}
+{1201}{}{, mandou bem ensinando pra esses filhos da puta do Enclave como se faz as coisas em DOWNTOWN.}
+{1210}{}{.}
+{1215}{}{? Mordino anda de cabeça erguida.}
+{1221}{}{! Que pasa?}
+{1224}{}{?}
+{1245}{}{? Com esse gancho de direita, cê devia andar de cabeça erguida.}
+{1255}{}{? Cê é cruel. Cê tem as MANHAS, parça.}
+{1259}{}{.}
+{1261}{}{. As outras famílias te veem chegando, arregam num segundo.}
+{1263}{}{.}
+{1265}{}{. Cê tava ARREGAÇANDO aquele cara.}
+{1266}{}{?}
+{1285}{}{? Vamo, de cabeça erguida.}
+{1297}{}{! Que pasa? Vai me arrumar com os Irmãos, ou o quê?}
+{1298}{}{, bilheteria!}
+{1300}{}{... vai. Eu CONSIGO.}
+{1357}{}{! Mandou bem chutando a bunda do Enclave!}
+{1358}{}{, mandou bem ensinando pra esses filhos da puta do Enclave como se faz as coisas em DOWNTOWN.}
+{1372}{}{?}
+{1373}{}{. Por onde cê andou?}
+{1375}{}{?}
+{1377}{}{?}
+{1380}{}{?}

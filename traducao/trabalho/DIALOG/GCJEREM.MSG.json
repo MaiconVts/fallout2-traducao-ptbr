@@ -1,0 +1,334 @@
+{
+ "arquivo": "DIALOG/GCJEREM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul with a shaved head.",
+   "pt": "Você vê um necrótico de cabeça raspada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Jeremy, the ghoul in charge of supplies.",
+   "pt": "Você vê Jeremy, o necrótico encarregado dos suprimentos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a tall, thin ghoul who seems to be very busy.",
+   "pt": "Você vê um necrótico alto e magro que parece estar muito ocupado."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "Hello there. My name’s Jeremy. I’m in charge of the all-powerful supply cabinet here. I keep\r\n track of all our stored supplies.",
+   "pt": "Olá. Meu nome é Jeremy. Sou o encarregado do todo-poderoso armário de suprimentos daqui. Controlo tudo que a gente tem guardado."
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "Hello again. Come to visit the all-powerful supply cabinet, or do you just need something from\r\n storage?",
+   "pt": "Olá de novo. Veio visitar o todo-poderoso armário de suprimentos, ou só precisa de alguma coisa do depósito?"
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "All-powerful?",
+   "pt": "Todo-poderoso?"
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "I need something from storage.",
+   "pt": "Preciso de uma coisa do depósito."
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "I don’t need anything. I was just looking around. Goodbye.",
+   "pt": "Não preciso de nada. Só estava dando uma olhada. Tchau."
+  },
+  {
+   "i": 8,
+   "n": 120,
+   "som": "",
+   "en": "Well, if you want something from storage you need a Request Authorization Form. Do you have a\r\n Request Authorization Form?",
+   "pt": "Bom, se você quer alguma coisa do depósito, precisa de um Formulário de Autorização de Requisição. Você tem um Formulário de Autorização de Requisição?"
+  },
+  {
+   "i": 9,
+   "n": 121,
+   "som": "",
+   "en": "Yes, I do. Here it is.",
+   "pt": "Tenho, sim. Aqui está."
+  },
+  {
+   "i": 10,
+   "n": 122,
+   "som": "",
+   "en": "Uh, no I don’t. Where do I get a Request Form?",
+   "pt": "Ahn, não tenho, não. Onde eu arrumo um Formulário de Requisição?"
+  },
+  {
+   "i": 11,
+   "n": 130,
+   "som": "",
+   "en": "Well, this looks like it, all right. What do you need?",
+   "pt": "Bom, parece que é isso mesmo. Do que você precisa?"
+  },
+  {
+   "i": 12,
+   "n": 131,
+   "som": "",
+   "en": "I need a 3-step plasma-transformer.",
+   "pt": "Preciso de um transformador de plasma de 3 estágios."
+  },
+  {
+   "i": 13,
+   "n": 132,
+   "som": "",
+   "en": "I need a 3-step plasma-transformer. Want to know what I need it for?",
+   "pt": "Preciso de um transformador de plasma de 3 estágios. Quer saber pra quê?"
+  },
+  {
+   "i": 14,
+   "n": 133,
+   "som": "",
+   "en": "I need a moss-covered, three-handled gredunza.",
+   "pt": "Preciso de uma gredunza de três cabos, coberta de musgo."
+  },
+  {
+   "i": 15,
+   "n": 140,
+   "som": "",
+   "en": "I think I have one right here in this cabinet. Ah, yes. Here it is.",
+   "pt": "Acho que tenho um bem aqui neste armário. Ah, sim. Aqui está."
+  },
+  {
+   "i": 16,
+   "n": 141,
+   "som": "",
+   "en": "Hmm, not the latest model, but it’ll have to do. Thanks. Goodbye.",
+   "pt": "Hmm, não é o modelo mais novo, mas vai ter que servir. Valeu. Tchau."
+  },
+  {
+   "i": 17,
+   "n": 150,
+   "som": "",
+   "en": "I don’t even want to know. I think I have one right here in this cabinet. Ah, yes. Here it is.",
+   "pt": "Não quero nem saber. Acho que tenho um bem aqui neste armário. Ah, sim. Aqui está."
+  },
+  {
+   "i": 18,
+   "n": 151,
+   "som": "",
+   "en": "Hmm, not the latest model, but it’ll have to do. Thanks. Goodbye.",
+   "pt": "Hmm, não é o modelo mais novo, mas vai ter que servir. Valeu. Tchau."
+  },
+  {
+   "i": 19,
+   "n": 160,
+   "som": "",
+   "en": "Can’t help you now. I’m way too busy.",
+   "pt": "Não posso te ajudar agora. Estou ocupado demais."
+  },
+  {
+   "i": 20,
+   "n": 161,
+   "som": "",
+   "en": "You see, it’s all about stuff.",
+   "pt": "Veja bem, tudo gira em torno de coisas."
+  },
+  {
+   "i": 21,
+   "n": 162,
+   "som": "",
+   "en": "You see, it’s all about ideas.",
+   "pt": "Veja bem, tudo gira em torno de ideias."
+  },
+  {
+   "i": 22,
+   "n": 163,
+   "som": "",
+   "en": "You see, it’s all about words.",
+   "pt": "Veja bem, tudo gira em torno de palavras."
+  },
+  {
+   "i": 23,
+   "n": 164,
+   "som": "",
+   "en": "You see, it’s all about Natas.",
+   "pt": "Veja bem, tudo gira em torno de Natas."
+  },
+  {
+   "i": 24,
+   "n": 165,
+   "som": "",
+   "en": "You see, it’s all about bald-headed monkeys.",
+   "pt": "Veja bem, tudo gira em torno de macacos carecas."
+  },
+  {
+   "i": 25,
+   "n": 166,
+   "som": "",
+   "en": "You see, it’s all about secrets.",
+   "pt": "Veja bem, tudo gira em torno de segredos."
+  },
+  {
+   "i": 26,
+   "n": 167,
+   "som": "",
+   "en": "You see, it’s all about marketing.",
+   "pt": "Veja bem, tudo gira em torno de marketing."
+  },
+  {
+   "i": 27,
+   "n": 170,
+   "som": "",
+   "en": "Okay, maybe not all-powerful. But it’s pretty damn important. What do you want?",
+   "pt": "Tá, talvez não todo-poderoso. Mas é importante pra caramba. O que você quer?"
+  },
+  {
+   "i": 28,
+   "n": 171,
+   "som": "",
+   "en": "I need something from Storage.",
+   "pt": "Preciso de uma coisa do Depósito."
+  },
+  {
+   "i": 29,
+   "n": 172,
+   "som": "",
+   "en": "Uh, nothing. I was just looking around. Goodbye.",
+   "pt": "Ahn, nada. Só estava dando uma olhada. Tchau."
+  },
+  {
+   "i": 30,
+   "n": 180,
+   "som": "",
+   "en": "I can’t believe what they let in here these days.",
+   "pt": "Não acredito no que deixam entrar aqui hoje em dia."
+  },
+  {
+   "i": 31,
+   "n": 181,
+   "som": "",
+   "en": "Dumb as they come, aren’t you?",
+   "pt": "Burrice não te falta, hein?"
+  },
+  {
+   "i": 32,
+   "n": 182,
+   "som": "",
+   "en": "Don’t walk into the reactor pit.",
+   "pt": "Não vai andar pra dentro do poço do reator."
+  },
+  {
+   "i": 33,
+   "n": 183,
+   "som": "",
+   "en": "Uh, I’m too busy to read you a story right now.",
+   "pt": "Ahn, agora estou ocupado demais pra te ler uma historinha."
+  },
+  {
+   "i": 34,
+   "n": 184,
+   "som": "",
+   "en": "Keep moving... go ahead. That’s a good smoothskin.",
+   "pt": "Vai andando... isso. Boa pele lisa."
+  },
+  {
+   "i": 35,
+   "n": 190,
+   "som": "",
+   "en": "You need a what? Well, there’s a waiting list for those. Need anything else?",
+   "pt": "Você precisa de um o quê? Bom, pra esses tem lista de espera. Precisa de mais alguma coisa?"
+  },
+  {
+   "i": 36,
+   "n": 191,
+   "som": "",
+   "en": "Uh, I guess I’ll just settle for a 3-step plasma transformer.",
+   "pt": "Ahn, acho que vou me contentar com um transformador de plasma de 3 estágios."
+  },
+  {
+   "i": 37,
+   "n": 192,
+   "som": "",
+   "en": "Damn. Nope, nothing else will do. I’ll just have to come back. Goodbye.",
+   "pt": "Droga. Não, nada mais serve. Vou ter que voltar depois. Tchau."
+  },
+  {
+   "i": 38,
+   "n": 200,
+   "som": "",
+   "en": "Hmm, you’re not a friend of Skeeter’s, are you? He’s always trying to get me to give him\r\n valuable supplies. Then he just pulls the stuff apart and breaks it. I wouldn’t trust him to fix a\r\n toaster.",
+   "pt": "Hmm, você não é da turma do Skeeter, né? Ele vive tentando me arrancar suprimentos valiosos. Aí desmonta tudo e quebra. Eu não confiava nele nem pra consertar uma torradeira."
+  },
+  {
+   "i": 39,
+   "n": 201,
+   "som": "",
+   "en": "Uh, well, actually I was getting it for Skeeter.",
+   "pt": "Ahn, bom, na verdade eu estava pegando isso pro Skeeter."
+  },
+  {
+   "i": 40,
+   "n": 202,
+   "som": "",
+   "en": "Skeeter who? I just need to bring this part over to the reactor control-room to fix the... Hey,\r\n look! Is that a rat over there?",
+   "pt": "Que Skeeter? Só preciso levar essa peça pra sala de controle do reator pra consertar o... Ei, olha! Aquilo ali é um rato?"
+  },
+  {
+   "i": 41,
+   "n": 203,
+   "som": "",
+   "en": "I don’t know what they’re going to do with the thing. I’m just picking it up.",
+   "pt": "Não sei o que vão fazer com esse troço. Só vim buscar."
+  },
+  {
+   "i": 42,
+   "n": 210,
+   "som": "",
+   "en": "I should have expected that. How the hell did Skeeter get anyone to authorize him getting a\r\n part, though? I just he doesn’t blow anything up this time. Oh well. Not my business, I suppose.",
+   "pt": "Eu devia ter imaginado. Mas como diabos o Skeeter conseguiu alguém pra autorizar uma peça pra ele? Só espero que dessa vez ele não exploda nada. Enfim. Não é da minha conta, acho."
+  },
+  {
+   "i": 43,
+   "n": 211,
+   "som": "",
+   "en": "Uh, the part? I need to pick it up now.",
+   "pt": "Ahn, a peça? Preciso pegar agora."
+  },
+  {
+   "i": 44,
+   "n": 220,
+   "som": "",
+   "en": "Well, you could get one from either Harold back in the settlement, or you could get one from\r\n Festus right here in the main reactor control room. I don’t care who you get it from, as long as you\r\n get it. No Request Authorization, no parts -— that’s the way it works.",
+   "pt": "Bom, você pode conseguir um com o Harold, lá no povoado, ou com o Festus, aqui mesmo na sala de controle principal do reator. Não me importa com quem você consiga, desde que consiga. Sem Autorização de Requisição, sem peça -- é assim que funciona."
+  },
+  {
+   "i": 45,
+   "n": 221,
+   "som": "",
+   "en": "Did you get your Request Authorization form yet? Gotta have the form before I can give you any parts.",
+   "pt": "Já pegou o seu Formulário de Autorização de Requisição? Tem que ter o formulário antes de eu poder te dar qualquer peça."
+  },
+  {
+   "i": 46,
+   "n": 222,
+   "som": "",
+   "en": "Oh, okay. Well, I better go get one, then. Goodbye.",
+   "pt": "Ah, tá. Bom, é melhor eu ir arrumar um, então. Tchau."
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "arquivo": "DIALOG/QCBIRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a small nervous-looking man.",
+   "pt": "Você vê um homem baixinho com cara de nervoso."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Vice-President Bird.",
+   "pt": "Você vê o Vice-Presidente Bird."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a small nervous-looking man, wearing a food-stained suit.",
+   "pt": "Você vê um homem baixinho com cara de nervoso, vestindo um terno manchado de comida."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Here are some of our gallant troopers. What are you doing in the Vice-President's office?",
+   "pt": "Aqui temos alguns dos nossos valorosos soldados. O que está fazendo no gabinete do Vice-Presidente?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hello, trooper. What are you doing in the Vice-President's office?",
+   "pt": "Olá, soldado. O que está fazendo no gabinete do Vice-Presidente?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You look familiar. Have I spoken with you before? Well, no matter. Just what are you doing in the Vice-President's office?",
+   "pt": "A sua cara é familiar. Já falei com você antes? Bom, não importa. O que exatamente está fazendo no gabinete do Vice-Presidente?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "The what?",
+   "pt": "No quê?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Uh, I'm just on a routine patrol, uh, Sir.",
+   "pt": "Ahn, só estou numa patrulha de rotina, ahn, senhor."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm looking for intruders.",
+   "pt": "Estou procurando intrusos."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm just here to double-check on our secret plans.",
+   "pt": "Só vim conferir os nossos planos secretos."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm here to kill you.",
+   "pt": "Estou aqui para matar você."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Carry on then, trooper. Carry on. You lads are doing a great service. We are ready for any unforeseen event that may or may not occur.",
+   "pt": "Então prossiga, soldado. Prossiga. Vocês estão prestando um grande serviço. Estamos prontos para qualquer acontecimento imprevisto que possa ou não possa acontecer."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Uh, yes. Well, I better complete my patrol. Goodbye.",
+   "pt": "Ahn, sim. Bom, é melhor eu terminar a minha patrulha. Adeus."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hmm, tell me, how do you spell potato? With an 'E,' or without?",
+   "pt": "Hmm, me diga, como se escreve \"potato\"? Com \"E\" no final, ou sem?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Hmm, tell me, how do you spell subtle? With a 'B,' or without?",
+   "pt": "Hmm, me diga, como se escreve \"subtle\"? Com \"B\", ou sem?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hmm, tell me, how do you spell California? With a 'K,' or without?",
+   "pt": "Hmm, me diga, como se escreve \"California\"? Com \"K\", ou sem?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Hmm, tell me, how do you spell tomato? With an 'E,' or without?",
+   "pt": "Hmm, me diga, como se escreve \"tomato\"? Com \"E\" no final, ou sem?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hmm, tell me, how do you spell psycho? With a 'P,' or without?",
+   "pt": "Hmm, me diga, como se escreve \"psycho\"? Com \"P\", ou sem?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Uh, with.",
+   "pt": "Ahn, com."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Without, of course.",
+   "pt": "Sem, é claro."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Of course you do, of course. Any loyal citizen of these great United States would do the same.",
+   "pt": "Claro que sim, claro. Qualquer cidadão leal destes grandiosos Estados Unidos faria o mesmo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Why is that?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I've got work to do. Goodbye.",
+   "pt": "Tenho trabalho a fazer. Adeus."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Carry on, trooper. The future will be better tomorrow.",
+   "pt": "Prossiga, soldado. O futuro vai ser melhor amanhã."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What do you mean by that?",
+   "pt": "O que você quer dizer com isso?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Not for you it won't. I'm exterminating all pompous slugs in the Enclave and you're next.",
+   "pt": "Pra você não vai. Estou exterminando todas as lesmas pomposas do Enclave, e você é o próximo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Uh, yeah. Whatever. Goodbye.",
+   "pt": "Ahn, é. Que seja. Adeus."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "We have to work together because if we don't succeed, we run the risk of failure.",
+   "pt": "Temos que trabalhar juntos, porque, se não tivermos sucesso, corremos o risco de fracassar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Maybe your failure wouldn't be such a bad thing.",
+   "pt": "Talvez o seu fracasso não fosse uma coisa tão ruim."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Well, I better be going now.",
+   "pt": "Bom, é melhor eu ir andando."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You won't get away with it.",
+   "pt": "Você não vai se safar dessa."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "We'll just see about that.",
+   "pt": "É o que vamos ver."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Why not? ",
+   "pt": "Por que não? "
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "One word sums up probably the responsibility of any Vice President, and that one word is 'to be prepared.'",
+   "pt": "Uma palavra provavelmente resume a responsabilidade de qualquer Vice-Presidente, e essa palavra é \"estar preparado\"."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Just what are you prepared for?",
+   "pt": "E você está preparado exatamente para quê?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Isn't that three words? 'Preparedness' is one word. Isn't that what you meant?",
+   "pt": "Isso não são duas palavras? \"Preparo\" é uma palavra só. Não era isso que você queria dizer?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Perhaps that's best. Keep it brief. After all, verbosity leads to unclear, inarticulate things.",
+   "pt": "Talvez seja melhor assim. Ser breve. Afinal, a verbosidade leva a coisas pouco claras e desarticuladas."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Imagine that.",
+   "pt": "Imagine só."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I need to leave now. Goodbye.",
+   "pt": "Preciso ir agora. Adeus."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I mean that we don't want to go back to tomorrow, we want to go forward.",
+   "pt": "Quero dizer que não queremos voltar para o amanhã, queremos ir para a frente."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Isn't that the only way to go?",
+   "pt": "E não é o único jeito de ir?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Well you can't be too careful, after all, people that are really very weird can get into sensitive positions and have a tremendous impact on history.",
+   "pt": "Bom, todo cuidado é pouco, afinal, pessoas que são muito esquisitas de verdade podem chegar a posições delicadas e ter um impacto tremendo na história."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Yes, I can see that.",
+   "pt": "Sim, dá pra ver."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "What impact are you planning to have on history?",
+   "pt": "Que impacto você está planejando ter na história?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yes, I like that direction. I have made good judgements in the past. I have made good judgements in the future. So, by all means, let's go in that direction.",
+   "pt": "Sim, gosto dessa direção. Fiz bons julgamentos no passado. Fiz bons julgamentos no futuro. Então, sem dúvida, vamos nessa direção."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Uh, yes.",
+   "pt": "Ahn, sim."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I believe we are on an irreversible trend toward more freedom and democracy - but that could change.",
+   "pt": "Acredito que estamos numa tendência irreversível rumo a mais liberdade e democracia - mas isso pode mudar."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "The polluted environment of the Wastes could use a little freedom for a change.",
+   "pt": "O ambiente poluído dos Ermos bem que podia ter um pouco de liberdade, pra variar."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I can't take it any more. You've just got to be killed.",
+   "pt": "Não aguento mais. Você simplesmente precisa morrer."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Don't be silly. It isn't pollution that's harming the environment. It's the impurities in our air and water that are doing it.",
+   "pt": "Não diga bobagem. Não é a poluição que está prejudicando o meio ambiente. São as impurezas no nosso ar e na nossa água."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I really have to be going.",
+   "pt": "Preciso mesmo ir."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You wouldn't be so flippant about it if you were on the mainland.",
+   "pt": "Você não seria tão leviano se estivesse no continente."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Well, that's just the thing. The Enclave is a man-made island surrounded by water.",
+   "pt": "Bom, essa é justamente a questão. O Enclave é uma ilha artificial cercada de água."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "You think you're immune to what happens here. You're stuck on the same planet with the rest of us.",
+   "pt": "Você acha que é imune ao que acontece aqui. Você está no mesmo planeta que o resto de nós, sem saída."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Did you forget to add something to that statement? Like a point.",
+   "pt": "Você esqueceu de acrescentar alguma coisa a essa frase? Tipo um sentido."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I'm Vice-President Daniel Bird. Damn glad to meet you.",
+   "pt": "Sou o Vice-Presidente Daniel Bird. Um prazer danado conhecer você."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You're just another part of the whole problem here.",
+   "pt": "Você é só mais uma parte de todo o problema."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "You're a nutcase.",
+   "pt": "Você é doido de pedra."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I am not part of the problem. I am a Republican.",
+   "pt": "Eu não sou parte do problema. Eu sou republicano."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Like I said, part of the problem.",
+   "pt": "Como eu disse, parte do problema."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Ah, I see. Well, as you may know, I've long thought that it's time for the human race to enter the solar system.",
+   "pt": "Ah, entendo. Bom, como você deve saber, há muito tempo eu penso que é hora de a raça humana entrar no sistema solar."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Aren't we all ready in the…. Uh, to go *where*?",
+   "pt": "Mas nós já não estamos no... Ahn, ir pra *onde*?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "How would we do that?",
+   "pt": "Como a gente faria isso?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I think that maybe Mars would be nice because Mars is essentially in the same orbit... Mars is somewhat the same distance from the Sun, which is very important. We have seen pictures where there are canals, we believe, and water. If there is water, that means there is oxygen. If oxygen, that means we can breathe.",
+   "pt": "Acho que talvez Marte fosse uma boa, porque Marte fica essencialmente na mesma órbita... Marte fica mais ou menos à mesma distância do Sol, o que é muito importante. Já vimos fotos em que há canais, acreditamos, e água. Se há água, significa que há oxigênio. Se há oxigênio, significa que podemos respirar."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I didn't expect such a, uh, *complete* answer.",
+   "pt": "Eu não esperava uma resposta tão, ahn, *completa*."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You've lost your mind.",
+   "pt": "Você perdeu o juízo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "What a waste it is to lose one's mind. Or not to have a mind is being very wasteful. How true that is.",
+   "pt": "Que desperdício é perder o juízo. Ou não ter juízo é um grande desperdício. Como isso é verdade."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I'd say it's *usually* a waste. But, in your case I'm willing to make an exception.",
+   "pt": "Mas, no seu caso, dá pra abrir uma exceção."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "What the hell did you just say?",
+   "pt": "Que diabos você acabou de dizer?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "That's it. I've wasted enough time. Goodbye.",
+   "pt": "Chega. Já perdi tempo demais. Adeus."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "For NASA, space is still a high priority.",
+   "pt": "Para a NASA, o espaço continua sendo uma alta prioridade."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I see, and where would we be going then?",
+   "pt": "Entendo, e para onde iríamos então?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "That's not true, Republicans understand the importance of bondage between a mother and child. That's the key to the solution of all our problems-we need a return to family values.",
+   "pt": "Isso não é verdade, os Republicanos entendem a importância da servidão entre mãe e filho. Essa é a chave para a solução de todos os nossos problemas: precisamos de um retorno aos valores familiares."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "What you and the Enclave are up to has nothing to do with family values.",
+   "pt": "O que você e o Enclave estão tramando não tem nada a ver com valores familiares."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I stand by all the misstatements that I've made.",
+   "pt": "Eu mantenho todas as declarações equivocadas que já fiz."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Don't you understand, you'll create another holocaust if you continue.",
+   "pt": "Você não entende? Vai criar outro holocausto se continuar."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "You're quite mad. You do realize that don't you?",
+   "pt": "Você é completamente doido. Você sabe disso, não sabe?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "The Holocaust was an obscene period in our nation's history. I mean in this century's history. But we all lived in this century. I didn't live in this century.",
+   "pt": "O Holocausto foi um período obsceno da história da nossa nação. Quer dizer, da história deste século. Mas todos nós vivemos neste século. Eu não vivi neste século."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "You're a flipping loony.",
+   "pt": "Você é um maluco de carteirinha."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Someone's got to put you out of my misery. Say your prayers, Bird.",
+   "pt": "Alguém precisa acabar com o meu sofrimento acabando com você. Faça as suas preces, Bird."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "I've got to get out of here.",
+   "pt": "Preciso sair daqui."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "P-O-T-A-T-O-E",
+   "pt": "P-O-T-A-T-O-E"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "P-O-T-A-T-O",
+   "pt": "P-O-T-A-T-O"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "T-O-M-A-T-O-E",
+   "pt": "T-O-M-A-T-O-E"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "T-O-M-A-T-O",
+   "pt": "T-O-M-A-T-O"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Where did my two gallons of strawberry ice-cream go?",
+   "pt": "Onde foram parar os meus sete litros de sorvete de morango?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "The Caine is my ship. Mine, do you here me?",
+   "pt": "O Caine é o meu navio. Meu, está me ouvindo?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "You're all against me, aren't you? Aren't you?",
+   "pt": "Vocês estão todos contra mim, não estão? Não estão?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Fast as fast can be, they won't catch me.",
+   "pt": "Corro o mais rápido que dá, e ninguém vai me pegar."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Pretty, pretty.",
+   "pt": "Bonito, bonito."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Shiny.",
+   "pt": "Brilhante."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "No, mommy, I didn't do it. Don't hit me again!",
+   "pt": "Não, mamãe, não fui eu. Não me bata de novo!"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Mother! Where are you mother?",
+   "pt": "Mãe! Cadê você, mãe?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "I don't want to be the patient this time.",
+   "pt": "Desta vez eu não quero ser o paciente."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "No, not the needles, anything but the needles.",
+   "pt": "Não, agulha não, qualquer coisa menos agulha."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "No, no, uh-uh, no. Nooooo!",
+   "pt": "Não, não, nã-não, não. Nãããão!"
+  }
+ ]
+}

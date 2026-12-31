@@ -1,0 +1,894 @@
+{
+ "arquivo": "DIALOG/NCMCGEE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an elderly man.",
+   "pt": "Você vê um homem idoso."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Old Man McGee.",
+   "pt": "Você vê o Velho McGee."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "You see an elderly man. He looks angry and is mumbling to himself.",
+   "pt": "Você vê um homem idoso. Ele parece zangado e resmunga sozinho."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "You see Old Man McGee. He looks angry and is mumbling to himself.",
+   "pt": "Você vê o Velho McGee. Ele parece zangado e resmunga sozinho."
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "You sumabitch! Ye took all o' me luck!",
+   "pt": "Seu fidumaégua! Ocê levô toda a minha sorte!"
+  },
+  {
+   "i": 5,
+   "n": 201,
+   "som": "",
+   "en": "I'll kill you! Take this, ye raider!",
+   "pt": "Vou te matá! Toma essa, seu saqueadô!"
+  },
+  {
+   "i": 6,
+   "n": 202,
+   "som": "",
+   "en": "Think I ain't got the sand, whippersnapper? C'mon then!",
+   "pt": "Tá achando que num tenho fibra, fedelho? Então vem!"
+  },
+  {
+   "i": 7,
+   "n": 203,
+   "som": "",
+   "en": "Dog and son uva dog!",
+   "pt": "Cachorro e fio duma cachorra!"
+  },
+  {
+   "i": 8,
+   "n": 204,
+   "som": "",
+   "en": "I'll knock the wind outta you, shove it back in, then kick it outta ye again.",
+   "pt": "Vou te tirá o fôlego, enfiá ele de volta, e depois chutá ele pra fora de novo."
+  },
+  {
+   "i": 9,
+   "n": 205,
+   "som": "",
+   "en": "You want some of Old McGee, whippersnapper?",
+   "pt": "Quer um pouco do Véio McGee, fedelho?"
+  },
+  {
+   "i": 10,
+   "n": 206,
+   "som": "",
+   "en": "I got yer number, you little cocksucker.",
+   "pt": "Já saquei a tua, seu boqueteiro de merda."
+  },
+  {
+   "i": 11,
+   "n": 207,
+   "som": "",
+   "en": "I'm gonna whale the holy, howling tar outta you.",
+   "pt": "Vou te descê a lenha até ocê uivá."
+  },
+  {
+   "i": 12,
+   "n": 208,
+   "som": "",
+   "en": "You want some of me, that it? I'll fix your wagon.",
+   "pt": "Quer um pouco de mim, é isso? Vou te dá um jeito."
+  },
+  {
+   "i": 13,
+   "n": 209,
+   "som": "",
+   "en": "I'm gonna cut the fig off you, fella.",
+   "pt": "Vou te arrancá o couro, camarada."
+  },
+  {
+   "i": 14,
+   "n": 210,
+   "som": "",
+   "en": "I'm gonna geld you like a brahmin.",
+   "pt": "Vou te capá que nem um brahmin."
+  },
+  {
+   "i": 15,
+   "n": 225,
+   "som": "",
+   "en": "You sodabottle whore! Ye done stole mah luck!",
+   "pt": "Sua puta de garrafa! Ocê robô a minha sorte!"
+  },
+  {
+   "i": 16,
+   "n": 226,
+   "som": "",
+   "en": "I got yer number, you little slut.",
+   "pt": "Já saquei a tua, sua vagabundinha."
+  },
+  {
+   "i": 17,
+   "n": 227,
+   "som": "",
+   "en": "Yer lookin' to catch my fist, girlie?",
+   "pt": "Tá querendo levá um murro, mocinha?"
+  },
+  {
+   "i": 18,
+   "n": 228,
+   "som": "",
+   "en": "Gonna smack you up, girlie.",
+   "pt": "Vou te dá uns tapa, mocinha."
+  },
+  {
+   "i": 19,
+   "n": 235,
+   "som": "",
+   "en": "Goddurn piece o' brahmin shit!",
+   "pt": "Pedaço de bosta de brahmin dos diabo!"
+  },
+  {
+   "i": 20,
+   "n": 236,
+   "som": "",
+   "en": "Friggin' one-armed raider! Pay ol' McGee!",
+   "pt": "Bandido maneta da peste! Paga o véio McGee!"
+  },
+  {
+   "i": 21,
+   "n": 237,
+   "som": "",
+   "en": "Stop holdin out on ol' McGee, darling…",
+   "pt": "Para de segurá o do véio McGee, benzinho..."
+  },
+  {
+   "i": 22,
+   "n": 238,
+   "som": "",
+   "en": "House's gainst me again!",
+   "pt": "A casa tá contra mim de novo!"
+  },
+  {
+   "i": 23,
+   "n": 239,
+   "som": "",
+   "en": "C'mon now, girl, be good to McGee now…",
+   "pt": "Vamo lá, menina, seja boazinha com o McGee..."
+  },
+  {
+   "i": 24,
+   "n": 240,
+   "som": "",
+   "en": "Give me sum luv, sweetheart.",
+   "pt": "Me dá um carinho, docinho."
+  },
+  {
+   "i": 25,
+   "n": 241,
+   "som": "",
+   "en": "I done ast you fer the payoff, c'mon now!",
+   "pt": "Já pedi o pagamento, vamo logo!"
+  },
+  {
+   "i": 26,
+   "n": 242,
+   "som": "",
+   "en": "Jest one more pull…",
+   "pt": "Só mais uma puxada..."
+  },
+  {
+   "i": 27,
+   "n": 243,
+   "som": "",
+   "en": "Gonna GIT my goddurn chips, iffen it takes all year…",
+   "pt": "Vou PEGÁ minhas ficha dos diabo, nem que leve o ano todo..."
+  },
+  {
+   "i": 28,
+   "n": 244,
+   "som": "",
+   "en": "Pox on yore hide, ye one-armed bandit!",
+   "pt": "Praga no teu couro, seu caça-níquel maneta!"
+  },
+  {
+   "i": 29,
+   "n": 245,
+   "som": "",
+   "en": "Mebbe I has a chanst today…",
+   "pt": "Quem sabe hoje eu tenho uma chance..."
+  },
+  {
+   "i": 30,
+   "n": 246,
+   "som": "",
+   "en": "Tomorry's got to have a pretter face.",
+   "pt": "O manhã tem que tê a cara mais bonita."
+  },
+  {
+   "i": 31,
+   "n": 247,
+   "som": "",
+   "en": "Today's I gonna win. Lady Luck sez it's nigh-on certain.",
+   "pt": "Hoje eu vou ganhá. A Dona Sorte diz que é quase certo."
+  },
+  {
+   "i": 32,
+   "n": 248,
+   "som": "",
+   "en": "::Bangs machine::",
+   "pt": "::Bate na máquina::"
+  },
+  {
+   "i": 33,
+   "n": 255,
+   "som": "",
+   "en": "Touch my machine again, and ah'll see yer hide rottin' in Golgotha.",
+   "pt": "Mexe na minha máquina de novo, e eu vejo teu couro apodrecê no Golgotha."
+  },
+  {
+   "i": 34,
+   "n": 256,
+   "som": "",
+   "en": "You jest better stay the hell away from my machine, if you know what's good fer you...",
+   "pt": "É melhor ocê ficá longe da minha máquina, se sabe o que é bom pra ocê..."
+  },
+  {
+   "i": 35,
+   "n": 260,
+   "som": "",
+   "en": "Dammit! Ah'm broke again!",
+   "pt": "Diacho! Tô liso de novo!"
+  },
+  {
+   "i": 36,
+   "n": 261,
+   "som": "",
+   "en": "House's gainst me again!",
+   "pt": "A casa tá contra mim de novo!"
+  },
+  {
+   "i": 37,
+   "n": 262,
+   "som": "",
+   "en": "Need ta git some more chips…",
+   "pt": "Tenho que arrumá mais umas ficha..."
+  },
+  {
+   "i": 38,
+   "n": 263,
+   "som": "",
+   "en": "Goddurn machine! Keeps taking all my chips…",
+   "pt": "Máquina dos diabo! Fica engolindo todas as minha ficha..."
+  },
+  {
+   "i": 39,
+   "n": 270,
+   "som": "",
+   "en": "You done have my apology, stranger.  Luck be with ya.",
+   "pt": "Peço desculpa, visitante.  Que a sorte te acompanhe."
+  },
+  {
+   "i": 40,
+   "n": 271,
+   "som": "",
+   "en": "Sorry I lost my temper. Desert sun makes a man say some damn awful things.",
+   "pt": "Desculpa que perdi a cabeça. O sol do deserto faz a gente dizê umas coisa feia."
+  },
+  {
+   "i": 41,
+   "n": 272,
+   "som": "",
+   "en": "::Tips an imaginary hat::",
+   "pt": "::Toca um chapéu imaginário::"
+  },
+  {
+   "i": 42,
+   "n": 275,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 43,
+   "n": 276,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 44,
+   "n": 277,
+   "som": "",
+   "en": "You! You the one who done hit the jackpot on MY machine! The one I been playing fer *five goddamnable years*\r\n and ain't never got one goddurn chip outta it!",
+   "pt": "Ocê! É ocê que ganhou o prêmio na MINHA máquina! A que eu venho jogando há *cinco ano maldito* e nunca tirei uma ficha dos diabo!"
+  },
+  {
+   "i": 45,
+   "n": 278,
+   "som": "",
+   "en": "Ernnhh?",
+   "pt": "Hãnnn?"
+  },
+  {
+   "i": 46,
+   "n": 279,
+   "som": "",
+   "en": "Now, hold --",
+   "pt": "Agora, peraí..."
+  },
+  {
+   "i": 47,
+   "n": 285,
+   "som": "",
+   "en": "I pumped all me life savings inta that one-armed little slut and she ain't even give me the\r\n time o' day. Then YOU come along n' take it all! ",
+   "pt": "Enfiei a economia da minha vida toda naquela vagabundinha maneta e ela nem me dava bom-dia. Aí chega OCÊ e leva tudo! "
+  },
+  {
+   "i": 48,
+   "n": 286,
+   "som": "",
+   "en": "I got yer number, you little cocksucker!",
+   "pt": "Já saquei a tua, seu boqueteiro de merda!"
+  },
+  {
+   "i": 49,
+   "n": 287,
+   "som": "",
+   "en": "I got yer number, you little dimestore slut!",
+   "pt": "Já saquei a tua, sua vagabundinha de dez centavo!"
+  },
+  {
+   "i": 50,
+   "n": 288,
+   "som": "",
+   "en": "Hunh? Little koksuker? Me BIG koksucker",
+   "pt": "Hã? Pequeno boqueteiro? Mim GRANDE boqueteiro"
+  },
+  {
+   "i": 51,
+   "n": 289,
+   "som": "",
+   "en": "Hunh? Where slut? Me have dime",
+   "pt": "Hã? Cadê vagabunda? Mim ter moeda"
+  },
+  {
+   "i": 52,
+   "n": 290,
+   "som": "",
+   "en": "No me koksucker. Me ",
+   "pt": "Não mim boqueteiro. Mim "
+  },
+  {
+   "i": 53,
+   "n": 291,
+   "som": "",
+   "en": "No me slut. Me ",
+   "pt": "Não mim vagabunda. Mim "
+  },
+  {
+   "i": 54,
+   "n": 292,
+   "som": "",
+   "en": "Calm down, Mr. McGee. Can we talk about this?",
+   "pt": "Calma, Sr. McGee. Podemos conversar sobre isso?"
+  },
+  {
+   "i": 55,
+   "n": 293,
+   "som": "",
+   "en": "Calm down now, sir. Can we talk about this?",
+   "pt": "Calma, senhor. Podemos conversar sobre isso?"
+  },
+  {
+   "i": 56,
+   "n": 294,
+   "som": "",
+   "en": "Look, I won the money square and fair.",
+   "pt": "Olha, eu ganhei o dinheiro honestamente."
+  },
+  {
+   "i": 57,
+   "n": 295,
+   "som": "",
+   "en": "Hold on a minute. How about I give you the money I won?",
+   "pt": "Espere um minuto. Que tal se eu te der o dinheiro que ganhei?"
+  },
+  {
+   "i": 58,
+   "n": 296,
+   "som": "",
+   "en": "Cocksucker? COCKSUCKER?! Gramps, you're gonna need surgery to get my boot outta your ass.",
+   "pt": "Boqueteiro? BOQUETEIRO?! Vovô, você vai precisar de cirurgia pra tirar a minha bota do rabo."
+  },
+  {
+   "i": 59,
+   "n": 297,
+   "som": "",
+   "en": "Slut? SLUT? Gramps, you're gonna need surgery to get my boot outta your ass.",
+   "pt": "Vagabunda? VAGABUNDA? Vovô, você vai precisar de cirurgia pra tirar a minha bota do rabo."
+  },
+  {
+   "i": 60,
+   "n": 298,
+   "som": "",
+   "en": "Whatever. I'm leaving.",
+   "pt": "Tanto faz. Estou indo."
+  },
+  {
+   "i": 61,
+   "n": 305,
+   "som": "",
+   "en": "Talk?! TALK?! What in HELL do we have to talk about, you goddamned thief!",
+   "pt": "Conversá?! CONVERSÁ?! Que DIABO a gente tem pra conversá, seu ladrão maldito!"
+  },
+  {
+   "i": 62,
+   "n": 307,
+   "som": "",
+   "en": "Look, I won the money square and fair, gramps. Don't like it? That's YOUR problem.",
+   "pt": "Olha, eu ganhei o dinheiro honestamente, vovô. Não gostou? Problema SEU."
+  },
+  {
+   "i": 63,
+   "n": 309,
+   "som": "",
+   "en": "Thief? Gramps, you better watch your tongue before I shove it down your throat.",
+   "pt": "Ladrão? Vovô, é melhor cuidar da língua antes que eu a enfie goela abaixo."
+  },
+  {
+   "i": 64,
+   "n": 310,
+   "som": "",
+   "en": "Forget it then. I'm leaving.",
+   "pt": "Então esquece. Estou indo."
+  },
+  {
+   "i": 65,
+   "n": 315,
+   "som": "",
+   "en": "Boy, we ain't gonna talk about SHIT. Only thing yer gonna be doin' is catching bullets.",
+   "pt": "Moleque, a gente não vai conversá PORRA nenhuma. A única coisa que ocê vai fazê é pegá bala."
+  },
+  {
+   "i": 66,
+   "n": 316,
+   "som": "",
+   "en": "Girlie, we ain't gonna talk about SHIT. Only thing yer gonna be doin' is catching bullets.",
+   "pt": "Mocinha, a gente não vai conversá PORRA nenhuma. A única coisa que ocê vai fazê é pegá bala."
+  },
+  {
+   "i": 67,
+   "n": 317,
+   "som": "",
+   "en": "(Reaches for his rifle, clutches air) Eh? Where the hell is my rifle…?",
+   "pt": "(Vai pegar o rifle e agarra o ar.) Hein? Cadê o meu rifle, diacho...?"
+  },
+  {
+   "i": 68,
+   "n": 318,
+   "som": "",
+   "en": "Let me show you...",
+   "pt": "Deixa eu te mostrar..."
+  },
+  {
+   "i": 69,
+   "n": 325,
+   "som": "",
+   "en": "Square and fair, my lily white ASS! Boy, you gone and done signed yore own death warrant!",
+   "pt": "Honestamente, uma OVA! Moleque, ocê acaba de assiná a própria sentença de morte!"
+  },
+  {
+   "i": 70,
+   "n": 326,
+   "som": "",
+   "en": "Square and fair, my lily white ASS! Girlie, you gone and done signed yore own death warrant!",
+   "pt": "Honestamente, uma OVA! Mocinha, ocê acaba de assiná a própria sentença de morte!"
+  },
+  {
+   "i": 71,
+   "n": 335,
+   "som": "",
+   "en": "What? (Blinks) You talkin' about givin' me my winnings back? All 473 chips?",
+   "pt": "Quê? (Pisca.) Ocê tá falando de devolvê os meus ganho? Todas as 473 ficha?"
+  },
+  {
+   "i": 72,
+   "n": 336,
+   "som": "",
+   "en": "Uh, how about 250 chips?",
+   "pt": "Ahn, que tal 250 fichas?"
+  },
+  {
+   "i": 73,
+   "n": 337,
+   "som": "",
+   "en": "Sure. All 473 chips. Here ya go.",
+   "pt": "Claro. Todas as 473 fichas. Toma."
+  },
+  {
+   "i": 74,
+   "n": 338,
+   "som": "",
+   "en": "Well, I can't yet. I don't have that much on me.",
+   "pt": "Bom, ainda não dá. Não tenho tudo isso comigo."
+  },
+  {
+   "i": 75,
+   "n": 339,
+   "som": "",
+   "en": "Forget it. I'm leaving.",
+   "pt": "Esquece. Estou indo."
+  },
+  {
+   "i": 76,
+   "n": 345,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 77,
+   "n": 346,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 78,
+   "n": 347,
+   "som": "",
+   "en": "Hmmmmmm. Wahl, now…that ain't nowhere near what I lost to that machine, but that don't\r\n sound like too bad a deal to me. ",
+   "pt": "Hmmmmmm. Óia, então... isso num chega nem perto do que perdi naquela máquina, mas num parece um mau negócio, não. "
+  },
+  {
+   "i": 79,
+   "n": 348,
+   "som": "",
+   "en": "All right then, boy. 250 chips, and that'll settle things jest fine.",
+   "pt": "Tá certo então, moleque. 250 ficha, e tá tudo resolvido direitinho."
+  },
+  {
+   "i": 80,
+   "n": 349,
+   "som": "",
+   "en": "All right then, girlie. 250 chips, and that'll settle things jest fine.",
+   "pt": "Tá certo então, mocinha. 250 ficha, e tá tudo resolvido direitinho."
+  },
+  {
+   "i": 81,
+   "n": 350,
+   "som": "",
+   "en": "All right then.",
+   "pt": "Tudo bem, então."
+  },
+  {
+   "i": 82,
+   "n": 355,
+   "som": "",
+   "en": "No dice, boy. I'm a-taking my winnings back right now.",
+   "pt": "Nem pensá, moleque. Vou pegá os meus ganho de volta agora mesmo."
+  },
+  {
+   "i": 83,
+   "n": 356,
+   "som": "",
+   "en": "No dice, girlie. I'm a-taking my winnings back right now.",
+   "pt": "Nem pensá, mocinha. Vou pegá os meus ganho de volta agora mesmo."
+  },
+  {
+   "i": 84,
+   "n": 365,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 85,
+   "n": 366,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 86,
+   "n": 367,
+   "som": "",
+   "en": "(Blinks as chips change hands) Well, now...hell, I don't know what to say. ",
+   "pt": "(Pisca enquanto as fichas mudam de mão.) Bom, óia... diacho, num sei o que dizê. "
+  },
+  {
+   "i": 87,
+   "n": 368,
+   "som": "",
+   "en": "That was mighty kind of you, boy...er, mister. I…",
+   "pt": "Foi muita bondade sua, menino... é, senhor. Eu..."
+  },
+  {
+   "i": 88,
+   "n": 369,
+   "som": "",
+   "en": "That was mighty kind of you, girlie...er, miss. I…",
+   "pt": "Foi muita bondade sua, menina... é, moça. Eu..."
+  },
+  {
+   "i": 89,
+   "n": 370,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Pois não?"
+  },
+  {
+   "i": 90,
+   "n": 375,
+   "som": "",
+   "en": "Don't you DARE turn yore back on me, boy!",
+   "pt": "Num se ATREVA a me dá as costa, moleque!"
+  },
+  {
+   "i": 91,
+   "n": 376,
+   "som": "",
+   "en": "Don't you DARE turn yore back on me, girlie!",
+   "pt": "Num se ATREVA a me dá as costa, mocinha!"
+  },
+  {
+   "i": 92,
+   "n": 385,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 93,
+   "n": 386,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 94,
+   "n": 387,
+   "som": "",
+   "en": "Eh? What do you want, boy?",
+   "pt": "Hein? Que que ocê qué, moleque?"
+  },
+  {
+   "i": 95,
+   "n": 388,
+   "som": "",
+   "en": "Eh? What do you want, girlie?",
+   "pt": "Hein? Que que ocê qué, mocinha?"
+  },
+  {
+   "i": 96,
+   "n": 389,
+   "som": "",
+   "en": "Eh? What in damnation ye be wantin' now, boy?",
+   "pt": "Hein? Que diacho ocê qué agora, moleque?"
+  },
+  {
+   "i": 97,
+   "n": 390,
+   "som": "",
+   "en": "Eh? What in damnation ye be wantin' now, girlie?",
+   "pt": "Hein? Que diacho ocê qué agora, mocinha?"
+  },
+  {
+   "i": 98,
+   "n": 391,
+   "som": "",
+   "en": "Who you",
+   "pt": "Quem tu"
+  },
+  {
+   "i": 99,
+   "n": 392,
+   "som": "",
+   "en": " wanna play machine",
+   "pt": " quer jogar máquina"
+  },
+  {
+   "i": 100,
+   "n": 393,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 101,
+   "n": 394,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 102,
+   "n": 395,
+   "som": "",
+   "en": "What are you doing?",
+   "pt": "O que está fazendo?"
+  },
+  {
+   "i": 103,
+   "n": 396,
+   "som": "",
+   "en": "Mind if I give it a pull?",
+   "pt": "Se importa se eu der uma puxada?"
+  },
+  {
+   "i": 104,
+   "n": 397,
+   "som": "",
+   "en": "Nothing. Sorry to bother you.",
+   "pt": "Nada. Desculpe incomodar."
+  },
+  {
+   "i": 105,
+   "n": 405,
+   "som": "",
+   "en": "(A series of symbols roll by on the slot machine, and there is a *bzzzzt*) Dammmit!\r\n Stubborn machine! I'm gonna get my chips back anyday now…",
+   "pt": "(Uma série de símbolos gira no caça-níquel, e vem um *bzzzzt*.) Diaaacho! Máquina teimosa! Qualqué dia desses vou pegá minhas ficha de volta..."
+  },
+  {
+   "i": 106,
+   "n": 407,
+   "som": "",
+   "en": " go now! By-yye",
+   "pt": " ir agora! Tchaaau"
+  },
+  {
+   "i": 107,
+   "n": 409,
+   "som": "",
+   "en": "Uh…how long have you been doing this?",
+   "pt": "Ahn... há quanto tempo está fazendo isso?"
+  },
+  {
+   "i": 108,
+   "n": 410,
+   "som": "",
+   "en": "Nevermind. Sorry to bother you.",
+   "pt": "Deixa pra lá. Desculpe incomodar."
+  },
+  {
+   "i": 109,
+   "n": 415,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 110,
+   "n": 416,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 111,
+   "n": 417,
+   "som": "",
+   "en": "Close now to five years…I reckon anyday now this machine's gotta break, and when it DOES…\r\n Paydirt! Heh-heh!",
+   "pt": "Vai fazê cinco ano... acho que qualqué dia desses essa máquina tem que quebrá, e quando quebrá... Mina de ouro! He-he!"
+  },
+  {
+   "i": 112,
+   "n": 418,
+   "som": "",
+   "en": "Uh, good luck to you then.",
+   "pt": "Ahn, boa sorte pra você então."
+  },
+  {
+   "i": 113,
+   "n": 419,
+   "som": "",
+   "en": "Greeeeeat. Talk to you later then.",
+   "pt": "Ótimo. A gente se fala depois então."
+  },
+  {
+   "i": 114,
+   "n": 425,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 115,
+   "n": 426,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 116,
+   "n": 427,
+   "som": "",
+   "en": "(Sneers) Let you touch my machine? N' Jinx mah luck?! Hell, no! Git outta here!",
+   "pt": "(Cara de desprezo.) Deixá ocê mexê na minha máquina? E me dá azar?! Nem que a vaca tussa! Some daqui!"
+  },
+  {
+   "i": 117,
+   "n": 428,
+   "som": "",
+   "en": "All right then...",
+   "pt": "Tudo bem, então..."
+  },
+  {
+   "i": 118,
+   "n": 435,
+   "som": "",
+   "en": "Damn slobberin' retard! I'm taking that money back right now!",
+   "pt": "Anta babona dos diabo! Vou pegá aquele dinheiro de volta agora!"
+  },
+  {
+   "i": 119,
+   "n": 445,
+   "som": "",
+   "en": "Looks like I'll be taking my money off yer corpse then, boy! Get ready ta eat lead!",
+   "pt": "Parece que vou tirá meu dinheiro do teu cadáver então, moleque! Se prepara pra comê chumbo!"
+  },
+  {
+   "i": 120,
+   "n": 446,
+   "som": "",
+   "en": "Looks like I'll be taking my money off yer corpse then, girlie! Get ready ta eat lead!",
+   "pt": "Parece que vou tirá meu dinheiro do teu cadáver então, mocinha! Se prepara pra comê chumbo!"
+  },
+  {
+   "i": 121,
+   "n": 455,
+   "som": "",
+   "en": "I pumped alla me life savings inta that one-armed little slut and she ain't even give me\r\n the time o' day. Then YOU come along and take it all!",
+   "pt": "Enfiei a economia da minha vida toda naquela vagabundinha maneta e ela nem me dava bom-dia. Aí chega OCÊ e leva tudo!"
+  },
+  {
+   "i": 122,
+   "n": 465,
+   "som": "",
+   "en": "Desert sun can make a man say sum downright terrible things, and you done have my apology\r\n right here and now. (Tips an imaginary hat respectfully.) ",
+   "pt": "O sol do deserto faz a gente dizê umas coisa muito feia, e peço desculpa aqui e agora. (Toca um chapéu imaginário em sinal de respeito.) "
+  },
+  {
+   "i": 123,
+   "n": 466,
+   "som": "",
+   "en": "Luck be with you, mister.",
+   "pt": "Que a sorte te acompanhe, senhor."
+  },
+  {
+   "i": 124,
+   "n": 467,
+   "som": "",
+   "en": "Luck be with you, miss.",
+   "pt": "Que a sorte te acompanhe, moça."
+  },
+  {
+   "i": 125,
+   "n": 468,
+   "som": "",
+   "en": "All right then. Apology accepted.",
+   "pt": "Tudo bem, então. Desculpas aceitas."
+  },
+  {
+   "i": 126,
+   "n": 1290,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  }
+ ]
+}

@@ -1,0 +1,817 @@
+{
+ "arquivo": "DIALOG/VCGATGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of the Vault City gate guards.",
+   "pt": "Você vê alguém da guarda do portão de Vault City."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a diligent-looking guard. The guard is wearing metal armor and carrying a powerful-looking shotgun.",
+   "pt": "Você vê alguém da guarda, com ar diligente, usando armadura de metal e carregando uma espingarda de aparência potente."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Hey! Get away from there!",
+   "pt": "Ei! Sai daí!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "We warned you once...",
+   "pt": "A gente já avisou uma vez..."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hey! It's the one who defeated the Enclave. Open the gate.",
+   "pt": "Ei! É quem derrotou o Enclave. Abram o portão."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Good day, Captain.",
+   "pt": "Bom dia, Comandante."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Sir. It's good to see you, sir.",
+   "pt": "Que satisfação ver você por aqui."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Sir, yes, sir!",
+   "pt": "Positivo e operante!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Vault City prevails, Captain.",
+   "pt": "Vault City prevalece, Comandante."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "My apologies, Citizen, but ghouls are not permitted inside Vault City.",
+   "pt": "Peço desculpas, mas necróticos não têm permissão pra entrar em Vault City."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "My apologies, Citizen, but mutants are not permitted inside Vault City.",
+   "pt": "Peço desculpas, mas mutantes não têm permissão pra entrar em Vault City."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "That ghoul had better step away from the gate. Now.",
+   "pt": "É melhor esse necrótico se afastar do portão. Já."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "That mutant had better step away from the gate. Now.",
+   "pt": "É melhor esse mutante se afastar do portão. Já."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Good day, Citizen.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Good to see you, Citizen.",
+   "pt": "Bom te ver."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Vault City prevails, Citizen.",
+   "pt": "Vault City prevalece."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Get out of here.",
+   "pt": "Saia daqui."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Get lost.",
+   "pt": "Some daqui."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Got a problem? Or are you looking for one?",
+   "pt": "Algum problema? Ou está atrás de um?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I don't want to have to hurt you.",
+   "pt": "Não quero ter que te machucar."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You're cleared to enter. Head on in.",
+   "pt": "Sua entrada está liberada. Pode seguir."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Good day, traveler.",
+   "pt": "Bom dia e boa jornada."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Welcome back.",
+   "pt": "Que bom que voltou."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Your battle against the Enclave impressed even the First Citizen.",
+   "pt": "A sua batalha contra o Enclave impressionou até a Primeira Cidadã."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I heard you've traveled as far south as San Francisco. Is that true?",
+   "pt": "Ouvi dizer que você viajou até San Francisco, lá no sul. É verdade?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Is it true that the U.S. was still fighting the war?",
+   "pt": "É verdade que os Estados Unidos ainda estavam em guerra?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You should catalog your travels in the Vault City computer.",
+   "pt": "Você devia catalogar as suas viagens no computador de Vault City."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You're welcome to stay in Vault City as long as you want.",
+   "pt": "Pode ficar em Vault City o tempo que quiser."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You should catalog your exploits against the Enclave and put it on the List Server.",
+   "pt": "Você devia catalogar os seus feitos contra o Enclave e colocar no Servidor de Listas."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No ghouls are allowed in Vault City. Get that... thing out of here. Now.",
+   "pt": "Nada de necróticos em Vault City. Tira essa... coisa daqui. Já."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "No mutants are allow in Vault City. Get that... thing out of here. Now.",
+   "pt": "Nada de mutantes em Vault City. Tira essa... coisa daqui. Já."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Stop right there, friend. No one is allowed past this point without proper authorization.",
+   "pt": "Parado aí. Ninguém passa deste ponto sem a devida autorização."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Propa uh-zat-shun?",
+   "pt": "Devida u-to-ri-za-são?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sair arrastando os pés"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Proper authorization?",
+   "pt": "Devida autorização?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Never mind, then.",
+   "pt": "Então deixa pra lá."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Looks like we got another victim of the Outworlder inbreeding here... look, dim, get out of here before you get hurt, all right?",
+   "pt": "Parece que temos mais uma vítima da consanguinidade de gente de fora... olha, cabeça de vento, some daqui antes que se machuque, tá?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "ME NO GOH!",
+   "pt": "MIM NÃO IRR!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sair arrastando os pés"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yes, \"proper authorization.\"",
+   "pt": "Sim, \"devida autorização\"."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "If you want to get into Vault City, you need to speak to Wallace, Head of Customs. He can issue you a Day Pass.",
+   "pt": "Se quiser entrar em Vault City, precisa falar com o Wallace, Chefe da Alfândega. Ele pode emitir um Passe Diário."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Where can I find Wallace?",
+   "pt": "Onde encontro o Wallace?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "A Day Pass? What's that?",
+   "pt": "Passe Diário? O que é isso?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Wallace is in the Customs building right over there. ",
+   "pt": "O Wallace está no prédio da Alfândega, bem ali. "
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Now move along. I don't have time to talk to Outworlders.",
+   "pt": "Agora circulando. Não tenho tempo pra conversar com gente de fora."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "What's a Day Pass?",
+   "pt": "O que é um Passe Diário?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Thanks for your time. Goodbye.",
+   "pt": "Valeu pelo seu tempo. Adeus."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "A Day Pass'll get you into our city...if you've got business here. ",
+   "pt": "Um Passe Diário te dá entrada na nossa cidade... se você tiver assunto aqui. "
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Now move along. I don't have time to talk to Outworlders.",
+   "pt": "Agora circulando. Não tenho tempo pra conversar com gente de fora."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Where can I find Wallace?",
+   "pt": "Onde encontro o Wallace?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Thanks for your time. Goodbye.",
+   "pt": "Valeu pelo seu tempo. Adeus."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You need a Day Pass to get into the city.",
+   "pt": "Precisa de um Passe Diário pra entrar na cidade."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Get a Day Pass and I'll let you in.",
+   "pt": "Arranje um Passe Diário e eu deixo você entrar."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Keep away from the Gate.",
+   "pt": "Fique longe do portão."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "No loitering.",
+   "pt": "Proibido vadiar."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Do you have a Day Pass?",
+   "pt": "Você tem um Passe Diário?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "No, I don't.",
+   "pt": "Não, não tenho."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "No, but I am a Citizen.",
+   "pt": "Não, mas tenho cidadania."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "How *dare* you question me?! I'm a Citizen! Here are my papers!",
+   "pt": "Como *ousa* me questionar?! Tenho cidadania! Aqui estão os meus documentos!"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "A Citizen, huh? Let me see your papers.",
+   "pt": "Cidadania, é? Deixa eu ver os seus documentos."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Eh... I don't have them on me.",
+   "pt": "Ãh... não estou com eles aqui."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Okay, here you go.",
+   "pt": "Tá bom, toma."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Uh, what I meant was, how do I go about getting Citizenship?",
+   "pt": "Ãhn, o que eu quis dizer foi: como faço pra conseguir cidadania?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "My apologies, Citizen. I didn't mean to offend you. You have clearance to enter.",
+   "pt": "Peço desculpas. Não quis ofender. Sua entrada está liberada."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Very well.",
+   "pt": "Muito bem."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Look, \"Citizen,\" you need a Day Pass to get in here, all right? Don't try to trick me again.",
+   "pt": "Olha, com ou sem \"cidadania\", você precisa de um Passe Diário pra entrar aqui, tá? Não tente me enganar de novo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "(Leave.)",
+   "pt": "(Ir embora.)"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Hmmmnn... these look legit. Funny, I don't recall ever seeing you around before.",
+   "pt": "Hmmmnn... parecem legítimos. Engraçado, não lembro de ter visto você por aqui antes."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Well, perhaps you should be more observant. I have an appointment with the First Citizen, and he's expecting me.",
+   "pt": "Bem, talvez você devesse observar melhor. Tenho hora marcada com a Primeira Cidadã, e ela me espera."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I hope you'll remember me next time.",
+   "pt": "Espero que se lembre de mim da próxima vez."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Why, yes, I hold Citizenship in all of the vaults.",
+   "pt": "Ora, claro, tenho cidadania em todos os refúgios."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "We must have missed each other. I'm pleased to make your acquaintance.",
+   "pt": "A gente deve ter se desencontrado. É um prazer conhecer você."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Oh, is that so? Look, I don't know who you are, but you're no Citizen. Give me those papers and get out of here. You want in, you're going to have to get a Day Pass from Wallace like everyone else.",
+   "pt": "Ah, é? Olha, não sei quem você é, mas cidadania você não tem. Me dá esses documentos e some daqui. Se quer entrar, vai ter que pegar um Passe Diário com o Wallace, como todo mundo."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You want these papers? Come get them!",
+   "pt": "Quer estes documentos? Vem pegar!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Where can I find Wallace?",
+   "pt": "Onde encontro o Wallace?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "All right. Goodbye.",
+   "pt": "Tudo bem. Adeus."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Well, all right, you're cleared to enter. Vault City prevails, Citizen.",
+   "pt": "Então tudo certo, sua entrada está liberada. Vault City prevalece."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Uh, yes... Vault City prevails, Citizen.",
+   "pt": "Ãhn, sim... Vault City prevalece."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Day Pass, please.",
+   "pt": "Passe Diário, por favor."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Here you go.",
+   "pt": "Aqui está."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I don't need a Day Pass. I'm a Citizen.",
+   "pt": "Não preciso de Passe Diário. Tenho cidadania."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I was just stopping by to see how you were doing.",
+   "pt": "Só passei pra ver como você estava."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I don't have time for small talk, all right? Now get out of here.",
+   "pt": "Não tenho tempo pra conversa fiada, tá? Agora some daqui."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "All right, all right. Just trying to be friendly...",
+   "pt": "Tá bom, tá bom. Só queria puxar assunto..."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "(Leave.)",
+   "pt": "(Ir embora.)"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "All right. Before you go in, we have to search your belongings first.",
+   "pt": "Tá certo. Antes de entrar, temos que revistar os seus pertences."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Uh, okay.",
+   "pt": "Ãhn, tá."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "What for?",
+   "pt": "Pra quê?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Forget it, then.",
+   "pt": "Então esquece."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Stop right there. No Outworlders are allowed within Vault City after dark.",
+   "pt": "Parado aí. Ninguém de fora pode ficar dentro de Vault City depois do escurecer."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "But I have a Pass.",
+   "pt": "Mas eu tenho um Passe."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "But I'm a Citizen.",
+   "pt": "Mas eu tenho cidadania."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "I'm sorry. I'll be moving along.",
+   "pt": "Desculpa. Já estou indo."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Oh, so NOW you're a Citizen, huh? Just like last time? Give me those \"Citizenship papers\" and get out of here.",
+   "pt": "Ah, então AGORA você tem cidadania, é? Igual da última vez? Me dá esses \"documentos de cidadania\" e some daqui."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "You want these papers? Come get them!",
+   "pt": "Quer estes documentos? Vem pegar!"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "All right, all right.",
+   "pt": "Tá bom, tá bom."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Go talk to Wallace, Head of Customs. Now leave me alone.",
+   "pt": "Vai falar com o Wallace, Chefe da Alfândega. Agora me deixa em paz."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Okay. Goodbye.",
+   "pt": "Tá. Adeus."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Yeah, you have a DAY Pass. Does it look like day to you? Move along.",
+   "pt": "Ah, você tem um passe DIÁRIO. Por acaso está parecendo dia? Circulando."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Okay, okay.",
+   "pt": "Tá, tá."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Sometimes Outworlders try to smuggle alcohol or habit-forming chems into Vault City: Buffout, Jet, Psycho,\r\n Mentats...that sort of thing.",
+   "pt": "Às vezes gente de fora tenta contrabandear álcool ou narcos viciantes pra Vault City: Buffout, Jet, Psycho, Mentats... esse tipo de coisa."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Oh, okay. Feel free to search me.",
+   "pt": "Ah, tá. Pode me revistar à vontade."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Forget it, then. I don't need to get into Vault City that badly.",
+   "pt": "Então esquece. Não preciso tanto assim entrar em Vault City."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Sorry, can't let you in with those items in your possession. Chems and alcohol are not permitted in Vault\r\n City. Ditch them then come back, all right?",
+   "pt": "Sinto muito, não posso deixar você entrar com esses itens. Narcos e álcool não são permitidos em Vault City. Se desfaça deles e volte, tá?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "All right, it looks like you're clean. You can head on in.",
+   "pt": "Tudo bem, parece que você está limpo. Pode entrar."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Yup. Heer",
+   "pt": "Arrã. Tó aqui"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Byeeee",
+   "pt": "Tchaaaau"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Uh… (Studies you for a moment, then shrugs.) ",
+   "pt": "Ãhn… (Te examina por um instante e dá de ombros.) "
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "O-kae.",
+   "pt": "Tá bãum."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Nup. Byeeeee",
+   "pt": "Nãn. Tchaaaau"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Awl ritye",
+   "pt": "Tá beim"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Yup.",
+   "pt": "Arrã."
+  }
+ ]
+}

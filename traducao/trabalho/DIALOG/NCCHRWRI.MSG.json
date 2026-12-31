@@ -1,0 +1,845 @@
+{
+ "arquivo": "DIALOG/NCCHRWRI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 150,
+   "som": "",
+   "en": "You see a tall young man with a mohawk. He's wearing a lot of chains and leather.",
+   "pt": "Você vê um jovem alto de moicano. Ele usa um monte de correntes e couro."
+  },
+  {
+   "i": 1,
+   "n": 151,
+   "som": "",
+   "en": "You see Chris Wright.",
+   "pt": "Você vê Chris Wright."
+  },
+  {
+   "i": 2,
+   "n": 152,
+   "som": "",
+   "en": "You see Chris Wright. He looks bored out of his skull.",
+   "pt": "Você vê Chris Wright. Ele parece estar morrendo de tédio."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "Hey! ",
+   "pt": "Ei! "
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "Full on, ",
+   "pt": "Isso aí, "
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "Rock on, ",
+   "pt": "Manda ver, "
+  },
+  {
+   "i": 6,
+   "n": 203,
+   "som": "",
+   "en": "::Cheers::",
+   "pt": "::Aclama::"
+  },
+  {
+   "i": 7,
+   "n": 204,
+   "som": "",
+   "en": "::Claps::",
+   "pt": "::Aplaude::"
+  },
+  {
+   "i": 8,
+   "n": 205,
+   "som": "",
+   "en": "::Whistles::",
+   "pt": "::Assobia::"
+  },
+  {
+   "i": 9,
+   "n": 215,
+   "som": "",
+   "en": "How do you go to the bathroom with that thing on?",
+   "pt": "Como é que você vai ao banheiro com essa coisa no corpo?"
+  },
+  {
+   "i": 10,
+   "n": 220,
+   "som": "",
+   "en": "Howdy, ",
+   "pt": "E aí, "
+  },
+  {
+   "i": 11,
+   "n": 221,
+   "som": "",
+   "en": "Damn hot, innit, ",
+   "pt": "Tá um calor do cão, né, "
+  },
+  {
+   "i": 12,
+   "n": 222,
+   "som": "",
+   "en": "Howdy, ",
+   "pt": "E aí, "
+  },
+  {
+   "i": 13,
+   "n": 230,
+   "som": "",
+   "en": "I still can't believe Dad is dead. There's so much that I wanted to say to him…",
+   "pt": "Ainda não acredito que o pai morreu. Tinha tanta coisa que eu queria dizer pra ele..."
+  },
+  {
+   "i": 14,
+   "n": 235,
+   "som": "",
+   "en": "Piss off.",
+   "pt": "Cai fora."
+  },
+  {
+   "i": 15,
+   "n": 236,
+   "som": "",
+   "en": "Piss off. I mean it.",
+   "pt": "Cai fora. Tô falando sério."
+  },
+  {
+   "i": 16,
+   "n": 237,
+   "som": "",
+   "en": "I ain't got nothing to say to you.",
+   "pt": "Não tenho nada pra lhe dizer."
+  },
+  {
+   "i": 17,
+   "n": 245,
+   "som": "",
+   "en": "Yeah?",
+   "pt": "Fala?"
+  },
+  {
+   "i": 18,
+   "n": 246,
+   "som": "",
+   "en": "Hey! How's it going, ",
+   "pt": "Ei! Como vai, "
+  },
+  {
+   "i": 19,
+   "n": 1246,
+   "som": "",
+   "en": "? Everybody treating you all right? Anything you need?",
+   "pt": "? Todo mundo está tratando você bem? Precisa de alguma coisa?"
+  },
+  {
+   "i": 20,
+   "n": 247,
+   "som": "",
+   "en": "Hey, you got my thanks for finding who killed Richard, ",
+   "pt": "Ei, obrigado por ter descoberto quem matou o Richard, "
+  },
+  {
+   "i": 21,
+   "n": 248,
+   "som": "",
+   "en": ". I owe you big, and the Wright family always pays its debts. What can I do for you?",
+   "pt": ". Fico lhe devendo muito, e a família Wright sempre paga suas dívidas. O que posso fazer por você?"
+  },
+  {
+   "i": 22,
+   "n": 249,
+   "som": "",
+   "en": "Mattah. Man is Mattah!",
+   "pt": "Matéria. Homem é matéria!"
+  },
+  {
+   "i": 23,
+   "n": 250,
+   "som": "",
+   "en": "Hoobajuube",
+   "pt": "Rubajube"
+  },
+  {
+   "i": 24,
+   "n": 251,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 25,
+   "n": 252,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 26,
+   "n": 253,
+   "som": "",
+   "en": "I'm looking for a job. Is Family Wright hiring?",
+   "pt": "Estou atrás de trabalho. A família Wright está contratando?"
+  },
+  {
+   "i": 27,
+   "n": 254,
+   "som": "",
+   "en": "Say, I ran into your mom.",
+   "pt": "Olha, topei com a sua mãe."
+  },
+  {
+   "i": 28,
+   "n": 255,
+   "som": "",
+   "en": "Can you tell me about Richard?",
+   "pt": "Pode me falar do Richard?"
+  },
+  {
+   "i": 29,
+   "n": 256,
+   "som": "",
+   "en": "Nothing. Sorry to bother you.",
+   "pt": "Nada. Desculpe incomodar."
+  },
+  {
+   "i": 30,
+   "n": 257,
+   "som": "",
+   "en": "Can you tell me about the Wright Family?",
+   "pt": "Pode me falar da família Wright?"
+  },
+  {
+   "i": 31,
+   "n": 265,
+   "som": "",
+   "en": "Piss off, retard. I ain't got time to do sign language with you.",
+   "pt": "Cai fora, retardado. Não tenho tempo pra ficar fazendo linguagem de sinais com você."
+  },
+  {
+   "i": 32,
+   "n": 275,
+   "som": "",
+   "en": "I'm Chris. Chris Wright. Of the Family Wright. Glad you asked?",
+   "pt": "Eu sou o Chris. Chris Wright. Da família Wright. Que bom que perguntou?"
+  },
+  {
+   "i": 33,
+   "n": 277,
+   "som": "",
+   "en": "Family Wright? Who's that?",
+   "pt": "Família Wright? Quem é essa?"
+  },
+  {
+   "i": 34,
+   "n": 278,
+   "som": "",
+   "en": "Chris Wright, huh? Say, I ran into your mom.",
+   "pt": "Chris Wright, é? Olha, topei com a sua mãe."
+  },
+  {
+   "i": 35,
+   "n": 279,
+   "som": "",
+   "en": "Can you tell me what happened to your brother Richard?",
+   "pt": "Pode me contar o que aconteceu com o seu irmão Richard?"
+  },
+  {
+   "i": 36,
+   "n": 280,
+   "som": "",
+   "en": "Not really. Sorry to bother you.",
+   "pt": "Na verdade, não. Desculpe incomodar."
+  },
+  {
+   "i": 37,
+   "n": 290,
+   "som": "",
+   "en": "You ain't heard of Family *Wright?* You musta been out in the desert too long. Family Wright is the biggest crime family\r\n in Reno. We're gonna rule this city.",
+   "pt": "Nunca ouviu falar da família *Wright?* Deve ter ficado tempo demais no deserto. A família Wright é a maior família do crime de Reno. A gente vai mandar nesta cidade."
+  },
+  {
+   "i": 38,
+   "n": 291,
+   "som": "",
+   "en": "Really? Sounds like the Wright family holds all the cards. Are they hiring?",
+   "pt": "Sério? Parece que a família Wright está com todas as cartas na mão. Estão contratando?"
+  },
+  {
+   "i": 39,
+   "n": 292,
+   "som": "",
+   "en": "Actually, I got the impression they were one of the weakest of the families…I mean, they only deal in alcohol, they have no casino or chem trade, and their numbers are much less than other families.",
+   "pt": "Na verdade, fiquei com a impressão de que são uma das famílias mais fracas... quer dizer, só mexem com bebida, não têm cassino nem comércio de narco, e têm muito menos gente que as outras famílias."
+  },
+  {
+   "i": 40,
+   "n": 293,
+   "som": "",
+   "en": "Speaking of family, I ran into your mom.",
+   "pt": "Falando em família, topei com a sua mãe."
+  },
+  {
+   "i": 41,
+   "n": 295,
+   "som": "",
+   "en": "Really? How interesting... well, look, I have to be going.",
+   "pt": "Sério? Que interessante... bom, olha, preciso ir."
+  },
+  {
+   "i": 42,
+   "n": 296,
+   "som": "",
+   "en": "Family Wright is the biggest crime family in Reno. We're gonna rule this city.",
+   "pt": "A família Wright é a maior família do crime de Reno. A gente vai mandar nesta cidade."
+  },
+  {
+   "i": 43,
+   "n": 305,
+   "som": "",
+   "en": "Like what?",
+   "pt": "Tipo o quê?"
+  },
+  {
+   "i": 44,
+   "n": 306,
+   "som": "",
+   "en": "Can you tell me about Family Wright?",
+   "pt": "Pode me falar da família Wright?"
+  },
+  {
+   "i": 45,
+   "n": 307,
+   "som": "",
+   "en": "Is Family Wright hiring?",
+   "pt": "A família Wright está contratando?"
+  },
+  {
+   "i": 46,
+   "n": 308,
+   "som": "",
+   "en": "I ran into your mom not long ago. Nice lady.",
+   "pt": "Topei com a sua mãe não faz muito tempo. Senhora simpática."
+  },
+  {
+   "i": 47,
+   "n": 310,
+   "som": "",
+   "en": "No, no other questions. I better be going.",
+   "pt": "Não, sem mais perguntas. É melhor eu ir."
+  },
+  {
+   "i": 48,
+   "n": 315,
+   "som": "",
+   "en": "(The young man looks you up and down. His eyes stop at the mark on your forehead.) Well, now. (He sneers, then spits\r\n on your feet.) Why don't you make yourself useful and lick that up, slaver?",
+   "pt": "(O rapaz olha você de cima a baixo. Os olhos param na marca em sua testa.) Ora, ora. (Ele faz uma cara de desprezo e cospe aos seus pés.) Por que não se faz útil e lambe isso, escravagista?"
+  },
+  {
+   "i": 49,
+   "n": 316,
+   "som": "",
+   "en": "(The young man looks you up and down.) Well, now. (He sneers, then spits on your feet.) Why don't you make yourself\r\n useful and lick that up, you piece of ",
+   "pt": "(O rapaz olha você de cima a baixo.) Ora, ora. (Ele faz uma cara de desprezo e cospe aos seus pés.) Por que não se faz útil e lambe isso, seu monte "
+  },
+  {
+   "i": 50,
+   "n": 317,
+   "som": "",
+   "en": " dogshit?",
+   "pt": " de bosta de cachorro?"
+  },
+  {
+   "i": 51,
+   "n": 318,
+   "som": "",
+   "en": "Kick him with the boot he spat on.",
+   "pt": "Chutá-lo com a bota em que ele cuspiu."
+  },
+  {
+   "i": 52,
+   "n": 320,
+   "som": "",
+   "en": "Let it alone and walk away. This time. ",
+   "pt": "Deixar pra lá e ir embora. Desta vez. "
+  },
+  {
+   "i": 53,
+   "n": 325,
+   "som": "",
+   "en": "Well, I… I mean, the Wright family… my family… might have an opening. I ain't promising nothing, but go to the mansion\r\n south of here, find my brother Keith and tell him I sent you. Name's Chris. Chris Wright.",
+   "pt": "Bom... eu... quer dizer, a família Wright... a minha família... pode ter uma vaga. Não prometo nada, mas vá até a mansão ao sul daqui, procure o meu irmão Keith e diga que fui eu que mandei. O nome é Chris. Chris Wright."
+  },
+  {
+   "i": 54,
+   "n": 326,
+   "som": "",
+   "en": "Uh, Family Wright? Who's that?",
+   "pt": "Ahn, família Wright? Quem é essa?"
+  },
+  {
+   "i": 55,
+   "n": 327,
+   "som": "",
+   "en": "Wright, huh? I ran into your mom.",
+   "pt": "Wright, é? Topei com a sua mãe."
+  },
+  {
+   "i": 56,
+   "n": 329,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 57,
+   "n": 330,
+   "som": "",
+   "en": "Thanks. Can I ask you some questions?",
+   "pt": "Valeu. Posso lhe fazer umas perguntas?"
+  },
+  {
+   "i": 58,
+   "n": 335,
+   "som": "",
+   "en": "Naw... we don't usually hire muscle that's not family. You can try asking Pa at the house, but he'll most likely\r\n just say no.",
+   "pt": "Não... a gente não costuma contratar capanga que não seja da família. Pode tentar pedir pro Pai lá na casa, mas ele provavelmente vai dizer não."
+  },
+  {
+   "i": 59,
+   "n": 336,
+   "som": "",
+   "en": "All right then.",
+   "pt": "Tá bom então."
+  },
+  {
+   "i": 60,
+   "n": 345,
+   "som": "",
+   "en": "(Cringes.) *Greeeat.* Did she give you a speech?",
+   "pt": "(Faz uma careta.) Que *óóótimo.* Ela fez um discurso pra você?"
+  },
+  {
+   "i": 61,
+   "n": 346,
+   "som": "",
+   "en": "A little. Do you not like your mother?",
+   "pt": "Um pouco. Você não gosta da sua mãe?"
+  },
+  {
+   "i": 62,
+   "n": 347,
+   "som": "",
+   "en": "No. Does she usually?",
+   "pt": "Não. Ela costuma fazer?"
+  },
+  {
+   "i": 63,
+   "n": 348,
+   "som": "",
+   "en": "Not really. Look, I better be going. ",
+   "pt": "Na verdade, não. Olha, é melhor eu ir. "
+  },
+  {
+   "i": 64,
+   "n": 355,
+   "som": "",
+   "en": "That a JOKE? If so, it damn well missed the funny mark by a mile. You trying to start something with Family Wright?",
+   "pt": "Isso é uma PIADA? Se é, passou um quilômetro da parte engraçada. Está querendo arrumar confusão com a família Wright?"
+  },
+  {
+   "i": 65,
+   "n": 356,
+   "som": "",
+   "en": "Start something? No, just FINISH it.",
+   "pt": "Arrumar confusão? Não, só TERMINAR uma."
+  },
+  {
+   "i": 66,
+   "n": 357,
+   "som": "",
+   "en": "No, I'm sorry. I didn't mean it like that. Look, I had some other questions…",
+   "pt": "Não, desculpa. Não quis dizer isso. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 67,
+   "n": 358,
+   "som": "",
+   "en": "No, not at all. I think I better be going. ",
+   "pt": "Não, de jeito nenhum. Acho melhor eu ir. "
+  },
+  {
+   "i": 68,
+   "n": 365,
+   "som": "",
+   "en": "(Shrugs.) She just doesn't pay attention to what's going on around her. I love her n' all, but sometimes, she's as blind as a mule.",
+   "pt": "(Dá de ombros.) Ela só não presta atenção no que acontece ao redor. Amo ela e tudo, mas às vezes é cega que nem uma mula."
+  },
+  {
+   "i": 69,
+   "n": 366,
+   "som": "",
+   "en": "Well, not long ago, she charged into our alcohol still here and busted up the place, destroying our entire cash crop!\r\n I love her n' all, but sometimes she's as blind as a mule.",
+   "pt": "Bom, não faz muito tempo, ela invadiu o nosso alambique de bebida aqui e quebrou tudo, destruindo a safra inteira que era o nosso ganha-pão! Amo ela e tudo, mas às vezes é cega que nem uma mula."
+  },
+  {
+   "i": 70,
+   "n": 367,
+   "som": "",
+   "en": "Heh-heh. And she looks like one, too.",
+   "pt": "He-he. E parece uma, também."
+  },
+  {
+   "i": 71,
+   "n": 368,
+   "som": "",
+   "en": "Blind? How do you mean?",
+   "pt": "Cega? Como assim?"
+  },
+  {
+   "i": 72,
+   "n": 369,
+   "som": "",
+   "en": "Oh. I had some other questions…",
+   "pt": "Ah. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 73,
+   "n": 370,
+   "som": "",
+   "en": "I suppose. Look, I better be going. ",
+   "pt": "Acho que sim. Olha, é melhor eu ir. "
+  },
+  {
+   "i": 74,
+   "n": 380,
+   "som": "",
+   "en": "She goes around and preaches all about sinning and stuff, but she doesn't even really know what Dad does. Either that, or she ignores it.",
+   "pt": "Ela sai por aí pregando sobre pecado e tal, mas nem sabe direito o que o pai faz. Ou sabe e finge que não."
+  },
+  {
+   "i": 75,
+   "n": 381,
+   "som": "",
+   "en": "What does your Dad do?",
+   "pt": "O que o seu pai faz?"
+  },
+  {
+   "i": 76,
+   "n": 382,
+   "som": "",
+   "en": "Hmmmm. Say, I had some other questions…",
+   "pt": "Hmmmm. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 77,
+   "n": 383,
+   "som": "",
+   "en": "Interesting. Well, I have to be going. ",
+   "pt": "Interessante. Bom, preciso ir. "
+  },
+  {
+   "i": 78,
+   "n": 390,
+   "som": "",
+   "en": "Makes alcohol, runs guns, rubs out people who fuck with him…typical family stuff. Mom'd be pissed if she actually paid\r\n mind to what was going on. And 'specially if she found this still, here.",
+   "pt": "Faz bebida, contrabandeia armas, apaga quem fode com ele... coisa típica de família. A mãe ia ficar puta se prestasse atenção no que está acontecendo. E principalmente se achasse este alambique aqui."
+  },
+  {
+   "i": 79,
+   "n": 391,
+   "som": "",
+   "en": "How pissed would she be?",
+   "pt": "Quão puta ela ficaria?"
+  },
+  {
+   "i": 80,
+   "n": 400,
+   "som": "",
+   "en": "Probably pissed enough to wreck this place…at least. Then she'd give us all a tongue lashing and a few solid days of\r\n preaching. Heh. ",
+   "pt": "Provavelmente puta o bastante pra destruir este lugar... no mínimo. Depois dava um esporro na gente e uns bons dias de pregação. He. "
+  },
+  {
+   "i": 81,
+   "n": 401,
+   "som": "",
+   "en": "Interesting. Say, I had some other questions…",
+   "pt": "Interessante. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 82,
+   "n": 402,
+   "som": "",
+   "en": "Hmmmmm. Thanks. ",
+   "pt": "Hmmmmm. Valeu. "
+  },
+  {
+   "i": 83,
+   "n": 410,
+   "som": "",
+   "en": "Richard? We found him dead in one of the gutters like one of those jet crashers. Near as we can figure,\r\n someone pumped him with chems until he was dead.",
+   "pt": "O Richard? A gente achou ele morto numa das sarjetas, que nem um desses viciados em Jet. Pelo que a gente sabe, alguém encheu ele de narco até morrer."
+  },
+  {
+   "i": 84,
+   "n": 411,
+   "som": "",
+   "en": "'Someone' gave him too much? How do you know he didn't overdose because HE took too much?",
+   "pt": "\"Alguém\" deu demais pra ele? Como sabe que não foi overdose porque ELE mesmo tomou demais?"
+  },
+  {
+   "i": 85,
+   "n": 412,
+   "som": "",
+   "en": "Who do you figure might have done it?",
+   "pt": "Quem você acha que pode ter feito isso?"
+  },
+  {
+   "i": 86,
+   "n": 413,
+   "som": "",
+   "en": "Sorry to hear that. I had some other questions…",
+   "pt": "Sinto muito. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 87,
+   "n": 414,
+   "som": "",
+   "en": "Nasty. Look, I have to be going. ",
+   "pt": "Que coisa feia. Olha, preciso ir. "
+  },
+  {
+   "i": 88,
+   "n": 420,
+   "som": "",
+   "en": "Cause he was a clean kid… Mom taught him THAT much. And if you feel like saying any different, maybe you and I should settle\r\n it right here, huh?!",
+   "pt": "Porque ele era um garoto limpo... ISSO a mãe ensinou pra ele. E se você tiver vontade de dizer diferente, talvez a gente deva resolver isso aqui mesmo, hein?!"
+  },
+  {
+   "i": 89,
+   "n": 421,
+   "som": "",
+   "en": "I didn't mean it like that. Sorry I brought it up.",
+   "pt": "Não quis dizer isso. Desculpa ter tocado no assunto."
+  },
+  {
+   "i": 90,
+   "n": 422,
+   "som": "",
+   "en": "Don't blind yourself to the possibility he might have been taking it. Jet is extremely habit-forming.",
+   "pt": "Não se feche à possibilidade de que ele estivesse usando. O Jet vicia demais."
+  },
+  {
+   "i": 91,
+   "n": 423,
+   "som": "",
+   "en": "Look, *kid,* if you know what's good for you, you'll stop throwing down every time a little truth comes along and bites you in the ass.",
+   "pt": "Olha, *criança,* se você sabe o que é bom pra você, vai parar de partir pra briga toda vez que uma verdadezinha aparece e morde a sua bunda."
+  },
+  {
+   "i": 92,
+   "n": 425,
+   "som": "",
+   "en": "I'm not looking for any trouble. I'll be going. ",
+   "pt": "Não estou atrás de encrenca. Vou indo. "
+  },
+  {
+   "i": 93,
+   "n": 435,
+   "som": "",
+   "en": "Yeah... well, just watch it. Them's fighting words to any Wright, so don't go shooting off your mouth like that, okay?",
+   "pt": "É... bom, só toma cuidado. Isso é motivo de briga pra qualquer Wright, então não sai falando essas coisas, tá?"
+  },
+  {
+   "i": 94,
+   "n": 437,
+   "som": "",
+   "en": "Look, KID, don't start with me. If you know what's good for you, you'll stop trying to throw down every time a little truth comes along and bites you in the ass.",
+   "pt": "Olha, CRIANÇA, não começa comigo. Se você sabe o que é bom pra você, vai parar de querer partir pra briga toda vez que uma verdadezinha aparece e morde a sua bunda."
+  },
+  {
+   "i": 95,
+   "n": 438,
+   "som": "",
+   "en": "Sorry, no offense intended. Say, I had some other questions…",
+   "pt": "Desculpa, não quis ofender. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 96,
+   "n": 439,
+   "som": "",
+   "en": "Understood. I better be going. ",
+   "pt": "Entendido. É melhor eu ir. "
+  },
+  {
+   "i": 97,
+   "n": 445,
+   "som": "",
+   "en": "Piss off. I ain't got nothing more to say to you.",
+   "pt": "Cai fora. Não tenho mais nada pra lhe dizer."
+  },
+  {
+   "i": 98,
+   "n": 446,
+   "som": "",
+   "en": "Wait, I just had one more question…",
+   "pt": "Espera, só tinha mais uma pergunta..."
+  },
+  {
+   "i": 99,
+   "n": 447,
+   "som": "",
+   "en": "I'm leaving, I'm leaving. ",
+   "pt": "Estou indo, estou indo. "
+  },
+  {
+   "i": 100,
+   "n": 455,
+   "som": "",
+   "en": "(Chris stares at you for a moment, then lunges at you!)",
+   "pt": "(Chris encara você por um instante e se atira em cima de você!)"
+  },
+  {
+   "i": 101,
+   "n": 456,
+   "som": "",
+   "en": "So THIS is how it's gonna BE, huh? ALL RIGHT THEN, LET'S GO, MOTHER FU -- ",
+   "pt": "Então é ASSIM que vai SER, é? TÁ BOM ENTÃO, VAMOS LÁ, FILHO DA PU -- "
+  },
+  {
+   "i": 102,
+   "n": 465,
+   "som": "",
+   "en": "My guess is the Mordinos, either one of their dealers or one of the Mordino family themselves. Bastards make tons of Jet.",
+   "pt": "Meu palpite são os Mordinos, um dos traficantes deles ou alguém da própria família Mordino. Os desgraçados fazem toneladas de Jet."
+  },
+  {
+   "i": 103,
+   "n": 466,
+   "som": "",
+   "en": "Got it. Say, I had some other questions…",
+   "pt": "Entendi. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 104,
+   "n": 467,
+   "som": "",
+   "en": "Which of the dealers do you think sold it to Richard?",
+   "pt": "Qual dos traficantes você acha que vendeu pro Richard?"
+  },
+  {
+   "i": 105,
+   "n": 468,
+   "som": "",
+   "en": "I see. I better be going. ",
+   "pt": "Entendi. É melhor eu ir. "
+  },
+  {
+   "i": 106,
+   "n": 475,
+   "som": "",
+   "en": "Could have been any one of them: Jagged Jimmy J, that scarred prick at the corner of Virgin Street, or Renesco\r\n 'the Rocketman,' that weasely old shit who sells Jet outta that fortified shell up on the West Side.",
+   "pt": "Pode ter sido qualquer um deles: o Jagged Jimmy J, aquele filho da puta cheio de cicatriz na esquina da Virgin Street, ou o Renesco, o \"Rocketman\", aquele velho escorregadio que vende Jet de dentro daquela carcaça fortificada lá no West Side."
+  },
+  {
+   "i": 107,
+   "n": 476,
+   "som": "",
+   "en": "Any other dealers?",
+   "pt": "Algum outro traficante?"
+  },
+  {
+   "i": 108,
+   "n": 485,
+   "som": "",
+   "en": "Hey, man, thank YOU. ",
+   "pt": "Ei, cara, obrigado a VOCÊ. "
+  },
+  {
+   "i": 109,
+   "n": 486,
+   "som": "",
+   "en": "Hey, lady, thank YOU. ",
+   "pt": "Ei, moça, obrigado a VOCÊ. "
+  },
+  {
+   "i": 110,
+   "n": 487,
+   "som": "",
+   "en": "You find out who killed my brother, and all of Family Wright'll be thanking you. And that's no small thanks, understand?",
+   "pt": "Descubra quem matou o meu irmão e a família Wright inteira vai lhe agradecer. E isso não é pouca coisa, entendeu?"
+  },
+  {
+   "i": 111,
+   "n": 488,
+   "som": "",
+   "en": "I understand. Catch you later, Chris. ",
+   "pt": "Entendi. A gente se vê, Chris. "
+  },
+  {
+   "i": 112,
+   "n": 495,
+   "som": "",
+   "en": "Jules at the head of town also sells Jet, but he mostly sells to tourists…then there's Little Jesus Mordino: he mighta pushed chems on Rich while Rich was out alone. He hangs out at the Desperado.",
+   "pt": "O Jules, na entrada da cidade, também vende Jet, mas vende mais pra turista... e tem o Little Jesus Mordino: pode ter empurrado narco pro Rich quando o Rich andava sozinho. Ele fica no Desperado."
+  },
+  {
+   "i": 113,
+   "n": 497,
+   "som": "",
+   "en": "Jagged Jimmy J, Renesco the Rocketman, Jules and Little Jesus…I'll check them out. Thanks for the info, Chris. ",
+   "pt": "Jagged Jimmy J, Renesco, o Rocketman, Jules e Little Jesus... vou conferir todos. Valeu pela informação, Chris. "
+  },
+  {
+   "i": 114,
+   "n": 1200,
+   "som": "",
+   "en": "! Way to kick the Enclave's ass!",
+   "pt": "! Mandou bem chutando a bunda do Enclave!"
+  },
+  {
+   "i": 115,
+   "n": 1201,
+   "som": "",
+   "en": "! You rock!",
+   "pt": "! Você é demais!"
+  },
+  {
+   "i": 116,
+   "n": 1202,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  },
+  {
+   "i": 117,
+   "n": 1220,
+   "som": "",
+   "en": ". What you been up to?",
+   "pt": ". O que anda fazendo?"
+  },
+  {
+   "i": 118,
+   "n": 1221,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 119,
+   "n": 1222,
+   "som": "",
+   "en": ". How's things?",
+   "pt": ". Como andam as coisas?"
+  }
+ ]
+}

@@ -1,0 +1,628 @@
+{
+ "arquivo": "DIALOG/DCGAMBLE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a gambler.",
+   "pt": "Você vê um jogador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This gambler seems to be doing extremely well.",
+   "pt": "Este jogador parece estar se dando extremamente bem."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He seems to be winning, but all his money is on the table.",
+   "pt": "Ele parece estar ganhando, mas todo o dinheiro dele está na mesa."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "She seems to be winning, but all her money is on the table.",
+   "pt": "Ela parece estar ganhando, mas todo o dinheiro dela está na mesa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This person doesn't seem to be winning or losing",
+   "pt": "Essa pessoa não parece estar ganhando nem perdendo"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "This person hasn't won in a while.",
+   "pt": "Essa pessoa não ganha há um tempo."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "She looks like she's about to cry and seems to almost be out of money.",
+   "pt": "Ela parece estar prestes a chorar e quase sem dinheiro."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "He looks very angry and seems to be losing big.",
+   "pt": "Ele parece estar com muita raiva e perdendo feio."
+  },
+  {
+   "i": 8,
+   "n": 200,
+   "som": "",
+   "en": "Don't hurt me!",
+   "pt": "Não me machuque!"
+  },
+  {
+   "i": 9,
+   "n": 201,
+   "som": "",
+   "en": "Don't shoot!",
+   "pt": "Não atire!"
+  },
+  {
+   "i": 10,
+   "n": 202,
+   "som": "",
+   "en": "I don't have any money!",
+   "pt": "Não tenho dinheiro nenhum!"
+  },
+  {
+   "i": 11,
+   "n": 203,
+   "som": "",
+   "en": "Why did you have to kill poor Becky?",
+   "pt": "Por que você tinha que matar a pobre Becky?"
+  },
+  {
+   "i": 12,
+   "n": 204,
+   "som": "",
+   "en": "What did she ever do to you?",
+   "pt": "O que ela te fez?"
+  },
+  {
+   "i": 13,
+   "n": 205,
+   "som": "",
+   "en": "I didn't do anything!",
+   "pt": "Não fiz nada!"
+  },
+  {
+   "i": 14,
+   "n": 206,
+   "som": "",
+   "en": "Please go, I won't tell.",
+   "pt": "Vá embora, por favor, não vou contar."
+  },
+  {
+   "i": 15,
+   "n": 300,
+   "som": "",
+   "en": "Yes! The dice love me!",
+   "pt": "Isso! Os dados me amam!"
+  },
+  {
+   "i": 16,
+   "n": 301,
+   "som": "",
+   "en": "Oh, that was close.",
+   "pt": "Ah, essa foi por pouco."
+  },
+  {
+   "i": 17,
+   "n": 302,
+   "som": "",
+   "en": "Don't interrupt me. You'll ruin my winning streak.",
+   "pt": "Não me interrompa. Vai estragar minha maré de sorte."
+  },
+  {
+   "i": 18,
+   "n": 303,
+   "som": "",
+   "en": "I'm hot!",
+   "pt": "Estou com tudo!"
+  },
+  {
+   "i": 19,
+   "n": 304,
+   "som": "",
+   "en": "Money, money, money!",
+   "pt": "Dinheiro, dinheiro, dinheiro!"
+  },
+  {
+   "i": 20,
+   "n": 305,
+   "som": "",
+   "en": "I love this game!",
+   "pt": "Adoro este jogo!"
+  },
+  {
+   "i": 21,
+   "n": 306,
+   "som": "",
+   "en": "You see that! Yes!",
+   "pt": "Viu só? Isso!"
+  },
+  {
+   "i": 22,
+   "n": 307,
+   "som": "",
+   "en": "Roulette is the game to play!",
+   "pt": "Roleta é que é jogo!"
+  },
+  {
+   "i": 23,
+   "n": 308,
+   "som": "",
+   "en": "I'm doing pretty good, how about you?",
+   "pt": "Estou indo muito bem, e você?"
+  },
+  {
+   "i": 24,
+   "n": 309,
+   "som": "",
+   "en": "I'm doing better than normal.",
+   "pt": "Estou melhor que o normal."
+  },
+  {
+   "i": 25,
+   "n": 310,
+   "som": "",
+   "en": "Great place don't you think?",
+   "pt": "Lugar ótimo, não acha?"
+  },
+  {
+   "i": 26,
+   "n": 311,
+   "som": "",
+   "en": "Becky's tables are better than New Reno.",
+   "pt": "As mesas da Becky são melhores que as de New Reno."
+  },
+  {
+   "i": 27,
+   "n": 312,
+   "som": "",
+   "en": "You like this game? It's a lot of fun.",
+   "pt": "Gosta deste jogo? É muito divertido."
+  },
+  {
+   "i": 28,
+   "n": 313,
+   "som": "",
+   "en": "I haven't had a good roll in a while.",
+   "pt": "Faz um tempo que não tiro um lance bom."
+  },
+  {
+   "i": 29,
+   "n": 314,
+   "som": "",
+   "en": "I need a good roll.",
+   "pt": "Preciso de um lance bom."
+  },
+  {
+   "i": 30,
+   "n": 315,
+   "som": "",
+   "en": "Well, at least I'm not losing.",
+   "pt": "Bom, pelo menos não estou perdendo."
+  },
+  {
+   "i": 31,
+   "n": 316,
+   "som": "",
+   "en": "I'm not going anywhere.",
+   "pt": "Não saio daqui."
+  },
+  {
+   "i": 32,
+   "n": 317,
+   "som": "",
+   "en": "I'm just breaking even.",
+   "pt": "Estou só empatando."
+  },
+  {
+   "i": 33,
+   "n": 318,
+   "som": "",
+   "en": "You've got to play the numbers.",
+   "pt": "Tem que jogar nos números."
+  },
+  {
+   "i": 34,
+   "n": 319,
+   "som": "",
+   "en": "Just betting on the red or black is bad odds.",
+   "pt": "Apostar só no vermelho ou no preto dá pouca chance."
+  },
+  {
+   "i": 35,
+   "n": 320,
+   "som": "",
+   "en": "The dice aren't behaving.",
+   "pt": "Os dados não estão se comportando."
+  },
+  {
+   "i": 36,
+   "n": 321,
+   "som": "",
+   "en": "I'm down and it's not looking good.",
+   "pt": "Estou no prejuízo e a coisa não está boa."
+  },
+  {
+   "i": 37,
+   "n": 322,
+   "som": "",
+   "en": "I hope you do better than I.",
+   "pt": "Tomara que você se saia melhor que eu."
+  },
+  {
+   "i": 38,
+   "n": 323,
+   "som": "",
+   "en": "I've seen better days.",
+   "pt": "Já vi dias melhores."
+  },
+  {
+   "i": 39,
+   "n": 324,
+   "som": "",
+   "en": "I know how to play, honest.",
+   "pt": "Eu sei jogar, juro."
+  },
+  {
+   "i": 40,
+   "n": 325,
+   "som": "",
+   "en": "The ball's not bouncing my way today.",
+   "pt": "Hoje a bolinha não está quicando pro meu lado."
+  },
+  {
+   "i": 41,
+   "n": 326,
+   "som": "",
+   "en": "Another payday lost for good.",
+   "pt": "Mais um pagamento perdido de vez."
+  },
+  {
+   "i": 42,
+   "n": 327,
+   "som": "",
+   "en": "I'm almost broke!",
+   "pt": "Estou quase sem nada!"
+  },
+  {
+   "i": 43,
+   "n": 328,
+   "som": "",
+   "en": "Damn it. This sucks.",
+   "pt": "Droga. Que saco."
+  },
+  {
+   "i": 44,
+   "n": 329,
+   "som": "",
+   "en": "Why is does this always happen to me?",
+   "pt": "Por que isso sempre acontece comigo?"
+  },
+  {
+   "i": 45,
+   "n": 330,
+   "som": "",
+   "en": "I can't win.",
+   "pt": "Não consigo ganhar."
+  },
+  {
+   "i": 46,
+   "n": 331,
+   "som": "",
+   "en": "I hate this game.",
+   "pt": "Odeio este jogo."
+  },
+  {
+   "i": 47,
+   "n": 400,
+   "som": "",
+   "en": "Damn, Becky's was the only place to gamble around here!",
+   "pt": "Droga, o bar da Becky era o único lugar pra jogar por aqui!"
+  },
+  {
+   "i": 48,
+   "n": 401,
+   "som": "",
+   "en": "Stay away.",
+   "pt": "Fica longe."
+  },
+  {
+   "i": 49,
+   "n": 402,
+   "som": "",
+   "en": "Don't shoot!",
+   "pt": "Não atire!"
+  },
+  {
+   "i": 50,
+   "n": 403,
+   "som": "",
+   "en": "Please leave us lone.",
+   "pt": "Por favor, deixe a gente em paz."
+  },
+  {
+   "i": 51,
+   "n": 500,
+   "som": "",
+   "en": "Don't stop there.",
+   "pt": "Não pare aí."
+  },
+  {
+   "i": 52,
+   "n": 501,
+   "som": "",
+   "en": "Keep moving.",
+   "pt": "Continue andando."
+  },
+  {
+   "i": 53,
+   "n": 502,
+   "som": "",
+   "en": "COME ON 7!",
+   "pt": "VEM, 7!"
+  },
+  {
+   "i": 54,
+   "n": 503,
+   "som": "",
+   "en": "Yes!",
+   "pt": "Isso!"
+  },
+  {
+   "i": 55,
+   "n": 504,
+   "som": "",
+   "en": "Keep it coming!",
+   "pt": "Manda mais!"
+  },
+  {
+   "i": 56,
+   "n": 505,
+   "som": "",
+   "en": "Becky! I'm going to take all your money today!",
+   "pt": "Becky! Vou levar todo o seu dinheiro hoje!"
+  },
+  {
+   "i": 57,
+   "n": 506,
+   "som": "",
+   "en": "Woohoo! Winner!",
+   "pt": "Uhuu! Ganhei!"
+  },
+  {
+   "i": 58,
+   "n": 507,
+   "som": "",
+   "en": "Give me another good bounce!",
+   "pt": "Me dá mais um quique bom!"
+  },
+  {
+   "i": 59,
+   "n": 508,
+   "som": "",
+   "en": "Yes!",
+   "pt": "Isso!"
+  },
+  {
+   "i": 60,
+   "n": 509,
+   "som": "",
+   "en": "All right!",
+   "pt": "Beleza!"
+  },
+  {
+   "i": 61,
+   "n": 510,
+   "som": "",
+   "en": "Again, lets see that again.",
+   "pt": "De novo, quero ver isso de novo."
+  },
+  {
+   "i": 62,
+   "n": 511,
+   "som": "",
+   "en": "Come on.",
+   "pt": "Vamos."
+  },
+  {
+   "i": 63,
+   "n": 512,
+   "som": "",
+   "en": "That's what I wanted.",
+   "pt": "Era isso que eu queria."
+  },
+  {
+   "i": 64,
+   "n": 513,
+   "som": "",
+   "en": "Almost.",
+   "pt": "Quase."
+  },
+  {
+   "i": 65,
+   "n": 514,
+   "som": "",
+   "en": "Not bad.",
+   "pt": "Nada mal."
+  },
+  {
+   "i": 66,
+   "n": 515,
+   "som": "",
+   "en": "How did that happen?",
+   "pt": "Como isso foi acontecer?"
+  },
+  {
+   "i": 67,
+   "n": 516,
+   "som": "",
+   "en": "Oops.",
+   "pt": "Ops."
+  },
+  {
+   "i": 68,
+   "n": 517,
+   "som": "",
+   "en": "No wammies, no wammies. Stop!",
+   "pt": "Sem zica, sem zica. Para!"
+  },
+  {
+   "i": 69,
+   "n": 518,
+   "som": "",
+   "en": "Well, the game lives up to its name.",
+   "pt": "Bom, o jogo faz jus ao nome."
+  },
+  {
+   "i": 70,
+   "n": 519,
+   "som": "",
+   "en": "I just need one big win.",
+   "pt": "Só preciso de uma grande vitória."
+  },
+  {
+   "i": 71,
+   "n": 520,
+   "som": "",
+   "en": "Figures!",
+   "pt": "Tinha que ser!"
+  },
+  {
+   "i": 72,
+   "n": 521,
+   "som": "",
+   "en": "Again?",
+   "pt": "De novo?"
+  },
+  {
+   "i": 73,
+   "n": 522,
+   "som": "",
+   "en": "This isn't looking good.",
+   "pt": "Isso não está com cara boa."
+  },
+  {
+   "i": 74,
+   "n": 523,
+   "som": "",
+   "en": "Roulette sucks!",
+   "pt": "Roleta é uma bosta!"
+  },
+  {
+   "i": 75,
+   "n": 524,
+   "som": "",
+   "en": "Becky! You're tables are killing me!",
+   "pt": "Becky! Suas mesas estão me matando!"
+  },
+  {
+   "i": 76,
+   "n": 525,
+   "som": "",
+   "en": "Are those loaded dice or what?",
+   "pt": "Esses dados são viciados ou o quê?"
+  },
+  {
+   "i": 77,
+   "n": 526,
+   "som": "",
+   "en": "Not again!",
+   "pt": "De novo não!"
+  },
+  {
+   "i": 78,
+   "n": 527,
+   "som": "",
+   "en": "Why me?",
+   "pt": "Por que eu?"
+  },
+  {
+   "i": 79,
+   "n": 528,
+   "som": "",
+   "en": "Damn it! So close!",
+   "pt": "Droga! Foi por pouco!"
+  },
+  {
+   "i": 80,
+   "n": 529,
+   "som": "",
+   "en": "Oh sweet sweet Jesus, KILL ME NOW!",
+   "pt": "Ai, Jesusinho querido, ME MATA AGORA!"
+  },
+  {
+   "i": 81,
+   "n": 530,
+   "som": "",
+   "en": "I hate this game!",
+   "pt": "Odeio este jogo!"
+  },
+  {
+   "i": 82,
+   "n": 531,
+   "som": "",
+   "en": "Damn! That was my number on the last spin!",
+   "pt": "Droga! Esse era o meu número na última rodada!"
+  },
+  {
+   "i": 83,
+   "n": 532,
+   "som": "",
+   "en": "Black again!?!?",
+   "pt": "Preto de novo!?!?"
+  },
+  {
+   "i": 84,
+   "n": 600,
+   "som": "",
+   "en": "Get away!",
+   "pt": "Sai pra lá!"
+  },
+  {
+   "i": 85,
+   "n": 601,
+   "som": "",
+   "en": "Why did you do that?",
+   "pt": "Por que você fez isso?"
+  },
+  {
+   "i": 86,
+   "n": 602,
+   "som": "",
+   "en": "Get away!",
+   "pt": "Sai pra lá!"
+  },
+  {
+   "i": 87,
+   "n": 603,
+   "som": "",
+   "en": "Stop it, I'm fragile.",
+   "pt": "Para com isso, sou frágil."
+  },
+  {
+   "i": 88,
+   "n": 604,
+   "som": "",
+   "en": "I wouldn't do that do you.",
+   "pt": "Eu não faria isso, se fosse você."
+  }
+ ]
+}

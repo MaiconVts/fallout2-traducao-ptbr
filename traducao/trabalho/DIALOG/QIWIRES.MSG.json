@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/QIWIRES.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You wonder if these wires are connected to the floor.",
+   "pt": "Você se pergunta se estes fios estão ligados ao chão."
+  },
+  {
+   "i": 1,
+   "n": 110,
+   "som": "",
+   "en": "You cut the wires, stopping the current to the floor.",
+   "pt": "Você corta os fios, interrompendo a corrente para o chão."
+  },
+  {
+   "i": 2,
+   "n": 111,
+   "som": "",
+   "en": " cuts the wires, stopping the current to the floor.",
+   "pt": " corta os fios, interrompendo a corrente para o chão."
+  },
+  {
+   "i": 3,
+   "n": 120,
+   "som": "",
+   "en": "You are too inept to cut the correct wires.",
+   "pt": "Falta a você habilidade para cortar os fios certos."
+  },
+  {
+   "i": 4,
+   "n": 121,
+   "som": "",
+   "en": " is too inept to cut the correct wires.",
+   "pt": " não tem habilidade para cortar os fios certos."
+  }
+ ]
+}

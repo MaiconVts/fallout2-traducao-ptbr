@@ -1,0 +1,985 @@
+{
+ "arquivo": "DIALOG/ZIDCEGRL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a dealer.",
+   "pt": "Você vê uma crupiê."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a dice table.",
+   "pt": "Você vê uma mesa de dados."
+  },
+  {
+   "i": 2,
+   "n": 110,
+   "som": "",
+   "en": "You see a girl.",
+   "pt": "Você vê uma garota."
+  },
+  {
+   "i": 3,
+   "n": 111,
+   "som": "",
+   "en": "You see a table.",
+   "pt": "Você vê uma mesa."
+  },
+  {
+   "i": 4,
+   "n": 140,
+   "som": "",
+   "en": "You see a table for playing dice games.",
+   "pt": "Você vê uma mesa de jogo de dados."
+  },
+  {
+   "i": 5,
+   "n": 141,
+   "som": "",
+   "en": "You see a table with stuff on it.",
+   "pt": "Você vê uma mesa com umas coisas em cima."
+  },
+  {
+   "i": 6,
+   "n": 150,
+   "som": "",
+   "en": "You see one of the casino dealers.",
+   "pt": "Você vê uma das crupiês do cassino."
+  },
+  {
+   "i": 7,
+   "n": 151,
+   "som": "",
+   "en": "You see one of the casino dealers. She motions for you to come over and play.",
+   "pt": "Você vê uma das crupiês do cassino. Ela faz sinal para você chegar e jogar."
+  },
+  {
+   "i": 8,
+   "n": 152,
+   "som": "",
+   "en": "You see one of the casino dealers. Her dress barely covers her body.",
+   "pt": "Você vê uma das crupiês do cassino. O vestido mal cobre o corpo."
+  },
+  {
+   "i": 9,
+   "n": 153,
+   "som": "",
+   "en": "You see one of the casino dealers. She's got some nice gams.",
+   "pt": "Você vê uma das crupiês do cassino. Ela tem um belo par de pernas."
+  },
+  {
+   "i": 10,
+   "n": 154,
+   "som": "",
+   "en": "You see one of the casino dealers. She winks at you.",
+   "pt": "Você vê uma das crupiês do cassino. Ela dá uma piscadinha para você."
+  },
+  {
+   "i": 11,
+   "n": 155,
+   "som": "",
+   "en": "You see one of the casino dealers. She smells reeeally nice.",
+   "pt": "Você vê uma das crupiês do cassino. Ela tem um cheiro muuuito bom."
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "You see a pretty woman.",
+   "pt": "Você vê uma mulher bonita."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "She's waving for you to come over.",
+   "pt": "Ela está acenando para você chegar mais."
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": "Her dress is kinda small.",
+   "pt": "O vestido dela é meio pequeno."
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "She's got some nice gams.",
+   "pt": "Ela tem um belo par de pernas."
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "She winks at you.",
+   "pt": "Ela dá uma piscadinha para você."
+  },
+  {
+   "i": 17,
+   "n": 165,
+   "som": "",
+   "en": "She smells reeally nice.",
+   "pt": "Ela tem um cheiro muuito bom."
+  },
+  {
+   "i": 18,
+   "n": 175,
+   "som": "",
+   "en": "NO DICE!!!",
+   "pt": "SEM DADOS!!!"
+  },
+  {
+   "i": 19,
+   "n": 176,
+   "som": "",
+   "en": "TOO MANY DICE!!!",
+   "pt": "DADOS DEMAIS!!!"
+  },
+  {
+   "i": 20,
+   "n": 177,
+   "som": "",
+   "en": "The odds seem right ever since you switched the dice.",
+   "pt": "As chances parecem certas desde que você trocou os dados."
+  },
+  {
+   "i": 21,
+   "n": 178,
+   "som": "",
+   "en": "The odds don't seem quite right.",
+   "pt": "As chances não parecem muito certas."
+  },
+  {
+   "i": 22,
+   "n": 179,
+   "som": "",
+   "en": "You can't gauge the odds for certain.",
+   "pt": "Não dá para avaliar as chances com certeza."
+  },
+  {
+   "i": 23,
+   "n": 185,
+   "som": "",
+   "en": "The odds seem about right.",
+   "pt": "As chances parecem mais ou menos certas."
+  },
+  {
+   "i": 24,
+   "n": 186,
+   "som": "",
+   "en": "You can't gauge the odds for certain.",
+   "pt": "Não dá para avaliar as chances com certeza."
+  },
+  {
+   "i": 25,
+   "n": 187,
+   "som": "",
+   "en": "The odds don't seem quite right.",
+   "pt": "As chances não parecem muito certas."
+  },
+  {
+   "i": 26,
+   "n": 200,
+   "som": "",
+   "en": "::Cheers::",
+   "pt": "::Gritos de viva::"
+  },
+  {
+   "i": 27,
+   "n": 201,
+   "som": "",
+   "en": "::Claps::",
+   "pt": "::Aplausos::"
+  },
+  {
+   "i": 28,
+   "n": 202,
+   "som": "",
+   "en": "::Whistles::",
+   "pt": "::Assobios::"
+  },
+  {
+   "i": 29,
+   "n": 203,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 30,
+   "n": 204,
+   "som": "",
+   "en": "Thought you'd forgotten about us while you were off saving the world.",
+   "pt": "Achei que você tinha esquecido da gente enquanto salvava o mundo."
+  },
+  {
+   "i": 31,
+   "n": 215,
+   "som": "",
+   "en": "Hello, ",
+   "pt": "Olá, "
+  },
+  {
+   "i": 32,
+   "n": 216,
+   "som": "",
+   "en": "If you're looking for a little company later…",
+   "pt": "Se estiver querendo companhia mais tarde…"
+  },
+  {
+   "i": 33,
+   "n": 217,
+   "som": "",
+   "en": "Hey, you…[winks]…you looking to gamble?",
+   "pt": "Ei, você…[pisca]…quer jogar?"
+  },
+  {
+   "i": 34,
+   "n": 218,
+   "som": "",
+   "en": "He looks so…[shivers]…dangerous.",
+   "pt": "Ele tem um ar tão…[arrepio]…perigoso."
+  },
+  {
+   "i": 35,
+   "n": 219,
+   "som": "",
+   "en": "Welcome to the casino, ",
+   "pt": "Boas-vindas ao cassino, "
+  },
+  {
+   "i": 36,
+   "n": 220,
+   "som": "",
+   "en": "Put in a good word with the boss for me?",
+   "pt": "Fala bem de mim para o chefe?"
+  },
+  {
+   "i": 37,
+   "n": 221,
+   "som": "",
+   "en": "Hello, ma'am. Let me know if I can help you with anything.",
+   "pt": "Olá, senhora. Se eu puder ajudar em alguma coisa, é só falar."
+  },
+  {
+   "i": 38,
+   "n": 222,
+   "som": "",
+   "en": "Looking to gamble, ma'am?",
+   "pt": "Quer jogar, senhora?"
+  },
+  {
+   "i": 39,
+   "n": 223,
+   "som": "",
+   "en": "She looks so…[shivers]…dangerous.",
+   "pt": "Ela tem um ar tão…[arrepio]…perigoso."
+  },
+  {
+   "i": 40,
+   "n": 235,
+   "som": "",
+   "en": "Looks like this one's already gambling with his life.",
+   "pt": "Pelo jeito, esse aí já está apostando a própria vida."
+  },
+  {
+   "i": 41,
+   "n": 236,
+   "som": "",
+   "en": "Uh, I think he just walked into the wrong casino…",
+   "pt": "Hã, acho que ele entrou no cassino errado…"
+  },
+  {
+   "i": 42,
+   "n": 237,
+   "som": "",
+   "en": "If he doesn't leave before the boys see him…",
+   "pt": "Se ele não for embora antes que os rapazes o vejam…"
+  },
+  {
+   "i": 43,
+   "n": 238,
+   "som": "",
+   "en": "Uh-oh. Trouble…",
+   "pt": "Ih. Vai dar problema…"
+  },
+  {
+   "i": 44,
+   "n": 239,
+   "som": "",
+   "en": "Looks like this one's already gambling with her life.",
+   "pt": "Pelo jeito, essa aí já está apostando a própria vida."
+  },
+  {
+   "i": 45,
+   "n": 240,
+   "som": "",
+   "en": "Uh, I think she just walked into the wrong casino…",
+   "pt": "Hã, acho que ela entrou no cassino errado…"
+  },
+  {
+   "i": 46,
+   "n": 241,
+   "som": "",
+   "en": "If she doesn't leave before the boys see her…",
+   "pt": "Se ela não for embora antes que os rapazes a vejam…"
+  },
+  {
+   "i": 47,
+   "n": 250,
+   "som": "",
+   "en": "Hey, muscles. You looking to spend some chips?",
+   "pt": "Ei, fortão. Quer gastar umas fichas?"
+  },
+  {
+   "i": 48,
+   "n": 251,
+   "som": "",
+   "en": "Hey, champ…[winks]…you looking to gamble?",
+   "pt": "Ei, campeão…[pisca]…quer jogar?"
+  },
+  {
+   "i": 49,
+   "n": 252,
+   "som": "",
+   "en": "Hey, champ…[smiles]…wanna take a chance?",
+   "pt": "Ei, campeão…[sorri]…quer arriscar a sorte?"
+  },
+  {
+   "i": 50,
+   "n": 253,
+   "som": "",
+   "en": "If you're looking for a little company later…",
+   "pt": "Se estiver querendo companhia mais tarde…"
+  },
+  {
+   "i": 51,
+   "n": 254,
+   "som": "",
+   "en": "I wonder if I should talk to him…",
+   "pt": "Será que eu devia falar com ele…"
+  },
+  {
+   "i": 52,
+   "n": 255,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 53,
+   "n": 256,
+   "som": "",
+   "en": "If you're looking to win some chips, you came to the right place.",
+   "pt": "Se quer ganhar umas fichas, veio ao lugar certo."
+  },
+  {
+   "i": 54,
+   "n": 257,
+   "som": "",
+   "en": "Lady Luck's in the house tonight…nothing but winners!",
+   "pt": "A Dona Sorte está na casa hoje…só vai dar vencedor!"
+  },
+  {
+   "i": 55,
+   "n": 258,
+   "som": "",
+   "en": "Step right up, ",
+   "pt": "Chega mais, "
+  },
+  {
+   "i": 56,
+   "n": 259,
+   "som": "",
+   "en": "Need another drink?",
+   "pt": "Quer mais um drinque?"
+  },
+  {
+   "i": 57,
+   "n": 260,
+   "som": "",
+   "en": "Welcome to the casino, ",
+   "pt": "Boas-vindas ao cassino, "
+  },
+  {
+   "i": 58,
+   "n": 261,
+   "som": "",
+   "en": "Hello, ",
+   "pt": "Olá, "
+  },
+  {
+   "i": 59,
+   "n": 262,
+   "som": "",
+   "en": "Looking to gamble, ",
+   "pt": "Quer jogar, "
+  },
+  {
+   "i": 60,
+   "n": 263,
+   "som": "",
+   "en": "Welcome to the casino, ",
+   "pt": "Boas-vindas ao cassino, "
+  },
+  {
+   "i": 61,
+   "n": 270,
+   "som": "",
+   "en": "Hey there, movie man. You looking to spend some chips?",
+   "pt": "Ei, astro do cinema. Quer gastar umas fichas?"
+  },
+  {
+   "i": 62,
+   "n": 271,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 63,
+   "n": 272,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 64,
+   "n": 273,
+   "som": "",
+   "en": "If you're looking to win some chips ",
+   "pt": "Se quer ganhar umas fichas, "
+  },
+  {
+   "i": 65,
+   "n": 274,
+   "som": "",
+   "en": "Lady Luck's in the house tonight…nothing but winners!",
+   "pt": "A Dona Sorte está na casa hoje…só vai dar vencedor!"
+  },
+  {
+   "i": 66,
+   "n": 275,
+   "som": "",
+   "en": "Step right up, ",
+   "pt": "Chega mais, "
+  },
+  {
+   "i": 67,
+   "n": 276,
+   "som": "",
+   "en": "Need another drink?",
+   "pt": "Quer mais um drinque?"
+  },
+  {
+   "i": 68,
+   "n": 277,
+   "som": "",
+   "en": "Welcome to the casino, ",
+   "pt": "Boas-vindas ao cassino, "
+  },
+  {
+   "i": 69,
+   "n": 278,
+   "som": "",
+   "en": "Hey there, Ms. Movie Star. Looking to spend a paycheck?",
+   "pt": "Ei, estrela de cinema. Veio gastar o cachê?"
+  },
+  {
+   "i": 70,
+   "n": 279,
+   "som": "",
+   "en": "You dancing tonight?",
+   "pt": "Vai dançar hoje à noite?"
+  },
+  {
+   "i": 71,
+   "n": 290,
+   "som": "",
+   "en": "Hey there, sweetie. You looking to spend some chips?",
+   "pt": "Ei, docinho. Quer gastar umas fichas?"
+  },
+  {
+   "i": 72,
+   "n": 291,
+   "som": "",
+   "en": "Hey, sweetie…[winks]…you looking to gamble?",
+   "pt": "Ei, docinho…[pisca]…quer jogar?"
+  },
+  {
+   "i": 73,
+   "n": 292,
+   "som": "",
+   "en": "Hey, sweetie…[smiles]…wanna take a chance?",
+   "pt": "Ei, docinho…[sorri]…quer arriscar a sorte?"
+  },
+  {
+   "i": 74,
+   "n": 293,
+   "som": "",
+   "en": "If you're looking to win some chips, you came to the right place.",
+   "pt": "Se quer ganhar umas fichas, veio ao lugar certo."
+  },
+  {
+   "i": 75,
+   "n": 294,
+   "som": "",
+   "en": "Lady Luck's in the house tonight…nothing but winners!",
+   "pt": "A Dona Sorte está na casa hoje…só vai dar vencedor!"
+  },
+  {
+   "i": 76,
+   "n": 295,
+   "som": "",
+   "en": "Step right up, win some chips.",
+   "pt": "Chega mais, venha ganhar umas fichas."
+  },
+  {
+   "i": 77,
+   "n": 296,
+   "som": "",
+   "en": "Need another drink, honey?",
+   "pt": "Quer mais um drinque, meu bem?"
+  },
+  {
+   "i": 78,
+   "n": 297,
+   "som": "",
+   "en": "Welcome to the casino, honey.",
+   "pt": "Boas-vindas ao cassino, meu bem."
+  },
+  {
+   "i": 79,
+   "n": 298,
+   "som": "",
+   "en": "This table's free if you're looking to gamble…",
+   "pt": "Esta mesa está livre, se quiser jogar…"
+  },
+  {
+   "i": 80,
+   "n": 299,
+   "som": "",
+   "en": "Hey there, honey. You looking to spend some chips?",
+   "pt": "Ei, meu bem. Quer gastar umas fichas?"
+  },
+  {
+   "i": 81,
+   "n": 300,
+   "som": "",
+   "en": "Looking to gamble, honey?",
+   "pt": "Quer jogar, meu bem?"
+  },
+  {
+   "i": 82,
+   "n": 301,
+   "som": "",
+   "en": "Welcome to the casino, honey.",
+   "pt": "Boas-vindas ao cassino, meu bem."
+  },
+  {
+   "i": 83,
+   "n": 320,
+   "som": "",
+   "en": "[The dealer looks at you nervously, then chews her lip.] Um, place your bets…minimum bet $",
+   "pt": "[A crupiê olha para você com nervosismo e morde o lábio.] Hum, façam suas apostas…aposta mínima de $"
+  },
+  {
+   "i": 84,
+   "n": 321,
+   "som": "",
+   "en": "Place your bet, sir. Minimum bet $",
+   "pt": "Faça a sua aposta, senhor. Aposta mínima de $"
+  },
+  {
+   "i": 85,
+   "n": 322,
+   "som": "",
+   "en": "Place your bet, ma'am. Minimum bet $",
+   "pt": "Faça a sua aposta, senhora. Aposta mínima de $"
+  },
+  {
+   "i": 86,
+   "n": 323,
+   "som": "",
+   "en": "Place your bets, minimum bet $",
+   "pt": "Façam suas apostas, aposta mínima de $"
+  },
+  {
+   "i": 87,
+   "n": 324,
+   "som": "",
+   "en": "Me bet-ter than you",
+   "pt": "Eu apostá melhor que ocê"
+  },
+  {
+   "i": 88,
+   "n": 325,
+   "som": "",
+   "en": "Me play craps in pants",
+   "pt": "Eu jogá craps na calça"
+  },
+  {
+   "i": 89,
+   "n": 326,
+   "som": "",
+   "en": "What this game? Can you bet gecko skin?  Me got geck…ooooh…pretty lights! [Wander off.]",
+   "pt": "Que jogo esse? Pode apostá couro de lagartixa?  Eu tem lagar…aaah…luzinha bonita! [Sair andando.]"
+  },
+  {
+   "i": 90,
+   "n": 327,
+   "som": "",
+   "en": "[You have $",
+   "pt": "[Você tem $"
+  },
+  {
+   "i": 91,
+   "n": 328,
+   "som": "",
+   "en": "Bet $",
+   "pt": "Apostar $"
+  },
+  {
+   "i": 92,
+   "n": 329,
+   "som": "",
+   "en": "Whoa, too rich for my blood.",
+   "pt": "Nossa, é muita areia para o meu caminhãozinho."
+  },
+  {
+   "i": 93,
+   "n": 330,
+   "som": "",
+   "en": "No bets today, thanks.",
+   "pt": "Sem apostas hoje, valeu."
+  },
+  {
+   "i": 94,
+   "n": 331,
+   "som": "",
+   "en": "Uhhh, sorry, I don't know how to play these crazy games.",
+   "pt": "Hããã, foi mal, não sei jogar esses jogos doidos."
+  },
+  {
+   "i": 95,
+   "n": 340,
+   "som": "",
+   "en": "Um…I hear they're giving away brains out back. Maybe you should go check it out.",
+   "pt": "Hum…ouvi dizer que estão dando cérebro de graça lá nos fundos. Quem sabe você vai lá conferir."
+  },
+  {
+   "i": 96,
+   "n": 341,
+   "som": "",
+   "en": "Uh, very well, sir. Come back soon.",
+   "pt": "Hã, muito bem, senhor. Volte sempre."
+  },
+  {
+   "i": 97,
+   "n": 342,
+   "som": "",
+   "en": "Uh, very well, ma'am. Come back soon.",
+   "pt": "Hã, muito bem, senhora. Volte sempre."
+  },
+  {
+   "i": 98,
+   "n": 343,
+   "som": "",
+   "en": "Byeee-byeeee",
+   "pt": "Tchaaau-tchaaau"
+  },
+  {
+   "i": 99,
+   "n": 344,
+   "som": "",
+   "en": "Gooodie. ",
+   "pt": "Ebaaa. "
+  },
+  {
+   "i": 100,
+   "n": 345,
+   "som": "",
+   "en": "Uh…brains…what them?! Me go see!",
+   "pt": "Hã…cérebro…que isso?! Eu ir ver!"
+  },
+  {
+   "i": 101,
+   "n": 350,
+   "som": "",
+   "en": "Very well, sir. Come back soon.",
+   "pt": "Muito bem, senhor. Volte sempre."
+  },
+  {
+   "i": 102,
+   "n": 351,
+   "som": "",
+   "en": "Very well, ma'am. Come back soon.",
+   "pt": "Muito bem, senhora. Volte sempre."
+  },
+  {
+   "i": 103,
+   "n": 352,
+   "som": "",
+   "en": "[Dealer raises an eyebrow.] $",
+   "pt": "[A crupiê levanta uma sobrancelha.] $"
+  },
+  {
+   "i": 104,
+   "n": 354,
+   "som": "",
+   "en": "I will, thanks.",
+   "pt": "Volto, valeu."
+  },
+  {
+   "i": 105,
+   "n": 355,
+   "som": "",
+   "en": "Maybe so.",
+   "pt": "Quem sabe."
+  },
+  {
+   "i": 106,
+   "n": 400,
+   "som": "",
+   "en": "Sorry, better luck next time.",
+   "pt": "Foi mal, mais sorte da próxima vez."
+  },
+  {
+   "i": 107,
+   "n": 401,
+   "som": "",
+   "en": "Sorry, sir. Better luck next time.",
+   "pt": "Sinto muito, senhor. Mais sorte da próxima vez."
+  },
+  {
+   "i": 108,
+   "n": 402,
+   "som": "",
+   "en": "Sorry, ma'am. Better luck next time.",
+   "pt": "Sinto muito, senhora. Mais sorte da próxima vez."
+  },
+  {
+   "i": 109,
+   "n": 410,
+   "som": "",
+   "en": "Match.",
+   "pt": "Empate."
+  },
+  {
+   "i": 110,
+   "n": 411,
+   "som": "",
+   "en": "Match. Try again sir?",
+   "pt": "Empate. Vai tentar de novo, senhor?"
+  },
+  {
+   "i": 111,
+   "n": 412,
+   "som": "",
+   "en": "Match. Try again ma'am?",
+   "pt": "Empate. Vai tentar de novo, senhora?"
+  },
+  {
+   "i": 112,
+   "n": 420,
+   "som": "",
+   "en": "Winner! You've doubled your money!",
+   "pt": "Ganhou! O seu dinheiro dobrou!"
+  },
+  {
+   "i": 113,
+   "n": 421,
+   "som": "",
+   "en": "Winner! You've doubled your money! Well done, sir!",
+   "pt": "Ganhou! O seu dinheiro dobrou! Muito bem, senhor!"
+  },
+  {
+   "i": 114,
+   "n": 422,
+   "som": "",
+   "en": "Winner! You've doubled your money! Well done, ma'am!",
+   "pt": "Ganhou! O seu dinheiro dobrou! Muito bem, senhora!"
+  },
+  {
+   "i": 115,
+   "n": 430,
+   "som": "",
+   "en": "Winner! You've tripled your money!",
+   "pt": "Ganhou! O seu dinheiro triplicou!"
+  },
+  {
+   "i": 116,
+   "n": 431,
+   "som": "",
+   "en": "Winner! You've tripled your money! Luck is in the house tonight! Well done, sir!",
+   "pt": "Ganhou! O seu dinheiro triplicou! A sorte está na casa hoje! Muito bem, senhor!"
+  },
+  {
+   "i": 117,
+   "n": 432,
+   "som": "",
+   "en": "Winner! You've tripled your money! Luck is in the house tonight! Well done, sir!",
+   "pt": "Ganhou! O seu dinheiro triplicou! A sorte está na casa hoje! Muito bem, senhor!"
+  },
+  {
+   "i": 118,
+   "n": 440,
+   "som": "",
+   "en": "Call it a day.",
+   "pt": "Encerrar o dia."
+  },
+  {
+   "i": 119,
+   "n": 441,
+   "som": "",
+   "en": "Call it a night.",
+   "pt": "Encerrar a noite."
+  },
+  {
+   "i": 120,
+   "n": 450,
+   "som": "",
+   "en": "Sorry, this table has been closed. Someone has been tampering with the dice.",
+   "pt": "Foi mal, esta mesa foi fechada. Alguém andou mexendo nos dados."
+  },
+  {
+   "i": 121,
+   "n": 451,
+   "som": "",
+   "en": "Sorry sir, this table has been closed. Someone has been tampering with the dice.",
+   "pt": "Sinto muito, senhor, esta mesa foi fechada. Alguém andou mexendo nos dados."
+  },
+  {
+   "i": 122,
+   "n": 452,
+   "som": "",
+   "en": "Sorry ma'am, this table has been closed. Someone has been tampering with the dice.",
+   "pt": "Sinto muito, senhora, esta mesa foi fechada. Alguém andou mexendo nos dados."
+  },
+  {
+   "i": 123,
+   "n": 453,
+   "som": "",
+   "en": "Uhhh, OK.",
+   "pt": "Hããã, OK."
+  },
+  {
+   "i": 124,
+   "n": 454,
+   "som": "",
+   "en": "Sorry to hear that. Thanks.",
+   "pt": "Que pena. Valeu."
+  },
+  {
+   "i": 125,
+   "n": 2203,
+   "som": "",
+   "en": "! Welcome to the casino, hero!",
+   "pt": "! Boas-vindas ao cassino, lenda!"
+  },
+  {
+   "i": 126,
+   "n": 2215,
+   "som": "",
+   "en": ". Can I help you with…*anything?*",
+   "pt": ". Posso ajudar com…*qualquer coisa?*"
+  },
+  {
+   "i": 127,
+   "n": 2219,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 128,
+   "n": 2255,
+   "som": "",
+   "en": ". Looking to spend some chips?",
+   "pt": ". Quer gastar umas fichas?"
+  },
+  {
+   "i": 129,
+   "n": 2258,
+   "som": "",
+   "en": ", win some chips.",
+   "pt": ", venha ganhar umas fichas."
+  },
+  {
+   "i": 130,
+   "n": 2260,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 131,
+   "n": 2261,
+   "som": "",
+   "en": ". Let me know if I can help you with anything.",
+   "pt": ". Se eu puder ajudar em alguma coisa, é só falar."
+  },
+  {
+   "i": 132,
+   "n": 2262,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 133,
+   "n": 2263,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 134,
+   "n": 2321,
+   "som": "",
+   "en": ". Place your bets…",
+   "pt": ". Façam suas apostas…"
+  },
+  {
+   "i": 135,
+   "n": 2327,
+   "som": "",
+   "en": ".] ",
+   "pt": ".] "
+  },
+  {
+   "i": 136,
+   "n": 2328,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 137,
+   "n": 2344,
+   "som": "",
+   "en": " could always use new inventory item [Leave.]",
+   "pt": " nunca dispensa um item novo no inventário [Sair.]"
+  },
+  {
+   "i": 138,
+   "n": 2352,
+   "som": "",
+   "en": "? 'Too rich for your blood?' [Scoffs.] Pal, you're in the wrong town.",
+   "pt": "? 'Muita areia para o seu caminhãozinho?' [Bufa com desdém.] Chapa, você está na cidade errada."
+  },
+  {
+   "i": 139,
+   "n": 2353,
+   "som": "",
+   "en": "? 'Too rich for your blood?' [Scoffs.] Girl, you're in the wrong town.",
+   "pt": "? 'Muita areia para o seu caminhãozinho?' [Bufa com desdém.] Garota, você está na cidade errada."
+  }
+ ]
+}

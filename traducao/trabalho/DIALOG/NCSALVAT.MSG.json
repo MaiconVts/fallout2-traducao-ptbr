@@ -1,0 +1,1181 @@
+{
+ "arquivo": "DIALOG/NCSALVAT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Louis Salvatore.",
+   "pt": "Você vê Louis Salvatore."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see an elderly, well-dressed gentleman. He is carrying an oxygen tank, and he seems\r\n to have difficulty breathing.",
+   "pt": "Você vê um senhor idoso e bem vestido. Ele carrega um tanque de oxigênio e parece respirar com dificuldade."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see Louis Salvatore. He is carrying an oxygen tank, and he seems\r\n to have difficulty breathing.",
+   "pt": "Você vê Louis Salvatore. Ele carrega um tanque de oxigênio e parece respirar com dificuldade."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "*Cough*",
+   "pt": "*Cof*"
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "::Wheeze::",
+   "pt": "::Chiado::"
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "*Cough* *Cough*",
+   "pt": "*Cof* *Cof*"
+  },
+  {
+   "i": 6,
+   "n": 210,
+   "som": "",
+   "en": "Guards! Gu…*cough* *cough*…Guards!",
+   "pt": "Guardas! Gu... *cof* *cof*... Guardas!"
+  },
+  {
+   "i": 7,
+   "n": 215,
+   "som": "",
+   "en": "(Salvatore turns to you with a stone-faced expression. He studies you for a fraction\r\n of a second, then makes a strange motion with his hand. Instantly, an alarm rings throughout the casino.)",
+   "pt": "(Salvatore vira-se para você com o rosto de pedra. Estuda você por uma fração de segundo e faz um gesto estranho com a mão. No mesmo instante, um alarme dispara pelo cassino.)"
+  },
+  {
+   "i": 8,
+   "n": 216,
+   "som": "",
+   "en": "Owwww! Turn down sound! Hurt ears! HURT EARS!",
+   "pt": "Aiiiii! Abaixa barulho! Dói orelha! DÓI ORELHA!"
+  },
+  {
+   "i": 9,
+   "n": 217,
+   "som": "",
+   "en": "ME CANT TALK OVER RINGING. TURN OFF, WE TALK",
+   "pt": "MIM NÃO CONSEGUE FALAR COM BARULHO. DESLIGA, A GENTE FALA"
+  },
+  {
+   "i": 10,
+   "n": 218,
+   "som": "",
+   "en": "I'm gonna CRIPPLE you, old man! You'll never walk again!",
+   "pt": "Vou ALEIJAR você, velho! Nunca mais vai andar!"
+  },
+  {
+   "i": 11,
+   "n": 219,
+   "som": "",
+   "en": "I knew I should have gotten permission first…",
+   "pt": "Eu sabia que devia ter pedido permissão antes..."
+  },
+  {
+   "i": 12,
+   "n": 220,
+   "som": "",
+   "en": "Shit!",
+   "pt": "Merda!"
+  },
+  {
+   "i": 13,
+   "n": 221,
+   "som": "",
+   "en": "Uh, please tell me that was room service.",
+   "pt": "Ahn, por favor me diga que foi o serviço de quarto."
+  },
+  {
+   "i": 14,
+   "n": 230,
+   "som": "",
+   "en": "(The elderly man looks up at you. His face is gaunt and covered with liver spots. He is holding\r\n a breathing mask, which is connected to an oxygen tank by his side.) What… do you want of me?",
+   "pt": "(O velho ergue os olhos para você. O rosto é encovado e coberto de manchas senis. Ele segura uma máscara de respiração ligada a um tanque de oxigênio ao lado.) O que... você quer de mim?"
+  },
+  {
+   "i": 15,
+   "n": 231,
+   "som": "",
+   "en": "Me want…me no know what I want",
+   "pt": "Mim quer... mim não sabe o que quer"
+  },
+  {
+   "i": 16,
+   "n": 232,
+   "som": "",
+   "en": "Me want",
+   "pt": "Mim quer"
+  },
+  {
+   "i": 17,
+   "n": 233,
+   "som": "",
+   "en": "Me ",
+   "pt": "Mim "
+  },
+  {
+   "i": 18,
+   "n": 234,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando à toa"
+  },
+  {
+   "i": 19,
+   "n": 235,
+   "som": "",
+   "en": "I have information for you.",
+   "pt": "Tenho uma informação pra você."
+  },
+  {
+   "i": 20,
+   "n": 236,
+   "som": "",
+   "en": "I have information for you, Mr. Salvatore.",
+   "pt": "Tenho uma informação para o senhor, Sr. Salvatore."
+  },
+  {
+   "i": 21,
+   "n": 237,
+   "som": "",
+   "en": "I'm looking for a job.",
+   "pt": "Estou procurando trabalho."
+  },
+  {
+   "i": 22,
+   "n": 238,
+   "som": "",
+   "en": "Mr. Salvatore, you have a reputation for strength and fairness. I want to work for you.",
+   "pt": "Sr. Salvatore, o senhor tem fama de forte e justo. Quero trabalhar para o senhor."
+  },
+  {
+   "i": 23,
+   "n": 239,
+   "som": "",
+   "en": "I wanted to know where you get the lightbringers.",
+   "pt": "Queria saber onde o senhor arranja os lança-luz."
+  },
+  {
+   "i": 24,
+   "n": 240,
+   "som": "",
+   "en": "Word is you had Mr. Wright's son poisoned. Why?",
+   "pt": "Dizem que o senhor mandou envenenar o filho do Sr. Wright. Por quê?"
+  },
+  {
+   "i": 25,
+   "n": 241,
+   "som": "",
+   "en": "I think I've entered the wrong room. Pardon me.",
+   "pt": "Acho que entrei na sala errada. Com licença."
+  },
+  {
+   "i": 26,
+   "n": 250,
+   "som": "",
+   "en": "I have told you the reason the boy was killed. It will not leave this room. (Salvatore\r\n makes a strange motion with his hand. Instantly, an alarm rings throughout the casino.)",
+   "pt": "Eu já lhe disse por que o garoto foi morto. Isso não sairá desta sala. (Salvatore faz um gesto estranho com a mão. No mesmo instante, um alarme dispara pelo cassino.)"
+  },
+  {
+   "i": 27,
+   "n": 251,
+   "som": "",
+   "en": "(Salvatore studies you for a fraction of a second in disgust, then makes a strange motion with his hand.\r\n Instantly, an alarm rings throughout the casino.)",
+   "pt": "(Salvatore estuda você por uma fração de segundo com nojo e faz um gesto estranho com a mão. No mesmo instante, um alarme dispara pelo cassino.)"
+  },
+  {
+   "i": 28,
+   "n": 254,
+   "som": "",
+   "en": "I'm gonna CRIPPLE you, old man! You'll never walk again!",
+   "pt": "Vou ALEIJAR você, velho! Nunca mais vai andar!"
+  },
+  {
+   "i": 29,
+   "n": 270,
+   "som": "",
+   "en": "(Takes a deep breath from his mask, then shakes his head.) You have\r\n nothing…that I need to know, ",
+   "pt": "(Respira fundo na máscara e balança a cabeça.) Você não tem nada... que eu precise saber, "
+  },
+  {
+   "i": 30,
+   "n": 271,
+   "som": "",
+   "en": "Um, I don't recall introducing myself. How do you know my name?",
+   "pt": "Hum, não me lembro de ter me apresentado. Como sabe o meu nome?"
+  },
+  {
+   "i": 31,
+   "n": 272,
+   "som": "",
+   "en": "Uh, okay. Well then, I'm looking for a job.",
+   "pt": "Ahn, tá. Bom, então, estou procurando trabalho."
+  },
+  {
+   "i": 32,
+   "n": 276,
+   "som": "",
+   "en": "Actually, I seem to have entered the wrong room. Pardon me.",
+   "pt": "Na verdade, parece que entrei na sala errada. Com licença."
+  },
+  {
+   "i": 33,
+   "n": 290,
+   "som": "",
+   "en": "(Looks at you silently for a minute. He might be either amused at your question\r\n or irritated…it's hard to tell.) Again, ",
+   "pt": "(Olha para você em silêncio por um minuto. Pode estar achando graça da pergunta ou irritado... é difícil dizer.) Mais uma vez, "
+  },
+  {
+   "i": 34,
+   "n": 291,
+   "som": "",
+   "en": "Uh…hmmm. Well, uh, I'm looking for a job.",
+   "pt": "Ahn... hmmm. Bom, ahn, estou procurando trabalho."
+  },
+  {
+   "i": 35,
+   "n": 305,
+   "som": "",
+   "en": "(Takes a breath from the oxygen mask, then gives a slight smile.) Of…course you\r\n are. And WHY should I hire you?",
+   "pt": "(Respira na máscara de oxigênio e dá um leve sorriso.) É... claro que está. E POR QUE eu deveria contratar você?"
+  },
+  {
+   "i": 36,
+   "n": 306,
+   "som": "",
+   "en": "Well, why not? Name a job, I'll do it. I'm hard-working, and I got the skills to\r\n get things done.",
+   "pt": "Bom, por que não? Diga um serviço que eu faço. Trabalho duro e tenho o necessário pra resolver as coisas."
+  },
+  {
+   "i": 37,
+   "n": 307,
+   "som": "",
+   "en": "Whoa. Did I say I was looking for work? I meant to say I was leaving.",
+   "pt": "Opa. Eu disse que estava procurando trabalho? Quis dizer que estou de saída."
+  },
+  {
+   "i": 38,
+   "n": 315,
+   "som": "",
+   "en": "(Takes a breath from the oxygen mask, then gives a slight smile.) Of…course. But\r\n I require a…token of your good faith. A sample of your…willingness to work for me.",
+   "pt": "(Respira na máscara de oxigênio e dá um leve sorriso.) É... claro. Mas eu exijo uma... prova da sua boa-fé. Uma amostra da sua... disposição para trabalhar para mim."
+  },
+  {
+   "i": 39,
+   "n": 316,
+   "som": "",
+   "en": "What do you want me to do?",
+   "pt": "O que quer que eu faça?"
+  },
+  {
+   "i": 40,
+   "n": 317,
+   "som": "",
+   "en": "What would you have me do, Mr. Salvatore?",
+   "pt": "O que o senhor quer que eu faça, Sr. Salvatore?"
+  },
+  {
+   "i": 41,
+   "n": 325,
+   "som": "",
+   "en": "(Shakes his head slightly.) Your naiveté has…no place here. Words are not\r\n sufficient: You wish to work for Louis Salvatore? Then I must know how much I can rely on you.",
+   "pt": "(Balança levemente a cabeça.) Sua ingenuidade não tem... lugar aqui. Palavras não bastam: você deseja trabalhar para Louis Salvatore? Então preciso saber o quanto posso contar com você."
+  },
+  {
+   "i": 42,
+   "n": 326,
+   "som": "",
+   "en": "Look, you can COUNT on me.",
+   "pt": "Olha, pode CONTAR comigo."
+  },
+  {
+   "i": 43,
+   "n": 327,
+   "som": "",
+   "en": "Let me prove it, Mr. Salvatore. Assign me a task.",
+   "pt": "Me deixe provar, Sr. Salvatore. Me dê uma tarefa."
+  },
+  {
+   "i": 44,
+   "n": 335,
+   "som": "",
+   "en": "(Takes a deep breath from the oxygen mask.) There is…a man…who\r\n has used his…skill with cards to rob me. The sum is...trivial. The insult is not. I want him killed and\r\n the money he stole returned.",
+   "pt": "(Respira fundo na máscara de oxigênio.) Há... um homem... que usou sua... habilidade com as cartas para me roubar. A quantia é... trivial. O insulto não é. Quero-o morto e o dinheiro roubado devolvido."
+  },
+  {
+   "i": 45,
+   "n": 336,
+   "som": "",
+   "en": "Who is this thief?",
+   "pt": "Quem é o ladrão?"
+  },
+  {
+   "i": 46,
+   "n": 338,
+   "som": "",
+   "en": "How much has he stolen?",
+   "pt": "Quanto ele roubou?"
+  },
+  {
+   "i": 47,
+   "n": 339,
+   "som": "",
+   "en": "It could be a rough assignment: Can I have one of those laser weapons your family uses?",
+   "pt": "Pode ser um serviço pesado: posso ficar com uma daquelas armas laser que sua família usa?"
+  },
+  {
+   "i": 48,
+   "n": 340,
+   "som": "",
+   "en": "Uh, I don't do contract hits. I'll be leaving now.",
+   "pt": "Ahn, eu não mato por encomenda. Vou indo."
+  },
+  {
+   "i": 49,
+   "n": 350,
+   "som": "",
+   "en": "Mason will have…the details. (Nods at exit.) Go now.",
+   "pt": "Mason terá... os detalhes. (Indica a saída com a cabeça.) Vá agora."
+  },
+  {
+   "i": 50,
+   "n": 351,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 51,
+   "n": 352,
+   "som": "",
+   "en": "Thank you, Mr. Salvatore. I will go ask Mason.",
+   "pt": "Agradeço, Sr. Salvatore. Vou perguntar ao Mason."
+  },
+  {
+   "i": 52,
+   "n": 360,
+   "som": "",
+   "en": "Then you are of…no use to me. Leave now.",
+   "pt": "Então você não me... serve para nada. Saia agora."
+  },
+  {
+   "i": 53,
+   "n": 361,
+   "som": "",
+   "en": "Uh, waitaminute…I changed my mind. I'll do it.",
+   "pt": "Ahn, peraí um minutinho... mudei de ideia. Eu faço."
+  },
+  {
+   "i": 54,
+   "n": 362,
+   "som": "",
+   "en": "Leave quietly.",
+   "pt": "Sair discretamente."
+  },
+  {
+   "i": 55,
+   "n": 370,
+   "som": "",
+   "en": "(Narrows his eyes. His next words are delivered in a rasping hiss.)\r\n ::You have not yet PROVEN yourself.:: Now go see Mason. He will have the…details of your assignment.",
+   "pt": "(Aperta os olhos. As palavras seguintes saem num sibilo rouco.) ::Você ainda não PROVOU o seu valor.:: Agora vá ver o Mason. Ele terá os... detalhes da sua tarefa."
+  },
+  {
+   "i": 56,
+   "n": 371,
+   "som": "",
+   "en": "All right, then. Forget the pistols for now.",
+   "pt": "Tá bom, então. Esqueça as pistolas por enquanto."
+  },
+  {
+   "i": 57,
+   "n": 372,
+   "som": "",
+   "en": "I understand, Mr. Salvatore. Forgive my question. I will go see Mason.",
+   "pt": "Entendo, Sr. Salvatore. Perdoe a pergunta. Vou falar com o Mason."
+  },
+  {
+   "i": 58,
+   "n": 373,
+   "som": "",
+   "en": "Look: If you aren't going to arm me properly, then I can't continue working for you.",
+   "pt": "Olha: se não vai me armar direito, não posso continuar trabalhando pra você."
+  },
+  {
+   "i": 59,
+   "n": 380,
+   "som": "",
+   "en": "Talk to Mason. He will have the…details of your assignment.",
+   "pt": "Fale com Mason. Ele terá os... detalhes da sua tarefa."
+  },
+  {
+   "i": 60,
+   "n": 385,
+   "som": "",
+   "en": "(Salvatore looks up at you, takes a breath from the mask.) Have…you disposed of the thief?",
+   "pt": "(Salvatore ergue os olhos para você e respira na máscara.) Você... deu cabo do ladrão?"
+  },
+  {
+   "i": 61,
+   "n": 386,
+   "som": "",
+   "en": "Naw...Lloyd left town with the money.",
+   "pt": "Nada... o Lloyd saiu da cidade com o dinheiro."
+  },
+  {
+   "i": 62,
+   "n": 387,
+   "som": "",
+   "en": "Yep. The vultures are probably shitting pieces of him out right now.",
+   "pt": "Aham. Os urubus devem estar cagando os pedaços dele agora mesmo."
+  },
+  {
+   "i": 63,
+   "n": 388,
+   "som": "",
+   "en": "Not yet.",
+   "pt": "Ainda não."
+  },
+  {
+   "i": 64,
+   "n": 389,
+   "som": "",
+   "en": "No, Mr. Salvatore. Lloyd left town with the money.",
+   "pt": "Não, Sr. Salvatore. O Lloyd saiu da cidade com o dinheiro."
+  },
+  {
+   "i": 65,
+   "n": 390,
+   "som": "",
+   "en": "Yes. I made an example of him, Mr. Salvatore.",
+   "pt": "Sim. Fiz dele um exemplo, Sr. Salvatore."
+  },
+  {
+   "i": 66,
+   "n": 391,
+   "som": "",
+   "en": "Not yet, Mr. Salvatore.",
+   "pt": "Ainda não, Sr. Salvatore."
+  },
+  {
+   "i": 67,
+   "n": 400,
+   "som": "",
+   "en": "Yet…you told Mason that you had taken care of the assignment.",
+   "pt": "No entanto... você disse a Mason que tinha cumprido a tarefa."
+  },
+  {
+   "i": 68,
+   "n": 401,
+   "som": "",
+   "en": "Well, yes, but…",
+   "pt": "Bom, sim, mas..."
+  },
+  {
+   "i": 69,
+   "n": 405,
+   "som": "",
+   "en": "(Puts his fingers together.) And…the money. Has it been recovered?",
+   "pt": "(Junta as pontas dos dedos.) E... o dinheiro. Foi recuperado?"
+  },
+  {
+   "i": 70,
+   "n": 406,
+   "som": "",
+   "en": "No, I couldn't find the money.",
+   "pt": "Não, não consegui achar o dinheiro."
+  },
+  {
+   "i": 71,
+   "n": 407,
+   "som": "",
+   "en": "No, Lloyd already spent the money.",
+   "pt": "Não, o Lloyd já gastou o dinheiro."
+  },
+  {
+   "i": 72,
+   "n": 408,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 73,
+   "n": 410,
+   "som": "",
+   "en": "No, Mr. Salvatore, I couldn't find the money.",
+   "pt": "Não, Sr. Salvatore, não consegui achar o dinheiro."
+  },
+  {
+   "i": 74,
+   "n": 411,
+   "som": "",
+   "en": "No, Mr. Salvatore, Lloyd already spent the money.",
+   "pt": "Não, Sr. Salvatore, o Lloyd já gastou o dinheiro."
+  },
+  {
+   "i": 75,
+   "n": 412,
+   "som": "",
+   "en": "Yes, Mr. Salvatore.",
+   "pt": "Sim, Sr. Salvatore."
+  },
+  {
+   "i": 76,
+   "n": 420,
+   "som": "",
+   "en": "Your instructions were to recover the money he stole.\r\n Have you not done this?",
+   "pt": "Suas instruções eram recuperar o dinheiro que ele roubou. Você não fez isso?"
+  },
+  {
+   "i": 77,
+   "n": 421,
+   "som": "",
+   "en": "Well, no, because --",
+   "pt": "Bom, não, porque --"
+  },
+  {
+   "i": 78,
+   "n": 422,
+   "som": "",
+   "en": "Uh, I have the money --",
+   "pt": "Ahn, estou com o dinheiro --"
+  },
+  {
+   "i": 79,
+   "n": 423,
+   "som": "",
+   "en": "Well, you see, I don't --",
+   "pt": "Bom, sabe, eu não --"
+  },
+  {
+   "i": 80,
+   "n": 430,
+   "som": "",
+   "en": "I will take the money now.",
+   "pt": "Vou receber o dinheiro agora."
+  },
+  {
+   "i": 81,
+   "n": 431,
+   "som": "",
+   "en": "Well, I don't have it on me…",
+   "pt": "Bom, não estou com ele aqui..."
+  },
+  {
+   "i": 82,
+   "n": 432,
+   "som": "",
+   "en": "Give him 250 chips.",
+   "pt": "Entregar 250 fichas."
+  },
+  {
+   "i": 83,
+   "n": 433,
+   "som": "",
+   "en": "Give him 500 chips.",
+   "pt": "Entregar 500 fichas."
+  },
+  {
+   "i": 84,
+   "n": 434,
+   "som": "",
+   "en": "Give him 750 chips.",
+   "pt": "Entregar 750 fichas."
+  },
+  {
+   "i": 85,
+   "n": 435,
+   "som": "",
+   "en": "Give him 1000 chips.",
+   "pt": "Entregar 1000 fichas."
+  },
+  {
+   "i": 86,
+   "n": 436,
+   "som": "",
+   "en": "Give him 1000 chips. (This is the correct amount.)",
+   "pt": "Entregar 1000 fichas. (Esta é a quantia certa.)"
+  },
+  {
+   "i": 87,
+   "n": 437,
+   "som": "",
+   "en": "(Make a break for it.)",
+   "pt": "(Sair correndo.)"
+  },
+  {
+   "i": 88,
+   "n": 450,
+   "som": "",
+   "en": "This amount…is not the amount that was stolen\r\n from me. Perhaps you don't know how much was stolen from me. Or perhaps you are holding\r\n out on me. Either way…",
+   "pt": "Esta quantia... não é a quantia que me roubaram. Talvez você não saiba quanto me roubaram. Ou talvez esteja escondendo algo de mim. De um jeito ou de outro..."
+  },
+  {
+   "i": 89,
+   "n": 451,
+   "som": "",
+   "en": "Oh, well, I must have miscounted…",
+   "pt": "Ah, bom, devo ter contado errado..."
+  },
+  {
+   "i": 90,
+   "n": 455,
+   "som": "",
+   "en": "(Salvatore nods as you give him the money, but he holds up his hands halfway\r\n through the transaction.) The…remaining half is yours.",
+   "pt": "(Salvatore assente enquanto você entrega o dinheiro, mas ergue as mãos no meio da transação.) A... metade restante é sua."
+  },
+  {
+   "i": 91,
+   "n": 456,
+   "som": "",
+   "en": "Hey, thanks.",
+   "pt": "Opa, valeu."
+  },
+  {
+   "i": 92,
+   "n": 468,
+   "som": "",
+   "en": "Thank you, Mr. Salvatore.",
+   "pt": "Agradeço, Sr. Salvatore."
+  },
+  {
+   "i": 93,
+   "n": 475,
+   "som": "",
+   "en": "(Mr. Salvatore takes a breath from the mask.) I have another…matter that requires your attention.",
+   "pt": "(O Sr. Salvatore respira na máscara.) Tenho outro... assunto que requer sua atenção."
+  },
+  {
+   "i": 94,
+   "n": 476,
+   "som": "",
+   "en": "Sure, why not? What's the job -- another kill and fetch assignment?",
+   "pt": "Claro, por que não? Qual é o serviço -- outro de matar e buscar?"
+  },
+  {
+   "i": 95,
+   "n": 477,
+   "som": "",
+   "en": "I am interested in the job, Mr. Salvatore. What do you want me to do?",
+   "pt": "Tenho interesse no serviço, Sr. Salvatore. O que quer que eu faça?"
+  },
+  {
+   "i": 96,
+   "n": 478,
+   "som": "",
+   "en": "No, I'm done doing hit jobs. I'm making a clean break.",
+   "pt": "Não, chega de matar por encomenda. Vou cortar de vez."
+  },
+  {
+   "i": 97,
+   "n": 479,
+   "som": "",
+   "en": "No more jobs for me, Mr. Salvatore. I have to be going.",
+   "pt": "Chega de serviços pra mim, Sr. Salvatore. Preciso ir."
+  },
+  {
+   "i": 98,
+   "n": 485,
+   "som": "",
+   "en": "A constituent in my…district has not paid me…tribute…for the services I provide.\r\n Collect it. If he objects, inform him you are my…representative in this matter. Talk to\r\n Mason for the details.",
+   "pt": "Um contribuinte do meu... distrito não me pagou o... tributo... pelos serviços que presto. Recolha-o. Se ele objetar, informe que você é meu... representante neste assunto. Fale com Mason para saber os detalhes."
+  },
+  {
+   "i": 99,
+   "n": 487,
+   "som": "",
+   "en": "Yes, Mr. Salvatore. I'll go see him.",
+   "pt": "Sim, Sr. Salvatore. Vou falar com ele."
+  },
+  {
+   "i": 100,
+   "n": 488,
+   "som": "",
+   "en": "No thanks, I don't do extortion jobs.",
+   "pt": "Não, valeu, não faço extorsão."
+  },
+  {
+   "i": 101,
+   "n": 495,
+   "som": "",
+   "en": "You are...lying to me. I know that he still lives.",
+   "pt": "Você está... mentindo para mim. Sei que ele ainda vive."
+  },
+  {
+   "i": 102,
+   "n": 500,
+   "som": "",
+   "en": "Have you done as I asked?",
+   "pt": "Fez o que pedi?"
+  },
+  {
+   "i": 103,
+   "n": 501,
+   "som": "",
+   "en": "Yes, Mr. Salvatore, I have the tribute you asked me to collect.",
+   "pt": "Sim, Sr. Salvatore, estou com o tributo que o senhor me mandou recolher."
+  },
+  {
+   "i": 104,
+   "n": 502,
+   "som": "",
+   "en": "Yeah, the 'tribute' is right here.",
+   "pt": "É, o \"tributo\" está bem aqui."
+  },
+  {
+   "i": 105,
+   "n": 503,
+   "som": "",
+   "en": "Not yet. I haven't got the old guy to cough it up yet.",
+   "pt": "Ainda não. Não consegui fazer o velho soltar a grana."
+  },
+  {
+   "i": 106,
+   "n": 504,
+   "som": "",
+   "en": "Not yet, Mr. Salvatore. When I return, I shall have it with me.",
+   "pt": "Ainda não, Sr. Salvatore. Quando eu voltar, terei o tributo comigo."
+  },
+  {
+   "i": 107,
+   "n": 515,
+   "som": "",
+   "en": "You told Mason you had collected my tribute. Have you not done this?",
+   "pt": "Você disse a Mason que tinha recolhido meu tributo. Não fez isso?"
+  },
+  {
+   "i": 108,
+   "n": 525,
+   "som": "",
+   "en": "Very well. (He waits.)",
+   "pt": "Muito bem. (Ele espera.)"
+  },
+  {
+   "i": 109,
+   "n": 527,
+   "som": "",
+   "en": "Give him 900 chips.",
+   "pt": "Entregar 900 fichas."
+  },
+  {
+   "i": 110,
+   "n": 528,
+   "som": "",
+   "en": "Give him 800 chips.",
+   "pt": "Entregar 800 fichas."
+  },
+  {
+   "i": 111,
+   "n": 529,
+   "som": "",
+   "en": "Actually, I don't have the tribute ON me…",
+   "pt": "Na verdade, não estou COM o tributo aqui..."
+  },
+  {
+   "i": 112,
+   "n": 540,
+   "som": "",
+   "en": "This amount…is not the amount that was stolen\r\n from me. Perhaps you don't know how much the required tribute is. Or perhaps you are\r\n holding out on me. Either way…",
+   "pt": "Esta quantia... não é a quantia que me roubaram. Talvez você não saiba de quanto é o tributo exigido. Ou talvez esteja escondendo algo de mim. De um jeito ou de outro..."
+  },
+  {
+   "i": 113,
+   "n": 545,
+   "som": "",
+   "en": "(Salvatore nods as you give him the money.) You have done…well. You have\r\n earned 25% of the cut.",
+   "pt": "(Salvatore assente enquanto você entrega o dinheiro.) Você se saiu... bem. Ganhou 25% da parte."
+  },
+  {
+   "i": 114,
+   "n": 546,
+   "som": "",
+   "en": "(Salvatore nods as you give him the money.) You have done…adequately. You have\r\n earned 10% of the cut.",
+   "pt": "(Salvatore assente enquanto você entrega o dinheiro.) Você se saiu... satisfatoriamente. Ganhou 10% da parte."
+  },
+  {
+   "i": 115,
+   "n": 555,
+   "som": "",
+   "en": "(Takes a breath from his mask.) You have...done as I asked. I have no\r\n further need of your… services. (Points to the exit.) Leave now.",
+   "pt": "(Respira na máscara.) Você... fez o que pedi. Não preciso mais dos seus... serviços. (Aponta a saída.) Saia agora."
+  },
+  {
+   "i": 116,
+   "n": 556,
+   "som": "",
+   "en": "Uh…okay.",
+   "pt": "Ahn... tá."
+  },
+  {
+   "i": 117,
+   "n": 557,
+   "som": "",
+   "en": "Could I have one of those laser pistols as part of my payment before I go?",
+   "pt": "Posso levar uma daquelas pistolas laser como parte do pagamento antes de ir?"
+  },
+  {
+   "i": 118,
+   "n": 565,
+   "som": "",
+   "en": "(Takes a deep breath from the mask.) I have another…matter that I could\r\n use your assistance with.",
+   "pt": "(Respira fundo na máscara.) Tenho outro... assunto no qual sua ajuda me seria útil."
+  },
+  {
+   "i": 119,
+   "n": 566,
+   "som": "",
+   "en": "Sure, why not? What's the job - more extortion?",
+   "pt": "Claro, por que não? Qual é o serviço - mais extorsão?"
+  },
+  {
+   "i": 120,
+   "n": 568,
+   "som": "",
+   "en": "No, I'm done doing extortion jobs. I'm making a clean break.",
+   "pt": "Não, chega de extorsão. Vou cortar de vez."
+  },
+  {
+   "i": 121,
+   "n": 575,
+   "som": "",
+   "en": "A…sensitive transaction will be taking place soon. I am in need of an extra… guard\r\n to insure that the transaction goes smoothly. You will speak with Mason and do as he directs you.",
+   "pt": "Uma... transação delicada acontecerá em breve. Preciso de um guarda... a mais para garantir que ela corra sem problemas. Você falará com Mason e fará o que ele mandar."
+  },
+  {
+   "i": 122,
+   "n": 576,
+   "som": "",
+   "en": "What is this transaction?",
+   "pt": "Que transação é essa?"
+  },
+  {
+   "i": 123,
+   "n": 577,
+   "som": "",
+   "en": "Where is this transaction taking place?",
+   "pt": "Onde vai ser essa transação?"
+  },
+  {
+   "i": 124,
+   "n": 578,
+   "som": "",
+   "en": "Can I have one of those laser weapons you use?",
+   "pt": "Posso ficar com uma daquelas armas laser que vocês usam?"
+  },
+  {
+   "i": 125,
+   "n": 579,
+   "som": "",
+   "en": "I can't do this mission right now, Mr. Salvatore. I must be going.",
+   "pt": "Não posso fazer essa missão agora, Sr. Salvatore. Preciso ir."
+  },
+  {
+   "i": 126,
+   "n": 585,
+   "som": "",
+   "en": "Mason will have…the details. Go now.",
+   "pt": "Mason terá... os detalhes. Vá agora."
+  },
+  {
+   "i": 127,
+   "n": 595,
+   "som": "",
+   "en": "Yesss. This time, yes. But you will\r\n carry other armaments as well. Talk to Mason about the details. He will give you\r\n one of the lightbringers.",
+   "pt": "Simmm. Desta vez, sim. Mas você levará outros armamentos também. Fale com Mason sobre os detalhes. Ele lhe dará um dos lança-luz."
+  },
+  {
+   "i": 128,
+   "n": 596,
+   "som": "",
+   "en": "All right, then.",
+   "pt": "Certo, então."
+  },
+  {
+   "i": 129,
+   "n": 605,
+   "som": "",
+   "en": "Sit, ",
+   "pt": "Sente-se, "
+  },
+  {
+   "i": 130,
+   "n": 607,
+   "som": "",
+   "en": "I would be honored, Mr. Salvatore.",
+   "pt": "Seria uma honra, Sr. Salvatore."
+  },
+  {
+   "i": 131,
+   "n": 608,
+   "som": "",
+   "en": "I can't. I have other obligations. Thanks for the offer, though.",
+   "pt": "Não posso. Tenho outras obrigações. Mas agradeço a oferta."
+  },
+  {
+   "i": 132,
+   "n": 610,
+   "som": "",
+   "en": "I would be honored, Mr. Salvatore, but I cannot. I have other duties to another\r\n family… notably, my mother.",
+   "pt": "Seria uma honra, Sr. Salvatore, mas não posso. Tenho outros deveres com outra família... em especial, com a minha mãe."
+  },
+  {
+   "i": 133,
+   "n": 615,
+   "som": "",
+   "en": "That is... unfortunate. I cannot take the risk that you will remain... silent about\r\n what you have seen in the desert. Goodbye, ",
+   "pt": "Isso é... lamentável. Não posso correr o risco de você não ficar... calado sobre o que viu no deserto. Adeus, "
+  },
+  {
+   "i": 134,
+   "n": 616,
+   "som": "",
+   "en": "Whoa! Wait a minute...!",
+   "pt": "Opa! Espera um minuto...!"
+  },
+  {
+   "i": 135,
+   "n": 617,
+   "som": "",
+   "en": "Oh yeah? Bring it on so I can slaughter your entire family, one by one.",
+   "pt": "Ah, é? Manda ver, que eu massacro a sua família inteira, um por um."
+  },
+  {
+   "i": 136,
+   "n": 620,
+   "som": "",
+   "en": "Very well. You must choose a name…",
+   "pt": "Muito bem. Você precisa escolher um nome..."
+  },
+  {
+   "i": 137,
+   "n": 621,
+   "som": "",
+   "en": "How about…",
+   "pt": "Que tal..."
+  },
+  {
+   "i": 138,
+   "n": 630,
+   "som": "",
+   "en": "(Nods) That is a…good name. Now go speak to Mason. He will have…\r\nsomething for you.",
+   "pt": "(Assente) É um... bom nome. Agora vá falar com Mason. Ele terá... algo para você."
+  },
+  {
+   "i": 139,
+   "n": 640,
+   "som": "",
+   "en": "Greetings, ",
+   "pt": "Saudações, "
+  },
+  {
+   "i": 140,
+   "n": 645,
+   "som": "",
+   "en": "I have no further need of your services, ",
+   "pt": "Não preciso mais dos seus serviços, "
+  },
+  {
+   "i": 141,
+   "n": 650,
+   "som": "",
+   "en": "...",
+   "pt": "..."
+  },
+  {
+   "i": 142,
+   "n": 651,
+   "som": "",
+   "en": "...hurkkk...",
+   "pt": "...hurkkk..."
+  },
+  {
+   "i": 143,
+   "n": 652,
+   "som": "",
+   "en": "...*gasp*...I...*cough*...*wheeze*...",
+   "pt": "...*arf*... eu... *cof*... *chiado*..."
+  },
+  {
+   "i": 144,
+   "n": 653,
+   "som": "",
+   "en": "...no...I...*hurrkkk*",
+   "pt": "...não... eu... *hurrkkk*"
+  },
+  {
+   "i": 145,
+   "n": 654,
+   "som": "",
+   "en": "...help...*gasp*...please...",
+   "pt": "...socorro... *arf*... por favor..."
+  },
+  {
+   "i": 146,
+   "n": 655,
+   "som": "",
+   "en": "...have...mercy...",
+   "pt": "...tenha... piedade..."
+  },
+  {
+   "i": 147,
+   "n": 656,
+   "som": "",
+   "en": "*wheeze*",
+   "pt": "*chiado*"
+  },
+  {
+   "i": 148,
+   "n": 657,
+   "som": "",
+   "en": "...I...",
+   "pt": "...eu..."
+  },
+  {
+   "i": 149,
+   "n": 658,
+   "som": "",
+   "en": "...I...",
+   "pt": "...eu..."
+  },
+  {
+   "i": 150,
+   "n": 659,
+   "som": "",
+   "en": "::Stops breathing.::",
+   "pt": "::Para de respirar.::"
+  },
+  {
+   "i": 151,
+   "n": 660,
+   "som": "",
+   "en": "Heh-heh. I love killing old people.",
+   "pt": "He-he. Adoro matar velhinho."
+  },
+  {
+   "i": 152,
+   "n": 675,
+   "som": "",
+   "en": "(Mr. Salvatore looks at you for a long time in silence, then speaks.) We\r\n Salvatores...we will rule New Reno. If a child must die to insure that, it will\r\n be...done. There is no other reason.",
+   "pt": "(O Sr. Salvatore olha para você por um longo tempo em silêncio e então fala.) Nós, Salvatore... governaremos New Reno. Se uma criança precisar morrer para garantir isso, assim... será. Não há outra razão."
+  },
+  {
+   "i": 153,
+   "n": 676,
+   "som": "",
+   "en": "What did killing Wright's son have to do with ruling New Reno? That makes no SENSE.",
+   "pt": "O que matar o filho do Wright tem a ver com governar New Reno? Isso não faz SENTIDO."
+  },
+  {
+   "i": 154,
+   "n": 677,
+   "som": "",
+   "en": "You murdered someone's SON, Salvatore. You might as well have just signed\r\n your own death warrant...",
+   "pt": "Você assassinou o FILHO de alguém, Salvatore. Foi o mesmo que assinar a própria sentença de morte..."
+  },
+  {
+   "i": 155,
+   "n": 678,
+   "som": "",
+   "en": "All right then. I just wanted to know why you did it.",
+   "pt": "Tá bom, então. Eu só queria saber por que você fez isso."
+  },
+  {
+   "i": 156,
+   "n": 800,
+   "som": "",
+   "en": "You have assassinated Boss Salvatore.",
+   "pt": "Você assassinou o Chefe Salvatore."
+  },
+  {
+   "i": 157,
+   "n": 825,
+   "som": "",
+   "en": "You have whacked Boss Salvatore.",
+   "pt": "Você apagou o Chefe Salvatore."
+  },
+  {
+   "i": 158,
+   "n": 850,
+   "som": "",
+   "en": "You have resolved the Lloyd \"situation\".",
+   "pt": "Você resolveu a \"situação\" do Lloyd."
+  },
+  {
+   "i": 159,
+   "n": 875,
+   "som": "",
+   "en": "You have collected Mr. Salvatore's tribute.",
+   "pt": "Você recolheu o tributo do Sr. Salvatore."
+  },
+  {
+   "i": 160,
+   "n": 900,
+   "som": "",
+   "en": "You have become a made man of the Salvatore family.",
+   "pt": "Você virou membro batizado da família Salvatore."
+  },
+  {
+   "i": 161,
+   "n": 925,
+   "som": "",
+   "en": "You have successfully completed the secret transaction.",
+   "pt": "Você concluiu com sucesso a transação secreta."
+  },
+  {
+   "i": 162,
+   "n": 5233,
+   "som": "",
+   "en": "! Who yu",
+   "pt": "! Quem vucê"
+  },
+  {
+   "i": 163,
+   "n": 5270,
+   "som": "",
+   "en": ". Now…what do you WANT of me?",
+   "pt": ". Agora... o que você QUER de mim?"
+  },
+  {
+   "i": 164,
+   "n": 5290,
+   "som": "",
+   "en": ": What…do you WANT of me?",
+   "pt": ": O que... você QUER de mim?"
+  },
+  {
+   "i": 165,
+   "n": 5605,
+   "som": "",
+   "en": ". You have done…all I have asked. I would like you to join the Salvatore Family\r\n and become…one of my made men.",
+   "pt": ". Você fez... tudo o que pedi. Gostaria que entrasse para a Família Salvatore e se tornasse... um membro batizado."
+  },
+  {
+   "i": 166,
+   "n": 5640,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 167,
+   "n": 5645,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  }
+ ]
+}

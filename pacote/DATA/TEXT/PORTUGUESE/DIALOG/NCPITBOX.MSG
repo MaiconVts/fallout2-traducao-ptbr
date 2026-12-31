@@ -1,0 +1,226 @@
+# 0. QUICK LOOK (WTG)
+{100}{}{Você vê o chefe de mesa do cassino.}
+
+# 0. LOOK (WTG)
+{150}{}{Você vê um homem bem vestido. Ele observa o cassino.}
+{000}{}{Você vê um chefe de mesa. Ele observa o cassino.}
+{000}{}{Ele observa o cassino.}
+
+# 1. FLOAT DIALOGUE: POWER ARMOR (WTG)
+{200}{}{Ahn... vai precisar tirar essa armadura.}
+{000}{}{Ahn, senhor... ou senhora... vai precisar tirar essa armadura.}
+{000}{}{Senhor... senhora... não pode usar isso no cassino.}
+
+# 2. FLOAT DIALOGUE: MALE, MADE MAN, SAME CASINO, SNEAK (WTG)
+{210}{}{Ahn, por que o senhor está se esgueirando por aí?}
+{000}{}{Ahn, o senhor está disfarçado?}
+
+# 3. FLOAT DIALOGUE: FEMALE, MADE MAN, SAME CASINO, SNEAK (WTG)
+{220}{}{Ahn, por que a senhora está se esgueirando por aí?}
+{000}{}{Ahn, a senhora está disfarçada?}
+
+# 4. FLOAT DIALOGUE: MALE, MADE MAN, SAME CASINO, NIGHT (WTG)
+{230}{}{Boa noite, [MM], senhor.}
+{000}{}{Noite, [MM], senhor.}
+
+# 5. FLOAT DIALOGUE: FEMALE, MADE MAN, SAME CASINO, NIGHT (WTG)
+{240}{}{Boa noite, [MM], senhora.}
+{000}{}{Noite, [MM], senhora.}
+
+# 6. FLOAT DIALOGUE: MALE, MADE MAN, SAME CASINO (WTG)
+{250}{}{Bom dia, [MM], senhor.}
+
+# 7. FLOAT DIALOGUE: FEMALE, MADE MAN, SAME CASINO (WTG)
+{260}{}{Bom dia, [MM], senhora.}
+
+# 8. FLOAT DIALOGUE: MALE, MADE MAN, NOT SAME CASINO (WTG)
+{270}{}{Escuta, você está entrando no cassino errado.}
+{000}{}{Melhor sair. Agora.}
+{000}{}{Aqui não é lugar de apostar com a própria vida. Melhor ir embora.}
+{000}{}{Sua vadia, você está entrando no cassino errado.}
+
+# 10. FLOAT DIALOGUE: MALE, PRIZEFIGHTER/PORN STAR (ARMED) (WTG)
+{280}{}{Perdão, senhor, vai precisar guardar essa arma.}
+
+# 11. FLOAT DIALOGUE: FEMALE, PRIZEFIGHTER (ARMED) (WTG)
+{290}{}{Perdão, senhora, vai precisar guardar essa arma.}
+
+# 12. FLOAT DIALOGUE: PORN STAR, FEMALE (ARMED) (WTG)
+{300}{}{Docinho, me desculpe, não pode entrar com arma no cassino. [Sorri.] Você já é perigosa o bastante.}
+
+# 13. FLOAT DIALOGUE: PORN STAR, FEMALE (SNEAK) (WTG)
+{310}{}{Docinho, com um corpo desses, você não vai conseguir se esgueirar em lugar nenhum.}
+
+# 14. FLOAT DIALOGUE: MALE, NO REP (ARMED) (WTG)
+{320}{}{Tribal, é bom guardar essa arma *agora.*}
+
+# 15. FLOAT DIALOGUE: MALE, NO REP (SNEAK) (WTG)
+{330}{}{Tribal, é bom parar com essa merda de se esgueirar *agora.*}
+
+# 16. MYRON, MORDINO (WTG)
+{340}{}{[Para Myron] Ei, ei... Myron! Faz tempo que não te vejo fora do laboratório.}
+{000}{}{[Para Myron] Veio experimentar a mercadoria nova, Myron?}
+{000}{}{[Para Myron] Ei! Pode entrar, Myron.}
+
+# 17. MARCUS (WTG)
+{350}{}{[Aponta Marcus com a cabeça.] Nada de mutante. Ele espera lá fora.}
+{000}{}{[Aponta Marcus com a cabeça.] Não quero saber se seu amigo é um dos Ex-Men, mutante espera lá fora.}
+{000}{}{[Encara Marcus.] Essa aberração mutante não entra aqui.}
+
+# 18. ROBOBRAIN (WTG)
+{360}{}{Nada de droide.}
+{000}{}{Não atendemos droides.}
+{000}{}{Nada de droide. Eles esperam lá fora.}
+
+# 19. FLOAT DIALOGUE: FLAG: ENCLAVE DESTROYED IS TRUE  (WTG)
+{370}{}{Eu não devia ficar de papo em serviço, mas que bom que você chutou a bunda do Enclave.}
+{000}{}{Ei, [X]. Dá um tempo de salvar o mundo e vai se divertir.}
+
+# 20. FLOAT DIALOGUE: DAY (WTG)
+{380}{}{Precisa de mais fichas na mesa três...}
+{000}{}{Movimento bom hoje...}
+
+# 21. FLOAT DIALOGUE: NIGHT (WTG)
+{390}{}{Precisa de mais fichas na mesa três...}
+{000}{}{Movimento bom esta noite...}
+
+# 22. INTRO (WTG)
+{400}{}{Ei, [X]! Soube que foi o senhor que mandou o Enclave de volta pra idade da pedra! [Fica formal.] Recebi ordem de lhe entregar umas fichas, cortesia do cassino. Divirta-se, senhor.}
+{000}{}{Ei, [X]! Soube que foi a senhora que mandou o Enclave de volta pra idade da pedra! [Fica formal.] Recebi ordem de lhe entregar umas fichas, cortesia do cassino. Divirta-se, senhora. [Pisca.]}
+{000}{}{Ei, [X]. [Sorri.] E aí, chefia? Posso fazer alguma coisa por você? Trazer uma bebida, uma garçonete?}
+{000}{}{Ei, [X]. [Sorri.] A garota mais bonita do cassino. Posso fazer alguma coisa pela senhora? Uma bebida? Uma mesa reservada?}
+{000}{}{[O chefe de mesa não tira os olhos do salão.] O que posso fazer por você, parceiro?}
+{000}{}{[O chefe de mesa não tira os olhos do salão.] O que posso fazer por você, meu bem?}
+{000}{}{Fuuuuuuu fu fu fuuuuu}
+{000}{}{Sair andando à toa [Sair.]}
+{000}{}{Quem é você?}
+{000}{}{Que cassino é este?}
+{000}{}{Pode me falar um pouco sobre o cassino?}
+{000}{}{Conhece alguém chamado Pretty Boy Lloyd?}
+{000}{}{Quem é aquele velho no caça-níquel?}
+{000}{}{Esse comediante que você botou no palco é fraco. Posso tentar?}
+{000}{}{Valeu. Precisa de alguém pra dançar esta noite? Estou disponível por tempo limitado.}
+{000}{}{Valeu, vou sim. [Sair.]}
+{000}{}{Nada, valeu. Desculpe incomodar. [Sair.]}
+{000}{}{Só dando uma olhada nas coisas. Pode continuar. [Sair.]}
+
+# 23. PORN STAR (WTG)
+{420}{}{Ei, olha quem está aqui! Ei, [PS]. [Sorri.] Boas-vindas ao [CN]. Adoro seus filmes.}
+{000}{}{Fuuuuuuu fu fu fuuuuu}
+{000}{}{Sair andando à toa [Sair.]}
+{000}{}{Quem é você?}
+{000}{}{Que cassino é este?}
+{000}{}{Pode me falar um pouco sobre o cassino?}
+{000}{}{Conhece alguém chamado Pretty Boy Lloyd?}
+{000}{}{Quem é aquele velho no caça-níquel?}
+{000}{}{Valeu. Precisa de alguém pra dançar esta noite? Estou disponível por tempo limitado.}
+{000}{}{Valeu, que honra. Só passei pra dar um oi. [Sair.]}
+
+# 24. I HAD SOME QUESTIONS (31, 32, 33, 34, 35, 36, 37, 38)
+{440}{}{Manda. O que quer saber?}
+{000}{}{Fuuuuuuu fu fu fuuuuu}
+{000}{}{Sair andando à toa [Sair.]}
+{000}{}{Quem é você?}
+{000}{}{Que cassino é este?}
+{000}{}{Pode me falar um pouco sobre o cassino?}
+{000}{}{Conhece alguém chamado Pretty Boy Lloyd?}
+{000}{}{Quem é aquele velho no caça-níquel?}
+{000}{}{Esse comediante que você botou no palco é fraco. Posso tentar?}
+{000}{}{Valeu. Precisa de alguém pra dançar esta noite? Estou disponível por tempo limitado.}
+{000}{}{Nada, valeu. Desculpe incomodar. [Sair.]}
+{000}{}{Só dando uma olhada nas coisas. Pode continuar. [Sair.]}
+
+# 25.  RETARD (22, 23, 24)
+{460}{}{Ahn, é melhor ir andando, senhor.}
+{000}{}{Ahn, é melhor ir andando, senhora.}
+{000}{}{[Com desdém.] Some daqui, retardado.}
+{000}{}{Mamãe diz que eu sou ispecial}
+{000}{}{Sair andando à toa [Sair.]}
+
+# 26.  MOM SAYS I WAS SPESHAL (25)
+{470}{}{É, sua mãe disse que eu também era especial. Agora vaza... vai ver ela está lá pela Virgin Street.}
+{000}{}{Oba! Tchauzinho [Sair.]}
+{000}{}{Sair andando à toa [Sair.]}
+
+# 27.  WHO ARE YOU? (22, 23, 24, 29, 30, 31)
+{480}{}{Sou o chefe de mesa. [Parece um pouco irritado.] E então, o que posso fazer por você?}
+{000}{}{Eu mando no salão do cassino. Precisando de qualquer coisa, é só pedir.}
+{000}{}{Que cassino é este?}
+{000}{}{Pode me falar um pouco sobre o cassino?}
+{000}{}{Nada, valeu. Desculpe incomodar.}
+
+# 28.  WHAT CASINO IS THIS? (22, 23, 24, 27)
+{490}{}{Este é o [CN]. Precisando de qualquer coisa, é só pedir.}
+{000}{}{Este é o [CN]. Pelo menos era, da última vez que olhei a placa lá fora. [Franze a testa.] E então, o que posso fazer por você?}
+{000}{}{Quem é você?}
+{000}{}{Pode me falar um pouco sobre o cassino?}
+{000}{}{Nada, valeu. Desculpe incomodar.}
+
+# 29.  WHAT CAN YOU TELL ME ABOUT THIS CASINO? (22, 23, 24, 27, 28, 30)
+{500}{}{O melhor cassino da porra da cidade... mas sou um pouco suspeito pra falar. [Ri.] Quer saber mais alguma coisa?}
+{000}{}{O melhor cassino da porra da cidade, as melhores mesas... agora por que você não vai lá conferir, hein? Certo?}
+{000}{}{Quem é você?}
+{000}{}{Quem é o dono deste cassino?}
+{000}{}{Tá bom, valeu. Desculpe incomodar. [Sair.]}
+
+# 30.  WHO OWNS THIS CASINO? (29)
+{510}{}{A família [CA]. Botaram muita vida neste lugar, fizeram dele uma noitada de verdade, uma joia brilhando em New Reno.}
+{000}{}{A Família [CA]. [Te olha de relance.] Algum problema? Porque se você não veio apostar, este não é o seu lugar. Entendeu?}
+{000}{}{Quem é você?}
+{000}{}{Pode me falar um pouco sobre o cassino?}
+{000}{}{Entendi. Valeu pelo seu tempo. [Sair.]}
+
+# 31.  McGEE (22, 23, 24)
+{520}{}{Aquele? O Velho McGee? Filho da mãe maluco... faz uns anos que ele joga naquela máquina, esperando o prêmio grande. A fortuna da vida dele deve estar dentro daquele troço, mas ela não dá uma ficha sequer pra ele.}
+{000}{}{Aquele? O Velho McGee? Filho da mãe maluco, isso é certo. He. Ficou puto de você ter levado a fortuna dele. Eu tomaria cuidado perto dele.}
+{000}{}{A máquina é viciada?}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Valeu pela informação. [Sair.]}
+
+# 32.  IS THE MACHINE RIGGED? (31)
+{530}{}{[Balança a cabeça.] Não, é só teimosa... que nem ele. [Dá de ombros.] Até que precisava de um conserto, mas a gente não tem mecânico de caça-níquel que arrume aquela joça.}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Interessante. Valeu pela informação. [Sair.]}
+
+# 33.  PRETTY BOY LLOYD? (22, 23, 24)
+{540}{}{É, aquele filho da puta apareceu aqui faz uma semana, raspou umas mil fichas de uma mesa e se mandou. Não sei onde está agora, mas ele tinha um quarto no Desperado.}
+{000}{}{É, um sujeito com esse nome alugava um dos quartos lá em cima... o 204. Estava tudo pago, mas ele se mandou faz uns dias e ninguém viu sair.}
+{000}{}{O Sr. Salvatore falou que o Lloyd ganhou o dinheiro de um carteador específico. Quem era?}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Valeu pela informação. [Sair.]}
+
+# 34.  NIKKI? (33)
+{550}{}{Nikki? [Corre os olhos pelo salão.] É, ela está ali, na mesa do meio. Tem algum problema?}
+{000}{}{Problema nenhum. Só queria conhecer. Eu tinha outras perguntas...}
+{000}{}{Valeu pela informação. [Sair.]}
+
+# 35.  NIKKI DEAD (33)
+{560}{}{O nome dela *era* Nikki. Trabalhava aqui, mas foi apagada... não faz muito tempo.}
+{000}{}{Hmmm. Se importa se eu fizer outras perguntas...?}
+{000}{}{Interessante. Valeu pela informação. [Sair.]}
+
+# 36.  NIKKI RAN (33)
+{570}{}{O nome dela era Nikki. Trabalhava aqui, mas deu no pé não faz muito tempo. Juntou as tralhas e se mandou.}
+{000}{}{Se importa se eu fizer outras perguntas...}
+{000}{}{Interessante. Valeu pela informação. [Sair.]}
+
+# 37.  NEED A DANCER (22, 23, 24)
+{580}{}{Claro, vai ser bom pro movimento. O camarim fica nos fundos...}
+{000}{}{[Apresentar-se.]}
+{000}{}{Agora não. Eu tinha outras perguntas...}
+{000}{}{Agora não, mas eu volto. [Sair.]}
+
+# 38.  NEED A DANCER (22, 23, 24)
+{590}{}{[Balança a cabeça.] Não, a gente ainda está se recuperando da sua última apresentação. Quem sabe você tenta outro cassino.}
+{000}{}{Tá, valeu. Olha, eu tinha outras perguntas...}
+{000}{}{Tá... mas eu *vou* voltar. [Sair.]}
+
+# 39.  PERFORM (37)
+{600}{}{Você conta a féria da noite. [C] = fichas. Nada mal.}
+{000}{}{O couro deu um toque especial.}
+{000}{}{Aquela mordaça de bola que você trouxe também não atrapalhou.}
+{000}{}{[Pronto.]}
+
+# 40.  PERFORM (22, 24)
+{610}{}{É, ele fede mais que bosta de brahmin. Mas você...? [Te mede de cima a baixo, desconfiado.] Ah, que se dane. Um improvisozinho não mata ninguém, mas a plateia é dureza... torça pra mandar bem.}
+{000}{}{Ah, eu mando bem... é só olhar.}

@@ -1,0 +1,126 @@
+#############################################################
+#  Message File: KCsally.msg                                #
+#                                                           #
+#       Body Type:                                          #
+#       Combat AI: Flee                                     #
+#       Weapons: None                                       #
+#       HP:                                                 #
+#       Skills to note: Barter 75                           #
+#  Log:                                                     #
+#                                                           #
+#  Created: January 15, 1998                                #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the NPC when      #
+#  glanced and and examined.                                #
+#############################################################
+
+{100}{}{Você vê uma mulher mais velha, rechonchuda, de nariz grande}
+{101}{}{Você vê a Big Nose Sally, dona da casa de banho.}
+
+#############################################################
+#  The following lines are for the dialog which the NPC     #
+#  says. This will be disorganized because of the Design    #
+#  Tool.                                                    #
+#############################################################
+
+{200}{}{Olá, meu nome é Sally Dunton. Hmm, pegou essa?}
+{201}{}{Ali Cebola? Gurc?}
+{202}{}{Quero fazê xi-xiii}
+{203}{}{Ug? (balançando a cabeça)}
+{204}{}{Ara, inté que foi uma boa tentativa pra uma anta. Mas num quero gente da sua laia aqui dentro não. Agora some. Xô, xô.}
+{205}{}{Sei que ocê é de tribo e tudo, mas isso aqui é casa de banho, num é casinha não. Some daqui antes que eu mande te botar pra fora!}
+{206}{}{Sei que meus meninos andaram se metendo com uns traste, mas pior que ocê num teve até agora. Num acredito que ocê deixou eles na mão. Num quero ocê na minha casa. Agora some.}
+
+{210}{}{Meu nome é Sally Dunton, mas quase todo mundo me chama de Big Nose Sally. Sou a dona desta casa de banho aqui. A gente tem um montão de banho especial, com atendente, procê escolher.}
+{211}{}{Que tipo de banho especial com atendente vocês têm aqui?}
+{212}{}{Poxa, dona Sally, eu só queria um banho normal. Vocês não têm um banho de espuma, não?}
+{213}{}{Acho que mudei de ideia; talvez eu volte mais tarde.}
+
+{220}{}{Meu nome é Sally Dunton, a ‘Big Nose’, e sou a dona desta casa de banho aqui. Infelizmente aqui a gente só tem moça atendendo no banho. Tá bom pra ocê?}
+{221}{}{Só vim tomar um banho.}
+{222}{}{Mulher está ótimo pra mim.}
+{223}{}{Poxa, eu queria mesmo um atendente homem.}
+{224}{}{Acho que não era isso que eu estava procurando.}
+{225}{}{Pena que a gente num pôde te ajudar. Mas volta mais tarde, viu.}
+
+{230}{}{Se ocê só quer um banho sem atendente, pode tentar o Golden Gecko ou a Buckner House. Mas duvido que ache tão gostoso.}
+{231}{}{Valeu, dona Big Nose. Vou tentar lá então. Tchau.}
+{232}{}{Era só brincadeira; quero um banho especial.}
+
+{240}{}{Os banho especial que a gente tem muda de preço pelo tempo que a moça passa com ocê e pelos serviço especial que ocê aproveita.}
+{241}{}{Quer dizer que vou ficar com uma moça de verdade? Pode me botar na lista!}
+{242}{}{Acho que não estou em condições de encarar isso; melhor eu ir.}
+{243}{}{Acho que a aparência de quem atende também devia entrar no preço.}
+
+{250}{}{Os banho que a gente tem é: a Passadinha de Pano, a Lavagem Rápida de Corpo Inteiro e, por último, o Serviço Volta ao Mundo com Limpeza Total, oferecido pela bela e talentosa Jenny, treinada há pouco na melhor casa do Den.}
+{251}{}{Acho que me viro com a Passadinha de Pano; quanto é?}
+{252}{}{Gostei da ideia da Lavagem de Corpo Inteiro; quanto vai custar?}
+{253}{}{Bela e talentosa? Preciso saber mais sobre essa Volta ao Mundo com Limpeza Total.}
+{254}{}{Acho que não dá pra tomar banho com alguém olhando; vou embora.}
+{255}{}{Posso misturar os tipos de banho?}
+{256}{}{E um desconto nesses banhos?}
+
+{260}{}{Não, tem que escolher um de cada vez, mas ocê sempre pode voltar pra mais -- quase sempre depois de um descansinho.}
+{261}{}{Me fala os tipos de banho de novo.}
+{262}{}{Se não posso montar a minha combinação, nem quero banho; vou nessa.}
+
+{270}{}{Ara, pra uma pessoa bonita que nem ocê, isso sai só $25.}
+{271}{}{$25? Que pechincha; fechado.}
+{272}{}{Hmm, me fala dos outros tipos de banho de novo.}
+{273}{}{Talvez eu não precise disso agora. Vou embora.}
+
+{280}{}{Hmm, pelo jeito ocê tá precisando é de um banho de verdade primeiro; aí o preço fica $35.}
+{281}{}{$35? Meio salgado -- mas acho que a minha sujeira está mesmo demais. Fechado.}
+{282}{}{Quais são as outras opções mesmo?}
+{283}{}{Valeu, mas acho que vou procurar em outro lugar.}
+{284}{}{$35 é meio caro; não tem um brahmin bonitinho, no lugar?}
+
+{290}{}{Acho que qualquer uma das nossas moça ia gostar de te lavar o corpo inteiro; só é melhor eu ficar de olho no relógio pra ser rapidinho (risadinha). A Lavagem Rápida de Corpo Inteiro vai te custar $55.}
+{291}{}{Parece divertido. Aqui estão os meus $55.}
+{292}{}{Hmm, quais são as outras opções mesmo?}
+{293}{}{Valeu, mas acho que vou guardar meu dinheiro por agora.}
+
+{300}{}{Ocê bem que precisa de uma esfregada de verdade; ocês de tribo num conhece sabão? Enfim, a Lavagem Rápida de Corpo Inteiro vai te sair $70... mas garanto que ocê vai gostar do resultado.}
+{301}{}{Nossa, $70! Parece muito. Mas aposto que vale a pena. Vou experimentar.}
+{302}{}{Quais eram as outras opções de banho?}
+{303}{}{Acho que não quero pagar por um banho, afinal.}
+
+{310}{}{Ara, garanto que o seu Serviço Volta ao Mundo com a bela Jenny vai ser uma experiência que ocê vai saborear por um bom tempo. Uma pechincha, só $125.}
+{311}{}{Mal posso esperar pra aproveitar os talentos especiais da Jenny. Aqui estão os meus $125.}
+{312}{}{Melhor eu ouvir as outras opções de banho de novo.}
+{313}{}{Acho que nunca vou precisar de $125 de limpeza. Vou embora antes que me meta em encrenca.}
+
+{320}{}{Hmm, num sei se a Jenny vai te encarar desse jeito que ocê tá. Vai precisar primeiro de uma esfregada caprichada, sem frescura. (Pra si mesma: será que a Gerda tá livre pra isso?) Com o preço da pré-esfregada, o Serviço Volta ao Mundo com Limpeza Total é seu por só $185.}
+{321}{}{Levo a Gerda e a Jenny? Que pechincha! Aqui estão os meus $185.}
+{322}{}{A Gerda é aquela mulher grandona, de bigode? Melhor eu ouvir as outras opções de novo.}
+{323}{}{Acho que não posso pagar isso agora. Acho que vou embora.}
+{324}{}{A Gerda não é mulher coisa nenhuma, é? Não quero um brutamontes de vestido me esfregando. Tô fora.}
+
+{330}{}{Ótima escolha, se ocê num tem muito tempo nem dinheiro.}
+
+{340}{}{Acho que ocê vai gostar de verdade. }
+
+{350}{}{Acho que ocê vai gostar do banho da Jenny mais que de qualquer banho que já tomou na vida.}
+
+{360}{}{A gente num mexe com esse tipo de coisa aqui. Vai falar com meus filhos, o Chuck e o Buck Dunton. Ouvi dizer que os brahmin deles fazem um sucesso danado com um certo tipo de gente.}
+{361}{}{Ocê num tem dinheiro suficiente. Volta quando puder pagar.}
+{362}{}{Pelo jeito o seu olho é maior que o bolso. Quem sabe ocê quer tentar uma lavagem mais barata.}
+{363}{}{Garanto que um dos meus filhos ia gostar de te ajudar. Mas é bom ocê voltar aqui depois; a maioria das moça que passa um tempo com meus meninos fica doida pra se lavar muito bem lavada.}
+
+{370}{}{Voltou, é? Tem muita gente que parece que nunca consegue ficar limpa o bastante.}
+{371}{}{Desta vez só estou olhando; não preciso de banho.}
+{372}{}{Me fala de novo os tipos de banho que vocês têm.}
+{373}{}{Ganho desconto de freguês que volta?}
+
+{380}{}{Ara, num ia ser justo dar desconto em serviço nosso. Minhas moça vale cada centavo que cobra.}
+{381}{}{Bom, se não tem desconto, vou embora.}
+{382}{}{Acho que é justo. Me fala que banhos vocês têm.}
+
+{390}{}{Antes de ir mais adiante, ocê precisa saber que os banho é pra uma pessoa, num é pra grupo. Ocês pode fazer os arranjos de vocês, e aí a sua turma faz o que quiser por conta própria.}
+{391}{}{Tá bom.}
+
+{400}{}{A gente num quer gente da sua laia por aqui.}

@@ -1,0 +1,901 @@
+{
+ "arquivo": "DIALOG/FCKENLEE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a stocky Shi man who looks like he's full of knowledge.",
+   "pt": "Você vê um homem dos Shi atarracado, com cara de quem é cheio de conhecimento."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Ken Lee, advisor to the Emperor.",
+   "pt": "Você vê Ken Lee, conselheiro do Imperador."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a stocky Shi man waring glasses and a half-smile.",
+   "pt": "Você vê um homem dos Shi atarracado, de óculos e com um meio sorriso."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What would you like, friend?",
+   "pt": "O que deseja, visitante?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What can I do for you?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You?",
+   "pt": "Você?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm looking for some lost villagers.",
+   "pt": "Estou procurando uns aldeões perdidos."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I am in need of fuel.",
+   "pt": "Preciso de combustível."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I would like to speak to the Emperor.",
+   "pt": "Eu gostaria de falar com o Imperador."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "The Hubologists have assigned me to kill the Emperor.",
+   "pt": "Os hubologistas me encarregaram de matar o Imperador."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Nothing. Thanks. Bye.",
+   "pt": "Nada. Valeu. Tchau."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I am Ken Lee, advisor to the Emperor.  And you, my friend, appear to be simpleminded, so remember this: if you seek the Enclave, then you must take the Poseidon tanker to it. You'll need fuel for the tanker. You have my blessing.",
+   "pt": "Sou Ken Lee, conselheiro do Imperador.  E você, cara visita, parece ter a cabeça fraca, então lembre-se disto: se procura o Enclave, precisa levar o petroleiro da Poseidon até lá. Vai precisar de combustível para o petroleiro. Tem a minha bênção."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Tanks!",
+   "pt": "Valeuu!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I am Ken Lee. I am the advisor to the Emperor. The Emperor advises me not to talk to you, and so I will not. Good day, fool.",
+   "pt": "Sou Ken Lee. Sou o conselheiro do Imperador. O Imperador me aconselha a não falar com você, portanto não falarei. Passar bem, criatura tola."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Grrr!",
+   "pt": "Grrr!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Ahh, traveler, I cannot help you. Perhaps you can find the answer to your quest in another way. Good day.",
+   "pt": "Ahh, viajante, não posso ajudar você. Talvez encontre a resposta para a sua busca de outra maneira. Passar bem."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Dood day!",
+   "pt": "Passá bem!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I am Ken Lee. I am the advisor to the Emperor of the Shi. I bring forth the wisdom of the Emperor. And who are you?",
+   "pt": "Sou Ken Lee. Sou o conselheiro do Imperador dos Shi. Eu transmito a sabedoria do Imperador. E quem é você?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'd like to see the Emperor.",
+   "pt": "Eu gostaria de ver o Imperador."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I am",
+   "pt": "Eu sou"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You sound like an overgrown flunky to me.",
+   "pt": "Você me parece um puxa-saco que cresceu demais."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "No one important. Goodbye.",
+   "pt": "Ninguém importante. Adeus."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "This is the Steel Palace of the Emperor. This is the heart of Shi-town.",
+   "pt": "Este é o Steel Palace do Imperador. É o coração de Shi-town."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "And where is the Emperor?",
+   "pt": "E onde está o Imperador?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What sort of research do you do here?",
+   "pt": "Que tipo de pesquisa vocês fazem aqui?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "What's the history of the place?",
+   "pt": "Qual é a história deste lugar?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I see. So long.",
+   "pt": "Entendo. Até mais."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "If you wish to see the Emperor then you must give me your own name.",
+   "pt": "Se deseja ver o Imperador, precisa me dizer o seu próprio nome."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Oh. Right. I'm",
+   "pt": "Ah. Certo. Eu sou"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Sure. My name is",
+   "pt": "Claro. Meu nome é"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Not everyone is granted a chance to see the Emperor. You must first prove your worth. Are you willing to prove yours?",
+   "pt": "Nem todo mundo recebe a chance de ver o Imperador. Primeiro você precisa provar o seu valor. Quer provar o seu?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "No. I've had enough tests in the last several months to last me a lifetime.",
+   "pt": "Não. Já passei por provas suficientes nos últimos meses pra uma vida inteira."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I do not believe the Emperor would like to see you. I have been told to forbid entrance to those who offend me or who reek of evil. You do both, traveler. Good day.",
+   "pt": "Não creio que o Imperador queira ver você. Fui instruído a proibir a entrada de quem me ofende ou de quem fede a maldade. Você faz as duas coisas, viajante. Passar bem."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Insults will get you nowhere, traveler, except removed from the Steel Palace. Kindly control your tongue.",
+   "pt": "Insultos não vão levar você a lugar nenhum, viajante, a não ser para fora do Steel Palace. Faça o favor de controlar a língua."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Make me.",
+   "pt": "Me obrigue."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Fine.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "The Emperor remains hidden from prying eyes. As my job is to act as the Emperor's screen, I cannot and will not tell you where he is.",
+   "pt": "O Imperador permanece oculto de olhares curiosos. Como a minha função é servir de anteparo do Imperador, não posso e não vou dizer onde ele está."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Fine. I have more questions.",
+   "pt": "Tá bom. Tenho mais perguntas."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Fine. Bye.",
+   "pt": "Tá bom. Tchau."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "We do research that will change the world. For more answers to your questions, you should seek out Dr. Wong Yi Tze. ",
+   "pt": "Fazemos pesquisas que vão mudar o mundo. Para mais respostas às suas perguntas, procure o Dr. Wong Yi Tze. "
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I will. And I have more questions.",
+   "pt": "Vou procurar. E tenho mais perguntas."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I will. Bye.",
+   "pt": "Vou procurar. Tchau."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "We were the survivors from the wreck of a submarine.  When we ran aground, we stripped the metal from the submarine to create the Palace. Some do not believe this.",
+   "pt": "Éramos sobreviventes do naufrágio de um submarino.  Quando encalhamos, arrancamos o metal do submarino para criar o Palace. Há quem não acredite nisso."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Hm. It sounds almost as if you're berating someone.",
+   "pt": "Hm. Parece até que você está dando uma bronca em alguém."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I see. Thanks. Bye.",
+   "pt": "Entendo. Valeu. Tchau."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Ah, yes! I have seen some of your movies. Yet surely this is not your real name?",
+   "pt": "Ah, sim! Já vi alguns dos seus filmes. Mas certamente esse não é o seu nome verdadeiro, é?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Sure it is.",
+   "pt": "Claro que é."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "No. My real name is",
+   "pt": "Não. O meu nome verdadeiro é"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "It's all the name you need, old man.",
+   "pt": "É todo o nome de que você precisa, velhote."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "That will be quite impossible. Good day.",
+   "pt": "Isso será totalmente impossível. Passar bem."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Surely you must give me more credit than that. I know how the \"biz\" works. I have traveled to New Reno before.",
+   "pt": "Certamente você pode me dar mais crédito que isso. Sei como funciona o \"ramo\". Já viajei a New Reno."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Okay, my name is",
+   "pt": "Tá, o meu nome é"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "That's my real name! Now let me talk to the Emperor!",
+   "pt": "Esse é o meu nome verdadeiro! Agora me deixe falar com o Imperador!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Excellent. This is what I require of you: there is a small military base north of here, called Navarro. There are numerous vertibirds there. We need plans and blueprints to manufacture some of our own. Fetch those and you will be on your way to seeing the Emperor.",
+   "pt": "Excelente. Eis o que exijo de você: há uma pequena base militar ao norte daqui, chamada Navarro. Há vários Vertibirds lá. Precisamos das plantas e dos projetos para fabricar alguns nossos. Traga-os e estará a caminho de ver o Imperador."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You got it.",
+   "pt": "Pode deixar."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Will you reconsider taking our test?",
+   "pt": "Não quer reconsiderar e fazer a nossa prova?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Oh, all right. I'll do it.",
+   "pt": "Ah, tá. Eu faço."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Lost villagers? I have heard nothing of this. Perhaps the Emperor would know of them.",
+   "pt": "Aldeões perdidos? Não ouvi nada a respeito. Talvez o Imperador saiba deles."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho mais perguntas."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Thanks. I'll do that.",
+   "pt": "Valeu. Farei isso."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "You must complete a second test: the Hubologists are our enemies. Their leader, AHS-9, has been abducting and brainwashing our children. Kill him for the good of the Shi and I shall tell you how to speak to the Emperor.",
+   "pt": "Você precisa completar uma segunda prova: os hubologistas são nossos inimigos. O líder deles, AHS-9, vem sequestrando e fazendo lavagem cerebral nas nossas crianças. Mate-o, pelo bem dos Shi, e eu direi como falar com o Imperador."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "He's as good as dead.",
+   "pt": "Pode considerá-lo morto."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "No, I don't think so.",
+   "pt": "Não, acho que não."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "No? It saddens me, but I understand. Best of luck in your quest. If you change your mind, you know where to reach me.",
+   "pt": "Não? Isso me entristece, mas compreendo. Boa sorte na sua busca. Se mudar de ideia, sabe onde me encontrar."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Sure do. I have more questions.",
+   "pt": "Sei, sim. Tenho mais perguntas."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Yep. Bye.",
+   "pt": "Sim. Tchau."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I am anxious to see the result of your attempt. Good day.",
+   "pt": "Estou ansioso para ver o resultado da sua tentativa. Passar bem."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Passar bem."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Berating someone? Any fool who had done their research can see that the very basis of Shi-town is the wreckage of this submarine. It seems fruitless to argue with those who would say there is no submarine.",
+   "pt": "Bronca em alguém? Qualquer tolo que tenha pesquisado consegue ver que a própria base de Shi-town são os destroços desse submarino. Parece inútil discutir com quem diz que não existe submarino nenhum."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "That's very even-tempered of you.",
+   "pt": "Quanta serenidade a sua."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "It certainly is. And I deal with these people on a daily basis. Alas!",
+   "pt": "É mesmo. E lido com essa gente todos os dias. Ai de mim!"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Well, I have more questions.",
+   "pt": "Bom, tenho mais perguntas."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Yeah, poor you. Bye.",
+   "pt": "É, coitado de você. Tchau."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "You are certainly a worthy recipient of our fuel. I believe I can trust you with our secrets. In the back room, you will find the forcefield to the large computer has been turned off.  Enter the password \"CSPDMSHR-Shih-huang-ti-X9372\" and you will find yourself connected to the Emperor Computer.  The Emperor will be able to direct our fuel to where you need it.",
+   "pt": "Você certamente merece receber o nosso combustível. Creio que posso confiar a você os nossos segredos. Na sala dos fundos, você verá que o campo de força do computador grande foi desligado.  Digite a senha \"CSPDMSHR-Shih-huang-ti-X9372\" e a sua conexão com o Computador Imperador se estabelecerá.  O Imperador poderá direcionar o nosso combustível para onde você precisa."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Guards! The enemy is among us! Guards!",
+   "pt": "Guardas! O inimigo está entre nós! Guardas!"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Have they really? Perhaps you would like to turn the tables on them? I can promise you our aid if you will agree to kill AHS-9. ",
+   "pt": "Fizeram mesmo? Quem sabe você queira virar o jogo contra eles? Posso prometer a nossa ajuda se concordar em matar AHS-9. "
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "He's as good as dead.",
+   "pt": "Pode considerá-lo morto."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Excellent. I hope to hear of your success soon.",
+   "pt": "Excelente. Espero ouvir falar do seu êxito em breve."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "You will. I have more questions.",
+   "pt": "Vai ouvir. Tenho mais perguntas."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "You will. Bye.",
+   "pt": "Vai ouvir. Tchau."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Then in that case, you can only be an enemy. Good day.",
+   "pt": "Nesse caso, você só pode estar contra nós. Passar bem."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Passar bem."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "With the death of AHS-9, the Great and Terrible, the Hubologists pose no real threat to us and our researches. Well done. You have our gratitude. Would you like to speak to the Emperor?",
+   "pt": "Com a morte de AHS-9, o Grande e Terrível, os hubologistas não representam ameaça real para nós nem para as nossas pesquisas. Muito bem. Você tem a nossa gratidão. Gostaria de falar com o Imperador?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Not right now. I have other questions, though.",
+   "pt": "Agora não. Mas tenho outras perguntas."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "You have proven yourself to be a friend to the Shi. I believe I can trust you with our secrets. In the back room, you will find the forcefield to the large computer has been turned off.  Enter the password \"CSPDMSHR-Shih-huang-ti-X9372\" and you will find yourself connected to the Emperor Computer. I hope this will prove useful to you.",
+   "pt": "Você provou ser alguém que tem amizade pelos Shi. Creio que posso confiar a você os nossos segredos. Na sala dos fundos, você verá que o campo de força do computador grande foi desligado.  Digite a senha \"CSPDMSHR-Shih-huang-ti-X9372\" e a sua conexão com o Computador Imperador se estabelecerá. Espero que isso lhe seja útil."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "The Emperor is a COMPUTER?",
+   "pt": "O Imperador é um COMPUTADOR?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Got it. Thanks.",
+   "pt": "Entendi. Valeu."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Yes. It stores our history, our research, and projects possibilities for the future. It is far better than any fallible human- yet we temper its suggestions with our own knowledge of human nature.",
+   "pt": "Sim. Ele armazena a nossa história, as nossas pesquisas, e projeta possibilidades para o futuro. É muito melhor que qualquer humano falível - e ainda assim temperamos as sugestões dele com o nosso próprio conhecimento da natureza humana."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "I ... see. Well, thanks for your time. I have a village to rescue.",
+   "pt": "Entendo... Bom, valeu pelo seu tempo. Tenho uma aldeia pra salvar."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Our spies report that you have given the vertibird plans to the Hubologists. Steal them for us and you shall be rewarded.",
+   "pt": "Nossos espiões informam que você entregou as plantas do Vertibird aos hubologistas. Roube-as para nós e receberá uma recompensa."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "You got it. I have some questions.",
+   "pt": "Pode deixar. Tenho umas perguntas."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "No way.",
+   "pt": "De jeito nenhum."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Thank you for the vertibird plans, traveler. What can I do for you?",
+   "pt": "Obrigado pelas plantas do Vertibird, viajante. O que posso fazer por você?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "I have questions.",
+   "pt": "Tenho perguntas."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Um... Nothing.",
+   "pt": "Hum... Nada."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Once you have obtained the vertibird plans, give them to Dr. Wong Yi Tze. He will put them to good use.",
+   "pt": "Quando obtiver as plantas do Vertibird, entregue-as ao Dr. Wong Yi Tze. Ele fará bom uso delas."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Okay. I have other questions.",
+   "pt": "Tá. Tenho outras perguntas."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Okay. Bye.",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": ". I'd like to see the Emperor.",
+   "pt": ". Eu gostaria de ver o Imperador."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Remember, you must take the plans to Dr. Wong Yi Tze.",
+   "pt": "Lembre-se, você deve levar as plantas ao Dr. Wong Yi Tze."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "You are back to insult me again.  I think not.",
+   "pt": "Você voltou para me insultar de novo.  Acho que não."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "As I have explained, I will need to know your name.",
+   "pt": "Como expliquei, preciso saber o seu nome."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "All right, it's ",
+   "pt": "Tudo bem, é "
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Forget it, you idiot!",
+   "pt": "Esquece, seu idiota!"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Remember, the Emperor awaits the death of AHS-9.",
+   "pt": "Lembre-se, o Imperador aguarda a morte de AHS-9."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "I am sorry.  But I cannot offer what fuel we have to you.  Perhaps if you were to speak to the Emperor?",
+   "pt": "Sinto muito.  Mas não posso oferecer a você o combustível que temos.  Talvez se você falasse com o Imperador?"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "How do I do that?",
+   "pt": "Como faço isso?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Can I just ask another question?",
+   "pt": "Posso só fazer outra pergunta?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "I wish I were able to offer you our fuel, but unfortunately our stores are empty.  They have been diverted by some means to the Hubologists.  It is possible that you would be able to find someone to divert it back.",
+   "pt": "Eu gostaria de poder oferecer o nosso combustível, mas infelizmente os nossos estoques estão vazios.  Foram desviados de alguma forma para os hubologistas.  É possível que você consiga encontrar alguém que os desvie de volta."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Can I see the Emperor now?",
+   "pt": "Posso ver o Imperador agora?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "I respectfully remind you that unless you have given the vertibird plans to Dr. Wong Yi Tze, I can not grant you access to the Emperor.  I hope you understand.",
+   "pt": "Com todo o respeito, lembro que, a menos que você tenha entregado as plantas do Vertibird ao Dr. Wong Yi Tze, não posso conceder acesso ao Imperador.  Espero que compreenda."
+  },
+  {
+   "i": 125,
+   "n": 500,
+   "som": "",
+   "en": "Leave immediately, or I will call the guards.",
+   "pt": "Saia imediatamente, ou chamarei os guardas."
+  },
+  {
+   "i": 126,
+   "n": 501,
+   "som": "",
+   "en": "Leave now. This is your second warning.",
+   "pt": "Saia agora. Este é o seu segundo aviso."
+  },
+  {
+   "i": 127,
+   "n": 502,
+   "som": "",
+   "en": "This is your last warning.",
+   "pt": "Este é o seu último aviso."
+  }
+ ]
+}

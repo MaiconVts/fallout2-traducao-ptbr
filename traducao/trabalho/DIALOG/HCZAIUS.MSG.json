@@ -1,0 +1,866 @@
+{
+ "arquivo": "DIALOG/HCZAIUS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a tough-looking old mutant.",
+   "pt": "Você vê um mutante velho e com cara de durão."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Zaius, the mine foreman.",
+   "pt": "Você vê Zaius, o capataz da mina."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "On closer examination, you see a tough old mutant with a pickaxe and miner’s helmet.",
+   "pt": "Olhando melhor, você vê um velho mutante durão, com uma picareta e um capacete de mineiro."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You the new guy in town?",
+   "pt": "Chegou agora na cidade?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Eek, oog og!",
+   "pt": "Iic, ug ug!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "New! Me! Town!",
+   "pt": "Novo! Eu! Cidade!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "That’s right.",
+   "pt": "Isso mesmo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yeah, rolled in a little while back.",
+   "pt": "É, cheguei faz pouco tempo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "No, genius, I’ve been living here all along and you never noticed me.",
+   "pt": "Não, gênio, sempre morei aqui e você nunca me notou."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Heard you’re having a little trouble with the mine.",
+   "pt": "Ouvi dizer que vocês estão com um probleminha na mina."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What can you tell me about this place?",
+   "pt": "O que pode me contar sobre este lugar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Ummm… riiiight. Tell you what. Here’s a couple of dollars. Head on down to the saloon and get\r\n yourself something to drink.",
+   "pt": "Hãã... ceeerto. Vamos fazer assim. Toma uns trocados. Vai até o saloon e compra alguma coisa pra beber."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yagga? Ogg? Gronk!",
+   "pt": "Iaga? Ogg? Gronk!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Can’t understand you, pal. Why not head on down to the saloon? Hell, maybe Francis will\r\n arm-wrestle with you.",
+   "pt": "Não dá pra te entender, camarada. Por que não vai até o saloon? Ora, vai ver o Francis disputa uma queda de braço com você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Wessle? O-KAY!",
+   "pt": "Queda baço? TÁ!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Right. Well, I’m Zaius. Now that we’re introduced… You any good with your hands? We’ve got a\r\n problem with our air purifier on the lower level of the mine, but we haven’t got the parts to fix it\r\n or the protective gear to avoid being overwhelmed by the radon gas that's been building up.",
+   "pt": "Certo. Bom, eu sou o Zaius. Agora que fomos apresentados... Você leva jeito com as mãos? Estamos com um problema no purificador de ar no nível inferior da mina, mas não temos as peças pra consertar nem o equipamento de proteção pra não sucumbir ao gás radônio que está se acumulando."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I’m not too good. Sorry.",
+   "pt": "Não levo muito jeito. Desculpa."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Not too shabby. What’ll it take?",
+   "pt": "Não me viro nada mal. O que é preciso?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Well, I’ll hope that you enjoy your stay here in Broken Hills.",
+   "pt": "Bom, espero que aproveite a estadia aqui em Broken Hills."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "(more)",
+   "pt": "(mais)"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Ha. Ha. Funny. Nothing better than a smart guy to solve a problem.",
+   "pt": "Ha. Ha. Engraçado. Nada melhor que gente esperta pra resolver um problema."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Smarter than anyone else in this shithole town.",
+   "pt": "Tenho mais cérebro que qualquer um nesta cidade de merda."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Oh? There’s a problem? What is it?",
+   "pt": "Ah, é? Tem um problema? Qual é?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "The main problem here is that you’re an idiot.",
+   "pt": "O principal problema aqui é que você é idiota."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "That’s me. Smart guy. What’s your problem?",
+   "pt": "Sou eu. A esperteza em pessoa. Qual é o seu problema?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Our air purifier’s broken. It’s on the bottom level. We’ve got no parts, and we’ve got no\r\n protective equipment. Without the parts, we can’t fix it. Without the protection, the radon gas’ll nail us. Are you any\r\n good with your hands?",
+   "pt": "O nosso purificador de ar quebrou. Fica no nível mais baixo. Não temos peças nem equipamento de proteção. Sem as peças, não dá pra consertar. Sem a proteção, o gás radônio acaba com a gente. Você leva jeito com as mãos?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I’m all right.",
+   "pt": "Me viro bem."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "No. Not really.",
+   "pt": "Não. Na verdade, não."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You again, eh?",
+   "pt": "Você de novo, hein?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Ork! Ooo! Ug ug!",
+   "pt": "Orc! Uuu! Ug ug!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Hi! HIIIII! Me (name)!",
+   "pt": "Oi! OIIIII! Eu (nome)!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Pal, I already gave you some money. Go bother someone else, eh?",
+   "pt": "Camarada, já te dei uns trocados. Vai perturbar outra pessoa, tá?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Hi again. Why not go check out… umm… the bank in town? I’m sure there are plenty people there\r\n who’d love to talk to you.",
+   "pt": "Oi de novo. Por que não vai dar uma olhada... hã... no banco da cidade? Com certeza tem muita gente lá que ia adorar conversar com você."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Well, if you ever happen to think of a way, let me know.",
+   "pt": "Bom, se algum dia pensar num jeito, me avisa."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Really? Would you do it for me… and, more importantly, for Broken Hills?",
+   "pt": "Sério? Você faria isso por mim... e, mais importante, por Broken Hills?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What’s in it for me?",
+   "pt": "O que eu ganho com isso?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Sure, I’ll do it.",
+   "pt": "Claro, eu faço."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Not right now.",
+   "pt": "Agora não."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Izzat so? Well, my brainy friend, why not fix the air purifier down below? You’ll need the\r\n parts, and you’ll need to find a way to breathe the gas. Until you can show me you can do that, I think\r\n I’ll just assume the only thing smart about you is your mouth.",
+   "pt": "É mesmo? Bom, já que tem tanto cérebro, por que não conserta o purificador de ar lá embaixo? Vai precisar das peças e de um jeito de respirar no meio do gás. Até me provar que consegue, acho que vou supor que a única coisa esperta em você é a língua."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What’s in it for me?",
+   "pt": "O que eu ganho com isso?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Sure, I’ll do it.",
+   "pt": "Claro, eu faço."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Are you kidding?",
+   "pt": "Está de brincadeira?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "The main problem is that I’m an idiot. I’m repeating this because I don’t believe that your\r\n asshole just spouted something that sounded like words. Get out of my sight, maggot.",
+   "pt": "O principal problema é que eu sou idiota. Repito isso porque não acredito que esse seu cu acabou de soltar algo que soou como palavras. Some da minha vista, verme."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Aside from the jerks who keep harassing me, the problem is the air purifier in the mine. It’s\r\n busted, and we don’t have the protective gear to breathe the radon and we don’t have the parts to fix it.\r\n You can, though, right? Because you’re so smart?",
+   "pt": "Tirando os babacas que não param de me encher, o problema é o purificador de ar da mina. Está quebrado, e não temos o equipamento de proteção pra respirar o radônio nem as peças pra consertar. Mas você consegue, né? Já que tem tanto cérebro?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "What’s in it for me?",
+   "pt": "O que eu ganho com isso?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Sure, I’ll do it.",
+   "pt": "Claro, eu faço."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Are you kidding? No way.",
+   "pt": "Está de brincadeira? De jeito nenhum."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": ". How's that sound?",
+   "pt": ". Que tal?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Like shit. I want more.",
+   "pt": "Uma merda. Quero mais."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Sounds good to me.",
+   "pt": "Me parece bom."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Forget it. I’m out.",
+   "pt": "Esquece. Tô fora."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Great! You’ll need the parts, of course. Go to New Reno and look for Renesco. He’s got tools\r\n lying around the shop. Tell him Zaius sent you. Tell him that I said, \"The canary’s kicked the\r\n bucket.\" I don’t know where to get protective equipment for the gas. I suppose you could go in without any\r\n but you'll be hurting. Again, thank you.",
+   "pt": "Ótimo! Vai precisar das peças, claro. Vá até New Reno e procure o Renesco. Ele tem ferramentas largadas pela loja. Diga que o Zaius te mandou. Diga que eu falei: \"O canário bateu as botas.\" Não sei onde arranjar equipamento de proteção contra o gás. Acho que dá pra entrar sem nada, mas vai doer. Mais uma vez, obrigado."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "No problem. Bye.",
+   "pt": "Sem problema. Tchau."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "No? Well, if you should change your mind, you know where to find me.",
+   "pt": "Não? Bom, se mudar de ideia, sabe onde me achar."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Sure thing. Bye.",
+   "pt": "Pode deixar. Tchau."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": " it is, then. Take half now. I’ll give you the other half when you’re done. Go to New Reno and\r\n look for Renesco. He’s got tools just lying around his office. He should be able to help you with the\r\n parts.",
+   "pt": " então. Leve metade agora. Te dou a outra metade quando terminar. Vá até New Reno e procure o Renesco. Ele tem ferramentas largadas pelo escritório. Deve conseguir te ajudar com as peças."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "See ya.",
+   "pt": "Até."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Sorry. That’s the limit. Take it or leave it.",
+   "pt": "Foi mal. Esse é o limite. É pegar ou largar."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I’ll take it.",
+   "pt": "Vou pegar."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I’ll leave it.",
+   "pt": "Vou largar."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Fine. Leave it, then. No thanks.",
+   "pt": "Beleza. Então larga. Não, valeu."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Tanto faz."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Hi, friend! ",
+   "pt": "Oi, amizade! "
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Oh, good. It’s you again. ",
+   "pt": "Ah, que bom. É você de novo. "
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Howdy.",
+   "pt": "Opa."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Y’know, I knew those bastards Franc, Manson, Jacob, and Aileen had it out for us. Well done! So…",
+   "pt": "Sabe, eu sabia que aqueles desgraçados do Franc, do Manson, do Jacob e da Aileen estavam aprontando pra cima da gente. Mandou bem! Então..."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I hope you’ve given some thought to giving the ore back to the town… so…",
+   "pt": "Espero que tenha pensado em devolver o minério pra cidade... então..."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Thanks for selling the ore. It’s not like we couldn’t use it or anything. So…",
+   "pt": "Valeu por vender o minério. Até parece que a gente não podia usar nem nada. Então..."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Thanks so much for returning that ore. You don’t know how hard we work for that stuff.",
+   "pt": "Muito obrigado por devolver aquele minério. Você não sabe o quanto a gente rala por aquilo."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Can you tell me about the town?",
+   "pt": "Pode me falar da cidade?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I hear you’re having trouble with the mine.",
+   "pt": "Ouvi dizer que vocês estão com problema na mina."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "How’re things?",
+   "pt": "Como andam as coisas?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You get along all right with the humans?",
+   "pt": "Você se dá bem com os humanos?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You changed your mind about trying to fix the mine yet?",
+   "pt": "Já mudou de ideia sobre tentar consertar a mina?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "What’s in it for me?",
+   "pt": "O que eu ganho com isso?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Sure, I’ll do it.",
+   "pt": "Claro, eu faço."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Not right now.",
+   "pt": "Agora não."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "How’s it coming? I hope you’re going to take care of this soon…",
+   "pt": "Como está indo? Espero que cuide disso logo..."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "It’s coming along all right.",
+   "pt": "Está indo bem."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "I’m a busy man. I haven’t gotten around to it yet.",
+   "pt": "Sou um homem ocupado. Ainda não tive tempo."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I should be able to let you know soon.",
+   "pt": "Logo devo ter notícias pra você."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "You’ve got the parts? Great… I hope you’ve got some protective gear. The fumes can take you down.",
+   "pt": "Conseguiu as peças? Ótimo... Espero que tenha algum equipamento de proteção. Os vapores podem te derrubar."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I’m ready to go.",
+   "pt": "Está tudo pronto pra ir."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I’ll be going soon.",
+   "pt": "Vou em breve."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "You’ve got the parts? Great… I hope you’ve got some protective gear. The fumes can take you down.",
+   "pt": "Conseguiu as peças? Ótimo... Espero que tenha algum equipamento de proteção. Os vapores podem te derrubar."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I’m ready to go.",
+   "pt": "Está tudo pronto pra ir."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "I’ll be going soon.",
+   "pt": "Vou em breve."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "You’ve fixed it? Excellent! Say, I know you were doing this for free, but… I couldn’t let you\r\n do that. So me and the guys got together and got you this. It’s a combat shotgun. Good luck. And\r\n thank you.",
+   "pt": "Consertou? Excelente! Olha, sei que você ia fazer isso de graça, mas... não dava pra deixar. Então eu e o pessoal nos juntamos e arranjamos isto pra você. É uma escopeta de combate. Boa sorte. E obrigado."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "No problem. Thanks!",
+   "pt": "Sem problema. Valeu!"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "You’ve fixed it? Excellent! As agreed, here’s the remainder of what we owe you. Thank you again.",
+   "pt": "Consertou? Excelente! Como combinado, aqui está o resto do que te devemos. Obrigado mais uma vez."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "You bastard. You’re going to die now.",
+   "pt": "Desgraçado. Você vai morrer agora."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Good, good. Please hurry, though… our town needs what we get out of here.",
+   "pt": "Muito bom, muito bom. Mas por favor se apresse... a nossa cidade precisa do que tiramos daqui."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Sure thing. See ya.",
+   "pt": "Pode deixar. Até."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Don’t rush me. I’m a busy man. Jerk.",
+   "pt": "Não me apressa. Sou um homem ocupado. Babaca."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Well, I’m sorry, Mr. High and Mighty, but I think that the town’s survival might be a little\r\n more important. Hurry it up, will you?",
+   "pt": "Bom, sinto muito, Sr. Todo-Poderoso, mas acho que a sobrevivência da cidade pode ser um pouquinho mais importante. Anda logo com isso, tá?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Bite me. I’ll get it done. See ya.",
+   "pt": "Vai se danar. Eu resolvo. Até."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "That’s the last straw. Goodbye, dead man.",
+   "pt": "Foi a gota d'água. Adeus, defunto."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Please hurry. The mine is our town’s lifeblood.",
+   "pt": "Por favor, se apresse. A mina é o sangue da nossa cidade."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "All right, all right.",
+   "pt": "Tá bom, tá bom."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Well, the best person to talk to about that would be Marcus, over at the bank, or Steve, the\r\n greeter for the town.",
+   "pt": "Bom, a melhor pessoa pra falar disso seria o Marcus, lá no banco, ou o Steve, o recepcionista da cidade."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Hmm. All right, thanks.",
+   "pt": "Hmm. Certo, valeu."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "I’ll go ask them, then.",
+   "pt": "Então vou perguntar pra eles."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "I’d have to say they’re all right. Still… they could always be better.",
+   "pt": "Eu diria que são gente boa. Se bem que... sempre podia ser melhor."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Heh. Thanks for all the information.",
+   "pt": "Heh. Valeu por todas as informações."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Well, as the mutants are not only getting old and senile -– the gas keeps them young, or\r\n something -– I’d have to say things are pretty good. I mean, we don’t want to kill everyone, and as\r\n far as I can tell, the humans don’t think too poorly of us. ‘Course, that’s not including the humans\r\n from the other places around here… now those are some bastards.",
+   "pt": "Bom, como os mutantes estão não só ficando velhos e senis (o gás os mantém jovens, ou coisa assim), eu diria que as coisas vão bem. Quer dizer, não queremos matar todo mundo e, até onde sei, os humanos não pensam tão mal da gente. Claro, isso sem contar os humanos dos outros lugares da região... esses, sim, são uns desgraçados."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "All right, thanks. Bye.",
+   "pt": "Certo, valeu. Tchau."
+  },
+  {
+   "i": 108,
+   "n": 300,
+   "som": "",
+   "en": ". How's that sound?",
+   "pt": ". Que tal?"
+  },
+  {
+   "i": 109,
+   "n": 301,
+   "som": "",
+   "en": ". How's that sound?",
+   "pt": ". Que tal?"
+  },
+  {
+   "i": 110,
+   "n": 302,
+   "som": "",
+   "en": "$",
+   "pt": "$"
+  },
+  {
+   "i": 111,
+   "n": 381,
+   "som": "",
+   "en": "I’m a busy woman. I haven’t gotten around to it yet.",
+   "pt": "Sou uma mulher ocupada. Ainda não tive tempo."
+  },
+  {
+   "i": 112,
+   "n": 382,
+   "som": "",
+   "en": "Don’t rush me. I’m a busy woman. Jerk.",
+   "pt": "Não me apressa. Sou uma mulher ocupada. Babaca."
+  },
+  {
+   "i": 113,
+   "n": 383,
+   "som": "",
+   "en": "Well, I’m sorry, Mrs. High and Mighty, but I think that the town’s survival might be a little\r\n more important. Hurry it up, will you?",
+   "pt": "Bom, sinto muito, Sra. Todo-Poderosa, mas acho que a sobrevivência da cidade pode ser um pouquinho mais importante. Anda logo com isso, tá?"
+  },
+  {
+   "i": 114,
+   "n": 400,
+   "som": "",
+   "en": "I've got a note with your name on it. Found it on a dead woman in the tunnels. Would you care to comment?",
+   "pt": "Tenho um bilhete com o seu nome. Achei com uma mulher morta nos túneis. Quer comentar?"
+  },
+  {
+   "i": 115,
+   "n": 401,
+   "som": "",
+   "en": "Hey, I just received the note. Go talk to Francis about it, all right? He's the one\r\n who wrote it.",
+   "pt": "Ei, acabei de receber o bilhete. Vai falar com o Francis sobre isso, tá? Foi ele que escreveu."
+  },
+  {
+   "i": 116,
+   "n": 402,
+   "som": "",
+   "en": "If you had a hand in killing those people, I want to know about it.",
+   "pt": "Se você teve alguma coisa a ver com a morte daquelas pessoas, quero saber."
+  },
+  {
+   "i": 117,
+   "n": 403,
+   "som": "",
+   "en": "All right. See ya.",
+   "pt": "Certo. Até."
+  },
+  {
+   "i": 118,
+   "n": 404,
+   "som": "",
+   "en": "No! We're just protecting ourselves from the conspiracy. Marcus believes in law and\r\n evidence, and even though he knows these people are dangerous, he doesn't know who they are-\r\n and he's too honorable to plant evidence. My part is keeping Francis restrained from all-out\r\n revenge.",
+   "pt": "Não! Estamos só nos protegendo da conspiração. O Marcus acredita na lei e em provas e, mesmo sabendo que essas pessoas são perigosas, não sabe quem elas são, e é honrado demais pra plantar provas. A minha parte é impedir o Francis de partir pra vingança sem limites."
+  },
+  {
+   "i": 119,
+   "n": 405,
+   "som": "",
+   "en": "Sounds too tidy. I'm going to check this out with Francis.",
+   "pt": "Parece arrumadinho demais. Vou conferir isso com o Francis."
+  },
+  {
+   "i": 120,
+   "n": 406,
+   "som": "",
+   "en": "I knew Francis couldn't handle exposure. He knew the risks of what he did, but I guess he\r\n didn't figure on ever being caught. He'll be all right eventually. I hope the same will be true of\r\n Broken Hills.",
+   "pt": "Eu sabia que o Francis não ia aguentar ser exposto. Ele sabia os riscos do que fazia, mas acho que não imaginou que um dia seria pego. Uma hora ele vai ficar bem. Espero que o mesmo valha pra Broken Hills."
+  },
+  {
+   "i": 121,
+   "n": 407,
+   "som": "",
+   "en": "I hope so too. I have some questions.",
+   "pt": "Também espero. Tenho umas perguntas."
+  },
+  {
+   "i": 122,
+   "n": 408,
+   "som": "",
+   "en": "Me too. Bye.",
+   "pt": "Eu também. Tchau."
+  }
+ ]
+}

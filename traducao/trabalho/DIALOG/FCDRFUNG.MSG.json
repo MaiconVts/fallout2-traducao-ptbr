@@ -1,0 +1,887 @@
+{
+ "arquivo": "DIALOG/FCDRFUNG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a wizened old man wearing a white smock.",
+   "pt": "Você vê um velhinho encarquilhado de jaleco branco."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This is Dr. Fung.",
+   "pt": "Este é o Dr. Fung."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a wizened old man wearing a white smock",
+   "pt": "Você vê um velhinho encarquilhado de jaleco branco"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Help you with something?",
+   "pt": "Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Owie! Ouch! Owwwwwww!",
+   "pt": "Dodói! Ui! Aiiiiiii!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Yeah - I'm hurt and it looks like you're a doctor.",
+   "pt": "Sim - estou com ferimentos e parece que você é médico."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yes. I need a doctor for my friend.",
+   "pt": "Sim. Preciso de um médico para uma pessoa amiga."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Do you have any stimpacks? I'd like to buy some.",
+   "pt": "Você tem Stimpaks? Eu queria comprar alguns."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I have a friend who's missing a spleen. Can you help him?",
+   "pt": "Um amigo meu está sem o baço. Pode ajudar?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What can you tell me about this place?",
+   "pt": "O que você pode me contar sobre este lugar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Let me take a look at that. Hmm. Yes. I'll have to charge you, of course.",
+   "pt": "Deixe-me dar uma olhada nisso. Hum. Sim. Vou ter que cobrar, é claro."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I can heal... but  for a price, you understand.",
+   "pt": "Eu posso curar... mas  por um preço, entende."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Who am I? I am Dr. Fung. I teach and I heal.",
+   "pt": "Quem sou eu? Sou o Dr. Fung. Eu ensino e eu curo."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Dr. Fung? Do you know Doc Holliday?",
+   "pt": "Dr. Fung? Você conhece o Doc Holliday?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Pleased to meet you. I need healing.",
+   "pt": "Prazer em conhecer. Preciso de cura."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "A friend of mine needs to be healed.",
+   "pt": "Uma pessoa amiga minha precisa de cura."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I see. Thanks. Bye.",
+   "pt": "Entendo. Valeu. Tchau."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Holliday? Yes! I taught him all he knows! Where is he now?",
+   "pt": "Holliday? Sim! Ensinei a ele tudo o que ele sabe! Onde ele está agora?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "He's living in Broken Hills.",
+   "pt": "Está morando em Broken Hills."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "He went home, did he. I hope he has found peace there.",
+   "pt": "Ele foi para casa, então. Espero que tenha encontrado paz lá."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I think he has. I have more questions.",
+   "pt": "Acho que encontrou. Tenho mais perguntas."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Probably. I have to go. Bye.",
+   "pt": "Provavelmente. Tenho que ir. Tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "That'll cost you $100.",
+   "pt": "Isso vai custar $100."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "This appears serious. That will cost $200.",
+   "pt": "Isso parece sério. Vai custar $200."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Those are impressive wounds. $300 is all it takes to procure my services.",
+   "pt": "São ferimentos impressionantes. Bastam $300 para contratar os meus serviços."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I'll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "For this much damage, I'm afraid that I will have to demand  $400.",
+   "pt": "Para um estrago desse tamanho, receio que terei de exigir  $400."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I'll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Sit down. You'll need to when you hear my bill. Crippled limbs cost $600.",
+   "pt": "Sente-se. Vai ser necessário quando ouvir a minha conta. Membros incapacitados custam $600."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I'll pay.",
+   "pt": "Eu pago."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 43,
+   "n": 158,
+   "som": "",
+   "en": "What? You do not have the money? How do you expect me to survive if you ask me for free healing?",
+   "pt": "O quê? Você não tem o dinheiro? Como espera que eu sobreviva se me pede cura de graça?"
+  },
+  {
+   "i": 44,
+   "n": 159,
+   "som": "",
+   "en": "Do you have stimpacks?",
+   "pt": "Você tem Stimpaks?"
+  },
+  {
+   "i": 45,
+   "n": 160,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 46,
+   "n": 161,
+   "som": "",
+   "en": "It has been a pleasure doing business with you.",
+   "pt": "Foi um prazer fazer negócio com você."
+  },
+  {
+   "i": 47,
+   "n": 162,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 48,
+   "n": 163,
+   "som": "",
+   "en": "Your offer, sadly, is not acceptable.",
+   "pt": "A sua oferta, infelizmente, não é aceitável."
+  },
+  {
+   "i": 49,
+   "n": 164,
+   "som": "",
+   "en": "How about this?",
+   "pt": "Que tal assim?"
+  },
+  {
+   "i": 50,
+   "n": 165,
+   "som": "",
+   "en": "It's all I want to offer. So long.",
+   "pt": "É tudo o que quero oferecer. Até mais."
+  },
+  {
+   "i": 51,
+   "n": 166,
+   "som": "",
+   "en": "You're hurt? Tsk, tsk. Ancient remedy will cure that. ",
+   "pt": "Está com ferimentos? Tsc, tsc. Remédio antigo vai curar isso. "
+  },
+  {
+   "i": 52,
+   "n": 167,
+   "som": "",
+   "en": "O-kay!",
+   "pt": "Tá bom!"
+  },
+  {
+   "i": 53,
+   "n": 168,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 54,
+   "n": 169,
+   "som": "",
+   "en": "We're done. Now, you go and be careful!",
+   "pt": "Terminamos. Agora vá e tenha cuidado!"
+  },
+  {
+   "i": 55,
+   "n": 170,
+   "som": "",
+   "en": "Tanks!",
+   "pt": "Valeuu!"
+  },
+  {
+   "i": 56,
+   "n": 171,
+   "som": "",
+   "en": "You need more?",
+   "pt": "Precisa de mais?"
+  },
+  {
+   "i": 57,
+   "n": 172,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 58,
+   "n": 173,
+   "som": "",
+   "en": "I have a friend who needs healing.",
+   "pt": "Uma pessoa amiga minha precisa de cura."
+  },
+  {
+   "i": 59,
+   "n": 174,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 60,
+   "n": 175,
+   "som": "",
+   "en": "Tell me about this place.",
+   "pt": "Fale-me deste lugar."
+  },
+  {
+   "i": 61,
+   "n": 176,
+   "som": "",
+   "en": "I have a friend who's missing a spleen. Can you help him?",
+   "pt": "Um amigo meu está sem o baço. Pode ajudar?"
+  },
+  {
+   "i": 62,
+   "n": 177,
+   "som": "",
+   "en": "No. Thanks, though.",
+   "pt": "Não. Mas valeu."
+  },
+  {
+   "i": 63,
+   "n": 178,
+   "som": "",
+   "en": "You have come to the right person. Would you like long history or short?",
+   "pt": "Você veio falar com a pessoa certa. Quer a história longa ou a curta?"
+  },
+  {
+   "i": 64,
+   "n": 179,
+   "som": "",
+   "en": "Long.",
+   "pt": "Longa."
+  },
+  {
+   "i": 65,
+   "n": 180,
+   "som": "",
+   "en": "Short.",
+   "pt": "Curta."
+  },
+  {
+   "i": 66,
+   "n": 181,
+   "som": "",
+   "en": "Neither. I have other questions, though.",
+   "pt": "Nenhuma das duas. Mas tenho outras perguntas."
+  },
+  {
+   "i": 67,
+   "n": 182,
+   "som": "",
+   "en": "Our people landed here on the submarine Shih-huang-ti, when the missiles exploded over the world. With the aid of a cult, we, the Shi, rebuilt San Francisco. That is the short version.",
+   "pt": "Nosso povo desembarcou aqui com o submarino Shih-huang-ti, quando os mísseis explodiram pelo mundo. Com a ajuda de uma seita, nós, os Shi, reconstruímos San Francisco. Essa é a versão curta."
+  },
+  {
+   "i": 68,
+   "n": 183,
+   "som": "",
+   "en": "How about the long version?",
+   "pt": "E a versão longa?"
+  },
+  {
+   "i": 69,
+   "n": 184,
+   "som": "",
+   "en": "Thanks. I have more questions.",
+   "pt": "Valeu. Tenho mais perguntas."
+  },
+  {
+   "i": 70,
+   "n": 185,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 71,
+   "n": 186,
+   "som": "",
+   "en": "The long version is this: We are here because our people are the descendants of the crew of a nuclear submarine, called the Shih-huang-ti. When the missiles fell in the Great Deluge, the systems aboard the submarine failed and we drifted in the dark for many days.",
+   "pt": "A versão longa é esta: estamos aqui porque o nosso povo descende da tripulação de um submarino nuclear chamado Shih-huang-ti. Quando os mísseis caíram no Grande Dilúvio, os sistemas do submarino falharam e ficamos à deriva na escuridão por muitos dias."
+  },
+  {
+   "i": 72,
+   "n": 187,
+   "som": "",
+   "en": "-more-",
+   "pt": "-mais-"
+  },
+  {
+   "i": 73,
+   "n": 188,
+   "som": "",
+   "en": "At last, we drifted ashore. We found ourselves near the ruins of San Francisco. Most of the city was devastated in the war. We had to recreate society based on the few survivors who had crept back to the city.",
+   "pt": "Por fim, a deriva nos levou à costa. Estávamos perto das ruínas de San Francisco. A maior parte da cidade tinha sido devastada na guerra. Tivemos de recriar a sociedade a partir dos poucos sobreviventes que haviam voltado furtivamente para a cidade."
+  },
+  {
+   "i": 74,
+   "n": 189,
+   "som": "",
+   "en": "-more-",
+   "pt": "-mais-"
+  },
+  {
+   "i": 75,
+   "n": 190,
+   "som": "",
+   "en": "We rebuilt with what we could find, and we have scientists and technology the world must envy. We are rebuilding civilization, but not as that horrid Master creature did.",
+   "pt": "Reconstruímos com o que conseguimos achar, e temos cientistas e tecnologia que o mundo há de invejar. Estamos reconstruindo a civilização, mas não como fez aquela horrenda criatura, o Mestre."
+  },
+  {
+   "i": 76,
+   "n": 191,
+   "som": "",
+   "en": "I see. I have more questions.",
+   "pt": "Entendo. Tenho mais perguntas."
+  },
+  {
+   "i": 77,
+   "n": 192,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 78,
+   "n": 193,
+   "som": "",
+   "en": "Of course I can. And since you are aware of Doc Holliday... I will do it for no more than the sake of friendship. Tell your spleenless friend to come here and I will replace it for him.",
+   "pt": "Claro que posso. E já que você conhece o Doc Holliday... farei isso apenas em nome da amizade. Diga ao seu amigo sem baço que venha até aqui, e eu o reponho."
+  },
+  {
+   "i": 79,
+   "n": 194,
+   "som": "",
+   "en": "Thanks! I have more questions.",
+   "pt": "Valeu! Tenho mais perguntas."
+  },
+  {
+   "i": 80,
+   "n": 195,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 81,
+   "n": 196,
+   "som": "",
+   "en": "Yes. I can do this. It will cost you $1000 dollars to do it. Up front. Do you accept?",
+   "pt": "Sim. Posso fazer isso. Vai custar $1000. Adiantado. Aceita?"
+  },
+  {
+   "i": 82,
+   "n": 197,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 83,
+   "n": 198,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 84,
+   "n": 199,
+   "som": "",
+   "en": "Tell your friend to come here and I will replace it for him.",
+   "pt": "Diga ao seu amigo que venha até aqui, e eu reponho o baço dele."
+  },
+  {
+   "i": 85,
+   "n": 200,
+   "som": "",
+   "en": "Thanks. I have more questions.",
+   "pt": "Valeu. Tenho mais perguntas."
+  },
+  {
+   "i": 86,
+   "n": 201,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 87,
+   "n": 202,
+   "som": "",
+   "en": "I can do nothing for him, until you have the $1000. Good day.",
+   "pt": "Não posso fazer nada por ele enquanto você não tiver os $1000. Passar bem."
+  },
+  {
+   "i": 88,
+   "n": 203,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Passar bem."
+  },
+  {
+   "i": 89,
+   "n": 204,
+   "som": "",
+   "en": "I do not treat the enemies of my people. My humble apologies.",
+   "pt": "Não trato os inimigos do meu povo. Minhas humildes desculpas."
+  },
+  {
+   "i": 90,
+   "n": 205,
+   "som": "",
+   "en": "Honored sir, I recommend you seek out your cult's doctors.",
+   "pt": "Com todo o respeito, recomendo que procure os médicos da sua seita."
+  },
+  {
+   "i": 91,
+   "n": 206,
+   "som": "",
+   "en": "What can you tell me about armor implants?",
+   "pt": "O que você pode me dizer sobre implantes de armadura?"
+  },
+  {
+   "i": 92,
+   "n": 207,
+   "som": "",
+   "en": "I helped write the article on armor implants. All it takes is my expertise and your materials. What sort of implants do you desire?",
+   "pt": "Ajudei a escrever o artigo sobre implantes de armadura. Só é preciso a minha perícia e os seus materiais. Que tipo de implante deseja?"
+  },
+  {
+   "i": 93,
+   "n": 208,
+   "som": "",
+   "en": "What sort are there?",
+   "pt": "Que tipos existem?"
+  },
+  {
+   "i": 94,
+   "n": 209,
+   "som": "",
+   "en": "The dermal implants.",
+   "pt": "Os implantes dérmicos."
+  },
+  {
+   "i": 95,
+   "n": 210,
+   "som": "",
+   "en": "The dermal upgrade.",
+   "pt": "O aprimoramento dérmico."
+  },
+  {
+   "i": 96,
+   "n": 211,
+   "som": "",
+   "en": "Phoenix implants.",
+   "pt": "Implantes Fênix."
+  },
+  {
+   "i": 97,
+   "n": 212,
+   "som": "",
+   "en": "The Phoenix upgrade.",
+   "pt": "O aprimoramento Fênix."
+  },
+  {
+   "i": 98,
+   "n": 213,
+   "som": "",
+   "en": "Umm… forget it. I have other questions.",
+   "pt": "Hum… esquece. Tenho outras perguntas."
+  },
+  {
+   "i": 99,
+   "n": 214,
+   "som": "",
+   "en": "None, actually. Bye.",
+   "pt": "Nenhum, na verdade. Tchau."
+  },
+  {
+   "i": 100,
+   "n": 215,
+   "som": "",
+   "en": "We have dermal implants, which protect against concussive damage. If you like that work, we can add a single enhancement to it. We also have Phoenix implants, which protect against heat-based attacks, and which also have an upgrade available. If you’re interested in the upgrades, you will of course have to wait until the initial set has been installed. And before you ask, yes, you CAN have all four operations.",
+   "pt": "Temos implantes dérmicos, que protegem contra dano de impacto. Se gostar do trabalho, podemos acrescentar um único reforço. Temos também implantes Fênix, que protegem contra ataques de calor e que também têm um aprimoramento disponível. Se houver interesse nos aprimoramentos, é claro que será preciso esperar até o conjunto inicial estar instalado. E antes que pergunte: sim, você PODE fazer as quatro operações."
+  },
+  {
+   "i": 101,
+   "n": 216,
+   "som": "",
+   "en": "Great. I’ll take the dermal implants.",
+   "pt": "Ótimo. Vou querer os implantes dérmicos."
+  },
+  {
+   "i": 102,
+   "n": 217,
+   "som": "",
+   "en": "I want the dermal implants.",
+   "pt": "Quero os implantes dérmicos."
+  },
+  {
+   "i": 103,
+   "n": 218,
+   "som": "",
+   "en": "Give me the dermal upgrade.",
+   "pt": "Me dê o aprimoramento dérmico."
+  },
+  {
+   "i": 104,
+   "n": 219,
+   "som": "",
+   "en": "I’d like the Phoenix implants.",
+   "pt": "Eu queria os implantes Fênix."
+  },
+  {
+   "i": 105,
+   "n": 220,
+   "som": "",
+   "en": "Time for the Phoenix upgrade.",
+   "pt": "Hora do aprimoramento Fênix."
+  },
+  {
+   "i": 106,
+   "n": 221,
+   "som": "",
+   "en": "Umm… forget it. I have other questions.",
+   "pt": "Hum… esquece. Tenho outras perguntas."
+  },
+  {
+   "i": 107,
+   "n": 222,
+   "som": "",
+   "en": "None, actually. Bye.",
+   "pt": "Nenhum, na verdade. Tchau."
+  },
+  {
+   "i": 108,
+   "n": 223,
+   "som": "",
+   "en": "Excellent. I’ll need a set of combat armor and, oh, $5500. You’ll need two days and the ability not to pick at scabs.",
+   "pt": "Excelente. Vou precisar de uma Armadura de Combate e, ah, $5500. Você vai precisar de dois dias e da capacidade de não cutucar as casquinhas."
+  },
+  {
+   "i": 109,
+   "n": 224,
+   "som": "",
+   "en": "Let’s do it.",
+   "pt": "Vamos lá."
+  },
+  {
+   "i": 110,
+   "n": 225,
+   "som": "",
+   "en": "Forget it. So long.",
+   "pt": "Esquece. Até mais."
+  },
+  {
+   "i": 111,
+   "n": 226,
+   "som": "",
+   "en": "The dermal upgrade, eh? That will cost you several days of your life, $33000, combat armor, and a brand-new set of scars that you’ll never ever lose as long as you live.",
+   "pt": "O aprimoramento dérmico, é? Vai custar vários dias da sua vida, $33000, uma Armadura de Combate e um conjunto novinho de cicatrizes que você nunca, jamais, vai perder enquanto viver."
+  },
+  {
+   "i": 112,
+   "n": 227,
+   "som": "",
+   "en": "So? I can afford ALL of that.",
+   "pt": "E daí? Posso bancar TUDO isso."
+  },
+  {
+   "i": 113,
+   "n": 228,
+   "som": "",
+   "en": "Hmm. I don’t think I want to pay that much. So long.",
+   "pt": "Hum. Acho que não quero pagar tanto. Até mais."
+  },
+  {
+   "i": 114,
+   "n": 229,
+   "som": "",
+   "en": "If you do not mind parting with $8500, a few days, and a set of combat armor, we can begin the operation now.",
+   "pt": "Se não se importa em abrir mão de $8500, alguns dias e uma Armadura de Combate, podemos começar a operação agora."
+  },
+  {
+   "i": 115,
+   "n": 230,
+   "som": "",
+   "en": "Strap me down, doc. I’m ready to go.",
+   "pt": "Pode me amarrar, doutor. Estou dentro."
+  },
+  {
+   "i": 116,
+   "n": 231,
+   "som": "",
+   "en": "That’s a little steep. Let me get back to you.",
+   "pt": "É um pouco salgado. Depois eu volto a falar com você."
+  },
+  {
+   "i": 117,
+   "n": 232,
+   "som": "",
+   "en": "This is a major operation. It will cost you your \"good looks\", a set of combat armor, and $49000. Are you willing to invest in this?",
+   "pt": "Esta é uma operação de grande porte. Vai custar a sua \"boa aparência\", uma Armadura de Combate e $49000. Topa investir nisso?"
+  },
+  {
+   "i": 118,
+   "n": 233,
+   "som": "",
+   "en": "Hell yes. Let’s do it.",
+   "pt": "Com certeza. Vamos lá."
+  },
+  {
+   "i": 119,
+   "n": 234,
+   "som": "",
+   "en": "Wow. That’s… expensive. I’ll get back to you.",
+   "pt": "Uau. Isso é… caro. Depois eu volto a falar com você."
+  },
+  {
+   "i": 120,
+   "n": 235,
+   "som": "",
+   "en": "::he shakes his head:: Do not toy with me. You are missing necessary ingredients. Listen more carefully to me next time. Now go, and come back when I can help you.",
+   "pt": "::ele balança a cabeça:: Não brinque comigo. Faltam ingredientes necessários. Da próxima vez, escute com mais atenção. Agora vá e volte quando eu puder ajudar."
+  },
+  {
+   "i": 121,
+   "n": 236,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 122,
+   "n": 237,
+   "som": "",
+   "en": "There you go! You are … enhanced. Remember… do not pick at the scabs unless you want horrid scarring to add to your suddenly not-entirely-pleasing appearance.",
+   "pt": "Prontinho! Você está… com aprimoramentos. Lembre-se… não cutuque as casquinhas, a não ser que queira cicatrizes horrorosas somadas à sua aparência, de repente não muito agradável."
+  },
+  {
+   "i": 123,
+   "n": 238,
+   "som": "",
+   "en": "Thanks, doc. So long.",
+   "pt": "Valeu, doutor. Até mais."
+  },
+  {
+   "i": 124,
+   "n": 239,
+   "som": "",
+   "en": "I have the money for the spleen.",
+   "pt": "Tenho o dinheiro para o baço."
+  },
+  {
+   "i": 125,
+   "n": 240,
+   "som": "",
+   "en": "Are you interested again in implants?",
+   "pt": "Ainda tem interesse em implantes?"
+  }
+ ]
+}

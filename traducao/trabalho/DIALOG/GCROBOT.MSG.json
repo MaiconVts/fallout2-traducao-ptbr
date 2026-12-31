@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/GCROBOT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a robot.",
+   "pt": "Você vê um robô."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the Reactor Maintenance and Repair Robot.",
+   "pt": "Você vê o Robô de Manutenção e Reparo do Reator."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a robot. It appears to be functional.",
+   "pt": "Você vê um robô. Parece estar funcionando."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "The robot has repaired the power plant.",
+   "pt": "O robô consertou a usina."
+  },
+  {
+   "i": 4,
+   "n": 300,
+   "som": "",
+   "en": "You programmed the robot to start a meltdown.",
+   "pt": "Você programou o robô para provocar uma fusão do núcleo."
+  }
+ ]
+}

@@ -1,0 +1,1391 @@
+{
+ "arquivo": "DIALOG/VCNANCY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Resident Medical Assistant, Phyllis.",
+   "pt": "Você vê a Assistente Médica Residente, Phyllis."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a thin young woman. She smells faintly of antiseptic.",
+   "pt": "Você vê uma jovem magra. Ela cheira levemente a antisséptico."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see RMA Phyllis.",
+   "pt": "Você vê a AMR Phyllis."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a thin young woman. She smells faintly of antiseptic.",
+   "pt": "Você vê uma jovem magra. Ela cheira levemente a antisséptico."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You risked your own life to save us ALL. You're the bravest person I've ever known.",
+   "pt": "Você arriscou a própria vida para salvar TODOS nós. É a pessoa mais corajosa que já conheci."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "An intruder! Aieeeeee! Guards!",
+   "pt": "Um intruso! Aiiiiiiii! Guardas!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "A mutant! Aieeeeee! Guards!",
+   "pt": "Um mutante! Aiiiiiiii! Guardas!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "A ghoul! Aieeeeee! Guards!",
+   "pt": "Um necrótico! Aiiiiiiii! Guardas!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Need to print out Gregory's charts...",
+   "pt": "Preciso imprimir as fichas do Gregory..."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Let's see. We have three Servant inoculations scheduled for 1400...",
+   "pt": "Vejamos. Temos três vacinações de serviçais marcadas para as 1400..."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "All that beeping is driving me crazy...",
+   "pt": "Essa bipagem toda está me deixando louca..."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I swear those medical databases are talking amongst themselves...",
+   "pt": "Juro que esses bancos de dados médicos ficam conversando entre si..."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Let's see... three hypodermics, antiseptic, three ampules of RadX...",
+   "pt": "Vejamos... três seringas, antisséptico, três ampolas de RadX..."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Better prep Dr. Troy on that seminar for tomorrow...",
+   "pt": "É melhor preparar o Dr. Troy para aquele seminário de amanhã..."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yeah, they have me working late AGAIN. Mostly making lists.",
+   "pt": "É, me botaram para fazer hora extra DE NOVO. Quase só fazendo listas."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You might want to come back in the morning.",
+   "pt": "Talvez seja melhor voltar pela manhã."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I think I put you on the list for tomorrow morning, if it's an emergency.",
+   "pt": "Acho que coloquei você na lista de amanhã de manhã, se for uma emergência."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Can't wait to go home. Making all these lists wears me out.",
+   "pt": "Não vejo a hora de ir para casa. Fazer essas listas todas me cansa."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "It'd be best if you came back in the morning. I have to compile these lists.",
+   "pt": "É melhor você voltar pela manhã. Preciso compilar estas listas."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Poor Dr. Troy. He didn't DO anything!",
+   "pt": "Coitado do Dr. Troy. Ele não FEZ nada!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Why did they exile Dr. Troy?",
+   "pt": "Por que exilaram o Dr. Troy?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I hope Dr. Troy will be all right in the Outworld...",
+   "pt": "Espero que o Dr. Troy fique bem no Mundo de Fora..."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hmmph. I'm too busy to speak to you right now. If you need anything, see Dr. Troy.",
+   "pt": "Hmmpf. Estou ocupada demais para falar com você agora. Se precisar de algo, procure o Dr. Troy."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Oh! Hello, there. I haven't seen you around before... are you a new Citizen?",
+   "pt": "Ah! Olá. Nunca vi você por aqui... acabou de receber a Cidadania?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Oh! Hello, again.",
+   "pt": "Ah! Olá outra vez."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Sit-Zen?",
+   "pt": "Ci-dadã?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "A-gin?",
+   "pt": "Di nô-vu?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Got ouchie... *snfff*... ouchie HURT",
+   "pt": "Fiz dodói... *snfff*... dodói DÓI"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Actually, I'm the new Captain of the Guard.",
+   "pt": "Na verdade, agora quem comanda a Guarda sou eu."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Yeah, I just recently got my Citizenship.",
+   "pt": "É, recebi a Cidadania faz pouco tempo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Uh, yeah, I just recently got my Citizenship.",
+   "pt": "Hã, é, recebi a Cidadania faz pouco tempo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Sorry, I thought you were someone else. Good day.",
+   "pt": "Foi mal, achei que você era outra pessoa. Bom dia."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Oh my, you are hurt, aren't you? I'm sorry, I should have been paying more attention. Go see Dr. Troy. He'll take care of you.",
+   "pt": "Nossa, você se machucou, não é? Desculpe, eu devia estar prestando mais atenção. Vá ver o Dr. Troy. Ele vai cuidar de você."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Uh...kay? Yup-yup.",
+   "pt": "Hã... tá? Aham, aham."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Could I ask you some questions first?",
+   "pt": "Posso fazer umas perguntas antes?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Thanks. I'll go see him now.",
+   "pt": "Valeu. Vou ver ele agora."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Oh! You must be one of the Servants assigned here for the day. You should... uh, hmmm. YOU - GO - MARTIN.",
+   "pt": "Ah! Você deve ser um dos serviçais designados para cá hoje. Você tem que... hã, hmmm. VOCÊ - IR - MARTIN."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Uh... hmmm. Listen to me again, closely this time: YOU - GO - MARTIN.",
+   "pt": "Hã... hmmm. Escute de novo, com atenção desta vez: VOCÊ - IR - MARTIN."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "HUGO MARTIN.",
+   "pt": "VOCEIR MARTIN."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Got ouchie... *snfff*... ouchie HURT",
+   "pt": "Fiz dodói... *snfff*... dodói DÓI"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "YES, MARTIN. GO - BOTTOM - LEVEL.",
+   "pt": "SIM, MARTIN. IR - ANDAR - DE BAIXO."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "YES, MAR-TIN. GO BOTTOM LEVEL.",
+   "pt": "SIM, MAR-TIN. IR ANDAR DE BAIXO."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Got ouchie... *snfff*... ouchie HURT",
+   "pt": "Fiz dodói... *snfff*... dodói DÓI"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "GO - BOTTOM - LEVEL. LEVEL - THREE. NOW.",
+   "pt": "IR - ANDAR - DE BAIXO. ANDAR - TRÊS. AGORA."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "ME GO BOTTOM LEVEL TREE NOW",
+   "pt": "EU IR ANDAR DI BACHO TEIS AGOLA"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Got ouchie... *snfff*... ouchie HURT",
+   "pt": "Fiz dodói... *snfff*... dodói DÓI"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Maybe our Servants have some sort of Intelligence Deficiency Syndrome...",
+   "pt": "Talvez os nossos serviçais tenham algum tipo de Síndrome de Deficiência de Inteligência..."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Oh! Well, welcome to Vault City, Captain.",
+   "pt": "Ah! Bem, boas-vindas a Vault City, Comandante."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Well, welcome to Vault City, fellow Citizen.",
+   "pt": "Bem, boas-vindas a Vault City, já com a Cidadania."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "We don't see many new faces around here. I'm Phyllis. What's your name?",
+   "pt": "Não vemos muitas caras novas por aqui. Eu sou a Phyllis. Qual é o seu nome?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "My name's ",
+   "pt": "O meu nome é "
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "If I wanted to give you my name, I would have told it to you, \"Sy-phyllis\"... or whatever the hell your name is.",
+   "pt": "Se eu quisesse te dar o meu nome, já teria dado, \"Sí-filis\"... ou seja lá qual for a porcaria do seu nome."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Sorry, I don't have time to talk right now.",
+   "pt": "Foi mal, não tenho tempo para conversar agora."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Why, of all the...! I have NEVER met someone as low-class as yourself. I suggest you leave. Now.",
+   "pt": "Ora, mas que...! NUNCA conheci alguém de tão baixo nível como você. Sugiro que saia. Agora."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I suggest you watch that tone of yours, or there's going to be trouble.",
+   "pt": "Sugiro que você cuide desse tom, ou vai ter encrenca."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Whatever. I'm done talking to you anyway.",
+   "pt": "Tanto faz. Já não quero mais papo com você mesmo."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Guards! Dr. Troy! Help!",
+   "pt": "Guardas! Dr. Troy! Socorro!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "So that's how it's going to be, huh? All right then...",
+   "pt": "Então vai ser assim, é? Tudo bem, então..."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I'm the Resident Medical Assistant. I work for Dr. Troy.",
+   "pt": "Sou a Assistente Médica Residente. Trabalho para o Dr. Troy."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "What do you think of Dr. Troy?",
+   "pt": "O que você acha do Dr. Troy?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Can I ask you some questions?",
+   "pt": "Posso fazer umas perguntas?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Great. I could use some medical assistance.",
+   "pt": "Ótimo. Uma ajuda médica cairia bem."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Sorry, I don't have time to talk right now.",
+   "pt": "Foi mal, não tenho tempo para conversar agora."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Welcome back. Anything I can help you with?",
+   "pt": "Que bom ver você de volta. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Of course. What is it you would like to know?",
+   "pt": "Claro. O que deseja saber?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "What do you think of Dr. Troy?",
+   "pt": "O que você acha do Dr. Troy?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Can you tell me where the Central Computer is?",
+   "pt": "Pode me dizer onde fica o Computador Central?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I need some healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Can you tell me about Vault City?",
+   "pt": "Pode me falar de Vault City?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Actually, never mind. Thanks anyway.",
+   "pt": "Na verdade, deixa pra lá. Valeu mesmo assim."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Oh, Dr. Troy can be pretty strict sometimes, but all in all, he's a good man. Vault City's fortunate to have him.",
+   "pt": "Ah, o Dr. Troy às vezes é bem rígido, mas no fim das contas é um bom homem. Vault City tem sorte de contar com ele."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Well, he asked me to smuggle some chems into the city for him.",
+   "pt": "Bem, ele me pediu para contrabandear uns narcos para a cidade."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Thanks for your time. Goodbye.",
+   "pt": "Valeu pelo seu tempo. Tchau."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Are you certain? That doesn't sound like Dr. Troy at all. Still... he HAS been working hard lately... no, no, that's impossible. You must be mistaken.",
+   "pt": "Tem certeza? Isso não parece coisa do Dr. Troy. Se bem que... ele ANDA trabalhando demais ultimamente... não, não, é impossível. Você deve ter se enganado."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I don't think so. He was very clear about what he wanted.",
+   "pt": "Acho que não. Ele foi bem claro sobre o que queria."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Hmmmm. Can I ask you another question?",
+   "pt": "Hmmmm. Posso fazer outra pergunta?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Never mind then.",
+   "pt": "Então deixa pra lá."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I would be VERY careful about what you say about Dr. Troy in Vault City. He is a respected member of our community.",
+   "pt": "Eu tomaria MUITO cuidado com o que se diz do Dr. Troy em Vault City. Ele é um membro respeitado da nossa comunidade."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "All right, then. Can I ask you another question?",
+   "pt": "Tudo bem, então. Posso fazer outra pergunta?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Thanks for the warning. Maybe I should go talk to someone else.",
+   "pt": "Valeu pelo aviso. Talvez seja melhor eu falar com outra pessoa."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "It's down on the 3rd level, if I remember correctly. Haven't been down there in ages.",
+   "pt": "Fica lá embaixo, no 3º nível, se não me engano. Faz séculos que não desço lá."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Why not?",
+   "pt": "Por que não?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Thanks for the directions. Goodbye.",
+   "pt": "Valeu pela indicação. Tchau."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Oh, I don't know. Not much reason to go down into the Vault. It's mostly used for storage space nowadays. The only one down there is Martin, and... well, just between you and me, he's not a great conversationalist.",
+   "pt": "Ah, não sei. Não há muito motivo para descer ao Refúgio. Hoje em dia, ele é mais usado como depósito. A única pessoa lá embaixo é o Martin, e... bem, cá entre nós, ele não é lá um grande conversador."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Uhh.... Why did they make him conversationalist if he's no good at his job?",
+   "pt": "Hã.... Por que fizeram dele conversador se ele é ruim no serviço?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "I see. Thanks for the information.",
+   "pt": "Entendo. Valeu pela informação."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Uh... maybe you SHOULD go speak to him. You two may have more in common than I first thought.",
+   "pt": "Hã... talvez você DEVA mesmo falar com ele. Vocês dois podem ter mais em comum do que pensei."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Can I ask you another question first?",
+   "pt": "Posso fazer outra pergunta antes?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "All right then. I'll go speak to him.",
+   "pt": "Tudo bem, então. Vou falar com ele."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Vault City? Well, actually, there's not much to say. I mean, I've been a Citizen all my life... but there's not much to do in Vault City. At all.",
+   "pt": "Vault City? Bem, na verdade, não há muito o que dizer. Quer dizer, tenho Cidadania desde que nasci... mas não há muito o que fazer em Vault City. Nada mesmo."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "It seems a shame that a beautiful young woman such as yourself can't find SOMETHING to do in Vault City.",
+   "pt": "É uma pena que uma jovem bonita como você não ache NADA para fazer em Vault City."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Nothing at all? Come on.",
+   "pt": "Nada mesmo? Qual é."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Can I ask you another question...",
+   "pt": "Posso fazer outra pergunta..."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Oh, well. Just thought I'd ask.",
+   "pt": "Ah, bem. Só quis perguntar."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Look, I know you're a new Citizen and all, and I don't mean to throw a damper on your Citizenship, but this City can be VERY dull at times.",
+   "pt": "Olha, sei que a sua Cidadania é novidade e tal, e não quero jogar água fria nela, mas esta Cidade às vezes é MUITO sem graça."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Dull? How so?",
+   "pt": "Sem graça? Como assim?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "That's too bad. I had some other questions...",
+   "pt": "Que pena. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Oh, well. Sorry to hear it.",
+   "pt": "Ah, bem. Sinto muito."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "I mean, have you noticed how similar everyone is? And OLD? Most of the seminars and extracurricular activities are geared towards octogenarians. I'm barely twenty-five, and this city makes me feel like I'm fifty.",
+   "pt": "Quer dizer, você já reparou como todo mundo é parecido? E VELHO? A maioria dos seminários e das atividades extracurriculares é voltada para octogenários. Eu mal tenho vinte e cinco, e esta cidade me faz sentir como se tivesse cinquenta."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Uh... octo-generians? You mean the guards?",
+   "pt": "Hã... octo-generais? Você quer dizer os guardas?"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Speaking of old, I noticed there aren't any children in the city.",
+   "pt": "Falando em velhice, reparei que não há crianças na cidade."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "I DID notice the similarity of Citizens.",
+   "pt": "Eu REPAREI que os Cidadãos são parecidos."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Oh, well. Just thought I'd ask.",
+   "pt": "Ah, bem. Só quis perguntar."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Uh no… \"octogenerian\" is an adjective that refers to a person who is eighty years old. ",
+   "pt": "Hã, não... \"octogenário\" é um adjetivo que se refere a uma pessoa de oitenta anos. "
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Uh, okay. Can I ask you another question?",
+   "pt": "Hã, tá. Posso fazer outra pergunta?"
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "All right then. Maybe we'll speak later.",
+   "pt": "Tudo bem, então. Quem sabe a gente conversa depois."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Well... yes. Actually, there aren't. Yet. I don't know if anyone told you yet, Vault City is a planned community. We're not due for another pregnancy cycle until a few years from now.",
+   "pt": "Bem... sim. Na verdade, não há. Ainda. Não sei se já te contaram, mas Vault City é uma comunidade planejada. O próximo ciclo de gravidez é só daqui a alguns anos."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Uh... a pregnancy cycle?",
+   "pt": "Hã... um ciclo de gravidez?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "I see. Well, thanks for the information.",
+   "pt": "Entendo. Bem, valeu pela informação."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Yes. Pregnancies are permitted only during certain years established by the Council.",
+   "pt": "Sim. A gravidez só é permitida em certos anos estabelecidos pelo Conselho."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "What if you get pregnant anyway?",
+   "pt": "E se a pessoa engravidar mesmo assim?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Oh. I had some other questions...",
+   "pt": "Ah. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "I see. Well, thanks for the information.",
+   "pt": "Entendo. Bem, valeu pela informação."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "How would that happen?",
+   "pt": "E como isso aconteceria?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Uh, last I heard, SEX can make someone pregnant.",
+   "pt": "Hã, da última vez que soube, SEXO engravida."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Forget I asked. Look, I had some other questions...",
+   "pt": "Esquece que perguntei. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Never mind. I better be going.",
+   "pt": "Deixa pra lá. É melhor eu ir."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Oh, you mean intercourse? Intercourse is still allowed outside of pregnancy cycles.",
+   "pt": "Ah, você quer dizer relações sexuais? Relações continuam permitidas fora dos ciclos de gravidez."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Doesn't that make people pregnant?",
+   "pt": "E isso não engravida as pessoas?"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Oh. I had some other questions...",
+   "pt": "Ah. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Oh, well. Just thought I'd ask.",
+   "pt": "Ah, bem. Só quis perguntar."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Oh, no, no... you see, our pregnancies don't result from intercourse.",
+   "pt": "Ah, não, não... veja bem, a nossa gravidez não resulta de relações sexuais."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "I'm afraid to ask. But I will anyway.",
+   "pt": "Tenho até medo de perguntar. Mas vou perguntar mesmo assim."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "I don't want to know any more. I had some other questions, though...",
+   "pt": "Não quero saber de mais nada. Mas eu tinha outras perguntas..."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "I think I've heard enough.",
+   "pt": "Acho que já ouvi o bastante."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Male Citizens \"donate\" to the Auto-Doc here in the Vault and the most favorable matches are chosen by the computer. Then the appropriate female Citizen is seeded by the Auto-Doc.",
+   "pt": "Os Cidadãos homens \"doam\" para o Autodoc aqui no Refúgio, e as combinações mais favoráveis são escolhidas pelo computador. Depois, a Cidadã adequada é semeada pelo Autodoc."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Can I donate?",
+   "pt": "Posso doar?"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Don't people still get pregnant from intercourse? What about accidental pregnancies?",
+   "pt": "As pessoas não engravidam mais com relações? E as gravidezes acidentais?"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "You know, I would very much like to ask you any other question right now.",
+   "pt": "Sabe, eu queria muito te fazer qualquer outra pergunta agora mesmo."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Would you excuse me? I'm going to go see if I can get my Citizenship revoked.",
+   "pt": "Você me dá licença? Vou ver se consigo que revoguem a minha Cidadania."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "I think I'm going to go somewhere and be violently ill. Goodbye.",
+   "pt": "Acho que vou para algum canto vomitar até não poder mais. Tchau."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "Certainly. We'd welcome your contribution. Vault City could use some fresh genetic material.",
+   "pt": "Certamente. A sua contribuição será bem recebida. Um material genético fresco faria bem a Vault City."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "All right then...",
+   "pt": "Tudo bem, então..."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Say, could I get a magazine or something?",
+   "pt": "Escuta, dá para arrumar uma revista ou coisa assim?"
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Your contribution is impressive... you yourself seem to be quite gifted. How do you feel?",
+   "pt": "A sua contribuição é impressionante... pelo visto, você tem muitos dons. Como está se sentindo?"
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "Excellent! Thank you.",
+   "pt": "Excelente! Obrigada."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "Hmmm. Maybe your contribution wasn't as valuable as I thought. Thanks anyway, though.",
+   "pt": "Hmmm. Talvez a sua contribuição não fosse tão valiosa quanto pensei. Mas obrigada mesmo assim."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "I can honestly say I have never missed the primitive charm of Arroyo more until this moment.",
+   "pt": "Posso dizer com toda a sinceridade que nunca senti tanta falta do charme primitivo de Arroyo quanto neste momento."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "I have never felt the need to be held more than at this moment.",
+   "pt": "Nunca senti tanta necessidade de um abraço quanto neste momento."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "No, thank YOU.",
+   "pt": "Não, VOCÊ é que merece o agradecimento."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "Well, actually... you see, this is something I've been thinking about recently, but Citizens don't seem to have accidental pregnancies. The only successful pregnancies have been facilitated by the Auto-Doc.",
+   "pt": "Bem, na verdade... veja só, tenho pensado nisso ultimamente, mas os Cidadãos parecem não ter gravidez acidental. As únicas gestações bem-sucedidas foram feitas com o Autodoc."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "You know, background radiation might be resulting in sterility or even worse, chromosomal damage. Might be worth checking out.",
+   "pt": "Sabe, a radiação de fundo pode estar causando esterilidade ou, pior ainda, danos cromossômicos. Talvez valha a pena verificar."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "Maybe it's just because they don't have much real sex around here.",
+   "pt": "Vai ver é só porque não rola muito sexo de verdade por aqui."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "Oh, well. Just thought I'd ask.",
+   "pt": "Ah, bem. Só quis perguntar."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "You know, I was thinking the same thing. Maybe I should mention it to Dr. Troy. He's been too busy to look into it recently, but the next pregnancy cycle IS coming up, so...",
+   "pt": "Sabe, eu estava pensando a mesma coisa. Talvez eu deva mencionar ao Dr. Troy. Ultimamente ele anda ocupado demais para investigar, mas o próximo ciclo de gravidez ESTÁ chegando, então..."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "Mentioning it to Dr. Troy would be a good idea. Good luck.",
+   "pt": "Mencionar ao Dr. Troy seria uma boa ideia. Boa sorte."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "It's like they're all... clones. They all dress alike, act alike, and the worst part is that everybody seems happy with it. I... well, sometimes I worry that I'll end up being just like them. That probably sounds silly, huh?",
+   "pt": "É como se todos fossem... clones. Todos se vestem igual, agem igual, e o pior é que todo mundo parece feliz com isso. Eu... bem, às vezes tenho medo de acabar igualzinha a eles. Deve soar bobo, né?"
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "Not at all. Pressure to conform must be pretty rough around here, especially considering how insular a community Vault City is.",
+   "pt": "De jeito nenhum. A pressão para se enquadrar deve ser braba por aqui, ainda mais com uma comunidade tão fechada quanto Vault City."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "Oh, well. Just thought I'd ask.",
+   "pt": "Ah, bem. Só quis perguntar."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "Yeah, it can get kind of overwhelming at times. But here I am, bringing down your opinion of Vault City. Don't misunderstand me. It's a great place to live.",
+   "pt": "É, às vezes pode ser meio sufocante. Mas olha eu aqui, piorando a sua opinião sobre Vault City. Não me entenda mal. É um ótimo lugar para se viver."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "",
+   "en": "Just a suggestion, but you might want to travel a little outside of Vault City. Even speak to some of the merchants in the Courtyard. They might be able to broaden your horizons a little.",
+   "pt": "É só uma sugestão, mas você podia viajar um pouco para fora de Vault City. Até conversar com alguns mercadores do Pátio. Talvez eles ampliem um pouco os seus horizontes."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "It's got its advantages, no doubt. Can I ask you some other questions?",
+   "pt": "Tem as suas vantagens, sem dúvida. Posso fazer outras perguntas?"
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "Glad you're happy here. Maybe we'll speak again.",
+   "pt": "Que bom que você é feliz aqui. Quem sabe a gente volta a conversar."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "Well, I've been tempted to go outside the gate, but the other Citizens have warned me against it...",
+   "pt": "Bem, já tive vontade de passar pelo portão, mas os outros Cidadãos me alertaram para não fazer isso..."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "That's just another reason to do it. You don't want to do what the OTHER Citizens do, do you? They're all set in their ways.",
+   "pt": "Mais um motivo para fazer. Você não quer fazer o que os OUTROS Cidadãos fazem, quer? Eles são todos presos aos próprios hábitos."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "Well, it can be dangerous out there. Say, can I ask you another question?",
+   "pt": "Bem, pode ser perigoso lá fora. Escuta, posso fazer outra pergunta?"
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "They're right. It's probably not a good idea. I better be going.",
+   "pt": "Eles têm razão. Provavelmente não é uma boa ideia. É melhor eu ir."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "",
+   "en": "You know, you're right. Maybe I will step outside the gate when I get the chance. I'd like to know more about the outside world.",
+   "pt": "Sabe, você tem razão. Talvez eu passe pelo portão quando tiver a chance. Quero conhecer mais do mundo lá fora."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "Great. Say, can I ask you another question?",
+   "pt": "Ótimo. Escuta, posso fazer outra pergunta?"
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "It'll be good for you. Take care.",
+   "pt": "Vai te fazer bem. Se cuida."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "Pardon me?",
+   "pt": "Como é?"
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "I couldn't help but notice you're an attractive young woman who could stand to get out once in a while. How about you and I have dinner?",
+   "pt": "Não pude deixar de reparar que você é uma jovem atraente que bem podia sair de vez em quando. Que tal a gente jantar?"
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "Never mind. Can I ask you another question?",
+   "pt": "Deixa pra lá. Posso fazer outra pergunta?"
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "Oh, well. Just thought I'd ask.",
+   "pt": "Ah, bem. Só quis perguntar."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "Oh. I... you know, I'd love to, but I can't.",
+   "pt": "Ah. Eu... sabe, eu adoraria, mas não posso."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "Oh. Well, I... I'd love to.",
+   "pt": "Ah. Bem, eu... eu adoraria."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "Aw, c'mon. I'm new. I'll get into trouble if I go around by myself.",
+   "pt": "Ah, vai. Acabei de chegar. Vou me meter em encrenca se andar por aí sem companhia."
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "All right. Can I ask you some questions then?",
+   "pt": "Tudo bem. Então posso fazer umas perguntas?"
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "Oh, well. Just thought I'd ask.",
+   "pt": "Ah, bem. Só quis perguntar."
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "",
+   "en": "Great! Let's go.",
+   "pt": "Ótimo! Vamos."
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "Thanks for the wonderful evening.",
+   "pt": "Valeu pela noite maravilhosa."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "Uh... sure. Maybe we'll go out some other time. I'll... uh, call you. Bye.",
+   "pt": "Hã... claro. Quem sabe a gente sai outra hora. Eu te... hã, ligo. Tchau."
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "I'm sorry, but no.",
+   "pt": "Sinto muito, mas não."
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "All right. Can I ask you some questions instead?",
+   "pt": "Tudo bem. Posso fazer umas perguntas em vez disso?"
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "Oh, well. Just thought I'd ask.",
+   "pt": "Ah, bem. Só quis perguntar."
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "",
+   "en": "Well, it's good to see same-sex prejudice is alive and well in Vault City. Bye.",
+   "pt": "Bem, bom ver que o preconceito contra o mesmo sexo continua firme e forte em Vault City. Tchau."
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "",
+   "en": ". What do you do around here?",
+   "pt": ". O que você faz por aqui?"
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": ". Mind if I ask you some questions?",
+   "pt": ". Se importa se eu fizer umas perguntas?"
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "",
+   "en": "Oh well, I thought there weren't any children because this might be the European version of Fallout 2. Goodbye.",
+   "pt": "Ah, bem, achei que não houvesse crianças porque esta podia ser a versão europeia do Fallout 2. Tchau."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "You have given Vault City a donation and introduced favorable genetic material into their community.",
+   "pt": "Você fez uma doação a Vault City e introduziu material genético favorável na comunidade."
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "",
+   "en": "You have given Vault City a donation and introduced fresh genetic material into their community.",
+   "pt": "Você fez uma doação a Vault City e introduziu material genético fresco na comunidade."
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "",
+   "en": "You have given Vault City a donation... for whatever it's worth.",
+   "pt": "Você fez uma doação a Vault City... valha o que valer."
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "",
+   "en": "You have convinced Phyllis to speak to Dr. Troy about the potential sterility in Vault City.",
+   "pt": "Você convenceu Phyllis a falar com o Dr. Troy sobre a possível esterilidade em Vault City."
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "",
+   "en": "You have convinced Phyllis to see the outside world.",
+   "pt": "Você convenceu Phyllis a conhecer o mundo lá fora."
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "",
+   "en": "You quickly discover Phyllis is rather dull and self-centered. You resolve never to date anyone like her again.",
+   "pt": "Você logo descobre que Phyllis é bem sem graça e egocêntrica. Você resolve nunca mais sair com alguém como ela."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "",
+   "en": "Speaking of octo-generic- uh, octo-ians, uh, old people, I noticed there aren't any children in Vault city.",
+   "pt": "Falando em octo-gené... hã, octo-iários, hã, velhos, reparei que não há crianças em Vault City."
+  }
+ ]
+}

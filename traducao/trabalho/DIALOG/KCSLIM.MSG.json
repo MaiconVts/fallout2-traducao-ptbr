@@ -1,0 +1,859 @@
+{
+ "arquivo": "DIALOG/KCSLIM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a very tall and lanky trapper.",
+   "pt": "Você vê um armadilheiro muito alto e magricela."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Slim Picket, the head of Trapper Town.",
+   "pt": "Você vê Slim Picket, o chefe de Trapper Town."
+  },
+  {
+   "i": 2,
+   "n": 110,
+   "som": "",
+   "en": "Well, mister, you sure don’t look chewed up by those rats yet -- but you will if you keep\r\n pestering them. Just don’t bring any back here with you.",
+   "pt": "Bom, moço, pelo jeito esses ratos ainda num te roeram -- mas vão roer se ocê continuar cutucando eles. Só num traz nenhum pra cá com ocê."
+  },
+  {
+   "i": 3,
+   "n": 111,
+   "som": "",
+   "en": "Well, little missy, you sure don’t look chewed up by those rats yet -- but you will if you keep\r\n pestering them. Just don’t bring any back here with you.",
+   "pt": "Bom, mocinha, pelo jeito esses ratos ainda num te roeram -- mas vão roer se ocê continuar cutucando eles. Só num traz nenhum pra cá com ocê."
+  },
+  {
+   "i": 4,
+   "n": 112,
+   "som": "",
+   "en": "Don’t worry. I won’t.",
+   "pt": "Pode deixar. Não vou trazer."
+  },
+  {
+   "i": 5,
+   "n": 113,
+   "som": "",
+   "en": "No, thanks to you.",
+   "pt": "Não, graças a você."
+  },
+  {
+   "i": 6,
+   "n": 114,
+   "som": "",
+   "en": "Uh, ok.",
+   "pt": "Ahn, tá."
+  },
+  {
+   "i": 7,
+   "n": 120,
+   "som": "",
+   "en": "I just don’t want to have anything to do with those critters. I leave ‘em alone and hope they’ll\r\n do the same for me. Take care now.",
+   "pt": "Só num quero saber desses bicho. Deixo eles em paz e torço pra eles fazerem o mesmo comigo. Se cuida."
+  },
+  {
+   "i": 8,
+   "n": 130,
+   "som": "",
+   "en": "Just be careful. Seems the deeper you go, the bigger they get back there.",
+   "pt": "Só toma cuidado. Parece que quanto mais fundo ocê vai, maiores eles fica lá atrás."
+  },
+  {
+   "i": 9,
+   "n": 140,
+   "som": "",
+   "en": "Hello, tribal. My name’s Slim Picket and you can talk to me about Trapper Town. We don’t want\r\n any trouble here.",
+   "pt": "Olá, tribal. Meu nome é Slim Picket e ocê pode falar comigo sobre Trapper Town. A gente num quer encrenca aqui."
+  },
+  {
+   "i": 10,
+   "n": 141,
+   "som": "",
+   "en": "Hello there, friend. Nice of you to visit all of us here. My name’s Slim Picket. I talk for\r\n Trapper Town.",
+   "pt": "Olá, camarada. Que bom que veio visitar a gente. Meu nome é Slim Picket. Eu falo por Trapper Town."
+  },
+  {
+   "i": 11,
+   "n": 142,
+   "som": "",
+   "en": "Hello there Slim. My name’s ",
+   "pt": "Olá, Slim. Meu nome é "
+  },
+  {
+   "i": 12,
+   "n": 143,
+   "som": "",
+   "en": ". Why do you call this Trapper Town?",
+   "pt": ". Por que vocês chamam isto aqui de Trapper Town?"
+  },
+  {
+   "i": 13,
+   "n": 144,
+   "som": "",
+   "en": "Do you know where I could find something called a Garden of Eden Creation Kit?",
+   "pt": "Você sabe onde posso achar uma coisa chamada Gerador do Éden Contido em Kit?"
+  },
+  {
+   "i": 14,
+   "n": 145,
+   "som": "",
+   "en": "Nice to meet you, Mr. Picket. I’m just looking around for now, though. Goodbye.",
+   "pt": "Prazer, seu Picket. Mas por agora só estou dando uma olhada. Adeus."
+  },
+  {
+   "i": 15,
+   "n": 150,
+   "som": "",
+   "en": "Hello there, my name’s Slim Picket. I speak for this part of town. ",
+   "pt": "Olá, meu nome é Slim Picket. Eu falo por esta parte da cidade. "
+  },
+  {
+   "i": 16,
+   "n": 151,
+   "som": "",
+   "en": "Gruk.",
+   "pt": "Gruc."
+  },
+  {
+   "i": 17,
+   "n": 152,
+   "som": "",
+   "en": "Ook, oople.",
+   "pt": "Uc, upli."
+  },
+  {
+   "i": 18,
+   "n": 153,
+   "som": "",
+   "en": "(point at self) Me ",
+   "pt": "(aponta pra si) Eu "
+  },
+  {
+   "i": 19,
+   "n": 154,
+   "som": "",
+   "en": ", me hungry",
+   "pt": ", eu fomi"
+  },
+  {
+   "i": 20,
+   "n": 160,
+   "som": "",
+   "en": "Say, your antenna don't pick up all the channels do it? Well, I tell you what. Here's\r\n a key to that door behind me. There's all kinds of rats back there - even one big\r\n one s'posedly. You go through there and kill all the dang rats you can eat. How's that?",
+   "pt": "Escuta, a sua antena num pega todos os canal, né? Pois eu vou te dizer. Toma a chave daquela porta atrás de mim. Tem tudo quanto é rato lá -- diz que até um grandão. Ocê entra lá e mata todos os maldito rato que conseguir comer. Que tal?"
+  },
+  {
+   "i": 21,
+   "n": 161,
+   "som": "",
+   "en": "That big ol' rat that was bothering everyone hereabouts seems to have disappeared. But\r\n I don't reckon that an idjit like you had anything to do with it.",
+   "pt": "Aquele ratão véio que tava incomodando todo mundo por aqui parece que sumiu. Mas num acho que uma anta que nem ocê teve alguma coisa a ver com isso."
+  },
+  {
+   "i": 22,
+   "n": 162,
+   "som": "",
+   "en": "OK. Heh, heh, rat kill. Heh, heh, heh.",
+   "pt": "OK. He, he, mata rato. He, he, he."
+  },
+  {
+   "i": 23,
+   "n": 163,
+   "som": "",
+   "en": "No! Rats scaaarrrry! No. Me go now.",
+   "pt": "Não! Rato daaaá medo! Não. Eu vai agora."
+  },
+  {
+   "i": 24,
+   "n": 170,
+   "som": "",
+   "en": "What the heck do you want this time?",
+   "pt": "Que diabo ocê quer desta vez?"
+  },
+  {
+   "i": 25,
+   "n": 171,
+   "som": "",
+   "en": "Hi there. How can I help you out?",
+   "pt": "Opa. Em que posso te ajudar?"
+  },
+  {
+   "i": 26,
+   "n": 172,
+   "som": "",
+   "en": "I think I need a key to get into the north part of Trapper Town.",
+   "pt": "Acho que preciso de uma chave pra entrar na parte norte de Trapper Town."
+  },
+  {
+   "i": 27,
+   "n": 173,
+   "som": "",
+   "en": "I’ve got some questions that I wanted to ask you.",
+   "pt": "Tenho umas perguntas que queria te fazer."
+  },
+  {
+   "i": 28,
+   "n": 174,
+   "som": "",
+   "en": "I guess I don’t need anything. Goodbye.",
+   "pt": "Acho que não preciso de nada. Adeus."
+  },
+  {
+   "i": 29,
+   "n": 180,
+   "som": "",
+   "en": "Well, this here part of town is where all of us trappers live when we’re not out trapping\r\n geckos. Only problem about the free digs are the rats on the north side. But we have most of the\r\n entrances to that part of the mall barricaded pretty good.",
+   "pt": "Bom, essa parte aqui da cidade é onde todos nós armadilheiros mora quando num tá por aí pegando lagartixa. O único problema dessa moradia de graça é os rato do lado norte. Mas a maioria das entrada daquela parte do shopping tá bem barricada."
+  },
+  {
+   "i": 30,
+   "n": 181,
+   "som": "",
+   "en": "What did you want to know about?",
+   "pt": "Ocê queria saber de quê?"
+  },
+  {
+   "i": 31,
+   "n": 182,
+   "som": "",
+   "en": "Do you ever go to the north side?",
+   "pt": "Você alguma vez vai pro lado norte?"
+  },
+  {
+   "i": 32,
+   "n": 183,
+   "som": "",
+   "en": "Tell me about trapping geckos.",
+   "pt": "Me fale de como pegar lagartixa."
+  },
+  {
+   "i": 33,
+   "n": 184,
+   "som": "",
+   "en": "Do you know anything about a Garden of Eden Creation Kit?",
+   "pt": "Você sabe alguma coisa sobre um Gerador do Éden Contido em Kit?"
+  },
+  {
+   "i": 34,
+   "n": 185,
+   "som": "",
+   "en": "You sure have a lot of cars here.",
+   "pt": "Tem carro pra caramba aqui."
+  },
+  {
+   "i": 35,
+   "n": 186,
+   "som": "",
+   "en": "Rats? Tell me more about rats.",
+   "pt": "Ratos? Me fale mais dos ratos."
+  },
+  {
+   "i": 36,
+   "n": 187,
+   "som": "",
+   "en": "Thanks for the info. I don’t think I need to know about anything else. Goodbye.",
+   "pt": "Valeu pela informação. Acho que não preciso saber de mais nada. Adeus."
+  },
+  {
+   "i": 37,
+   "n": 190,
+   "som": "",
+   "en": "Oh, you mean a GECK. huh? Well, I saw an ad for one of those in an old magazine. But I don’t\r\n think they exist anymore. Certainly not around here, anyplace.",
+   "pt": "Ah, ocê quer dizer um G.E.C.K., é? Bom, vi uma propaganda disso numa revista véia. Mas acho que num existe mais. Aqui por perto com certeza num tem."
+  },
+  {
+   "i": 38,
+   "n": 191,
+   "som": "",
+   "en": "Really? Well, tell me about something else then.",
+   "pt": "É mesmo? Bom, me conta outra coisa então."
+  },
+  {
+   "i": 39,
+   "n": 192,
+   "som": "",
+   "en": "Oh, well; that’s all I wanted to know. Thanks.",
+   "pt": "Ah, bom; era só isso que eu queria saber. Valeu."
+  },
+  {
+   "i": 40,
+   "n": 200,
+   "som": "",
+   "en": "You want the key to the north side of Trapper Town? What do you want that for?",
+   "pt": "Ocê quer a chave do lado norte de Trapper Town? Pra que ocê quer isso?"
+  },
+  {
+   "i": 41,
+   "n": 201,
+   "som": "",
+   "en": "You still want that key? Why?",
+   "pt": "Ainda quer aquela chave? Por quê?"
+  },
+  {
+   "i": 42,
+   "n": 202,
+   "som": "",
+   "en": "I’m an explorer; I want to explore everyplace I can. Besides, maybe there’s a GECK forgotten\r\n on a back shelf in there.",
+   "pt": "Eu vivo explorando; quero explorar tudo que puder. Além disso, pode ser que tenha um G.E.C.K. esquecido numa prateleira lá no fundo."
+  },
+  {
+   "i": 43,
+   "n": 203,
+   "som": "",
+   "en": "I’m going to help you with your rat problem.",
+   "pt": "Vou te ajudar com o seu problema dos ratos."
+  },
+  {
+   "i": 44,
+   "n": 204,
+   "som": "",
+   "en": "I just want to try to get to that car on the other side of the fence.",
+   "pt": "Só quero tentar chegar naquele carro do outro lado da cerca."
+  },
+  {
+   "i": 45,
+   "n": 205,
+   "som": "",
+   "en": "I’d be willing to give anything to get that key. I really want to get to the other side of\r\n Trapper Town.",
+   "pt": "Eu daria qualquer coisa por essa chave. Quero muito chegar do outro lado de Trapper Town."
+  },
+  {
+   "i": 46,
+   "n": 206,
+   "som": "",
+   "en": "I guess I wouldn’t want a key. It sounds as though it’s pretty dangerous over there.",
+   "pt": "Acho que não quero chave nenhuma. Parece bem perigoso lá do outro lado."
+  },
+  {
+   "i": 47,
+   "n": 210,
+   "som": "",
+   "en": "Well, OK, here’s the key. Just don’t go stirring up too much trouble back there, and make sure\r\n you close the door behind you.",
+   "pt": "Bom, tá certo, toma a chave. Só num vai arrumar muita confusão lá atrás, e num esquece de fechar a porta quando passar."
+  },
+  {
+   "i": 48,
+   "n": 211,
+   "som": "",
+   "en": "What a hoot! I sure needed that, sweetheart. You just make sure that nothing happens to that\r\n pretty little tail of yours, now. (heh, hee, hee)",
+   "pt": "Que farra! Eu tava precisando disso, meu bem. Agora ocê trata de num deixar acontecer nada com esse rabinho bonito. (he, hi, hi)"
+  },
+  {
+   "i": 49,
+   "n": 212,
+   "som": "",
+   "en": "Thanks for the key, Slim. Before I go, I have some questions for you.",
+   "pt": "Valeu pela chave, Slim. Antes de ir, tenho umas perguntas pra você."
+  },
+  {
+   "i": 50,
+   "n": 213,
+   "som": "",
+   "en": "Thanks, Slim. I’ll make sure the door’s closed behind me. Goodbye.",
+   "pt": "Valeu, Slim. Pode deixar que fecho a porta. Adeus."
+  },
+  {
+   "i": 51,
+   "n": 220,
+   "som": "",
+   "en": "If you want the key, you’re going to have to buy it from me.",
+   "pt": "Se ocê quer a chave, vai ter que comprar de mim."
+  },
+  {
+   "i": 52,
+   "n": 221,
+   "som": "",
+   "en": "I don’t mind trading for the key.",
+   "pt": "Não me importo de negociar pela chave."
+  },
+  {
+   "i": 53,
+   "n": 222,
+   "som": "",
+   "en": "I don’t want to trade for the key. It won’t cost you anything to let me borrow it. I’ll make\r\n sure to close the door after myself.",
+   "pt": "Não quero negociar pela chave. Não te custa nada me emprestar. Pode deixar que fecho a porta quando passar."
+  },
+  {
+   "i": 54,
+   "n": 223,
+   "som": "",
+   "en": "If you let me have the key, I’m sure that you’ll have fewer rats to worry about after I use it.",
+   "pt": "Se você me der a chave, garanto que vai ter menos rato pra se preocupar depois que eu usar."
+  },
+  {
+   "i": 55,
+   "n": 224,
+   "som": "",
+   "en": "I don’t think I want the key. Goodbye.",
+   "pt": "Acho que não quero a chave. Adeus."
+  },
+  {
+   "i": 56,
+   "n": 230,
+   "som": "",
+   "en": "I guess you got what you wanted. Just be careful now.",
+   "pt": "Acho que ocê conseguiu o que queria. Só toma cuidado."
+  },
+  {
+   "i": 57,
+   "n": 231,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 58,
+   "n": 232,
+   "som": "",
+   "en": "You drive a hard bargain. I hope it was worth it.",
+   "pt": "Ocê num alivia na barganha. Espero que tenha valido a pena."
+  },
+  {
+   "i": 59,
+   "n": 240,
+   "som": "",
+   "en": "Well, I guess you didn’t need that key as much as you thought, huh? You sure you got what you\r\n wanted?",
+   "pt": "Bom, pelo jeito ocê num precisava tanto daquela chave quanto pensava, hein? Tem certeza que pegou o que queria?"
+  },
+  {
+   "i": 60,
+   "n": 241,
+   "som": "",
+   "en": "Oops; I knew there was something else I wanted.",
+   "pt": "Opa; sabia que tinha mais uma coisa que eu queria."
+  },
+  {
+   "i": 61,
+   "n": 242,
+   "som": "",
+   "en": "Hey, Slim, I have a couple of things that I wanted to ask you about.",
+   "pt": "Ei, Slim, tem umas coisas que eu queria te perguntar."
+  },
+  {
+   "i": 62,
+   "n": 243,
+   "som": "",
+   "en": "I don’t need anything else from you. Thanks anyhow.",
+   "pt": "Não preciso de mais nada de você. Valeu assim mesmo."
+  },
+  {
+   "i": 63,
+   "n": 250,
+   "som": "",
+   "en": "We blocked off all the entrances to the north side of town except one. I have a key to that one\r\n entrance -- just in case anyone needs to get over there for any reason. I can’t figure out why anyone\r\n would want to, though; I sure wouldn’t.",
+   "pt": "A gente tapou todas as entrada do lado norte da cidade, menos uma. Eu tenho a chave dessa uma -- caso alguém precise passar pra lá por algum motivo. Num entendo por que alguém ia querer, viu; eu é que num quero."
+  },
+  {
+   "i": 64,
+   "n": 251,
+   "som": "",
+   "en": "Interesting; tell me something else.",
+   "pt": "Interessante; me conta outra coisa."
+  },
+  {
+   "i": 65,
+   "n": 252,
+   "som": "",
+   "en": "I’m interested in getting that key from you.",
+   "pt": "Tenho interesse em conseguir essa chave com você."
+  },
+  {
+   "i": 66,
+   "n": 253,
+   "som": "",
+   "en": "That’s all I need to know for now. Goodbye.",
+   "pt": "Por agora é tudo que preciso saber. Adeus."
+  },
+  {
+   "i": 67,
+   "n": 260,
+   "som": "",
+   "en": "You’re interested in trapping, huh? (He looks you up and down.)",
+   "pt": "Ocê tem interesse em caçar de armadilha, é? (Te olha de cima a baixo.)"
+  },
+  {
+   "i": 68,
+   "n": 261,
+   "som": "",
+   "en": "[MORE]",
+   "pt": "[MAIS]"
+  },
+  {
+   "i": 69,
+   "n": 270,
+   "som": "",
+   "en": "I don’t think I’d try it if I were you. You might get your hands all dirty and callused.\r\n (heh, hee, hee) Anything else you want to know about?",
+   "pt": "Eu num ia tentar, se fosse ocê. Capaz de sujar e calejar essas mãozinha. (he, hi, hi) Quer saber de mais alguma coisa?"
+  },
+  {
+   "i": 70,
+   "n": 271,
+   "som": "",
+   "en": "Well, I sure wouldn’t want to get my hands dirty. Tell me something else.",
+   "pt": "Bom, eu é que não quero sujar as mãos. Me conta outra coisa."
+  },
+  {
+   "i": 71,
+   "n": 272,
+   "som": "",
+   "en": "I sure wish I was as skillful a trapper as you are. I bet you could teach me a lot.",
+   "pt": "Queria ter essa habilidade toda que você tem com armadilha. Aposto que você podia me ensinar um monte."
+  },
+  {
+   "i": 72,
+   "n": 273,
+   "som": "",
+   "en": "That’s all I need to know for now. Goodbye.",
+   "pt": "Por agora é tudo que preciso saber. Adeus."
+  },
+  {
+   "i": 73,
+   "n": 280,
+   "som": "",
+   "en": "Well, now you look like you could handle yourself. Geckos come in two types -— regular or\r\n golden. The regular ones are easy to trap and hunt, but the golden ones are worth more money.",
+   "pt": "Bom, agora ocê tem cara de quem sabe se virar. Lagartixa tem dois tipo -- a comum e a dourada. A comum é fácil de caçar e pegar de armadilha, mas a dourada vale mais dinheiro."
+  },
+  {
+   "i": 74,
+   "n": 281,
+   "som": "",
+   "en": "Tell me more about the golden geckos.",
+   "pt": "Me fala mais das lagartixas douradas."
+  },
+  {
+   "i": 75,
+   "n": 282,
+   "som": "",
+   "en": "Interesting. Tell me something else.",
+   "pt": "Interessante. Me conta outra coisa."
+  },
+  {
+   "i": 76,
+   "n": 283,
+   "som": "",
+   "en": "That’s all I need to know for now. Goodbye.",
+   "pt": "Por agora é tudo que preciso saber. Adeus."
+  },
+  {
+   "i": 77,
+   "n": 290,
+   "som": "",
+   "en": "The golden ones are sneaky and twice as vicious as the regular ones. Plus, once they bite you\r\n they’ll hold on and gnaw through to the bone. And that’s not even counting their poison. But their\r\n hides look real nice, and so they’re worth a lot more. ",
+   "pt": "As dourada é traiçoeira e duas vez mais brava que as comum. E mais: quando elas morde, num larga, e vai roendo até o osso. Isso sem contar o veneno. Mas o couro é uma beleza, por isso vale muito mais. "
+  },
+  {
+   "i": 78,
+   "n": 291,
+   "som": "",
+   "en": "Tell me more.",
+   "pt": "Me conta mais."
+  },
+  {
+   "i": 79,
+   "n": 300,
+   "som": "",
+   "en": "One real good trapper, name of Smiley, went north looking for wherever they come from. He was\r\n convinced that they all came from one place. Thing is, nobody’s heard from him for a couple months now.",
+   "pt": "Um armadilheiro dos bom mesmo, por nome de Smiley, foi pro norte atrás do lugar de onde elas vem. Tava convencido que todas vinha de um lugar só. O negócio é que ninguém tem notícia dele faz uns dois mês."
+  },
+  {
+   "i": 80,
+   "n": 301,
+   "som": "",
+   "en": "What do you think happened to him?",
+   "pt": "O que você acha que aconteceu com ele?"
+  },
+  {
+   "i": 81,
+   "n": 310,
+   "som": "",
+   "en": "Maybe he found where they come from and got all ate up. (heh, hee, hee) But I tell you one\r\n thing; Mrs. Buckner’s heart just about broke when he didn’t come back. You see, he was her beau. Mrs.\r\n Buckner runs Buckner house, y’know.",
+   "pt": "Vai ver achou de onde elas vem e foi todinho comido. (he, hi, hi) Mas vou te dizer uma coisa; o coração da Sra. Buckner quase partiu quando ele num voltou. É que ele era o namorado dela. A Sra. Buckner toca a Buckner House, sabe."
+  },
+  {
+   "i": 82,
+   "n": 311,
+   "som": "",
+   "en": "Interesting. Tell me something else.",
+   "pt": "Interessante. Me conta outra coisa."
+  },
+  {
+   "i": 83,
+   "n": 312,
+   "som": "",
+   "en": "That’s all I need to know for now. Goodbye.",
+   "pt": "Por agora é tudo que preciso saber. Adeus."
+  },
+  {
+   "i": 84,
+   "n": 320,
+   "som": "",
+   "en": "We have a whole lot full of cars. All ready for their owners to come back from shopping. Thing\r\n is, they never did. Not a dang one of ‘em runs, though. There’s a real beauty of a Chrysalis Motors\r\n Highwayman just east of here, but I haven’t figured out how to get to it, yet.",
+   "pt": "A gente tem um pátio cheinho de carro. Tudo pronto esperando os dono voltar das compra. O negócio é que nunca voltaram. E num tem um desgraçado que ande. Tem uma belezura de um Highwayman da Chrysalis Motors logo a leste daqui, mas ainda num descobri como chegar nele."
+  },
+  {
+   "i": 85,
+   "n": 321,
+   "som": "",
+   "en": "A Highwayman? Interesting. Tell me about something else.",
+   "pt": "Um Highwayman? Interessante. Me fale de outra coisa."
+  },
+  {
+   "i": 86,
+   "n": 322,
+   "som": "",
+   "en": "That’s all I need to know for now. Goodbye.",
+   "pt": "Por agora é tudo que preciso saber. Adeus."
+  },
+  {
+   "i": 87,
+   "n": 330,
+   "som": "",
+   "en": "Well, they taste pretty good if you spit-roast ‘em with just a titch of herbs. But most of the\r\n time they can be a real nuisance, and they’re getting worse. We’ve barricaded the north part of the\r\n mall -- well, Trapper Town, that is -- but they’re sneaking through anyway. There’s one door right here\r\n behind my room, but I have it locked.",
+   "pt": "Olha, eles é bem gostoso assado no espeto com um tiquinho de erva. Mas quase sempre é uma praga danada, e tá piorando. A gente barricou a parte norte do shopping -- quer dizer, de Trapper Town -- mas eles tão passando assim mesmo. Tem uma porta bem aqui atrás do meu quarto, mas fica trancada."
+  },
+  {
+   "i": 88,
+   "n": 331,
+   "som": "",
+   "en": "At home, mom just used to pan-fry them with a little butter. But, tell me more about the rat\r\n attacks.",
+   "pt": "Lá em casa a mãe só fritava eles na frigideira com um pouquinho de manteiga. Mas me conta mais dos ataques de rato."
+  },
+  {
+   "i": 89,
+   "n": 332,
+   "som": "",
+   "en": "Interesting. Tell me about something else.",
+   "pt": "Interessante. Me fale de outra coisa."
+  },
+  {
+   "i": 90,
+   "n": 333,
+   "som": "",
+   "en": "That’s all I need to know for now. Goodbye.",
+   "pt": "Por agora é tudo que preciso saber. Adeus."
+  },
+  {
+   "i": 91,
+   "n": 335,
+   "som": "",
+   "en": "Well they taste pretty good if you spit-roast 'em with just a titch of herbs. But most\r\n of the time they can be a real nuisance, and they're getting worse. We've barricaded\r\n the north side of town but they're sneaking through anyway. There's one door to the north side, right here, but\r\n I have it locked.",
+   "pt": "Olha, eles é bem gostoso assado no espeto com um tiquinho de erva. Mas quase sempre é uma praga danada, e tá piorando. A gente barricou o lado norte da cidade, mas eles tão passando assim mesmo. Tem uma porta pro lado norte, bem aqui, mas fica trancada."
+  },
+  {
+   "i": 92,
+   "n": 336,
+   "som": "",
+   "en": "Well, there used to be a real bad rat problem hereabouts, but lately, there jist ain't so\r\n many rats about. It's like they all got skeered and bugged outa here.",
+   "pt": "Bom, antes tinha um problema feio de rato por aqui, mas ultimamente num tem tanto rato assim não. É como se tivesse tudo se borrado de medo e picado a mula."
+  },
+  {
+   "i": 93,
+   "n": 337,
+   "som": "",
+   "en": "At home mom just used to pan-fry them with a little butter. But, tell me more about\r\n the rat attacks.",
+   "pt": "Lá em casa a mãe só fritava eles na frigideira com um pouquinho de manteiga. Mas me conta mais dos ataques de rato."
+  },
+  {
+   "i": 94,
+   "n": 340,
+   "som": "",
+   "en": "People been disappearing. Just them as are slow and sickly, for now. 'Course, they\r\n don't stop to cook their food like us. They just gnaw it into a few bloody clumps of hair and\r\n rags. Least that's all we find in the morning. I've even heard talk that there's some kind of\r\n giant rat god that tells 'em all what to do.",
+   "pt": "Tá sumindo gente. Só os mais lerdo e adoentado, por enquanto. Claro que eles num para pra cozinhar a comida que nem nós. Só rói até virar uns tufo de cabelo e trapo ensanguentado. Pelo menos é o que a gente acha de manhã. Já ouvi até falar que tem um tipo de deus rato gigante que manda em tudo eles."
+  },
+  {
+   "i": 95,
+   "n": 341,
+   "som": "",
+   "en": "Interesting. Maybe someone should do something about that. Say, do you have a key to\r\n the north side of Trapper Town?",
+   "pt": "Interessante. Alguém devia fazer alguma coisa sobre isso. Escuta, você tem a chave do lado norte de Trapper Town?"
+  },
+  {
+   "i": 96,
+   "n": 342,
+   "som": "",
+   "en": "Interesting. Tell me about something else.",
+   "pt": "Interessante. Me fale de outra coisa."
+  },
+  {
+   "i": 97,
+   "n": 343,
+   "som": "",
+   "en": "That’s all I need to know for now. Goodbye.",
+   "pt": "Por agora é tudo que preciso saber. Adeus."
+  },
+  {
+   "i": 98,
+   "n": 350,
+   "som": "",
+   "en": "Well, you ain’t that pretty, but it’s sure been a long time. I guess I could give you the key\r\n as long as you give me what I need. (heh, hee, hee)",
+   "pt": "Olha, ocê num é nenhuma belezura, mas faz um tempão. Acho que posso te dar a chave, desde que ocê me dê o que eu tô precisando. (he, hi, hi)"
+  },
+  {
+   "i": 99,
+   "n": 351,
+   "som": "",
+   "en": "Well, you sure are a pretty li’l thing, ain’t you? I’m sure we can get you that key you want.\r\n You just have to give me something I want. (heh, hee, hee)",
+   "pt": "Ara, mas ocê é uma coisinha bem bonita, hein? Com certeza a gente arruma essa chave que ocê quer. Ocê só tem que me dar uma coisa que eu quero. (he, hi, hi)"
+  },
+  {
+   "i": 100,
+   "n": 352,
+   "som": "",
+   "en": "OK, but I just hope they call you Slim because of your height.",
+   "pt": "Tá, mas só espero que te chamem de Slim por causa da altura."
+  },
+  {
+   "i": 101,
+   "n": 353,
+   "som": "",
+   "en": "Uh, that’s not exactly what I had in mind.",
+   "pt": "Ahn, não era bem isso que eu tinha em mente."
+  },
+  {
+   "i": 102,
+   "n": 354,
+   "som": "",
+   "en": "Wipe that leer off your face. I think I just better leave before you get hurt. Goodbye.",
+   "pt": "Tira esse olhar safado da cara. Acho melhor eu ir antes que você se machuque. Adeus."
+  },
+  {
+   "i": 103,
+   "n": 360,
+   "som": "",
+   "en": "I could teach you something about the outdoors. But it’s going to cost you $100.",
+   "pt": "Posso te ensinar umas coisa sobre a vida no mato. Mas vai te custar $100."
+  },
+  {
+   "i": 104,
+   "n": 361,
+   "som": "",
+   "en": "I’m always happy to share my skill with others. I can teach you some tricks for only $50.",
+   "pt": "Sempre gosto de passar o que sei pros outro. Posso te ensinar uns truque por só $50."
+  },
+  {
+   "i": 105,
+   "n": 362,
+   "som": "",
+   "en": "Well, you better have a lot to teach me for that.",
+   "pt": "Bom, é melhor você ter muita coisa pra me ensinar por esse preço."
+  },
+  {
+   "i": 106,
+   "n": 363,
+   "som": "",
+   "en": "That’s a lot of money. Just tell me what you know about other things.",
+   "pt": "É muito dinheiro. Só me conta o que você sabe sobre outras coisas."
+  },
+  {
+   "i": 107,
+   "n": 364,
+   "som": "",
+   "en": "I don’t think I need to learn anything right now. Goodbye.",
+   "pt": "Acho que não preciso aprender nada agora. Adeus."
+  },
+  {
+   "i": 108,
+   "n": 370,
+   "som": "",
+   "en": "Your tribe are mostly farmers aren’t they? I don’t think I could teach you a darn thing.",
+   "pt": "A sua tribo é quase só de lavrador, né? Acho que num dá pra te ensinar coisa nenhuma."
+  },
+  {
+   "i": 109,
+   "n": 371,
+   "som": "",
+   "en": "I’m that good already, huh? Well, tell me about something else then.",
+   "pt": "Já mando tão bem assim, é? Bom, me fale de outra coisa então."
+  },
+  {
+   "i": 110,
+   "n": 372,
+   "som": "",
+   "en": "I think I’ll be going then. Goodbye.",
+   "pt": "Acho que vou indo então. Adeus."
+  },
+  {
+   "i": 111,
+   "n": 380,
+   "som": "",
+   "en": "Well, that ought to have learned you a thing or three about the great out-of-doors. Hope you\r\n can put it to good use. Remember about the scat now.",
+   "pt": "Bom, isso deve ter te ensinado uma coisa ou três sobre a vida no mato. Tomara que ocê faça bom uso. E num esquece da bosta dos bicho."
+  },
+  {
+   "i": 112,
+   "n": 381,
+   "som": "",
+   "en": "You’re right. Old scat doesn’t taste near the same as fresh. Thanks, Slim. Now tell me more\r\n about those geckos.",
+   "pt": "Você tem razão. Bosta velha não tem nem de perto o gosto da fresca. Valeu, Slim. Agora me conta mais das lagartixas."
+  },
+  {
+   "i": 113,
+   "n": 382,
+   "som": "",
+   "en": "Thank you for all the tips, Slim, but I still think just smelling the scat is good enough. I\r\n was wondering about something else, though.",
+   "pt": "Valeu pelas dicas, Slim, mas ainda acho que só cheirar a bosta já basta. Mas eu queria saber de outra coisa."
+  },
+  {
+   "i": 114,
+   "n": 383,
+   "som": "",
+   "en": "Thanks for the information, Slim. I’m going to go and practice right now. Goodbye.",
+   "pt": "Valeu pela informação, Slim. Vou praticar agora mesmo. Adeus."
+  },
+  {
+   "i": 115,
+   "n": 390,
+   "som": "",
+   "en": "Tell me about those rats.",
+   "pt": "Me fale dos ratos."
+  },
+  {
+   "i": 116,
+   "n": 400,
+   "som": "",
+   "en": "You shore took the fight outta them rats.",
+   "pt": "Ocê acabou mesmo com a valentia daqueles rato."
+  },
+  {
+   "i": 117,
+   "n": 401,
+   "som": "",
+   "en": "Hello there. Nice to live in a rat-free envi-ro-ment.",
+   "pt": "Opa. Que bom morar num am-bi-en-ti sem rato."
+  },
+  {
+   "i": 118,
+   "n": 402,
+   "som": "",
+   "en": "Yup. Fewer rats 'an ever now.",
+   "pt": "Pois é. Menos rato que nunca agora."
+  },
+  {
+   "i": 119,
+   "n": 403,
+   "som": "",
+   "en": "Wonder what happened to the rats?",
+   "pt": "O que será que aconteceu com os rato?"
+  },
+  {
+   "i": 120,
+   "n": 404,
+   "som": "",
+   "en": "Good riddance to rodent rubbish.",
+   "pt": "Já vai tarde, essa roedorada imprestável."
+  },
+  {
+   "i": 121,
+   "n": 405,
+   "som": "",
+   "en": "You're jist a regular Pied Piper, ain't cha? Thankee.",
+   "pt": "Ocê é que nem o flautista de Hamelin, hein? Brigado."
+  }
+ ]
+}

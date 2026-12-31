@@ -1,0 +1,901 @@
+{
+ "arquivo": "DIALOG/DCFRANKI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the owner of The Hole.",
+   "pt": "Você vê o dono do Hole."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Frankie, owner of The Hole.",
+   "pt": "Você vê Frankie, dono do Hole."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "This appears to be the owner of this place.",
+   "pt": "Esse parece ser o dono do lugar."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "This is Frankie. He owns this joint.",
+   "pt": "Este é o Frankie. Ele é o dono desta espelunca."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "[TALK]",
+   "pt": "[Falar]"
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "I’m Frankie and yer standing in 'The Hole.' Best damn bar for\r\n a hundred miles! Everyone crawls into The Hole when it's time to let loose.\r\n Now don't you be causing too much trouble, y’hear?",
+   "pt": "Eu sou o Frankie e você tá no 'The Hole'. O melhor bar num raio de cem milhas! Todo mundo se arrasta pro Hole quando é hora de soltar a franga. Agora não me arrume muita encrenca, tá ouvindo?"
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "I hear ya.",
+   "pt": "Tô ouvindo."
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": "Yeah, okay. Whatever.",
+   "pt": "É, tá. Que seja."
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "I see why you call this place \"The Hole.\"",
+   "pt": "Já entendi por que você chama este lugar de \"The Hole\", o buraco."
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "What’s yer pleasure?",
+   "pt": "O que vai ser?"
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "Whiskey.",
+   "pt": "Uísque."
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "Women.",
+   "pt": "Mulheres."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "Men.",
+   "pt": "Homens."
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": "Info.",
+   "pt": "Informação."
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "Nothing today. Bye.",
+   "pt": "Nada hoje. Tchau."
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "Wee wee.",
+   "pt": "Fazer xixi."
+  },
+  {
+   "i": 17,
+   "n": 165,
+   "som": "",
+   "en": "Hey! You better shut your hole!",
+   "pt": "Ei! É melhor fechar essa matraca!"
+  },
+  {
+   "i": 18,
+   "n": 166,
+   "som": "",
+   "en": "Or what?",
+   "pt": "Senão o quê?"
+  },
+  {
+   "i": 19,
+   "n": 167,
+   "som": "",
+   "en": "Just do your job and get me a drink.",
+   "pt": "Faz o seu trabalho e me traz uma bebida."
+  },
+  {
+   "i": 20,
+   "n": 168,
+   "som": "",
+   "en": "I’ll just leave instead.",
+   "pt": "Melhor eu ir embora."
+  },
+  {
+   "i": 21,
+   "n": 169,
+   "som": "",
+   "en": "Whiskey is $",
+   "pt": "O uísque é $"
+  },
+  {
+   "i": 22,
+   "n": 170,
+   "som": "",
+   "en": " a shot.",
+   "pt": " a dose."
+  },
+  {
+   "i": 23,
+   "n": 171,
+   "som": "",
+   "en": "Here’s your money.",
+   "pt": "Aqui está o seu dinheiro."
+  },
+  {
+   "i": 24,
+   "n": 172,
+   "som": "",
+   "en": "No way! That’s too much!",
+   "pt": "Nem pensar! É muito caro!"
+  },
+  {
+   "i": 25,
+   "n": 173,
+   "som": "",
+   "en": "Why does your whiskey cost so much more than Becky’s?",
+   "pt": "Por que o seu uísque custa tão mais que o da Becky?"
+  },
+  {
+   "i": 26,
+   "n": 174,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 27,
+   "n": 175,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 28,
+   "n": 176,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 29,
+   "n": 177,
+   "som": "",
+   "en": "Nope, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 30,
+   "n": 178,
+   "som": "",
+   "en": "You don’t have enough money! This ain’t no charity!",
+   "pt": "Você não tem dinheiro suficiente! Isto aqui não é caridade!"
+  },
+  {
+   "i": 31,
+   "n": 179,
+   "som": "",
+   "en": "Oh, sorry. I’m low on funds.",
+   "pt": "Ah, foi mal. Ando sem grana."
+  },
+  {
+   "i": 32,
+   "n": 180,
+   "som": "",
+   "en": "I’ll come back.",
+   "pt": "Eu volto depois."
+  },
+  {
+   "i": 33,
+   "n": 181,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 34,
+   "n": 182,
+   "som": "",
+   "en": "Whiskey.",
+   "pt": "Uísque."
+  },
+  {
+   "i": 35,
+   "n": 183,
+   "som": "",
+   "en": "Nothing. I’m leaving.",
+   "pt": "Nada. Estou indo."
+  },
+  {
+   "i": 36,
+   "n": 184,
+   "som": "",
+   "en": "Wahdo a peedee!",
+   "pt": "Quepena!"
+  },
+  {
+   "i": 37,
+   "n": 185,
+   "som": "",
+   "en": "And stay out!",
+   "pt": "E não volta mais!"
+  },
+  {
+   "i": 38,
+   "n": 186,
+   "som": "",
+   "en": "[exit]",
+   "pt": "[sair]"
+  },
+  {
+   "i": 39,
+   "n": 187,
+   "som": "",
+   "en": "I don’t want people like you in my place. Get out!",
+   "pt": "Não quero gente da sua laia no meu bar. Fora!"
+  },
+  {
+   "i": 40,
+   "n": 188,
+   "som": "",
+   "en": "Alright, I’m going.",
+   "pt": "Tá, estou indo."
+  },
+  {
+   "i": 41,
+   "n": 189,
+   "som": "",
+   "en": "Wah.",
+   "pt": "Buá."
+  },
+  {
+   "i": 42,
+   "n": 190,
+   "som": "",
+   "en": "Those New Reno families charge an arm and a leg for their booze. I don’t know how she does it!",
+   "pt": "Essas famílias de New Reno cobram os olhos da cara pela bebida. Não sei como ela consegue!"
+  },
+  {
+   "i": 43,
+   "n": 191,
+   "som": "",
+   "en": "Well, you should try to find out.",
+   "pt": "Bom, você devia tentar descobrir."
+  },
+  {
+   "i": 44,
+   "n": 192,
+   "som": "",
+   "en": "I could find out.",
+   "pt": "Eu podia descobrir."
+  },
+  {
+   "i": 45,
+   "n": 193,
+   "som": "",
+   "en": "I know how she does it.",
+   "pt": "Eu sei como ela faz."
+  },
+  {
+   "i": 46,
+   "n": 194,
+   "som": "",
+   "en": "I’ll just go buy whiskey from her.",
+   "pt": "Vou é comprar uísque dela."
+  },
+  {
+   "i": 47,
+   "n": 195,
+   "som": "",
+   "en": "If you find out where she gets her booze, I’ll pay you $100.",
+   "pt": "Se você descobrir onde ela arruma a bebida, te pago $100."
+  },
+  {
+   "i": 48,
+   "n": 196,
+   "som": "",
+   "en": "OK, I’ll find out.",
+   "pt": "Tá, vou descobrir."
+  },
+  {
+   "i": 49,
+   "n": 197,
+   "som": "",
+   "en": "Nope, not interested.",
+   "pt": "Não, não me interessa."
+  },
+  {
+   "i": 50,
+   "n": 198,
+   "som": "",
+   "en": "So, how does Becky do it? How does she sell her booze so cheap?",
+   "pt": "E aí, como é que a Becky faz? Como ela vende bebida tão barato?"
+  },
+  {
+   "i": 51,
+   "n": 199,
+   "som": "",
+   "en": "She has a still.",
+   "pt": "Ela tem um alambique."
+  },
+  {
+   "i": 52,
+   "n": 200,
+   "som": "",
+   "en": "I don’t know yet. I’ll come back.",
+   "pt": "Ainda não sei. Eu volto."
+  },
+  {
+   "i": 53,
+   "n": 201,
+   "som": "",
+   "en": "What? A still! Damn. Hey, here’s the $100, and I’ll pay you $500 to destroy it. You can use my crowbar, in the back room over there. That'll do a number on her stupid little still!",
+   "pt": "O quê? Um alambique! Droga. Ó, toma os $100, e te pago $500 pra destruir o troço. Pode usar meu pé de cabra, ali na sala dos fundos. Isso vai acabar com o alambiquezinho idiota dela!"
+  },
+  {
+   "i": 54,
+   "n": 202,
+   "som": "",
+   "en": "I already did.",
+   "pt": "Já destruí."
+  },
+  {
+   "i": 55,
+   "n": 203,
+   "som": "",
+   "en": "OK, I’ll destroy it.",
+   "pt": "Tá, vou destruir."
+  },
+  {
+   "i": 56,
+   "n": 204,
+   "som": "",
+   "en": "No way. That’s too much. I got the information. You handle it.",
+   "pt": "Nem pensar. Aí já é demais. Eu consegui a informação. O resto é com você."
+  },
+  {
+   "i": 57,
+   "n": 205,
+   "som": "",
+   "en": "No, I have a better idea.",
+   "pt": "Não, tenho uma ideia melhor."
+  },
+  {
+   "i": 58,
+   "n": 206,
+   "som": "",
+   "en": "So, is the still destroyed? Like I said, just use my crowbar on it. That'll really fuck it up fast.",
+   "pt": "E aí, o alambique foi destruído? Como eu disse, é só meter meu pé de cabra nele. Vai foder com o troço rapidinho."
+  },
+  {
+   "i": 59,
+   "n": 207,
+   "som": "",
+   "en": "Yes, it is.",
+   "pt": "Sim, foi."
+  },
+  {
+   "i": 60,
+   "n": 208,
+   "som": "",
+   "en": "I have a better idea.",
+   "pt": "Tenho uma ideia melhor."
+  },
+  {
+   "i": 61,
+   "n": 209,
+   "som": "",
+   "en": "Nope. I’ll let you know when it is.",
+   "pt": "Não. Quando for, eu aviso."
+  },
+  {
+   "i": 62,
+   "n": 210,
+   "som": "",
+   "en": "Then here’s the $500. Thanks.",
+   "pt": "Então toma os $500. Valeu."
+  },
+  {
+   "i": 63,
+   "n": 211,
+   "som": "",
+   "en": "Nice doing business with you.",
+   "pt": "Foi um prazer fazer negócio com você."
+  },
+  {
+   "i": 64,
+   "n": 212,
+   "som": "",
+   "en": "You know, Frankie, she’s just going to build another one.",
+   "pt": "Sabe, Frankie, ela vai é montar outro."
+  },
+  {
+   "i": 65,
+   "n": 213,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 66,
+   "n": 214,
+   "som": "",
+   "en": "Damn! Well, in the mean time she’ll have no booze.",
+   "pt": "Droga! Bom, enquanto isso ela fica sem bebida."
+  },
+  {
+   "i": 67,
+   "n": 215,
+   "som": "",
+   "en": "Why fight her, Frankie? Join her.",
+   "pt": "Pra que brigar com ela, Frankie? Se junta a ela."
+  },
+  {
+   "i": 68,
+   "n": 216,
+   "som": "",
+   "en": "Think. Where else can you get liquor?",
+   "pt": "Pensa. Onde mais você arruma bebida?"
+  },
+  {
+   "i": 69,
+   "n": 217,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 70,
+   "n": 218,
+   "som": "",
+   "en": "Buy liquor from her. It’s cheaper than New Reno’s, so you’ll make more money, too.",
+   "pt": "Compra bebida dela. É mais barata que a de New Reno, então você também vai lucrar mais."
+  },
+  {
+   "i": 71,
+   "n": 219,
+   "som": "",
+   "en": "I don’t want to do this.",
+   "pt": "Não quero fazer isso."
+  },
+  {
+   "i": 72,
+   "n": 220,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 73,
+   "n": 221,
+   "som": "",
+   "en": "Look, I just want her still destroyed. Will you do it?",
+   "pt": "Olha, eu só quero o alambique dela destruído. Vai fazer isso?"
+  },
+  {
+   "i": 74,
+   "n": 222,
+   "som": "",
+   "en": "Alright, I will.",
+   "pt": "Tá, eu faço."
+  },
+  {
+   "i": 75,
+   "n": 223,
+   "som": "",
+   "en": "No, I won’t. Good bye.",
+   "pt": "Não, não vou. Tchau."
+  },
+  {
+   "i": 76,
+   "n": 224,
+   "som": "",
+   "en": "Maybe you’re right. I’ll talk to her. Thanks.",
+   "pt": "Talvez você tenha razão. Vou falar com ela. Valeu."
+  },
+  {
+   "i": 77,
+   "n": 225,
+   "som": "",
+   "en": "Hey, what are friends for?",
+   "pt": "Ué, amizade é pra isso."
+  },
+  {
+   "i": 78,
+   "n": 226,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 79,
+   "n": 227,
+   "som": "",
+   "en": "Information I do not have.",
+   "pt": "Informação eu não tenho."
+  },
+  {
+   "i": 80,
+   "n": 228,
+   "som": "",
+   "en": "Really? How about why Becky’s drinks are so much cheaper than yours?",
+   "pt": "Sério? E que tal por que as bebidas da Becky são tão mais baratas que as suas?"
+  },
+  {
+   "i": 81,
+   "n": 229,
+   "som": "",
+   "en": "I thought bartenders knew everything.",
+   "pt": "Achei que quem atende bar soubesse de tudo."
+  },
+  {
+   "i": 82,
+   "n": 230,
+   "som": "",
+   "en": "Then I’m in the wrong place. Bye.",
+   "pt": "Então estou no lugar errado. Tchau."
+  },
+  {
+   "i": 83,
+   "n": 231,
+   "som": "",
+   "en": "Go talk to Sheila. Hey, Sheila, you got a customer!",
+   "pt": "Vai falar com a Sheila. Ei, Sheila, chegou clientela pra você!"
+  },
+  {
+   "i": 84,
+   "n": 232,
+   "som": "",
+   "en": "Wait, that’s not what I want!",
+   "pt": "Espera, não é isso que eu quero!"
+  },
+  {
+   "i": 85,
+   "n": 233,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 86,
+   "n": 234,
+   "som": "",
+   "en": "Yeah, I bet. You must have the damnedest time getting men. Try your luck somewhere else, sister. I ain't into no charities.",
+   "pt": "É, imagino. Você deve sofrer horrores pra arranjar homem. Vai tentar a sorte em outro lugar, mana. Não faço caridade."
+  },
+  {
+   "i": 87,
+   "n": 235,
+   "som": "",
+   "en": "Fine! Something else then.",
+   "pt": "Tá! Outra coisa, então."
+  },
+  {
+   "i": 88,
+   "n": 236,
+   "som": "",
+   "en": "Why, you little...",
+   "pt": "Ora, mas que..."
+  },
+  {
+   "i": 89,
+   "n": 237,
+   "som": "",
+   "en": "I don’t need this from you!",
+   "pt": "Não preciso ouvir isso de você!"
+  },
+  {
+   "i": 90,
+   "n": 238,
+   "som": "",
+   "en": "I have a room over there. You and I can use it.",
+   "pt": "Tenho um quarto ali. A gente pode usar."
+  },
+  {
+   "i": 91,
+   "n": 239,
+   "som": "",
+   "en": "OK.",
+   "pt": "Tá."
+  },
+  {
+   "i": 92,
+   "n": 240,
+   "som": "",
+   "en": "No, I didn’t mean that!",
+   "pt": "Não, não foi isso que eu quis dizer!"
+  },
+  {
+   "i": 93,
+   "n": 242,
+   "som": "",
+   "en": "Neither were you.",
+   "pt": "Nem você era grande coisa."
+  },
+  {
+   "i": 94,
+   "n": 243,
+   "som": "",
+   "en": "I might have tried if you knew how to please a woman.",
+   "pt": "Até podia ter tentado, se você soubesse agradar uma mulher."
+  },
+  {
+   "i": 95,
+   "n": 244,
+   "som": "",
+   "en": "You were the best I ever had. Really. I mean that.",
+   "pt": "Foi o melhor que já tive. Sério. Estou falando."
+  },
+  {
+   "i": 96,
+   "n": 245,
+   "som": "",
+   "en": "I hate to eat and run, but...",
+   "pt": "Detesto comer e sair correndo, mas..."
+  },
+  {
+   "i": 97,
+   "n": 246,
+   "som": "",
+   "en": "Well, see you later.",
+   "pt": "Bom, até mais."
+  },
+  {
+   "i": 98,
+   "n": 247,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 99,
+   "n": 248,
+   "som": "",
+   "en": "Yeah, whatever. Just clean up after yourself this time, will ya?",
+   "pt": "É, que seja. Só limpa a sua bagunça desta vez, tá?"
+  },
+  {
+   "i": 100,
+   "n": 249,
+   "som": "",
+   "en": "Hey, everyone! Let's hear it for Billy. He's actually getting some!",
+   "pt": "Ei, pessoal! Palmas pro Billy. Ele finalmente vai se dar bem!"
+  },
+  {
+   "i": 101,
+   "n": 250,
+   "som": "",
+   "en": "You need a mop?",
+   "pt": "Precisa de um esfregão?"
+  },
+  {
+   "i": 102,
+   "n": 251,
+   "som": "",
+   "en": "See ya in five.",
+   "pt": "Até daqui a cinco."
+  },
+  {
+   "i": 103,
+   "n": 252,
+   "som": "",
+   "en": "Sheila! Watch the bar!",
+   "pt": "Sheila! Cuida do bar!"
+  },
+  {
+   "i": 104,
+   "n": 253,
+   "som": "",
+   "en": "Hey, Billy, get outta here!",
+   "pt": "Ei, Billy, cai fora daqui!"
+  },
+  {
+   "i": 105,
+   "n": 254,
+   "som": "",
+   "en": "Now where were we?",
+   "pt": "Onde é que a gente estava?"
+  },
+  {
+   "i": 106,
+   "n": 255,
+   "som": "",
+   "en": "Where are you, woman?",
+   "pt": "Cadê você, mulher?"
+  },
+  {
+   "i": 107,
+   "n": 256,
+   "som": "",
+   "en": "Would you get in here?",
+   "pt": "Quer entrar aqui?"
+  },
+  {
+   "i": 108,
+   "n": 257,
+   "som": "",
+   "en": "Come on, baby.",
+   "pt": "Vem cá, benzinho."
+  },
+  {
+   "i": 109,
+   "n": 258,
+   "som": "",
+   "en": "Follow me.",
+   "pt": "Vem comigo."
+  },
+  {
+   "i": 110,
+   "n": 259,
+   "som": "",
+   "en": "No woman stands me up. Get the hell out!",
+   "pt": "Mulher nenhuma me dá bolo. Cai fora!"
+  },
+  {
+   "i": 111,
+   "n": 260,
+   "som": "",
+   "en": "Fine.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 112,
+   "n": 261,
+   "som": "",
+   "en": "I forgot; I had something else I had to attend to right away. Please forgive me, baby.",
+   "pt": "Esqueci; tinha uma outra coisa que eu precisava resolver já. Me perdoa, benzinho."
+  },
+  {
+   "i": 113,
+   "n": 262,
+   "som": "",
+   "en": "I decided I didn't want to sleep with your ugly ass after all.",
+   "pt": "Resolvi que não quero dormir com essa sua cara feia, afinal."
+  },
+  {
+   "i": 114,
+   "n": 263,
+   "som": "",
+   "en": "Lucky for you, I'm a nice guy. Just don't pull that crap with me again.",
+   "pt": "Sorte sua que sou um cara legal. Só não me apronta essa de novo."
+  },
+  {
+   "i": 115,
+   "n": 264,
+   "som": "",
+   "en": "I won't, baby, I promise.",
+   "pt": "Não vou, benzinho, prometo."
+  },
+  {
+   "i": 116,
+   "n": 265,
+   "som": "",
+   "en": "I'm gonna put my foot in your ass, woman!",
+   "pt": "Vou meter o pé nessa sua bunda, mulher!"
+  },
+  {
+   "i": 117,
+   "n": 266,
+   "som": "",
+   "en": "No one talks to me like that! Die!",
+   "pt": "Ninguém fala assim comigo! Morre!"
+  },
+  {
+   "i": 118,
+   "n": 267,
+   "som": "",
+   "en": "I've given you all the chances I'm gonna give ya. Now get out.",
+   "pt": "Já te dei todas as chances que ia dar. Agora fora."
+  },
+  {
+   "i": 119,
+   "n": 268,
+   "som": "",
+   "en": "You're not going in my back room with that trash!",
+   "pt": "Você não vai pro meu quarto dos fundos com essa escória!"
+  },
+  {
+   "i": 120,
+   "n": 300,
+   "som": "",
+   "en": "Hey, I didn't fucking say I'd pay you to kill the bitch. Get the fuck out!",
+   "pt": "Ei, eu não falei porra nenhuma que ia te pagar pra matar a vadia. Some daqui, porra!"
+  },
+  {
+   "i": 121,
+   "n": 350,
+   "som": "",
+   "en": "Wow! Holy fuck. That was amazing.",
+   "pt": "Uau! Puta merda. Isso foi incrível."
+  },
+  {
+   "i": 122,
+   "n": 351,
+   "som": "",
+   "en": "Damn, you were pretty good baby.",
+   "pt": "Caramba, você mandou bem, benzinho."
+  },
+  {
+   "i": 123,
+   "n": 352,
+   "som": "",
+   "en": "Thanks, it was fun. Now get out.",
+   "pt": "Valeu, foi divertido. Agora fora."
+  },
+  {
+   "i": 124,
+   "n": 353,
+   "som": "",
+   "en": "You were, uhhh... Never mind, get out.",
+   "pt": "Você foi, hããã... Deixa pra lá, fora."
+  },
+  {
+   "i": 125,
+   "n": 354,
+   "som": "",
+   "en": "Well, I've never had worse than that.",
+   "pt": "Bom, pior que isso eu nunca tive."
+  },
+  {
+   "i": 126,
+   "n": 400,
+   "som": "",
+   "en": "You know baby, you might be hot and all, but you've got lots and lots to learn.",
+   "pt": "Sabe, benzinho, você pode ser um tesão e tal, mas tem muito, muito o que aprender."
+  },
+  {
+   "i": 127,
+   "n": 410,
+   "som": "",
+   "en": "Baby, I do have work to do you know. I don't just stand around in this spot all day and do nothing.\r\n Well, okay, so what if I do? That's what I'm here to do.",
+   "pt": "Benzinho, eu tenho trabalho a fazer, sabia? Não fico só parado aqui neste canto o dia inteiro sem fazer nada. Tá bom, e se eu fico? É pra isso que estou aqui."
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "arquivo": "DIALOG/DCTUBBY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the shop owner.",
+   "pt": "Você vê o dono da loja."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Tubby.",
+   "pt": "Você vê Tubby."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "This is the store owner.",
+   "pt": "Este é o dono da loja."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "This is Tubby, the shop store owner.",
+   "pt": "Este é Tubby, o dono da loja."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "[TALK]",
+   "pt": "[Falar]"
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "I would prefer that you take your business elsewhere.",
+   "pt": "Eu preferiria que você fosse fazer negócio em outro lugar."
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "You are a business man. Let’s conduct business.",
+   "pt": "Você é um homem de negócios. Vamos aos negócios."
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": "Can I ask you something.",
+   "pt": "Posso perguntar uma coisa."
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "I am so happy to see you again. What can I do for you today?",
+   "pt": "Que alegria ver você de novo. O que posso fazer por você hoje?"
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "Let’s trade.",
+   "pt": "Vamos negociar."
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "Can I ask you something?",
+   "pt": "Posso perguntar uma coisa?"
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "Nothing for now. Bye.",
+   "pt": "Nada por enquanto. Tchau."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "Hello, sir, and welcome to Tubby’s. I am the proprietor. May I help\r\n you?",
+   "pt": "Olá, senhor, seja bem-vindo à loja do Tubby. Eu sou o proprietário. Posso ajudar?"
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": "Yes, let’s trade.",
+   "pt": "Sim, vamos negociar."
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "I need some information.",
+   "pt": "Preciso de umas informações."
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 17,
+   "n": 165,
+   "som": "",
+   "en": "Hello, madam. I am called Tubby by my friends, and I welcome you\r\n to my store. How may I help you?",
+   "pt": "Olá, senhora. Os amigos me chamam de Tubby, e seja bem-vinda à minha loja. Em que posso ajudar?"
+  },
+  {
+   "i": 18,
+   "n": 166,
+   "som": "",
+   "en": "I want to buy some things.",
+   "pt": "Quero comprar umas coisas."
+  },
+  {
+   "i": 19,
+   "n": 167,
+   "som": "",
+   "en": "I need some information.",
+   "pt": "Preciso de umas informações."
+  },
+  {
+   "i": 20,
+   "n": 168,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 21,
+   "n": 169,
+   "som": "",
+   "en": "I would prefer that you leave, instead.",
+   "pt": "Prefiro que você vá embora."
+  },
+  {
+   "i": 22,
+   "n": 170,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 23,
+   "n": 171,
+   "som": "",
+   "en": "What would you like to know?",
+   "pt": "O que deseja saber?"
+  },
+  {
+   "i": 24,
+   "n": 172,
+   "som": "",
+   "en": "Who’s in charge of this town?",
+   "pt": "Quem manda nesta cidade?"
+  },
+  {
+   "i": 25,
+   "n": 173,
+   "som": "",
+   "en": "Why is everyone selling chems?",
+   "pt": "Por que todo mundo vende narcos?"
+  },
+  {
+   "i": 26,
+   "n": 174,
+   "som": "",
+   "en": "Do you know where the Vault is located?",
+   "pt": "Você sabe onde fica o Refúgio?"
+  },
+  {
+   "i": 27,
+   "n": 175,
+   "som": "",
+   "en": "I would like to barter after all.",
+   "pt": "No fim das contas, quero negociar."
+  },
+  {
+   "i": 28,
+   "n": 176,
+   "som": "",
+   "en": "Never mind. Bye",
+   "pt": "Deixa pra lá. Tchau"
+  },
+  {
+   "i": 29,
+   "n": 177,
+   "som": "",
+   "en": "Oh my. I can tell we will have a communication problem. Please nod\r\n if you would like to trade any goods.",
+   "pt": "Minha nossa. Vejo que teremos um problema de comunicação. Acene com a cabeça se quiser negociar alguma mercadoria."
+  },
+  {
+   "i": 30,
+   "n": 178,
+   "som": "",
+   "en": "[Nod]",
+   "pt": "[Acenar]"
+  },
+  {
+   "i": 31,
+   "n": 179,
+   "som": "",
+   "en": "Byebye.",
+   "pt": "Tchauzinho."
+  },
+  {
+   "i": 32,
+   "n": 180,
+   "som": "",
+   "en": "No one, I’m afraid. The Den is an anarchistic place where a kind of\r\n Darwinian struggle is played out. Only the strongest, fastest or smartest\r\n will survive here. I’m sure you will find your niche.",
+   "pt": "Ninguém, receio. O Den é um lugar anárquico onde se trava uma espécie de luta darwiniana. Aqui só sobrevivem os mais fortes, mais rápidos ou mais inteligentes. Tenho certeza de que você achará o seu nicho."
+  },
+  {
+   "i": 33,
+   "n": 181,
+   "som": "",
+   "en": "Um, thanks.",
+   "pt": "Hum, valeu."
+  },
+  {
+   "i": 34,
+   "n": 182,
+   "som": "",
+   "en": "OK. Chems are the basis for this town’s economic system, just as another\r\n town may use grain or gold.",
+   "pt": "Pois bem. Os narcos são a base do sistema econômico desta cidade, assim como outra cidade pode usar grãos ou ouro."
+  },
+  {
+   "i": 35,
+   "n": 183,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 36,
+   "n": 184,
+   "som": "",
+   "en": "I have heard of a place called Vault City. But unfortunately, I can't\r\n help you with directions. You see, very few of us towns can offer acceptable\r\n exchange for the medical services they provide, so most of us have never been\r\n there.",
+   "pt": "Já ouvi falar de um lugar chamado Vault City. Mas, infelizmente, não sei ensinar o caminho. Veja bem, pouquíssimas cidades como a nossa podem oferecer algo aceitável em troca dos serviços médicos que eles prestam, de modo que a maioria de nós nunca esteve lá."
+  },
+  {
+   "i": 37,
+   "n": 185,
+   "som": "",
+   "en": "OK. Thanks.",
+   "pt": "Tá. Valeu."
+  },
+  {
+   "i": 38,
+   "n": 186,
+   "som": "",
+   "en": "That's not the kind of information I would just GIVE away to anyone.",
+   "pt": "Esse não é o tipo de informação que eu simplesmente DARIA a qualquer um."
+  },
+  {
+   "i": 39,
+   "n": 187,
+   "som": "",
+   "en": "Would a hundred bucks change your mind?",
+   "pt": "Cem pratas fariam você mudar de ideia?"
+  },
+  {
+   "i": 40,
+   "n": 188,
+   "som": "",
+   "en": "How about I give you $50 and you tell me.",
+   "pt": "Que tal eu te dar $50 e você me contar."
+  },
+  {
+   "i": 41,
+   "n": 189,
+   "som": "",
+   "en": "What do you say you give me the information, or I give you a new hole\r\n in the head.",
+   "pt": "Que tal você me dar a informação, ou eu te dou um buraco novo na cabeça."
+  },
+  {
+   "i": 42,
+   "n": 190,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 43,
+   "n": 191,
+   "som": "",
+   "en": "Well, can I ask you something else, then?",
+   "pt": "Bom, então posso perguntar outra coisa?"
+  },
+  {
+   "i": 44,
+   "n": 192,
+   "som": "",
+   "en": "Sure, that kind of money MIGHT help me change my mind. But you ain't got\r\n it!",
+   "pt": "Claro, essa quantia TALVEZ me ajudasse a mudar de ideia. Mas você não tem!"
+  },
+  {
+   "i": 45,
+   "n": 193,
+   "som": "",
+   "en": "I must have dropped it somewhere. I'm gonna go look for it.",
+   "pt": "Devo ter deixado cair em algum lugar. Vou procurar."
+  },
+  {
+   "i": 46,
+   "n": 194,
+   "som": "",
+   "en": "I don't think that's going to be enough.",
+   "pt": "Não acho que isso vá bastar."
+  },
+  {
+   "i": 47,
+   "n": 500,
+   "som": "",
+   "en": "Sure Petey. I'll be there in a second.",
+   "pt": "Claro, Petey. Já estou indo."
+  },
+  {
+   "i": 48,
+   "n": 501,
+   "som": "",
+   "en": "Hold on, Petey!",
+   "pt": "Aguenta aí, Petey!"
+  },
+  {
+   "i": 49,
+   "n": 502,
+   "som": "",
+   "en": "I'm comin', I'm comin'.",
+   "pt": "Tô indo, tô indo."
+  },
+  {
+   "i": 50,
+   "n": 510,
+   "som": "",
+   "en": "Here you go, Petey.",
+   "pt": "Aqui está, Petey."
+  },
+  {
+   "i": 51,
+   "n": 511,
+   "som": "",
+   "en": "You know, Petey, you should kick this shit.",
+   "pt": "Sabe, Petey, você devia largar essa merda."
+  },
+  {
+   "i": 52,
+   "n": 512,
+   "som": "",
+   "en": "Take this and get the hell outta here, Petey.",
+   "pt": "Toma isso e dê o fora daqui, Petey."
+  }
+ ]
+}

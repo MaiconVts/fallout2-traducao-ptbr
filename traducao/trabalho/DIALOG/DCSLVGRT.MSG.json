@@ -1,0 +1,775 @@
+{
+ "arquivo": "DIALOG/DCSLVGRT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a slaver.",
+   "pt": "Você vê um escravagista."
+  },
+  {
+   "i": 1,
+   "n": 0,
+   "som": "",
+   "en": "You see a slaver named Aidan.",
+   "pt": "Você vê um escravagista chamado Aidan."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "He looks like he could easily take care of himself in a fight.",
+   "pt": "Ele parece capaz de se virar muito bem numa briga."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "Ah, fresh meat.... Welcome ta the slaver's guild. The name's Aidan. Ya here on\r\n business? Ya better be.",
+   "pt": "Ah, carne fresca.... Boas-vindas à Guilda dos Escravagistas. Meu nome é Aidan. Veio a negócios? É bom que sim."
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "What exactly does your guild do?",
+   "pt": "O que exatamente a guilda de vocês faz?"
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "Slaver's guild?",
+   "pt": "Guilda dos Escravagistas?"
+  },
+  {
+   "i": 6,
+   "n": 203,
+   "som": "",
+   "en": "Save guld?",
+   "pt": "Guida di quê?"
+  },
+  {
+   "i": 7,
+   "n": 204,
+   "som": "",
+   "en": "Aruk kun sung?",
+   "pt": "Aruk kun sung?"
+  },
+  {
+   "i": 8,
+   "n": 215,
+   "som": "",
+   "en": "[Aidan looks you up and down.] Well, ya look like you'd fit right in, buddy, but you'll\r\n have ta talk ta Metzger, of course. Right though that back door.",
+   "pt": "[Aidan te olha de cima a baixo.] Bom, você tem cara de quem vai se encaixar direitinho, parceiro, mas vai ter que falar com o Metzger, claro. É só passar por aquela porta dos fundos."
+  },
+  {
+   "i": 9,
+   "n": 216,
+   "som": "",
+   "en": "[Aidan looks you up and down.] You don't look like ya could stomach it, pal, but who\r\n am I ta judge? Ya gotta talk ta Metzger. He's through the back door.",
+   "pt": "[Aidan te olha de cima a baixo.] Você não tem cara de quem aguenta o tranco, camarada, mas quem sou eu pra julgar? Tem que falar com o Metzger. Ele fica depois da porta dos fundos."
+  },
+  {
+   "i": 10,
+   "n": 217,
+   "som": "",
+   "en": "I said ta talk ta Metzger. You fucking deaf and dumb or just dumb?",
+   "pt": "Eu disse pra falar com o Metzger. Você não ouve nem fala, ou é só uma anta mesmo, caralho?"
+  },
+  {
+   "i": 11,
+   "n": 218,
+   "som": "",
+   "en": "Who's Metzger?",
+   "pt": "Quem é Metzger?"
+  },
+  {
+   "i": 12,
+   "n": 219,
+   "som": "",
+   "en": "Another question for you then.",
+   "pt": "Então tenho outra pergunta."
+  },
+  {
+   "i": 13,
+   "n": 220,
+   "som": "",
+   "en": "Thanks, I will.",
+   "pt": "Valeu, vou falar."
+  },
+  {
+   "i": 14,
+   "n": 221,
+   "som": "",
+   "en": "Medger",
+   "pt": "Medguer"
+  },
+  {
+   "i": 15,
+   "n": 222,
+   "som": "",
+   "en": "Uh… kay.",
+   "pt": "Hã... tá."
+  },
+  {
+   "i": 16,
+   "n": 230,
+   "som": "",
+   "en": "Now you die.",
+   "pt": "Agora você morre."
+  },
+  {
+   "i": 17,
+   "n": 240,
+   "som": "",
+   "en": "Ya gotta be shittin' me! We capture and sell slaves. That's what yer here for, right?\r\n Ya looking for some action?",
+   "pt": "Tá de sacanagem! A gente captura e vende escravos. É pra isso que você veio, né? Tá atrás de ação?"
+  },
+  {
+   "i": 18,
+   "n": 241,
+   "som": "",
+   "en": "Ya gotta be shittin' me! We capture and sell slaves. If ya ain't here for that, whatta\r\n want?",
+   "pt": "Tá de sacanagem! A gente captura e vende escravos. Se não veio pra isso, o que quer?"
+  },
+  {
+   "i": 19,
+   "n": 242,
+   "som": "",
+   "en": "So, ya joined up. This should be interesting. If you like action, yer in the right line of work. If ya don't, ya won't last long.",
+   "pt": "Então você entrou pro bando. Vai ser interessante. Se gosta de ação, escolheu o ramo certo. Se não gosta, não vai durar muito."
+  },
+  {
+   "i": 20,
+   "n": 243,
+   "som": "",
+   "en": "I never thought I would see that tat on woman. It looks good though. Surprised Metzger... fuck it. So what do ya need?",
+   "pt": "Nunca pensei que ia ver essa tatuagem numa mulher. Mas ficou boa. Me admira o Metzger... foda-se. E aí, o que você precisa?"
+  },
+  {
+   "i": 21,
+   "n": 244,
+   "som": "",
+   "en": "What do ya want? Ya lost or somethin'?",
+   "pt": "O que você quer? Se perdeu ou coisa assim?"
+  },
+  {
+   "i": 22,
+   "n": 245,
+   "som": "",
+   "en": "Hello again. li'l lady. Whatcha need?",
+   "pt": "Olá de novo, mocinha. Do que precisa?"
+  },
+  {
+   "i": 23,
+   "n": 246,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 24,
+   "n": 247,
+   "som": "",
+   "en": "I'm looking to join.",
+   "pt": "Quero entrar pra guilda."
+  },
+  {
+   "i": 25,
+   "n": 248,
+   "som": "",
+   "en": "Where do you get your slaves?",
+   "pt": "Onde vocês arrumam os escravos?"
+  },
+  {
+   "i": 26,
+   "n": 249,
+   "som": "",
+   "en": "I'd like to buy some slaves.",
+   "pt": "Quero comprar uns escravos."
+  },
+  {
+   "i": 27,
+   "n": 250,
+   "som": "",
+   "en": "Do you know a man named Vic?",
+   "pt": "Você conhece um homem chamado Vic?"
+  },
+  {
+   "i": 28,
+   "n": 251,
+   "som": "",
+   "en": "I'm looking for a Merchant.",
+   "pt": "Estou procurando um comerciante."
+  },
+  {
+   "i": 29,
+   "n": 252,
+   "som": "",
+   "en": "You ever heard of Vault 13?",
+   "pt": "Já ouviu falar do Refúgio 13?"
+  },
+  {
+   "i": 30,
+   "n": 253,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 31,
+   "n": 254,
+   "som": "",
+   "en": "Work.",
+   "pt": "Trabalho."
+  },
+  {
+   "i": 32,
+   "n": 255,
+   "som": "",
+   "en": "Food.",
+   "pt": "Comida."
+  },
+  {
+   "i": 33,
+   "n": 256,
+   "som": "",
+   "en": "Kill.",
+   "pt": "Matar."
+  },
+  {
+   "i": 34,
+   "n": 257,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 35,
+   "n": 270,
+   "som": "",
+   "en": "Ah, a bloodthirsty one. Well... Talk to the boss. We might have a place for ya. Go through the back door.",
+   "pt": "Ah, temos aí uma alma sanguinária. Bom... Fale com o chefe. Talvez a gente tenha um lugar pra você. Passe pela porta dos fundos."
+  },
+  {
+   "i": 36,
+   "n": 271,
+   "som": "",
+   "en": "Metzger's never had a bitch slaver, but if you're really that bloodthirsty, check with him. He's right through that door.",
+   "pt": "O Metzger nunca teve uma vaca escravagista, mas se você é tão sanguinária assim, veja com ele. É só passar por aquela porta."
+  },
+  {
+   "i": 37,
+   "n": 272,
+   "som": "",
+   "en": "Okke.",
+   "pt": "Okke."
+  },
+  {
+   "i": 38,
+   "n": 273,
+   "som": "",
+   "en": "Uh.",
+   "pt": "Ãh."
+  },
+  {
+   "i": 39,
+   "n": 274,
+   "som": "",
+   "en": "Krook",
+   "pt": "Kruk"
+  },
+  {
+   "i": 40,
+   "n": 280,
+   "som": "",
+   "en": "Talk ta Metzger about that. He doesn't normally sell to the public. Has his hands full with... bigger customers.",
+   "pt": "Fale com o Metzger sobre isso. Ele não costuma vender pro público. Já tem as mãos cheias com... clientes maiores."
+  },
+  {
+   "i": 41,
+   "n": 281,
+   "som": "",
+   "en": "Who's Metzger?",
+   "pt": "Quem é Metzger?"
+  },
+  {
+   "i": 42,
+   "n": 282,
+   "som": "",
+   "en": "Can I ask something else then?",
+   "pt": "Posso perguntar outra coisa então?"
+  },
+  {
+   "i": 43,
+   "n": 283,
+   "som": "",
+   "en": "Okay, bye.",
+   "pt": "Tá, tchau."
+  },
+  {
+   "i": 44,
+   "n": 284,
+   "som": "",
+   "en": "What about Vic?",
+   "pt": "E o Vic?"
+  },
+  {
+   "i": 45,
+   "n": 290,
+   "som": "",
+   "en": "Ya don't say. Beat it!",
+   "pt": "Não me diga. Some!"
+  },
+  {
+   "i": 46,
+   "n": 291,
+   "som": "",
+   "en": "Dumb bitch.",
+   "pt": "Vaca burra."
+  },
+  {
+   "i": 47,
+   "n": 292,
+   "som": "",
+   "en": "Oook?",
+   "pt": "Uuk?"
+  },
+  {
+   "i": 48,
+   "n": 293,
+   "som": "",
+   "en": "Hmph.",
+   "pt": "Humpf."
+  },
+  {
+   "i": 49,
+   "n": 300,
+   "som": "",
+   "en": "Not likely. That dumbass Vic pissed Metzger off about some radio or something. I doubt that he'd sell'm. You'll have to talk ta him yourself.",
+   "pt": "Difícil. Aquele imbecil do Vic deixou o Metzger puto por causa de um rádio ou coisa assim. Duvido que ele venda o sujeito. Você vai ter que falar com ele."
+  },
+  {
+   "i": 50,
+   "n": 301,
+   "som": "",
+   "en": "Well, I hear he finally fixed the radio. You should ask Metzger. He's not much use now, not very good trade quality.",
+   "pt": "Bom, ouvi dizer que ele finalmente consertou o rádio. Pergunte ao Metzger. Ele já não serve pra muita coisa, não é mercadoria de primeira."
+  },
+  {
+   "i": 51,
+   "n": 302,
+   "som": "",
+   "en": "Who's Metzger?",
+   "pt": "Quem é Metzger?"
+  },
+  {
+   "i": 52,
+   "n": 303,
+   "som": "",
+   "en": "Where's Metzger at?",
+   "pt": "Onde está o Metzger?"
+  },
+  {
+   "i": 53,
+   "n": 304,
+   "som": "",
+   "en": "Okay, thanks. Bye.",
+   "pt": "Tá, valeu. Tchau."
+  },
+  {
+   "i": 54,
+   "n": 310,
+   "som": "",
+   "en": "He's in the back room right through the door over there.",
+   "pt": "Está na sala dos fundos, depois daquela porta ali."
+  },
+  {
+   "i": 55,
+   "n": 311,
+   "som": "",
+   "en": "You playing with me? He's right back there. Just go through that door.",
+   "pt": "Tá brincando comigo? Ele está logo ali atrás. É só passar por aquela porta."
+  },
+  {
+   "i": 56,
+   "n": 312,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 57,
+   "n": 313,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 58,
+   "n": 320,
+   "som": "",
+   "en": "Damn, you don't know Metzger? What're ya doin' in this town, if not ta see him? He's the head of the Slaver's Guild.",
+   "pt": "Porra, você não conhece o Metzger? Que é que você veio fazer nesta cidade, se não foi ver ele? Ele é o chefe da Guilda dos Escravagistas."
+  },
+  {
+   "i": 59,
+   "n": 321,
+   "som": "",
+   "en": "How many times do I have to tell ya? He's the slave master. He runs things in this town.",
+   "pt": "Quantas vezes tenho que repetir? Ele é o senhor dos escravos. Manda nas coisas nesta cidade."
+  },
+  {
+   "i": 60,
+   "n": 322,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 61,
+   "n": 323,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 62,
+   "n": 330,
+   "som": "",
+   "en": "I ain't talkin' about that. Metzger'll string me up. Plus, we wouldn't want any outside competition.",
+   "pt": "Não vou falar disso. O Metzger me enforca. Além do mais, a gente não quer concorrência de fora."
+  },
+  {
+   "i": 63,
+   "n": 331,
+   "som": "",
+   "en": "I already said. I ain't gonna talk about that.",
+   "pt": "Já disse. Não vou falar sobre isso."
+  },
+  {
+   "i": 64,
+   "n": 332,
+   "som": "",
+   "en": "Tell me before I blow a hole through your head.",
+   "pt": "Fale antes que eu abra um buraco na sua cabeça."
+  },
+  {
+   "i": 65,
+   "n": 333,
+   "som": "",
+   "en": "I understand. Another question?",
+   "pt": "Entendi. Outra pergunta?"
+  },
+  {
+   "i": 66,
+   "n": 334,
+   "som": "",
+   "en": "Okay, bye.",
+   "pt": "Tá, tchau."
+  },
+  {
+   "i": 67,
+   "n": 340,
+   "som": "",
+   "en": "Listen here, ya li'le shit head, don't you dare threaten me or any one else in our guild, or you're dead. Get that? Dead.",
+   "pt": "Escuta aqui, seu merdinha, não ouse ameaçar a mim nem a ninguém da guilda, ou você morre. Entendeu? Morre."
+  },
+  {
+   "i": 68,
+   "n": 341,
+   "som": "",
+   "en": "Listen here, ya li'l cunt. Don't you dare threaten me or any one else in our guild, or your dead. Get that? Dead.",
+   "pt": "Escuta aqui, sua vadiazinha. Não ouse ameaçar a mim nem a ninguém da guilda, ou você morre. Entendeu? Morre."
+  },
+  {
+   "i": 69,
+   "n": 342,
+   "som": "",
+   "en": "Now, young jet eye, you will die.",
+   "pt": "Agora, jovem Jet-i, você vai morrer."
+  },
+  {
+   "i": 70,
+   "n": 343,
+   "som": "",
+   "en": "Screw you.",
+   "pt": "Vai se foder."
+  },
+  {
+   "i": 71,
+   "n": 344,
+   "som": "",
+   "en": "Sorry, please don't hurt me.",
+   "pt": "Desculpa, por favor, não me machuque."
+  },
+  {
+   "i": 72,
+   "n": 345,
+   "som": "",
+   "en": "Yeah, whatever. I'll let you live this time.",
+   "pt": "É, sei. Desta vez eu deixo você viver."
+  },
+  {
+   "i": 73,
+   "n": 350,
+   "som": "",
+   "en": "Oh, really? Maybe I should just blow a whole through your head right here 'n now. What do you think, hot shot?",
+   "pt": "Ah, é? Talvez eu deva abrir um buraco na sua cabeça aqui e agora. O que acha, valentia em pessoa?"
+  },
+  {
+   "i": 74,
+   "n": 351,
+   "som": "",
+   "en": "Take your best shot.",
+   "pt": "Pode tentar a sorte."
+  },
+  {
+   "i": 75,
+   "n": 352,
+   "som": "",
+   "en": "Don't make me laugh.",
+   "pt": "Não me faça rir."
+  },
+  {
+   "i": 76,
+   "n": 353,
+   "som": "",
+   "en": "I was just joking, man.",
+   "pt": "Eu só estava brincando, cara."
+  },
+  {
+   "i": 77,
+   "n": 354,
+   "som": "",
+   "en": "I'm sorry. I was just trying to impress you.",
+   "pt": "Desculpa. Eu só queria te impressionar."
+  },
+  {
+   "i": 78,
+   "n": 360,
+   "som": "",
+   "en": "Run along, before I change m'mind.",
+   "pt": "Vaza, antes que eu mude de ideia."
+  },
+  {
+   "i": 79,
+   "n": 361,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 80,
+   "n": 370,
+   "som": "",
+   "en": "What? Oh, you must be looking for Mom's. You're one building off.  She's in the building directly south. S-o-u-t-h. That way. [Aidan points out the door.]",
+   "pt": "O quê? Ah, você deve estar procurando a Mamãe. Errou por um prédio.  Ela fica no prédio logo ao sul. S-u-l. Pra lá. [Aidan aponta pra fora da porta.]"
+  },
+  {
+   "i": 81,
+   "n": 371,
+   "som": "",
+   "en": "Huh? Uh… Oh.",
+   "pt": "Hã? Ãh... Ah."
+  },
+  {
+   "i": 82,
+   "n": 380,
+   "som": "",
+   "en": "Ya look like ya might fit in, but Metzger's never hired a woman. Not sure why, but I doubt he's  gonna start now.",
+   "pt": "Você até que tem cara de quem se encaixa, mas o Metzger nunca contratou mulher. Não sei por quê, mas duvido que vá começar agora."
+  },
+  {
+   "i": 83,
+   "n": 381,
+   "som": "",
+   "en": "Ya don't look the type. Hell, Metzger's never hired a woman before. Not sure why, but I doubt he's starting now.",
+   "pt": "Você não tem o tipo. Porra, o Metzger nunca contratou mulher. Não sei por quê, mas duvido que comece agora."
+  },
+  {
+   "i": 84,
+   "n": 382,
+   "som": "",
+   "en": "I said ta talk ta Metzger.",
+   "pt": "Eu disse pra falar com o Metzger."
+  },
+  {
+   "i": 85,
+   "n": 383,
+   "som": "",
+   "en": "Who's Metzger?",
+   "pt": "Quem é Metzger?"
+  },
+  {
+   "i": 86,
+   "n": 384,
+   "som": "",
+   "en": "Another question.",
+   "pt": "Outra pergunta."
+  },
+  {
+   "i": 87,
+   "n": 385,
+   "som": "",
+   "en": "Thanks, I will.",
+   "pt": "Valeu, vou falar."
+  },
+  {
+   "i": 88,
+   "n": 386,
+   "som": "",
+   "en": "Medger",
+   "pt": "Medguer"
+  },
+  {
+   "i": 89,
+   "n": 387,
+   "som": "",
+   "en": "Uh… kay.",
+   "pt": "Hã... tá."
+  },
+  {
+   "i": 90,
+   "n": 400,
+   "som": "",
+   "en": "Nope, but I'd check with the boss. He's probably been all over the fuckin' place.",
+   "pt": "Não, mas eu veria com o chefe. Ele já deve ter rodado por tudo que é canto, porra."
+  },
+  {
+   "i": 91,
+   "n": 401,
+   "som": "",
+   "en": "Another question.",
+   "pt": "Outra pergunta."
+  },
+  {
+   "i": 92,
+   "n": 402,
+   "som": "",
+   "en": "Okay, thanks. Bye.",
+   "pt": "Tá, valeu. Tchau."
+  },
+  {
+   "i": 93,
+   "n": 410,
+   "som": "",
+   "en": "Merchant? Oh, you must mean Vic, that guy that sells the old Vault stuff. He's fucked. Metzger pretty pissed with'm.",
+   "pt": "Comerciante? Ah, deve ser o Vic, o cara que vende as tralhas velhas de Refúgio. Ele tá fodido. O Metzger tá bem puto com ele."
+  },
+  {
+   "i": 94,
+   "n": 411,
+   "som": "",
+   "en": "Yeah, Vic… that Merchant guy, right? The one that sells the old Vault stuff. He's fucked. Metzger pretty pissed with'm.",
+   "pt": "É, o Vic... o tal do comerciante, né? O que vende as tralhas velhas de Refúgio. Ele tá fodido. O Metzger tá bem puto com ele."
+  },
+  {
+   "i": 95,
+   "n": 412,
+   "som": "",
+   "en": "How many times you gonna ask me that? Metzger's got'm.",
+   "pt": "Quantas vezes vai me perguntar isso? O Metzger tá com ele."
+  },
+  {
+   "i": 96,
+   "n": 413,
+   "som": "",
+   "en": "Who's Metzger?",
+   "pt": "Quem é Metzger?"
+  },
+  {
+   "i": 97,
+   "n": 414,
+   "som": "",
+   "en": "Can I ask another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 98,
+   "n": 415,
+   "som": "",
+   "en": "Is he for sale?",
+   "pt": "Ele está à venda?"
+  },
+  {
+   "i": 99,
+   "n": 416,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 100,
+   "n": 430,
+   "som": "",
+   "en": "Hey, boys, look who's back.",
+   "pt": "Aí, rapaziada, olha quem voltou."
+  },
+  {
+   "i": 101,
+   "n": 431,
+   "som": "",
+   "en": "Run, it's a slaver! Ah, I crack m'self up.",
+   "pt": "Corre, é um escravagista! Ah, eu me mato de rir."
+  },
+  {
+   "i": 102,
+   "n": 432,
+   "som": "",
+   "en": "Back for some action?",
+   "pt": "Voltando pra mais ação?"
+  },
+  {
+   "i": 103,
+   "n": 433,
+   "som": "",
+   "en": "You know the way.",
+   "pt": "Você sabe o caminho."
+  },
+  {
+   "i": 104,
+   "n": 434,
+   "som": "",
+   "en": "Go on in.",
+   "pt": "Pode entrar."
+  },
+  {
+   "i": 105,
+   "n": 435,
+   "som": "",
+   "en": "He's wait'n for ya.",
+   "pt": "Ele está te esperando."
+  },
+  {
+   "i": 106,
+   "n": 436,
+   "som": "",
+   "en": "Now what?",
+   "pt": "E agora?"
+  },
+  {
+   "i": 107,
+   "n": 437,
+   "som": "",
+   "en": "I know that ugly face.",
+   "pt": "Conheço essa cara feia."
+  },
+  {
+   "i": 108,
+   "n": 438,
+   "som": "",
+   "en": "How's it goin'?",
+   "pt": "Como vão as coisas?"
+  },
+  {
+   "i": 109,
+   "n": 439,
+   "som": "",
+   "en": "Yer back. Ya gonna join up?",
+   "pt": "Você voltou. Vai entrar pro bando?"
+  }
+ ]
+}

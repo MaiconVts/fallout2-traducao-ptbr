@@ -1,0 +1,383 @@
+{
+ "arquivo": "DIALOG/CCGGUARD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard. ",
+   "pt": "Você vê um guarda. "
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the gate guard.",
+   "pt": "Você vê o guarda do portão."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a guard wearing power armor of an unusual design. There is an insignia on the breastplate that you are unfamiliar with.",
+   "pt": "Você vê um guarda usando uma Armadura Potente de modelo incomum. Há no peitoral uma insígnia que você não conhece."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "gate1",
+   "en": "Halt! This is federal property – no admittance without proper authorization.",
+   "pt": "Alto! Isto é propriedade federal. Entrada proibida sem a devida autorização."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Uh... fed ur al?",
+   "pt": "Ahn... fe de ral?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Me got pass... where I put?",
+   "pt": "Eu ter passe... onde eu botar?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Me new. Me told you expect.",
+   "pt": "Eu gente nova. Falar pra eu que você esperar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Oh. Sorry, me go.",
+   "pt": "Oh. Desculpa, eu ir."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I have my pass... it was right here.",
+   "pt": "Eu tenho o meu passe... estava bem aqui."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I’m a new recruit. I was told you’d be expecting me.",
+   "pt": "Sou do novo recrutamento. Disseram que vocês estariam me esperando."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Oh, sorry. I’ll be heading out then.",
+   "pt": "Ah, desculpe. Então já vou indo."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "gate2",
+   "en": "You’re a little slow, aren'tcha?? Well, just keep moving and don’t come back here. You’ll be fine. Understand?",
+   "pt": "Você é meio devagar, né?? Bom, é só ir andando e não voltar aqui. Aí fica tudo bem. Entendeu?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Me want go inside.",
+   "pt": "Eu querer entrar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Ok. Me go.",
+   "pt": "Tá. Eu ir."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "gate3",
+   "en": "Nobody gets... Damn. (slowly) Need pass get inside. You no got pass. You go away. You no go away, you get hurt. Understand?",
+   "pt": "Ninguém pode... Droga. [devagar] Precisar passe pra entrar. Você não ter passe. Você ir embora. Você não ir embora, você se machucar. Entender?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "How bout me hurt you instead?",
+   "pt": "Que tal eu machucar você?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Ok. Me go.",
+   "pt": "Tá. Eu ir."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "gate14",
+   "en": "(places hand on weapon) Don’t give me any excuses! You need to either show me your pass or give me the password!",
+   "pt": "[põe a mão na arma] Não me venha com desculpas! Ou você me mostra o passe, ou me dá a senha!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "No can find pass, no remember password!",
+   "pt": "Não achar passe, não lembrar senha!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Screw this. Me kill.",
+   "pt": "Que se dane. Eu matar."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I’m sorry, I lost my pass and I don’t know anything about a password.",
+   "pt": "Desculpe, perdi o meu passe e não sei nada de senha nenhuma."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Screw you and everyone who looks like you!",
+   "pt": "Vai se foder, você e todo mundo com a sua cara!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "gate5",
+   "en": "I suggest you leave this installation immediately and do not return here without proper authorization.  Do I make myself clear?",
+   "pt": "Sugiro que saia desta instalação imediatamente e não volte aqui sem a devida autorização. Fui claro?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "gate6a",
+   "en": "I see. May I have your password?",
+   "pt": "Entendo. Pode me dizer a senha?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "gate6b",
+   "en": "I see. (places hand on weapon) All new recruits are to report for duty alone. I suggest you leave this installation immediately and do not return here with your entourage. Do I make myself clear?",
+   "pt": "Entendo. [põe a mão na arma] Todo recruta novo deve se apresentar para o serviço sem companhia. Sugiro que saia desta instalação imediatamente e não volte aqui com a sua comitiva. Fui claro?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Sheepshead.",
+   "pt": "Sheepshead."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "gate7a",
+   "en": "One moment. (pause) Okay, you check out. Report to the drill chief. Go through the gate, past the kennel, and it’s the first door on the right.",
+   "pt": "Um momento. [pausa] Certo, está tudo conferido. Apresente-se ao sargento instrutor. Passe pelo portão, depois do canil, é a primeira porta à direita."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "gate7b",
+   "en": "(mumbles) Damn jarheads are getting dumber by the hour.",
+   "pt": "[resmunga] Malditos milicos, cada hora mais burros."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Tá."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "gate8a",
+   "en": "Halt! – Oh. I see you’ve returned and you’re alone this time. All right, recruit, what’s the password?",
+   "pt": "Alto! Ah. Vejo que você voltou, e sem companhia desta vez. Muito bem, recruta, qual é a senha?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "gate8b",
+   "en": "Halt! – You again. I see you’ve still got your group with you. (places hand on weapon) I suggest you leave this installation immediately and do not return here. Do I make myself clear?",
+   "pt": "Alto! Você de novo. Vejo que ainda está com o seu grupo. [põe a mão na arma] Sugiro que saia desta instalação imediatamente e não volte mais. Fui claro?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Sheepshead.",
+   "pt": "Sheepshead."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "gate9",
+   "en": "Halt! – Back again, huh? You’d better have your pass or know your password this time. Well, I’m waiting?",
+   "pt": "Alto! De volta, é? É bom que desta vez você tenha o passe ou saiba a senha. E então, estou esperando."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Uh... me not know. Me come back.",
+   "pt": "Ahn... eu não saber. Eu voltar."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Screw this. Me walk in over you dead body.",
+   "pt": "Que se dane. Eu entrar por cima de seu cadáver."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Look, I lost my pass...",
+   "pt": "Olha, eu perdi o meu passe..."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Oh to hell with it. Bite the bullet, asshole!",
+   "pt": "Ah, quer saber? Come chumbo, babaca!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "gate10",
+   "en": "This is your final warning. I suggest you leave this installation immediately and do not return here. Do I make myself clear?",
+   "pt": "Este é o último aviso. Sugiro que saia desta instalação imediatamente e não volte mais. Fui claro?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Ok, me go again...",
+   "pt": "Tá, eu ir de novo..."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "In words of ancients... Fuck you!",
+   "pt": "Em palavras de antigos... Vai se foder!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "All right, I’m going.",
+   "pt": "Está bem, estou indo."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "In the words of the ancients... Fuck you!",
+   "pt": "Nas palavras dos antigos... Vai se foder!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "gate11a",
+   "en": "Halt! – You again? You were warned. Alarm! Intruder at the gate! ",
+   "pt": "Alto! Você de novo? Você teve o seu aviso. Alarme! Invasão no portão! "
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Damn!",
+   "pt": "Droga!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Intruder at the gate!",
+   "pt": "Invasão no portão!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Main entrance under attack!",
+   "pt": "Entrada principal sob ataque!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "To the gate! Intruder at the gate!",
+   "pt": "Pro portão! Invasão no portão!"
+  },
+  {
+   "i": 50,
+   "n": 200,
+   "som": "",
+   "en": "...asshole...",
+   "pt": "...babaca..."
+  },
+  {
+   "i": 51,
+   "n": 201,
+   "som": "",
+   "en": "...yeah, you'd BETTER walk away...",
+   "pt": "...é, é MELHOR ir embora mesmo..."
+  },
+  {
+   "i": 52,
+   "n": 202,
+   "som": "",
+   "en": "...what a brownie hound...",
+   "pt": "...que puxa-saco..."
+  },
+  {
+   "i": 53,
+   "n": 203,
+   "som": "",
+   "en": "...yes, sir! fuckin' sir!...",
+   "pt": "...sim, senhor! porra de senhor!..."
+  }
+ ]
+}

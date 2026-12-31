@@ -1,0 +1,39 @@
+# 0. QUICK LOOK (WTG)
+{100}{}{Você vê o Bill.}
+
+# 0. LOOK (WTG)
+{150}{}{Você vê um homem encarquilhado de sobrancelhas brancas e fartas. Parece precisar de uma bebida.}
+
+# 1. FLOATS (WTG)
+{200}{}{::Tosse::}
+{201}{}{::Encara o barman::}
+{202}{}{::Faz sinal pedindo outra bebida::}
+{203}{}{::Fecha a cara::}
+
+# 2. STUPID FLOATS (WTG)
+{210}{}{Cai fora, idiota.}
+
+# 3. NORMAL (WTG)
+{220}{}{(O homem nem levanta os olhos quando você se aproxima. Está encarando a parede atrás do balcão.)}
+{221}{}{Ahn, ei, ouviu algum boato bom?}
+{222}{}{Ei, o que acha destes óculos novos que estou usando?}
+{223}{}{Ei, você já matou alguém?}
+{224}{}{(Deixá-lo em paz.)}
+
+# 4. FALLOUT2 = ENCLAVE_DESTROYED (3)
+{230}{}{Que pergunta idiota é essa?}
+{231}{}{Opa. Vai com calma. Foi só curiosidade.}
+{232}{}{Tá, deixa pra lá então.}
+
+# 5. FALLOUT2 = ENCLAVE_DESTROYED (4, 6)
+{240}{}{Sai VOCÊ pra lá.}
+{241}{}{Não antes de eu te encher de porrada.}
+
+# 6. FALLOUT2 = ENCLAVE_DESTROYED (3)
+{250}{}{(O homem volta a cara feia para você.) Você tem cara de idiota.}
+{251}{}{Opa. Vai com calma. Só pedi sua opinião.}
+{252}{}{Ahn... valeu pela sinceridade, então.}
+
+# 7. What's going on?
+{260}{}{(Faz sinal pra você calar a boca e deixá-lo beber.)}
+{261}{}{(Deixá-lo em paz.)}

@@ -1,0 +1,950 @@
+{
+ "arquivo": "DIALOG/CCCHRIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an old man.",
+   "pt": "Você vê um velho."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Chris, the gas station attendant.",
+   "pt": "Você vê Chris, o frentista do posto."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a scruffy-looking old man wearing a purple robe.",
+   "pt": "Você vê um velho desmazelado vestindo um manto roxo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Howdy, stranger. Whoa baby! Check out that set of wheels. Ain't seen one\r\n of those in years. What can old Chris do for you?",
+   "pt": "E aí, visitante. Uau! Olha só que carango. Fazia anos que eu não via um desses. O que o velho Chris pode fazer por você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Howdy, stranger. Ain't seen you around these parts before. What can old\r\n Chris do for you?",
+   "pt": "E aí, visitante. Nunca vi você por essas bandas. O que o velho Chris pode fazer por você?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What this place?",
+   "pt": "Que lugar ser este?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Me look for Navarro. This it?",
+   "pt": "Eu procurar Navarro. Ser aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see metal bird fly here?",
+   "pt": "Você ver pássaro de metal voar aqui?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You hear Enclave? They here?",
+   "pt": "Você ouvir Enclave? Eles aqui?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Me just look around.",
+   "pt": "Eu só olhar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm looking for Navarro. Is this it?",
+   "pt": "Estou procurando Navarro. É aqui?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Have you seen any vertibirds fly through here?",
+   "pt": "Você viu algum vertibird voando por aqui?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Ever hear of the Enclave? Are they around here?",
+   "pt": "Já ouviu falar do Enclave? Eles andam por aqui?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm just looking around.",
+   "pt": "Só estou olhando."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "This here's my place, Chris's. It's a service station - ain't you ever\r\n seen one of those, in old magazines and such? That's what I got here - a service\r\n station.",
+   "pt": "Isto aqui é o meu cantinho, o do Chris. É um posto de serviço - nunca viu um desses, em revista velha e tal? É isso que eu tenho aqui - um posto de serviço."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Me look for Navarro. This it?",
+   "pt": "Eu procurar Navarro. Ser aqui?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You see metal bird fly here?",
+   "pt": "Você ver pássaro de metal voar aqui?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You hear Enclave? They here?",
+   "pt": "Você ouvir Enclave? Eles aqui?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Uh... me got go.",
+   "pt": "Hã... eu ter que ir."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm looking for Navarro. Is this it?",
+   "pt": "Estou procurando Navarro. É aqui?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Have you seen any vertibirds fly through here?",
+   "pt": "Você viu algum vertibird voando por aqui?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Ever hear of the Enclave? Are they around here?",
+   "pt": "Já ouviu falar do Enclave? Eles andam por aqui?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Sorry, got to go.",
+   "pt": "Foi mal, preciso ir."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Navarro? Ain't heard that name in ages. Old military base southeast of\r\n San Fran, and that's a ways south of here.",
+   "pt": "Navarro? Faz um tempão que não ouço esse nome. Uma base militar velha a sudeste de San Fran, e isso é um bom chão ao sul daqui."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Me been there. It not Navarro.",
+   "pt": "Eu ter ido. Não ser Navarro."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Okay. Me thank. Me look there.",
+   "pt": "Tá. Eu agradecer. Eu olhar lá."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You lie me. Me know Navarro here. You tell truth or me make you sorry!",
+   "pt": "Você mentir eu. Eu saber Navarro aqui. Você falar verdade ou eu fazer você se arrepender!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I've been there and that's not Navarro.",
+   "pt": "Eu já estive lá, e aquilo não é Navarro."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Okay. I'll take a look there. Thanks.",
+   "pt": "Tá. Vou dar uma olhada lá. Valeu."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You're lying. I know that Navarro's here. Tell me the truth or you'll\r\n be sorry!",
+   "pt": "Você está mentindo. Eu sei que Navarro é aqui. Fale a verdade ou vai se arrepender!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Huh? Uh... Well sure it is. I heard tell of it a while back! Navarro\r\n military base, southeast of San Francisco.",
+   "pt": "Hã? Hum... Ué, claro que é. Ouvi falar disso faz um tempo! Base militar de Navarro, a sudeste de San Francisco."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You lie me. Me no got patience. You tell truth or me make you sorry!",
+   "pt": "Você mentir eu. Eu não ter paciência. Você falar verdade ou eu fazer você se arrepender!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You lie. I don't have the patience for this. Tell me the truth or\r\n you'll be sorry.",
+   "pt": "Você está mentindo. Não tenho paciência pra isso. Fale a verdade ou vai se arrepender."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Fuck you! (takes a radio out of robe) You want to see sorry? I got\r\n some boys who'll show you a whole new meaning for the word! (starts to turn the radio on)",
+   "pt": "Vai se foder! (tira um rádio do manto) Quer ver o que é se arrepender? Tenho uns rapazes que vão mostrar um significado novinho pra essa palavra! (começa a ligar o rádio)"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Me kill you dead!",
+   "pt": "Eu matar você bem morto!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "What you do now?",
+   "pt": "Que você fazer agora?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Me gone.",
+   "pt": "Eu sumir."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "That's a bad move, partner.",
+   "pt": "Péssima jogada, parceiro."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What do you think you're doing?",
+   "pt": "O que você pensa que está fazendo?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Hey, I'm outta here.",
+   "pt": "Ei, tô caindo fora."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "(speaking into radio) Alert! We got an intruder at the station! Alert!",
+   "pt": "(falando no rádio) Alerta! Tem um intruso no posto! Alerta!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Done.",
+   "pt": "Pronto."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Well, nice talking with you. Here's some advice though - ain't nothing\r\n in these parts except wasteland and radiation. Civilization's south of here. I'd be heading that way if I was you.",
+   "pt": "Bom, foi um prazer prosear. Mas fica um conselho - não tem nada por essas bandas, só ermo e radiação. A civilização fica ao sul daqui. Se eu fosse você, ia pra lá."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Metal birds? Oh, you must mean vertibirds. Now why would you be\r\n asking about them here?",
+   "pt": "Pássaro de metal? Ah, você deve estar falando dos vertibirds. Agora, por que é que você ia perguntar deles aqui?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Vertibirds? That's an interesting subject. Now why would you be\r\n asking about them here?",
+   "pt": "Vertibirds? Taí um assunto interessante. Agora, por que é que você ia perguntar deles aqui?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Shaman say metal bird take village, fly Navarro. Me try find.",
+   "pt": "Xamã falar pássaro de metal pegar aldeia, voar Navarro. Eu tentar achar."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "People interested. Me try find for them.",
+   "pt": "Gente interessada. Eu tentar achar pra eles."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "You know about? What you know?",
+   "pt": "Você saber deles? Que você saber?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "The shaman of my tribe told me these vertibirds stole our people.\r\n I'm here to find them.",
+   "pt": "O xamã da minha tribo me disse que esses vertibirds roubaram o nosso povo. Estou aqui pra achá-los."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I know some people who are interested in vertibirds. I'm trying\r\n to locate them for them.",
+   "pt": "Conheço umas pessoas interessadas em vertibirds. Estou tentando localizá-los pra elas."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "So you know about vertibirds. Tell me what you know.",
+   "pt": "Então você sabe sobre os vertibirds. Me conta o que sabe."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Shaman? Look here; if your shaman says he sees things flying around\r\n and scooping up people then he's been sniffing too many herbs. Got it?",
+   "pt": "Xamã? Olha aqui; se o seu xamã diz que vê coisas voando por aí e catando gente, ele andou cheirando erva demais. Sacou?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Hakunin great shaman. If he say he see then he see.",
+   "pt": "Hakunin grande xamã. Se ele dizer ver, então ele ver."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Hakunin was a great shaman. If he says he saw vertibirds, then he\r\n saw them!",
+   "pt": "Hakunin era um grande xamã. Se ele disse que viu vertibirds, então viu!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Well, that doesn't mean anything to me, but in case I see one of\r\n these vertibirds, whom should I be telling?",
+   "pt": "Bom, isso não quer dizer nada pra mim, mas caso eu veja um desses vertibirds, pra quem é que eu devo contar?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You tell me. Me be around.",
+   "pt": "Você contar eu. Eu ficar por aí."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Tell Shi.",
+   "pt": "Contar Shi."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Tell Brotherhood of Steel.",
+   "pt": "Contar Irmandade do Aço."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Tell Hubologists.",
+   "pt": "Contar Hubologistas."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Take pick. You tell Shi or Brotherhood of Steel or Hubologists.\r\n Everybody interested.",
+   "pt": "Escolher. Você contar Shi ou Irmandade do Aço ou Hubologistas. Todo mundo interessado."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You tell me. I'll be around.",
+   "pt": "Me conte. Vou estar por aí."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "You can tell the Shi.",
+   "pt": "Pode contar aos Shi."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You can tell the Brotherhood of Steel.",
+   "pt": "Pode contar à Irmandade do Aço."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "You can tell the Hubologists.",
+   "pt": "Pode contar aos Hubologistas."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Take your pick. You can tell the Shi or the Brotherhood of Steel\r\n or the Hubologists. Everybody seems to be interested in vertibirds.",
+   "pt": "Pode escolher. Conte aos Shi, à Irmandade do Aço ou aos Hubologistas. Parece que todo mundo se interessa por vertibirds."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "The Shi, huh? Well if you say so. I'll send word to 'em down in\r\n Chiny town. Meanwhile, I got things to do.",
+   "pt": "Os Shi, é? Bom, se você diz. Vou mandar recado pra eles lá em Chiny town. Enquanto isso, tenho mais o que fazer."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Wait. Me have strong friends. They say Navarro here. You tell\r\n where or things get messy!",
+   "pt": "Esperar. Eu ter amigo forte. Eles dizer Navarro aqui. Você falar onde ou coisa ficar feia!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Wait a minute, pal. Obviously, I've got some powerful friends and\r\n they tell me Navarro is here. Now you tell me where or things will get messy!",
+   "pt": "Espera um pouco, parceiro. Pelo visto, eu tenho uns amigos poderosos, e eles me disseram que Navarro é aqui. Agora você me diz onde, ou a coisa vai ficar feia!"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "The Brotherhood... Uh, yeah, well, I'll do just that. Meanwhile,\r\n I got things to do.",
+   "pt": "A Irmandade... Hã, é, bom, vou fazer isso mesmo. Enquanto isso, tenho mais o que fazer."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Wait. Me have strong friends. They say Navarro here. You tell\r\n where or things get messy!",
+   "pt": "Esperar. Eu ter amigo forte. Eles dizer Navarro aqui. Você falar onde ou coisa ficar feia!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Wait a minute, pal. Obviously, I've got some powerful friends and\r\n they tell me Navarro is here. Now you tell me where or things will get messy!",
+   "pt": "Espera um pouco, parceiro. Pelo visto, eu tenho uns amigos poderosos, e eles me disseram que Navarro é aqui. Agora você me diz onde, ou a coisa vai ficar feia!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "The Hubs? Yeah, sure, I'll send word if something comes up.\r\n Meanwhile, I got things to do.",
+   "pt": "Os Hubs? É, claro, mando recado se aparecer alguma coisa. Enquanto isso, tenho mais o que fazer."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Wait. Me have strong friends. They say Navarro here. You tell\r\n where or things get messy!",
+   "pt": "Esperar. Eu ter amigo forte. Eles dizer Navarro aqui. Você falar onde ou coisa ficar feia!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Wait a minute, pal. Obviously, I've got some powerful friends and\r\n they tell me Navarro is here. Now you tell me where or things will get messy!",
+   "pt": "Espera um pouco, parceiro. Pelo visto, eu tenho uns amigos poderosos, e eles me disseram que Navarro é aqui. Agora você me diz onde, ou a coisa vai ficar feia!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Damn, that's a hell of a list... Uh, well, if something comes up\r\n I'll... Yeah, well, I got some things to do.",
+   "pt": "Caramba, que lista danada... Hã, bom, se aparecer alguma coisa eu... É, bom, tenho umas coisas pra fazer."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Wait. Me have strong friends. They say Navarro here. You tell where\r\n or things get messy!",
+   "pt": "Esperar. Eu ter amigo forte. Eles dizer Navarro aqui. Você falar onde ou coisa ficar feia!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Wait a minute, pal. Obviously, I've got some powerful friends and they\r\n tell me Navarro is here. Now you tell me where or things will get messy!",
+   "pt": "Espera um pouco, parceiro. Pelo visto, eu tenho uns amigos poderosos, e eles me disseram que Navarro é aqui. Agora você me diz onde, ou a coisa vai ficar feia!"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Uh... Hey, I'm just told to shy off visitors and such. I don't want\r\n the kind of trouble you're talking.",
+   "pt": "Hã... Ei, só me mandaram espantar visitante e tal. Não quero o tipo de encrenca que você está falando."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Then tell best way in base... now!",
+   "pt": "Então falar melhor jeito de entrar base... agora!"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Then I would suggest you tell me the best way into the base... now!",
+   "pt": "Então sugiro que você me diga o melhor jeito de entrar na base... agora!"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I suppose that would be through the trap door in the floor of my room.\r\n Just go and leave me be.",
+   "pt": "Acho que seria pelo alçapão no chão do meu quarto. Vai de uma vez e me deixa em paz."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Okay, me go.",
+   "pt": "Tá, eu ir."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "All right. I'll do that.",
+   "pt": "Tudo bem. Vou fazer isso."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I know they fly over here from time to time. They're usually heading\r\n south toward San Fran. If you're interested in vertibirds, I'd head there.",
+   "pt": "Sei que eles passam voando por aqui de vez em quando. Geralmente vão pro sul, rumo a San Fran. Se você se interessa por vertibirds, eu iria pra lá."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Okay, me try there.",
+   "pt": "Tá, eu tentar lá."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Me have friends who want me find vertibirds. Friends say vertibirds\r\n come here.",
+   "pt": "Eu ter amigo que querer eu achar vertibird. Amigo dizer vertibird vir aqui."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Okay, I'll head that way.",
+   "pt": "Tá, vou pra lá."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Look, I have some friends who want me to find vertibirds. They say\r\n they come from here.",
+   "pt": "Olha, tenho uns amigos que querem que eu ache vertibirds. Eles dizem que saem daqui."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Enclave? That a group or something? That don't ring no chimes\r\n with me. What you want with 'em?",
+   "pt": "Enclave? É um grupo ou coisa assim? Esse nome não me diz nada. O que você quer com eles?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Me want join.",
+   "pt": "Eu querer entrar."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "I want to join.",
+   "pt": "Eu quero entrar pra eles."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Join up? You're a tribal! What makes you think they'd want a tribal?",
+   "pt": "Entrar pra eles? Você é de tribo! Por que acha que eles iam querer alguém de tribo?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Join up? You're a tribal! What makes you think they'd want a tribal,\r\n and his posse no less?",
+   "pt": "Entrar pra eles? Você é de tribo! Por que acha que eles iam querer alguém de tribo, e ainda por cima com a sua turma?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Me serious. Me join Enclave.",
+   "pt": "Eu falar sério. Eu entrar Enclave."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Me serious. Me Join Enclave.",
+   "pt": "Eu falar sério. Eu Entrar Enclave."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I'm serious. I'm looking to join the Enclave.",
+   "pt": "Estou falando sério. Quero entrar pro Enclave."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "I'm serious. I'm looking to join the Enclave",
+   "pt": "Estou falando sério. Quero entrar pro Enclave"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Wait a minute,dummy. Are you trying to say you're one of the Enclave\r\n replacements?",
+   "pt": "Espera aí, sua anta. Está querendo dizer que você é uma das pessoas que vêm substituir o pessoal do Enclave?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Wait a minute. Are you trying to say you're one of the Enclave\r\n replacements?",
+   "pt": "Espera aí. Está querendo dizer que você é uma das pessoas que vêm substituir o pessoal do Enclave?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Uh... yeah.",
+   "pt": "Hã... é."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "That's right.",
+   "pt": "Isso mesmo."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Damn. Sorry for the hassles. I'm supposed to clear a bunch of newbies\r\n coming through here but I got to weed out the trash. Anyway, just go up to the gate,\r\n through the woods there, and give 'em the password. It's 'sheepshead.' Oh, and stay on the path!",
+   "pt": "Droga. Foi mal pelo incômodo. Eu tenho que liberar um monte de novato que passa por aqui, mas preciso tirar o joio. Enfim, é só subir até o portão, pela mata ali, e dar a senha. É 'sheepshead.' Ah, e fica na trilha!"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Wait a minute, dummy. Are you trying to say you're one of the Enclave\r\n replacements? If that's the case, then why aren't you alone?",
+   "pt": "Espera aí, sua anta. Está querendo dizer que você é uma das pessoas que vêm substituir o pessoal do Enclave? Se for isso, por que você não está só?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Wait a minute. Are you trying to say you're one of the Enclave\r\n replacements? If that's the case, then why aren't you alone?",
+   "pt": "Espera aí. Está querendo dizer que você é uma das pessoas que vêm substituir o pessoal do Enclave? Se for isso, por que você não está só?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Uh... escort?",
+   "pt": "Hã... escolta?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "I hired an escort!",
+   "pt": "Contratei uma escolta!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Well, I don't mean to be rude or nothing, but this here's private property.\r\n If you're going to be poking around somewhere, don't be doing it here.",
+   "pt": "Bom, sem querer ser grosso nem nada, mas isto aqui é propriedade particular. Se for pra ficar fuçando em algum lugar, que não seja aqui."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Done.",
+   "pt": "Pronto."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "You're back. What can old Chris help you with?",
+   "pt": "Você voltou. Em que o velho Chris pode ajudar?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "You tell me Navarro south. You lie! Me here for truth.",
+   "pt": "Você falar eu Navarro sul. Você mentir! Eu aqui pela verdade."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "You told me Navarro was to the south, old man. Now I want to know the truth.",
+   "pt": "Você me disse que Navarro ficava ao sul, velho. Agora eu quero a verdade."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "You look familiar. Old Chris thinks he's seen you before... Nope, can't be.",
+   "pt": "Essa cara não me é estranha. O velho Chris acha que já viu você antes... Não, não pode ser."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Intruder at the station! Send help!",
+   "pt": "Intruso no posto! Mandem ajuda!"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Sound the alarm!",
+   "pt": "Soem o alarme!"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Intruder alert! Intruder alert!",
+   "pt": "Alerta de intruso! Alerta de intruso!"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Die, scum!",
+   "pt": "Morre, escória!"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "The Enclave will promote me for killing you!",
+   "pt": "O Enclave vai me promover por matar você!"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Die, outsider!",
+   "pt": "Morre, gente de fora!"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "What the...?!",
+   "pt": "Mas que...?!"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "You use radio and me make you sorry!",
+   "pt": "Você usar rádio e eu fazer você se arrepender!"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "You use that radio and I'll make you sorry!",
+   "pt": "Usa esse rádio e eu faço você se arrepender!"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Fuck you! You want to see sorry? I got some boys who'll show you a\r\n whole new meaning for the word! (starts to turn the radio on)",
+   "pt": "Vai se foder! Quer ver o que é se arrepender? Tenho uns rapazes que vão mostrar um significado novinho pra essa palavra! (começa a ligar o rádio)"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Me kill you dead!",
+   "pt": "Eu matar você bem morto!"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "What you do now?",
+   "pt": "Que você fazer agora?"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Me gone.",
+   "pt": "Eu sumir."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "That's a bad move, partner.",
+   "pt": "Péssima jogada, parceiro."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "What do you think you're doing?",
+   "pt": "O que você pensa que está fazendo?"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Hey, I'm outta here.",
+   "pt": "Ei, tô caindo fora."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Yeah, right.",
+   "pt": "Ah, tá bom."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "He's pulling out a radio. He's going to alert the whole base! I've got to deal with him quickly.",
+   "pt": "Ele está puxando um rádio. Vai alertar a base inteira! Preciso dar um jeito nele rápido."
+  },
+  {
+   "i": 133,
+   "n": 800,
+   "som": "",
+   "en": "You conned Chris to give you the password.",
+   "pt": "Você passou a perna no Chris pra ele dar a senha."
+  },
+  {
+   "i": 134,
+   "n": 810,
+   "som": "",
+   "en": "You killed Chris before he could warn the base.",
+   "pt": "Você matou Chris antes que ele pudesse avisar a base."
+  }
+ ]
+}

@@ -1,0 +1,1293 @@
+{
+ "arquivo": "DIALOG/GCWOOZ.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a tall ghoul with long hair.",
+   "pt": "Você vê um necrótico alto de cabelo comprido."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Wooz.",
+   "pt": "Você vê Wooz."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see an extremely tall and lanky ghoul with long hair.",
+   "pt": "Você vê um necrótico altíssimo e magricela, de cabelo comprido."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "I am Wooz. What do you want?",
+   "pt": "Eu sou Wooz. O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "What do you want now? Are you dumb?",
+   "pt": "O que você quer agora? Você tem problema?"
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "Hello. What do you want?",
+   "pt": "Olá. O que você quer?"
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "Booze, Wooz.",
+   "pt": "Goró, Wooz."
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 8,
+   "n": 115,
+   "som": "",
+   "en": "Tell me about this place.",
+   "pt": "Me fala deste lugar."
+  },
+  {
+   "i": 9,
+   "n": 116,
+   "som": "",
+   "en": "Have you ever heard of something called a Garden of Eden Creation Kit?",
+   "pt": "Você já ouviu falar de uma coisa chamada Gerador do Éden Contido em Kit?"
+  },
+  {
+   "i": 10,
+   "n": 117,
+   "som": "",
+   "en": "I don’t want anything from you. Goodbye.",
+   "pt": "Não quero nada de você. Tchau."
+  },
+  {
+   "i": 11,
+   "n": 120,
+   "som": "",
+   "en": "I just told you that every Vault has one. Does this look like a Vault to you? Are you dumb? Why\r\n are you looking for a GECK here? Try a Vault. ",
+   "pt": "Acabei de dizer que todo Refúgio tem um. Isso aqui parece um Refúgio pra você? Você tem problema? Por que está procurando um G.E.C.K. aqui? Tenta num Refúgio. "
+  },
+  {
+   "i": 12,
+   "n": 121,
+   "som": "",
+   "en": "Where is the nearest Vault?",
+   "pt": "Onde fica o Refúgio mais próximo?"
+  },
+  {
+   "i": 13,
+   "n": 122,
+   "som": "",
+   "en": "I’ll show you dumb. Talking to me like that is dumb. I’m the Chosen One, you know.",
+   "pt": "Eu vou te mostrar o problema. Falar comigo desse jeito é que é burrice. Eu sou a Alma Escolhida, sabia?"
+  },
+  {
+   "i": 14,
+   "n": 123,
+   "som": "",
+   "en": "Uh, well, I was going to… and I thought you might… oh, never mind. Goodbye.",
+   "pt": "Ahn, bom, eu ia... e achei que talvez você... ah, deixa pra lá. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 130,
+   "som": "",
+   "en": "A Garden of Eden Creation Kit? You mean the device included with every vault that is supposed\r\n to be used when the people leave the vault in order to reestablish civilization?",
+   "pt": "Um Gerador do Éden Contido em Kit? Você quer dizer o aparelho que vem em todo Refúgio e que deve ser usado quando o pessoal sai do Refúgio, pra reconstruir a civilização?"
+  },
+  {
+   "i": 16,
+   "n": 131,
+   "som": "",
+   "en": "Yes! That’s it! Where can I find one?",
+   "pt": "Sim! É isso! Onde eu acho um?"
+  },
+  {
+   "i": 17,
+   "n": 132,
+   "som": "",
+   "en": "Uh, no, I meant some other Garden of Eden Creation Kit.",
+   "pt": "Ahn, não, eu quis dizer outro Gerador do Éden Contido em Kit."
+  },
+  {
+   "i": 18,
+   "n": 140,
+   "som": "",
+   "en": "I run this place. Are you dumb? I sell drinks, trade for things, tell stories, and play Tragic.",
+   "pt": "Eu toco este lugar. Você tem problema? Vendo bebida, troco coisas, conto histórias e jogo Tragic."
+  },
+  {
+   "i": 19,
+   "n": 141,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que você quer agora?"
+  },
+  {
+   "i": 20,
+   "n": 142,
+   "som": "",
+   "en": "I want a drink.",
+   "pt": "Quero uma bebida."
+  },
+  {
+   "i": 21,
+   "n": 143,
+   "som": "",
+   "en": "I want to trade.",
+   "pt": "Quero negociar."
+  },
+  {
+   "i": 22,
+   "n": 144,
+   "som": "",
+   "en": "Tell stories?",
+   "pt": "Conta histórias?"
+  },
+  {
+   "i": 23,
+   "n": 145,
+   "som": "",
+   "en": "Play Tragic?",
+   "pt": "Joga Tragic?"
+  },
+  {
+   "i": 24,
+   "n": 146,
+   "som": "",
+   "en": "I guess I don’t need anything right now. Goodbye.",
+   "pt": "Acho que não preciso de nada agora. Tchau."
+  },
+  {
+   "i": 25,
+   "n": 150,
+   "som": "",
+   "en": "Trade? I’m always ready to trade Tragic cards. I’ve got a couple of old Vox Mubies, a Black\r\n Dahlia, and some Rare Earths.",
+   "pt": "Trocar? Eu sempre tô a fim de trocar cartas de Tragic. Tenho umas Vox Mubies antigas, uma Black Dahlia e umas Rare Earths."
+  },
+  {
+   "i": 26,
+   "n": 151,
+   "som": "",
+   "en": "I suppose you just want to trade stuff, huh?",
+   "pt": "Suponho que você só quer trocar tralha, né?"
+  },
+  {
+   "i": 27,
+   "n": 152,
+   "som": "",
+   "en": "What the hell are you talking about?",
+   "pt": "De que diabo você está falando?"
+  },
+  {
+   "i": 28,
+   "n": 153,
+   "som": "",
+   "en": "Uh, I don’t know what you’re on, but I hope you have some in inventory to trade.",
+   "pt": "Ahn, não sei o que você tomou, mas espero que tenha um pouco no estoque pra negociar."
+  },
+  {
+   "i": 29,
+   "n": 154,
+   "som": "",
+   "en": "Yes, I’d like to trade.",
+   "pt": "Sim, quero negociar."
+  },
+  {
+   "i": 30,
+   "n": 155,
+   "som": "",
+   "en": "Hmm... let me ask you about something else, first.",
+   "pt": "Hmm... deixa eu te perguntar outra coisa primeiro."
+  },
+  {
+   "i": 31,
+   "n": 156,
+   "som": "",
+   "en": "I don’t need to trade right now. Goodbye.",
+   "pt": "Não preciso negociar agora. Tchau."
+  },
+  {
+   "i": 32,
+   "n": 160,
+   "som": "",
+   "en": "Not much to tell, really. Just a bunch of ghouls clinging tenaciously to the ass-end of life.",
+   "pt": "Não tem muito o que contar, na real. Só um bando de necróticos se agarrando com unhas e dentes ao fiofó da vida."
+  },
+  {
+   "i": 33,
+   "n": 161,
+   "som": "",
+   "en": "No, I meant tell me about this bar.",
+   "pt": "Não, eu quis dizer pra falar deste bar."
+  },
+  {
+   "i": 34,
+   "n": 162,
+   "som": "",
+   "en": "Well, that describes a lot of people. Nothing new in that.",
+   "pt": "Bom, isso descreve muita gente. Nenhuma novidade."
+  },
+  {
+   "i": 35,
+   "n": 170,
+   "som": "",
+   "en": "You want a drink, huh? Well, we’ve got our very own Gamma Gulp Beer at $5/bottle and, for\r\n special occasions, our Roentgen Rum at $12/bottle.",
+   "pt": "Quer uma bebida, é? Bom, temos a nossa própria Cerveja Gamma Gulp a $5 a garrafa e, pra ocasiões especiais, o nosso Rum Roentgen a $12 a garrafa."
+  },
+  {
+   "i": 36,
+   "n": 171,
+   "som": "",
+   "en": "What’ll it be?",
+   "pt": "O que vai ser?"
+  },
+  {
+   "i": 37,
+   "n": 172,
+   "som": "",
+   "en": "Gulp?",
+   "pt": "Gulp?"
+  },
+  {
+   "i": 38,
+   "n": 173,
+   "som": "",
+   "en": "I’d like a Gamma Gulp Beer. Is it supposed to glow like that?",
+   "pt": "Queria uma Cerveja Gamma Gulp. É pra brilhar desse jeito?"
+  },
+  {
+   "i": 39,
+   "n": 174,
+   "som": "",
+   "en": "This is a special occasion, of a sort. I’d like a bottle of your Roentgen Rum.",
+   "pt": "É uma ocasião especial, de certa forma. Queria uma garrafa do seu Rum Roentgen."
+  },
+  {
+   "i": 40,
+   "n": 175,
+   "som": "",
+   "en": "I want to buy a round of your fabulous Gamma Gulp Beer for everyone here.",
+   "pt": "Quero pagar uma rodada da sua fabulosa Cerveja Gamma Gulp pra todo mundo aqui."
+  },
+  {
+   "i": 41,
+   "n": 176,
+   "som": "",
+   "en": "Uh uh, goodbye.",
+   "pt": "Nã-não, tchau."
+  },
+  {
+   "i": 42,
+   "n": 180,
+   "som": "",
+   "en": "You don’t have enough money. Are you dumb?",
+   "pt": "Você não tem dinheiro suficiente. Você tem problema?"
+  },
+  {
+   "i": 43,
+   "n": 181,
+   "som": "",
+   "en": "Umb?",
+   "pt": "Blema?"
+  },
+  {
+   "i": 44,
+   "n": 182,
+   "som": "",
+   "en": "Oops. Sorry. Let me buy something else.",
+   "pt": "Ops. Desculpa. Deixa eu comprar outra coisa."
+  },
+  {
+   "i": 45,
+   "n": 183,
+   "som": "",
+   "en": "Okay, let me ask you a question, then.",
+   "pt": "Tá, então deixa eu fazer uma pergunta."
+  },
+  {
+   "i": 46,
+   "n": 184,
+   "som": "",
+   "en": "I guess I am dumb. Sorry. Let me ask you something else.",
+   "pt": "Acho que tenho problema mesmo. Desculpa. Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 47,
+   "n": 185,
+   "som": "",
+   "en": "Dumb? Talking like that to me is pretty stupid, pal. You might just hurt yourself that way.\r\n Goodbye.",
+   "pt": "Problema? Falar comigo desse jeito é que é uma bela burrice, parceiro. Você pode acabar se machucando assim. Tchau."
+  },
+  {
+   "i": 48,
+   "n": 186,
+   "som": "",
+   "en": "Sorry. Goodbye.",
+   "pt": "Desculpa. Tchau."
+  },
+  {
+   "i": 49,
+   "n": 190,
+   "som": "",
+   "en": "You want to buy a round of drinks for everyone here? You must really be hard up for friends.\r\n That’ll cost you $35.",
+   "pt": "Quer pagar uma rodada pra todo mundo aqui? Você deve estar numa pindaíba de amigos. Vai te custar $35."
+  },
+  {
+   "i": 50,
+   "n": 191,
+   "som": "",
+   "en": "Cost is no object, my good man. I’d like a round of drinks for everyone here, Wooz.",
+   "pt": "Dinheiro não é problema, meu bom homem. Quero uma rodada pra todo mundo aqui, Wooz."
+  },
+  {
+   "i": 51,
+   "n": 192,
+   "som": "",
+   "en": "Wooz, old chum, I want to buy a drink for all my friends here. These guys are the greatest.",
+   "pt": "Wooz, meu chapa, quero pagar uma bebida pra todos os meus amigos aqui. Essa galera é demais."
+  },
+  {
+   "i": 52,
+   "n": 193,
+   "som": "",
+   "en": "Wooz, com’ere... theesh guys are the besht friends a person could ever have. Gimme another round\r\n for all my friends.",
+   "pt": "Wooz, vem cá... eshe pessoal é a melhor amizade que alguém pode ter. Manda mais uma rodada pra toda a minha turma."
+  },
+  {
+   "i": 53,
+   "n": 194,
+   "som": "",
+   "en": "Wooz! Gimme another round for all o’ my pals. Theesh guys are the best. I LOVE YOU GUYS! Group\r\n hug!",
+   "pt": "Wooz! Manda mais uma rodada pra toda a minha galera. Eshe pessoal é demais. AMO VOCÊS! Abraço em grupo!"
+  },
+  {
+   "i": 54,
+   "n": 195,
+   "som": "",
+   "en": "On second thought, I must have a hole in my head for wanting to buy drinks for a bunch of\r\n rotting zombies.",
+   "pt": "Pensando bem, eu devo ter um furo na cabeça pra querer pagar bebida pra um bando de zumbis apodrecendo."
+  },
+  {
+   "i": 55,
+   "n": 196,
+   "som": "",
+   "en": "I guess I’d rather just buy a drink for myself.",
+   "pt": "Acho que prefiro comprar uma bebida só pra mim."
+  },
+  {
+   "i": 56,
+   "n": 200,
+   "som": "",
+   "en": "I’ve got this great story. It’s really funny. You see there’s this head, right?",
+   "pt": "Tenho uma história ótima. É muito engraçada. Veja, tem essa cabeça, né?"
+  },
+  {
+   "i": 57,
+   "n": 201,
+   "som": "",
+   "en": "A head?",
+   "pt": "Uma cabeça?"
+  },
+  {
+   "i": 58,
+   "n": 202,
+   "som": "",
+   "en": "Uh, I think I’ve heard this one already. I don’t have the time to listen to this now. Goodbye.",
+   "pt": "Ahn, acho que já ouvi essa. Não tenho tempo pra ouvir isso agora. Tchau."
+  },
+  {
+   "i": 59,
+   "n": 210,
+   "som": "",
+   "en": "Are you dumb? Tragic the Garnering is the most habit-forming thing since Jet.",
+   "pt": "Você tem problema? Tragic the Garnering é a coisa mais viciante desde o Jet."
+  },
+  {
+   "i": 60,
+   "n": 211,
+   "som": "",
+   "en": "It’s like I was saying. Tragic the Garnering is the game to play.",
+   "pt": "É como eu tava dizendo. Tragic the Garnering é o jogo que presta."
+  },
+  {
+   "i": 61,
+   "n": 212,
+   "som": "",
+   "en": "Tell me more about this Tragic the Garnering.",
+   "pt": "Me conta mais sobre esse Tragic the Garnering."
+  },
+  {
+   "i": 62,
+   "n": 213,
+   "som": "",
+   "en": "What’s Jet?",
+   "pt": "O que é Jet?"
+  },
+  {
+   "i": 63,
+   "n": 214,
+   "som": "",
+   "en": "I guess I’ll take your word for that. Goodbye.",
+   "pt": "Acho que vou acreditar em você. Tchau."
+  },
+  {
+   "i": 64,
+   "n": 220,
+   "som": "",
+   "en": "Hmm, sorry. That’s the only one I know of. By the way, have you seen an apple, lately?",
+   "pt": "Hmm, desculpa. É o único que eu conheço. A propósito, você viu alguma maçã ultimamente?"
+  },
+  {
+   "i": 65,
+   "n": 221,
+   "som": "",
+   "en": "An apple?",
+   "pt": "Uma maçã?"
+  },
+  {
+   "i": 66,
+   "n": 222,
+   "som": "",
+   "en": "I’m too disappointed to talk right now. Goodbye.",
+   "pt": "Estou com decepção demais pra falar agora. Tchau."
+  },
+  {
+   "i": 67,
+   "n": 230,
+   "som": "",
+   "en": "I just love apples, but there aren’t many left anywhere. I hardly ever see them.",
+   "pt": "Eu amo maçã, mas não sobraram muitas por aí. Quase nunca vejo."
+  },
+  {
+   "i": 68,
+   "n": 231,
+   "som": "",
+   "en": "I didn’t know you were such a fruit fetishist. Tell me something else.",
+   "pt": "Não sabia que você tinha um fetiche por fruta. Me conta outra coisa."
+  },
+  {
+   "i": 69,
+   "n": 232,
+   "som": "",
+   "en": "I’ve heard that you could really savor an apple because they were so slow to eat.",
+   "pt": "Ouvi dizer que dava pra saborear bem uma maçã, porque era tão devagar de comer."
+  },
+  {
+   "i": 70,
+   "n": 240,
+   "som": "",
+   "en": "Slow?!? You are dumb. Fuck you! Apples are just as fast to eat as any other fruit. Apples\r\n rule. If it weren’t for a conspiracy on the part of fruit manufacturers we’d all have apples.",
+   "pt": "Devagar?!? Você tem problema. Vai se foder! Maçã se come tão rápido quanto qualquer fruta. Maçã é o máximo. Se não fosse a conspiração dos fabricantes de frutas, todo mundo teria maçã."
+  },
+  {
+   "i": 71,
+   "n": 241,
+   "som": "",
+   "en": "You’re crazed, aren’t you? I think you’ve been sampling too much of your own brew here. Tell me\r\n about something else.",
+   "pt": "Você pirou, né? Acho que andou provando demais a sua própria bebida. Me fala de outra coisa."
+  },
+  {
+   "i": 72,
+   "n": 242,
+   "som": "",
+   "en": "Oh, yes... apples really are wonderful. (you back away slowly) Yes, that’s right. Good Wooz, easy\r\n there. Goodbye.",
+   "pt": "Ah, sim... maçã é uma maravilha mesmo. (você recua devagar) Isso, isso mesmo. Bom Wooz, calminha. Tchau."
+  },
+  {
+   "i": 73,
+   "n": 250,
+   "som": "",
+   "en": "I think we were able to come to an understanding. Need anything else?",
+   "pt": "Acho que a gente conseguiu se entender. Precisa de mais alguma coisa?"
+  },
+  {
+   "i": 74,
+   "n": 251,
+   "som": "",
+   "en": "Actually, I think there is something else that I could use. ",
+   "pt": "Na verdade, acho que tem mais uma coisa que pode me servir. "
+  },
+  {
+   "i": 75,
+   "n": 252,
+   "som": "",
+   "en": "That’s all the trading I want to do right now. I do have some questions, though.",
+   "pt": "Por agora é só de negócio. Mas tenho umas perguntas."
+  },
+  {
+   "i": 76,
+   "n": 253,
+   "som": "",
+   "en": "I don’t need anything else right now. Goodbye.",
+   "pt": "Não preciso de mais nada agora. Tchau."
+  },
+  {
+   "i": 77,
+   "n": 260,
+   "som": "",
+   "en": "Oh, the Chosen One. Oh my, I didn’t realize. I’ll just try to stop shaking long enough to tell\r\n you something then. (Wooz smiles) Come closer and I’ll whisper it to you.",
+   "pt": "Ah, a Alma Escolhida. Nossa, eu não tinha percebido. Vou só tentar parar de tremer o bastante pra te contar uma coisa, então. (Wooz sorri) Chega mais perto que eu cochicho."
+  },
+  {
+   "i": 78,
+   "n": 261,
+   "som": "",
+   "en": "Well, that’s more like it. I deserve a little more respect around here.",
+   "pt": "Bom, agora sim. Eu mereço um pouco mais de respeito por aqui."
+  },
+  {
+   "i": 79,
+   "n": 262,
+   "som": "",
+   "en": "I’m not getting any closer to you, you scrawny freak. Get away. Goodbye.",
+   "pt": "Não vou chegar mais perto de você, sua aberração mirrada. Sai. Tchau."
+  },
+  {
+   "i": 80,
+   "n": 270,
+   "som": "",
+   "en": "Nearest Vault? Gee, I don’t know. Maybe you could ask the people in Vault City where a Vault\r\n might be. Vault City’s just south of here. You are dumb, aren’t you?",
+   "pt": "Refúgio mais próximo? Nossa, não sei. Talvez você possa perguntar pro pessoal de Vault City onde tem um Refúgio. Vault City fica logo ao sul daqui. Você tem problema, hein?"
+  },
+  {
+   "i": 81,
+   "n": 271,
+   "som": "",
+   "en": "I knew that. I was just testing you. Gee, Wooz, you’re so smart. Tell me something else.",
+   "pt": "Eu sabia. Só estava te testando. Nossa, Wooz, que inteligência a sua. Me conta outra coisa."
+  },
+  {
+   "i": 82,
+   "n": 272,
+   "som": "",
+   "en": "I am not! You’re the one that’s dumb. I’m leaving. Goodbye.",
+   "pt": "Eu não! Você é que tem problema. Estou indo. Tchau."
+  },
+  {
+   "i": 83,
+   "n": 280,
+   "som": "",
+   "en": "(Wooz beckons you closer) Let me whisper in your ear…",
+   "pt": "(Wooz faz sinal pra você chegar mais perto) Deixa eu cochichar no seu ouvido..."
+  },
+  {
+   "i": 84,
+   "n": 281,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 85,
+   "n": 282,
+   "som": "",
+   "en": "I don’t think so; you’re just trying to eat my brains, aren’t you? I’m leaving. Goodbye.",
+   "pt": "Acho que não; você só quer comer o meu cérebro, né? Estou indo. Tchau."
+  },
+  {
+   "i": 86,
+   "n": 290,
+   "som": "",
+   "en": "FUCK YOU!!! Now get out of my bar. Chosen one. Sheesh, what a loser.",
+   "pt": "VAI SE FODER!!! Agora some do meu bar. Alma Escolhida. Aff, que fracasso."
+  },
+  {
+   "i": 87,
+   "n": 291,
+   "som": "",
+   "en": "I don’t want to stay in your stupid bar, anyway. You didn’t have to yell like that. Goodbye.",
+   "pt": "Eu nem quero ficar nesse seu bar idiota mesmo. Não precisava gritar desse jeito. Tchau."
+  },
+  {
+   "i": 88,
+   "n": 292,
+   "som": "",
+   "en": "That’s it, you fucking leper. Time to give you a little lead inoculation.",
+   "pt": "Chega, seu leproso do caralho. Hora de te dar uma vacina de chumbo."
+  },
+  {
+   "i": 89,
+   "n": 300,
+   "som": "",
+   "en": "Fuck you! You’re dumb. What the hell do you want here?",
+   "pt": "Vai se foder! Você tem problema. Que diabo você quer aqui?"
+  },
+  {
+   "i": 90,
+   "n": 301,
+   "som": "",
+   "en": "Uh, I’m really sorry I pissed you off, Mr. Wooz. I just wanted to ask you something.",
+   "pt": "Ahn, desculpa mesmo por ter te irritado, senhor Wooz. Só queria perguntar uma coisa."
+  },
+  {
+   "i": 91,
+   "n": 302,
+   "som": "",
+   "en": "Fuck me? Fuck you! Your bar sucks. I’m out of here.",
+   "pt": "Eu me foder? Vai se foder você! Seu bar é uma merda. Tô fora."
+  },
+  {
+   "i": 92,
+   "n": 303,
+   "som": "",
+   "en": "Uh, nothing. Sorry, Wooz.",
+   "pt": "Ahn, nada. Desculpa, Wooz."
+  },
+  {
+   "i": 93,
+   "n": 304,
+   "som": "",
+   "en": "Uh, did I tell you how much I really just love apples?",
+   "pt": "Ahn, já te contei o quanto eu amo maçã?"
+  },
+  {
+   "i": 94,
+   "n": 310,
+   "som": "",
+   "en": "Really? I didn’t know that. Well, if you love apples, I guess you can’t be all bad. Now, what the\r\n hell do you want?",
+   "pt": "Sério? Não sabia. Bom, se você ama maçã, não deve ser de todo mal. Agora, que diabo você quer?"
+  },
+  {
+   "i": 95,
+   "n": 311,
+   "som": "",
+   "en": "I had some questions for you Wooz.",
+   "pt": "Eu tinha umas perguntas pra você, Wooz."
+  },
+  {
+   "i": 96,
+   "n": 320,
+   "som": "",
+   "en": "Zombies? Fuck you! We’re ghouls. Zombies are a type of undead with no free will. Although we\r\n share certain physical characteristics -- most notably, the rotting flesh and characteristic morbidity --\r\n we are creatures of free will. Allow me to demonstrate.",
+   "pt": "Zumbis? Vai se foder! Nós somos necróticos. Zumbi é um tipo de morto-vivo sem livre-arbítrio. Embora a gente tenha certas características físicas em comum -- principalmente a carne podre e a morbidez característica -- somos criaturas de livre-arbítrio. Permita-me demonstrar."
+  },
+  {
+   "i": 97,
+   "n": 321,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 98,
+   "n": 330,
+   "som": "",
+   "en": "I am demonstrating my free will by telling you to GET OUT! Damn smoothskin bigot. Go back to\r\n Vault City, where you belong.",
+   "pt": "Estou demonstrando o meu livre-arbítrio mandando você SAIR DAQUI! Maldito fanático de pele lisa. Volta pra Vault City, que é o seu lugar."
+  },
+  {
+   "i": 99,
+   "n": 331,
+   "som": "",
+   "en": "Ghouls, zombies, who cares? You’re all freaks.",
+   "pt": "Necrótico, zumbi, quem liga? Vocês são tudo aberração."
+  },
+  {
+   "i": 100,
+   "n": 340,
+   "som": "",
+   "en": "Well, Tragic the Garnering isn’t just a game -- it’s an obsession. Not a cologne, either. Some\r\n think that the way it changes a person’s life is tragic, but they just don’t understand.",
+   "pt": "Bom, Tragic the Garnering não é só um jogo -- é uma obsessão. Também não é uma colônia. Tem gente que acha que o jeito como ele muda a vida de uma pessoa é trágico, mas é que não entendem."
+  },
+  {
+   "i": 101,
+   "n": 341,
+   "som": "",
+   "en": "Uh huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 102,
+   "n": 350,
+   "som": "",
+   "en": "Jet’s a chem that comes from New Reno. Were you born yesterday, or are you just dumb?",
+   "pt": "Jet é um narco que vem de New Reno. Você nasceu ontem ou só tem problema?"
+  },
+  {
+   "i": 103,
+   "n": 351,
+   "som": "",
+   "en": "Oh, that Jet. Well, sure I knew about that. Tell me more about this Tragic the Garnering.",
+   "pt": "Ah, aquele Jet. Bom, claro que eu sabia. Me conta mais sobre esse Tragic the Garnering."
+  },
+  {
+   "i": 104,
+   "n": 360,
+   "som": "",
+   "en": "No, really. It’s wonderful. You should play. Just once. The first box of cards is free. A little\r\n something from me to you.",
+   "pt": "Não, sério. É uma maravilha. Você devia jogar. Só uma vez. A primeira caixa de cartas é de graça. Um agradinho meu pra você."
+  },
+  {
+   "i": 105,
+   "n": 361,
+   "som": "",
+   "en": "Thanks. Hey, these look great. (you tear the wrapping off) Mmm, I just love that smell.",
+   "pt": "Valeu. Ei, são ótimas. (você rasga a embalagem) Mmm, adoro esse cheiro."
+  },
+  {
+   "i": 106,
+   "n": 362,
+   "som": "",
+   "en": "I just say ‘No’ to Tragic. Goodbye.",
+   "pt": "Eu digo 'Não' ao Tragic. Tchau."
+  },
+  {
+   "i": 107,
+   "n": 370,
+   "som": "",
+   "en": "Hello there. Looks like you’re another Tragic player. Have time for a game? Or are ya yeller?\r\n I’m a-callin’ you out.",
+   "pt": "Olá. Parece que você é mais alguém que joga Tragic. Tem tempo pra uma partida? Ou vai amarelar? Tô te desafiando."
+  },
+  {
+   "i": 108,
+   "n": 371,
+   "som": "",
+   "en": "I really don’t have time for a… well, how long could one little game take…",
+   "pt": "Não tenho mesmo tempo pra uma... bom, quanto pode demorar uma partidinha..."
+  },
+  {
+   "i": 109,
+   "n": 372,
+   "som": "",
+   "en": "Sure, just let me… No! Must stop. (your hand reaches for your deck, seemingly of its own\r\n volition) Noooooo!",
+   "pt": "Claro, só deixa eu... Não! Preciso parar. (a sua mão vai até o seu baralho, aparentemente por vontade própria) Nãããão!"
+  },
+  {
+   "i": 110,
+   "n": 375,
+   "som": "",
+   "en": "I'd play Tragic with you but it looks like I'm all out of decks.",
+   "pt": "Eu jogava Tragic com você, mas parece que fiquei sem nenhum baralho."
+  },
+  {
+   "i": 111,
+   "n": 376,
+   "som": "",
+   "en": "Wait until next week I'll put together a deck that can't be beat.",
+   "pt": "Espera até a semana que vem, vou montar um baralho imbatível."
+  },
+  {
+   "i": 112,
+   "n": 377,
+   "som": "",
+   "en": "You took some of my best cards. I hate this game!",
+   "pt": "Você levou umas das minhas melhores cartas. Odeio esse jogo!"
+  },
+  {
+   "i": 113,
+   "n": 380,
+   "som": "",
+   "en": "That’s just the first part. Now that you’re one of us, want to play a game?",
+   "pt": "Essa é só a primeira parte. Agora que você é dos nossos, quer jogar uma partida?"
+  },
+  {
+   "i": 114,
+   "n": 381,
+   "som": "",
+   "en": "Sure, but you’re going to have to show me how.",
+   "pt": "Claro, mas você vai ter que me ensinar."
+  },
+  {
+   "i": 115,
+   "n": 382,
+   "som": "",
+   "en": "I don’t think I really have time for that right now. Let me ask you something, though.",
+   "pt": "Acho que não tenho tempo pra isso agora. Mas deixa eu te perguntar uma coisa."
+  },
+  {
+   "i": 116,
+   "n": 383,
+   "som": "",
+   "en": "I’d love to stay and trade Tragic cards with you, but I’ve got things to do. You know, in real\r\n life? Goodbye.",
+   "pt": "Eu adoraria ficar e trocar cartas de Tragic com você, mas tenho o que fazer. Sabe, na vida real? Tchau."
+  },
+  {
+   "i": 117,
+   "n": 390,
+   "som": "",
+   "en": "Well, it’s simple, really. Even someone dumb can understand it. First, you build a play deck out\r\n of the cards that you have, and then you…",
+   "pt": "Bom, é simples, na verdade. Até quem tem problema entende. Primeiro, você monta um baralho de jogo com as cartas que tem, e aí você..."
+  },
+  {
+   "i": 118,
+   "n": 391,
+   "som": "",
+   "en": "Uh, huh. You say you deal to the third player unless it’s Thursday? OK, I think I’ve got it now.\r\n Let’s play.",
+   "pt": "Aham. Você disse que dá as cartas pro terceiro jogador, a não ser que seja quinta-feira? Tá, acho que peguei. Vamos jogar."
+  },
+  {
+   "i": 119,
+   "n": 392,
+   "som": "",
+   "en": "Maybe I’ll play later. Thanks for telling me how, though. Goodbye.",
+   "pt": "Talvez eu jogue depois. Mas valeu por explicar. Tchau."
+  },
+  {
+   "i": 120,
+   "n": 400,
+   "som": "",
+   "en": "You won? Fuck you! I need a ruling on that. You just got lucky, this time. This deck of mine\r\n just didn’t work. I’ve got to build a better one.",
+   "pt": "Você ganhou? Vai se foder! Preciso de um juiz nisso. Você só teve sorte dessa vez. Esse meu baralho não funcionou. Preciso montar um melhor."
+  },
+  {
+   "i": 121,
+   "n": 401,
+   "som": "",
+   "en": "Thanks for the cards, Wooz. And I thought you knew how to play this game? I guess you’re dumb.",
+   "pt": "Valeu pelas cartas, Wooz. E eu achava que você sabia jogar isso. Acho que você tem problema."
+  },
+  {
+   "i": 122,
+   "n": 402,
+   "som": "",
+   "en": "Well, them’s the breaks, Wooz. Goodbye.",
+   "pt": "Bom, são coisas da vida, Wooz. Tchau."
+  },
+  {
+   "i": 123,
+   "n": 410,
+   "som": "",
+   "en": "I won! Fuck you! You are dumb. I have crushed you. Now I can build an even better deck with your\r\n cards.",
+   "pt": "Ganhei! Vai se foder! Você tem problema. Eu te esmaguei. Agora posso montar um baralho ainda melhor com as suas cartas."
+  },
+  {
+   "i": 124,
+   "n": 411,
+   "som": "",
+   "en": "Uh, yeah. You won. Goodbye.",
+   "pt": "Ahn, é. Você ganhou. Tchau."
+  },
+  {
+   "i": 125,
+   "n": 412,
+   "som": "",
+   "en": "What a surprise. Well, at least I didn’t have to listen to one of your stories. Goodbye.",
+   "pt": "Que surpresa. Bom, pelo menos não precisei ouvir uma das suas histórias. Tchau."
+  },
+  {
+   "i": 126,
+   "n": 420,
+   "som": "",
+   "en": "No time at all. Let’s go. I’ve got a new deck that I want to try.",
+   "pt": "Tempo de sobra. Vamos lá. Tenho um baralho novo que quero testar."
+  },
+  {
+   "i": 127,
+   "n": 421,
+   "som": "",
+   "en": "Okay. Have at you, then.",
+   "pt": "Tá. Então em guarda."
+  },
+  {
+   "i": 128,
+   "n": 422,
+   "som": "",
+   "en": "No, I must resist the siren’s call. Get thee behind me, Tragic! Must ask something else.",
+   "pt": "Não, preciso resistir ao canto da sereia. Vade retro, Tragic! Preciso perguntar outra coisa."
+  },
+  {
+   "i": 129,
+   "n": 430,
+   "som": "",
+   "en": "I know what you mean. I can stop anytime I want. Just not today.",
+   "pt": "Sei como é. Eu posso parar quando quiser. Só não hoje."
+  },
+  {
+   "i": 130,
+   "n": 431,
+   "som": "",
+   "en": "You’re not kidding. Actually, I wanted to ask you about something else.",
+   "pt": "Não é brincadeira. Na verdade, eu queria te perguntar sobre outra coisa."
+  },
+  {
+   "i": 131,
+   "n": 432,
+   "som": "",
+   "en": "Arrrgh! Must leave while I still can. Goodbye.",
+   "pt": "Aaargh! Preciso ir enquanto ainda consigo. Tchau."
+  },
+  {
+   "i": 132,
+   "n": 440,
+   "som": "",
+   "en": "Well, the Harp’s named after a favorite hangout that I used to have before the war. I guess it’s\r\n just a reminder of times past. Sort of a joke on the only way we’re going to get a better deal, too.",
+   "pt": "Bom, o Harp tem o nome de um ponto favorito que eu tinha antes da guerra. Acho que é só uma lembrança de outros tempos. Meio que uma piada com o único jeito de a gente conseguir um trato melhor, também."
+  },
+  {
+   "i": 133,
+   "n": 441,
+   "som": "",
+   "en": "Before the war? But that was a long time ago.",
+   "pt": "Antes da guerra? Mas isso faz muito tempo."
+  },
+  {
+   "i": 134,
+   "n": 442,
+   "som": "",
+   "en": "Better deal? What do you mean?",
+   "pt": "Trato melhor? Como assim?"
+  },
+  {
+   "i": 135,
+   "n": 450,
+   "som": "",
+   "en": "That may be so, but not everyone has a city full of lunatics thirsting for their blood.",
+   "pt": "Pode até ser, mas nem todo mundo tem uma cidade cheia de lunáticos com sede do sangue deles."
+  },
+  {
+   "i": 136,
+   "n": 451,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 137,
+   "n": 460,
+   "som": "",
+   "en": "It sure was a long time ago. How do you think ghouls are made? You think some of us just got up\r\n one fine day and said to ourselves: \"Gee, I wonder what it’d be like to have my flesh rotting off my\r\n fucking body?\"",
+   "pt": "Faz muito tempo mesmo. Como você acha que se faz um necrótico? Acha que uns de nós só acordaram um belo dia e disseram: \"Nossa, como será ter a minha carne apodrecendo e caindo da porra do meu corpo?\""
+  },
+  {
+   "i": 138,
+   "n": 461,
+   "som": "",
+   "en": "Well, no, I didn’t. Say, how do you make a ghoul?",
+   "pt": "Bom, não, não achei. Me diz, como se faz um necrótico?"
+  },
+  {
+   "i": 139,
+   "n": 462,
+   "som": "",
+   "en": "You know, I just don’t give a flying fuck what made you that ugly. Goodbye.",
+   "pt": "Sabe, eu tô cagando pra o que te deixou tão feio. Tchau."
+  },
+  {
+   "i": 140,
+   "n": 470,
+   "som": "",
+   "en": "Those assholes in Vault City. If anyone’s going to cap us, it’s them. They’re fucking crazed.\r\n Anyone’s not just as fucked up in the head as they are and they want to kill them. I’d watch myself\r\n around them, if I were you.",
+   "pt": "Aqueles babacas de Vault City. Se alguém vai apagar a gente, são eles. Estão completamente pirados. Quem não for tão fodido da cabeça quanto eles, eles querem matar. No seu lugar, eu tomava cuidado perto deles."
+  },
+  {
+   "i": 141,
+   "n": 471,
+   "som": "",
+   "en": "Sounds like good advice. I’ll be careful. Let me ask you something, though.",
+   "pt": "Parece um bom conselho. Vou tomar cuidado. Mas deixa eu te perguntar uma coisa."
+  },
+  {
+   "i": 142,
+   "n": 472,
+   "som": "",
+   "en": "I think they’ve got the right idea. Just a little genetic cleansing. I hope they start with you.\r\n Goodbye.",
+   "pt": "Acho que eles estão certos. Só uma limpezinha genética. Tomara que comecem por você. Tchau."
+  },
+  {
+   "i": 143,
+   "n": 480,
+   "som": "",
+   "en": "‘Bout the only way us ghouls are going to get an even break is when we’re toting a harp of our\r\n own.",
+   "pt": "Acho que o único jeito de nós, necróticos, termos uma chance justa é quando a gente estiver carregando a nossa própria harpa."
+  },
+  {
+   "i": 144,
+   "n": 481,
+   "som": "",
+   "en": "I didn’t know that ghouls were especially musical.",
+   "pt": "Não sabia que necróticos eram tão musicais."
+  },
+  {
+   "i": 145,
+   "n": 482,
+   "som": "",
+   "en": "Oh, I see. Heh, heh. Let me ask you something.",
+   "pt": "Ah, entendi. He, he. Deixa eu te perguntar uma coisa."
+  },
+  {
+   "i": 146,
+   "n": 490,
+   "som": "",
+   "en": "With silver-bells and cockleshells and… Boy, you are dumb, aren’t you? Severe radiation. That’s\r\n how. How do you think? You know, many bombs go boom, flash of light and heat, flesh burns off, but you\r\n don’t-quite-die-type severe radiation?",
+   "pt": "Com sininhos de prata e conchinhas e... Cara, você tem problema mesmo, né? Radiação severa. É assim. Como você acha? Sabe, muita bomba faz bum, clarão de luz e calor, a carne queima e cai, mas você não-morre-de-todo, esse tipo de radiação severa?"
+  },
+  {
+   "i": 147,
+   "n": 491,
+   "som": "",
+   "en": "Uh well, I mean…",
+   "pt": "Ahn, bom, quer dizer..."
+  },
+  {
+   "i": 148,
+   "n": 500,
+   "som": "",
+   "en": "Well, I didn’t think so. Fuck you very much for bringing back all those intensely painful\r\n memories. Asshole. We’re a town of fucking leftovers -— slightly overcooked leftovers.",
+   "pt": "É, bem que eu achei que não. Muito obrigado, vai se foder, por trazer de volta todas essas lembranças tão dolorosas. Babaca. Somos uma cidade de sobras do caralho -- sobras um pouco passadas do ponto."
+  },
+  {
+   "i": 149,
+   "n": 501,
+   "som": "",
+   "en": "I prefer medium-rare myself. Hey, let me ask you something else.",
+   "pt": "Eu prefiro ao ponto para mal. Ei, deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 150,
+   "n": 502,
+   "som": "",
+   "en": "Well, I uh, um. Sorry. I’ll just let you wallow in self-pity, then. Goodbye.",
+   "pt": "Bom, eu, ahn, hum. Desculpa. Então vou te deixar chafurdando em autopiedade. Tchau."
+  },
+  {
+   "i": 151,
+   "n": 510,
+   "som": "",
+   "en": "Well, usually I just pound on the hollow heads of my customers -— sort of like bongos. How the\r\n hell did they ever let you out of your village? You’re a danger to yourself and others.",
+   "pt": "Bom, geralmente eu só batuco na cabeça oca dos meus fregueses -- tipo bongô. Como diabos deixaram você sair da sua aldeia? Você é um perigo pra si e pros outros."
+  },
+  {
+   "i": 152,
+   "n": 511,
+   "som": "",
+   "en": "Bongos?",
+   "pt": "Bongô?"
+  },
+  {
+   "i": 153,
+   "n": 520,
+   "som": "",
+   "en": "You fell out of the stupid tree and hit every damn branch on the way down, didn’t you?",
+   "pt": "Você caiu da árvore da burrice e bateu em tudo quanto é galho na descida, né?"
+  },
+  {
+   "i": 154,
+   "n": 521,
+   "som": "",
+   "en": "Tree? I guess I’m just not hip to your lingo… man. Uh, let me ask you something.",
+   "pt": "Árvore? Acho que não saco a sua gíria... cara. Ahn, deixa eu te perguntar uma coisa."
+  },
+  {
+   "i": 155,
+   "n": 530,
+   "som": "",
+   "en": "Yeah, it’s a head. But it’s not attached to a body. You see, it’s been severed.",
+   "pt": "É, é uma cabeça. Mas não está presa a um corpo. Veja, ela foi decepada."
+  },
+  {
+   "i": 156,
+   "n": 531,
+   "som": "",
+   "en": "A severed head. I see. And this becomes entertaining when?",
+   "pt": "Uma cabeça decepada. Sei. E isso vira diversão quando?"
+  },
+  {
+   "i": 157,
+   "n": 540,
+   "som": "",
+   "en": "Just hold on a minute. This severed head, you see, it’s in Hell. (hah, hah) And it flies around\r\n there, you know, in Hell. And it runs into all kinds of famous people there… (ho, ho, ho)",
+   "pt": "Espera só um minuto. Essa cabeça decepada, veja, está no Inferno. (rá, rá) E ela sai voando por lá, sabe, no Inferno. E topa com tudo quanto é gente famosa lá... (ho, ho, ho)"
+  },
+  {
+   "i": 158,
+   "n": 541,
+   "som": "",
+   "en": "Wait, a severed head is in Hell, and it flies around…doing what?",
+   "pt": "Espera, uma cabeça decepada está no Inferno, e voa por aí... fazendo o quê?"
+  },
+  {
+   "i": 159,
+   "n": 550,
+   "som": "",
+   "en": "Well, it’s doing stuff. (hee, hee) You know. It’s got, things that it wants to do, or maybe\r\n things it's forced to do. The point is, it’s doing stuff, you know, there in Hell. Oh God, (hah, hah,\r\n hah) I just can’t stand it!",
+   "pt": "Bom, está fazendo coisas. (hi, hi) Sabe. Ela tem, coisas que quer fazer, ou talvez coisas que é obrigada a fazer. O lance é que está fazendo coisas, sabe, lá no Inferno. Ai, Deus, (rá, rá, rá) eu não aguento!"
+  },
+  {
+   "i": 160,
+   "n": 551,
+   "som": "",
+   "en": "You kind of obsess about this, don’t you? Hmm. Were you and your mother close? Did you ever have\r\n problems with bed-wetting?",
+   "pt": "Você tem uma certa obsessão com isso, né? Hmm. Você tinha uma boa relação com a sua mãe? Já teve problema de fazer xixi na cama?"
+  },
+  {
+   "i": 161,
+   "n": 560,
+   "som": "",
+   "en": "No, you just don’t understand. It’s all about a severed head. Get it? Heh, heh, heh, It’s funny!\r\n How can you think about a severed head, in Hell of all places, and not laugh?",
+   "pt": "Não, você que não entende. É tudo sobre uma cabeça decepada. Pegou? He, he, he, é engraçado! Como você pensa numa cabeça decepada, justo no Inferno, e não ri?"
+  },
+  {
+   "i": 162,
+   "n": 561,
+   "som": "",
+   "en": "Wooz, I don’t know you very well, and I’m pretty sure I don’t want to. However, I think I can\r\n say, without fear of exaggeration, that you need help. Immediate, competent help. ",
+   "pt": "Wooz, eu não te conheço muito bem, e tenho quase certeza de que nem quero. Mas acho que posso dizer, sem medo de exagerar, que você precisa de ajuda. Ajuda imediata e competente. "
+  },
+  {
+   "i": 163,
+   "n": 562,
+   "som": "",
+   "en": "Oh. I see. Why, yes. Of course; that’s very funny. Heh heh. I just can’t contain my amusement…\r\n But enough enjoyment -- oh, my splitting sides -- I need to ask you something.",
+   "pt": "Ah. Entendi. Ora, sim. Claro; muito engraçado. He, he. Mal consigo conter a graça... Mas chega de diversão -- ai, minha barriga de tanto rir -- preciso te perguntar uma coisa."
+  },
+  {
+   "i": 164,
+   "n": 570,
+   "som": "",
+   "en": "Fuck you! You’re just like all the rest of them. I tell, you it’s hilariously funny. It’s not my\r\n fault that you don’t have a sense of humor.",
+   "pt": "Vai se foder! Você é igual a todo o resto. Tô dizendo, é de morrer de rir. Não é culpa minha você não ter senso de humor."
+  },
+  {
+   "i": 165,
+   "n": 571,
+   "som": "",
+   "en": "You’re right, Wooz. I guess I’m just not as clever as you are. You’re truly a pearl amongst\r\n swine. Now tell me something else.",
+   "pt": "Você tem razão, Wooz. Acho que só não tenho a sua esperteza. Você é mesmo uma pérola entre os porcos. Agora me conta outra coisa."
+  },
+  {
+   "i": 166,
+   "n": 572,
+   "som": "",
+   "en": "I have enough of a sense of humor to recognize the absence of one in others. Goodbye.",
+   "pt": "Eu tenho senso de humor o bastante pra notar a falta dele nos outros. Tchau."
+  },
+  {
+   "i": 167,
+   "n": 600,
+   "som": "",
+   "en": "Are you dumb? I already told you all about Tragic. You must have a really short memory.",
+   "pt": "Você tem problema? Já te contei tudo sobre o Tragic. Você deve ter uma memória bem curta."
+  },
+  {
+   "i": 168,
+   "n": 601,
+   "som": "",
+   "en": "See? I told you it was funny. Is there anything else you need?",
+   "pt": "Viu? Eu disse que era engraçado. Precisa de mais alguma coisa?"
+  },
+  {
+   "i": 169,
+   "n": 700,
+   "som": "",
+   "en": "Are you dumb?",
+   "pt": "Você tem problema?"
+  },
+  {
+   "i": 170,
+   "n": 701,
+   "som": "",
+   "en": "Give me a giant cola!",
+   "pt": "Me dá um refri gigante!"
+  },
+  {
+   "i": 171,
+   "n": 702,
+   "som": "",
+   "en": "I need a ruling on that!",
+   "pt": "Preciso de um juiz nisso!"
+  },
+  {
+   "i": 172,
+   "n": 703,
+   "som": "",
+   "en": "Kick me in the jimmy.",
+   "pt": "Me chuta no saco."
+  },
+  {
+   "i": 173,
+   "n": 704,
+   "som": "",
+   "en": "Hi, shills.",
+   "pt": "Oi, vendidos."
+  },
+  {
+   "i": 174,
+   "n": 705,
+   "som": "",
+   "en": "Fuck you.",
+   "pt": "Vai se foder."
+  },
+  {
+   "i": 175,
+   "n": 706,
+   "som": "",
+   "en": "I wouldn't shit you on this one.",
+   "pt": "Dessa vez eu não ia te zoar."
+  },
+  {
+   "i": 176,
+   "n": 707,
+   "som": "",
+   "en": "Let's play Tragic.",
+   "pt": "Vamos jogar Tragic."
+  },
+  {
+   "i": 177,
+   "n": 708,
+   "som": "",
+   "en": "I am the worst Tragic player in the world.",
+   "pt": "Eu sou o pior jogador de Tragic do mundo."
+  },
+  {
+   "i": 178,
+   "n": 709,
+   "som": "",
+   "en": "STRONG!",
+   "pt": "FORTE!"
+  },
+  {
+   "i": 179,
+   "n": 710,
+   "som": "",
+   "en": "I suck at all games.",
+   "pt": "Sou péssimo em tudo quanto é jogo."
+  },
+  {
+   "i": 180,
+   "n": 711,
+   "som": "",
+   "en": "I am the dumbest person I've ever met.",
+   "pt": "Eu sou a pessoa mais burra que já conheci."
+  },
+  {
+   "i": 181,
+   "n": 712,
+   "som": "",
+   "en": "HATE!!!",
+   "pt": "ÓDIO!!!"
+  },
+  {
+   "i": 182,
+   "n": 713,
+   "som": "",
+   "en": "Where's the horde a' short women?",
+   "pt": "Cadê a horda de mulher baixinha?"
+  },
+  {
+   "i": 183,
+   "n": 714,
+   "som": "",
+   "en": "Ever seen a grown man NAKED?!",
+   "pt": "Já viu um homem adulto PELADO?!"
+  }
+ ]
+}

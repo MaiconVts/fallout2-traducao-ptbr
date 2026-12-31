@@ -1,0 +1,425 @@
+{
+ "arquivo": "DIALOG/DCRNSLVR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a tough, middle aged slaver.",
+   "pt": "Você vê um escravagista durão, de meia-idade."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see slaver with a large scar on his face.",
+   "pt": "Você vê um escravagista com uma cicatriz grande no rosto."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a rather large slaver.",
+   "pt": "Você vê um escravagista bem grande."
+  },
+  {
+   "i": 3,
+   "n": 150,
+   "som": "",
+   "en": "There's a slaver who seems to enjoy his work.",
+   "pt": "Ali está um escravagista que parece gostar do que faz."
+  },
+  {
+   "i": 4,
+   "n": 151,
+   "som": "",
+   "en": "This slaver seems to be very strong but not to bright.",
+   "pt": "Este escravagista parece ser muito forte, mas não muito esperto."
+  },
+  {
+   "i": 5,
+   "n": 152,
+   "som": "",
+   "en": "This slaver seems to be well-armed, like the others.",
+   "pt": "Este escravagista parece bem armado, como os outros."
+  },
+  {
+   "i": 6,
+   "n": 225,
+   "som": "",
+   "en": "Let's get em.",
+   "pt": "Vamos pegar eles."
+  },
+  {
+   "i": 7,
+   "n": 226,
+   "som": "",
+   "en": "Only kill the hostile ones.",
+   "pt": "Só mate os hostis."
+  },
+  {
+   "i": 8,
+   "n": 227,
+   "som": "",
+   "en": "Lead the way; we're right behind you.",
+   "pt": "Vá na frente; estamos logo atrás."
+  },
+  {
+   "i": 9,
+   "n": 228,
+   "som": "",
+   "en": "Only take out the hostile ones- the others are our pay.",
+   "pt": "Só derrube os hostis - os outros são o nosso pagamento."
+  },
+  {
+   "i": 10,
+   "n": 229,
+   "som": "",
+   "en": "I'm ready to split some heads.",
+   "pt": "Estou doido pra rachar umas cabeças."
+  },
+  {
+   "i": 11,
+   "n": 230,
+   "som": "",
+   "en": "Where they at? You see em?",
+   "pt": "Cadê eles? Está vendo?"
+  },
+  {
+   "i": 12,
+   "n": 235,
+   "som": "",
+   "en": "It's not time to leave yet.",
+   "pt": "Ainda não está na hora de ir."
+  },
+  {
+   "i": 13,
+   "n": 236,
+   "som": "",
+   "en": "Get the last of the hostile ones.",
+   "pt": "Pegue o resto dos hostis."
+  },
+  {
+   "i": 14,
+   "n": 237,
+   "som": "",
+   "en": "Leave the unarmed ones alone. Get the others.",
+   "pt": "Deixe os desarmados em paz. Pegue os outros."
+  },
+  {
+   "i": 15,
+   "n": 238,
+   "som": "",
+   "en": "There's still some more bloodshed waiting for us.",
+   "pt": "Ainda tem mais sangue esperando a gente."
+  },
+  {
+   "i": 16,
+   "n": 245,
+   "som": "",
+   "en": "That was a horrible run.",
+   "pt": "Que corrida horrível."
+  },
+  {
+   "i": 17,
+   "n": 246,
+   "som": "",
+   "en": "This was hardly worth it. We didn't get shit.",
+   "pt": "Quase nem valeu a pena. Não pegamos porra nenhuma."
+  },
+  {
+   "i": 18,
+   "n": 247,
+   "som": "",
+   "en": "Next time, only take out the hostile ones. This isn't all fun and games.",
+   "pt": "Da próxima vez, só derrube os hostis. Isso aqui não é brincadeira."
+  },
+  {
+   "i": 19,
+   "n": 248,
+   "som": "",
+   "en": "Metzger's going to be pissed.",
+   "pt": "O Metzger vai ficar puto."
+  },
+  {
+   "i": 20,
+   "n": 255,
+   "som": "",
+   "en": "Not bad -- but next time, leave the unarmed ones alone if you want us to get paid.",
+   "pt": "Nada mau -- mas da próxima vez, deixe os desarmados em paz se quiser que a gente receba."
+  },
+  {
+   "i": 21,
+   "n": 256,
+   "som": "",
+   "en": "That wasn't that bad. We got some decent slaves out of this.",
+   "pt": "Até que não foi tão ruim. Conseguimos uns escravos decentes."
+  },
+  {
+   "i": 22,
+   "n": 257,
+   "som": "",
+   "en": "I've seen better, but at least we'll get paid.",
+   "pt": "Já vi melhor, mas pelo menos vamos receber."
+  },
+  {
+   "i": 23,
+   "n": 265,
+   "som": "",
+   "en": "Hey, we did pretty good. We almost got them all.",
+   "pt": "Ei, até que a gente foi bem. Pegamos quase todos."
+  },
+  {
+   "i": 24,
+   "n": 266,
+   "som": "",
+   "en": "Thanks for your help.",
+   "pt": "Valeu pela ajuda."
+  },
+  {
+   "i": 25,
+   "n": 267,
+   "som": "",
+   "en": "Good job. The pay for this run should be nice.",
+   "pt": "Bom trabalho. O pagamento desta corrida vai ser bom."
+  },
+  {
+   "i": 26,
+   "n": 268,
+   "som": "",
+   "en": "That was fun and we should get a good cash out.",
+   "pt": "Foi divertido e a grana deve ser boa."
+  },
+  {
+   "i": 27,
+   "n": 275,
+   "som": "",
+   "en": "We kicked some serious ass. Metzger better give us a big bonus.",
+   "pt": "Demos um belo pau neles. O Metzger tem que pagar um bônus gordo."
+  },
+  {
+   "i": 28,
+   "n": 276,
+   "som": "",
+   "en": "That was perfect! I'm going to get so shit-faced tonight.",
+   "pt": "Foi perfeito! Hoje vou encher a cara até cair."
+  },
+  {
+   "i": 29,
+   "n": 277,
+   "som": "",
+   "en": "Fuck'n A. We kicked ass.",
+   "pt": "É isso aí, porra. Arrebentamos."
+  },
+  {
+   "i": 30,
+   "n": 278,
+   "som": "",
+   "en": "That's the way to do it!",
+   "pt": "É assim que se faz!"
+  },
+  {
+   "i": 31,
+   "n": 285,
+   "som": "",
+   "en": "Where they at?",
+   "pt": "Cadê eles?"
+  },
+  {
+   "i": 32,
+   "n": 286,
+   "som": "",
+   "en": "I'm gonna get me some lovin'.",
+   "pt": "Vou arranjar um amorzinho."
+  },
+  {
+   "i": 33,
+   "n": 287,
+   "som": "",
+   "en": "I bet I'll get more kills than you this time.",
+   "pt": "Aposto que desta vez eu mato mais que você."
+  },
+  {
+   "i": 34,
+   "n": 288,
+   "som": "",
+   "en": "Here, kitty, kitty, kitty.",
+   "pt": "Aqui, gatinho, gatinho, gatinho."
+  },
+  {
+   "i": 35,
+   "n": 295,
+   "som": "",
+   "en": "The rest of you are dead; you just don't know it yet.",
+   "pt": "O resto de vocês já morreu; só não sabe ainda."
+  },
+  {
+   "i": 36,
+   "n": 296,
+   "som": "",
+   "en": "You can't hide from us!",
+   "pt": "Não dá pra se esconder da gente!"
+  },
+  {
+   "i": 37,
+   "n": 297,
+   "som": "",
+   "en": "Come out, or I'll blow your fucking head off.",
+   "pt": "Saia daí, ou eu estouro a porra da sua cabeça."
+  },
+  {
+   "i": 38,
+   "n": 298,
+   "som": "",
+   "en": "Ah, that was good! Where are the rest of them?",
+   "pt": "Ah, essa foi boa! Cadê o resto deles?"
+  },
+  {
+   "i": 39,
+   "n": 305,
+   "som": "",
+   "en": "Shit.",
+   "pt": "Merda."
+  },
+  {
+   "i": 40,
+   "n": 306,
+   "som": "",
+   "en": "That sucked.",
+   "pt": "Que bosta."
+  },
+  {
+   "i": 41,
+   "n": 307,
+   "som": "",
+   "en": "Damn it.",
+   "pt": "Droga."
+  },
+  {
+   "i": 42,
+   "n": 308,
+   "som": "",
+   "en": "We better not do that again.",
+   "pt": "É melhor a gente não fazer isso de novo."
+  },
+  {
+   "i": 43,
+   "n": 309,
+   "som": "",
+   "en": "Fuck... and I was going to drink up tonight.",
+   "pt": "Porra... e eu que ia encher a cara hoje."
+  },
+  {
+   "i": 44,
+   "n": 310,
+   "som": "",
+   "en": "Let's just get out of here. This fucking sucks.",
+   "pt": "Vamos embora daqui. Que merda do caralho."
+  },
+  {
+   "i": 45,
+   "n": 320,
+   "som": "",
+   "en": "Not bad.",
+   "pt": "Nada mau."
+  },
+  {
+   "i": 46,
+   "n": 321,
+   "som": "",
+   "en": "Hope we got enough. I need to replenish my jet supply.",
+   "pt": "Espero que a gente tenha pegado o bastante. Preciso repor meu estoque de jet."
+  },
+  {
+   "i": 47,
+   "n": 322,
+   "som": "",
+   "en": "Let's go.",
+   "pt": "Vamos."
+  },
+  {
+   "i": 48,
+   "n": 323,
+   "som": "",
+   "en": "I've seen better, but money's money.",
+   "pt": "Já vi melhor, mas dinheiro é dinheiro."
+  },
+  {
+   "i": 49,
+   "n": 324,
+   "som": "",
+   "en": "Metzger should be fine with these.",
+   "pt": "O Metzger não vai reclamar destes."
+  },
+  {
+   "i": 50,
+   "n": 325,
+   "som": "",
+   "en": "Pretty good.",
+   "pt": "Muito bom."
+  },
+  {
+   "i": 51,
+   "n": 326,
+   "som": "",
+   "en": "Hurry up. Let's beat it.",
+   "pt": "Anda logo. Vamos vazar."
+  },
+  {
+   "i": 52,
+   "n": 327,
+   "som": "",
+   "en": "This should do just fine.",
+   "pt": "Isso aqui dá e sobra."
+  },
+  {
+   "i": 53,
+   "n": 328,
+   "som": "",
+   "en": "Nice haul.",
+   "pt": "Bela pescaria."
+  },
+  {
+   "i": 54,
+   "n": 329,
+   "som": "",
+   "en": "Let's go. I want my money.",
+   "pt": "Vamos. Quero a minha grana."
+  },
+  {
+   "i": 55,
+   "n": 335,
+   "som": "",
+   "en": "Bonus time!",
+   "pt": "Hora do bônus!"
+  },
+  {
+   "i": 56,
+   "n": 336,
+   "som": "",
+   "en": "Kickass.",
+   "pt": "Irado."
+  },
+  {
+   "i": 57,
+   "n": 337,
+   "som": "",
+   "en": "Round them up and let's get going.",
+   "pt": "Junte todo mundo e vamos embora."
+  },
+  {
+   "i": 58,
+   "n": 338,
+   "som": "",
+   "en": "Stop fuck'n around. Let's go.",
+   "pt": "Pare de enrolar. Vamos."
+  },
+  {
+   "i": 59,
+   "n": 339,
+   "som": "",
+   "en": "Damn, this run looks sweet.",
+   "pt": "Cacete, essa corrida está uma beleza."
+  }
+ ]
+}

@@ -1,0 +1,838 @@
+{
+ "arquivo": "DIALOG/KCTORR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a very large man covered in dust with a small smile and a blank look on his face.",
+   "pt": "Você vê um homem muito grande, coberto de poeira, com um sorrisinho e um olhar vazio no rosto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Torr Buckner, the town simpleton.",
+   "pt": "Você vê Torr Buckner, o bobo da cidade."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a large, muscular man in dirty clothing, covered with dirt and dust,\r\n with a beatific smile upon his face.",
+   "pt": "Você vê um homem grande e musculoso, de roupa suja, coberto de terra e poeira, com um sorriso de beatitude no rosto."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "You bad. You hurt Torr. Go away now!",
+   "pt": "Você fazê maldade. Você machuca Torr. Vai embora agora!"
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "Go bad person! No hurt Torr.",
+   "pt": "Vai, gente ruim! Não machuca Torr."
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "Owwww! Go away!",
+   "pt": "Aiiiii! Vai embora!"
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "Stop hurt Torr.",
+   "pt": "Para machucá Torr."
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "Torr good. No hurt Torr",
+   "pt": "Torr bonzinho. Não machuca Torr"
+  },
+  {
+   "i": 8,
+   "n": 115,
+   "som": "",
+   "en": "Torr hurt. Bad mans! Bad mans go away!",
+   "pt": "Torr machucado. Gente ruim! Gente ruim vai embora!"
+  },
+  {
+   "i": 9,
+   "n": 120,
+   "som": "",
+   "en": "Torr help! (Please help me. There’s some sort of creature preventing me from escaping from this\r\n place.)",
+   "pt": "Torr ajuda! (Por favor, me ajude. Tem um tipo de criatura que não me deixa escapar deste lugar.)"
+  },
+  {
+   "i": 10,
+   "n": 121,
+   "som": "",
+   "en": "Torr help!",
+   "pt": "Torr ajuda!"
+  },
+  {
+   "i": 11,
+   "n": 122,
+   "som": "",
+   "en": " Torr Help. (I’m coming to help you, Torr. Just hold on a bit longer!)",
+   "pt": " Torr Ajuda. (Estou indo te ajudar, Torr. Só aguenta mais um pouco!)"
+  },
+  {
+   "i": 12,
+   "n": 123,
+   "som": "",
+   "en": "I’m trying to help you, Torr.",
+   "pt": "Estou tentando te ajudar, Torr."
+  },
+  {
+   "i": 13,
+   "n": 130,
+   "som": "",
+   "en": "Squea Squea bad! Hep Torr! (Watch out for the Spirit that Walks! We can talk after you get me\r\n out of here.)",
+   "pt": "Cuí Cuí mau! Juda Torr! (Cuidado com o Espírito que Anda! A gente conversa depois que você me tirar daqui.)"
+  },
+  {
+   "i": 14,
+   "n": 131,
+   "som": "",
+   "en": "Squea Squea! Ack! Spirit Bad! Hep Torr! Torr go now!",
+   "pt": "Cuí Cuí! Aaai! Espírito Mau! Juda Torr! Torr vai agora!"
+  },
+  {
+   "i": 15,
+   "n": 132,
+   "som": "",
+   "en": "Ook Torr. (Sound thinking, Torr. Let’s get out of here.)",
+   "pt": "Uc Torr. (Bem pensado, Torr. Vamos sair daqui.)"
+  },
+  {
+   "i": 16,
+   "n": 133,
+   "som": "",
+   "en": "We can talk later. Let’s just get out of here now.",
+   "pt": "A gente conversa depois. Vamos só sair daqui agora."
+  },
+  {
+   "i": 17,
+   "n": 140,
+   "som": "",
+   "en": "Me Torr (I’m Torr. Can I help you with anything?)",
+   "pt": "Eu Torr (Eu sou o Torr. Posso te ajudar em alguma coisa?)"
+  },
+  {
+   "i": 18,
+   "n": 141,
+   "som": "",
+   "en": "Me Torr",
+   "pt": "Eu Torr"
+  },
+  {
+   "i": 19,
+   "n": 142,
+   "som": "",
+   "en": "You Torr (Hello, Torr. I do have a few questions for you.)",
+   "pt": "Você Torr (Olá, Torr. Tenho umas perguntas pra você.)"
+  },
+  {
+   "i": 20,
+   "n": 143,
+   "som": "",
+   "en": "Nice to meet you, Torr. Anything interesting happening here lately?",
+   "pt": "Prazer, Torr. Alguma coisa interessante acontecendo por aqui?"
+  },
+  {
+   "i": 21,
+   "n": 150,
+   "som": "",
+   "en": "Me guard moo-moos from bugmen. (I guard our family’s brahmin herd from ferocious nocturnal\r\n attacks by bipedal, carapaced creatures that I call bugmen.)",
+   "pt": "Eu guarda mu-mu de homi-inseto. (Eu protejo o rebanho de brahmin da nossa família contra ferozes ataques noturnos de criaturas bípedes e carapaçudas que chamo de homens-inseto.)"
+  },
+  {
+   "i": 22,
+   "n": 151,
+   "som": "",
+   "en": "Me guard moo-moos from bugmen.",
+   "pt": "Eu guarda mu-mu de homi-inseto."
+  },
+  {
+   "i": 23,
+   "n": 152,
+   "som": "",
+   "en": "Gugmen? (Bugmen? Well, that seems an appropriate appellation from your description. Tell me\r\n more about that.)",
+   "pt": "Ominseto? (Homens-inseto? Bom, pela sua descrição parece um nome bem apropriado. Me conte mais sobre isso.)"
+  },
+  {
+   "i": 24,
+   "n": 153,
+   "som": "",
+   "en": "Bugmen?",
+   "pt": "Homi-inseto?"
+  },
+  {
+   "i": 25,
+   "n": 160,
+   "som": "",
+   "en": "Bugmen take moo-moos at night. Torr scared! Hep Torr? (Well, as I said, they are nocturnal in\r\n their feeding habits. I sure could use some assistance in guarding the grahmin. Will you kill any\r\n bugmen that you see near the brahmin?)",
+   "pt": "Homi-inseto leva mu-mu de noite. Torr com medo! Juda Torr? (Bom, como eu disse, eles têm hábitos alimentares noturnos. Uma ajuda pra vigiar os brahmin cairia muito bem. Você mataria qualquer homem-inseto que visse perto dos brahmin?)"
+  },
+  {
+   "i": 26,
+   "n": 161,
+   "som": "",
+   "en": "Bugmen take moo-moos at night. Torr scared! Hep Torr?",
+   "pt": "Homi-inseto leva mu-mu de noite. Torr com medo! Juda Torr?"
+  },
+  {
+   "i": 27,
+   "n": 162,
+   "som": "",
+   "en": "Hep Torr hep moo-moo. (Yes, of course I’ll help you fend of the predation of your family’s\r\n brahmin by these nefarious bugmen.)",
+   "pt": "Juda Torr juda mu-mu. (Sim, claro que vou te ajudar a defender os brahmin da sua família da predação desses nefastos homens-inseto.)"
+  },
+  {
+   "i": 28,
+   "n": 163,
+   "som": "",
+   "en": "Bugmen bad. No hep Torr. (Hmm, I don’t think I can help you with the bugmen just now, Torr.\r\n But I do wish you the very best of luck with them. Goodbye.)",
+   "pt": "Homi-inseto mau. Não juda Torr. (Hmm, acho que não posso te ajudar com os homens-inseto agora, Torr. Mas te desejo toda a sorte do mundo com eles. Adeus.)"
+  },
+  {
+   "i": 29,
+   "n": 164,
+   "som": "",
+   "en": "Uh...sure, Torr. I can help you guard the brahmin.",
+   "pt": "Ahn... claro, Torr. Posso te ajudar a vigiar os brahmin."
+  },
+  {
+   "i": 30,
+   "n": 165,
+   "som": "",
+   "en": "I can’t (shaking head at Torr) help you with that. Goodbye.",
+   "pt": "Não posso (balança a cabeça pro Torr) te ajudar com isso. Adeus."
+  },
+  {
+   "i": 31,
+   "n": 166,
+   "som": "",
+   "en": "Traygu Oo? (Before we get into that Torr, do you know of a trader that lives here in town?)",
+   "pt": "Mercadô Uu? (Antes de entrar nesse assunto, Torr, você sabe de algum comerciante que mora aqui na cidade?)"
+  },
+  {
+   "i": 32,
+   "n": 170,
+   "som": "",
+   "en": "You hep Torr. Moo-moos field (points east of here) dark yes? (smiles) (Thanks for your\r\n assistance. I can really use your help tonight.)",
+   "pt": "Você juda Torr. Pasto de mu-mu (aponta pro leste) no escuro, sim? (sorri) (Obrigado pela assistência. Sua ajuda vai ser muito útil esta noite.)"
+  },
+  {
+   "i": 33,
+   "n": 171,
+   "som": "",
+   "en": "You hep Torr. Moo-moos field. (points east of here) dark yes? (smiles)",
+   "pt": "Você juda Torr. Pasto de mu-mu. (aponta pro leste) no escuro, sim? (sorri)"
+  },
+  {
+   "i": 34,
+   "n": 172,
+   "som": "",
+   "en": " Hep Torr. (I’ll meet you in the pasture to the east of downtown at sunset.)",
+   "pt": " Juda Torr. (Te encontro no pasto a leste do centro quando o sol se pôr.)"
+  },
+  {
+   "i": 35,
+   "n": 173,
+   "som": "",
+   "en": "Torr? (I’ll help you guard your brahmin, but I have some other questions for you, as well.)",
+   "pt": "Torr? (Vou te ajudar a vigiar os seus brahmin, mas também tenho outras perguntas pra você.)"
+  },
+  {
+   "i": 36,
+   "n": 174,
+   "som": "",
+   "en": "I’ll help you guard the Brahmin tonight, Torr. See you in the pasture east of town, right around\r\n sunset. Goodbye.",
+   "pt": "Vou te ajudar a vigiar os brahmin esta noite, Torr. Te vejo no pasto a leste da cidade, lá pelo pôr do sol. Adeus."
+  },
+  {
+   "i": 37,
+   "n": 175,
+   "som": "",
+   "en": "I can’t help you guard the brahmin tonight, Torr. Goodbye.",
+   "pt": "Não posso te ajudar a vigiar os brahmin esta noite, Torr. Adeus."
+  },
+  {
+   "i": 38,
+   "n": 180,
+   "som": "",
+   "en": "Torr tell? (What would you like to know, my friend?)",
+   "pt": "Torr contá? (O que você gostaria de saber, amizade?)"
+  },
+  {
+   "i": 39,
+   "n": 181,
+   "som": "",
+   "en": " here! (Tell me what’s going on around here.)",
+   "pt": " aqui! (Me conta o que acontece por aqui.)"
+  },
+  {
+   "i": 40,
+   "n": 182,
+   "som": "",
+   "en": " Zzzzzzz. Ook? (I need a place to stay, please.)",
+   "pt": " Zzzzzzz. Uc? (Preciso de um lugar pra ficar, por favor.)"
+  },
+  {
+   "i": 41,
+   "n": 183,
+   "som": "",
+   "en": "Want! (you point at things)(Where can I barter?)",
+   "pt": "Qué! (você aponta pras coisas)(Onde posso fazer trocas?)"
+  },
+  {
+   "i": 42,
+   "n": 184,
+   "som": "",
+   "en": "Bar-ba Eden? (Have you ever heard of a Garden of Eden Creation Kit?)",
+   "pt": "Bar-ba Éden? (Você já ouviu falar de um Gerador do Éden Contido em Kit?)"
+  },
+  {
+   "i": 43,
+   "n": 185,
+   "som": "",
+   "en": "Go Torr. (That’s all I need to know for now. Goodbye, Torr.)",
+   "pt": "Vai Torr. (Por agora é tudo que preciso saber. Adeus, Torr.)"
+  },
+  {
+   "i": 44,
+   "n": 190,
+   "som": "",
+   "en": "Ook! Ugmen, Ulik ribal, Smiley mook. (Well, there’s my bugmen problem. Then there’s Sulik, the\r\n tribal, that my mom is making work off a debt -— I think sis is in love with him. Mom’s boyfriend,\r\n a fellow named Smiley, is missing someplace out to the west. Quite exciting here, lately.)",
+   "pt": "Uc! Ominseto, Ulik ribal, Smiley muco. (Bom, tem o meu problema dos homens-inseto. Depois tem o Sulik, o tribal, que minha mãe botou pra trabalhar pra pagar uma dívida -- acho que a mana está apaixonada por ele. O namorado da mãe, um sujeito chamado Smiley, está desaparecido em algum lugar lá pro oeste. Bem agitado por aqui, ultimamente.)"
+  },
+  {
+   "i": 45,
+   "n": 191,
+   "som": "",
+   "en": "Torr? (There is a lot going on here. Let me ask you something else.)",
+   "pt": "Torr? (Tem muita coisa acontecendo aqui. Deixa eu perguntar outra coisa.)"
+  },
+  {
+   "i": 46,
+   "n": 192,
+   "som": "",
+   "en": "Ook! (That’s enough information for now. Goodbye.)",
+   "pt": "Uc! (Já é informação suficiente por agora. Adeus.)"
+  },
+  {
+   "i": 47,
+   "n": 200,
+   "som": "",
+   "en": "Zzzzz? Torr Zzzzz. (Well, you’re welcome to sleep in my room -— no charge.)",
+   "pt": "Zzzzz? Torr Zzzzz. (Ora, pode dormir no meu quarto -- sem cobrar nada.)"
+  },
+  {
+   "i": 48,
+   "n": 201,
+   "som": "",
+   "en": "Torr Zzzzzz? (You’ll let me stay with you? That’s very generous of you; I’ll take you up on that\r\n right now. I’m all done in. Thanks.)",
+   "pt": "Torr Zzzzzz? (Você vai me deixar ficar com você? É muita generosidade; vou aceitar agora mesmo. Estou um caco. Valeu.)"
+  },
+  {
+   "i": 49,
+   "n": 202,
+   "som": "",
+   "en": "Zzzzz? (I don’t think I need to sleep right now. Maybe another time. I do have some other\r\n questions for you, though.)",
+   "pt": "Zzzzz? (Acho que não preciso dormir agora. Quem sabe outra hora. Mas tenho outras perguntas pra você.)"
+  },
+  {
+   "i": 50,
+   "n": 203,
+   "som": "",
+   "en": "Zzzzz No Torr. (I don’t really want to sleep now. Thanks for your generous offer, though.\r\n Goodbye for now, my friend.)",
+   "pt": "Zzzzz Não Torr. (Não quero mesmo dormir agora. Mas valeu pela generosa oferta. Adeus por enquanto, amizade.)"
+  },
+  {
+   "i": 51,
+   "n": 210,
+   "som": "",
+   "en": "Uckner! Zoogy (I think you’ll get the best prices right here at my family’s place. You’ll only\r\n get laughed at in the Golden Gecko.)",
+   "pt": "Uqui! Zugi (Acho que você vai conseguir os melhores preços aqui mesmo, na casa da minha família. No Golden Gecko só vão rir de você.)"
+  },
+  {
+   "i": 52,
+   "n": 211,
+   "som": "",
+   "en": "Uckner Zoogy? (Thanks. I’ll do my shopping here. Let me ask you something else.)",
+   "pt": "Uqui Zugi? (Valeu. Vou fazer minhas compras aqui. Deixa eu perguntar outra coisa.)"
+  },
+  {
+   "i": 53,
+   "n": 212,
+   "som": "",
+   "en": "Zoogy no. (Good advice. I don’t think I need anything else right now, though. Goodbye.)",
+   "pt": "Zugi não. (Bom conselho. Mas acho que não preciso de mais nada agora. Adeus.)"
+  },
+  {
+   "i": 54,
+   "n": 220,
+   "som": "",
+   "en": "Jeannie? Gick Vic (So you want a GECK, huh? Weren’t those originally issued to vaults? I don’t\r\n know where you’d find one, but if anyone does it would be Vic, the trader. He specializes in prewar\r\n things. He lives in the northeast part of Klamath.)",
+   "pt": "Gequi? Gic Vic (Então você quer um GECK, é? Eles não eram entregues originalmente aos refúgios? Não sei onde você acharia um, mas se alguém sabe é o Vic, o comerciante. Ele é especialista em coisas de antes da guerra. Mora na parte nordeste de Klamath.)"
+  },
+  {
+   "i": 55,
+   "n": 221,
+   "som": "",
+   "en": "Bellows, Gick Vic?  (Thanks for the low down on that. I’ll have to give Vic a try. Let me ask\r\n you something else.)",
+   "pt": "Belos, Gic Vic? (Valeu pela dica. Vou ter que procurar o Vic. Deixa eu perguntar outra coisa.)"
+  },
+  {
+   "i": 56,
+   "n": 222,
+   "som": "",
+   "en": "Roger? Gick Vic, Haji! (Thanks; I think I’ll go look for him now. Goodbye.)",
+   "pt": "Rogê! Gic Vic, Aji! (Valeu; acho que vou procurar o Vic agora. Adeus.)"
+  },
+  {
+   "i": 57,
+   "n": 229,
+   "som": "",
+   "en": "Torr like ",
+   "pt": "Torr gosta "
+  },
+  {
+   "i": 58,
+   "n": 230,
+   "som": "",
+   "en": ". Torr thank. Bugmen bad, no let bugmen eat moo-moos! (Thanks so much for helping me out. These\r\n bugmen give me the creeping willies. I hope we can keep any brahmin from being lost.)",
+   "pt": ". Torr brigado. Homi-inseto mau, não deixa homi-inseto comê mu-mu! (Muito obrigado por me ajudar. Esses homens-inseto me dão calafrios. Espero que a gente não perca nenhum brahmin.)"
+  },
+  {
+   "i": 59,
+   "n": 231,
+   "som": "",
+   "en": ". Torr thank. Bugmen bad, no let bugmen eat moo-moos!",
+   "pt": ". Torr brigado. Homi-inseto mau, não deixa homi-inseto comê mu-mu!"
+  },
+  {
+   "i": 60,
+   "n": 232,
+   "som": "",
+   "en": "Torr. (I’m sure that they won’t take your brahmin if we’re both here.)",
+   "pt": "Torr. (Com certeza eles não vão levar os seus brahmin se nós dois estivermos aqui.)"
+  },
+  {
+   "i": 61,
+   "n": 233,
+   "som": "",
+   "en": "I hope we can put a stop to these things attacking your moo-moos. Uh, I mean brahmin. I don’t\r\n think anything would attack with both of us here.",
+   "pt": "Espero que a gente consiga dar um fim nesses bichos que atacam os seus mu-mus. Ahn, quer dizer, brahmin. Acho que nada vai atacar com nós dois aqui."
+  },
+  {
+   "i": 62,
+   "n": 234,
+   "som": "",
+   "en": "Actually, I’m here to warn you. I saw some Bugmen just on the other side of that rock. As a\r\n friend, I’ll watch the moo-moos for you, while you run for help.",
+   "pt": "Na verdade, vim te avisar. Vi uns homens-inseto logo do outro lado daquela pedra. Como prova de amizade, eu cuido dos mu-mus pra você enquanto você corre atrás de ajuda."
+  },
+  {
+   "i": 63,
+   "n": 240,
+   "som": "",
+   "en": "Ook? Hep moo-moos hep Torr? No bugmen! Bugmen bad! (Are you here to help me guard the brahmin\r\n from the assault of the Bugmen?)",
+   "pt": "Uc? Juda mu-mu juda Torr? Não homi-inseto! Homi-inseto mau! (Você está aqui pra me ajudar a proteger os brahmin do ataque dos homens-inseto?)"
+  },
+  {
+   "i": 64,
+   "n": 241,
+   "som": "",
+   "en": "Ook? Hep moo-moos hep Torr? No bugmen! Bugmen bad!",
+   "pt": "Uc? Juda mu-mu juda Torr? Não homi-inseto! Homi-inseto mau!"
+  },
+  {
+   "i": 65,
+   "n": 242,
+   "som": "",
+   "en": " hep moo-moos hep Torr (Yes, I’m here to help you guard the brahmin against the bugmen. They\r\n won’t get one of them with the two of us on the job.)",
+   "pt": " juda mu-mu juda Torr (Sim, estou aqui pra te ajudar a proteger os brahmin contra os homens-inseto. Com nós dois no serviço, não vão pegar nem unzinho.)"
+  },
+  {
+   "i": 66,
+   "n": 243,
+   "som": "",
+   "en": "No hep. (I’m sorry, I’m just wandering around. I’m not really here to help you. Goodbye.)",
+   "pt": "Não juda. (Desculpa, só estou zanzando por aí. Não vim de verdade te ajudar. Adeus.)"
+  },
+  {
+   "i": 67,
+   "n": 244,
+   "som": "",
+   "en": "Uh, yes; I’m here to help you guard the brahmin -- that is, the moo-moos -- from the bugmen.",
+   "pt": "Ahn, sim; estou aqui pra te ajudar a proteger os brahmin -- quer dizer, os mu-mus -- dos homens-inseto."
+  },
+  {
+   "i": 68,
+   "n": 245,
+   "som": "",
+   "en": "Actually, I’m here to warn you. I saw some bugmen just on the other side of that rock. As a\r\n friend, I’ll watch the moo-moos for you, while you run for help.",
+   "pt": "Na verdade, vim te avisar. Vi uns homens-inseto logo do outro lado daquela pedra. Como prova de amizade, eu cuido dos mu-mus pra você enquanto você corre atrás de ajuda."
+  },
+  {
+   "i": 69,
+   "n": 246,
+   "som": "",
+   "en": "Sorry, Torr. I’m too busy to stand around with a bunch of brahmin, whether they’ve got two legs\r\n or four.",
+   "pt": "Foi mal, Torr. Tenho coisa demais pra fazer pra ficar aqui parado com um bando de brahmin, tenham eles duas pernas ou quatro."
+  },
+  {
+   "i": 70,
+   "n": 249,
+   "som": "",
+   "en": "Torr love ",
+   "pt": "Torr ama "
+  },
+  {
+   "i": 71,
+   "n": 250,
+   "som": "",
+   "en": ". Torr love ma. Torr love fa. (I’m so happy you found me. I was really thinking that I was\r\n going to buy the farm that time.)",
+   "pt": ". Torr ama mã. Torr ama pá. (Que alegria você ter me achado. Achei mesmo que dessa vez eu ia bater as botas.)"
+  },
+  {
+   "i": 72,
+   "n": 251,
+   "som": "",
+   "en": ". Torr love ma. Torr love fa.",
+   "pt": ". Torr ama mã. Torr ama pá."
+  },
+  {
+   "i": 73,
+   "n": 252,
+   "som": "",
+   "en": "Torr good. (It wasn’t anything, really. I’m sure you’d have done the same for me. Let me ask\r\n you something, though.)",
+   "pt": "Torr bom. (Não foi nada, de verdade. Tenho certeza de que você faria o mesmo por mim. Mas deixa eu te perguntar uma coisa.)"
+  },
+  {
+   "i": 74,
+   "n": 253,
+   "som": "",
+   "en": "Torr heh, heh, heh. (Well, you looked pretty funny there, stranded by that automaton. Just be\r\n more careful next time. Goodbye.)",
+   "pt": "Torr he, he, he. (Olha, você estava bem engraçado ali, encurralado por aquele autômato. Só toma mais cuidado da próxima vez. Adeus.)"
+  },
+  {
+   "i": 75,
+   "n": 254,
+   "som": "",
+   "en": "Torr, you be careful now, okay? Okay, then. Goodbye, Torr.",
+   "pt": "Torr, agora toma cuidado, tá? Então tá. Adeus, Torr."
+  },
+  {
+   "i": 76,
+   "n": 255,
+   "som": "",
+   "en": "You have no idea what I’m saying, do you? You stupid moron. You almost got me killed. Goodbye,\r\n and good riddance.",
+   "pt": "Você não faz ideia do que estou dizendo, faz? Sua anta. Você quase me matou. Adeus, e já vai tarde."
+  },
+  {
+   "i": 77,
+   "n": 260,
+   "som": "",
+   "en": "Bugmen bad. Torr scared.",
+   "pt": "Homi-inseto mau. Torr com medo."
+  },
+  {
+   "i": 78,
+   "n": 261,
+   "som": "",
+   "en": "Torr see bugmen hurt moo-moo.",
+   "pt": "Torr vê homi-inseto machucá mu-mu."
+  },
+  {
+   "i": 79,
+   "n": 262,
+   "som": "",
+   "en": "Moo-moos hurt!",
+   "pt": "Mu-mu dodói!"
+  },
+  {
+   "i": 80,
+   "n": 263,
+   "som": "",
+   "en": "Bugmen come from canyon.",
+   "pt": "Homi-inseto vem do buracão."
+  },
+  {
+   "i": 81,
+   "n": 264,
+   "som": "",
+   "en": "Torr see dead bugmen.",
+   "pt": "Torr vê homi-inseto morto."
+  },
+  {
+   "i": 82,
+   "n": 265,
+   "som": "",
+   "en": "Heh heh heh.",
+   "pt": "He he he."
+  },
+  {
+   "i": 83,
+   "n": 266,
+   "som": "",
+   "en": "Leonard?",
+   "pt": "Leonard?"
+  },
+  {
+   "i": 84,
+   "n": 267,
+   "som": "",
+   "en": "Duntons bad.",
+   "pt": "Dunton mau."
+  },
+  {
+   "i": 85,
+   "n": 268,
+   "som": "",
+   "en": "Jerky good.",
+   "pt": "Carne seca boa."
+  },
+  {
+   "i": 86,
+   "n": 269,
+   "som": "",
+   "en": "Torr strong.",
+   "pt": "Torr forte."
+  },
+  {
+   "i": 87,
+   "n": 270,
+   "som": "",
+   "en": "Ook?",
+   "pt": "Uc?"
+  },
+  {
+   "i": 88,
+   "n": 271,
+   "som": "",
+   "en": "Zugzug.",
+   "pt": "Zugzug."
+  },
+  {
+   "i": 89,
+   "n": 272,
+   "som": "",
+   "en": "Sorbew?",
+   "pt": "Sorbiu?"
+  },
+  {
+   "i": 90,
+   "n": 273,
+   "som": "",
+   "en": "Aroo?",
+   "pt": "Arú?"
+  },
+  {
+   "i": 91,
+   "n": 274,
+   "som": "",
+   "en": "I gotta pee.",
+   "pt": "Quero fazê xixi."
+  },
+  {
+   "i": 92,
+   "n": 275,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 93,
+   "n": 276,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 94,
+   "n": 277,
+   "som": "",
+   "en": "Torr!",
+   "pt": "Torr!"
+  },
+  {
+   "i": 95,
+   "n": 279,
+   "som": "",
+   "en": "Torr see ",
+   "pt": "Torr vê "
+  },
+  {
+   "i": 96,
+   "n": 280,
+   "som": "",
+   "en": "! (Hello again, friend. Can I help you with anything?)",
+   "pt": "! (Olá de novo, amizade. Posso te ajudar em alguma coisa?)"
+  },
+  {
+   "i": 97,
+   "n": 281,
+   "som": "",
+   "en": " see Torr! (Well, actually, I did have some questions for you.)",
+   "pt": " vê Torr! (Bom, na verdade, eu tinha umas perguntas pra você.)"
+  },
+  {
+   "i": 98,
+   "n": 282,
+   "som": "",
+   "en": "Torr, bye. (Nice to see you again, Torr. I’m just ambling through. Goodbye for now.)",
+   "pt": "Torr, tchau. (Bom te ver de novo, Torr. Só estou de passagem. Adeus por enquanto.)"
+  },
+  {
+   "i": 99,
+   "n": 300,
+   "som": "",
+   "en": "Torr go get hep! (Torr scampers off into the night, leaving you alone with the moo-moos, uh,\r\n brahmin.)",
+   "pt": "Torr vai buscá juda! (Torr sai em disparada noite adentro, deixando você sem companhia além dos mu-mus, ahn, brahmin.)"
+  },
+  {
+   "i": 100,
+   "n": 301,
+   "som": "",
+   "en": "Bugs dead. Moo-moos safe. Torr thank-you.",
+   "pt": "Inseto morto. Mu-mu salvo. Torr brigado."
+  },
+  {
+   "i": 101,
+   "n": 400,
+   "som": "",
+   "en": "You hep Torr. Moo-moos field (points east of here) now yes? (smiles) (Thanks for your\r\n assistance. I can really use your help.)",
+   "pt": "Você juda Torr. Pasto de mu-mu (aponta pro leste) agora, sim? (sorri) (Obrigado pela assistência. Sua ajuda vai ser muito útil.)"
+  },
+  {
+   "i": 102,
+   "n": 401,
+   "som": "",
+   "en": "You hep Torr. Moo-moos field. (points east of here) now yes? (smiles)",
+   "pt": "Você juda Torr. Pasto de mu-mu. (aponta pro leste) agora, sim? (sorri)"
+  },
+  {
+   "i": 103,
+   "n": 402,
+   "som": "",
+   "en": " Hep Torr. (I’ll go with you to the pasture east of downtown.)",
+   "pt": " Juda Torr. (Vou com você até o pasto a leste do centro.)"
+  },
+  {
+   "i": 104,
+   "n": 404,
+   "som": "",
+   "en": "I’ll help you guard the brahmin now, Torr.",
+   "pt": "Vou te ajudar a vigiar os brahmin agora, Torr."
+  },
+  {
+   "i": 105,
+   "n": 405,
+   "som": "",
+   "en": "I can't help you guard the brahmin now, Torr.",
+   "pt": "Não posso te ajudar a vigiar os brahmin agora, Torr."
+  },
+  {
+   "i": 106,
+   "n": 500,
+   "som": "",
+   "en": "Stop hurt moo-moos.",
+   "pt": "Para machucá mu-mu."
+  },
+  {
+   "i": 107,
+   "n": 501,
+   "som": "",
+   "en": "Torr help moo-moos.",
+   "pt": "Torr ajuda mu-mu."
+  },
+  {
+   "i": 108,
+   "n": 502,
+   "som": "",
+   "en": "Bad woman, bad! No hurt moo-moos!",
+   "pt": "Moça má, má! Não machuca mu-mu!"
+  },
+  {
+   "i": 109,
+   "n": 503,
+   "som": "",
+   "en": "Go way, bad man.",
+   "pt": "Vai, homi mau."
+  },
+  {
+   "i": 110,
+   "n": 504,
+   "som": "",
+   "en": "Bad woman, bad! Go way!",
+   "pt": "Moça má, má! Vai embora!"
+  },
+  {
+   "i": 111,
+   "n": 505,
+   "som": "",
+   "en": "Bad mans, bad! No hurt moo-moos!",
+   "pt": "Homi mau, mau! Não machuca mu-mu!"
+  },
+  {
+   "i": 112,
+   "n": 506,
+   "som": "",
+   "en": "No hurt Torr's moo-moos!",
+   "pt": "Não machuca mu-mu do Torr!"
+  },
+  {
+   "i": 113,
+   "n": 507,
+   "som": "",
+   "en": "Torr coming to save moo-moos!",
+   "pt": "Torr vai salvá mu-mu!"
+  },
+  {
+   "i": 114,
+   "n": 600,
+   "som": "",
+   "en": "Torr, thank. Torr okay now. You go.",
+   "pt": "Torr, brigado. Torr bem agora. Você vai."
+  },
+  {
+   "i": 115,
+   "n": 700,
+   "som": "",
+   "en": "Tragu? Oo Kramat? Ick boo Den. (A trader here in Klamath? Why yes, Vic trades in\r\n antiquities for the most part. He's not in town right now. I think he might be trading\r\n things at the Den. That's south of here.)",
+   "pt": "Mercadu? Uu Kramat? Ic bu Den. (Um comerciante aqui em Klamath? Ora, sim, o Vic negocia principalmente antiguidades. Ele não está na cidade agora. Acho que pode estar negociando no Den. Fica ao sul daqui.)"
+  },
+  {
+   "i": 116,
+   "n": 701,
+   "som": "",
+   "en": "Groo! (Thanks so much, Torr. Now what were you saying about your predators?)",
+   "pt": "Gruu! (Valeu demais, Torr. Agora, o que você estava dizendo sobre os seus predadores?)"
+  },
+  {
+   "i": 117,
+   "n": 702,
+   "som": "",
+   "en": "Grok! Torr! (Thanks so much, Torr. You're a prince amongst men. I need to be\r\n leaving but I wish you the best of luck with your cattle production. Goodbye, friend Torr.)",
+   "pt": "Groc! Torr! (Valeu demais, Torr. Você é um príncipe entre os homens. Preciso ir embora, mas te desejo toda a sorte com a criação de gado. Adeus, amigo Torr.)"
+  },
+  {
+   "i": 118,
+   "n": 800,
+   "som": "",
+   "en": "You have succesfully rescued Torr.",
+   "pt": "Você resgatou o Torr com sucesso."
+  }
+ ]
+}

@@ -1,0 +1,733 @@
+{
+ "arquivo": "DIALOG/SCMIRA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You'd guess that even with the green hair and the scowl, she's the bartender of this joint.",
+   "pt": "Dá pra chutar que, mesmo com o cabelo verde e a cara feia, ela é a garçonete desta espelunca."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "That's Mira. She mixes a mean Rad-A-Waster",
+   "pt": "É Mira. Ela prepara um Rad-A-Waster de respeito"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Well, she's young and attractive, but there's just a look in her eye that says she don't take no crap from anybody. That and the spiked knuckles hanging on the chain around her neck.",
+   "pt": "É jovem e bonita, mas tem um olhar que avisa que não engole desaforo de ninguém. Isso e o soco-inglês com espinhos pendurado na corrente no pescoço."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Mira's the name. What'll ya have, stranger?",
+   "pt": "O nome é Mira. O que vai ser, visitante?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hello again. What'll it be?",
+   "pt": "Olá de novo. O que vai ser?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Drink.",
+   "pt": "Bebida."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Vault 13?",
+   "pt": "Refúgio 13?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "GECK?",
+   "pt": "G.E.C.K.?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I don't care. Give me the house special.",
+   "pt": "Tanto faz. Me vê a especialidade da casa."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Gimme a beer",
+   "pt": "Me vê uma cerveja"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Information.",
+   "pt": "Informação."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm looking for work.",
+   "pt": "Estou procurando serviço."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Well, aren't you the one! Just the way I like them.",
+   "pt": "Olha só você! Bem do jeito que eu gosto."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Back again?",
+   "pt": "De volta?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yubba.",
+   "pt": "Iúba."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Whoa - ya just worked Lenny. Immmpressive! Have a drink on the house.",
+   "pt": "Uau, você acabou de dar um jeito no Lenny. Immmpressionante! Bebida por conta da casa."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What ya did to Lenny - it was wicked!",
+   "pt": "O que você fez com o Lenny foi demais!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Oh my, a stunning conversationalist. What'll ya take - a Rad-A-Waster? Only ten bucks.",
+   "pt": "Nossa, que dom pra conversa. O que vai querer, um Rad-A-Waster? Só dez pratas."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You gonna buy a drink? $10.",
+   "pt": "Vai comprar uma bebida? $10."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "One Rad-A-Waster coming up! $10.",
+   "pt": "Um Rad-A-Waster saindo! $10."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Ten bucks? Too much for me.",
+   "pt": "Dez pratas? É muito pra mim."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Sure, one buck.",
+   "pt": "Claro, uma prata."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Too much money for me.",
+   "pt": "É dinheiro demais pra mim."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You might try Merk in the back room.",
+   "pt": "Você pode tentar o Merk, na sala dos fundos."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "There's nothing for you here, stranger.",
+   "pt": "Não tem nada pra você aqui, visitante."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks, I guess.",
+   "pt": "Valeu, eu acho."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "So, that it, stranger?",
+   "pt": "E então, é só isso, visitante?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Vault 13?",
+   "pt": "Refúgio 13?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "GECK?",
+   "pt": "G.E.C.K.?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Got a little time for some questions?",
+   "pt": "Tem um tempinho pra umas perguntas?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Me go bye-bye.",
+   "pt": "Mim dar tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "That's all.",
+   "pt": "É só isso."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Get outta here, ya deadbeat!",
+   "pt": "Some daqui, seu calote ambulante!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Sure, I got some time. That's what bartenders are supposed to do. Just don't get no ideas.",
+   "pt": "Claro, tenho um tempo. É pra isso que serve quem atende no balcão. Só não vá tendo ideias."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "For you, I always got time, baby. What ya want?",
+   "pt": "Pra você eu sempre tenho tempo, benzinho. O que quer?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Tell me about this town.",
+   "pt": "Me fala sobre esta cidade."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Ever heard of Vault 13?",
+   "pt": "Já ouviu falar do Refúgio 13?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I'm looking for a thing called a GECK. Know anything about it?",
+   "pt": "Estou procurando uma coisa chamada G.E.C.K. Sabe alguma coisa?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "What's the deal on this Merk guy?",
+   "pt": "Qual é a desse tal de Merk?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "There's this cop in town saying some pretty harsh things about you. What's the deal?",
+   "pt": "Tem um policial na cidade falando umas coisas bem pesadas de você. Qual é a história?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Well, that kills that idea.",
+   "pt": "Bom, isso mata a ideia."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Name's NCR. Used to be Shady Sands, but after the Master's defeat, Aradesh and the others founded the Republic. Now, NCR sits right on the border. Everything south of here's Republic ruled.",
+   "pt": "O nome é NRC. Antes era Shady Sands, mas, depois da derrota do Mestre, o Aradesh e os outros fundaram a República. Agora a NRC fica bem na fronteira. Tudo daqui pro sul é governado pela República."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Word of advice. Keep your nose clean in town. Courts aren't too friendly to our types, if you know what I mean. Citizens got more rights than you.",
+   "pt": "Um conselho. Anda na linha na cidade. Os tribunais não são muito amigos da nossa gente, se é que me entende. Cidadão tem mais direito que você."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Look, that's all I got to say about that.",
+   "pt": "Olha, é tudo que tenho a dizer sobre isso."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Hmm.",
+   "pt": "Hmm."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "A few more questions...",
+   "pt": "Mais umas perguntas..."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Well, thanks. I'll remember that.",
+   "pt": "Bom, valeu. Vou lembrar disso."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Ya another one them whackos looking for lost treasure? Ya ought to go see Saltbeef Bob over at Westin's Ranch. He's always talking about treasure. Ya may have to wet his whistle though.",
+   "pt": "Você é mais uma dessas cabeças ocas atrás de tesouro perdido? Devia ir ver o Saltbeef Bob lá no Rancho Westin. Ele vive falando de tesouro. Mas talvez precise molhar a goela dele."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Saltbeef? Me go.",
+   "pt": "Saltbeef? Mim ir."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "A few more questions...",
+   "pt": "Mais umas perguntas..."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Well, thanks. I'll remember that.",
+   "pt": "Bom, valeu. Vou lembrar disso."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Ya tell me how to mix it and I'll pour it for ya.",
+   "pt": "Me ensina a misturar que eu sirvo pra você."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "No drink. GECK is....GECK.",
+   "pt": "Não bebida. G.E.C.K. é... G.E.C.K."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "It's not a drink. It's a Garden of Eden Creation Kit.",
+   "pt": "Não é uma bebida. É um Gerador do Éden Contido em Kit."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "A few more questions...",
+   "pt": "Mais umas perguntas..."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Well, thanks. I'll remember that.",
+   "pt": "Bom, valeu. Vou lembrar disso."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "He's a great guy. He's my boss. What ya expect me to say?",
+   "pt": "Ele é um ótimo sujeito. É o meu chefe. O que você queria que eu dissesse?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "A few more questions...",
+   "pt": "Mais umas perguntas..."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Well, thanks. I'll remember that.",
+   "pt": "Bom, valeu. Vou lembrar disso."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "That bastard....It was just a messy divorce, that's all.",
+   "pt": "Aquele desgraçado... Foi só um divórcio complicado, só isso."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Well, how about we talk about something else?",
+   "pt": "Bom, que tal a gente falar de outra coisa?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Well, I guess I'll be going.",
+   "pt": "Bom, acho que vou indo."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Oh, very informative. Look, ya might try Dr. Henry in town, but I got other things to do, Dumbo.",
+   "pt": "Ah, que esclarecedor. Olha, você pode tentar o Dr. Henry na cidade, mas tenho mais o que fazer, sua toupeira."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Garden of Eden Creation Kit? Sounds technical. Ya might try looking up Dorothy, the city engineer. ",
+   "pt": "Gerador do Éden Contido em Kit? Parece coisa técnica. Você pode tentar procurar a Dorothy, a engenheira da cidade. "
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "A few more questions...",
+   "pt": "Mais umas perguntas..."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Well, thanks. I'll remember that.",
+   "pt": "Bom, valeu. Vou lembrar disso."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Hmm -- work? Want job? Help Mira?",
+   "pt": "Hmm... serviço? Querer serviço? Ajudar Mira?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Listen -bad man hurt Mira. Bad man name Jack. Hurt bad man. Mira like ya, give ya nice gun. Good?",
+   "pt": "Escuta: homem mau machucar Mira. Homem mau chamar Jack. Machucar homem mau. Mira gostar de você, dar arma boa. Tá?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Good! Mira have rope over wall. Go night. Find rope. Sneak in. Go big place by gate. Find Jack. Hurt Jack. Mira give ya gun.",
+   "pt": "Bom! Mira ter corda no muro. Ir de noite. Achar corda. Entrar escondido. Ir lugar grande perto do portão. Achar Jack. Machucar Jack. Mira dar arma."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Go night. Find rope. Sneak in. Go big place by gate. Find Jack. Hurt Jack. Mira give ya gun. Now go away. Me be seen with ya - not good. Help Mira and come back. Understand?",
+   "pt": "Ir de noite. Achar corda. Entrar escondido. Ir lugar grande perto do portão. Achar Jack. Machucar Jack. Mira dar arma. Agora ir embora. Eu ser vista com você: não bom. Ajudar Mira e voltar. Entender?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Mira hear Jack got hurt. Good work, Dumbo. Here gun, ya take. Thanks.",
+   "pt": "Mira ouvir que Jack se machucar. Bom trabalho, toupeira. Arma aqui, pegar. Valeu."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Screw ya, too. I'm never gonna be free of that bastard.",
+   "pt": "Vai se ferrar você também. Nunca vou me livrar daquele desgraçado."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "You need to talk to Merk, but he’s not here. Come back at night. That’s more his time.",
+   "pt": "Você precisa falar com o Merk, mas ele não está. Volta à noite. É mais a hora dele."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I don't know what you did to Lenny, but I wouldn't hang around here. It ain't gonna make you to popular.",
+   "pt": "Não sei o que você fez com o Lenny, mas eu não ficaria dando sopa por aqui. Isso não vai te deixar muito popular."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Hey, I warned you. Oh, well. ..",
+   "pt": "Ei, eu avisei. Paciência..."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "You're Mira, right? Some cop was saying something about you.",
+   "pt": "Você é a Mira, né? Um policial estava falando de você."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "You Mira? Bad Jack say things.",
+   "pt": "Você Mira? Jack mau falar coisas."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "That bastard Jack? What'd he say now?",
+   "pt": "Aquele desgraçado do Jack? O que ele disse agora?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Jack dead. Go boom.",
+   "pt": "Jack morto. Fazer bum."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Me kill. Him bad man.",
+   "pt": "Mim matar. Ele homem mau."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I wouldn't worry about it. He's dead. Blew himself up at the power station.",
+   "pt": "Eu não me preocuparia com isso. Ele morreu. Se explodiu na usina."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Not much now. I killed him.",
+   "pt": "Agora, pouca coisa. Eu matei ele."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "You're kidding? That's the best news I've had all day! I hope his brains made nice wallpaper. Damn psycho deserved it. Have a Rad-a-Waster on me.",
+   "pt": "Tá de brincadeira? É a melhor notícia que tive o dia inteiro! Tomara que os miolos dele tenham dado um belo papel de parede. O psicopata desgraçado mereceu. Toma um Rad-a-Waster por minha conta."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Me like.",
+   "pt": "Mim gostar."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Mim ir agora."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Thanks - I guess. Say, got time for a question?",
+   "pt": "Valeu, eu acho. Escuta, tem tempo pra uma pergunta?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Thanks. Just figured you ought to know.",
+   "pt": "Valeu. Só achei que você devia saber."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "You did what? Oh, if I wasn't on duty, I'd climb over this bar and... well, kiss you. The little prick deserved it. In fact, don't tell anyone but I was hoping to get some stupid ox to do the job for me. Had a little reward all set aside.  It's yours now - as far as I'm concerned you earned it.",
+   "pt": "Você fez o quê? Ah, se eu não estivesse de serviço, pulava este balcão e... bom, te dava um beijo. O babaquinha mereceu. Aliás, não conta pra ninguém, mas eu estava torcendo pra algum boi burro fazer o serviço pra mim. Tinha até separado uma recompensinha. Agora é sua: no que me diz respeito, você mereceu."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Thanks - I guess. Say, got time for a question?",
+   "pt": "Valeu, eu acho. Escuta, tem tempo pra uma pergunta?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Thanks. Just figured you ought to know.",
+   "pt": "Valeu. Só achei que você devia saber."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Dumbo, you've made me the happiest woman around! I got a little present for you, right here behind the bar. It's all yours.",
+   "pt": "Sua toupeira, você fez de mim a mulher mais feliz da região! Tenho um presentinho pra você, bem aqui atrás do balcão. É todo seu."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Me like Mira.",
+   "pt": "Mim gostar da Mira."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Me like gun. Me go bye bye.",
+   "pt": "Mim gostar de arma. Mim dar tchau."
+  }
+ ]
+}

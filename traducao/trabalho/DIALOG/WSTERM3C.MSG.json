@@ -1,0 +1,320 @@
+{
+ "arquivo": "DIALOG/WSTERM3C.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A computer terminal",
+   "pt": "Um terminal de computador"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It has a little sticker on it that says I*tel inside.",
+   "pt": "Ele tem um adesivo pequeno escrito I*tel inside."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "[You are unable to read what's on the monitor.]",
+   "pt": "[Você não consegue ler o que está no monitor.]"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Control Terminal\r\n                                                       Project: Organic and Robotic Sythesis Experiment",
+   "pt": "Terminal de Controle\r\n                                                       Projeto: Experimento de Síntese Orgânica e Robótica"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Systems Check.",
+   "pt": "Verificação dos Sistemas."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Activate Robot",
+   "pt": "Ativar Robô"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Erg?",
+   "pt": "Erg?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "[You are unable to read what's on the monitor.]",
+   "pt": "[Você não consegue ler o que está no monitor.]"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "End Program",
+   "pt": "Encerrar Programa"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Ug",
+   "pt": "Ug"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Please Wait...\r\n                                                           Robot Body - OK\r\n                                                     Biomed gel reservoirs - Full\r\n                                         Organic Storage Device - Responding\r\n                          Ready to Activate",
+   "pt": "Aguarde...\r\n                                                           Corpo do Robô - OK\r\n                                                     Reservatórios de gel biomédico - Cheios\r\n                                         Dispositivo de Armazenamento Orgânico - Respondendo\r\n                          Pronto para Ativar"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Please Wait...\r\n                                                           Robot Body - OK\r\n                                                     Biomed gel reservoirs - Refill\r\n                                       Organic Storage Device - Not Present\r\n                  Activation not recommended",
+   "pt": "Aguarde...\r\n                                                           Corpo do Robô - OK\r\n                                                     Reservatórios de gel biomédico - Reabastecer\r\n                                       Dispositivo de Armazenamento Orgânico - Ausente\r\n                  Ativação não recomendada"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Please Wait...\r\n                                                           Robot Body - Replace Motivator\r\n                                   Biomed gel reservoirs - OK\r\n                                        Organic Storage Device - Responding\r\n                   Activation not recommended",
+   "pt": "Aguarde...\r\n                                                           Corpo do Robô - Substituir Motivador\r\n                                   Reservatórios de gel biomédico - OK\r\n                                        Dispositivo de Armazenamento Orgânico - Respondendo\r\n                   Ativação não recomendada"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Please Wait...\r\n                                                           Robot Body - OK\r\n                                                   Biomed gel reservoirs - Refill\r\n                                       Organic Storage Device - Not Present\r\n                   Activation not recommended",
+   "pt": "Aguarde...\r\n                                                           Corpo do Robô - OK\r\n                                                   Reservatórios de gel biomédico - Reabastecer\r\n                                       Dispositivo de Armazenamento Orgânico - Ausente\r\n                   Ativação não recomendada"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Please Wait...\r\n                                                           Robot Body - OK\r\n                                                   Biomed gel reservoirs - Refill\r\n                                       Organic Storage Device - Responding\r\n                    Activation not recommended",
+   "pt": "Aguarde...\r\n                                                           Corpo do Robô - OK\r\n                                                   Reservatórios de gel biomédico - Reabastecer\r\n                                       Dispositivo de Armazenamento Orgânico - Respondendo\r\n                    Ativação não recomendada"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Please Wait...\r\n                                                           Robot Body - OK\r\n                                                   Biomed gel reservoirs - Refill\r\n                                       Organic Storage Device - Not Present\r\n                    Activation not recommended",
+   "pt": "Aguarde...\r\n                                                           Corpo do Robô - OK\r\n                                                   Reservatórios de gel biomédico - Reabastecer\r\n                                       Dispositivo de Armazenamento Orgânico - Ausente\r\n                    Ativação não recomendada"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Please Wait...\r\n                                                           Robot Body - Replace Motivator\r\n                                  Biomed gel reservoirs - Refill\r\n                                       Organic Storage Device - Responding\r\n                    Activation not recommended",
+   "pt": "Aguarde...\r\n                                                           Corpo do Robô - Substituir Motivador\r\n                                  Reservatórios de gel biomédico - Reabastecer\r\n                                       Dispositivo de Armazenamento Orgânico - Respondendo\r\n                    Ativação não recomendada"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Please Wait...\r\n                                                           Robot Body - Replace Motivator\r\n                                  Biomed gel reservoirs - Refill\r\n                                       Organic Storage Device - Not Present\r\n                     Activation not recommended",
+   "pt": "Aguarde...\r\n                                                           Corpo do Robô - Substituir Motivador\r\n                                  Reservatórios de gel biomédico - Reabastecer\r\n                                       Dispositivo de Armazenamento Orgânico - Ausente\r\n                     Ativação não recomendada"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 23,
+   "n": 124,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 24,
+   "n": 153,
+   "som": "",
+   "en": "Begin Start Sequence",
+   "pt": "Iniciar Sequência de Partida"
+  },
+  {
+   "i": 25,
+   "n": 154,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 26,
+   "n": 155,
+   "som": "",
+   "en": "Failsafe overridden\r\n                                                  Unit is now running",
+   "pt": "Trava de segurança anulada\r\n                                                  A unidade agora está funcionando"
+  },
+  {
+   "i": 27,
+   "n": 156,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 28,
+   "n": 157,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 29,
+   "n": 158,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 30,
+   "n": 159,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 31,
+   "n": 160,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 32,
+   "n": 161,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 33,
+   "n": 162,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 34,
+   "n": 163,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 35,
+   "n": 164,
+   "som": "",
+   "en": "Initiating start up sequence",
+   "pt": "Iniciando sequência de partida"
+  },
+  {
+   "i": 36,
+   "n": 165,
+   "som": "",
+   "en": "                                   Power Levels - nominal",
+   "pt": "                                   Níveis de Energia - nominais"
+  },
+  {
+   "i": 37,
+   "n": 166,
+   "som": "",
+   "en": "                                              Synch Ratio - 75%",
+   "pt": "                                              Taxa de Sincronia - 75%"
+  },
+  {
+   "i": 38,
+   "n": 167,
+   "som": "",
+   "en": "                                               Unit is operational",
+   "pt": "                                               A unidade está operacional"
+  },
+  {
+   "i": 39,
+   "n": 170,
+   "som": "",
+   "en": "                                              Synch Ratio - 50%",
+   "pt": "                                              Taxa de Sincronia - 50%"
+  },
+  {
+   "i": 40,
+   "n": 174,
+   "som": "",
+   "en": "                                              Synch Ratio - 10%",
+   "pt": "                                              Taxa de Sincronia - 10%"
+  },
+  {
+   "i": 41,
+   "n": 176,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 42,
+   "n": 200,
+   "som": "",
+   "en": " is unable to read what's on the monitor.",
+   "pt": " não consegue ler o que está no monitor."
+  },
+  {
+   "i": 43,
+   "n": 300,
+   "som": "",
+   "en": "The computer seems to have some sort of defense mechanism.",
+   "pt": "O computador parece ter algum tipo de mecanismo de defesa."
+  },
+  {
+   "i": 44,
+   "n": 500,
+   "som": "",
+   "en": "Initiating start-up sequence\r\n                                   Power Levels - nominal\r\n                                          Program Interrupted\r\n                                               Downloading...\r\n                                                  Program Continue\r\n                                                    Synch Ratio - 100%\r\n                                                   Unit is operational",
+   "pt": "Iniciando sequência de partida\r\n                                   Níveis de Energia - nominais\r\n                                          Programa Interrompido\r\n                                               Baixando...\r\n                                                  Programa Continua\r\n                                                    Taxa de Sincronia - 100%\r\n                                                   A unidade está operacional"
+  }
+ ]
+}

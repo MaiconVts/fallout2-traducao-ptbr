@@ -1,0 +1,572 @@
+{
+ "arquivo": "DIALOG/NCCASBOU.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a casino bouncer.",
+   "pt": "Você vê um segurança de cassino."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a casino bouncer. He's HUGE.",
+   "pt": "Você vê um segurança de cassino. Ele é ENORME."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see a casino bouncer. He looks big. And angry.",
+   "pt": "Você vê um segurança de cassino. Ele parece grande. E bravo."
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "You see a casino bouncer. He's looking at you suspiciously.",
+   "pt": "Você vê um segurança de cassino. Ele está olhando para você, desconfiado."
+  },
+  {
+   "i": 4,
+   "n": 153,
+   "som": "",
+   "en": "You see a casino bouncer. You thought only mutants got that big.",
+   "pt": "Você vê um segurança de cassino. Você achava que só mutantes ficavam daquele tamanho."
+  },
+  {
+   "i": 5,
+   "n": 200,
+   "som": "",
+   "en": "Uh…you'll need to remove that armor...actually, nevermind.",
+   "pt": "Ahn... você vai precisar tirar essa armadura... pensando bem, deixa pra lá."
+  },
+  {
+   "i": 6,
+   "n": 201,
+   "som": "",
+   "en": "Uh, sir…or ma'am…you'll need to remove that armor...uh, nevermind.",
+   "pt": "Ahn, senhor... ou senhora... vai precisar tirar essa armadura... ahn, deixa pra lá."
+  },
+  {
+   "i": 7,
+   "n": 202,
+   "som": "",
+   "en": "Sir…ma'am…you can't wear that in the casino...uh, unless you really want to. Nevermind.",
+   "pt": "Senhor... senhora... não pode usar isso no cassino... ahn, a não ser que queira muito. Deixa pra lá."
+  },
+  {
+   "i": 8,
+   "n": 205,
+   "som": "",
+   "en": "Uh, why are you sneaking around, sir?",
+   "pt": "Ahn, por que o senhor está se esgueirando?"
+  },
+  {
+   "i": 9,
+   "n": 206,
+   "som": "",
+   "en": "Uh, are you undercover, sir?",
+   "pt": "Ahn, o senhor está disfarçado?"
+  },
+  {
+   "i": 10,
+   "n": 210,
+   "som": "",
+   "en": "Uh, why are you sneaking around, ma'am?",
+   "pt": "Ahn, por que a senhora está se esgueirando?"
+  },
+  {
+   "i": 11,
+   "n": 211,
+   "som": "",
+   "en": "Uh, are you undercover, ma'am?",
+   "pt": "Ahn, a senhora está disfarçada?"
+  },
+  {
+   "i": 12,
+   "n": 215,
+   "som": "",
+   "en": "Good evening, sir.",
+   "pt": "Boa noite, senhor."
+  },
+  {
+   "i": 13,
+   "n": 216,
+   "som": "",
+   "en": "Evening, sir.",
+   "pt": "Noite, senhor."
+  },
+  {
+   "i": 14,
+   "n": 220,
+   "som": "",
+   "en": "Good evening, ma'am.",
+   "pt": "Boa noite, senhora."
+  },
+  {
+   "i": 15,
+   "n": 221,
+   "som": "",
+   "en": "Evening, ma'am.",
+   "pt": "Noite, senhora."
+  },
+  {
+   "i": 16,
+   "n": 225,
+   "som": "",
+   "en": "Good day, sir.",
+   "pt": "Bom dia, senhor."
+  },
+  {
+   "i": 17,
+   "n": 230,
+   "som": "",
+   "en": "Good day, ma'am.",
+   "pt": "Bom dia, senhora."
+  },
+  {
+   "i": 18,
+   "n": 235,
+   "som": "",
+   "en": "Friend, you're walking into the wrong casino.",
+   "pt": "Amigo, você está entrando no cassino errado."
+  },
+  {
+   "i": 19,
+   "n": 236,
+   "som": "",
+   "en": "You better leave. Now.",
+   "pt": "É melhor ir embora. Agora."
+  },
+  {
+   "i": 20,
+   "n": 237,
+   "som": "",
+   "en": "This ain't the place to be gambling with your life. You better leave.",
+   "pt": "Aqui não é lugar pra apostar a vida. É melhor você ir embora."
+  },
+  {
+   "i": 21,
+   "n": 240,
+   "som": "",
+   "en": "Bitch, you're walking into the wrong casino.",
+   "pt": "Vadia, você está entrando no cassino errado."
+  },
+  {
+   "i": 22,
+   "n": 241,
+   "som": "",
+   "en": "You better leave. Now.",
+   "pt": "É melhor ir embora. Agora."
+  },
+  {
+   "i": 23,
+   "n": 242,
+   "som": "",
+   "en": "This ain't the place to be gambling with your life. You better leave.",
+   "pt": "Aqui não é lugar pra apostar a vida. É melhor você ir embora."
+  },
+  {
+   "i": 24,
+   "n": 245,
+   "som": "",
+   "en": "Sir, I'm sorry, you'll have to secure that weapon.",
+   "pt": "Senhor, sinto muito, vai ter que guardar essa arma."
+  },
+  {
+   "i": 25,
+   "n": 250,
+   "som": "",
+   "en": "Ma'am, I'm sorry, you'll have to secure that weapon.",
+   "pt": "Senhora, sinto muito, vai ter que guardar essa arma."
+  },
+  {
+   "i": 26,
+   "n": 255,
+   "som": "",
+   "en": "Honey, I'm sorry, you can't carry weapons into the casino. Heh-heh...you're deadly enough as it is.",
+   "pt": "Amor, sinto muito, não pode entrar armada no cassino. He-he... você já é perigosa demais do jeito que está."
+  },
+  {
+   "i": 27,
+   "n": 260,
+   "som": "",
+   "en": "Honey, with a body like that, you won't be able to sneak anywhere.",
+   "pt": "Amor, com um corpo desses, você não vai conseguir se esgueirar em lugar nenhum."
+  },
+  {
+   "i": 28,
+   "n": 265,
+   "som": "",
+   "en": "Tribal, you better secure that weapon right NOW.",
+   "pt": "Tribal, é melhor você guardar essa arma AGORA."
+  },
+  {
+   "i": 29,
+   "n": 270,
+   "som": "",
+   "en": "Tribal, you better stop that sneaking around shit right NOW.",
+   "pt": "Tribal, é melhor parar com essa merda de se esgueirar AGORA."
+  },
+  {
+   "i": 30,
+   "n": 275,
+   "som": "",
+   "en": "Hey, hey…Myron! Ain't seen you outside the lab in a long time.",
+   "pt": "Ei, ei... Myron! Não vejo você fora do laboratório há um tempão."
+  },
+  {
+   "i": 31,
+   "n": 276,
+   "som": "",
+   "en": "You here to sample some of the new merchandise, Myron?",
+   "pt": "Veio provar um pouco da mercadoria nova, Myron?"
+  },
+  {
+   "i": 32,
+   "n": 277,
+   "som": "",
+   "en": "Hey! Come on in, Myron.",
+   "pt": "Ei! Entra aí, Myron."
+  },
+  {
+   "i": 33,
+   "n": 280,
+   "som": "",
+   "en": "No mutants. He waits outside.",
+   "pt": "Mutante não entra. Ele espera lá fora."
+  },
+  {
+   "i": 34,
+   "n": 281,
+   "som": "",
+   "en": "Keep your pet outside, mutant-lover.",
+   "pt": "Deixa o seu bicho de estimação lá fora, amigo de mutante."
+  },
+  {
+   "i": 35,
+   "n": 282,
+   "som": "",
+   "en": "That mutant freak ain't allowed in here.",
+   "pt": "Essa aberração mutante não entra aqui."
+  },
+  {
+   "i": 36,
+   "n": 285,
+   "som": "",
+   "en": "No droids.",
+   "pt": "Droide não entra."
+  },
+  {
+   "i": 37,
+   "n": 286,
+   "som": "",
+   "en": "We don't serve droids.",
+   "pt": "Não atendemos droides."
+  },
+  {
+   "i": 38,
+   "n": 287,
+   "som": "",
+   "en": "No droids. They wait outside.",
+   "pt": "Droide não entra. Eles esperam lá fora."
+  },
+  {
+   "i": 39,
+   "n": 290,
+   "som": "",
+   "en": "Welcome to the casino, sir.",
+   "pt": "Bem-vindo ao cassino, senhor."
+  },
+  {
+   "i": 40,
+   "n": 291,
+   "som": "",
+   "en": "Like the threads, sir.",
+   "pt": "Belos panos, senhor."
+  },
+  {
+   "i": 41,
+   "n": 292,
+   "som": "",
+   "en": "No problems today, sir.",
+   "pt": "Hoje sem problemas, senhor."
+  },
+  {
+   "i": 42,
+   "n": 293,
+   "som": "",
+   "en": "Uh, is there a problem, sir? Or just visiting?",
+   "pt": "Ahn, há algum problema, senhor? Ou está só de visita?"
+  },
+  {
+   "i": 43,
+   "n": 294,
+   "som": "",
+   "en": "Tommy the Balls sends his regards.",
+   "pt": "Tommy the Balls manda lembranças."
+  },
+  {
+   "i": 44,
+   "n": 295,
+   "som": "",
+   "en": "Put in a good word with the boss for me?",
+   "pt": "Fala bem de mim pro chefe?"
+  },
+  {
+   "i": 45,
+   "n": 296,
+   "som": "",
+   "en": "Welcome to the casino, ma'am.",
+   "pt": "Bem-vinda ao cassino, senhora."
+  },
+  {
+   "i": 46,
+   "n": 297,
+   "som": "",
+   "en": "Like the threads, ma'am.",
+   "pt": "Belos panos, senhora."
+  },
+  {
+   "i": 47,
+   "n": 298,
+   "som": "",
+   "en": "No problems today, ma'am.",
+   "pt": "Hoje sem problemas, senhora."
+  },
+  {
+   "i": 48,
+   "n": 299,
+   "som": "",
+   "en": "Uh, is there a problem, ma'am? Or just visiting?",
+   "pt": "Ahn, há algum problema, senhora? Ou está só de visita?"
+  },
+  {
+   "i": 49,
+   "n": 310,
+   "som": "",
+   "en": "Welcome to the casino, sir.",
+   "pt": "Bem-vindo ao cassino, senhor."
+  },
+  {
+   "i": 50,
+   "n": 311,
+   "som": "",
+   "en": "Like the threads, sir.",
+   "pt": "Belos panos, senhor."
+  },
+  {
+   "i": 51,
+   "n": 312,
+   "som": "",
+   "en": "When's your next match, sir?",
+   "pt": "Quando é a sua próxima luta, senhor?"
+  },
+  {
+   "i": 52,
+   "n": 315,
+   "som": "",
+   "en": "Welcome to the casino, ma'am.",
+   "pt": "Bem-vinda ao cassino, senhora."
+  },
+  {
+   "i": 53,
+   "n": 316,
+   "som": "",
+   "en": "Like the threads, ma'am.",
+   "pt": "Belos panos, senhora."
+  },
+  {
+   "i": 54,
+   "n": 317,
+   "som": "",
+   "en": "When's your next match, ma'am?",
+   "pt": "Quando é a sua próxima luta, senhora?"
+  },
+  {
+   "i": 55,
+   "n": 320,
+   "som": "",
+   "en": "When are you going to stop by and see me?",
+   "pt": "Quando é que você vai passar pra me ver?"
+  },
+  {
+   "i": 56,
+   "n": 321,
+   "som": "",
+   "en": "Hey, welcome to the casino! You gonna dance tonight?",
+   "pt": "Ei, boas-vindas ao cassino! Vai dançar hoje à noite?"
+  },
+  {
+   "i": 57,
+   "n": 322,
+   "som": "",
+   "en": "Looking deadly, sweetheart.",
+   "pt": "Está de matar, amorzinho."
+  },
+  {
+   "i": 58,
+   "n": 323,
+   "som": "",
+   "en": "Lady Luck gonna get jealous you keep coming around here.",
+   "pt": "A Dona Sorte vai ficar com ciúme se você continuar aparecendo por aqui."
+  },
+  {
+   "i": 59,
+   "n": 324,
+   "som": "",
+   "en": "I hear Tommy the Balls wants to give you a private screening.",
+   "pt": "Ouvi dizer que o Tommy the Balls quer lhe fazer uma exibição particular."
+  },
+  {
+   "i": 60,
+   "n": 330,
+   "som": "",
+   "en": "Casino's inside. Don't talk to me.",
+   "pt": "O cassino é lá dentro. Não fale comigo."
+  },
+  {
+   "i": 61,
+   "n": 331,
+   "som": "",
+   "en": "Casino's INSIDE. IN-SIDE. Stupid tribals.",
+   "pt": "O cassino é LÁ DENTRO. LÁ DEN-TRO. Tribais idiotas."
+  },
+  {
+   "i": 62,
+   "n": 335,
+   "som": "",
+   "en": "Go wiggle at somebody else, tribal.",
+   "pt": "Vai rebolar pra outra pessoa, tribal."
+  },
+  {
+   "i": 63,
+   "n": 336,
+   "som": "",
+   "en": "Casino's INSIDE. IN-SIDE. Stupid tribals.",
+   "pt": "O cassino é LÁ DENTRO. LÁ DEN-TRO. Tribais idiotas."
+  },
+  {
+   "i": 64,
+   "n": 337,
+   "som": "",
+   "en": "I ain't looking for no tribal ass right now. Get.",
+   "pt": "Não estou atrás de rabo de tribo agora. Vaza."
+  },
+  {
+   "i": 65,
+   "n": 338,
+   "som": "",
+   "en": "Blow, dogface. I'm working.",
+   "pt": "Some, cara de cachorro. Estou trabalhando."
+  },
+  {
+   "i": 66,
+   "n": 339,
+   "som": "",
+   "en": "Go bark at someone drunker than me, dogface.",
+   "pt": "Vai latir pra alguém mais bêbado que eu, cara de cachorro."
+  },
+  {
+   "i": 67,
+   "n": 345,
+   "som": "",
+   "en": "I'm not s'posed ta chat while on duty, but I'm glad you kicked the Enclave's ass.",
+   "pt": "Não era pra eu bater papo no serviço, mas que bom que você chutou a bunda do Enclave."
+  },
+  {
+   "i": 68,
+   "n": 346,
+   "som": "",
+   "en": "Yer all right, tribal. Take a rest from saving the world and have some fun.",
+   "pt": "Você é gente boa, tribal. Descansa de salvar o mundo e vai se divertir."
+  },
+  {
+   "i": 69,
+   "n": 347,
+   "som": "",
+   "en": "I heard Tommy the Balls is looking for you. Watch out.",
+   "pt": "Ouvi dizer que o Tommy the Balls está procurando você. Cuidado."
+  },
+  {
+   "i": 70,
+   "n": 350,
+   "som": "",
+   "en": "You got some serious balls to have taken out the Enclave like that.",
+   "pt": "Você tem muito culhão pra ter acabado com o Enclave daquele jeito."
+  },
+  {
+   "i": 71,
+   "n": 351,
+   "som": "",
+   "en": "I figger that taking out the Enclave like you did took more balls than everyone in New Reno combined.",
+   "pt": "Acho que acabar com o Enclave como você fez exigiu mais culhão que todo mundo em New Reno junto."
+  },
+  {
+   "i": 72,
+   "n": 352,
+   "som": "",
+   "en": "Busting the Enclave makes you almost as much a badass as Tommy the Balls.",
+   "pt": "Arrebentar o Enclave faz de você quase tão casca-grossa quanto o Tommy the Balls."
+  },
+  {
+   "i": 73,
+   "n": 353,
+   "som": "",
+   "en": "I'm not s'posed ta chat while on duty, but I'm glad you kicked the Enclave's ass.",
+   "pt": "Não era pra eu bater papo no serviço, mas que bom que você chutou a bunda do Enclave."
+  },
+  {
+   "i": 74,
+   "n": 354,
+   "som": "",
+   "en": "Yer all right, tribal. Take a rest from saving the world and have some fun.",
+   "pt": "Você é gente boa, tribal. Descansa de salvar o mundo e vai se divertir."
+  },
+  {
+   "i": 75,
+   "n": 355,
+   "som": "",
+   "en": "You got some serious balls to have taken out the Enclave like that. Well, not BALLS, per se, but you know what I mean.",
+   "pt": "Você tem muito culhão pra ter acabado com o Enclave daquele jeito. Bom, não CULHÃO exatamente, mas você entendeu."
+  },
+  {
+   "i": 76,
+   "n": 356,
+   "som": "",
+   "en": "Honey, I figger that taking out the Enclave like you did took more balls than everyone in New Reno combined.",
+   "pt": "Amor, acho que acabar com o Enclave como você fez exigiu mais culhão que todo mundo em New Reno junto."
+  },
+  {
+   "i": 77,
+   "n": 357,
+   "som": "",
+   "en": "Think you could go for a guy like me? I mean, I ain't no world-saving type, but I'm pretty strong n' got a good heart.",
+   "pt": "Acha que daria bola pra um cara como eu? Quer dizer, não sou do tipo que salva o mundo, mas sou bem forte e tenho bom coração."
+  },
+  {
+   "i": 78,
+   "n": 360,
+   "som": "",
+   "en": "That ghoul comes in here, he's going to die twice.",
+   "pt": "Se esse necrótico entrar aqui, vai morrer duas vezes."
+  },
+  {
+   "i": 79,
+   "n": 361,
+   "som": "",
+   "en": "The ghoul stays outside.",
+   "pt": "O necrótico fica lá fora."
+  },
+  {
+   "i": 80,
+   "n": 362,
+   "som": "",
+   "en": "We don't let ghouls in here. Take him back to Gecko where his kind belongs.",
+   "pt": "A gente não deixa necrótico entrar aqui. Leva ele de volta pra Gecko, que é o lugar da laia dele."
+  }
+ ]
+}

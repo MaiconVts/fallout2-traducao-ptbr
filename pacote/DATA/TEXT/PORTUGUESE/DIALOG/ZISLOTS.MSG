@@ -1,0 +1,211 @@
+# quick looks
+# unknown
+{100}{}{Você vê uma máquina estranha. }
+# normal
+{101}{}{Você vê um caça-níqueis. }
+# high roller
+{102}{}{Você vê um caça-níqueis cintilante. }
+# jackpot
+{103}{}{Você vê um caça-níqueis reluzente. }
+
+# examines
+# unknown
+{130}{}{Ele tem três olhos e um braço.}
+# bet amount
+{140}{}{A aposta mínima é de $}
+{141}{}{.}
+# normal
+{150}{}{Você jura que dá para ver, pelo canto do olho, que ele está olhando para você. }
+{151}{}{A carcaça brilhante e a alavanca dourada reluzem de um jeito sedutor sob as luzes. }
+# high roller
+{165}{}{É feito para quem aposta alto. }
+# jackpot
+{180}{}{O prêmio alto parece bem tentador. }
+
+# slot machine first play message
+{200}{}{(A sua mão treme enquanto você pega as moedas. A máquina continua sussurrando para você.) *Vem, doçura…isso mesmo…vem agora…não me provoca…*}
+{201}{}{Você vê um caça-níqueis. A carcaça brilhante e a alavanca dourada reluzem de um jeito sedutor sob as luzes. A fenda de moedas chama você, e você sente o rosto corar de expectativa.}
+{202}{}{(A sua mão treme enquanto você pega as moedas. A máquina continua sussurrando para você.) *Vem, meu bem…isso mesmo…pega na alavanca…segura firme…vem agora…*}
+
+# insert coin messages
+{250}{}{Inserir $}
+{251}{}{. }
+{252}{}{Apostar os últimos $}
+{253}{}{.}
+{254}{}{Encerrar o dia.}
+{255}{}{Você está sem grana. Não tem jeito a não ser encerrar a noite.}
+{256}{}{Encerrar a noite.}
+{257}{}{Você está sem grana. Não tem jeito a não ser encerrar o dia.}
+{258}{}{Chega! Estou indo embora!}
+{259}{}{Chega! Estou indo embora!}
+
+# this is the message for when the machine is played
+{500}{}{Os rolos giram na máquina... }
+# this goes between every symbol, example:   "cherry... orange... melon... "
+{599}{}{... }
+
+# pay off types
+{600}{}{Nada. }
+{601}{}{Uma cereja. }
+{602}{}{Duas cerejas. }
+# Three [symbol].
+{603}{}{Três }
+{613}{}{. }
+{604}{}{JACKPOT! }
+{605}{}{JACKPOT DUPLO!!! }
+
+# payoff amount message
+{700}{}{O prêmio é de $}
+{701}{}{.}
+# symbol types
+# singular
+{1001}{}{cereja}
+{1002}{}{laranja}
+{1003}{}{ameixa}
+{1004}{}{sino}
+{1005}{}{BAR}
+{1006}{}{melão}
+{1007}{}{sete}
+# plural
+{1101}{}{cerejas}
+{1102}{}{laranjas}
+{1103}{}{ameixas}
+{1104}{}{sinos}
+{1105}{}{BARs}
+{1106}{}{melões}
+{1107}{}{setes}
+
+# float messages
+{2000}{}{*Vem jogar comigo um segundinho, caubói.*}
+{2001}{}{*Olá, marujo.*}
+{2002}{}{*Bota uma tampinha, puxa o braço. Vou ser boazinha com você.*}
+{2003}{}{*Tic… Tic… Tiiiiic…*}
+{2004}{}{*Plim*}
+{2005}{}{*Blim*}
+{2006}{}{*Tchaaa-tchim*}
+{2007}{}{*Zzzzzzz*}
+{2008}{}{*Trim-lim-lim*}
+{2009}{}{*Plim-plim*}
+{2010}{}{*Ei, coisa linda. Vem jogar comigo um segundinho.*}
+{2011}{}{*Olá, coisa linda.*}
+{2012}{}{*Ora, mas que coisinha mais linda. Por que não vem jogar comigo?*}
+
+# 3.  NO MONEY (WTG, 9)
+# no money to play
+{2175}{}{(Você fica olhando para o caça-níqueis, percebe que não tem o bastante para jogar e amaldiçoa a própria pobreza. Quem sabe outra hora…)}
+{2176}{}{Sair.}
+# won jackpot block
+{2185}{}{(A luz de "FORA DE SERVIÇO" do caça-níqueis está piscando.)}
+{2186}{}{Sair.}
+
+# 4. RETARD (WTG)
+{2100}{}{Você vê uma estranha caixa de metal dourado com três olhos e um braço. É uma das coisas mais bonitas que você já viu.}
+{2101}{}{Eu }
+{2102}{}{ aqui, quem ocê?}
+{2103}{}{Eu saudade MAMÃE. }
+{2104}{}{ saudade ARR-YO. Eu querer ir pra casa}
+{2105}{}{(Apertar a mão dela)}
+{2106}{}{ocê um mutante muito estranho}
+{2107}{}{Louvado seja o Refúgio! Louvado seja o Refúgio!}
+{2108}{}{Ocê é um chip de água?}
+{2109}{}{Sair andando, procurar outras coisas brilhantes}
+{2110}{}{Sair.}
+
+# 5.  RETARD TALKS TO SLOT MACHINE (4, 5)
+{2130}{}{A estranha caixa de metal dourado e bonita, com três olhos e um braço, não responde.}
+{2131}{}{EU }
+{2132}{}{! OCÊ RESPONDE EU!}
+{2133}{}{(Apertar a mão dela)}
+{2134}{}{Eu cria do Habitante do Refúgio. Ocê fala com eu AGORA.}
+{2135}{}{ocê um mutante muito estranho}
+{2136}{}{Ocê é um chip de água?}
+{2137}{}{Sair andando, procurar outras coisas brilhantes}
+{2138}{}{(Sair.)}
+
+# 6.  RETARD PULLS HANDLE (4, 5)
+{2151}{}{Você pega o braço dela e aperta com carinho. Nisso, soa um *bzzzzzzz,* e a caixa fala! "Por favor… insira… dinheiro."}
+{2152}{}{Aiiiiiii! Robô! Robô! Correeeee}
+{2153}{}{(Sair.)}
+
+# slot machine taunts loss
+# male
+{2200}{}{(Dá para ouvir a máquina rindo de você.)}
+{2201}{}{*Hehehe, por que não desiste logo, meu bem?*}
+{2202}{}{*Talvez você deva deixar outra pessoa puxar a minha alavanca.*}
+# any
+{2204}{}{(Você ouve o caça-níqueis rindo de você.)}
+{2205}{}{(O caça-níqueis dá uma risadinha da sua cara.)}
+{2206}{}{*Vamos lá, seu fracasso, não desiste de mim*}
+# female
+{2207}{}{*Já consegui o que eu queria de você, neném. Por que não desiste?*}
+{2208}{}{*Lixo!*}
+{2209}{}{*Cuidado para a porta do cassino não bater na sua bunda na saída.*}
+
+# slot machine taunts win
+# male [3X - 1X]
+{2247}{}{*Aiiiiiiiii! Isso, docinho! Ai, meu Deus, sim! Sim! Sim, de novo! Mais rápido! Mais forte! O que está esperando?! De novo!*}
+{2248}{}{*Isso, docinho… continua puxando a alavanca… mais rápido, mais forte, mais rápido… vem agora…*}
+{2249}{}{*Vamos, doçura… acontece com todo mundo pelo menos uma vez… tenta de novo…por favor…*}
+# any
+{2250}{}{*Por favor, não desiste de mim ainda, neném! Preciso de você agora mais do que nunca!*}
+# female [1X - 3X]
+{2251}{}{*Vamos, coração… tenta de novo… pega na alavanca… segura firme… vem agora…*}
+{2252}{}{*Isso, coração… continua puxando a alavanca… mais rápido, mais forte, mais rápido… vem agora…*}
+{2253}{}{*Ennnnghhhh! Isso, coração! Quem é o seu Papai?! Quem é o seu Papai?!! Faz de novo! Puxa com mais força desta vez! Mais forte!*}
+
+# 13. DRUNK, HIGH OR OTHERWISE FUCKED UP (WTG)
+{2280}{}{(Você vê um caça-níqueis. A carcaça brilhante e a alavanca dourada reluzem de um jeito sedutor sob as luzes de New Reno. A fenda de moedas chama você, e você sente o rosto corar de expectativa. Enquanto você olha, uma das três janelinhas pisca para você. Da fenda de moedas vem uma voz rouca.) *Mas olha só! Olááá, docinho. Que tal proporcionar uma diversão a uma garota?*}
+{2281}{}{(Você vê um caça-níqueis. A carcaça forte e robusta e a alavanca dourada reluzem como um deus do sol sob as luzes de New Reno. A fenda de moedas chama você de um jeito sedutor, e você sente as coxas arderem de expectativa. Enquanto você olha, de repente uma voz masculina e grave sussurra da fenda de moedas.) *Nunca vi por aqui uma mulher bonita como você, senhorita. Quer arriscar a sorte?*}
+{2282}{}{::Dar um beliscão em si::}
+{2283}{}{Hã…olá?}
+{2284}{}{::Respirar fundo, ir embora.::}
+
+# 14. DRUNK CONVERSATION 1 (13)
+{2300}{}{*Ainda estou aqui, moça bonita.* (O caça-níqueis baixa a voz.) *Olha, vamos…quer fazer uma aposta?*}
+{2301}{}{*Ainda tô aqui, docinho.* (O caça-níqueis baixa a voz.) *Você é um homão e tanto, sabia? Vem cá…não quer enfiar umas moedinhas aqui na menina?*}
+{2302}{}{Queeem *é* vocêêê?}
+{2303}{}{Cerrrto, vou botá uma apossshta em vocêêê}
+{2304}{}{É melhor eu ir embora antes de enfiar em você alguma coisa que me traga arrependimento. (Sair.)}
+{2305}{}{::Respirar fundo, ir embora.:: (Sair.)}
+
+# 15. DRUNK 2 (14)
+{2320}{}{*Sou o seu homem ideal.* (O caça-níqueis dá uma piscadinha.) *Me dá umas moedas, e eu vou te agradar como homem NENHUM jamais agradou.*}
+{2321}{}{*Sou a sua mulher ideal, doçura. Só quero um pouquinho de atenção. Pode ajudar esta coitadinha aqui? Vem, só uma moedinha ou duas?*}
+{2322}{}{A genti num podi só conversssá}
+
+# 16. DRUNK 3 (15)
+{2340}{}{*Claro que podemos, coração, claro que sim.* (O caça-níqueis faz cara de pena.) *O que está incomodando essa cabecinha linda?*}
+{2341}{}{*Claro que podemos, docinho, claro que sim.* (O caça-níqueis faz cara de pena.) *O que está te incomodando, bonitão?*}
+{2342}{}{Eu saudade MAMÃE e saudade ARROYO e eu…num consigo achá o G.E.C.K. e…*snif*}
+{2343}{}{Eu saudade MAMÃE e Arroyo foi ATACADA e eu…num sabi ondi elis tá…e…*snif*}
+{2344}{}{Eu precisá consertá navio grande…e eu num sabi COMO…e ma-ma-minha Mamãe SUMIU e…*snif*}
+{2345}{}{Terminei o jogo…e agora tô só andaaando por aí e…tô com medo qui já ACABOU tudo e…*snif*}
+{2346}{}{É qui o Fhallowt dooois num supooorta a minha plaaaca 3D Fxxxx i eu gashtei tanto *dinhero* nisso i *snif*}
+{2347}{}{Eu tentei fazê um perssonagi bom mas acho qui gashtei os ponto tudo *errado*…i agora tô com um perssonagi de merrrda…i…*snif*}
+{2348}{}{tô aqui di conversssa com um cassa-níquel, tô mal pra caramba}
+
+# 17. DRUNK 4 (16)
+{2370}{}{*Calma, calma...não esquenta mais essa cabecinha linda com isso…deixa que eu cuido de tudo. Vem, encosta a cabeça em mim. Isso. Bota tudo pra fora.*}
+{2371}{}{*Calma, calma...não se aflija mais com isso, docinho…deixa que eu cuido de tudo. Vem, encosta essa cabeça bonita em mim. Isso. Bota tudo pra fora.*}
+{2372}{}{Valeu, cassa-níquel *snif* cê é demais}
+{2373}{}{Cêêê é a única pessoa *legal* qui eu encontrei até agora, todo mundo é tão mauuu i tentô *machucá* eu i pegá meu dinhero i…*snif*}
+
+# 18. DRUNK 5 (17)
+{2380}{}{*Vai ficar tudo bem, coração? Não gosto de deixar você sair por aí desse jeito.*}
+{2381}{}{(Você descansa a cabeça cansada na máquina.)}
+{2382}{}{*Vai ficar tudo bem, docinho? Não gosto de deixar você sair por aí desse jeito.*}
+{2383}{}{Vô ficá bem…brigadim por conversssá comigo, cassa-níquel, eu te amoooo}
+
+# 19. DRUNK 6 (18)
+{2400}{}{*Você é a única heroína que a gente tem neste mundinho de desgraçados e ladrões! Se cuida, viu, coração?* (Vira o rosto.) *É melhor você ir antes que eu perca a pose de durão.*}
+{2401}{}{(Parece que uma lágrima se forma numa das janelinhas.) }
+{2402}{}{*Você é o único herói que a gente tem neste mundinho de desgraçados e ladrões! Você…você…se cuida, viu, docinho?* (Vira o rosto.) *É melhor ir antes que eu caia no choro.*}
+{2403}{}{Tchaaaau}
+
+# rollin' messages
+{3000}{}{Vamos lá, }
+{3001}{}{! O neném precisa de um par de sapatos novos!}
+{3002}{}{! O papai precisa de um rifle de plasma novo!}
+
+# can't play
+{4000}{}{Parece que tem alguém bloqueando a máquina.}

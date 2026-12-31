@@ -1,0 +1,126 @@
+#
+#   Messages from skill.c
+#
+#
+#   SKILL NAMES
+#
+{100}{}{Armas Pequenas}
+{101}{}{Armas Pesadas}
+{102}{}{Armas de Energia}
+{103}{}{Desarmado}
+{104}{}{Armas Brancas}
+{105}{}{Arremesso}
+{106}{}{Prim. Socorros}
+{107}{}{Médico}
+{108}{}{Furtividade}
+{109}{}{Arrombamento}
+{110}{}{Roubar}
+{111}{}{Armadilhas}
+{112}{}{Ciência}
+{113}{}{Consertar}
+{114}{}{Oratória}
+{115}{}{Negociação}
+{116}{}{Apostas}
+{117}{}{Natureba}
+#
+#   SKILL DESCRIPTIONS
+#
+{200}{}{O uso, o cuidado e o conhecimento geral de armas de fogo pequenas: pistolas, submetralhadoras e fuzis.}
+{201}{}{A operação e a manutenção de armas grandes de verdade: miniguns, lança-foguetes, lança-chamas e afins.}
+{202}{}{O trato com armas de energia. Como armar e operar armas com tecnologia laser ou de plasma.}
+{203}{}{Uma mistura de artes marciais, boxe e outras lutas corpo a corpo. Combate com mãos e pés.}
+{204}{}{O uso de armas brancas no combate corpo a corpo: facas, marretas, lanças, clavas e por aí vai.}
+{205}{}{A perícia com armas lançadas na força do braço, como facas de arremesso, lanças e granadas.}
+{206}{}{Perícia geral de cura, para pequenos cortes, escoriações e outros males leves. No jogo, os primeiros socorros podem recuperar mais pontos de vida ao longo do tempo que só o descanso.}
+{207}{}{A cura de ferimentos graves e membros inutilizados. Sem esta perícia, recuperar o uso desses membros leva muito mais tempo.}
+{208}{}{Mover-se em silêncio e passar sem ser notado. Se der certo, será muito mais difícil localizar você. Não dá para correr e se esgueirar ao mesmo tempo.}
+{209}{}{A arte de abrir fechaduras sem a chave certa. Gazuas comuns ou eletrônicas melhoram muito esta perícia.}
+{210}{}{A capacidade de tornar suas as coisas dos outros. Serve para roubar de pessoas ou lugares.}
+{211}{}{Encontrar e desarmar armadilhas. Também instalar explosivos para demolição.}
+{212}{}{Abrange várias áreas de alta tecnologia, como computadores, biologia, física e geologia.}
+{213}{}{A aplicação prática da Ciência para consertar equipamentos, máquinas e eletrônicos quebrados.}
+{214}{}{A capacidade de se comunicar de forma prática e eficiente. A arte de convencer os outros de que você tem razão. Mentir sem ser pego.}
+{215}{}{Comércio e tudo ligado a ele. Conseguir preços melhores no que você vende e mais baixos no que compra.}
+{216}{}{O conhecimento e as habilidades práticas de apostas. A perícia com cartas, dados e outros jogos.}
+{217}{}{Conhecimento prático da vida ao ar livre e a capacidade de viver da terra. Saber sobre plantas e animais.}
+#
+#   SKILL ATTRIBUTES
+#
+#   Updated: 6/5/97 KSW
+#   Updated to New Skill System: 9/16/98 rwh2
+#
+{300}{}{+ (4 x AG)}
+{301}{}{+ (2 x AG)}
+{302}{}{+ (2 x AG)}
+{303}{}{+ (2 x (AG + FO))}
+{304}{}{+ (2 x (AG + FO))}
+{305}{}{+ (4 x AG)}
+{306}{}{+ (2 x (PE + IN))}
+{307}{}{+ (PE + IN)}
+{308}{}{+ (3 x AG)}
+{309}{}{+ (PE + AG)}
+{310}{}{+ (3 x AG)}
+{311}{}{+ (PE + AG)}
+{312}{}{+ (4 x IN)}
+{313}{}{+ (3 x IN)}
+{314}{}{+ (5 x CA)}
+{315}{}{+ (4 x CA)}
+{316}{}{+ (5 x SO)}
+{317}{}{+ (2 x (RE + IN))}
+#
+#   Skill Use Text
+#
+{500}{}{Você recupera %d pontos de vida.}
+{501}{}{Você já parece bem de saúde.}
+{502}{}{%s já parece bem de saúde.}
+{503}{}{Você não consegue curar nada.}
+{505}{}{Você ganha %d XP por aprimorar suas perícias.}
+{510}{}{\nskill_use: perícia inválida usada.}
+{512}{}{Não dá para curar os mortos.}
+{513}{}{Deixe os mortos descansarem em paz.}
+{514}{}{Já morreu, supere isso.}
+{520}{}{Você cura: %s.}
+{521}{}{Você cura: %s.}
+{525}{}{Você não consegue curar: %s.}
+{526}{}{Você não consegue curar: %s.}
+{530}{}{olho ferido}    # Lines 530-534 are the endings to lines 525 & 526.
+{531}{}{braço esq. inutilizado}
+{532}{}{braço direito inutilizado}
+{533}{}{perna direita inutilizada}
+{534}{}{perna esq. inutilizada}
+{550}{}{Você não consegue abrir a fechadura.}
+{551}{}{Você não encontra nenhuma armadilha.}
+{552}{}{Você não consegue aprender nada.}
+{553}{}{Não dá para consertar isso.}
+{570}{}{Pegaram você roubando: %s.}
+{571}{}{Você rouba: %s.}
+{572}{}{Pegaram você plantando: %s.}
+{573}{}{Você planta: %s.}
+{590}{}{Você exigiu demais dessa perícia. Espere um pouco.}
+{591}{}{A canseira é demais.}
+{592}{}{O esforço pode matar você.}
+
+# Fallout 2!
+{600}{}{Falta perícia para curar lesões incapacitantes.}
+{601}{}{A unidade robótica não tem conserto.}
+
+
+
+#
+# Fallout 2: Party Member skill use generic responses
+#
+
+#   I'll try
+{1000}{}{Eu ajudo.}
+{1001}{}{Isso eu faço.}
+{1002}{}{Deixa comigo.}
+{1003}{}{Ajudo com prazer.}
+{1004}{}{Tá certo.}
+{1005}{}{Vou tentar.}
+
+#   Player wants to do it
+{1100}{}{Se der problema, me avisa.}
+{1101}{}{Dá conta?}
+{1102}{}{Se é o que você quer.}
+{1103}{}{Vai, tenta.}
+{1104}{}{Vai em frente.}

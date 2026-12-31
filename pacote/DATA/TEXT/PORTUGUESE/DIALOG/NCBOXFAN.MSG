@@ -1,0 +1,206 @@
+# quick look
+{100}{}{Você vê um torcedor fanático de boxe. }
+
+# examine
+{150}{}{Você vê um homem com cara de louco. Ele berra a plenos pulmões sobre alguma coisa.}
+{151}{}{Você vê um torcedor fanático de boxe. Ele grita pedindo sangue.}
+{152}{}{Você vê uma mulher com cara de louca. Ela berra a plenos pulmões sobre alguma coisa.}
+{153}{}{Você vê uma torcedora fanática de boxe. Ela grita pedindo sangue.}
+
+# 1. FLOAT DIALOGUES [FAN=MALE, PC NOT A PRIZEFIGHTER]
+{200}{}{Uhuuuuuuuuu!}
+{201}{}{::grito:: ::urro:: ::grito::}
+{202}{}{Mata ele, }
+{1202}{}{!}
+{203}{}{Você é demais, }
+{1203}{}{!}
+{204}{}{Pega eles, }
+{1204}{}{!}
+{205}{}{Isso! Desce o cacete nele!}
+{206}{}{}
+{1206}{}{ é o MELHOR. O MELHOR.}
+{207}{}{}
+{1207}{}{!!!}
+{208}{}{}
+{1208}{}{, você é o cara!}
+{209}{}{}
+{1209}{}{ é o melhor campeão de boxe que já vi.}
+{210}{}{}
+{1210}{}{ também é muito esperto. Sabe mesmo como machucar alguém.}
+{211}{}{}
+{1211}{}{ se importa com os fãs. Não mata ninguém como os outros boxeadores.}
+{212}{}{}
+{1212}{}{ é tãooooo bonito.}
+{213}{}{}
+{1213}{}{ é tãooooo másculo.}
+{214}{}{Eu amo }
+{1214}{}{ Aiiiiieeeeeeeee!}
+{215}{}{::guincho:: ::guincho::}
+{216}{}{}
+{1216}{}{ é carinhoso e atencioso. Foi o que ele me disse ontem à noite.}
+
+# 2. FLOAT DIALOGUES [FAN=MALE, PC = FEMALE OR MALE PRIZEFIGHTER]
+{250}{}{}
+{1250}{}{, você é o cara!}
+{251}{}{}
+{1251}{}{ também é muito esperto. Sabe mesmo como machucar alguém.}
+{252}{}{}
+{1252}{}{ se importa com os fãs. Não mata ninguém como os outros boxeadores.}
+{253}{}{Ouvi dizer que }
+{1253}{}{ era quase um desconhecido, recém-chegado dos Ermos, antes de vir lutar boxe em New Reno. Misterioso! Mortal!}
+{254}{}{Ai meu Deus! }
+{1254}{}{! Me dá um autógrafo!}
+{255}{}{Me dá um soco! Me dá um soco! Quero contar pros meus filhos que você me socou!}
+{256}{}{Você é demais, }
+{1256}{}{! Manda ver!}
+{257}{}{Mata ele, }
+{1257}{}{!}
+{258}{}{Você é demais, }
+{1258}{}{!}
+{259}{}{Pega eles, }
+{1259}{}{!}
+{260}{}{Isso! Desce o cacete nele!}
+{261}{}{}
+{1261}{}{, você é o MELHOR. O MELHOR.}
+{262}{}{}
+{1262}{}{!!!}
+{263}{}{Uhuuuuuuuuu!}
+{264}{}{::grito:: ::urro:: ::grito::}
+{265}{}{}
+{1265}{}{ é o melhor campeão de boxe que já vi.}
+{266}{}{}
+{1266}{}{, você é a mulher mais casca-grossa do mundo!}
+{267}{}{Você é mais casca-grossa que a Robbin' Givens!}
+{268}{}{}
+{1268}{}{, você é a mulher!}
+{269}{}{}
+{1269}{}{ também é muito esperta. Sabe mesmo como machucar alguém.}
+{270}{}{}
+{1270}{}{ se importa com os fãs. Ela não mata ninguém como os outros boxeadores.}
+{271}{}{Ouvi dizer que }
+{1271}{}{ era quase uma desconhecida, recém-chegada dos Ermos, antes de vir lutar boxe em New Reno. Ela é tão misteriosa!}
+
+# 3. FLOAT DIALOGUES [FAN=FEMALE, PC = PRIZEFIGHTER]
+{280}{}{Um beijo pra dar sorte?}
+{281}{}{}
+{1281}{}{, você é o cara!}
+{282}{}{}
+{1282}{}{ é tãooooo bonito.}
+{283}{}{}
+{1283}{}{ tem o porte de um tanque!}
+{284}{}{}
+{1284}{}{ também é muito esperto. Sabe mesmo como machucar alguém.}
+{285}{}{}
+{1285}{}{ se importa com os fãs. Não mata ninguém como os outros boxeadores.}
+{286}{}{Ouvi dizer que }
+{1286}{}{ era quase um desconhecido, recém-chegado dos Ermos, antes de vir lutar boxe em New Reno. Misterioso! Mortal!}
+{287}{}{Ai meu Deus! }
+{1287}{}{! Me dá um autógrafo!}
+{288}{}{Me dá um soco! Me dá um soco! Quero contar pros meus filhos que você me socou!}
+{289}{}{Você é demais }
+{1289}{}{! Manda ver!}
+{290}{}{Mata ele, }
+{1290}{}{!}
+{291}{}{Você é demais, }
+{1291}{}{!}
+{292}{}{Pega eles, }
+{1292}{}{!}
+{293}{}{Isso! Desce o cacete nele!}
+{294}{}{}
+{1294}{}{, você é o MELHOR. O MELHOR.}
+{295}{}{}
+{1295}{}{!!!}
+{296}{}{Aiiiiieeeeeeeee!}
+{297}{}{::guincho:: ::guincho::}
+{298}{}{}
+{1298}{}{ é o melhor campeão de boxe que já vi.}
+{299}{}{}
+{1299}{}{, você é a mulher mais casca-grossa do mundo!}
+{300}{}{Você é mais casca-grossa que a Robbin' Givens!}
+{301}{}{}
+{1301}{}{, você é a mulher!}
+{302}{}{}
+{1302}{}{ também é muito esperta. Sabe mesmo como machucar alguém.}
+{303}{}{}
+{1303}{}{ se importa com os fãs. Ela não mata ninguém como os outros boxeadores.}
+{304}{}{Ouvi dizer que }
+{1304}{}{ era quase uma desconhecida, recém-chegada dos Ermos, antes de vir lutar boxe em New Reno. Ela é tão misteriosa!}
+
+# 4. CLICK DIALOGUES [FAN=FEMALE OR MALE, PC NOT A PRIZEFIGHTER]
+{320}{}{ vai matar qualquer um que entrar no caminho!}
+{321}{}{ é o MELHOR. O MELHOR.}
+{322}{}{!!!}
+{323}{}{ é o cara!}
+{324}{}{ é o melhor campeão de boxe que já vi.}
+{325}{}{ também é muito esperto. Sabe mesmo como machucar alguém.}
+{326}{}{ se importa com os fãs. Não mata ninguém como os outros boxeadores.}
+{327}{}{ é tãooooo bonito.}
+{328}{}{ é carinhoso e atencioso. Foi o que ele me disse ontem à noite.}
+
+# 5. CLICK DIALOGUES [FAN=MALE, PC = PRIZEFIGHTER]
+{350}{}{}
+{1350}{}{, você é o cara!}
+{351}{}{Tenho um pouco do seu suor num pote lá em casa.}
+{352}{}{Ai meu Deus! }
+{1352}{}{! Me dá um autógrafo!}
+{353}{}{Me dá um soco! Me dá um soco! Quero contar pros meus filhos que você me socou!}
+{354}{}{Você é demais }
+{1354}{}{! Manda ver!}
+{355}{}{Você é demais, }
+{1355}{}{!}
+{356}{}{Vai pra cima deles, }
+{1356}{}{!}
+{357}{}{}
+{1357}{}{, você é o MELHOR. O MELHOR.}
+{358}{}{}
+{1358}{}{!!!}
+{359}{}{Uhuuuuuuuuu!}
+{360}{}{}
+{1360}{}{, você é o melhor campeão de boxe que já vi.}
+{361}{}{}
+{1361}{}{, você sabe mesmo como machucar alguém.}
+{362}{}{}
+{1362}{}{, você se importa mesmo com os fãs. Não mata ninguém como os outros boxeadores.}
+{363}{}{Ouvi dizer que ninguém conhecia você, que você tinha acabado de chegar dos Ermos antes de vir lutar boxe em New Reno. De onde você é?}
+{364}{}{}
+{1364}{}{, você é a mulher mais casca-grossa do mundo!}
+{365}{}{Você é mais casca-grossa que a Robbin' Givens!}
+{366}{}{}
+{1366}{}{, você é a mulher!}
+
+# 6. CLICK DIALOGUES [FAN=FEMALE, PC = PRIZEFIGHTER]
+{380}{}{Um beijo pra dar sorte?}
+{381}{}{}
+{1381}{}{, você é o cara!}
+{382}{}{}
+{1382}{}{, você é tãooooo bonito.}
+{383}{}{::Parece que vai desmaiar quando você fala com ela::}
+{384}{}{Tenho um pouco do seu suor num pote lá em casa.}
+{385}{}{Ai meu Deus! }
+{1385}{}{! Me dá um autógrafo!}
+{386}{}{Me dá um soco! Me dá um soco! Quero contar pros meus filhos que você me socou!}
+{387}{}{Você é demais }
+{1387}{}{! Manda ver!}
+{388}{}{Mata ele, !}
+{1388}{}{!}
+{389}{}{Você é demais, }
+{1389}{}{!}
+{390}{}{Pega eles, }
+{1390}{}{!}
+{391}{}{.}
+{1391}{}{, você é o MELHOR. O MELHOR.}
+{392}{}{}
+{1392}{}{!!!}
+{393}{}{Aiiiiieeeeeeeee!}
+{394}{}{}
+{1394}{}{, você é o melhor campeão de boxe que já vi.}
+{395}{}{}
+{1395}{}{, você sabe mesmo como machucar alguém.}
+{396}{}{}
+{1396}{}{, você se importa mesmo com os fãs. Não mata ninguém como os outros boxeadores.}
+{397}{}{Ouvi dizer que ninguém conhecia você, que você tinha acabado de chegar dos Ermos antes de vir lutar boxe em New Reno. De onde você é?}
+{398}{}{}
+{1398}{}{, você é a mulher mais casca-grossa do mundo!}
+{399}{}{Você é mais casca-grossa que a Robbin' Givens!}
+{400}{}{}
+{1400}{}{, você é a mulher!}

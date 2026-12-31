@@ -1,0 +1,670 @@
+{
+ "arquivo": "DIALOG/NCBOXER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a boxer.",
+   "pt": "Você vê um boxeador."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a heavily-muscled black man. He looks like he has just finished working out.",
+   "pt": "Você vê um homem negro muito musculoso. Parece ter acabado de malhar."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see a huge black man. And I do mean HUGE.",
+   "pt": "Você vê um homem negro enorme. E quando digo ENORME, é ENORME."
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "He looks like he has just finished working out.",
+   "pt": "Parece ter acabado de malhar."
+  },
+  {
+   "i": 4,
+   "n": 153,
+   "som": "",
+   "en": "You almost mistook him for a small mountain.",
+   "pt": "Você quase o confundiu com uma montanha pequena."
+  },
+  {
+   "i": 5,
+   "n": 154,
+   "som": "",
+   "en": "He is huge. Huuuuuge.",
+   "pt": "Ele é enorme. Enoooorme."
+  },
+  {
+   "i": 6,
+   "n": 155,
+   "som": "",
+   "en": "He is grinning at you toothlessly.",
+   "pt": "Está lhe dando um sorriso banguela."
+  },
+  {
+   "i": 7,
+   "n": 156,
+   "som": "",
+   "en": "He looks like he has just finished working out.",
+   "pt": "Parece ter acabado de malhar."
+  },
+  {
+   "i": 8,
+   "n": 157,
+   "som": "",
+   "en": "You almost mistook him for a small mountain.",
+   "pt": "Você quase o confundiu com uma montanha pequena."
+  },
+  {
+   "i": 9,
+   "n": 158,
+   "som": "",
+   "en": "He is huge. Huuuuuge.",
+   "pt": "Ele é enorme. Enoooorme."
+  },
+  {
+   "i": 10,
+   "n": 159,
+   "som": "",
+   "en": "He is grinning at you toothlessly.",
+   "pt": "Está lhe dando um sorriso banguela."
+  },
+  {
+   "i": 11,
+   "n": 160,
+   "som": "",
+   "en": "He is jabbing at an invisible opponent and snarling threats to the air.",
+   "pt": "Está dando jabs num adversário invisível e rosnando ameaças para o ar."
+  },
+  {
+   "i": 12,
+   "n": 161,
+   "som": "",
+   "en": "He looks momentarily confused, as if having forgotten who he was, then\r\n smiles and scratches his head.",
+   "pt": "Por um momento parece confuso, como se tivesse esquecido quem é, depois sorri e coça a cabeça."
+  },
+  {
+   "i": 13,
+   "n": 162,
+   "som": "",
+   "en": "He is doing squats.",
+   "pt": "Ele está fazendo agachamentos."
+  },
+  {
+   "i": 14,
+   "n": 163,
+   "som": "",
+   "en": "You see a large white man. His arms look like tree trunks.",
+   "pt": "Você vê um homem branco grande. Os braços parecem troncos de árvore."
+  },
+  {
+   "i": 15,
+   "n": 164,
+   "som": "",
+   "en": "You see a heavily-muscled white man. He is flexing and grunting to himself.",
+   "pt": "Você vê um homem branco muito musculoso. Ele flexiona e grunhe para si mesmo."
+  },
+  {
+   "i": 16,
+   "n": 165,
+   "som": "",
+   "en": "You see a heavily-muscled white man. He is eyeing your head like a punching bag.",
+   "pt": "Você vê um homem branco muito musculoso. Ele está olhando sua cabeça como um saco de pancada."
+  },
+  {
+   "i": 17,
+   "n": 166,
+   "som": "",
+   "en": "He is jabbing at an invisible opponent and snarling threats to the air.",
+   "pt": "Está dando jabs num adversário invisível e rosnando ameaças para o ar."
+  },
+  {
+   "i": 18,
+   "n": 167,
+   "som": "",
+   "en": "He looks momentarily confused, as if having forgotten who he was, then\r\n smiles and scratches his head.",
+   "pt": "Por um momento parece confuso, como se tivesse esquecido quem é, depois sorri e coça a cabeça."
+  },
+  {
+   "i": 19,
+   "n": 168,
+   "som": "",
+   "en": "He is eyeing your head like a punching bag.",
+   "pt": "Ele está olhando sua cabeça como um saco de pancada."
+  },
+  {
+   "i": 20,
+   "n": 200,
+   "som": "",
+   "en": "Hnffff",
+   "pt": "Hnffff"
+  },
+  {
+   "i": 21,
+   "n": 201,
+   "som": "",
+   "en": "Hnrggg",
+   "pt": "Hnrggg"
+  },
+  {
+   "i": 22,
+   "n": 202,
+   "som": "",
+   "en": "::Flexes::",
+   "pt": "::Flexiona::"
+  },
+  {
+   "i": 23,
+   "n": 203,
+   "som": "",
+   "en": "::The boxer looks at you with frightened eyes::",
+   "pt": "::O boxeador olha para você com olhos assustados::"
+  },
+  {
+   "i": 24,
+   "n": 204,
+   "som": "",
+   "en": "Yessur?",
+   "pt": "Sim, senhô?"
+  },
+  {
+   "i": 25,
+   "n": 205,
+   "som": "",
+   "en": "Ken I borrow sum teef?",
+   "pt": "Pode me emprestá uns dente?"
+  },
+  {
+   "i": 26,
+   "n": 206,
+   "som": "",
+   "en": "You need spotter?",
+   "pt": "Precisa de auxiliá?"
+  },
+  {
+   "i": 27,
+   "n": 207,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 28,
+   "n": 208,
+   "som": "",
+   "en": "::Nods stupidly at everything you say::",
+   "pt": "::Balança a cabeça com cara de bobo pra tudo que você diz::"
+  },
+  {
+   "i": 29,
+   "n": 209,
+   "som": "",
+   "en": "U big pershun. Me small.",
+   "pt": "Ocê pessoa grande. Eu pequeno."
+  },
+  {
+   "i": 30,
+   "n": 210,
+   "som": "",
+   "en": "U tough. Me weak.",
+   "pt": "Ocê forte. Eu fraco."
+  },
+  {
+   "i": 31,
+   "n": 211,
+   "som": "",
+   "en": "Me hungry.",
+   "pt": "Eu fome."
+  },
+  {
+   "i": 32,
+   "n": 212,
+   "som": "",
+   "en": "Me no like talk.",
+   "pt": "Eu não gostá falá."
+  },
+  {
+   "i": 33,
+   "n": 213,
+   "som": "",
+   "en": "You smell guuud.",
+   "pt": "Ocê cheira boooom."
+  },
+  {
+   "i": 34,
+   "n": 214,
+   "som": "",
+   "en": "You smell like Mom.",
+   "pt": "Ocê cheira que nem Mamãe."
+  },
+  {
+   "i": 35,
+   "n": 215,
+   "som": "",
+   "en": "Enough talk. Time for bed.",
+   "pt": "Chega de papo. Hora de nanar."
+  },
+  {
+   "i": 36,
+   "n": 216,
+   "som": "",
+   "en": "::Smiles toothlessly::",
+   "pt": "::Sorri sem dentes::"
+  },
+  {
+   "i": 37,
+   "n": 217,
+   "som": "",
+   "en": "::Scratches self::",
+   "pt": "::Se coça::"
+  },
+  {
+   "i": 38,
+   "n": 218,
+   "som": "",
+   "en": "::Flexes::",
+   "pt": "::Flexiona::"
+  },
+  {
+   "i": 39,
+   "n": 219,
+   "som": "",
+   "en": "Grunt",
+   "pt": "Grunhido"
+  },
+  {
+   "i": 40,
+   "n": 220,
+   "som": "",
+   "en": "You fight me?",
+   "pt": "Ocê luta comigo?"
+  },
+  {
+   "i": 41,
+   "n": 221,
+   "som": "",
+   "en": "Get mad get mad get mad.",
+   "pt": "Fica bravo fica bravo fica bravo."
+  },
+  {
+   "i": 42,
+   "n": 222,
+   "som": "",
+   "en": "Fow-cuss, Fow-cuss.",
+   "pt": "Fo-co, fo-co."
+  },
+  {
+   "i": 43,
+   "n": 223,
+   "som": "",
+   "en": "Get critikal.",
+   "pt": "Fica crítico."
+  },
+  {
+   "i": 44,
+   "n": 224,
+   "som": "",
+   "en": "Fight past that shit.",
+   "pt": "Passa por cima dessa merda."
+  },
+  {
+   "i": 45,
+   "n": 225,
+   "som": "",
+   "en": "Me need spotter.",
+   "pt": "Eu precisá auxiliá."
+  },
+  {
+   "i": 46,
+   "n": 226,
+   "som": "",
+   "en": "You small person.",
+   "pt": "Ocê pessoa pequena."
+  },
+  {
+   "i": 47,
+   "n": 227,
+   "som": "",
+   "en": "Me no like talk.",
+   "pt": "Eu não gostá falá."
+  },
+  {
+   "i": 48,
+   "n": 300,
+   "som": "",
+   "en": "Ernhhh",
+   "pt": "Ernhhh"
+  },
+  {
+   "i": 49,
+   "n": 301,
+   "som": "",
+   "en": "Unfff",
+   "pt": "Unfff"
+  },
+  {
+   "i": 50,
+   "n": 302,
+   "som": "",
+   "en": "Hrghhh",
+   "pt": "Hrghhh"
+  },
+  {
+   "i": 51,
+   "n": 303,
+   "som": "",
+   "en": "Nfff",
+   "pt": "Nfff"
+  },
+  {
+   "i": 52,
+   "n": 304,
+   "som": "",
+   "en": "Hrggg",
+   "pt": "Hrggg"
+  },
+  {
+   "i": 53,
+   "n": 305,
+   "som": "",
+   "en": "Ooof",
+   "pt": "Ufff"
+  },
+  {
+   "i": 54,
+   "n": 310,
+   "som": "",
+   "en": "Too slow!",
+   "pt": "Lento demais!"
+  },
+  {
+   "i": 55,
+   "n": 311,
+   "som": "",
+   "en": "Not the face!",
+   "pt": "No rosto não!"
+  },
+  {
+   "i": 56,
+   "n": 312,
+   "som": "",
+   "en": "You punch like my grandmother!",
+   "pt": "Você bate que nem a minha avó!"
+  },
+  {
+   "i": 57,
+   "n": 313,
+   "som": "",
+   "en": "No hitting below the belt!",
+   "pt": "Nada de golpe abaixo da cintura!"
+  },
+  {
+   "i": 58,
+   "n": 314,
+   "som": "",
+   "en": "You ain't bad.",
+   "pt": "Você não é ruim."
+  },
+  {
+   "i": 59,
+   "n": 315,
+   "som": "",
+   "en": "Dat all you got?",
+   "pt": "É só isso que você tem?"
+  },
+  {
+   "i": 60,
+   "n": 320,
+   "som": "",
+   "en": "And stay down!",
+   "pt": "E fica no chão!"
+  },
+  {
+   "i": 61,
+   "n": 321,
+   "som": "",
+   "en": "You got knocked da fuck out!",
+   "pt": "Você levou um nocaute do caralho!"
+  },
+  {
+   "i": 62,
+   "n": 322,
+   "som": "",
+   "en": "Who's your Daddy?",
+   "pt": "Quem é o seu papai?"
+  },
+  {
+   "i": 63,
+   "n": 323,
+   "som": "",
+   "en": "If he dies, he dies.",
+   "pt": "Se morrer, morreu."
+  },
+  {
+   "i": 64,
+   "n": 330,
+   "som": "",
+   "en": "Coulda been a contender!",
+   "pt": "Podia ter sido um campeão!"
+  },
+  {
+   "i": 65,
+   "n": 331,
+   "som": "",
+   "en": "How could such a... geggghhh...",
+   "pt": "Como pode um... gegghhh..."
+  },
+  {
+   "i": 66,
+   "n": 332,
+   "som": "",
+   "en": "*Huuuuurrrrllllll*",
+   "pt": "*Huuuuurrrrllllll*"
+  },
+  {
+   "i": 67,
+   "n": 333,
+   "som": "",
+   "en": "Ooo, care bears...",
+   "pt": "Uuuh, ursinhos carinhosos..."
+  },
+  {
+   "i": 68,
+   "n": 334,
+   "som": "",
+   "en": "I think I'll just lay here for a little while.",
+   "pt": "Acho que vou ficar deitado aqui um pouquinho."
+  },
+  {
+   "i": 69,
+   "n": 335,
+   "som": "",
+   "en": "No pain, no pain, no pain...",
+   "pt": "Sem dor, sem dor, sem dor..."
+  },
+  {
+   "i": 70,
+   "n": 340,
+   "som": "",
+   "en": "Eat this!",
+   "pt": "Toma essa!"
+  },
+  {
+   "i": 71,
+   "n": 341,
+   "som": "",
+   "en": "You want some of this?!",
+   "pt": "Quer um pouco disto?!"
+  },
+  {
+   "i": 72,
+   "n": 342,
+   "som": "",
+   "en": "Bitch!",
+   "pt": "Vadia!"
+  },
+  {
+   "i": 73,
+   "n": 343,
+   "som": "",
+   "en": "Now you're mine.",
+   "pt": "Agora você é meu."
+  },
+  {
+   "i": 74,
+   "n": 344,
+   "som": "",
+   "en": "I eat green berets for breakfast.",
+   "pt": "Como boinas-verdes no café da manhã."
+  },
+  {
+   "i": 75,
+   "n": 345,
+   "som": "",
+   "en": "Haadookin.",
+   "pt": "Hadouken."
+  },
+  {
+   "i": 76,
+   "n": 346,
+   "som": "",
+   "en": "Now you DIE.",
+   "pt": "Agora você MORRE."
+  },
+  {
+   "i": 77,
+   "n": 347,
+   "som": "",
+   "en": "SUPER... NUCLEAR... TORNADO... FIST...",
+   "pt": "SUPER... PUNHO... TORNADO... NUCLEAR..."
+  },
+  {
+   "i": 78,
+   "n": 350,
+   "som": "",
+   "en": "Adrian! Adrian!",
+   "pt": "Adrian! Adrian!"
+  },
+  {
+   "i": 79,
+   "n": 351,
+   "som": "",
+   "en": "You're going down!",
+   "pt": "Você vai cair!"
+  },
+  {
+   "i": 80,
+   "n": 352,
+   "som": "",
+   "en": "Make you a bitch...",
+   "pt": "Vou fazer de você a minha cadela..."
+  },
+  {
+   "i": 81,
+   "n": 353,
+   "som": "",
+   "en": "I must break you.",
+   "pt": "Preciso quebrar você."
+  },
+  {
+   "i": 82,
+   "n": 354,
+   "som": "",
+   "en": "You're fighting like a bum!",
+   "pt": "Você está lutando que nem um vagabundo!"
+  },
+  {
+   "i": 83,
+   "n": 355,
+   "som": "",
+   "en": "You got no guts!",
+   "pt": "Você não tem culhão!"
+  },
+  {
+   "i": 84,
+   "n": 356,
+   "som": "",
+   "en": "You're a bum! A bum!",
+   "pt": "Você é um vagabundo! Um vagabundo!"
+  },
+  {
+   "i": 85,
+   "n": 357,
+   "som": "",
+   "en": "Gonna beat you like a dog...",
+   "pt": "Vou espancar você que nem um cachorro..."
+  },
+  {
+   "i": 86,
+   "n": 360,
+   "som": "",
+   "en": "Ain't gonna be no rematch!",
+   "pt": "Não vai ter revanche!"
+  },
+  {
+   "i": 87,
+   "n": 361,
+   "som": "",
+   "en": "Hit like a butterfly...",
+   "pt": "Bate que nem uma borboleta..."
+  },
+  {
+   "i": 88,
+   "n": 362,
+   "som": "",
+   "en": "Keep your hands up...",
+   "pt": "Mantém a guarda alta..."
+  },
+  {
+   "i": 89,
+   "n": 363,
+   "som": "",
+   "en": "Stay sharp!",
+   "pt": "Fica esperto!"
+  },
+  {
+   "i": 90,
+   "n": 364,
+   "som": "",
+   "en": "Fight past that shit!",
+   "pt": "Passa por cima dessa merda!"
+  },
+  {
+   "i": 91,
+   "n": 365,
+   "som": "",
+   "en": "Get critical!",
+   "pt": "Fica crítico!"
+  },
+  {
+   "i": 92,
+   "n": 366,
+   "som": "",
+   "en": "Cut me, Mick.",
+   "pt": "Me corta, Mick."
+  },
+  {
+   "i": 93,
+   "n": 367,
+   "som": "",
+   "en": "Remember, stick the jab!",
+   "pt": "Lembra de meter o jab!"
+  },
+  {
+   "i": 94,
+   "n": 368,
+   "som": "",
+   "en": "I see three of 'em!",
+   "pt": "Estou vendo três deles!"
+  }
+ ]
+}

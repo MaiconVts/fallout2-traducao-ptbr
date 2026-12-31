@@ -1,0 +1,194 @@
+{
+ "arquivo": "DIALOG/NIOWRISF.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a combination safe set securely into the wall. It is closed.",
+   "pt": "Você vê um cofre de combinação embutido firmemente na parede. Está fechado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a combination safe set securely into the wall. It is open.",
+   "pt": "Você vê um cofre de combinação embutido firmemente na parede. Está aberto."
+  },
+  {
+   "i": 2,
+   "n": 120,
+   "som": "",
+   "en": "Just as you are about to begin lockpicking the safe, you notice a fuse running\r\n into the wall just beneath the safe. Looks like this sucker's trapped.",
+   "pt": "Quando você está prestes a arrombar o cofre, percebe um pavio entrando na parede logo abaixo dele. Pelo jeito, essa porcaria tem armadilha."
+  },
+  {
+   "i": 3,
+   "n": 121,
+   "som": "",
+   "en": "The safe is still trapped.",
+   "pt": "O cofre ainda está com a armadilha."
+  },
+  {
+   "i": 4,
+   "n": 150,
+   "som": "",
+   "en": "There is a KER-KLANK as the safe unlocks.",
+   "pt": "Ouve-se um TLEC-TLAC quando o cofre destrava."
+  },
+  {
+   "i": 5,
+   "n": 160,
+   "som": "",
+   "en": "You are spinning the dial randomly, when suddenly the dial catches on a number...\r\n there is a KER-KLANK, and the safe unlocks.",
+   "pt": "Você está girando o disco ao acaso quando, de repente, ele encaixa num número... ouve-se um TLEC-TLAC e o cofre destrava."
+  },
+  {
+   "i": 6,
+   "n": 170,
+   "som": "",
+   "en": "You turn the dial slowly for several minutes, but you can't make out anything.",
+   "pt": "Você gira o disco devagar por vários minutos, mas não consegue perceber nada."
+  },
+  {
+   "i": 7,
+   "n": 171,
+   "som": "",
+   "en": "You spin the dial for several minutes, and nothing happens.",
+   "pt": "Você gira o disco por vários minutos e nada acontece."
+  },
+  {
+   "i": 8,
+   "n": 180,
+   "som": "",
+   "en": "You find a trap on the safe and successfully disarm it.",
+   "pt": "Você encontra uma armadilha no cofre e consegue desarmar."
+  },
+  {
+   "i": 9,
+   "n": 181,
+   "som": "",
+   "en": "You successfully disarm the trap on the safe.",
+   "pt": "Você desarma a armadilha do cofre."
+  },
+  {
+   "i": 10,
+   "n": 190,
+   "som": "",
+   "en": "You find a trap on the safe, but fail to disarm it.",
+   "pt": "Você encontra uma armadilha no cofre, mas não consegue desarmar."
+  },
+  {
+   "i": 11,
+   "n": 200,
+   "som": "",
+   "en": "Doesn't look like there's a trap on the safe.",
+   "pt": "Não parece haver armadilha no cofre."
+  },
+  {
+   "i": 12,
+   "n": 201,
+   "som": "",
+   "en": "You fail to disarm the trap on the safe.",
+   "pt": "Você não consegue desarmar a armadilha do cofre."
+  },
+  {
+   "i": 13,
+   "n": 220,
+   "som": "",
+   "en": "It probably would be best to re-arm the safe with plastic explosives or dynamite first.",
+   "pt": "Provavelmente seria melhor armar o cofre de novo com explosivo plástico ou dinamite primeiro."
+  },
+  {
+   "i": 14,
+   "n": 230,
+   "som": "",
+   "en": "The combination on the safe has successfully been changed... heh heh heh...",
+   "pt": "A combinação do cofre foi alterada com sucesso... he he he..."
+  },
+  {
+   "i": 15,
+   "n": 231,
+   "som": "",
+   "en": "The combination on the safe has successfully been changed... again.",
+   "pt": "A combinação do cofre foi alterada com sucesso... de novo."
+  },
+  {
+   "i": 16,
+   "n": 240,
+   "som": "",
+   "en": "You don't have the skills to change the combination.",
+   "pt": "Você não tem as habilidades para mudar a combinação."
+  },
+  {
+   "i": 17,
+   "n": 241,
+   "som": "",
+   "en": " doesn't have the skills to change the combination.",
+   "pt": " não tem as habilidades para mudar a combinação."
+  },
+  {
+   "i": 18,
+   "n": 250,
+   "som": "",
+   "en": "The safe needs to be closed.",
+   "pt": "O cofre precisa estar fechado."
+  },
+  {
+   "i": 19,
+   "n": 260,
+   "som": "",
+   "en": "There appears to be a trap already on the safe.",
+   "pt": "Parece que o cofre já tem uma armadilha."
+  },
+  {
+   "i": 20,
+   "n": 270,
+   "som": "",
+   "en": "You fail to trap the safe.",
+   "pt": "Você não consegue armar a armadilha no cofre."
+  },
+  {
+   "i": 21,
+   "n": 271,
+   "som": "",
+   "en": " fails to trap the safe.",
+   "pt": " não consegue armar a armadilha no cofre."
+  },
+  {
+   "i": 22,
+   "n": 280,
+   "som": "",
+   "en": "The trap on the safe has successfully been re-armed.",
+   "pt": "A armadilha do cofre foi armada de novo com sucesso."
+  },
+  {
+   "i": 23,
+   "n": 300,
+   "som": "",
+   "en": "You hear a muffled boom upstairs.",
+   "pt": "Você ouve um estrondo abafado no andar de cima."
+  },
+  {
+   "i": 24,
+   "n": 400,
+   "som": "",
+   "en": "You pry up a small panel on the bottom of the safe. You don't think you would have found it\r\n if Mrs. Bishop hadn't told you about it. Inside is an odd-looking pip boy attachment.",
+   "pt": "Você levanta um pequeno painel no fundo do cofre. Acha que não teria encontrado se a Sra. Bishop não tivesse contado. Lá dentro há um acessório de Pip-Boy de aparência estranha."
+  },
+  {
+   "i": 25,
+   "n": 290,
+   "som": "",
+   "en": "While searching the safe for a trap, you set off an explosion.",
+   "pt": "Enquanto procurava uma armadilha no cofre, você provocou uma explosão."
+  },
+  {
+   "i": 26,
+   "n": 291,
+   "som": "",
+   "en": "You pulled the wrong wire while disarming the trap.",
+   "pt": "Você puxou o fio errado ao desarmar a armadilha."
+  }
+ ]
+}

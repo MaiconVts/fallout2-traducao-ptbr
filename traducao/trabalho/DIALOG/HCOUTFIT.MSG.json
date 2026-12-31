@@ -1,0 +1,796 @@
+{
+ "arquivo": "DIALOG/HCOUTFIT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a medium-size man wearing dusty clothing.",
+   "pt": "Você vê um homem de porte médio com roupa empoeirada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Bill, the Outfitter.",
+   "pt": "Você vê Bill, o dono da loja de equipamentos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a medium-sized man in dusty clothing. He smells like he’s been tending brahmin.",
+   "pt": "Você vê um homem de porte médio com roupa empoeirada. Cheira a quem andou cuidando de brahmin."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Howdy, pard. What can I do for you?",
+   "pt": "E aí, parceiro. O que posso fazer por você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Nimma ardle ah!",
+   "pt": "Nima ardle ah!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You give job?",
+   "pt": "Dá trabaio?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I’m looking for a job.",
+   "pt": "Estou procurando trabalho."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I need to buy stuff.",
+   "pt": "Preciso comprar umas coisas."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What can you tell me about Chad?",
+   "pt": "O que você pode me dizer sobre o Chad?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Sorry about Chad. He had it coming.",
+   "pt": "Sinto muito pelo Chad. Ele pediu por isso."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Guess your caravan master Chad is in deep shit now.",
+   "pt": "Acho que o seu mestre de caravanas Chad está na merda agora."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Sorry, kid, but I can’t make out a word of what you’re saying. Have a lollipop.",
+   "pt": "Desculpa, criança, mas não entendo uma palavra do que você diz. Toma um pirulito."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Oooh!",
+   "pt": "Uuuh!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Sure. There’s a heap of brahmin crap out back. Shovel that for a day and I’ll give you $100.\r\n Deal?",
+   "pt": "Claro. Tem um monte de bosta de brahmin lá nos fundos. Passa um dia juntando aquilo com a pá que eu te dou $100. Fechado?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You want a job? Well, we got two choices: Shoveling brahmin dung for a day for $100, or you can\r\n escort one of our caravans for $200. We got caravans to Gecko, the New California Republic, and Vault\r\n City.",
+   "pt": "Quer trabalho? Bom, temos duas opções: passar um dia juntando esterco de brahmin por $100, ou escoltar uma das nossas caravanas por $200. Temos caravanas pra Gecko, a Nova República da Califórnia e Vault City."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Okay!",
+   "pt": "Tá!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Naw.",
+   "pt": "Não."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I’ll shovel the crap for a while.",
+   "pt": "Vou juntar a bosta um tempo."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I’ll do the caravan to Gecko.",
+   "pt": "Vou na caravana pra Gecko."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I’ll do the caravan to NCR.",
+   "pt": "Vou na caravana pra NRC."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "How about Vault City?",
+   "pt": "Que tal Vault City?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I changed my mind. I’d like something else, instead.",
+   "pt": "Mudei de ideia. Quero outra coisa."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Bye!",
+   "pt": "Tchau!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Yeah? What do you wanna buy?",
+   "pt": "É? O que você quer comprar?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You got questions about Chad? Like what?",
+   "pt": "Tem perguntas sobre o Chad? Tipo o quê?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Is he skimming off the top?",
+   "pt": "Ele anda desviando uma parte?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Do you trust him?",
+   "pt": "Você confia nele?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "What can you tell me about him?",
+   "pt": "O que você pode me dizer sobre ele?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Me? I’m Bill. I am, as the man said, the Bill you have to pay. Though technically, I suppose,\r\n sometimes I pay you. I’m the caravan outfitter for this town. I plan the caravan routes and\r\n arrange for provisioning. I hire people for jobs, and I'm also in charge of the Unity Patrols.",
+   "pt": "Eu? Sou Bill. Sou, como já disseram, o Bill, a conta que você tem que pagar. Se bem que tecnicamente, acho, às vezes sou eu quem te paga. Sou quem abastece as caravanas desta cidade. Planejo as rotas e cuido dos suprimentos. Contrato gente pra serviços e também comando as Patrulhas da União."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Jobs? What sort of jobs?",
+   "pt": "Serviços? Que tipo de serviços?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks. Bye!",
+   "pt": "Valeu. Tchau!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "All right. Get started.",
+   "pt": "Tudo bem. Pode começar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Not interested? All right. Come back when I can do something for you.",
+   "pt": "Não te interessa? Tudo bem. Volta quando eu puder fazer alguma coisa por você."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Okay!",
+   "pt": "Tá!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Well, actually, I was interested in something else.",
+   "pt": "Bom, na verdade, eu queria outra coisa."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "All right. Gecko it is. Come back on the 1st of the month and you'll be on your way. Want anything else?",
+   "pt": "Tudo bem. Gecko, então. Volta no dia 1º do mês que você parte. Quer mais alguma coisa?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "All right. The Republic it is. Come back on the 11th of the month and you'll be on your way. Want anything else?",
+   "pt": "Tudo bem. A República, então. Volta no dia 11 do mês que você parte. Quer mais alguma coisa?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "All right. Vault City it is. Come back on the 21st of the month and you'll be on your way. Want anything else?",
+   "pt": "Tudo bem. Vault City, então. Volta no dia 21 do mês que você parte. Quer mais alguma coisa?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I’m looking for a job.",
+   "pt": "Estou procurando trabalho."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I need to buy stuff.",
+   "pt": "Preciso comprar umas coisas."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "What can you tell me about Chad?",
+   "pt": "O que você pode me dizer sobre o Chad?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Sorry about Chad. He had it coming.",
+   "pt": "Sinto muito pelo Chad. Ele pediu por isso."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Guess your caravan master’s in deep shit now.",
+   "pt": "Acho que o seu mestre de caravanas está na merda agora."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Nice dealin' with ya'. You want anything more from me?",
+   "pt": "Bom fazer negócio com você. Quer mais alguma coisa comigo?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Sorry. That doesn’t cut it for me. You want anything more from me?",
+   "pt": "Foi mal. Isso não me serve. Quer mais alguma coisa comigo?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "No. Bye!",
+   "pt": "Não. Tchau!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Y’done? Great. Here’s your $100, and if you need anything else, just let me know.",
+   "pt": "Acabou? Ótimo. Aqui estão os seus $100, e, se precisar de mais alguma coisa, é só falar."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Pal, come back in an hour or two and I’ll be happy to sell you something. Right now, I’m busy\r\n with these brahmin. Do you want something else?",
+   "pt": "Camarada, volta daqui a uma ou duas horas que eu te vendo alguma coisa com prazer. Agora estou ocupado com estes brahmin. Quer mais alguma coisa?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Is he skimming off the top? Not as far as I can tell. For a load of uranium, we charge $5,000.\r\n We get back $5,000. Ain’t no skimming there, far as I can tell. He’s got a nice place and always seems\r\n to have plenty of cash, but he might’ve brought that with him when came here.",
+   "pt": "Se anda desviando? Que eu saiba, não. Por uma carga de urânio, cobramos $5.000. Recebemos $5.000 de volta. Não tem desvio aí, que eu veja. Ele tem um lugar bom e parece sempre ter bastante dinheiro, mas pode ter trazido quando veio pra cá."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I have a few more questions.",
+   "pt": "Tenho mais umas perguntas."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I want some other things.",
+   "pt": "Quero outras coisas."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I see. That’s all. Thanks.",
+   "pt": "Entendi. É só isso. Valeu."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Do I trust him? Obviously … to an extent. I trust him to run my caravans for me. He might be\r\n shady, but ‘til he gives me a reason not to trust him, I’ll keep on like I have.",
+   "pt": "Se eu confio nele? Obviamente... até certo ponto. Confio nele pra tocar as minhas caravanas. Ele pode ser meio suspeito, mas, até me dar um motivo pra desconfiar, vou seguir como estou."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I have some more questions.",
+   "pt": "Tenho mais umas perguntas."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I want some other things.",
+   "pt": "Quero outras coisas."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Great. Thanks for your time.",
+   "pt": "Ótimo. Valeu pelo seu tempo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Lessee. He came to Broken Hills out of the desert. He didn’t have much but his smarts. He looked\r\n like he was being hunted by someone, but wouldn’t say who. He was always real quiet about his past.\r\n And … he’s a hell of a caravan master. That’s all.",
+   "pt": "Deixa ver. Ele chegou a Broken Hills vindo do deserto. Não tinha muito além da esperteza. Parecia estar sendo caçado por alguém, mas não dizia quem. Sempre foi bem calado sobre o passado. E... é um mestre de caravanas danado de bom. É isso."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I have some more questions.",
+   "pt": "Tenho mais umas perguntas."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I want some other things.",
+   "pt": "Quero outras coisas."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I’m off duty now. Talk to me when I’m at the shop.",
+   "pt": "Meu turno acabou. Fala comigo quando eu estiver na loja."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "He had it coming? You piece of crap, money ain’t worth killing over. Get the hell out of my\r\n store.",
+   "pt": "Ele pediu por isso? Seu pedaço de merda, dinheiro não é motivo pra matar. Some da minha loja."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Any trouble he’s in, he made for himself. Too bad… he was a hell of a caravan master. You want\r\n something?",
+   "pt": "Qualquer encrenca em que ele esteja, foi ele que arrumou. Que pena... era um mestre de caravanas danado de bom. Quer alguma coisa?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Out of my store. Y’ain’t wanted here.",
+   "pt": "Fora da minha loja. Ninguém te quer aqui."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "You ready to go to Vault City?",
+   "pt": "Vamos pra Vault City?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Ready to go to NCR?",
+   "pt": "Vamos pra NRC?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You ready to go to Gecko?",
+   "pt": "Vamos pra Gecko?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Caravan’s canceled. We’re not sending any more down to that piece of shit hellhole, not if\r\n they’re going to try to kill our people. You want anything else?",
+   "pt": "Caravana cancelada. Não vamos mandar mais nenhuma praquele buraco de merda, se vão tentar matar a nossa gente. Quer mais alguma coisa?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Are you crapping out on my caravan?",
+   "pt": "Vai dar pra trás na minha caravana?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Well, I need more time here.",
+   "pt": "Bom, preciso de mais tempo aqui."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I wanted to change caravan assignments.",
+   "pt": "Eu queria mudar de caravana."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "More time? Fine. You got more time. Come back when you intend to fulfill your responsibilities.",
+   "pt": "Mais tempo? Tá. Você tem mais tempo. Volta quando pretender cumprir as suas responsabilidades."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Change? What caravan do you want? Gecko leaves on the 1st, NCR on the 11th, and Vault City on the 21st.",
+   "pt": "Mudar? Qual caravana você quer? A de Gecko sai dia 1º, a da NRC dia 11 e a de Vault City dia 21."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "NCR.",
+   "pt": "NRC."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Gecko.",
+   "pt": "Gecko."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Vault City.",
+   "pt": "Vault City."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Yeah? Fine. Get out of my store. Come back when you got enough guts to make the trip.",
+   "pt": "É? Tá. Some da minha loja. Volta quando tiver coragem de fazer a viagem."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Great. Then get going.",
+   "pt": "Ótimo. Então vai andando."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I wanted something else first.",
+   "pt": "Eu queria outra coisa antes."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Pal, I can’t do anything else for you now. With all the mutants dead, we got no one to work the\r\n mine effectively. This town’s gonna ghost in a year or two. Ain’t nothing else here. So long.",
+   "pt": "Camarada, não posso fazer mais nada por você agora. Com todos os mutantes mortos, não temos ninguém pra trabalhar direito na mina. Esta cidade vai virar fantasma em um ou dois anos. Não tem mais nada aqui. Até mais."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Sorry, pal. I got nothing for you to do anymore. Ya' shoveled all the crap I had.",
+   "pt": "Foi mal, camarada. Não tenho mais nada pra você fazer. Você já juntou toda a bosta que eu tinha."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "You want a job? Well, seein' as you shoveled all the brahmin crap, all I got left is caravans.\r\n You can escort one of 'em for $200. We got caravans to Gecko, the New California Republic,\r\n and Vault City. They go out once a week.",
+   "pt": "Quer trabalho? Bom, como você já juntou toda a bosta de brahmin, só me sobram as caravanas. Dá pra escoltar uma delas por $200. Temos caravanas pra Gecko, a Nova República da Califórnia e Vault City. Saem uma vez por semana."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Awwwww darrn. Me lyk braaaamin craaap. Bye Bye.",
+   "pt": "Aaaah, puxaaa. Mim gostá bosta braaaamin. Xau xau."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "You want a job? Well, seein' as you shoveled all the brahmin crap, all I got left is caravans.\r\n You can escort one of 'em for $200. We got caravans to Gecko and Vault City. They go out once a week.",
+   "pt": "Quer trabalho? Bom, como você já juntou toda a bosta de brahmin, só me sobram as caravanas. Dá pra escoltar uma delas por $200. Temos caravanas pra Gecko e Vault City. Saem uma vez por semana."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "You want a job? Well, we got two choices: Shoveling brahmin dung for a day for $100, or you can\r\n escort one of our caravans for $200. We got caravans to Gecko and Vault City. They go out once a week.",
+   "pt": "Quer trabalho? Bom, temos duas opções: passar um dia juntando esterco de brahmin por $100, ou escoltar uma das nossas caravanas por $200. Temos caravanas pra Gecko e Vault City. Saem uma vez por semana."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "You have become an expert excrement expeditor!",
+   "pt": "Você virou especialista em despachar excremento!"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Your Speech skill increased by 5%.",
+   "pt": "Sua perícia de Oratória aumentou em 5%."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "I'll take a caravan.",
+   "pt": "Vou pegar uma caravana."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "You already said you would go to Gecko on the 1st of the month.",
+   "pt": "Você já disse que iria pra Gecko no dia 1º do mês."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "You already said you would go to NCR on the 11th of the month.",
+   "pt": "Você já disse que iria pra NRC no dia 11 do mês."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "You already said you would go to Vault City on the 21st of the month.",
+   "pt": "Você já disse que iria pra Vault City no dia 21 do mês."
+  },
+  {
+   "i": 99,
+   "n": 200,
+   "som": "",
+   "en": "I'd like to change caravans.",
+   "pt": "Eu queria mudar de caravana."
+  },
+  {
+   "i": 100,
+   "n": 201,
+   "som": "",
+   "en": "Oh, that's right. Nevermind.",
+   "pt": "Ah, é mesmo. Deixa pra lá."
+  },
+  {
+   "i": 101,
+   "n": 202,
+   "som": "",
+   "en": "You bastard! You abandoned the goddamn caravan! Get the hell out of here!",
+   "pt": "Desgraça! Abandonou a porra da caravana! Some daqui!"
+  },
+  {
+   "i": 102,
+   "n": 203,
+   "som": "",
+   "en": "Nevermind. I'll pass on the caravans for now.",
+   "pt": "Deixa pra lá. Vou passar as caravanas por enquanto."
+  },
+  {
+   "i": 103,
+   "n": 204,
+   "som": "",
+   "en": "All right. Gecko it is. The caravan leaves today. Are you ready to go?",
+   "pt": "Tudo bem. Gecko, então. A caravana sai hoje. Vamos?"
+  },
+  {
+   "i": 104,
+   "n": 205,
+   "som": "",
+   "en": "All right. The Republic it is. The caravan leaves today. Are you ready to go?",
+   "pt": "Tudo bem. A República, então. A caravana sai hoje. Vamos?"
+  },
+  {
+   "i": 105,
+   "n": 206,
+   "som": "",
+   "en": "All right. Vault City it is. The caravan leaves today. Are you ready to go?",
+   "pt": "Tudo bem. Vault City, então. A caravana sai hoje. Vamos?"
+  },
+  {
+   "i": 106,
+   "n": 207,
+   "som": "",
+   "en": "Yep, I'm all set. Let's go.",
+   "pt": "É, tudo pronto. Vamos."
+  },
+  {
+   "i": 107,
+   "n": 208,
+   "som": "",
+   "en": "Not quite yet. I'll let you know when I'm ready. Thanks.",
+   "pt": "Ainda não. Aviso quando for a hora. Valeu."
+  },
+  {
+   "i": 108,
+   "n": 209,
+   "som": "",
+   "en": "Not yet. I'll let you know when I'm ready. I have some more questions.",
+   "pt": "Ainda não. Aviso quando for a hora. Tenho mais umas perguntas."
+  },
+  {
+   "i": 109,
+   "n": 210,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 110,
+   "n": 211,
+   "som": "",
+   "en": "[continue]",
+   "pt": "[continuar]"
+  },
+  {
+   "i": 111,
+   "n": 212,
+   "som": "",
+   "en": "I'm sorry, but without Chad around to help manage personnel, I can't be givin' out work the way I used to. I'm gonna miss\r\n that poor bastard. Dyin' out in the wastes like some wounded brahmin.",
+   "pt": "Desculpa, mas, sem o Chad pra ajudar a cuidar do pessoal, não posso distribuir serviço como antes. Vou sentir falta daquele pobre desgraçado. Morrer lá nos Ermos feito um brahmin ferido."
+  },
+  {
+   "i": 112,
+   "n": 213,
+   "som": "",
+   "en": "Sorry. Bye.",
+   "pt": "Foi mal. Tchau."
+  }
+ ]
+}

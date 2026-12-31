@@ -1,0 +1,68 @@
+{100}{}{Você vê um invasor dos Khans.}
+{101}{}{Você vê um invasor dos Khans.}
+{102}{}{Você vê alguém com cara de durão, armadura, armas e um mau humor dos infernos. Deve ser um Khan.}
+#node1
+{103}{}{Que po... Acho que não conheço você. Quem diabos é você?}
+#responses 1
+{104}{}{Meu documento tá bem aqui! Deixa eu mostrar.}
+{105}{}{Meu nome é... hum... Pat, e eu sou gente nova por aqui.}
+{110}{}{Morre!}
+
+#node 2
+{106}{}{Beleza, engraçadinho. Manda o seu melhor tiro.}
+
+#node 3
+#made skill check
+{107}{}{Ah, é. Foi mal. Não reconheci de primeira. Pode seguir com a sua vida.}
+{108}{}{Ei, não sou tão burro quanto você parece.}
+
+#node 4
+{109}{}{Você ainda não morreu? Merda.}
+
+#idle talking messages
+#BLOCK 1
+{110}{}{Cara, o Darion não me paga o bastante pra ficar aqui parado sem fazer nada.}
+{111}{}{Às vezes eu sento e fico pensando em absolutamente nada.}
+{112}{}{No geral, não ligo pro que os outros pensam.}
+{113}{}{A ignorância é uma bênção... eu acho.}
+{114}{}{Quando é que passa a próxima caravana? Um pouco de ação ia cair bem.}
+{115}{}{Uma folga ia cair bem.}
+
+#BLOCK 2
+{116}{}{Droga, ainda tá doendo o chute que aquela vadia da Chrissy me deu.}
+{117}{}{Ei, nunca entra sangue novo por aqui.}
+{118}{}{E aí, quando é que a gente vai sair desse lugar idiota?}
+{119}{}{Não sei você, mas eu acho isso uma bosta.}
+{120}{}{Não tem porra nenhuma pra matar por aqui.}
+{121}{}{Cadê a porra do banheiro?}
+
+#BLOCK 3
+{122}{}{Ei, a gente nunca tem folga aqui. Não tem uma lei ou coisa assim, não?}
+{123}{}{A gente devia montar um governo, que nem antigamente.}
+{124}{}{Cara, como será que era ser presidente naquela época?}
+{125}{}{Aposto que dava pra fazer o que quisesse sendo presidente.}
+{126}{}{Acho que meu pai ia ficar orgulhoso de mim hoje. Pena que eu matei ele.}
+{127}{}{EU ODEIO RATOS! ODEIO ODEIO ODEIO!}
+
+#BLOCK 4
+{128}{}{Ei, essa armadura aí é nova? Como é que você conseguiu armadura nova?}
+{129}{}{Esse maldito refúgio fede. Você não odeia?}
+{130}{}{Ei, quem é mesmo que a gente tá de olho pra ver se aparece?}
+{131}{}{Eu só fico em pé, em pé, em pé.}
+{132}{}{Acho que a gente devia apagar todo mundo lá em cima e mandar esse lugar pro inferno.}
+{133}{}{Qual é a porra do seu problema com ratos?}
+
+#BLOCK 5
+{134}{}{Você já arrancou a perna de um rato?}
+{135}{}{Eu gosto de armas, é! ARMAS EU GOSTO! ARMAS: EU GOSTO MUITO, MUITO DELAS!}
+{136}{}{Ei, tem alguém me ouvindo?}
+{137}{}{Ah, deixa, eu só falo pra não ficar maluco mesmo.}
+{138}{}{Ei, alguém lembra o que ia num Long Island Iced Tea?}
+{139}{}{É, vodca, rum, tequila, triple sec, limão e Nuka.}
+
+#Lights on
+{140}{}{Ei, olha -- as luzes acenderam. Que po...}
+{141}{}{O Darion disse que ia mandar consertar a porra das luzes. Acho que cumpriu.}
+{142}{}{Acho que o gerador não se conserta sozinho, né?}
+{143}{}{Isso foi meio esquisito; agora eu tô enxergando. Jesus, esse lugar tá um lixo!}
+{144}{}{Nossa, que claridade aqui. Onde é que diminui a luz?}

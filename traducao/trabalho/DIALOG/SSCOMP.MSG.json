@@ -1,0 +1,40 @@
+{
+ "arquivo": "DIALOG/SSCOMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a computer.",
+   "pt": "Você vê um computador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This is a computer. It appears to be working correctly.",
+   "pt": "É um computador. Parece estar funcionando direito."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This is a computer. It is obviously damaged.",
+   "pt": "É um computador. Está visivelmente danificado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "On-line. Running self-test...",
+   "pt": "On-line. Executando autoteste..."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "That didn't work.",
+   "pt": "Isso não funcionou."
+  }
+ ]
+}

@@ -1,0 +1,810 @@
+{
+ "arquivo": "DIALOG/KCBOB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an older man with a scraggly beard and a big red nose.",
+   "pt": "Você vê um homem mais velho, de barba desgrenhada e um narigão vermelho."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Whiskey Bob.",
+   "pt": "Você vê Whiskey Bob."
+  },
+  {
+   "i": 2,
+   "n": 110,
+   "som": "",
+   "en": "Howdy, my name’s Whiskey Bob. What’s yours, fella?",
+   "pt": "E aí, meu nome é Whiskey Bob. E o seu, companheiro?"
+  },
+  {
+   "i": 3,
+   "n": 111,
+   "som": "",
+   "en": "Ain’t you a cute little thing. My name’s Bob, Whiskey Bob -- what’s yours?",
+   "pt": "Mas que coisinha mais linda. Meu nome é Bob, Whiskey Bob -- e o seu?"
+  },
+  {
+   "i": 4,
+   "n": 112,
+   "som": "",
+   "en": "Whicky Gob? Zug, zug?",
+   "pt": "Uísqui Gob? Glug, glug?"
+  },
+  {
+   "i": 5,
+   "n": 113,
+   "som": "",
+   "en": "Shiny nose (heh, heh)",
+   "pt": "Nariz brilhante (he, he)"
+  },
+  {
+   "i": 6,
+   "n": 114,
+   "som": "",
+   "en": "Me ",
+   "pt": "Eu "
+  },
+  {
+   "i": 7,
+   "n": 115,
+   "som": "",
+   "en": "Goway",
+   "pt": "Sai-fora"
+  },
+  {
+   "i": 8,
+   "n": 120,
+   "som": "",
+   "en": "You ain’t the sharpest tool in the shed, are ya? Well, nice talking to you anyhow. So long.",
+   "pt": "Você não é a faca mais afiada da gaveta, né? Bom, foi bom papear assim mesmo. Até mais."
+  },
+  {
+   "i": 9,
+   "n": 121,
+   "som": "",
+   "en": "Sweetheart, you break my heart every time you open your mouth. Maybe some other time I can\r\n take you back to Trapper Town and I’ll show you my etchings (heh, heh). Bye, cutie.",
+   "pt": "Docinho, você parte meu coração toda vez que abre a boca. Quem sabe outra hora eu te levo pra Trapper Town e te mostro a minha coleção de gravuras (he, he). Tchau, lindeza."
+  },
+  {
+   "i": 10,
+   "n": 130,
+   "som": "",
+   "en": "Well, mister, maybe I’ll be seeing you around here later. Bye.",
+   "pt": "Bom, moço, quem sabe eu te vejo por aqui mais tarde. Tchau."
+  },
+  {
+   "i": 11,
+   "n": 131,
+   "som": "",
+   "en": "Well, hope to see you again ‘round here, cute stuff. Goodbye",
+   "pt": "Bom, tomara que eu te veja por aqui de novo, gracinha. Adeus"
+  },
+  {
+   "i": 12,
+   "n": 140,
+   "som": "",
+   "en": "Humph, if you’re not gonna be any drinking buddy of mine, then git.",
+   "pt": "Humpf, se não vai beber comigo, então chispa."
+  },
+  {
+   "i": 13,
+   "n": 141,
+   "som": "",
+   "en": "Humph, I think that I’d rather go to Sally’s bathhouse than spend time with you. Now git.",
+   "pt": "Humpf, acho que prefiro ir na casa de banho da Sally a gastar tempo com você. Agora chispa."
+  },
+  {
+   "i": 14,
+   "n": 150,
+   "som": "",
+   "en": "Howdy stranger, my name’s Whiskey Bob. What’s yours?",
+   "pt": "E aí, visitante, meu nome é Whiskey Bob. E o seu?"
+  },
+  {
+   "i": 15,
+   "n": 151,
+   "som": "",
+   "en": "My name’s ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 16,
+   "n": 152,
+   "som": "",
+   "en": ". Nice to meet you Whiskey Bob.",
+   "pt": ". Prazer em te conhecer, Whiskey Bob."
+  },
+  {
+   "i": 17,
+   "n": 153,
+   "som": "",
+   "en": "I’m ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 18,
+   "n": 154,
+   "som": "",
+   "en": ". What’s happening here in town?",
+   "pt": ". O que anda acontecendo aqui na cidade?"
+  },
+  {
+   "i": 19,
+   "n": 155,
+   "som": "",
+   "en": "I don’t think you need to know my name.",
+   "pt": "Acho que você não precisa saber meu nome."
+  },
+  {
+   "i": 20,
+   "n": 160,
+   "som": "",
+   "en": "Always nice to find another drinking buddy. Wanna buy me a drink? Talking always makes me\r\n thirsty.",
+   "pt": "Sempre bom achar mais gente pra beber comigo. Quer me pagar uma bebida? Falar sempre me dá sede."
+  },
+  {
+   "i": 21,
+   "n": 161,
+   "som": "",
+   "en": "Sure, Bob. Don’t mind a bit.",
+   "pt": "Claro, Bob. Não me importo nem um pouco."
+  },
+  {
+   "i": 22,
+   "n": 162,
+   "som": "",
+   "en": "I can’t afford to right now.",
+   "pt": "Não dá pra bancar isso agora."
+  },
+  {
+   "i": 23,
+   "n": 163,
+   "som": "",
+   "en": "I don’t want to buy you a drink, Whiskey Bob.",
+   "pt": "Não quero te pagar bebida, Whiskey Bob."
+  },
+  {
+   "i": 24,
+   "n": 164,
+   "som": "",
+   "en": "With a nickname like yours, Whiskey Bob, maybe you should be providing the drinks.",
+   "pt": "Com um apelido desses, Whiskey Bob, talvez você é que devia servir a bebida."
+  },
+  {
+   "i": 25,
+   "n": 170,
+   "som": "",
+   "en": "Thanks for the drink, partner. Now that my whistle’s wet, I feel that I can share a little\r\n problem I have. Hey -- maybe you can help me out?",
+   "pt": "Valeu pela bebida, camarada. Agora que molhei a goela, acho que posso dividir um probleminha meu. Ei -- quem sabe você não me dá uma mão?"
+  },
+  {
+   "i": 26,
+   "n": 171,
+   "som": "",
+   "en": "Well, I’m pretty busy right now. I don’t think I can help you out.",
+   "pt": "Bom, ando numa correria danada. Acho que não vai dar pra te ajudar."
+  },
+  {
+   "i": 27,
+   "n": 172,
+   "som": "",
+   "en": "How can I help you out?",
+   "pt": "Como é que eu posso te ajudar?"
+  },
+  {
+   "i": 28,
+   "n": 173,
+   "som": "",
+   "en": "If it won’t take too long, I guess I could help you. For a price, of course.",
+   "pt": "Se não demorar muito, acho que posso ajudar. Cobrando, claro."
+  },
+  {
+   "i": 29,
+   "n": 174,
+   "som": "",
+   "en": "I might be able to help you, as long as it’s not too dangerous.",
+   "pt": "Talvez eu possa te ajudar, desde que não seja muito perigoso."
+  },
+  {
+   "i": 30,
+   "n": 175,
+   "som": "",
+   "en": "Anything unusual going on in town lately?",
+   "pt": "Alguma coisa estranha na cidade ultimamente?"
+  },
+  {
+   "i": 31,
+   "n": 180,
+   "som": "",
+   "en": "Looks as though you’re purse has run dry. You don’t have enough money to buy old Bob a drink.",
+   "pt": "Parece que a sua bolsa secou. Você não tem dinheiro pra pagar uma bebida pro velho Bob."
+  },
+  {
+   "i": 32,
+   "n": 181,
+   "som": "",
+   "en": "[MORE]",
+   "pt": "[MAIS]"
+  },
+  {
+   "i": 33,
+   "n": 190,
+   "som": "",
+   "en": "Well, you see, I have a little side business that I need some help attending to. I have a\r\n moonshine still outside of town that needs to be fueled up every so often. Since a gecko done bit my\r\n leg, I can’t hobble out to it before it runs out of fuel. If I tell you where it is, would you refuel\r\n it for me? It’s worth $50 to me.",
+   "pt": "Bom, é o seguinte: eu tenho um negocinho por fora e preciso de ajuda pra cuidar dele. Tenho um alambique fora da cidade que precisa de lenha de vez em quando. Desde que uma lagartixa mordeu a minha perna, não consigo mancar até lá antes que o fogo apague. Se eu te disser onde fica, você abastece pra mim? Vale $50 pra mim."
+  },
+  {
+   "i": 34,
+   "n": 191,
+   "som": "",
+   "en": "That doesn’t sound too bad -- tell me more.",
+   "pt": "Não parece tão ruim -- me conta mais."
+  },
+  {
+   "i": 35,
+   "n": 192,
+   "som": "",
+   "en": "I don’t think I want to do that for you. Sorry, Whiskey Bob.",
+   "pt": "Acho que não quero fazer isso pra você. Desculpa, Whiskey Bob."
+  },
+  {
+   "i": 36,
+   "n": 200,
+   "som": "",
+   "en": "Now then, it’s not going to take you too long and it’s not too dangerous at all. Probably. You\r\n want to hear about it or not?",
+   "pt": "Olha, não vai levar muito tempo e não é nem um pouco perigoso. Provavelmente. Quer ouvir ou não?"
+  },
+  {
+   "i": 37,
+   "n": 201,
+   "som": "",
+   "en": "OK, go ahead and tell me about it.",
+   "pt": "Tá, pode me contar."
+  },
+  {
+   "i": 38,
+   "n": 202,
+   "som": "",
+   "en": "I think I’ve heard enough. Goodbye.",
+   "pt": "Acho que já ouvi o bastante. Adeus."
+  },
+  {
+   "i": 39,
+   "n": 210,
+   "som": "",
+   "en": "Fair enough. You’re a sharp one, there’s no denying it. Here’s some booze. Now in return, you\r\n get to listen to my little problem.",
+   "pt": "Justo. Você pensa rápido, não dá pra negar. Toma um goró. Agora, em troca, você vai ouvir o meu probleminha."
+  },
+  {
+   "i": 40,
+   "n": 220,
+   "som": "",
+   "en": "All you have to do is find a little shack just south of town. Go inside and dump some firewood\r\n into the still. Then come back here and I’ll give you your money. But it needs to be done within the\r\n next day, or my batch of hootch will go bad.",
+   "pt": "É só achar um barraco ao sul da cidade. Entra e joga lenha no alambique. Depois volta aqui que eu te dou o dinheiro. Mas tem que ser até amanhã, senão minha leva de goró estraga."
+  },
+  {
+   "i": 41,
+   "n": 221,
+   "som": "",
+   "en": "That sounds pretty easy. OK, I’ll do it.",
+   "pt": "Parece bem fácil. Tá, eu faço."
+  },
+  {
+   "i": 42,
+   "n": 222,
+   "som": "",
+   "en": "I don’t want to help you with this. Sorry, Bob.",
+   "pt": "Não quero te ajudar com isso. Desculpa, Bob."
+  },
+  {
+   "i": 43,
+   "n": 223,
+   "som": "",
+   "en": "$50 doesn’t sound like nearly enough for a job like that.",
+   "pt": "$50 parece muito pouco por um serviço desses."
+  },
+  {
+   "i": 44,
+   "n": 230,
+   "som": "",
+   "en": "You’ll do it? Great. Remember, you gotta do it soon or my hootch will go bad. Thanks a heap.\r\n See you back here soon.",
+   "pt": "Vai fazer? Ótimo. Lembra, tem que ser logo, senão meu goró estraga. Muito obrigado mesmo. Te vejo aqui em breve."
+  },
+  {
+   "i": 45,
+   "n": 231,
+   "som": "",
+   "en": "No problem, Bob. See you in a day. ",
+   "pt": "Sem problema, Bob. Te vejo em um dia. "
+  },
+  {
+   "i": 46,
+   "n": 232,
+   "som": "",
+   "en": "Happy to help. But first, tell me what’s going on in town lately.",
+   "pt": "Ajudo com prazer. Mas primeiro me conta o que anda acontecendo na cidade."
+  },
+  {
+   "i": 47,
+   "n": 240,
+   "som": "",
+   "en": "Well, you’re a sharp deal maker and there’s no denying it. OK, I’ll make it $65. Will you do it?",
+   "pt": "Bom, você sabe negociar, não dá pra negar. Tá, faço por $65. Aceita?"
+  },
+  {
+   "i": 48,
+   "n": 241,
+   "som": "",
+   "en": "Nice try there, but $50 is all the job’s worth to me. Heck, I can’t afford to pay any more. ",
+   "pt": "Boa tentativa, mas $50 é tudo que o serviço vale pra mim. Poxa, não posso pagar mais que isso. "
+  },
+  {
+   "i": 49,
+   "n": 242,
+   "som": "",
+   "en": "OK, I’ll do it.",
+   "pt": "Tá, eu faço."
+  },
+  {
+   "i": 50,
+   "n": 243,
+   "som": "",
+   "en": "I don’t want to do it for that money. My time’s worth much more.",
+   "pt": "Não quero fazer por esse dinheiro. Meu tempo vale muito mais."
+  },
+  {
+   "i": 51,
+   "n": 250,
+   "som": "",
+   "en": "Hello there, feller. Back to see Whiskey Bob again, huh? Ready to talk about drinks and\r\n business and suchlike?",
+   "pt": "Olá, gente boa. Voltou pra ver o Whiskey Bob, é? Vamos falar de bebida, negócios e coisa e tal?"
+  },
+  {
+   "i": 52,
+   "n": 251,
+   "som": "",
+   "en": "Hey there, gal. Want to talk to Whiskey Bob again about drinks and business and such? I’ll\r\n let you sit on my lap! (heh, heh) Just kidding.",
+   "pt": "E aí, moça. Quer papear com o Whiskey Bob de novo sobre bebida, negócios e tal? Deixo você sentar no meu colo! (he, he) Brincadeira."
+  },
+  {
+   "i": 53,
+   "n": 252,
+   "som": "",
+   "en": "Sure, Bob - tell me about drinks and business.",
+   "pt": "Claro, Bob - me fala de bebida e negócios."
+  },
+  {
+   "i": 54,
+   "n": 253,
+   "som": "",
+   "en": "I think I had enough of that the last time.",
+   "pt": "Acho que já tive o bastante disso da última vez."
+  },
+  {
+   "i": 55,
+   "n": 260,
+   "som": "",
+   "en": "Finished fueling my still? Naw, I don’t reckon that you have yet. Well be sure and come back\r\n when you have.",
+   "pt": "Já abasteceu meu alambique? Que nada, acho que ainda não. Bom, não deixa de voltar quando tiver abastecido."
+  },
+  {
+   "i": 56,
+   "n": 270,
+   "som": "",
+   "en": "Somebody done smashed up my still! And you’re the only person I told about it. Why, if I were\r\n a younger feller, more full of piss and vinegar, I’d have a mind to teach you a lesson. Just get out of\r\n my sight, you double-crosser!",
+   "pt": "Alguém arrebentou meu alambique! E só pra você eu contei dele. Olha, se eu fosse mais moço, mais cheio de fogo na bunda, eu te dava uma lição. Some da minha frente, traste de duas caras!"
+  },
+  {
+   "i": 57,
+   "n": 280,
+   "som": "",
+   "en": "Well, thanks for refueling my still for me. Here’s your $50,\r\n too. Got any questions that I can answer for you?",
+   "pt": "Bom, valeu por abastecer meu alambique. Toma aqui os seus $50. Alguma pergunta que eu possa responder?"
+  },
+  {
+   "i": 58,
+   "n": 281,
+   "som": "",
+   "en": "Thanks. Now I don’t have to gimp on out there myself -- even if it did cost me $65. Here’s your\r\n money. Any questions that I can answer for you?",
+   "pt": "Valeu. Agora não preciso ir mancando até lá - mesmo me custando $65. Toma o seu dinheiro. Alguma pergunta que eu possa responder?"
+  },
+  {
+   "i": 59,
+   "n": 282,
+   "som": "",
+   "en": "Yes. Tell me what’s going on in town lately.",
+   "pt": "Sim. Me conta o que anda acontecendo na cidade."
+  },
+  {
+   "i": 60,
+   "n": 283,
+   "som": "",
+   "en": "No thanks, Bob. I think I know what I need to already.",
+   "pt": "Não, valeu, Bob. Acho que já sei o que precisava."
+  },
+  {
+   "i": 61,
+   "n": 290,
+   "som": "",
+   "en": "All sorts of things going on hereabouts lately. We’ve got brahmin mutilators,  walking spirits,\r\n gigantical rats, and missing people. Some even say the Den’s involved.",
+   "pt": "Tá acontecendo de tudo por essas bandas ultimamente. Temos mutiladores de brahmin, espíritos andantes, ratazanas gigantonas e gente sumida. Tem até quem diga que o Den tá metido nisso."
+  },
+  {
+   "i": 62,
+   "n": 291,
+   "som": "",
+   "en": "Tell me about the brahmin mutilations.",
+   "pt": "Me fala das mutilações de brahmin."
+  },
+  {
+   "i": 63,
+   "n": 292,
+   "som": "",
+   "en": "Tell me all about the walking spirits.",
+   "pt": "Me conta tudo sobre os espíritos andantes."
+  },
+  {
+   "i": 64,
+   "n": 293,
+   "som": "",
+   "en": "Gigantical rats? I’ve gotta hear more about those.",
+   "pt": "Ratazanas gigantonas? Essas eu preciso ouvir."
+  },
+  {
+   "i": 65,
+   "n": 294,
+   "som": "",
+   "en": "A den? What kind of den?",
+   "pt": "Um antro? Que antro é esse?"
+  },
+  {
+   "i": 66,
+   "n": 295,
+   "som": "",
+   "en": "Missing people? Tell me more.",
+   "pt": "Gente sumida? Me conta mais."
+  },
+  {
+   "i": 67,
+   "n": 296,
+   "som": "",
+   "en": "I need to ask you about something else. Have you ever heard of something called a Garden of Eden\r\n Creation Kit?",
+   "pt": "Preciso perguntar outra coisa. Você já ouviu falar de um tal Gerador do Éden Contido em Kit?"
+  },
+  {
+   "i": 68,
+   "n": 297,
+   "som": "",
+   "en": "I don’t think I need to listen to all of that right now.",
+   "pt": "Acho que não preciso ouvir tudo isso agora."
+  },
+  {
+   "i": 69,
+   "n": 298,
+   "som": "",
+   "en": "Sure, Bob, and let me tell you about a fish as tall as I am that I caught in a rain barrel.",
+   "pt": "Claro, Bob, e deixa eu te contar do peixe do meu tamanho que pesquei num barril de chuva."
+  },
+  {
+   "i": 70,
+   "n": 310,
+   "som": "",
+   "en": "Thanks for helping me out with my still. I should be able to do it myself when my leg heals\r\n just a bit. Have any questions for an old bar-hound like myself?",
+   "pt": "Valeu por me ajudar com o alambique. Devo conseguir cuidar dele sozinho quando minha perna sarar um pouquinho. Alguma pergunta pra um velho rato de bar como eu?"
+  },
+  {
+   "i": 71,
+   "n": 311,
+   "som": "",
+   "en": "Well, I have been wondering about some of the rumors I’ve heard around town.",
+   "pt": "Bom, ando curioso com uns boatos que ouvi pela cidade."
+  },
+  {
+   "i": 72,
+   "n": 312,
+   "som": "",
+   "en": "I don’t think I need any more information just now, Bob.",
+   "pt": "Acho que não preciso de mais informação por agora, Bob."
+  },
+  {
+   "i": 73,
+   "n": 320,
+   "som": "",
+   "en": "They say that critters that look like giant man-shaped bugs, in a shell and everything, are\r\n mutilating brahmin at night. All they find are the torn open, horribly hacked up brahmin corpses.",
+   "pt": "Dizem que uns bichos que parecem insetos gigantes em forma de gente, com carapaça e tudo, andam mutilando brahmin de noite. Só acham as carcaças dos brahmin rasgadas e horrivelmente retalhadas."
+  },
+  {
+   "i": 74,
+   "n": 321,
+   "som": "",
+   "en": "That sounds horrible.",
+   "pt": "Que horror."
+  },
+  {
+   "i": 75,
+   "n": 330,
+   "som": "",
+   "en": "A few people have seen the bugmen, but the one who’s got the best look was Torr, the Buckner’s\r\n boy. What he saw scared him half out of his wits, and the poor lad is a bit shy in that department\r\n already.",
+   "pt": "Umas pessoas viram os homens-inseto, mas quem viu melhor foi o Torr, o rapaz dos Buckner. O que ele viu deixou o coitado meio doido de medo, e ele já não é muito forte nesse departamento."
+  },
+  {
+   "i": 76,
+   "n": 331,
+   "som": "",
+   "en": "Incredible! Let me ask about something else.",
+   "pt": "Inacreditável! Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 77,
+   "n": 332,
+   "som": "",
+   "en": "I think that’s all I need to hear for now, good-bye.",
+   "pt": "Acho que é tudo que preciso ouvir por agora, adeus."
+  },
+  {
+   "i": 78,
+   "n": 340,
+   "som": "",
+   "en": "There’s a canyon just to the west of town that had a bright light in it a few months back. Ever\r\n since, every now and then, there’s been a horrible squealing sound that comes from the canyon. Brahmin\r\n that wander in don’t come back. Everyone’s afraid to get too near.",
+   "pt": "Tem um desfiladeiro a oeste da cidade que ficou com uma luz forte uns meses atrás. Desde então, de vez em quando, vem um guincho horrível lá de dentro. Os brahmin que entram não voltam. Todo mundo tem medo de chegar perto."
+  },
+  {
+   "i": 79,
+   "n": 341,
+   "som": "",
+   "en": "Yes, surely a sign of spirit infestation. If only you had a competent shaman. Tell me about\r\n something else.",
+   "pt": "É, sinal claro de infestação de espíritos. Se ao menos vocês tivessem um xamã competente. Me fala de outra coisa."
+  },
+  {
+   "i": 80,
+   "n": 342,
+   "som": "",
+   "en": "That’s enough for now. I think I’ll just ponder on this for a while. Goodbye.",
+   "pt": "Por agora chega. Acho que vou só matutar sobre isso um tempo. Adeus."
+  },
+  {
+   "i": 81,
+   "n": 350,
+   "som": "",
+   "en": "Well, out back of Trapper Town, just to the west of downtown, there’s a back section that’s\r\n overrun by rats. The further back you, go the bigger they get. Some say that there’s one huge great\r\n rat spirit that’s leading them all. Some of the trappers won’t even stay there anymore. They say it’s\r\n too dangerous.",
+   "pt": "Bom, nos fundos de Trapper Town, logo a oeste do centro, tem um pedaço tomado pelas ratazanas. Quanto mais pro fundo, maiores elas ficam. Dizem que tem um espírito de ratazana enorme que comanda todas elas. Tem armadilheiro que nem fica mais lá. Dizem que é perigoso demais."
+  },
+  {
+   "i": 82,
+   "n": 351,
+   "som": "",
+   "en": "Trappers ousted by rats? Tell me about some of the other things.",
+   "pt": "Armadilheiros expulsos por ratazanas? Me fala das outras coisas."
+  },
+  {
+   "i": 83,
+   "n": 352,
+   "som": "",
+   "en": "Afraid of rats. Hmm, must be different rats than the ones we have at home. I’ve heard enough.\r\n Good-bye.",
+   "pt": "Medo de rato. Hmm, deve ser um rato diferente dos lá de casa. Já ouvi o bastante. Adeus."
+  },
+  {
+   "i": 84,
+   "n": 360,
+   "som": "",
+   "en": "Not ‘A den,’ - ‘The Den.’ You’ll not find a greater hive of scum and villainy. Now where did I\r\n hear that? In any case, it’s a rough sort of place a few days travel south of Klamath. Anything can\r\n be had there for a price...even slaves. But you have to be very careful there -— lots of short tempers\r\n attached to dangerous weapons. I don’t think they have much to do with us, though; we’re too poor here.",
+   "pt": "Não é um antro qualquer -- é O Den. Você não vai achar covil maior de escória e vilania. Agora, onde foi que eu ouvi isso? Seja como for, é um lugar barra-pesada a uns dias de viagem ao sul de Klamath. Lá se acha de tudo, pagando... até escravos. Mas tem que ter muito cuidado -- um monte de pavio curto carregando arma perigosa. Só não acho que eles tenham muito a ver com a gente; aqui é pobre demais."
+  },
+  {
+   "i": 85,
+   "n": 361,
+   "som": "",
+   "en": "I think I’d be safe enough there; I know how to handle myself. Let me ask you about something\r\n else, though.",
+   "pt": "Acho que eu ficaria em segurança lá; sei me cuidar. Mas deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 86,
+   "n": 362,
+   "som": "",
+   "en": "I’ve heard enough for now, Whiskey Bob. Goodbye.",
+   "pt": "Por agora já ouvi o bastante, Whiskey Bob. Adeus."
+  },
+  {
+   "i": 87,
+   "n": 370,
+   "som": "",
+   "en": "Lately, we’ve had a couple of people go missing. A trader, named Vic, who specialized in\r\n pre-war stuff, and one of our best trappers.",
+   "pt": "Ultimamente sumiram umas duas pessoas. Um comerciante, chamado Vic, que mexia com coisa de antes da guerra, e um dos nossos melhores armadilheiros."
+  },
+  {
+   "i": 88,
+   "n": 371,
+   "som": "",
+   "en": "Tell me more about the trader some call…Vic?",
+   "pt": "Me fala mais do comerciante que uns chamam de... Vic?"
+  },
+  {
+   "i": 89,
+   "n": 372,
+   "som": "",
+   "en": "I want to know more about the trapper.",
+   "pt": "Quero saber mais sobre o armadilheiro."
+  },
+  {
+   "i": 90,
+   "n": 373,
+   "som": "",
+   "en": "Let me ask you about something else.",
+   "pt": "Deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 91,
+   "n": 374,
+   "som": "",
+   "en": "That’s all I need to know. Goodbye, Whiskey Bob.",
+   "pt": "É tudo que preciso saber. Adeus, Whiskey Bob."
+  },
+  {
+   "i": 92,
+   "n": 380,
+   "som": "",
+   "en": "Well, Vic was quite a fella. He didn’t like to work too much, so he would specialize in\r\n expensive pre-war things and then go sell them to the Den -- or even hawk them to stupid tribals as\r\n religious artifacts (chuckles to himself). Oops, no offense. Anyhow, I haven’t seen him for a while.\r\n Last I heard, he went south to sell some stuff. Maybe to the Den.",
+   "pt": "Bom, o Vic era uma figura. Não gostava de trabalhar muito, então se especializou em coisa cara de antes da guerra e depois ia vender pro Den -- ou até empurrar pra tribais trouxas como artefato religioso (ri sozinho). Opa, sem ofensa. Enfim, faz um tempo que não vejo o homem. A última que ouvi é que foi pro sul vender umas coisas. Talvez pro Den."
+  },
+  {
+   "i": 93,
+   "n": 381,
+   "som": "",
+   "en": "What about the missing trapper?",
+   "pt": "E o armadilheiro sumido?"
+  },
+  {
+   "i": 94,
+   "n": 382,
+   "som": "",
+   "en": "Let me ask you about something else, Bob.",
+   "pt": "Deixa eu te perguntar outra coisa, Bob."
+  },
+  {
+   "i": 95,
+   "n": 383,
+   "som": "",
+   "en": "Thanks, I’ve got to think on what you’ve told me. Goodbye, Whiskey Bob.",
+   "pt": "Valeu, preciso pensar no que você me contou. Adeus, Whiskey Bob."
+  },
+  {
+   "i": 96,
+   "n": 390,
+   "som": "",
+   "en": "The real person to tell you about the missing trapper would be Mrs. Buckner. She and Smiley\r\n were pretty close. He went north to look for the cave of the golden geckos and hasn’t been seen since.\r\n That was a while back, too.",
+   "pt": "Quem sabe mesmo do armadilheiro sumido é a Sra. Buckner. Ela e o Smiley eram bem chegados. Ele foi pro norte procurar a caverna das lagartixas douradas e não foi mais visto. E isso já faz um tempo."
+  },
+  {
+   "i": 97,
+   "n": 391,
+   "som": "",
+   "en": "What about the missing trader?",
+   "pt": "E o comerciante sumido?"
+  },
+  {
+   "i": 98,
+   "n": 392,
+   "som": "",
+   "en": "Hmm, intersting. Tell me about something else, though.",
+   "pt": "Hmm, interessante. Mas me fala de outra coisa."
+  },
+  {
+   "i": 99,
+   "n": 393,
+   "som": "",
+   "en": "That’s enough for me for now. Goodbye, Whiskey Bob.",
+   "pt": "Pra mim chega por agora. Adeus, Whiskey Bob."
+  },
+  {
+   "i": 100,
+   "n": 400,
+   "som": "",
+   "en": "I sure wish you had kept your word to me. You didn’t get to my still in time and my latest\r\n batch of hootch is plum ruined! I don’t want to have anything more to do with you and I hope no one\r\n else does, either.",
+   "pt": "Queria muito que você tivesse cumprido a sua palavra. Você não chegou a tempo no meu alambique, e a minha última leva de goró foi toda pro brejo! Não quero mais saber de você, e tomara que ninguém mais queira."
+  },
+  {
+   "i": 101,
+   "n": 401,
+   "som": "",
+   "en": "But I, I thought I had more time….",
+   "pt": "Mas eu, eu achei que tinha mais tempo..."
+  },
+  {
+   "i": 102,
+   "n": 402,
+   "som": "",
+   "en": "It probably tastes the same whether I refueled the still or not.",
+   "pt": "Deve ter o mesmo gosto, abastecendo ou não o alambique."
+  },
+  {
+   "i": 103,
+   "n": 403,
+   "som": "",
+   "en": "Your hootch tastes like dogpiss anyway.",
+   "pt": "Seu goró tem gosto de mijo de cachorro mesmo."
+  },
+  {
+   "i": 104,
+   "n": 404,
+   "som": "",
+   "en": "The fuel didn’t seem to provide a flame of the correct temperature for proper fermentation.",
+   "pt": "O combustível não parecia dar uma chama na temperatura correta para a fermentação adequada."
+  },
+  {
+   "i": 105,
+   "n": 410,
+   "som": "",
+   "en": "I don’t want to hear your damn excuses. Just get the heck out of my sight! But I’ll tell you\r\n one thing; everyone’s going to know just how worthless your word is before I’m through.",
+   "pt": "Não quero ouvir sua desculpa esfarrapada. Some logo da minha frente! Mas vou te dizer uma coisa: antes que eu termine, todo mundo vai saber o quanto a sua palavra não vale nada."
+  },
+  {
+   "i": 106,
+   "n": 420,
+   "som": "",
+   "en": "A Garden of Eden Creation Kit? Why I think I saw one of those listed on a page of an old\r\n catalog I was looking through while I was sitting down, out back. But I don’t know much more about it\r\n than that.",
+   "pt": "Gerador do Éden Contido em Kit? Ora, acho que vi um desses numa página de um catálogo velho que eu folheava enquanto estava sentado, lá nos fundos. Mas não sei muito mais que isso."
+  },
+  {
+   "i": 107,
+   "n": 421,
+   "som": "",
+   "en": "Really? I’d like to see that catalog.",
+   "pt": "Sério? Eu queria ver esse catálogo."
+  },
+  {
+   "i": 108,
+   "n": 430,
+   "som": "",
+   "en": "Uh, (embarrassed) I kind of used that page to take care of some business, if you know what I\r\n mean.",
+   "pt": "Ahn, (sem graça) eu meio que usei aquela página pra fazer o serviço, se é que me entende."
+  },
+  {
+   "i": 109,
+   "n": 431,
+   "som": "",
+   "en": "Business? Oh, that kind of business. I prefer old newspaper, myself. Oh well, tell me something\r\n else, then.",
+   "pt": "Serviço? Ah, esse tipo de serviço. Eu prefiro jornal velho. Enfim, me conta outra coisa."
+  },
+  {
+   "i": 110,
+   "n": 432,
+   "som": "",
+   "en": "Damn, I thought I was so close. I guess that’s enough disappointment for now. Goodbye, Bob.",
+   "pt": "Droga, achei que estava tão perto. Acho que já chega de decepção por agora. Adeus, Bob."
+  },
+  {
+   "i": 111,
+   "n": 500,
+   "som": "",
+   "en": "Howdy, what can I do for you?",
+   "pt": "E aí, o que posso fazer por você?"
+  },
+  {
+   "i": 112,
+   "n": 501,
+   "som": "",
+   "en": "What is going on around here?",
+   "pt": "O que anda acontecendo por aqui?"
+  },
+  {
+   "i": 113,
+   "n": 502,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 114,
+   "n": 550,
+   "som": "",
+   "en": "Bob doesn't seem to want to talk to you.",
+   "pt": "Bob não parece querer falar com você."
+  }
+ ]
+}

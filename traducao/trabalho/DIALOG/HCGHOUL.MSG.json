@@ -1,0 +1,593 @@
+{
+ "arquivo": "DIALOG/HCGHOUL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a weird mutant thing, with splotchy skin and a ghastly smile.",
+   "pt": "Você vê uma coisa mutante esquisita, de pele manchada e sorriso medonho."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a ghoul townsperson.",
+   "pt": "Você vê alguém da cidade, da gente necrótica."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a ghoul. Its skin looks like it’s ready to slough off the creature. It also looks like\r\n it’s readily accepted by the other townsfolk.",
+   "pt": "Você vê um necrótico. A pele parece prestes a se soltar do corpo. Também parece que o resto da cidade o aceita sem problema."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Refinery work is tough.",
+   "pt": "Trabalhar na refinaria é duro."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "The mutants and humans seem to be on edge lately.",
+   "pt": "Mutantes e humanos andam meio tensos ultimamente."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I don’t like working near acid.",
+   "pt": "Não gosto de trabalhar perto de ácido."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This town is getting too full lately, it seems.",
+   "pt": "Esta cidade anda lotada demais ultimamente, parece."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Humans ain’t all bad.",
+   "pt": "Os humanos não são de todo ruins."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Welcome to Broken Hills.",
+   "pt": "Boas-vindas a Broken Hills."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Where’d Hank go? Has anyone seen Hank?",
+   "pt": "Cadê o Hank? Alguém viu o Hank?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "We’ve worked hard to make Broken Hills what it is today.",
+   "pt": "A gente deu duro pra fazer de Broken Hills o que é hoje."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "When’s the next meal, anyway?",
+   "pt": "Quando é a próxima refeição, hein?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Chad got arrested? The humans should be ashamed of themselves.",
+   "pt": "O Chad foi preso? Os humanos deviam ter vergonha."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Not all humans are like Chad.",
+   "pt": "Nem todo humano é como o Chad."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Bummer about Chad, man.",
+   "pt": "Que chato o lance do Chad, cara."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I wonder if I can get in on that caravan action…",
+   "pt": "Será que consigo entrar nesse negócio de caravana..."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Where’d Hank go? Has anyone seen Hank?",
+   "pt": "Cadê o Hank? Alguém viu o Hank?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "We’ve worked hard to make Broken Hills what it is today.",
+   "pt": "A gente deu duro pra fazer de Broken Hills o que é hoje."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "When’s the next meal, anyway?",
+   "pt": "Quando é a próxima refeição, hein?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You don’t need a weatherman to know which way the wind blows.",
+   "pt": "Não precisa de meteorologista pra saber pra que lado o vento sopra."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Stop! Hey… what’s that sound?",
+   "pt": "Para! Ei... que barulho é esse?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Down with the oppressors!",
+   "pt": "Abaixo os opressores!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "How could you kill Chad like that?",
+   "pt": "Como você pôde matar o Chad daquele jeito?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What, was Chad violently resisting arrest or something?",
+   "pt": "O quê, o Chad estava resistindo violentamente à prisão ou algo assim?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I see a dark day for Broken Hills.",
+   "pt": "Vejo um dia sombrio pra Broken Hills."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Chad got what was coming to him.",
+   "pt": "O Chad teve o que merecia."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Let the punishment fit the crime.",
+   "pt": "Que a pena seja proporcional ao crime."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Poor Chad. At least he didn’t have a family.",
+   "pt": "Pobre Chad. Pelo menos não tinha família."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "The humans are pissed about Chad.",
+   "pt": "Os humanos estão putos por causa do Chad."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "The mutants better look out… the humans might want revenge for Chad.",
+   "pt": "É melhor os mutantes se cuidarem... os humanos podem querer vingança pelo Chad."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Who would do such a monstrous thing?",
+   "pt": "Quem faria uma coisa tão monstruosa?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "With the mutants gone, we are truly defenseless against raiders.",
+   "pt": "Sem os mutantes, ficamos realmente sem defesa contra os saqueadores."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Marcus… Zaius… Francis… all the rest… gone…",
+   "pt": "Marcus... Zaius... Francis... todos os outros... se foram..."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "The future is grim.",
+   "pt": "O futuro é sombrio."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Was it the humans who did this? Was it Cameron?",
+   "pt": "Foram os humanos que fizeram isso? Foi o Cameron?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Who shall lead us now that Marcus is gone?",
+   "pt": "Quem vai nos liderar agora que o Marcus se foi?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Where can we turn for shelter now?",
+   "pt": "Onde vamos buscar abrigo agora?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Those NCR bastards. They’d better not come here any more, not if they know what’s good for them.",
+   "pt": "Aqueles desgraçados da NRC. É melhor não voltarem mais aqui, se souberem o que é bom pra eles."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I wonder if OUR humans were behind this…",
+   "pt": "Será que os NOSSOS humanos estavam por trás disso..."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Thank you for saving the mutants.",
+   "pt": "Obrigado por salvar os mutantes."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "We ought to lynch the bastard who tried to poison our mutants.",
+   "pt": "A gente devia linchar o desgraçado que tentou envenenar os nossos mutantes."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "So much is happening… it’s making my head spin…",
+   "pt": "Está acontecendo tanta coisa... está me dando tontura..."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I probably ought to get back to work.",
+   "pt": "Acho que é melhor eu voltar pro trabalho."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Who would have let those two ne’er-do-wells out? Killing guards, too… Marcus must be pissed.",
+   "pt": "Quem teria soltado aqueles dois imprestáveis? Matando guardas, ainda... o Marcus deve estar puto."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "There’s some bloody business going on in town.",
+   "pt": "Tem coisa sangrenta acontecendo na cidade."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Have you noticed that the town smells like trouble lately?",
+   "pt": "Reparou que a cidade anda cheirando a encrenca ultimamente?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I thought this would be a peaceful place to settle down. Seems I was wrong.",
+   "pt": "Pensei que este seria um lugar tranquilo pra se estabelecer. Parece que me enganei."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Who’da thought that sort of violence could come to Broken Hills?",
+   "pt": "Quem diria que esse tipo de violência chegaria a Broken Hills?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Franc and Manson… someone’s got a death-wish for the mutants.",
+   "pt": "Franc e Manson... alguém está querendo a morte dos mutantes."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "How could you let those two out of jail?",
+   "pt": "Como você pôde soltar aqueles dois da cadeia?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You should be ashamed of yourself.",
+   "pt": "Você devia ter vergonha."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I hope you’re right that Franc and Manson don’t pose a threat… the mutants will blame you for\r\n it.",
+   "pt": "Espero que você tenha razão e Franc e Manson não sejam uma ameaça... os mutantes vão botar a culpa em você."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Franc and Manson… back in society… hoo boy. Maybe I’ll leave town.",
+   "pt": "Franc e Manson... de volta à sociedade... ai, ai. Talvez eu vá embora da cidade."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "There’s some bloody business going on in town.",
+   "pt": "Tem coisa sangrenta acontecendo na cidade."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Have you noticed that the town smells like trouble lately?",
+   "pt": "Reparou que a cidade anda cheirando a encrenca ultimamente?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Well done on bringing those jerks to justice!",
+   "pt": "Parabéns por levar aqueles babacas à justiça!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I always thought Jacob was a little strange.",
+   "pt": "Sempre achei o Jacob meio estranho."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "That’ll teach the humans that they can’t flaunt the laws.",
+   "pt": "Isso vai ensinar aos humanos que não podem desrespeitar as leis."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Come on… Aileen? I don’t believe she’d do it.",
+   "pt": "Ah, vá... a Aileen? Não acredito que ela faria isso."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "What a blow to the humans! They’re very ashamed of themselves right now. Very defensive.",
+   "pt": "Que golpe pros humanos! Estão morrendo de vergonha agora. Muito na defensiva."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Will Broken Hills ever be able to mend the rift between humans and mutants?",
+   "pt": "Será que Broken Hills um dia vai conseguir curar o racha entre humanos e mutantes?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Those bastards, Jacob and Aileen, always treated me like a second-class citizen. This’ll teach ‘em.",
+   "pt": "Aqueles desgraçados, Jacob e Aileen, sempre me trataram como cidadão de segunda classe. Isso vai ensinar uma lição a eles."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I don’t think Broken Hills will ever recover from the loss of the mine…",
+   "pt": "Acho que Broken Hills nunca vai se recuperar da perda da mina..."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "All the mutants… dead…",
+   "pt": "Todos os mutantes... mortos..."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "… now we’ll never know if we could have made peace between the mutants and the humans…",
+   "pt": "... agora nunca vamos saber se dava pra ter paz entre mutantes e humanos..."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Time to head out and see what the rest of the world has to offer… ain’t worth it to dig\r\n out the mines.",
+   "pt": "Hora de partir e ver o que o resto do mundo tem a oferecer... não vale a pena escavar as minas."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I wonder if anywhere else in California needs uranium refiners?",
+   "pt": "Será que em algum outro lugar da Califórnia precisam de refinadores de urânio?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Guess I’ll head back to Gecko now…",
+   "pt": "Acho que vou voltar pra Gecko agora..."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "You god-rotting bastard. ",
+   "pt": "Seu desgraçado podre. "
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Have you no shame, no decency?",
+   "pt": "Você não tem vergonha, decência?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Why do you try to destroy our town?",
+   "pt": "Por que você tenta destruir a nossa cidade?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Don’t you realize that if you’d destroyed the mine, you’d have destroyed us all as well?",
+   "pt": "Não percebe que, se tivesse destruído a mina, teria destruído a gente também?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I don’t want to talk to you.",
+   "pt": "Não quero falar com você."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Go away.",
+   "pt": "Vá embora."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Good work.",
+   "pt": "Bom trabalho."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Too bad those people died under the city.",
+   "pt": "Uma pena aquela gente ter morrido debaixo da cidade."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I wonder how those people dug the tunnels without us noticing.",
+   "pt": "Como será que aquela gente cavou os túneis sem a gente perceber?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Now we know what Franc and Manson were up to.",
+   "pt": "Agora sabemos o que Franc e Manson andavam aprontando."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Those poor, poor people. Their poor families.",
+   "pt": "Aquela pobre, pobre gente. Coitadas das famílias."
+  },
+  {
+   "i": 79,
+   "n": 180,
+   "som": "",
+   "en": "Don't hurt me.",
+   "pt": "Não me machuque."
+  },
+  {
+   "i": 80,
+   "n": 181,
+   "som": "",
+   "en": "Leave me alone.",
+   "pt": "Me deixa em paz."
+  },
+  {
+   "i": 81,
+   "n": 182,
+   "som": "",
+   "en": "No! No! No!",
+   "pt": "Não! Não! Não!"
+  },
+  {
+   "i": 82,
+   "n": 183,
+   "som": "",
+   "en": "I'll be going now.",
+   "pt": "Já vou indo."
+  },
+  {
+   "i": 83,
+   "n": 184,
+   "som": "",
+   "en": "Leave our town!",
+   "pt": "Saia da nossa cidade!"
+  }
+ ]
+}

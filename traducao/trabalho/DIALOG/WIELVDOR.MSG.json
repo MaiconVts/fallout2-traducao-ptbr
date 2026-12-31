@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/WIELVDOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You are unable to open these doors. They seem to be opened from somewhere else.",
+   "pt": "Você não consegue abrir estas portas. Parece que são abertas de algum outro lugar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "There does not seem to be any conventional locking mechanism on this door.",
+   "pt": "Esta porta não parece ter nenhum mecanismo de tranca convencional."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see elevator doors.",
+   "pt": "Você vê portas de elevador."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "These elevator doors seem to be opened from another source.",
+   "pt": "Estas portas de elevador parecem ser abertas por outra fonte."
+  }
+ ]
+}

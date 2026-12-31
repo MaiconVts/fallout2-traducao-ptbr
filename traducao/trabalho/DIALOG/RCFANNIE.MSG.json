@@ -1,0 +1,607 @@
+{
+ "arquivo": "DIALOG/RCFANNIE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a rather worn-looking woman.",
+   "pt": "Você vê uma mulher de aspecto bem gasto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Fannie Mae, one of the hostesses at the Malamute Saloon.",
+   "pt": "Você vê Fannie Mae, uma das anfitriãs do Saloon Malamute."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a woman who shows more wear from mileage than from years.",
+   "pt": "Você vê uma mulher que mostra mais desgaste de quilometragem que de idade."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "(Fannie looks distinctly unhealthy as she wobbles towards you) Hey there, lover. I'm feeling a\r\n little under the weather lately. Want to give me some money for a quick boost? I can make it worth your\r\n while. (grins)",
+   "pt": "(Fannie parece nitidamente doente enquanto cambaleia na sua direção) Oi, amorzinho. Ando meio indisposta. Quer me dar um dinheirinho pra um estímulo rápido? Posso fazer valer a pena. (sorri)"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "(Fannie looks distinctly unhealthy as she wobbles towards you) Hey there, sister. Can you spare\r\n a few bucks to help a gal who's down on her luck? Just 'til I get back on my feet again.",
+   "pt": "(Fannie parece nitidamente doente enquanto cambaleia na sua direção) Oi, mana. Arruma uns trocados pra ajudar uma garota sem sorte? Só até eu me reerguer."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "(Fannie doesn't look very well at all) Hey there, pal. Ready for a li'l fun with Fannie?\r\n Half-price for you, lover. Where'd I put my Jet?",
+   "pt": "(Fannie não parece nada bem) Oi, parceiro. Quer uma diversãozinha com a Fannie? Pra você é metade do preço, amorzinho. Onde foi que eu botei o meu Jet?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "(Fannie doesn't look very well at all) Hey there, lady, spare some money? Or a bit o' Jet fuel\r\n even?",
+   "pt": "(Fannie não parece nada bem) Oi, moça, tem um dinheiro sobrando? Ou quem sabe um pouquinho de combustível Jet?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Fannie, you look like hell. Why don't you lay off the Jet for a while?",
+   "pt": "Fannie, você está um caco. Por que não dá um tempo no Jet?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I think you've enjoyed enough of my charity, and it didn't seem to help you at all.",
+   "pt": "Acho que você já aproveitou bastante da minha caridade, e não pareceu ajudar em nada."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You've had enough for now.",
+   "pt": "Por ora chega."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Why don't you just sleep it off?",
+   "pt": "Por que não vai dormir até passar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Jet's the only thing that makes me fly. ./~Come fly with me ./~ Give me a little something\r\n special, won'tcha?",
+   "pt": "Jet é a única coisa que me faz voar. ./~Vem voar comigo ./~ Me dá uma coisinha especial, dá?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Oh, you're just full of great ideas now, aren't you. Well, I don't need you. Plenty of people\r\n still want to pay for Fannie's charms. If you won't give me money for Jet, then just get out of my\r\n sight.",
+   "pt": "Ah, agora você é um poço de boas ideias, né. Pois não preciso de você. Muita gente ainda quer pagar pelos encantos da Fannie. Se não vai me dar dinheiro pro Jet, então some da minha frente."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I have something that should cure you of that reliance on Jet.",
+   "pt": "Tenho uma coisa que deve curar essa sua dependência do Jet."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Find yourself another sucker, Fannie. Goodbye.",
+   "pt": "Vá arranjar outra vítima, Fannie. Adeus."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You're going to kill yourself if you keep on this way. I don't want to watch you do that.\r\n Goodbye.",
+   "pt": "Você vai se matar se continuar assim. Não quero assistir a isso. Adeus."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Ain't you a sight.",
+   "pt": "Que figurinha, hein."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Fannie don't flop for no morons.",
+   "pt": "A Fannie não deita com retardado."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Come back with some money and maybe Fannie can learn you something.",
+   "pt": "Volte com dinheiro e quem sabe a Fannie te ensina uma coisa."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You're not the sharpest tool in the shed, are ya?",
+   "pt": "Você não é a faca mais afiada da gaveta, né?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You're 'bout as smart as bait. Ain't ya?",
+   "pt": "Você tem a esperteza de uma isca. Não tem?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "A cure? What, are you crazy? Do I look like I want to be cured? You want to make me feel better,\r\n sugar? Give me some more Jet.",
+   "pt": "Cura? O quê, você pirou? Eu tenho cara de quem quer se curar? Quer me fazer sentir melhor, docinho? Me dá mais Jet."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Well, I guess just a little more to get you by wouldn't hurt. Here's some Jet.",
+   "pt": "Bom, acho que só mais um pouquinho pra te segurar não faz mal. Toma um Jet."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You've already had more than enough Jet. Last thing I need to do is watch another Jet reliant.\r\n Goodbye.",
+   "pt": "Você já tomou Jet demais. A última coisa de que preciso é ver mais uma pessoa viciada em Jet. Adeus."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "If I had any Jet, I'd be using it myself. Goodbye.",
+   "pt": "Se eu tivesse Jet, eu mesma tava usando. Adeus."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Yeah, that's what I need. Oh yeah. What a rush. Mmmmm...",
+   "pt": "É, é disso que eu preciso. Ah, é. Que barato. Mmmmm..."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Uh, well, I guess I'll just let you enjoy yourself now. Goodbye.",
+   "pt": "Ahn, bom, acho que agora vou deixar você aproveitar. Adeus."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Sounds like you're really Jetted-up, now. I'll see you around. Goodbye.",
+   "pt": "Pelo jeito agora você está cheia de Jet. A gente se vê. Adeus."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Hey there, sailor. Come here often? You come here to visit with Fannie Mae?",
+   "pt": "Oi, marujo. Vem sempre aqui? Veio visitar a Fannie Mae?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Hello, sister. Looking for work?",
+   "pt": "Olá, mana. Procurando trabalho?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Uh, yeah. I'm here to visit you.",
+   "pt": "Ahn, é. Vim visitar você."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Work? What kind of work?",
+   "pt": "Trabalho? Que tipo de trabalho?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Uh, I was just looking around. Goodbye.",
+   "pt": "Ahn, só estava dando uma olhada. Adeus."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Well, aren't you sweet. Acting so bashful and all. It's going to cost you $60 for a visit with\r\n me, sugah.",
+   "pt": "Ora, você é um doce. Toda essa timidez. Vai custar $60 uma visita comigo, docinho."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Maybe you'll last a bit longer this time, honey. You'll get more of your $60 worth that way.",
+   "pt": "Quem sabe dessa vez você aguenta um pouco mais, meu bem. Assim aproveita melhor os seus $60."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Nice and slow, baby. I'll show you a real nice time for your $60.",
+   "pt": "Devagar e gostoso, meu bem. Vou te dar um tempinho bem bom pelos seus $60."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "$60, huh? Sounds like a good price to me. Here's my money.",
+   "pt": "$60, é? Parece um bom preço. Toma o meu dinheiro."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Thanks for the offer, but maybe another time would be better. Goodbye.",
+   "pt": "Valeu pela oferta, mas quem sabe outra hora seja melhor. Adeus."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "$60? I don't think I want to visit you if it's going to cost that much. Goodbye.",
+   "pt": "$60? Acho que não quero visitar você se for custar tanto assim. Adeus."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You've been so nice to me. I felt that you really meant something when you did that. (sob) I\r\n sure wish it was like that all the time.",
+   "pt": "Você me tratou tão bem. Senti que significou mesmo alguma coisa quando fez aquilo. (soluço) Queria tanto que fosse sempre assim."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Well, when you're with me, it is.",
+   "pt": "Bom, quando está comigo, é assim."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You sure know how to talk the talk.",
+   "pt": "Você sabe mesmo falar bonito."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I don't want to do this anymore. Me an my fella' are going to get away from here and live life\r\n straight. Just as soon as I can pay off Lou.",
+   "pt": "Não quero mais fazer isso. Eu e o meu homem vamos embora daqui e viver direito. Assim que eu conseguir pagar a Lou."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Pay off Lou?",
+   "pt": "Pagar a Lou?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Hey, I gave you money already. What are you talking about?",
+   "pt": "Ei, eu já dei dinheiro pra você. Do que está falando?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yeah, well...I owe Lou some money and I can't leave until I pay her off. But as soon as I do\r\n (sniff) I'm going to take my beau and get myself as far away from this life as I can. If I could only\r\n raise a little extra dough.",
+   "pt": "É, pois é... devo dinheiro pra Lou e não posso ir embora antes de pagar. Mas assim que pagar (funga) vou pegar o meu namorado e me mandar pra o mais longe possível desta vida. Se eu ao menos conseguisse juntar um dinheirinho a mais."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "How much extra money do you need to pay off Lou?",
+   "pt": "De quanto dinheiro a mais você precisa pra pagar a Lou?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Can't your boyfriend help you out of debt?",
+   "pt": "O seu namorado não pode ajudar você a sair dessa dívida?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "That's a sad story, but you should have the money you need soon enough. As long as you keep your\r\n back to the mattress, that is. Goodbye.",
+   "pt": "É uma história triste, mas logo você vai ter o dinheiro de que precisa. Contanto que mantenha as costas no colchão, claro. Adeus."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "All I need now is $200 and I'm in the clear. My man and I are out of here clean and free. No\r\n more strange, grubby, people pawing at me all day and night. Uh, I didn't mean no offense.",
+   "pt": "Agora só preciso de $200 pra ficar livre. Eu e o meu homem vamos embora daqui limpos e livres. Chega de gente estranha e encardida me apalpando dia e noite. Ahn, sem ofensa."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "None taken. I don't really paw, do I? Anyhow, I could pay your way out of here. Here's $200.",
+   "pt": "Não ofendeu. Eu não apalpo mesmo, né? Enfim, eu podia pagar a sua saída daqui. Toma $200."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Sounds sad, alright. Well, I guess you'd better get busy then. Goodbye.",
+   "pt": "Parece triste, mesmo. Bom, acho que então é melhor você se ocupar. Adeus."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Oh thank you,thank you. I didn't think that there was anyone this kind outside of my\r\n dreams. You're the best. Thanks again. Hey, want a freebie? On the house?",
+   "pt": "Ah, obrigada, obrigada. Não achei que existisse alguém tão bondoso fora dos meus sonhos. Você é demais. Obrigada de novo. Ei, quer uma de graça? Por conta da casa?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Why sure, Fannie. I think I'll take you up on that offer.",
+   "pt": "Ora, claro, Fannie. Acho que vou aceitar essa oferta."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "That's not really necessary, Fannie. Just use the money to get yourself out of this life. Goodbye.",
+   "pt": "Não é mesmo necessário, Fannie. Só use o dinheiro pra sair desta vida. Adeus."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "He really wants to, but he's just barely getting by as a miner. We keep hoping he'll make a big\r\n strike but that hasn't happened yet. And last week a beam fell on him and broke his leg, so he can't\r\n work. Now I have to give him what little money I can spare 'til he gets better.",
+   "pt": "Ele quer muito, mas mal está se virando como mineiro. A gente vive torcendo pra ele achar um veio grande, mas ainda não aconteceu. E semana passada caiu uma viga nele e quebrou a perna, então não dá pra trabalhar. Agora tenho que dar pra ele o pouco dinheiro que sobra até ele melhorar."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Sounds as though you two have had some bad luck. How much did you say you need?",
+   "pt": "Parece que vocês dois andaram com azar. Quanto você disse que precisa?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Thanks again. I can't wait to tell my guy. We'll be out of here as soon as his leg\r\n heals up.",
+   "pt": "Obrigada de novo. Mal posso esperar pra contar pro meu homem. A gente vai embora assim que a perna dele sarar."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "That was quite a thank you, Fannie. I just better get myself out of here while I can still walk.\r\n You're welcome. Goodbye.",
+   "pt": "Foi um belo de um agradecimento, Fannie. É melhor eu sair daqui enquanto ainda consigo andar. De nada. Adeus."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "It'll be a loss to the profession to see you go, Fannie. Goodbye.",
+   "pt": "Vai ser uma perda pra profissão ver você ir embora, Fannie. Adeus."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Hey there. You want to spend some time with Fannie?",
+   "pt": "Oi. Quer passar um tempinho com a Fannie?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Didn't I give you some money so you could stop doing this?",
+   "pt": "Eu não dei dinheiro pra você parar de fazer isso?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Sure, sounds good to me. Good thing I caught you before you left.",
+   "pt": "Claro, me parece bom. Que sorte pegar você antes de ir embora."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Well, yes...but it turns out that I owe Lou more than I thought.",
+   "pt": "Bom, sim... mas acontece que eu devo mais pra Lou do que achava."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "How much more?",
+   "pt": "Quanto mais?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I've heard enough of this. Goodbye.",
+   "pt": "Já ouvi o bastante. Adeus."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Uh, I know, and I'm real grateful...but I guess I owed Lou more than I thought. I need more\r\n money.",
+   "pt": "Ahn, eu sei, e sou muito grata... mas acho que eu devia mais pra Lou do que achava. Preciso de mais dinheiro."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I can't believe it! How much more money do you need to get out of this?",
+   "pt": "Não acredito! De quanto mais dinheiro você precisa pra sair dessa?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Well, you've got all you're going to from me. Good bye.",
+   "pt": "Bom, de mim você já tirou tudo o que ia tirar. Adeus."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "That's okay, baby. You've already helped enough. (sniff) I only need another $150, though.",
+   "pt": "Tudo bem, meu bem. Você já ajudou bastante. (funga) Mas só preciso de mais $150."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Well, I guess if that's all you need. But this is it. I mean it.",
+   "pt": "Bom, se é só disso que precisa. Mas é a última vez. Falo sério."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Yeah, sure. I'm out of here. Goodbye.",
+   "pt": "É, claro. Estou indo embora. Adeus."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Hey there, you came back. Looking for a little fun, or did you come back to give me some money\r\n for Lou?",
+   "pt": "Oi, você voltou. Procurando uma diversãozinha, ou voltou pra me dar dinheiro pra Lou?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Just here for some fun this time, Fannie. We'll see how it goes.",
+   "pt": "Dessa vez só pela diversão, Fannie. Vamos ver no que dá."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "How much do you need for Lou?",
+   "pt": "De quanto você precisa pra Lou?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Just stopping by, Fannie. Goodbye.",
+   "pt": "Só de passagem, Fannie. Adeus."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Always nice to get some repeat business. For you, I'll even change the sheets.",
+   "pt": "É sempre bom ter cliente que volta. Pra você eu até troco os lençóis."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "You sure know how to make a guy feel special. Thanks.",
+   "pt": "Você sabe mesmo fazer um cara se sentir especial. Valeu."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Uh, I think I've changed my mind. See you around, Fannie. Goodbye.",
+   "pt": "Ahn, acho que mudei de ideia. A gente se vê, Fannie. Adeus."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "You know, back-floppin' work. With looks like yours, I bet you could make a good living.",
+   "pt": "Você sabe, trabalho de deitar. Com essa aparência, aposto que você tirava um bom sustento."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "You know, back-floppin' work. Even the way you look, you could make some money. Those miners\r\n ain't too particular, ya know.",
+   "pt": "Você sabe, trabalho de deitar. Mesmo com essa cara, dá pra ganhar um dinheiro. Esses mineiros não são muito exigentes, sabe."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "You think so? Hmm, maybe I should.",
+   "pt": "Acha mesmo? Hmm, talvez eu devesse."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I don't think that's for me. Goodbye.",
+   "pt": "Acho que isso não é pra mim. Adeus."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Well it shore helps if'n your nose ain't to keen. Those miners ain't too fond of soap and water.",
+   "pt": "Bom, ajuda muito se o seu nariz não for muito apurado. Esses mineiros não são chegados em água e sabão."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Really? Maybe this isn't for me after all. Thanks for the offer, though. Goodbye.",
+   "pt": "Sério? Talvez isso não seja pra mim afinal. Mas valeu pela oferta. Adeus."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I don't know how you can stand it, but then I guess you don't. Stand, that is. Goodbye.",
+   "pt": "Não sei como você aguenta em pé. Se bem que em pé você quase não fica. Adeus."
+  }
+ ]
+}

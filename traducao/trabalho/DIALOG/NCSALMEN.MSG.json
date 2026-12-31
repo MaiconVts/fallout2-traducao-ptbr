@@ -1,0 +1,901 @@
+{
+ "arquivo": "DIALOG/NCSALMEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of Salvatore's men.",
+   "pt": "Você vê um dos homens do Salvatore."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a sullen looking man. His face is set in a frown, and he is staring straight ahead.\r\n He is carrying a strange pistol in his hand.",
+   "pt": "Você vê um homem de ar emburrado. O rosto está fechado, e ele olha fixo para a frente. Leva uma pistola estranha na mão."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see a sullen looking man. His face is set in a frown, and he is staring straight ahead.",
+   "pt": "Você vê um homem de ar emburrado. O rosto está fechado, e ele olha fixo para a frente."
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "You see one of Salvatore's men. He looks like he hasn't relaxed in years.",
+   "pt": "Você vê um dos homens do Salvatore. Tem cara de quem não relaxa há anos."
+  },
+  {
+   "i": 4,
+   "n": 153,
+   "som": "",
+   "en": "You see one of Salvatore's men. He is staring straight ahead with a grim expression.",
+   "pt": "Você vê um dos homens do Salvatore. Ele olha fixo para a frente com uma expressão sombria."
+  },
+  {
+   "i": 5,
+   "n": 154,
+   "som": "",
+   "en": "You see one of Salvatore's men. He looks silent, deadly, and possibly asleep.",
+   "pt": "Você vê um dos homens do Salvatore. Parece calado, mortal e possivelmente dormindo."
+  },
+  {
+   "i": 6,
+   "n": 155,
+   "som": "",
+   "en": "You see one of Salvatore's men. He looks silent, deadly, and potentially very bored.",
+   "pt": "Você vê um dos homens do Salvatore. Parece calado, mortal e potencialmente muito entediado."
+  },
+  {
+   "i": 7,
+   "n": 160,
+   "som": "",
+   "en": "::Nods Respectfully::",
+   "pt": "::Acena com respeito::"
+  },
+  {
+   "i": 8,
+   "n": 161,
+   "som": "",
+   "en": "You've got some serious muscle to bust the Enclave like you did.",
+   "pt": "Precisa de muito músculo pra arrebentar o Enclave como você arrebentou."
+  },
+  {
+   "i": 9,
+   "n": 162,
+   "som": "",
+   "en": "You're almost as tough as Tommy the Balls.",
+   "pt": "Você é quase tão casca-grossa quanto o Tommy the Balls."
+  },
+  {
+   "i": 10,
+   "n": 163,
+   "som": "",
+   "en": "I heard what you did to the Enclave. Word travels fast.",
+   "pt": "Ouvi o que você fez com o Enclave. Notícia corre rápido."
+  },
+  {
+   "i": 11,
+   "n": 164,
+   "som": "",
+   "en": "Thought about replaying the game as a different character?",
+   "pt": "Já pensou em jogar de novo com um personagem diferente?"
+  },
+  {
+   "i": 12,
+   "n": 170,
+   "som": "",
+   "en": "Why are you sneaking around?",
+   "pt": "Por que você está se esgueirando?"
+  },
+  {
+   "i": 13,
+   "n": 171,
+   "som": "",
+   "en": "Why the secrecy? Somebody looking for you?",
+   "pt": "Por que o mistério? Tem alguém atrás de você?"
+  },
+  {
+   "i": 14,
+   "n": 172,
+   "som": "",
+   "en": "You trying to keep a low profile?",
+   "pt": "Querendo não chamar atenção?"
+  },
+  {
+   "i": 15,
+   "n": 173,
+   "som": "",
+   "en": "Why you sneaking around? Somebody chasing you?",
+   "pt": "Por que está se esgueirando? Tem alguém te perseguindo?"
+  },
+  {
+   "i": 16,
+   "n": 180,
+   "som": "",
+   "en": "Well, if it isn't ",
+   "pt": "Ora, se não é "
+  },
+  {
+   "i": 17,
+   "n": 181,
+   "som": "",
+   "en": "You LOST, pal? You better get out of here.",
+   "pt": "SE PERDEU, parceiro? Melhor cair fora daqui."
+  },
+  {
+   "i": 18,
+   "n": 182,
+   "som": "",
+   "en": "This guy's asking for trouble…",
+   "pt": "Esse aí está pedindo encrenca..."
+  },
+  {
+   "i": 19,
+   "n": 183,
+   "som": "",
+   "en": "Get out of here. Now.",
+   "pt": "Cai fora daqui. Agora."
+  },
+  {
+   "i": 20,
+   "n": 184,
+   "som": "",
+   "en": "Unless you're looking for trouble, you better leave right now.",
+   "pt": "A não ser que esteja procurando encrenca, melhor sair agora mesmo."
+  },
+  {
+   "i": 21,
+   "n": 185,
+   "som": "",
+   "en": "Well, if it isn't ",
+   "pt": "Ora, se não é "
+  },
+  {
+   "i": 22,
+   "n": 186,
+   "som": "",
+   "en": "You LOST, girl? You better get out of here.",
+   "pt": "SE PERDEU, garota? Melhor cair fora daqui."
+  },
+  {
+   "i": 23,
+   "n": 187,
+   "som": "",
+   "en": "This chick's asking for trouble…",
+   "pt": "Essa mina está pedindo encrenca..."
+  },
+  {
+   "i": 24,
+   "n": 195,
+   "som": "",
+   "en": "No weapons allowed in here.",
+   "pt": "Aqui não entra arma."
+  },
+  {
+   "i": 25,
+   "n": 196,
+   "som": "",
+   "en": "Put that weapon away.",
+   "pt": "Guarda essa arma."
+  },
+  {
+   "i": 26,
+   "n": 200,
+   "som": "",
+   "en": "Miss, I'm afraid I'll have to ask you to put that weapon away.",
+   "pt": "Moça, receio que vou ter que pedir que guarde essa arma."
+  },
+  {
+   "i": 27,
+   "n": 201,
+   "som": "",
+   "en": "Miss, I'm sorry, but weapons aren't allowed in here.",
+   "pt": "Moça, me desculpe, mas aqui não pode entrar com arma."
+  },
+  {
+   "i": 28,
+   "n": 205,
+   "som": "",
+   "en": "You! Slaver! Secure that weapon NOW.",
+   "pt": "Você! Escravagista! Guarda essa arma AGORA."
+  },
+  {
+   "i": 29,
+   "n": 206,
+   "som": "",
+   "en": "Weapons aren't allowed in here, slaver.",
+   "pt": "Aqui não pode entrar com arma, escravagista."
+  },
+  {
+   "i": 30,
+   "n": 207,
+   "som": "",
+   "en": "Put that weapon away, slaver.",
+   "pt": "Guarda essa arma, escravagista."
+  },
+  {
+   "i": 31,
+   "n": 208,
+   "som": "",
+   "en": "Slaver, I need you to secure that weapon right now.",
+   "pt": "Escravagista, preciso que guarde essa arma agora mesmo."
+  },
+  {
+   "i": 32,
+   "n": 210,
+   "som": "",
+   "en": "You! Slaver! Stop sneaking around in here!",
+   "pt": "Você! Escravagista! Para de se esgueirar aqui dentro!"
+  },
+  {
+   "i": 33,
+   "n": 215,
+   "som": "",
+   "en": "You! Secure that weapon NOW.",
+   "pt": "Você! Guarda essa arma AGORA."
+  },
+  {
+   "i": 34,
+   "n": 216,
+   "som": "",
+   "en": "Weapons aren't allowed in here.",
+   "pt": "Aqui não pode entrar com arma."
+  },
+  {
+   "i": 35,
+   "n": 217,
+   "som": "",
+   "en": "Put that weapon away. Now.",
+   "pt": "Guarda essa arma. Agora."
+  },
+  {
+   "i": 36,
+   "n": 218,
+   "som": "",
+   "en": "Secure that weapon right now.",
+   "pt": "Guarda essa arma agora mesmo."
+  },
+  {
+   "i": 37,
+   "n": 220,
+   "som": "",
+   "en": "You! Stop sneaking around in here!",
+   "pt": "Você! Para de se esgueirar aqui dentro!"
+  },
+  {
+   "i": 38,
+   "n": 225,
+   "som": "",
+   "en": "Robots aren't allowed in here. Get it outta here. Now.",
+   "pt": "Aqui não entra robô. Tira isso daqui. Agora."
+  },
+  {
+   "i": 39,
+   "n": 226,
+   "som": "",
+   "en": "No robots. Get it outta here.",
+   "pt": "Nada de robô. Tira isso daqui."
+  },
+  {
+   "i": 40,
+   "n": 230,
+   "som": "",
+   "en": "No mutants allowed in here. Get him outta here. Now.",
+   "pt": "Aqui não entra mutante. Tira ele daqui. Agora."
+  },
+  {
+   "i": 41,
+   "n": 231,
+   "som": "",
+   "en": "Mutants aren't allowed in here. Get him outta here. Now.",
+   "pt": "Mutante não entra aqui. Tira ele daqui. Agora."
+  },
+  {
+   "i": 42,
+   "n": 235,
+   "som": "",
+   "en": "How do you go to the bathroom with that thing on?",
+   "pt": "Como é que você vai ao banheiro com essa coisa?"
+  },
+  {
+   "i": 43,
+   "n": 240,
+   "som": "",
+   "en": "Sir.",
+   "pt": "Senhor."
+  },
+  {
+   "i": 44,
+   "n": 241,
+   "som": "",
+   "en": "Hello, sir.",
+   "pt": "Olá, senhor."
+  },
+  {
+   "i": 45,
+   "n": 242,
+   "som": "",
+   "en": "Nothing to report, sir.",
+   "pt": "Nada a informar, senhor."
+  },
+  {
+   "i": 46,
+   "n": 243,
+   "som": "",
+   "en": "Anything you need, sir?",
+   "pt": "Precisa de alguma coisa, senhor?"
+  },
+  {
+   "i": 47,
+   "n": 244,
+   "som": "",
+   "en": "Anyone bothers you, sir, let us know.",
+   "pt": "Se alguém te incomodar, senhor, é só avisar."
+  },
+  {
+   "i": 48,
+   "n": 245,
+   "som": "",
+   "en": "Watch out for Tommy the Balls. He has a long dick and a short temper.",
+   "pt": "Cuidado com o Tommy the Balls. Pau comprido e pavio curto."
+  },
+  {
+   "i": 49,
+   "n": 246,
+   "som": "",
+   "en": "Mr. Salvatore's been in poor health for as long as I've known him. He's really old.",
+   "pt": "O Sr. Salvatore anda mal de saúde desde que o conheço. Ele é muito velho."
+  },
+  {
+   "i": 50,
+   "n": 247,
+   "som": "",
+   "en": "These new pistols have really allowed us to gain ground in New Reno.",
+   "pt": "Essas pistolas novas deixaram a gente ganhar terreno de verdade em New Reno."
+  },
+  {
+   "i": 51,
+   "n": 248,
+   "som": "",
+   "en": "These new pistols may look strange, but they are really easy to use.",
+   "pt": "Essas pistolas novas parecem estranhas, mas são muito fáceis de usar."
+  },
+  {
+   "i": 52,
+   "n": 249,
+   "som": "",
+   "en": "I shot this one Bishop smartass with my new pistol, and it drilled a hole through him AND\r\n the wall behind him.",
+   "pt": "Atirei num espertinho dos Bishop com a minha pistola nova, e ela abriu um buraco nele E na parede atrás."
+  },
+  {
+   "i": 53,
+   "n": 250,
+   "som": "",
+   "en": "None of the boys really know where these new pistols are coming from. It's best not to ask.",
+   "pt": "Nenhum dos rapazes sabe direito de onde vêm essas pistolas novas. Melhor não perguntar."
+  },
+  {
+   "i": 54,
+   "n": 251,
+   "som": "",
+   "en": "The rest of the families have been givin' us a lot of space ever since the Massacre.",
+   "pt": "As outras famílias andam nos dando muito espaço desde o Massacre."
+  },
+  {
+   "i": 55,
+   "n": 252,
+   "som": "",
+   "en": "The other families have been giving us a lot of space since we got these new pistols.\r\n They know what will happen if they don't.",
+   "pt": "As outras famílias andam nos dando muito espaço desde que arranjamos essas pistolas novas. Elas sabem o que acontece se não derem."
+  },
+  {
+   "i": 56,
+   "n": 253,
+   "som": "",
+   "en": "These new pistols fire beams of light. The beams drill through ANYTHING.",
+   "pt": "Essas pistolas novas disparam feixes de luz. O feixe fura QUALQUER COISA."
+  },
+  {
+   "i": 57,
+   "n": 254,
+   "som": "",
+   "en": "Family Salvatore's been good to me. No complaints.",
+   "pt": "A Família Salvatore tem sido boa comigo. Sem queixas."
+  },
+  {
+   "i": 58,
+   "n": 255,
+   "som": "",
+   "en": "The Bishops talk big. Salvatores don't need to talk.",
+   "pt": "Os Bishop falam grosso. Os Salvatore não precisam falar."
+  },
+  {
+   "i": 59,
+   "n": 256,
+   "som": "",
+   "en": "All's quiet on the northern front.",
+   "pt": "Tudo calmo no front norte."
+  },
+  {
+   "i": 60,
+   "n": 257,
+   "som": "",
+   "en": "Saw some Bishops today, and they steered clear. They're getting smarter.",
+   "pt": "Vi uns Bishop hoje, e eles passaram longe. Estão ficando mais espertos."
+  },
+  {
+   "i": 61,
+   "n": 258,
+   "som": "",
+   "en": "Everything's been pretty quiet today.",
+   "pt": "Hoje está tudo bem tranquilo."
+  },
+  {
+   "i": 62,
+   "n": 259,
+   "som": "",
+   "en": "Ma'am.",
+   "pt": "Senhora."
+  },
+  {
+   "i": 63,
+   "n": 260,
+   "som": "",
+   "en": "Hello, ma'am.",
+   "pt": "Olá, senhora."
+  },
+  {
+   "i": 64,
+   "n": 261,
+   "som": "",
+   "en": "Nothing to report, ma'am.",
+   "pt": "Nada a informar, senhora."
+  },
+  {
+   "i": 65,
+   "n": 262,
+   "som": "",
+   "en": "Anything you need, ma'am?",
+   "pt": "Precisa de alguma coisa, senhora?"
+  },
+  {
+   "i": 66,
+   "n": 263,
+   "som": "",
+   "en": "Anyone bothers you, ma'am, let us know.",
+   "pt": "Se alguém te incomodar, senhora, é só avisar."
+  },
+  {
+   "i": 67,
+   "n": 275,
+   "som": "",
+   "en": "You better leave before there's trouble.",
+   "pt": "Melhor ir embora antes que dê confusão."
+  },
+  {
+   "i": 68,
+   "n": 276,
+   "som": "",
+   "en": "Play it smart - leave before we have to get rough.",
+   "pt": "Use a cabeça: saia antes que a gente precise pegar pesado."
+  },
+  {
+   "i": 69,
+   "n": 277,
+   "som": "",
+   "en": "There's going to be trouble if you stick around.",
+   "pt": "Vai dar confusão se você ficar por aqui."
+  },
+  {
+   "i": 70,
+   "n": 278,
+   "som": "",
+   "en": "Don't know what you want ",
+   "pt": "Não sei o que você quer, "
+  },
+  {
+   "i": 71,
+   "n": 279,
+   "som": "",
+   "en": "Don't know what you're trying to prove, ",
+   "pt": "Não sei o que você está tentando provar, "
+  },
+  {
+   "i": 72,
+   "n": 280,
+   "som": "",
+   "en": "I suggest you leave right now.",
+   "pt": "Sugiro que saia agora mesmo."
+  },
+  {
+   "i": 73,
+   "n": 285,
+   "som": "",
+   "en": "Where did you learn to fight? You're vicious.",
+   "pt": "Onde você aprendeu a lutar? Você é cruel."
+  },
+  {
+   "i": 74,
+   "n": 286,
+   "som": "",
+   "en": "You know, Family Salvatore could really use someone like you.",
+   "pt": "Sabe, a Família Salvatore bem que podia usar alguém como você."
+  },
+  {
+   "i": 75,
+   "n": 287,
+   "som": "",
+   "en": "You should talk to Mason about a job.",
+   "pt": "Você devia falar com o Mason sobre um serviço."
+  },
+  {
+   "i": 76,
+   "n": 288,
+   "som": "",
+   "en": "If prizefighting loses its charm, you might want to consider joining up with us.",
+   "pt": "Se a luta profissional perder a graça, pense em se juntar a nós."
+  },
+  {
+   "i": 77,
+   "n": 289,
+   "som": "",
+   "en": "I got $20 riding on you!",
+   "pt": "Apostei $20 em você!"
+  },
+  {
+   "i": 78,
+   "n": 290,
+   "som": "",
+   "en": "Hey, champ! That last fight was great!",
+   "pt": "Ei, que show! Aquela última luta foi demais!"
+  },
+  {
+   "i": 79,
+   "n": 291,
+   "som": "",
+   "en": "Saw you fight in the ring. Damn good right hook you throw.",
+   "pt": "Vi você lutando no ringue. Baita gancho de direita você tem."
+  },
+  {
+   "i": 80,
+   "n": 292,
+   "som": "",
+   "en": "How much you bench?",
+   "pt": "Quanto você puxa no supino?"
+  },
+  {
+   "i": 81,
+   "n": 293,
+   "som": "",
+   "en": "Where do you work out?",
+   "pt": "Onde você malha?"
+  },
+  {
+   "i": 82,
+   "n": 294,
+   "som": "",
+   "en": "Watch out for the Masticator. He has a taste for ears.",
+   "pt": "Cuidado com o Masticator. Ele gosta de orelha."
+  },
+  {
+   "i": 83,
+   "n": 295,
+   "som": "",
+   "en": "I'd get you a drink if I hadn't blown all my money betting on your opponent.",
+   "pt": "Eu te pagava um drinque se não tivesse torrado todo o meu dinheiro apostando no seu adversário."
+  },
+  {
+   "i": 84,
+   "n": 305,
+   "som": "",
+   "en": "Something I can do for you?",
+   "pt": "Posso fazer alguma coisa por você?"
+  },
+  {
+   "i": 85,
+   "n": 306,
+   "som": "",
+   "en": "This ain't the porn studio, lover-boy.",
+   "pt": "Aqui não é o estúdio pornô, garanhão."
+  },
+  {
+   "i": 86,
+   "n": 307,
+   "som": "",
+   "en": "Take your business elsewhere, lover-boy.",
+   "pt": "Vai fazer seus negócios em outro lugar, garanhão."
+  },
+  {
+   "i": 87,
+   "n": 310,
+   "som": "",
+   "en": "I'm really sorry…really…but I haven't got time to talk right now. Stop by after work\r\n if you're free then.",
+   "pt": "Me desculpa mesmo... mesmo... mas não tenho tempo de conversar agora. Passa depois do expediente, se estiver livre."
+  },
+  {
+   "i": 88,
+   "n": 311,
+   "som": "",
+   "en": "Breaks my heart, but I really can't talk right now.",
+   "pt": "Me parte o coração, mas não posso mesmo conversar agora."
+  },
+  {
+   "i": 89,
+   "n": 312,
+   "som": "",
+   "en": "C'mon now, you're distracting me, sweetheart.",
+   "pt": "Poxa, você está me distraindo, amorzinho."
+  },
+  {
+   "i": 90,
+   "n": 313,
+   "som": "",
+   "en": "I can't help you.",
+   "pt": "Não posso ajudar."
+  },
+  {
+   "i": 91,
+   "n": 314,
+   "som": "",
+   "en": "I hear Tommy the Balls wants to give you a private screening.",
+   "pt": "Ouvi dizer que o Tommy the Balls quer te dar uma sessão particular."
+  },
+  {
+   "i": 92,
+   "n": 315,
+   "som": "",
+   "en": "Not now, sweetheart. Business.",
+   "pt": "Agora não, amorzinho. Negócios."
+  },
+  {
+   "i": 93,
+   "n": 316,
+   "som": "",
+   "en": "I'd chat, but the boss could be watching.",
+   "pt": "Eu batia um papo, mas o chefe pode estar olhando."
+  },
+  {
+   "i": 94,
+   "n": 325,
+   "som": "",
+   "en": "Secure that weapon NOW, slaver.",
+   "pt": "Guarda essa arma AGORA, escravagista."
+  },
+  {
+   "i": 95,
+   "n": 326,
+   "som": "",
+   "en": "Weapons aren't allowed in here, slaver.",
+   "pt": "Aqui não pode entrar com arma, escravagista."
+  },
+  {
+   "i": 96,
+   "n": 327,
+   "som": "",
+   "en": "Put that weapon away, slaver.",
+   "pt": "Guarda essa arma, escravagista."
+  },
+  {
+   "i": 97,
+   "n": 330,
+   "som": "",
+   "en": "Stop sneaking around in here, slaver.",
+   "pt": "Para de se esgueirar aqui dentro, escravagista."
+  },
+  {
+   "i": 98,
+   "n": 331,
+   "som": "",
+   "en": "People sneaking around in here makes my trigger finger itch.",
+   "pt": "Gente se esgueirando aqui dentro me dá coceira no dedo do gatilho."
+  },
+  {
+   "i": 99,
+   "n": 332,
+   "som": "",
+   "en": "Sneaking around in here can get you shot, slaver.",
+   "pt": "Se esgueirar aqui dentro pode render um tiro, escravagista."
+  },
+  {
+   "i": 100,
+   "n": 335,
+   "som": "",
+   "en": "Secure that weapon NOW.",
+   "pt": "Guarda essa arma AGORA."
+  },
+  {
+   "i": 101,
+   "n": 336,
+   "som": "",
+   "en": "Weapons aren't allowed in here.",
+   "pt": "Aqui não pode entrar com arma."
+  },
+  {
+   "i": 102,
+   "n": 337,
+   "som": "",
+   "en": "Put that weapon away. Now.",
+   "pt": "Guarda essa arma. Agora."
+  },
+  {
+   "i": 103,
+   "n": 338,
+   "som": "",
+   "en": "Secure that weapon right now.",
+   "pt": "Guarda essa arma agora mesmo."
+  },
+  {
+   "i": 104,
+   "n": 340,
+   "som": "",
+   "en": "Stop sneaking around in here, or there's gonna be trouble.",
+   "pt": "Para de se esgueirar aqui dentro, ou vai dar confusão."
+  },
+  {
+   "i": 105,
+   "n": 345,
+   "som": "",
+   "en": "I'm not the person to talk to about dealing slaves. Talk to Mason.",
+   "pt": "Não é comigo que se fala de negócio de escravo. Fale com o Mason."
+  },
+  {
+   "i": 106,
+   "n": 346,
+   "som": "",
+   "en": "Salvatores already got all the slaves we need.",
+   "pt": "Os Salvatore já têm todos os escravos de que precisam."
+  },
+  {
+   "i": 107,
+   "n": 347,
+   "som": "",
+   "en": "I haven't got time to talk right now.",
+   "pt": "Não tenho tempo de conversar agora."
+  },
+  {
+   "i": 108,
+   "n": 348,
+   "som": "",
+   "en": "I can't help you.",
+   "pt": "Não posso ajudar."
+  },
+  {
+   "i": 109,
+   "n": 349,
+   "som": "",
+   "en": "Look, I ain't got the time. You want conversation, go to Virgin Street and talk to a whore.",
+   "pt": "Olha, não tenho tempo. Quer conversa, vai na Virgin Street falar com uma puta."
+  },
+  {
+   "i": 110,
+   "n": 355,
+   "som": "",
+   "en": "If you're looking to deal some slaves, talk to the boss.",
+   "pt": "Se quer negociar escravos, fale com o chefe."
+  },
+  {
+   "i": 111,
+   "n": 356,
+   "som": "",
+   "en": "Don't think the boss is looking for any more slaves, but you might want to try him anyway.",
+   "pt": "Acho que o chefe não está atrás de mais escravos, mas você pode tentar."
+  },
+  {
+   "i": 112,
+   "n": 360,
+   "som": "",
+   "en": "Looking for work? Talk to Mason.",
+   "pt": "Procurando trabalho? Fale com o Mason."
+  },
+  {
+   "i": 113,
+   "n": 361,
+   "som": "",
+   "en": "If you're looking for work, you should talk to Mason.",
+   "pt": "Se está procurando trabalho, devia falar com o Mason."
+  },
+  {
+   "i": 114,
+   "n": 365,
+   "som": "",
+   "en": "Look, I ain't got the time. You want conversation, go to Virgin Street and talk to a whore.",
+   "pt": "Olha, não tenho tempo. Quer conversa, vai na Virgin Street falar com uma puta."
+  },
+  {
+   "i": 115,
+   "n": 366,
+   "som": "",
+   "en": "I haven't got time to talk right now.",
+   "pt": "Não tenho tempo de conversar agora."
+  },
+  {
+   "i": 116,
+   "n": 367,
+   "som": "",
+   "en": "I can't help you.",
+   "pt": "Não posso ajudar."
+  },
+  {
+   "i": 117,
+   "n": 368,
+   "som": "",
+   "en": "Can't help you. Sorry.",
+   "pt": "Não posso ajudar. Lamento."
+  },
+  {
+   "i": 118,
+   "n": 369,
+   "som": "",
+   "en": "Not now, sweetheart. Business.",
+   "pt": "Agora não, amorzinho. Negócios."
+  },
+  {
+   "i": 119,
+   "n": 370,
+   "som": "",
+   "en": "I'd chat, but the boss could be watching.",
+   "pt": "Eu batia um papo, mas o chefe pode estar olhando."
+  },
+  {
+   "i": 120,
+   "n": 371,
+   "som": "",
+   "en": "Look, I ain't got the time for chit-chat.",
+   "pt": "Olha, não tenho tempo pra conversa fiada."
+  },
+  {
+   "i": 121,
+   "n": 380,
+   "som": "",
+   "en": "That ghoul better leave right NOW.",
+   "pt": "É melhor esse necrótico sair AGORA."
+  },
+  {
+   "i": 122,
+   "n": 381,
+   "som": "",
+   "en": "If that ghoul's still here when I turn around, we'll burn it.",
+   "pt": "Se esse necrótico ainda estiver aqui quando eu me virar, a gente queima ele."
+  },
+  {
+   "i": 123,
+   "n": 382,
+   "som": "",
+   "en": "That ghoul's asking to be a torch if it sticks around.",
+   "pt": "Esse necrótico está pedindo pra virar tocha se continuar por aí."
+  },
+  {
+   "i": 124,
+   "n": 1180,
+   "som": "",
+   "en": ". His name's gonna be corpse if he doesn't get out of here…",
+   "pt": ". O nome dele vai ser cadáver se não cair fora daqui..."
+  },
+  {
+   "i": 125,
+   "n": 1185,
+   "som": "",
+   "en": ". Her name's gonna be corpse if she doesn't get out of here…",
+   "pt": ". O nome dela vai ser cadáver se não cair fora daqui..."
+  },
+  {
+   "i": 126,
+   "n": 1278,
+   "som": "",
+   "en": ", but you better take it elsewhere.",
+   "pt": ", mas é melhor levar isso pra outro lugar."
+  },
+  {
+   "i": 127,
+   "n": 1279,
+   "som": "",
+   "en": ", but I'd take it somewhere else.",
+   "pt": ", mas eu levaria isso pra outro lado."
+  }
+ ]
+}

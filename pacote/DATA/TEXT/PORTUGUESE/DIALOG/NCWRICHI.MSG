@@ -1,0 +1,314 @@
+# QUICK LOOK
+{100}{}{Você vê um dos filhos do Wright. }
+
+# LOOK (IF MALE) (WTG)
+{150}{}{Você vê um menininho de cabelo preto.}
+{151}{}{Você vê uma menininha de cabelo preto. O cabelo é cortado tão curto que você quase a tomou por um menino.}
+
+{155}{}{Ele mostra a língua para você.}
+{156}{}{Ele te encara emburrado.}
+{157}{}{Ela mostra a língua para você.}
+{158}{}{O cabelo preto é cortado curto para que ela possa usar, por conveniência, o modelo de personagem de menino.}
+{159}{}{Ela te encara emburrada.}
+
+# 2. FLOAT [ENCLAVE_DESTROYED = TRUE] (WTG)
+{175}{}{Fallout 2 foi um oferecimento da letra Z.}
+{176}{}{Ei! }
+{177}{}{}
+{178}{}{Brigado por salvar a gente, }
+{179}{}{Quero salvar o mundo que nem você quando eu crescer.}
+{180}{}{Posso fazer coisa de herói que nem você quando eu crescer?}
+{181}{}{Quero ser }
+
+# 3. FLOAT [POWER ARMOR] (WTG)
+{190}{}{Você é um ROBÔ?}
+{191}{}{Como é que faz xixi dentro dessa coisa?}
+{192}{}{Posso andar nos seus ombros? Por favooor?}
+{193}{}{Vem brincar com a gente? Por favooor?}
+
+# 4. FLOAT AND CLICK [SLAVER OR BAD REP] (WTG)
+{200}{}{É melhor correr antes que meu pai te veja.}
+{201}{}{É melhor correr antes que meus irmãos te vejam.}
+{202}{}{Você é do mal. É melhor ir embora antes que eu te dedure.}
+
+# 5. FLOAT AND CLICK [SNEAKING] (WTG)
+{210}{}{Tô te vendo! Tô te vendo!}
+{211}{}{Tá brincando de esconde-esconde? Posso brincar também?}
+
+# 6. FLOAT COMMENTS [ROBOBRAIN + MARCUS] (WTG)
+{215}{}{Olha o robô! Olha o robô!}
+{216}{}{É um cérebro de verdaaade dentro desse robô?}
+{217}{}{Uuuuuuh. Olha o robô!}
+{218}{}{Olha o mutante! Olha o mutante!}
+{219}{}{Mutante, burrante, mutante, burrante}
+{220}{}{É um mutante de verdaaade? Ele é feioso.}
+{221}{}{Uuuuuuh. Olha o mutante!}
+{222}{}{Esse mutante é GRANDE. Maior que o papai.}
+
+# 7. FLOAT COMMENTS [LENNY + DOG] (WTG)
+{230}{}{Necrótico! Olha, é um necrótico!}
+{231}{}{Eeeeca! Necrótico! Necrótico!}
+{232}{}{Necrótico-óti necrótico-óti necrótico-óti!}
+{233}{}{Olha o cachorrinho de metal!}
+{234}{}{Cachorrinho! Vem, cachorrinho!}
+{235}{}{Eu também quero um cachorrinho!}
+
+
+# 10. FLOAT [ENCLAVE_DESTROYED = TRUE] (WTG)
+{290}{}{Quero salvar o mundo que nem você quando eu crescer.}
+{291}{}{Posso fazer coisa de herói que nem você quando eu crescer?}
+{292}{}{Quero ser você quando eu crescer.}
+{293}{}{Por que vucê quer ser mim? Mim não ter CABEÇA}
+{294}{}{Mim uma vez usar cabeça de menina que nem chapéu.}
+{295}{}{Sair andando à toa}
+{296}{}{He-he. Ora, valeu pelo elogio, criança. Mas escuta uma dica de }
+{297}{}{Siga seus sonhos. Você pode alcançar seus objetivos. Eu sou a prova viva.}
+{298}{}{Claro que pode. Olha, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?}
+{299}{}{Uma vez atravessei três estados usando a cabeça dessa menininha como chapéu.}
+{300}{}{(Deixar ele voltar a brincar.)}
+{301}{}{(Deixar ela voltar a brincar.)}
+
+# 11. WHY YOU WANNA BE ME? ME DUMB. (10)
+{310}{}{Nã-não! Você tem CABEÇA! Você faz coisa de HERÓI e tem CORAGEM e eu quero ser VOCÊ quando crescer. Brigado por salvar a gente, }
+{311}{}{Obrigaaado, pessoinha. Vucê fazer }
+
+# 12. FOLLOW YOUR DREAMS. (10)
+{315}{}{Tá, }
+{316}{}{Se cuida, ouviu, criança? Tenho mais umas coisas de herói pra fazer.}
+
+# 13. I'VE GOT SOME THINGS TO DO. (12)
+{320}{}{(A criança te faz parar.) Ãh... }
+{321}{}{Ahn... não. Prometo.}
+{322}{}{Ahn... não que você saiba.}
+{323}{}{Não se preocupe, criança. Eu volto pra te visitar como outro personagem.}
+{324}{}{Não se preocupe, criança. Você não vai sentir nada.}
+
+# 14. UH, HARD DRIVE (13)
+{330}{}{Será que vamos sonhar?}
+{331}{}{Ahn... claro. Claro que vai.}
+{332}{}{Sei lá. Eu não pareço sonhar, então você provavelmente também não. A vida é uma merda, né?}
+
+# 15. POWER ARMOR 1 (WTG)
+{341}{}{Qui qui é barco a remo?}
+{344}{}{He-he. Que gracinha. Não, não sou um robô, criança.}
+{345}{}{Não, não, sou uma pessoa normal debaixo desta armadura. Aliás, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?}
+
+# 16. WATZ A ROBOT?/YER DUMB, PEE-FACE/MOOTANT? (15, 25, 27, 29, 41)
+{355}{}{Você é uma ANTA.}
+{356}{}{VOCÊ É QUE É}
+{357}{}{Igualmente, só que em dobro}
+{358}{}{Você é uma anta maioooor}
+{359}{}{Quem sentiu primeiro foi quem soltou}
+{360}{}{Só quem é reconhece!}
+{361}{}{Sair correndo chorando}
+
+# 17. YER DUMBERR (16)
+{370}{}{Você é a maior anta. A maior anta!}
+
+# 18. POOR RESPONSE (16, 17)
+{395}{}{Nã-não, CABEÇA OCA! (A criança sai correndo, e a risada dela ressoa cruel nos seus ouvidos.)}
+{396}{}{Mim não quer falar com vucê MESMO... *snnff*... mim... *snnff*... fazer FESTA... com *snnff* BOLO e SORVETE... e VUCÊ não pode ir [Sair.]}
+
+# 19. YER DUMB-ESSTT-ERR (17)
+{405}{}{(A criança pisca, abre a boca e fecha. Uma lágrima se forma e vira um choro aos soluços.)}
+{406}{}{Hi hi MIM ganhar}
+
+# 20. I'M NOT A ROBOT (15, 28)
+{410}{}{Ah. (Pensa um instante e aperta os olhos pra você.) Então por que você NUM é um robô?}
+{411}{}{Ahn... porque... bom, robôs e pessoas têm, ahn, peças diferentes.}
+{412}{}{Preciso ir.}
+
+# 21. ROBOTS AND PEOPLE HAVE DIFFERENT PARTS (20)
+{425}{}{Ah, é? (Parece desconfiar.) Tipo o quê?}
+{426}{}{Ahn... bom... ô, criança, o papai e a mamãe não te explicaram isso?}
+{427}{}{Ahn... bom! Olha a hora! Tenho que ir.}
+
+# 22. DIDN'T MOMMY AND DADDY EXPLAIN THIS TO YOU? (21)
+{435}{}{Explicar o quê?}
+{436}{}{Ahn... bom... robôs... têm óleo por dentro. Humanos... bom, humanos... sangram.}
+
+# 23. HUMANS BLEED (22)
+{445}{}{A mamãe e minhas irmãs grandes sangram todo mês, mais ou menos. Aí elas ficam muito bravas. Queria que elas fossem robôs.}
+{446}{}{Ahn... é. Ótimo, criança. Olha, tenho que ir - não conta pra sua mãe que eu falei com você.}
+
+# 24. POWER ARMOR 2 (WTG)
+{456}{}{Eu só faço xixi mas tem que acostumar com o cheiro}
+{459}{}{He-he. Na verdade, eu só urino dentro da armadura, e ela recicla tudo. Não é interessante? Você sabe o que quer dizer 'reciclar', criança?}
+{460}{}{Não com conforto, isso é certo. Olha, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?}
+
+# 25. I PEE IN ARMOR (24)
+{475}{}{Que NOJO.}
+{476}{}{Sim! Reciclar quer dizer que você bebe xixi!}
+{477}{}{NOJENTO é você, CARA de xixi}
+{479}{}{Ahn, he... he. Não, na verdade quer dizer...}
+
+# 26. NO, ACTUALLY, IT MEANS . . . (25, 26)
+{485}{}{Você bebe xixi! Você bebe xixi!}
+{486}{}{Ahn, he... he... fala baixo, criança... reciclar não quer dizer que eu bebo x... bom, não EXATAMENTE... olha...}
+{487}{}{Deixar o pestinha voltar a brincar.}
+{488}{}{(Sair.)}
+
+# 27. CLICK [ROBOBRAIN] (WTG)
+{495}{}{Isso é um robô DE VERDADE?}
+{499}{}{O Robocérebro? Ora, é sim.}
+{500}{}{Ele PENSA que é. Nem me fale.}
+{501}{}{É, mas não mexe com ele. Acho que ele quer destruir a raça humana.}
+{502}{}{É, sim. Olha, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?}
+
+# 28. CLICK [ROBOBRAIN] (27)
+{515}{}{VOCÊ é um robô também?}
+
+# 29. CLICK [MARCUS] (WTG)
+{525}{}{Isso é um mutante DE VERDADE?}
+{526}{}{Mutanti?}
+{529}{}{Ora, é sim. O nome dele é Marcus. Não se preocupe, ele não morde.}
+{530}{}{Ora, É um mutante, sim. Puxa, espero que ele não esteja com fome de criancinha.}
+{531}{}{Ora, é sim. Um mutante com muita FOME. E está bem na hora do lanche. Que conveniente.}
+{532}{}{É, sim. Olha, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?}
+
+# 30. INTRO (WTG)
+{540}{}{A criança para e olha para você.}
+{541}{}{Olááá}
+{544}{}{Olá, homenzinho.}
+{545}{}{Olá, menininha.}
+{546}{}{Sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?}
+
+# 31. I DROVE THROUGH 3 STATES . . . (10, 15, 24, 27, 29 30, 41)
+{555}{}{Você tem doença?}
+{556}{}{Por que a pergunta?}
+
+# 32. WHY DO YOU ASK? (31)
+{560}{}{Você PARECE ter doença.}
+{561}{}{Eu tenho doença.}
+
+# 33. I AM SICK. (32)
+{565}{}{Você toma remédio?}
+{566}{}{Não existe remédio pro que eu tenho.}
+
+# 34. THERE IS NO MEDICINE FOR WHAT I HAVE. (33)
+{570}{}{Quer cantar?}
+{571}{}{Cantar?}
+
+# 35. SING? (34)
+{575}{}{Você conhece 'Ele Tem o Mundo Todo nas Mãos'?}
+{576}{}{Conheço, sim.}
+
+# 36. YES, I DO. (35)
+{580}{}{::Canta:: 'Ele tem o mundo todo nas mãos. Ele tem o mundo inteiro nas mãos.' Vamos.}
+{581}{}{::Canta:: Ele tem o mundo todo nas mãos. Ele tem o mundo inteiro nas mãos.}
+
+# 37. SING TOGETHER (36)
+{585}{}{::Cantando juntos:: Ele tem o mundo todo nas mãos. ::A cantoria vai sumindo:: Ele tem o mundo todo nas mãos.}
+{586}{}{Valeu por cantar comigo. Talvez eu volte mais tarde... se precisar de um chapéu.}
+
+# 38. HELLO, LITTLE MAN/WOMAN. (14, 37)
+{590}{}{(A criança pisca para você.)}
+{591}{}{Então tá. A gente se fala depois.}
+
+# 39. TALK TO YOU LATER/LET HIM GO BACK TO PLAYING/THANKS FOR SINGING WITH ME (38)
+{595}{}{(A criança sai correndo.)}
+
+# 40. HELLO (MALE) (30, 40, 42)
+{648}{}{Ah.}
+{650}{}{Sério? O que mais?}
+
+# 41. CLICK [LENNY] (WTG)
+{665}{}{Isso é um necrótico DE VERDADE?}
+{666}{}{Necóti?}
+{669}{}{Ora, é sim. O nome dele é Lenny. Não se preocupe, ele não morde.}
+{670}{}{Ora, É um necrótico, sim. Puxa, espero que ele não esteja com fome de criancinha.}
+{671}{}{Ora, é sim. Um necrótico com muita FOME. E está bem na hora do lanche. Que conveniente.}
+
+# 42. HIS NAME IS MARCUS. (29, 40, 41)
+{685}{}{Oi, mutante Mar-cus. Você é bem grandão. Hi-hi... e sua animação de ficar parado é engraçada.}
+{686}{}{Oi, necrótico Len-ee. Eca... você é muuuito fedido.}
+{687}{}{É mesmo, né? E aí... o que foi, criança?}
+{688}{}{É mesmo, não é? E aí, o que foi, criança?}
+{689}{}{Bom, tenho que ir. Até mais.}
+
+# 43. MARCUS/LENNY IS HUNGRY (29, 40, 41)
+{695}{}{(A criança fica pálida e sai correndo, aos gritos.)}
+{696}{}{He he he he. "Isso é um mutante DE VERDADE?" Isso ensina a não ficar fazendo pergunta.}
+{697}{}{Mutante com "fome"! Ai, ai. Todo mundo sabe que mutante não come hum - ahn, por que você tá me olhando assim, Marcus?}
+{698}{}{He he he he. "Isso é um necrótico DE VERDADE?" Isso ensina a não ficar fazendo pergunta.}
+{699}{}{Necrótico com "fome"! Ai, ai. Todo mundo sabe que necrótico não come hum - ahn, por que você tá me olhando assim, Lenny?}
+
+# 44. OD (10, 15, 24, 27, 29, 30, 40, 41)
+{710}{}{Nã-não. O papai tá muito bravo porque não sabe quem matou o Richie. Disse que se pegar a gente usando Jet, vai dar uma surra.}
+{711}{}{Você sabe QUEM pode ter dado pro Richie o Jet que matou ele?}
+{712}{}{Você sabe ONDE o Richie arranjou aquele Jet que matou ele?}
+{713}{}{Deixar a criança voltar a brincar.}
+
+# 45. DO YOU KNOW WHO? (44, 46)
+{720}{}{Nã-não.}
+
+# 46. DO YOU KNOW WHERE? (44, 45)
+{730}{}{Nã-não. Ele andava muito no West Side, lá pela Commercial Row, e o papai falou pra gente não ir lá.}
+
+# sleeping
+{800}{}{*Xiiiu* Eu devia tá dormindo.}
+{801}{}{Preciso dormir um pouco. Amanhã tem jogão de guerreiro-inseto de metal.}
+{802}{}{Se o papai descobrir que não tô dormindo, vai ficar muito, muito bravo.}
+
+# 8/40. FLOAT [WRIGHT CHILDREN: BOYS] (WTG)
+{900}{}{Meu din-din, meu din-din.}
+{901}{}{::Aponta uma arma de brinquedo:: Mãos ao alto, verme!}
+{902}{}{Uma boa ação puxa outra, entre as suas pernas balança a sua mãe.}
+{903}{}{Quero ser cafetão quando eu crescer.}
+{904}{}{Eu vou mandar em New Reno quando crescer, que nem o papai.}
+{905}{}{Quero um cachorro. O papai disse que me arranja uma cadela quando eu for maior.}
+{906}{}{Queria que o papai fosse tão legal quanto o Tommy the Balls.}
+{907}{}{Eu tenho pênis.}
+# self_is_male ^
+{908}{}{::Grito agudo::}
+{909}{}{::Mostra a língua::}
+{910}{}{O papai chama a mamãe de fábrica de bebês.}
+{911}{}{O papai disse que ia dar uma surra se pegasse a gente tomando Jet.}
+{912}{}{O papai diz que a gente tem que tomar cuidado quando sai.}
+{913}{}{O papai vai dar uma surra se a gente fugir de novo.}
+{914}{}{O papai tá muito bravo desde que meu irmão Richie morreu.}
+{915}{}{O papai tá fazendo negócios de novo.}
+{916}{}{O Padre Tully fica engraçado quando não consegue andar reto.}
+{917}{}{Ele tem o mundo todo nas mãos... ele tem o mundo todo nas mãos...}
+{918}{}{Fiz cocô.}
+{919}{}{Tenho saudade do meu irmão, o Richie. Ele morreu porque tomou Jet demais.}
+{920}{}{Nunca mais vejo o Christopher.}
+{921}{}{Vi o Mikey beijando a Mareee Mor-dino.}
+{922}{}{Vi a mamãe e o papai dançando um em cima do outro.}
+{923}{}{Queria que o Christopher brincasse comigo.}
+{924}{}{O Kyle bebe o próprio xixi!}
+{925}{}{O Kyle tá com caganeira.}
+{926}{}{Land rover, land rover, manda o Kyle pra cá.}
+{927}{}{Olha eu! Olha eu!}
+{928}{}{O Mikey e a Mareee em cima do pé de pau, se B-E-I-J-A-N-D-O.}
+{929}{}{A Milicent é muito malvada.}
+{930}{}{Leite, leite, limonada. Lá na esquina tem cocada.}
+{931}{}{A mamãe e o papai estavam falando com Deus de novo ontem de noite na cama.}
+{932}{}{A mamãe tava chorando outro dia. Acho que é por causa do que aconteceu com meu irmão Richie.}
+{933}{}{A mamãe tá muito triste desde que meu irmão Richie morreu.}
+{934}{}{A mamãe tá lá na igreja de novo.}
+{935}{}{A nossa família é a melhor.}
+{936}{}{Pffffttttt}
+{937}{}{Cabeça de cocô! Cabeça de cocô!}
+{938}{}{O tio Nick diz que não precisa falar palavrão. O tio Nick precisa sair mais.}
+{939}{}{Quer brincar de tribais e escravagistas?}
+{940}{}{Somos dezessete irmãos e irmãs.}
+{941}{}{Iuuuuupiiii}
+{942}{}{Tá com você!}
+{943}{}{Você tá com piolho!}
+{944}{}{Você parece um escorpião radioativo!}
+# self_is_female v
+{945}{}{Vou pedir pro papai se posso ser puta quando crescer. Ele diz que tá precisando muito de uma.}
+{946}{}{Quero ser puta quando crescer. O papai diz que a gente precisa de mais.}
+{947}{}{Eu tenho vagina.}
+
+# line endings
+{1176}{}{! Conta pra gente a história do Enclave! Por favooor?}
+{1177}{}{! Ebaaaaa!}
+{1178}{}{!}
+{1181}{}{ quando eu crescer.}
+{1296}{}{: Você pode ser QUALQUER COISA que quiser quando crescer.}
+{1310}{}{. Nunca vou te ESQUECER.}
+{1311}{}{ sentir melhor. Mim feliz mim salvar vucê}
+{1315}{}{. Não vou esquecer, prometo, nem que eu viva até os cem anos.}
+{1320}{}{? Você vai apagar a gente do seu HD agora que terminou o jogo?}

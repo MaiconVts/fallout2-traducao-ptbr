@@ -1,0 +1,217 @@
+# 0. Look
+{100}{}{Você vê Tyler.}
+{101}{}{Você vê Tyler, o líder desta gangue.}
+
+{150}{}{Ele parece bem forte.}
+
+# 1. Messed with door.
+{200}{}{Ei, não toca na porra da porta.}
+{201}{}{Imbecil.}
+
+# 2. Hostile
+{210}{}{Agora a gente termina o serviço.}
+
+# 3. CF: Gang 1 Won.
+{220}{}{Falei que ia ser moleza.}
+{221}{}{Foi que nem levar cordeiro pro abate.}
+{222}{}{Aquela vaca do caralho finalmente morreu!}
+{223}{}{Valeu pela dica, foi uma beleza.}
+
+# 4. CF: No Show
+{230}{}{Onde diabos você se meteu?}
+{231}{}{Armadilha o cacete! Mentira da porra.}
+{232}{}{Eu devia te estripar agora mesmo.}
+{233}{}{E lá se foi o plano, babaca.}
+{234}{}{É bom você não ter me enrolado.}
+{235}{}{Como você conseguiu foder essa?}
+
+# 5. CF: Trap Set
+{240}{}{É só trazer aqueles babacas até aqui que a gente acaba com eles.}
+{241}{}{Estamos esperando.}
+{242}{}{Não dá pra esperar a noite toda.}
+{243}{}{Tá esperando o quê? Eu quero sangue.}
+{244}{}{Faz logo! Não deixe eles desconfiarem.}
+{245}{}{Anda logo, porra.}
+
+# 6. Trap = No (From WTG)
+{250}{}{Quem diabos é você e o que quer?}
+{251}{}{E aí, o que você quer desta vez?}
+{252}{}{O Metzger me mandou.}
+{253}{}{Vim inspecionar a igreja.}
+{254}{}{Eu volto.}
+{255}{}{Eu }
+{1255}{}{!}
+{256}{}{Aruwa?}
+
+# 7. Metzger sent me (From 6)
+{260}{}{Pra quê, porra? As tralhas dele não vão a lugar nenhum.}
+{261}{}{As porcarias dele ainda não saíram um centímetro do lugar.}
+{262}{}{Ah, é. Agora você é escravagista, né? E aí, o que ele queria? Aquilo não vai a lugar nenhum - nem tem como.}
+{263}{}{Ele pediu pra eu conferir pra ele.}
+{264}{}{Bom, ele quer ter certeza.}
+{265}{}{Deixa pra lá.}
+
+# 8. Failed 1st speech roll for entrance (From 7)
+{270}{}{Claro que mandou. Nunca te vi por aqui. Agora, some!}
+{271}{}{Me deixa entrar agora, antes que eu me irrite na sua cara!}
+{272}{}{Olha, ele me fez vir até a cidade só pra inspecionar as porcarias dele. Por mim, tanto faz.}
+{273}{}{Tá.}
+
+# 9. Whatever, go in (From 7, 8)
+{280}{}{Que seja, escravagista. Vai, entra. Ele acha que aquilo vai levantar e ir embora, é? Quem diabos ia querer aquela merda?}
+{281}{}{Foda-se. Entra logo. Ele acha que aquilo vai levantar e ir embora, é? Quem diabos ia querer aquela merda, afinal?}
+{282}{}{Tchau.}
+
+# 10. Don't care. (From 8)
+{290}{}{Tá, porra. Não é que eu ligue. Até parece que você ia saber o que fazer com aquela merda toda.}
+{291}{}{Grrrr.}
+{292}{}{Valeu.}
+
+# 11. Threaten, failed (From 8)
+{300}{}{Vaza, valentia, antes que eu me irrite na Sua cara.}
+{301}{}{Vaza, vaca. O Metzger não ia mandar uma mulher mesmo, então cai fora.}
+{302}{}{Vaca? Vou te mostrar o que esta vaca sabe fazer.}
+{303}{}{Vai se foder.}
+{304}{}{[Sair]}
+
+# 12. Door = Never (From WTG)
+{310}{}{Some.}
+
+# 13. Me Name (From 6)
+{320}{}{Que bom. Eu Tyler. Eu ir tchau tchau.}
+{321}{}{Urr.}
+{322}{}{Hã...}
+
+# 14. Dumb (From 6, 18)
+{330}{}{Some, aberração.}
+{331}{}{Sukyu!}
+{332}{}{Arug!}
+
+# 15. Enter, no. (From 8, 16)
+{340}{}{Acho que não. Agora some.}
+{341}{}{Tá.}
+{342}{}{Mas!}
+{343}{}{Tá bom.}
+
+# 16. Metzger Not Known, Search Church (From 6)
+{350}{}{É, aposto que sim. Quem te mandou?}
+{351}{}{É, você já disse isso, seu merda. Quem te mandou?}
+{352}{}{Quem você acha, imbecil? Agora para de enrolar e me deixa entrar.}
+{353}{}{A pantera cor-de-rosa.}
+{354}{}{Tá, você vai se arrepender.}
+
+# 17. Pink panther (From 16)
+{360}{}{A quê? Cai fora!}
+{361}{}{Mas...}
+{362}{}{Tá bom.}
+
+# 18. Find (From WTG)
+{370}{}{Que diabos o chefe quer agora? Outra inspeção idiota do caralho?}
+{371}{}{Sim?}
+{372}{}{E agora?}
+{373}{}{Como vai?}
+{374}{}{Foi mal, tenho que ir.}
+{375}{}{Uk.}
+{376}{}{Lub?}
+
+# 19. Charisma Good (From 18)
+{380}{}{Na verdade, ótimo! Quase esqueci - um camarada meu ganhou uma bolada nas mesas e tá repartindo a fortuna, se é que me entende.}
+{381}{}{Um tédio do caralho. Odeio ficar de guarda - mas, ei, as coisas não podem estar tão ruins. Um camarada meu ganhou uma bolada nas mesas e tá repartindo a fortuna, se é que me entende.}
+{382}{}{Grandes planos, então?}
+{383}{}{Parece divertido.}
+
+# 20. (From 18)
+{390}{}{É, ele vai dar uma festa hoje à noite na casa dele. Vai ser demais.}
+{391}{}{É, ele vai dar uma festa hoje à noite na casa dele. Vai ser demais. Eu te convidaria, benzinho, mas é só pros amigos mais chegados.}
+{392}{}{Vira umas cervejas por mim.}
+{393}{}{Entendo, valeu. Divirta-se.}
+{394}{}{Até mais.}
+
+# 21. Have fun. (From 20)
+{400}{}{Pode apostar! A gente vai beber até cair!}
+{401}{}{Tchau}
+
+# 22. Failed, how are you (From 18)
+{410}{}{Que porra te interessa. Some.}
+{411}{}{É, mais ou menos.}
+{412}{}{Tá querendo me irritar?}
+{413}{}{Nada mau.}
+{414}{}{Com sono.}
+{415}{}{Tá.}
+{416}{}{Some.}
+{417}{}{Já estive melhor.}
+{418}{}{Ah.}
+
+# 23. CF: Weakness is still set (From WTG)
+{430}{}{Não vejo a hora dessa festa. Tomara que tenha umas putas de novo.}
+{431}{}{Meu camarada sabe mesmo dar uma festa.}
+{432}{}{Quase na hora da festa.}
+{433}{}{Festa! Queria estar lá agora.}
+
+# 24. Gang War = Fight (From WTG)
+{440}{}{Ei, e aí? Quase na hora daquela festa.}
+{441}{}{E aí?}
+{442}{}{Tenho uma informação que pode te interessar.}
+{443}{}{Nada.}
+{444}{}{Urg.}
+{445}{}{Urseco?}
+
+# 25. Dumb, Gang War = Fight (From 24)
+{450}{}{Porra, o que diabos você tem hoje? Larga os narcos.}
+{451}{}{Narco faz mal, cara.}
+{452}{}{Narco faz mal, moça.}
+{453}{}{[Grunhido]}
+
+# 26. Information (From 24)
+{460}{}{Ah, é? O que é?}
+{461}{}{Vai te custar.}
+{462}{}{A Lara está planejando atacar este lugar hoje à noite.}
+{463}{}{Peraí.}
+
+# 27. Float reward (From WTG)
+{470}{}{Você fez por merecer, caralho. Aqui está o seu dinheiro. Faz tempo que eu queria acabar com eles.}
+
+# 28. It'll cost you (From 26)
+{480}{}{É, vai se foder. Depende do que for. Você me conta, e aí eu decido se te pago alguma coisa.}
+{481}{}{A Lara está planejando atacar este lugar hoje à noite.}
+{482}{}{Não, foi mal.}
+
+# 29. Lara's plan (From 26, 28)
+{490}{}{Ah, é mesmo? Então aquela vaca tem peito, afinal? Bom, isso vale $100.}
+{491}{}{Valeu.}
+
+# 30. Plan 2 (From 29)
+{500}{}{Calma aí, malandragem. Só pra garantir, vamos esperar até eles aparecerem. Vai que você está mentindo. Cuide pra que eles apareçam, e eu te pago depois.}
+{501}{}{Mas eu sou do amor, não da briga.}
+{502}{}{Parece bom.}
+
+# 31. Lover (From 30)
+{510}{}{Olha, tô cagando pro que você é. Não te dou um dólar até eles aparecerem. A briga é por nossa conta, mas é bom garantir que eles venham.}
+{511}{}{Tá.}
+
+# 32. CF: Can go through door (From WTG)
+{600}{}{Então, você é o novo saco de pancada do chefe?}
+{601}{}{O que você quer?}
+{602}{}{Qual é a do Metzger? Não confia mais na gente?}
+{603}{}{Já acabou de conferir aquela merda?}
+{604}{}{Falei que as tralhas do Metzger não iam a lugar nenhum.}
+{605}{}{E aí, terminou lá dentro ou o quê?}
+{606}{}{Com certeza o Metzger precisa de você pra alguma coisa. Por que não vai lá ver?}
+{607}{}{Qual é o problema do Metzger? Achando que a gente não guarda as coisas dele...}
+{608}{}{Ainda por aqui? Não tem outro servicinho pra fazer pro Metzger, não?}
+{609}{}{Então, você é a nova garota de recados do chefe?}
+
+# 12. Additional Never Floats
+{700}{}{Não tô no clima.}
+{701}{}{Agora não.}
+{702}{}{Tenho o que fazer.}
+
+# New Node 33
+{710}{}{Voltou a criatura espertalhona! Então quer mesmo entrar na igreja? Por quê? Não tem nada aqui que te interesse.}
+{711}{}{E agora, que porra você quer?}
+{712}{}{Tá vendo esta marca na minha testa? Me deixa entrar. Agora!}
+{713}{}{Sou a nova vadia dele, é por isso! Se não me deixar entrar agora mesmo, eu garanto que você vai parar no topo da lista negra dele.}
+{714}{}{Olha, parceiro. O Metzger vai arrancar o meu couro se eu não inspecionar tudo logo. Você sabe como ele fica.}
+{715}{}{Não é da porra da sua conta. Se o chefe quer que confiram as tralhas dele, é o que eu faço. Não fico perguntando.}
+{716}{}{Deixa pra lá.}
+{717}{}{Shaka?}

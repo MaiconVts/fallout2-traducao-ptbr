@@ -1,0 +1,1671 @@
+{
+ "arquivo": "GAME/PERK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 101,
+   "som": "",
+   "en": "Awareness",
+   "pt": "Atento"
+  },
+  {
+   "i": 1,
+   "n": 102,
+   "som": "",
+   "en": "Bonus HtH Attacks",
+   "pt": "Ataques C. a C. Extras"
+  },
+  {
+   "i": 2,
+   "n": 103,
+   "som": "",
+   "en": "Bonus HtH Damage",
+   "pt": "Dano C. a C. Extra"
+  },
+  {
+   "i": 3,
+   "n": 104,
+   "som": "",
+   "en": "Bonus Move",
+   "pt": "Movimento Extra"
+  },
+  {
+   "i": 4,
+   "n": 105,
+   "som": "",
+   "en": "Bonus Ranged Damage",
+   "pt": "Dano à Distância Extra"
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "Bonus Rate of Fire",
+   "pt": "Cadência de Tiro Extra"
+  },
+  {
+   "i": 6,
+   "n": 107,
+   "som": "",
+   "en": "Earlier Sequence",
+   "pt": "Sequência Antecipada"
+  },
+  {
+   "i": 7,
+   "n": 108,
+   "som": "",
+   "en": "Faster Healing",
+   "pt": "Cura Acelerada"
+  },
+  {
+   "i": 8,
+   "n": 109,
+   "som": "",
+   "en": "More Criticals",
+   "pt": "Mais Críticos"
+  },
+  {
+   "i": 9,
+   "n": 110,
+   "som": "",
+   "en": "Night Vision",
+   "pt": "Visão Noturna"
+  },
+  {
+   "i": 10,
+   "n": 111,
+   "som": "",
+   "en": "Presence",
+   "pt": "Presença"
+  },
+  {
+   "i": 11,
+   "n": 112,
+   "som": "",
+   "en": "Rad Resistance",
+   "pt": "Resistência à Rad."
+  },
+  {
+   "i": 12,
+   "n": 113,
+   "som": "",
+   "en": "Toughness",
+   "pt": "Robustez"
+  },
+  {
+   "i": 13,
+   "n": 114,
+   "som": "",
+   "en": "Strong Back",
+   "pt": "Casca-Grossa"
+  },
+  {
+   "i": 14,
+   "n": 115,
+   "som": "",
+   "en": "Sharpshooter",
+   "pt": "Atirador de Elite"
+  },
+  {
+   "i": 15,
+   "n": 116,
+   "som": "",
+   "en": "Silent Running",
+   "pt": "Corrida Silenciosa"
+  },
+  {
+   "i": 16,
+   "n": 117,
+   "som": "",
+   "en": "Survivalist",
+   "pt": "Sobrevivente"
+  },
+  {
+   "i": 17,
+   "n": 118,
+   "som": "",
+   "en": "Master Trader",
+   "pt": "Mestre Negociador"
+  },
+  {
+   "i": 18,
+   "n": 119,
+   "som": "",
+   "en": "Educated",
+   "pt": "Instruído"
+  },
+  {
+   "i": 19,
+   "n": 120,
+   "som": "",
+   "en": "Healer",
+   "pt": "Curandeiro"
+  },
+  {
+   "i": 20,
+   "n": 121,
+   "som": "",
+   "en": "Fortune Finder",
+   "pt": "Caça-Fortunas"
+  },
+  {
+   "i": 21,
+   "n": 122,
+   "som": "",
+   "en": "Better Criticals",
+   "pt": "Melhores Críticos"
+  },
+  {
+   "i": 22,
+   "n": 123,
+   "som": "",
+   "en": "Empathy",
+   "pt": "Empatia"
+  },
+  {
+   "i": 23,
+   "n": 124,
+   "som": "",
+   "en": "Slayer",
+   "pt": "Slayer"
+  },
+  {
+   "i": 24,
+   "n": 125,
+   "som": "",
+   "en": "Sniper",
+   "pt": "Sniper"
+  },
+  {
+   "i": 25,
+   "n": 126,
+   "som": "",
+   "en": "Silent Death",
+   "pt": "Morte Silenciosa"
+  },
+  {
+   "i": 26,
+   "n": 127,
+   "som": "",
+   "en": "Action Boy",
+   "pt": "Homem de Ação"
+  },
+  {
+   "i": 27,
+   "n": 128,
+   "som": "",
+   "en": "Mental Block",
+   "pt": "Bloqueio Mental"
+  },
+  {
+   "i": 28,
+   "n": 129,
+   "som": "",
+   "en": "Lifegiver",
+   "pt": "Vitalidade"
+  },
+  {
+   "i": 29,
+   "n": 130,
+   "som": "",
+   "en": "Dodger",
+   "pt": "Esquivo"
+  },
+  {
+   "i": 30,
+   "n": 131,
+   "som": "",
+   "en": "Snakeater",
+   "pt": "Come-Cobras"
+  },
+  {
+   "i": 31,
+   "n": 132,
+   "som": "",
+   "en": "Mr. Fixit",
+   "pt": "Conserta-Tudo"
+  },
+  {
+   "i": 32,
+   "n": 133,
+   "som": "",
+   "en": "Medic",
+   "pt": "Médico"
+  },
+  {
+   "i": 33,
+   "n": 134,
+   "som": "",
+   "en": "Master Thief",
+   "pt": "Mestre Ladrão"
+  },
+  {
+   "i": 34,
+   "n": 135,
+   "som": "",
+   "en": "Speaker",
+   "pt": "Orador"
+  },
+  {
+   "i": 35,
+   "n": 136,
+   "som": "",
+   "en": "Heave Ho!",
+   "pt": "Força, Vai!"
+  },
+  {
+   "i": 36,
+   "n": 137,
+   "som": "",
+   "en": "ERROR -- UNIMPED",
+   "pt": "ERRO -- NÃO IMPL."
+  },
+  {
+   "i": 37,
+   "n": 138,
+   "som": "",
+   "en": "Pickpocket",
+   "pt": "Bater Carteira"
+  },
+  {
+   "i": 38,
+   "n": 139,
+   "som": "",
+   "en": "Ghost",
+   "pt": "Fantasma"
+  },
+  {
+   "i": 39,
+   "n": 140,
+   "som": "",
+   "en": "Cult of Personality",
+   "pt": "Culto à Personalidade"
+  },
+  {
+   "i": 40,
+   "n": 141,
+   "som": "",
+   "en": "Scrounger",
+   "pt": "Parasita"
+  },
+  {
+   "i": 41,
+   "n": 142,
+   "som": "",
+   "en": "Explorer",
+   "pt": "Explorador"
+  },
+  {
+   "i": 42,
+   "n": 143,
+   "som": "",
+   "en": "Flower Child",
+   "pt": "Alma Hippie"
+  },
+  {
+   "i": 43,
+   "n": 144,
+   "som": "",
+   "en": "Pathfinder",
+   "pt": "Desbravador"
+  },
+  {
+   "i": 44,
+   "n": 145,
+   "som": "",
+   "en": "Animal Friend",
+   "pt": "Amigo dos Animais"
+  },
+  {
+   "i": 45,
+   "n": 146,
+   "som": "",
+   "en": "Scout",
+   "pt": "Batedor"
+  },
+  {
+   "i": 46,
+   "n": 147,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 47,
+   "n": 148,
+   "som": "",
+   "en": "Ranger",
+   "pt": "Vigia"
+  },
+  {
+   "i": 48,
+   "n": 149,
+   "som": "",
+   "en": "Quick Pockets",
+   "pt": "Bolsos Rápidos"
+  },
+  {
+   "i": 49,
+   "n": 150,
+   "som": "",
+   "en": "Smooth Talker",
+   "pt": "Bom de Papo"
+  },
+  {
+   "i": 50,
+   "n": 151,
+   "som": "",
+   "en": "Swift Learner",
+   "pt": "Aprendiz Veloz"
+  },
+  {
+   "i": 51,
+   "n": 152,
+   "som": "",
+   "en": "Tag!",
+   "pt": "Marcar!"
+  },
+  {
+   "i": 52,
+   "n": 153,
+   "som": "",
+   "en": "Mutate!",
+   "pt": "Mutar!"
+  },
+  {
+   "i": 53,
+   "n": 154,
+   "som": "",
+   "en": "Nuka-Cola Reliance",
+   "pt": "Vício em Nuka-Cola"
+  },
+  {
+   "i": 54,
+   "n": 155,
+   "som": "",
+   "en": "Buffout Reliance",
+   "pt": "Vício em Anabol"
+  },
+  {
+   "i": 55,
+   "n": 156,
+   "som": "",
+   "en": "Mentats Reliance",
+   "pt": "Vício em Mentats"
+  },
+  {
+   "i": 56,
+   "n": 157,
+   "som": "",
+   "en": "Psycho Reliance",
+   "pt": "Vício em Psycho"
+  },
+  {
+   "i": 57,
+   "n": 158,
+   "som": "",
+   "en": "Radaway Reliance",
+   "pt": "Vício em RadAway"
+  },
+  {
+   "i": 58,
+   "n": 159,
+   "som": "",
+   "en": "Weapon Long Range",
+   "pt": "Arma de Longo Alcance"
+  },
+  {
+   "i": 59,
+   "n": 160,
+   "som": "",
+   "en": "Weapon Accurate",
+   "pt": "Arma Precisa"
+  },
+  {
+   "i": 60,
+   "n": 161,
+   "som": "",
+   "en": "Weapon Penetrate",
+   "pt": "Arma Perfurante"
+  },
+  {
+   "i": 61,
+   "n": 162,
+   "som": "",
+   "en": "Weapon Knockback",
+   "pt": "Arma de Repulsão"
+  },
+  {
+   "i": 62,
+   "n": 163,
+   "som": "",
+   "en": "Powered Armor",
+   "pt": "Armadura Potente"
+  },
+  {
+   "i": 63,
+   "n": 164,
+   "som": "",
+   "en": "Combat Armor",
+   "pt": "Arm. de Combate"
+  },
+  {
+   "i": 64,
+   "n": 165,
+   "som": "",
+   "en": "Weapon Scope Range",
+   "pt": "Arma com Luneta"
+  },
+  {
+   "i": 65,
+   "n": 166,
+   "som": "",
+   "en": "Weapon Fast Reload",
+   "pt": "Arma de Recarga Rápida"
+  },
+  {
+   "i": 66,
+   "n": 167,
+   "som": "",
+   "en": "Weapon Night Sight",
+   "pt": "Arma com Mira Noturna"
+  },
+  {
+   "i": 67,
+   "n": 168,
+   "som": "",
+   "en": "Weapon Flameboy",
+   "pt": "Arma Flameboy"
+  },
+  {
+   "i": 68,
+   "n": 169,
+   "som": "",
+   "en": "Armor Advanced I",
+   "pt": "Armadura Avançada I"
+  },
+  {
+   "i": 69,
+   "n": 170,
+   "som": "",
+   "en": "Armor Advanced II",
+   "pt": "Armadura Avançada II"
+  },
+  {
+   "i": 70,
+   "n": 171,
+   "som": "",
+   "en": "Jet Reliance",
+   "pt": "Vício em Jet"
+  },
+  {
+   "i": 71,
+   "n": 172,
+   "som": "",
+   "en": "Tragic Reliance",
+   "pt": "Vício em Tragic"
+  },
+  {
+   "i": 72,
+   "n": 173,
+   "som": "",
+   "en": "Armor Charisma",
+   "pt": "Carisma da Armadura"
+  },
+  {
+   "i": 73,
+   "n": 174,
+   "som": "",
+   "en": "Gecko Skinning",
+   "pt": "Esfolar Lagartixas"
+  },
+  {
+   "i": 74,
+   "n": 175,
+   "som": "",
+   "en": "Dermal Impact Armor",
+   "pt": "Armadura Dérmica Balística"
+  },
+  {
+   "i": 75,
+   "n": 176,
+   "som": "",
+   "en": "Dermal Impact Asslt. Enhance.",
+   "pt": "Reforço Dérm. Balístico"
+  },
+  {
+   "i": 76,
+   "n": 177,
+   "som": "",
+   "en": "Phoenix Armor Implants",
+   "pt": "Implantes Fênix"
+  },
+  {
+   "i": 77,
+   "n": 178,
+   "som": "",
+   "en": "Phoenix Assault Enhancement",
+   "pt": "Reforço de Ataque Fênix"
+  },
+  {
+   "i": 78,
+   "n": 179,
+   "som": "",
+   "en": "Vault City Inoculations",
+   "pt": "Vacinas de Vault City"
+  },
+  {
+   "i": 79,
+   "n": 180,
+   "som": "",
+   "en": "Adrenaline Rush",
+   "pt": "Surto de Adrenalina"
+  },
+  {
+   "i": 80,
+   "n": 181,
+   "som": "",
+   "en": "Cautious Nature",
+   "pt": "Natureza Cautelosa"
+  },
+  {
+   "i": 81,
+   "n": 182,
+   "som": "",
+   "en": "Comprehension",
+   "pt": "Compreensão"
+  },
+  {
+   "i": 82,
+   "n": 183,
+   "som": "",
+   "en": "Demolition Expert",
+   "pt": "Perito em Demolição"
+  },
+  {
+   "i": 83,
+   "n": 184,
+   "som": "",
+   "en": "Gambler",
+   "pt": "Apostador"
+  },
+  {
+   "i": 84,
+   "n": 185,
+   "som": "",
+   "en": "Gain Strength",
+   "pt": "Ganhar Força"
+  },
+  {
+   "i": 85,
+   "n": 186,
+   "som": "",
+   "en": "Gain Perception",
+   "pt": "Ganhar Percepção"
+  },
+  {
+   "i": 86,
+   "n": 187,
+   "som": "",
+   "en": "Gain Endurance",
+   "pt": "Ganhar Resistência"
+  },
+  {
+   "i": 87,
+   "n": 188,
+   "som": "",
+   "en": "Gain Charisma",
+   "pt": "Ganhar Carisma"
+  },
+  {
+   "i": 88,
+   "n": 189,
+   "som": "",
+   "en": "Gain Intelligence",
+   "pt": "Ganhar Inteligência"
+  },
+  {
+   "i": 89,
+   "n": 190,
+   "som": "",
+   "en": "Gain Agility",
+   "pt": "Ganhar Agilidade"
+  },
+  {
+   "i": 90,
+   "n": 191,
+   "som": "",
+   "en": "Gain Luck",
+   "pt": "Ganhar Sorte"
+  },
+  {
+   "i": 91,
+   "n": 192,
+   "som": "",
+   "en": "Harmless",
+   "pt": "Inofensivo"
+  },
+  {
+   "i": 92,
+   "n": 193,
+   "som": "",
+   "en": "Here and Now",
+   "pt": "Aqui e Agora"
+  },
+  {
+   "i": 93,
+   "n": 194,
+   "som": "",
+   "en": "HtH Evade",
+   "pt": "Esquiva C.a.C."
+  },
+  {
+   "i": 94,
+   "n": 195,
+   "som": "",
+   "en": "Kama Sutra Master",
+   "pt": "Mestre do Kama Sutra"
+  },
+  {
+   "i": 95,
+   "n": 196,
+   "som": "",
+   "en": "Karma Beacon",
+   "pt": "Farol de Karma"
+  },
+  {
+   "i": 96,
+   "n": 197,
+   "som": "",
+   "en": "Light Step",
+   "pt": "Passo Leve"
+  },
+  {
+   "i": 97,
+   "n": 198,
+   "som": "",
+   "en": "Living Anatomy",
+   "pt": "Anatomia Viva"
+  },
+  {
+   "i": 98,
+   "n": 199,
+   "som": "",
+   "en": "Magnetic Personality",
+   "pt": "Personalidade Magnética"
+  },
+  {
+   "i": 99,
+   "n": 200,
+   "som": "",
+   "en": "Negotiator",
+   "pt": "Negociador"
+  },
+  {
+   "i": 100,
+   "n": 201,
+   "som": "",
+   "en": "Pack Rat",
+   "pt": "Acumulador"
+  },
+  {
+   "i": 101,
+   "n": 202,
+   "som": "",
+   "en": "Pyromaniac",
+   "pt": "Piromaníaco"
+  },
+  {
+   "i": 102,
+   "n": 203,
+   "som": "",
+   "en": "Quick Recovery",
+   "pt": "Recuperação Rápida"
+  },
+  {
+   "i": 103,
+   "n": 204,
+   "som": "",
+   "en": "Salesman",
+   "pt": "Vendedor"
+  },
+  {
+   "i": 104,
+   "n": 205,
+   "som": "",
+   "en": "Stonewall",
+   "pt": "Muralha"
+  },
+  {
+   "i": 105,
+   "n": 206,
+   "som": "",
+   "en": "Thief",
+   "pt": "Ladrão"
+  },
+  {
+   "i": 106,
+   "n": 207,
+   "som": "",
+   "en": "Weapon Handling",
+   "pt": "Manejo de Armas"
+  },
+  {
+   "i": 107,
+   "n": 208,
+   "som": "",
+   "en": "Vault City Training",
+   "pt": "Treino de Vault City"
+  },
+  {
+   "i": 108,
+   "n": 209,
+   "som": "",
+   "en": "Alcohol Raised hit points",
+   "pt": "Álcool aumentou PV"
+  },
+  {
+   "i": 109,
+   "n": 210,
+   "som": "",
+   "en": "Alcohol Raised hit points II",
+   "pt": "Álcool aumentou PV II"
+  },
+  {
+   "i": 110,
+   "n": 211,
+   "som": "",
+   "en": "Alcohol Lowered hit points",
+   "pt": "Álcool reduziu PV"
+  },
+  {
+   "i": 111,
+   "n": 212,
+   "som": "",
+   "en": "Alcohol Lowered hit points II",
+   "pt": "Álcool reduziu PV II"
+  },
+  {
+   "i": 112,
+   "n": 213,
+   "som": "",
+   "en": "Autodoc Raised hit points",
+   "pt": "Autodoc aumentou PV"
+  },
+  {
+   "i": 113,
+   "n": 214,
+   "som": "",
+   "en": "Autodoc Raised hit points II",
+   "pt": "Autodoc aumentou PV II"
+  },
+  {
+   "i": 114,
+   "n": 215,
+   "som": "",
+   "en": "Autodoc Lowered hit points",
+   "pt": "Autodoc reduziu PV"
+  },
+  {
+   "i": 115,
+   "n": 216,
+   "som": "",
+   "en": "Autodoc Lowered hit points II",
+   "pt": "Autodoc reduziu PV II"
+  },
+  {
+   "i": 116,
+   "n": 217,
+   "som": "",
+   "en": "Expert Excrement Expeditor",
+   "pt": "Perito em Despachar Esterco"
+  },
+  {
+   "i": 117,
+   "n": 218,
+   "som": "",
+   "en": "Weapon Enhanced Knockout",
+   "pt": "Arma de Nocaute Reforçado"
+  },
+  {
+   "i": 118,
+   "n": 219,
+   "som": "",
+   "en": "Jinxed",
+   "pt": "Azarado"
+  },
+  {
+   "i": 119,
+   "n": 1101,
+   "som": "",
+   "en": "With Awareness, you are given detailed information about any critter you examine.  You see their exact hit points and information about any weapon they are equipped with.",
+   "pt": "Com Atento, você recebe informações detalhadas sobre qualquer criatura que examinar. Vê os pontos de vida exatos e informações sobre qualquer arma que ela esteja usando."
+  },
+  {
+   "i": 120,
+   "n": 1102,
+   "som": "",
+   "en": "You have learned the secret arts of the East, or you just punch faster.  In any case, your Hand-to-Hand attacks cost 1 AP less to perform.",
+   "pt": "Você aprendeu as artes secretas do Oriente, ou simplesmente soca mais rápido. De qualquer forma, seus ataques corpo a corpo custam 1 PA a menos."
+  },
+  {
+   "i": 121,
+   "n": 1103,
+   "som": "",
+   "en": "Experience in unarmed combat has given you the edge when it comes to damage.  You cause +2 points of damage with hand-to-hand and melee attacks for each level of this Perk.",
+   "pt": "A experiência em combate desarmado deu a você vantagem no dano. Você causa +2 pontos de dano em ataques desarmados e corpo a corpo por nível desta Vantagem."
+  },
+  {
+   "i": 122,
+   "n": 1104,
+   "som": "",
+   "en": "For each level of Bonus Move, you get 2 free APs each turn that can only be used for movement.  In other words, you can move 2 free hexes each turn for each level of this Perk.",
+   "pt": "Para cada nível de Movimento Extra, você ganha 2 PA grátis por turno, usáveis só para se mover. Ou seja, anda 2 hexágonos de graça por turno para cada nível desta Vantagem."
+  },
+  {
+   "i": 123,
+   "n": 1105,
+   "som": "",
+   "en": "Your training in firearms and other ranged weapons has made you more deadly in ranged combat.  For each level of this Perk, you do +2 points of damage with ranged weapons.",
+   "pt": "Seu treino com armas de fogo e outras armas à distância tornou você mais letal nesse tipo de combate. Cada nível desta Vantagem dá +2 pontos de dano com armas à distância."
+  },
+  {
+   "i": 124,
+   "n": 1106,
+   "som": "",
+   "en": "This Perk allows you to pull the trigger a little faster and still remain as accurate as before.  Each ranged weapon attack costs 1 AP less to perform.",
+   "pt": "Esta Vantagem permite puxar o gatilho um pouco mais rápido mantendo a mesma precisão. Cada ataque com arma à distância custa 1 PA a menos."
+  },
+  {
+   "i": 125,
+   "n": 1107,
+   "som": "",
+   "en": "You are more likely to move before your opponents in combat, since your Sequence is +2 for each level of this Perk.",
+   "pt": "É mais provável que você aja antes dos oponentes no combate, pois sua Sequência ganha +2 por nível desta Vantagem."
+  },
+  {
+   "i": 126,
+   "n": 1108,
+   "som": "",
+   "en": "With each level of this Perk, you get a +2 bonus to your Healing Rate.  This is in addition to your normal healing rate, thus you heal faster.",
+   "pt": "Cada nível desta Vantagem dá +2 na sua Taxa de Cura. Isso se soma à cura normal, então você se cura mais rápido."
+  },
+  {
+   "i": 127,
+   "n": 1109,
+   "som": "",
+   "en": "You are more likely to cause critical hits in combat if you have this Perk.  Each level of More Criticals gets you an additional +5% chance to cause a critical hit.",
+   "pt": "Com esta Vantagem, é mais provável causar acertos críticos em combate. Cada nível de Mais Críticos dá +5% de chance de acerto crítico."
+  },
+  {
+   "i": 128,
+   "n": 1110,
+   "som": "",
+   "en": "With the Night Vision Perk, you can see in the dark better.  This will reduce the overall darkness level by 20%.",
+   "pt": "Com a Vantagem Visão Noturna, você enxerga melhor no escuro. A escuridão geral é reduzida em 20%."
+  },
+  {
+   "i": 129,
+   "n": 1111,
+   "som": "",
+   "en": "You command attention by just walking into a room.  The initial reaction of another person is improved by 10% for each level of this Perk.",
+   "pt": "Basta entrar numa sala para chamar atenção. A reação inicial das pessoas melhora 10% por nível desta Vantagem."
+  },
+  {
+   "i": 130,
+   "n": 1112,
+   "som": "",
+   "en": "You are better able to avoid radiation and the bad effects radiation causes.  Each level of this Perk improves your Radiation Resistance by 15%.",
+   "pt": "Você consegue evitar melhor a radiação e seus efeitos nocivos. Cada nível desta Vantagem melhora sua Resistência à Radiação em 15%."
+  },
+  {
+   "i": 131,
+   "n": 1113,
+   "som": "",
+   "en": "When you are tough, you take less damage.  Each level of this Perk adds +10% to your general damage resistance.",
+   "pt": "Quem é robusto sofre menos dano. Cada nível desta Vantagem dá +10% na sua resistência geral a dano."
+  },
+  {
+   "i": 132,
+   "n": 1114,
+   "som": "",
+   "en": "AKA Mule.  You can carry an additional 50 pounds of equipment for each level of this Perk.",
+   "pt": "Também conhecida como Mula. Você pode carregar mais 50 libras de equipamento por nível desta Vantagem."
+  },
+  {
+   "i": 133,
+   "n": 1115,
+   "som": "",
+   "en": "You have a talent for hitting things at longer distances.  For each level of this Perk, you get a +2 bonus to Perception for the purposes of determining range modifiers.  It's easier than ever to kill at long range!",
+   "pt": "Você tem talento para acertar coisas a longas distâncias. Cada nível desta Vantagem dá +2 em Percepção para calcular os modificadores de alcance. Nunca foi tão fácil matar de longe!"
+  },
+  {
+   "i": 134,
+   "n": 1116,
+   "som": "",
+   "en": "With this Perk, you now have the ability to move quickly and still remain quiet.  You can Sneak and run at the same time.  Without this Perk, you would automatically stop Sneaking if you ran.",
+   "pt": "Com esta Vantagem, você consegue se mover rápido sem fazer barulho. Dá para usar Furtividade e correr ao mesmo tempo. Sem ela, correr interromperia a Furtividade."
+  },
+  {
+   "i": 135,
+   "n": 1117,
+   "som": "",
+   "en": "You are a master of the outdoors.  This Perk confers the ability to survive in hostile environments.  You get a +25% bonus to Outdoorsman.",
+   "pt": "Você domina a vida ao ar livre. Esta Vantagem permite sobreviver em ambientes hostis e dá +25% de bônus em Natureba."
+  },
+  {
+   "i": 136,
+   "n": 1118,
+   "som": "",
+   "en": "You have mastered one aspect of bartering - buying goods far more cheaply than normal. With this Perk, you get a 25% discount when purchasing items from a store or another trader.",
+   "pt": "Você domina um lado da negociação: comprar bem mais barato que o normal. Com esta Vantagem, tem 25% de desconto ao comprar de uma loja ou de outro comerciante."
+  },
+  {
+   "i": 137,
+   "n": 1119,
+   "som": "",
+   "en": "Each level of Educated adds +2 skill points when you gain a new experience level. This Perk works best when purchased early in your adventure.",
+   "pt": "Cada nível de Instruído dá +2 pontos de perícia quando você sobe de nível. Funciona melhor se escolhida cedo na aventura."
+  },
+  {
+   "i": 138,
+   "n": 1120,
+   "som": "",
+   "en": "The healing of bodies comes easier to you with this Perk. Each level of this Perk heals 4-10 additional hit points when using the First Aid or Doctor skills.",
+   "pt": "Curar corpos fica mais fácil com esta Vantagem. Cada nível recupera de 4 a 10 pontos de vida a mais ao usar Primeiros Socorros ou Médico."
+  },
+  {
+   "i": 139,
+   "n": 1121,
+   "som": "",
+   "en": "You have the talent of finding money. You find additional money in random encounters in the desert.",
+   "pt": "Você tem talento para achar dinheiro. Encontra dinheiro extra em encontros aleatórios no deserto."
+  },
+  {
+   "i": 140,
+   "n": 1122,
+   "som": "",
+   "en": "The critical hits you cause in combat are more devastating. You gain a 20% bonus on the critical hit table, almost ensuring that more damage will be done. This does not affect the chance to cause a critical hit.",
+   "pt": "Seus acertos críticos em combate são mais devastadores. Você ganha 20% de bônus na tabela de críticos, o que quase garante mais dano. Isso não afeta a chance de acerto crítico."
+  },
+  {
+   "i": 141,
+   "n": 1123,
+   "som": "",
+   "en": "You have studied other human beings, giving you inside knowledge of their emotional reaction to you.  You will see the reaction level of the person you are talking to when involved in an indepth conversation.",
+   "pt": "Você estudou outros seres humanos e conhece por dentro a reação emocional deles a você. Verá o nível de reação da pessoa com quem estiver numa conversa aprofundada."
+  },
+  {
+   "i": 142,
+   "n": 1124,
+   "som": "",
+   "en": "The Slayer walks the earth!  In hand-to-hand combat all of your hits are upgraded to critical hits, causing destruction and mayhem.",
+   "pt": "O Slayer caminha sobre a terra! No combate corpo a corpo, todos os seus golpes viram acertos críticos, causando destruição e caos."
+  },
+  {
+   "i": 143,
+   "n": 1125,
+   "som": "",
+   "en": "You have mastered the firearm as a source of pain.  With this Perk, any successful hit in combat with a ranged weapon will be upgraded to a critical hit if you also make a Luck roll.",
+   "pt": "Você domina a arma de fogo como fonte de dor. Com esta Vantagem, todo acerto em combate com arma à distância vira acerto crítico se você também passar num teste de Sorte."
+  },
+  {
+   "i": 144,
+   "n": 1126,
+   "som": "",
+   "en": "While Sneaking, if you hit a critter in the back, you will cause double damage using a hand-to-hand attack.  Silent Death is that kind of Perk.",
+   "pt": "Usando Furtividade, ao atingir uma criatura pelas costas com um ataque corpo a corpo, você causa dano dobrado. Morte Silenciosa é esse tipo de Vantagem."
+  },
+  {
+   "i": 145,
+   "n": 1127,
+   "som": "",
+   "en": "Each level of Action Boy (insert Girl if you wish) gives you an additional AP to spend every combat turn.  You can use these generic APs on any task.",
+   "pt": "Cada nível de Homem de Ação (ou Mulher de Ação, se preferir) dá 1 PA extra para gastar em cada turno de combate. Esses PA podem ser usados em qualquer ação."
+  },
+  {
+   "i": 146,
+   "n": 1128,
+   "som": "",
+   "en": "Mental Block is the ability to tune out any outside mental interference.  You must have learned this talent from a passing guru, or from a really late night at a bar.",
+   "pt": "Bloqueio Mental é a capacidade de ignorar qualquer interferência mental externa. Você deve ter aprendido isso com um guru de passagem, ou numa noite muito longa num bar."
+  },
+  {
+   "i": 147,
+   "n": 1129,
+   "som": "",
+   "en": "With each level of this Perk, you gain an additional 4 Hit Points every time you advance a level.  This is in addition to the hit points you already gain per level based off of your endurance.",
+   "pt": "Cada nível desta Vantagem dá 4 Pontos de Vida a mais toda vez que você sobe de nível. Somam-se aos pontos de vida que você já ganha por causa da Resistência."
+  },
+  {
+   "i": 148,
+   "n": 1130,
+   "som": "",
+   "en": "You are less likely to be hit in combat if you have this Perk. You gain a +5 to your Armor Class, in addition to the AC bonus from any armor worn.",
+   "pt": "Com esta Vantagem, é menos provável que acertem você em combate. Você ganha +5 na Classe de Armadura, além do bônus de CA da armadura usada."
+  },
+  {
+   "i": 149,
+   "n": 1131,
+   "som": "",
+   "en": "Yum! Tastes like chicken. For each level of this Perk, you gain +25% to your Poison Resistance.",
+   "pt": "Hmm! Tem gosto de frango. Cada nível desta Vantagem dá +25% na sua Resistência a Veneno."
+  },
+  {
+   "i": 150,
+   "n": 1132,
+   "som": "",
+   "en": "This Perk will give you a one-time bonus of +10% to the Repair and Science skills.  A little late night cramming never hurt anybody, especially you.",
+   "pt": "Esta Vantagem dá um bônus único de +10% nas perícias Consertar e Ciência. Um estudo de última hora nunca fez mal a ninguém, muito menos a você."
+  },
+  {
+   "i": 151,
+   "n": 1133,
+   "som": "",
+   "en": "The Medic Perk gives you a one-time bonus of +10% to the First Aid and Doctor skills.  Healing skills are a good thing.",
+   "pt": "A Vantagem Médico dá um bônus único de +10% nas perícias Primeiros Socorros e Médico. Perícias de cura são uma ótima coisa."
+  },
+  {
+   "i": 152,
+   "n": 1134,
+   "som": "",
+   "en": "A Master Thief is proficient at stealing and picking locks. You gain +15 to Stealing and Lockpicking.  Steal from the rich, and give to you.",
+   "pt": "Um Mestre Ladrão é hábil em roubar e abrir fechaduras. Você ganha +15 em Roubar e Arrombamento. Tire dos ricos e dê a você."
+  },
+  {
+   "i": 153,
+   "n": 1135,
+   "som": "",
+   "en": "Being a Speaker means you have a one-time bonus of +20% to Speech.  From the mouth of babes and all that.",
+   "pt": "Ser Orador significa um bônus único de +20% em Oratória. Da boca dos inocentes, e coisa e tal."
+  },
+  {
+   "i": 154,
+   "n": 1136,
+   "som": "",
+   "en": "Each level of the Heave Ho! Perk gives you an additional +2 to Strength (up to 10,) for purposes of determining range with thrown weapons only. This Perk will not exceed a weapon's maximum range.",
+   "pt": "Cada nível da Vantagem Força, Vai! dá +2 de Força (até 10) para calcular o alcance, só com armas de arremesso. Não ultrapassa o alcance máximo da arma."
+  },
+  {
+   "i": 155,
+   "n": 1137,
+   "som": "",
+   "en": "ERROR.UNIMPED!",
+   "pt": "ERRO. NÃO IMPL.!"
+  },
+  {
+   "i": 156,
+   "n": 1138,
+   "som": "",
+   "en": "You are much more adept at stealing than the normal crook. You can steal with the best of them, because with this Perk, you ignore size and facing modifiers when stealing from a person.",
+   "pt": "Você rouba muito melhor que um trapaceiro comum. Pode roubar como os melhores, pois com esta Vantagem ignora os modificadores de tamanho e direção ao roubar de alguém."
+  },
+  {
+   "i": 157,
+   "n": 1139,
+   "som": "",
+   "en": "When the sun goes down or you are in a poorly lit area, you move like a ghost with this Perk.  Your Sneak skill is enhanced +20% in dark conditions.",
+   "pt": "Quando o sol se põe ou em lugares mal iluminados, você se move como um fantasma. Sua Furtividade ganha +20% no escuro."
+  },
+  {
+   "i": 158,
+   "n": 1140,
+   "som": "",
+   "en": "Your reputation is always positive to people. Without this Perk, a large negative reputation would have a bad effect on good natured people. This works in the reverse as well. Evil people will even treat Mr. Goodie Good as one of the gang.",
+   "pt": "Sua reputação é sempre positiva com as pessoas. Sem esta Vantagem, uma reputação muito negativa pegaria mal com gente de bem. O inverso também vale. Até os maus tratam quem é todo certinho como parte da gangue."
+  },
+  {
+   "i": 159,
+   "n": 1141,
+   "som": "",
+   "en": "You can find more ammo than the normal post-holocaust survivor. This Perk doubles the amount of ammo found in random encounters.",
+   "pt": "Você acha mais munição que o sobrevivente pós-holocausto comum. Esta Vantagem dobra a munição encontrada em encontros aleatórios."
+  },
+  {
+   "i": 160,
+   "n": 1142,
+   "som": "",
+   "en": "The mark of the Explorer is to search out new and interesting locations.  With this Perk, you have a greater chance of finding special places and people.",
+   "pt": "A marca do Explorador é buscar lugares novos e interessantes. Com esta Vantagem, há mais chance de achar lugares e pessoas especiais."
+  },
+  {
+   "i": 161,
+   "n": 1143,
+   "som": "",
+   "en": "With this Perk, you are less likely to be reliant to chems (50% less likely, actually), and you suffer half the withdrawal time of a normal person.",
+   "pt": "Com esta Vantagem, é menos provável viciar em narcos (50% menos, na verdade), e a abstinência dura metade do tempo de uma pessoa normal."
+  },
+  {
+   "i": 162,
+   "n": 1144,
+   "som": "",
+   "en": "The Pathfinder is better able to find the shortest route.  With this Perk, your travel time on the World Map is reduced by 25% for each level.",
+   "pt": "O Desbravador acha melhor o caminho mais curto. Com esta Vantagem, o tempo de viagem no Mapa do Mundo cai 25% por nível."
+  },
+  {
+   "i": 163,
+   "n": 1145,
+   "som": "",
+   "en": "Animals will not attack one of their friends, unless the animal is threatened or attacked first.  Exactly what an animal is in this world is open to debate.",
+   "pt": "Animais não atacam um amigo, a não ser que sejam ameaçados ou atacados primeiro. O que exatamente é um animal neste mundo é discutível."
+  },
+  {
+   "i": 164,
+   "n": 1146,
+   "som": "",
+   "en": "You have improved your ability to see distant locations, increasing the size of explorations on the World Map by one square in each direction.  You also have a better chance of finding special encounters.",
+   "pt": "Você enxerga melhor lugares distantes, e a área explorada no Mapa do Mundo aumenta um quadrado em cada direção. Também há mais chance de achar encontros especiais."
+  },
+  {
+   "i": 165,
+   "n": 1147,
+   "som": "",
+   "en": "With this Perk, you have gained the attention of a Mysterious Stranger, who will appear to help you from time to time.  If your ally is lost in combat, do not expect him (or her) to be replaced.",
+   "pt": "Com esta Vantagem, você chamou a atenção de um Estranho Misterioso, que aparece para ajudar de vez em quando. Se esse aliado morrer em combate, não espere substituição."
+  },
+  {
+   "i": 166,
+   "n": 1148,
+   "som": "",
+   "en": "You gain a +15% toward your Outdoorsman skill.  You are more likely to avoid random encounters if you choose, and tend to find those \"special\" encounters more than most.",
+   "pt": "Você ganha +15% na perícia Natureba. Fica mais fácil evitar encontros aleatórios, se quiser, e você tende a achar mais encontros \"especiais\"."
+  },
+  {
+   "i": 167,
+   "n": 1149,
+   "som": "",
+   "en": "You have learned to pack your equipment better.  Accessing your inventory only costs you 2 Action Points in Combat instead of 4.",
+   "pt": "Você aprendeu a arrumar melhor o equipamento. Acessar o inventário em combate custa só 2 Pontos de Ação em vez de 4."
+  },
+  {
+   "i": 168,
+   "n": 1150,
+   "som": "",
+   "en": "You have learned to increase your dialog options without understanding what you're talking about.  Each level of this Perk will increase your Intelligence by one, up to 10, for purposes of dialog only.",
+   "pt": "Você aprendeu a ter mais opções de diálogo sem entender do que está falando. Cada nível desta Vantagem aumenta sua Inteligência em um, até 10, só para diálogos."
+  },
+  {
+   "i": 169,
+   "n": 1151,
+   "som": "",
+   "en": "You are indeed a Swift Learner with this Perk, as each level gives you an additional +5% bonus whenever you earn experience points.  This is best taken early.",
+   "pt": "Você realmente aprende rápido: cada nível dá +5% de bônus em toda experiência ganha. Melhor escolher cedo."
+  },
+  {
+   "i": 170,
+   "n": 1152,
+   "som": "",
+   "en": "Your skills have improved to the point where you can pick an additional Tag Skill.  Tag skills increase twice as fast.",
+   "pt": "Suas perícias evoluíram a ponto de você poder escolher mais uma Perícia-Chave. Perícias-Chave sobem com o dobro da velocidade."
+  },
+  {
+   "i": 171,
+   "n": 1153,
+   "som": "",
+   "en": "The radiation of the wasteland has changed you!  One of your Traits has mutated into something else...",
+   "pt": "A radiação dos Ermos mudou você! Um dos seus Traços sofreu mutação e virou outra coisa..."
+  },
+  {
+   "i": 172,
+   "n": 1154,
+   "som": "",
+   "en": "You crave another Nuka-Cola.",
+   "pt": "Você não vê a hora de tomar mais uma Nuka-Cola."
+  },
+  {
+   "i": 173,
+   "n": 1155,
+   "som": "",
+   "en": "You've got the shakes.",
+   "pt": "Você está com tremedeira."
+  },
+  {
+   "i": 174,
+   "n": 1156,
+   "som": "",
+   "en": "You feel groggy.",
+   "pt": "Você sente tontura."
+  },
+  {
+   "i": 175,
+   "n": 1157,
+   "som": "",
+   "en": "You feel light-headed.",
+   "pt": "Você está com a cabeça leve."
+  },
+  {
+   "i": 176,
+   "n": 1158,
+   "som": "",
+   "en": "You feel nauseous.",
+   "pt": "Você está com náusea."
+  },
+  {
+   "i": 177,
+   "n": 1159,
+   "som": "",
+   "en": "Weapon Long Range",
+   "pt": "Arma de Longo Alcance"
+  },
+  {
+   "i": 178,
+   "n": 1160,
+   "som": "",
+   "en": "Weapon Accurate",
+   "pt": "Arma Precisa"
+  },
+  {
+   "i": 179,
+   "n": 1161,
+   "som": "",
+   "en": "Weapon Penetrate",
+   "pt": "Arma Perfurante"
+  },
+  {
+   "i": 180,
+   "n": 1162,
+   "som": "",
+   "en": "Weapon Knockback",
+   "pt": "Arma de Repulsão"
+  },
+  {
+   "i": 181,
+   "n": 1163,
+   "som": "",
+   "en": "Powered Armor",
+   "pt": "Armadura Potente"
+  },
+  {
+   "i": 182,
+   "n": 1164,
+   "som": "",
+   "en": "Combat Armor",
+   "pt": "Arm. de Combate"
+  },
+  {
+   "i": 183,
+   "n": 1165,
+   "som": "",
+   "en": "Weapon Scope Range",
+   "pt": "Arma com Luneta"
+  },
+  {
+   "i": 184,
+   "n": 1166,
+   "som": "",
+   "en": "Weapon Fast Reload",
+   "pt": "Arma de Recarga Rápida"
+  },
+  {
+   "i": 185,
+   "n": 1167,
+   "som": "",
+   "en": "Weapon Night Sight",
+   "pt": "Arma com Mira Noturna"
+  },
+  {
+   "i": 186,
+   "n": 1168,
+   "som": "",
+   "en": "Weapon Flameboy",
+   "pt": "Arma Flameboy"
+  },
+  {
+   "i": 187,
+   "n": 1169,
+   "som": "",
+   "en": "Armor Advanced I",
+   "pt": "Armadura Avançada I"
+  },
+  {
+   "i": 188,
+   "n": 1170,
+   "som": "",
+   "en": "Armor Advanced II",
+   "pt": "Armadura Avançada II"
+  },
+  {
+   "i": 189,
+   "n": 1171,
+   "som": "",
+   "en": "Everything is moving so slowly... you need to get some more Jet, right NOW!",
+   "pt": "Tudo está tão lento... você precisa de mais Jet, AGORA!"
+  },
+  {
+   "i": 190,
+   "n": 1172,
+   "som": "",
+   "en": "You feel a burning desire to open another box of Tragic cards.",
+   "pt": "Você sente uma vontade ardente de abrir mais uma caixa de cartas Tragic."
+  },
+  {
+   "i": 191,
+   "n": 1173,
+   "som": "",
+   "en": "Armor Charisma",
+   "pt": "Carisma da Armadura"
+  },
+  {
+   "i": 192,
+   "n": 1174,
+   "som": "",
+   "en": "You have the knowledge of how to skin geckos properly to get their hides.",
+   "pt": "Você sabe esfolar lagartixas do jeito certo para tirar o couro."
+  },
+  {
+   "i": 193,
+   "n": 1175,
+   "som": "",
+   "en": "You have inherent protection against physical attacks.",
+   "pt": "Você tem proteção natural contra ataques físicos."
+  },
+  {
+   "i": 194,
+   "n": 1176,
+   "som": "",
+   "en": "You have extra inherent protection against physical attacks.",
+   "pt": "Você tem proteção natural extra contra ataques físicos."
+  },
+  {
+   "i": 195,
+   "n": 1177,
+   "som": "",
+   "en": "You have inherent protection against energy attacks.",
+   "pt": "Você tem proteção natural contra ataques de energia."
+  },
+  {
+   "i": 196,
+   "n": 1178,
+   "som": "",
+   "en": "You have extra inherent protection against energy attacks.",
+   "pt": "Você tem proteção natural extra contra ataques de energia."
+  },
+  {
+   "i": 197,
+   "n": 1179,
+   "som": "",
+   "en": "You have gained +10% resistance to both poison and radiation.",
+   "pt": "Você ganhou +10% de resistência a veneno e radiação."
+  },
+  {
+   "i": 198,
+   "n": 1180,
+   "som": "",
+   "en": "With this Perk, you gain +1 to your Strength when you drop below 1/2 of your max hit points.",
+   "pt": "Com esta Vantagem, você ganha +1 de Força quando fica com menos da metade dos pontos de vida máximos."
+  },
+  {
+   "i": 199,
+   "n": 1181,
+   "som": "",
+   "en": "You are more alert outdoors and enemies are less likely to sneak up on you.  With this Perk you get a +3 to your perception in random encounters when determining placement.",
+   "pt": "Você fica mais alerta ao ar livre e é mais difícil os inimigos chegarem sem você notar. Dá +3 de percepção no posicionamento em encontros aleatórios."
+  },
+  {
+   "i": 200,
+   "n": 1182,
+   "som": "",
+   "en": "You pay much closer attention to the smaller details when reading.  You gain 50% more skill points when reading books.",
+   "pt": "Você presta muito mais atenção aos detalhes ao ler. Ganha 50% mais pontos de perícia ao ler livros."
+  },
+  {
+   "i": 201,
+   "n": 1183,
+   "som": "",
+   "en": "You are an expert when it comes to the fine art of handling explosives. They always go off when they're supposed to, as well as causing extra damage.",
+   "pt": "Você domina a fina arte de lidar com explosivos. Eles sempre explodem na hora certa e ainda causam mais dano."
+  },
+  {
+   "i": 202,
+   "n": 1184,
+   "som": "",
+   "en": "You can roll with the best of them.  You gain +20% to your gambling skill.",
+   "pt": "Você joga como os melhores. Ganha +20% na perícia Apostas."
+  },
+  {
+   "i": 203,
+   "n": 1185,
+   "som": "",
+   "en": "With this Perk you gain +1 to your Strength.",
+   "pt": "Com esta Vantagem, você ganha +1 de Força."
+  },
+  {
+   "i": 204,
+   "n": 1186,
+   "som": "",
+   "en": "With this Perk you gain +1 to your Perception.",
+   "pt": "Com esta Vantagem, você ganha +1 de Percepção."
+  },
+  {
+   "i": 205,
+   "n": 1187,
+   "som": "",
+   "en": "With this Perk you gain +1 to your Endurance.",
+   "pt": "Com esta Vantagem, você ganha +1 de Resistência."
+  },
+  {
+   "i": 206,
+   "n": 1188,
+   "som": "",
+   "en": "With this Perk you gain +1 to your Charisma.",
+   "pt": "Com esta Vantagem, você ganha +1 de Carisma."
+  },
+  {
+   "i": 207,
+   "n": 1189,
+   "som": "",
+   "en": "With this Perk you gain +1 to your Intelligence.",
+   "pt": "Com esta Vantagem, você ganha +1 de Inteligência."
+  },
+  {
+   "i": 208,
+   "n": 1190,
+   "som": "",
+   "en": "With this Perk you gain +1 to your Agility.",
+   "pt": "Com esta Vantagem, você ganha +1 de Agilidade."
+  },
+  {
+   "i": 209,
+   "n": 1191,
+   "som": "",
+   "en": "With this Perk you gain +1 to your Luck.",
+   "pt": "Com esta Vantagem, você ganha +1 de Sorte."
+  },
+  {
+   "i": 210,
+   "n": 1192,
+   "som": "",
+   "en": "Your innocent demeanor makes stealing from people a little easier. You gain 20% to your Steal skill.",
+   "pt": "Seu jeito inocente torna um pouco mais fácil roubar as pessoas. Você ganha 20% na perícia Roubar."
+  },
+  {
+   "i": 211,
+   "n": 1193,
+   "som": "",
+   "en": "With this Perk you immediately gain one experience level.",
+   "pt": "Com esta Vantagem, você sobe imediatamente um nível de experiência."
+  },
+  {
+   "i": 212,
+   "n": 1194,
+   "som": "",
+   "en": "If both item slots are empty, each unused action point gives you a +2 instead of +1 towards your armor class at the end of your turn, plus 1/12 of your unarmed skill.",
+   "pt": "Se os dois espaços de item estiverem vazios, cada ponto de ação não usado dá +2 em vez de +1 na classe de armadura no fim do turno, mais 1/12 da perícia Desarmado."
+  },
+  {
+   "i": 213,
+   "n": 1195,
+   "som": "",
+   "en": "When it comes to pleasing sexually, you wrote the book.",
+   "pt": "Quando o assunto é dar prazer na cama, você escreveu o manual."
+  },
+  {
+   "i": 214,
+   "n": 1196,
+   "som": "",
+   "en": "Your Karma shines twice as bright. Whether good or bad, your Karma is doubled for any kind of reaction or modifiers.",
+   "pt": "Seu Karma brilha em dobro. Bom ou ruim, ele conta o dobro em qualquer reação ou modificador."
+  },
+  {
+   "i": 215,
+   "n": 1197,
+   "som": "",
+   "en": "You are agile, lucky, and always careful. This perk halves your chances of setting off a trap.",
+   "pt": "Você tem agilidade, sorte e sempre toma cuidado. Esta vantagem reduz pela metade a chance de disparar uma armadilha."
+  },
+  {
+   "i": 216,
+   "n": 1198,
+   "som": "",
+   "en": "You have a better understanding of living creatures and their strengths and weaknesses.  You get a one-time bonus of +10% to Doctor, and you do +5 damage per attack to living creatures.",
+   "pt": "Você entende melhor os seres vivos, seus pontos fortes e fracos. Ganha um bônus único de +10% em Médico e causa +5 de dano por ataque em seres vivos."
+  },
+  {
+   "i": 217,
+   "n": 1199,
+   "som": "",
+   "en": "You get 1 extra slot in your companion limit, but don't forget that more than 5 is always a crowd.",
+   "pt": "Você ganha 1 vaga a mais no limite de companheiros, mas não esqueça que mais de 5 já é multidão."
+  },
+  {
+   "i": 218,
+   "n": 1200,
+   "som": "",
+   "en": "You are a very skilled negotiator.  Not only can you barter with the best of them, but you can talk your way into or out of almost anything.  With this Perk you gain +10% to both Barter and Speech.",
+   "pt": "Você negocia muito bem. Além de pechinchar como os melhores, entra e sai de quase qualquer situação na conversa. Ganha +10% em Negociação e Oratória."
+  },
+  {
+   "i": 219,
+   "n": 1201,
+   "som": "",
+   "en": "You are efficient at arranging your inventory in general.  This makes it much easier to carry that little extra you've always needed.",
+   "pt": "Você organiza bem o inventário. Fica muito mais fácil carregar aquele pouco a mais que sempre faz falta."
+  },
+  {
+   "i": 220,
+   "n": 1202,
+   "som": "",
+   "en": "You do extra damage with fire-based weapons, and enemies always seem to die in the most painful fiery fashion.",
+   "pt": "Você causa dano extra com armas incendiárias, e os inimigos sempre parecem morrer nas chamas do jeito mais doloroso."
+  },
+  {
+   "i": 221,
+   "n": 1203,
+   "som": "",
+   "en": "You are quick at recovering from being knocked down.",
+   "pt": "Você se recupera rápido quando é derrubado."
+  },
+  {
+   "i": 222,
+   "n": 1204,
+   "som": "",
+   "en": "You are an adept salesperson.  With this Perk you gain +20% towards your Barter skill.",
+   "pt": "Você leva jeito para vender. Ganha +20% na perícia Negociação."
+  },
+  {
+   "i": 223,
+   "n": 1205,
+   "som": "",
+   "en": "You are much less likely to be knocked down in combat.",
+   "pt": "É muito menos provável derrubarem você em combate."
+  },
+  {
+   "i": 224,
+   "n": 1206,
+   "som": "",
+   "en": "The blood of a thief runs through your veins. With the Thief Perk, you get a one-time bonus of +10% to your Sneak, Lockpick, Steal, and Traps skills.  A well rounded thief is a live thief.",
+   "pt": "O sangue de ladrão corre nas suas veias. Você ganha um bônus único de +10% em Furtividade, Arrombamento, Roubar e Armadilhas. Ladrão completo é ladrão vivo."
+  },
+  {
+   "i": 225,
+   "n": 1207,
+   "som": "",
+   "en": "You can wield weapons much larger than normally allowed. You gain a +3 to your strength for the purposes of Strength checks when trying to wield weaponry.",
+   "pt": "Você consegue usar armas bem maiores que o normal. Ganha +3 de força nos testes de Força para empunhar armas."
+  },
+  {
+   "i": 226,
+   "n": 1208,
+   "som": "",
+   "en": "You have received the Vault City medical training.",
+   "pt": "Você recebeu o treinamento médico de Vault City."
+  },
+  {
+   "i": 227,
+   "n": 1209,
+   "som": "",
+   "en": "Your hit points have been enhanced a little by repeated drunkeness.",
+   "pt": "Seus pontos de vida aumentaram um pouco com as bebedeiras repetidas."
+  },
+  {
+   "i": 228,
+   "n": 1210,
+   "som": "",
+   "en": "Your hit points have been enhanced a little more by repeated drunkeness.",
+   "pt": "Seus pontos de vida aumentaram mais um pouco com as bebedeiras repetidas."
+  },
+  {
+   "i": 229,
+   "n": 1211,
+   "som": "",
+   "en": "Your hit points have been lowered slightly by repeated drunkeness.",
+   "pt": "Seus pontos de vida caíram um pouco com as bebedeiras repetidas."
+  },
+  {
+   "i": 230,
+   "n": 1212,
+   "som": "",
+   "en": "Your hit points have been lowered slightly by repeated drunkeness.",
+   "pt": "Seus pontos de vida caíram um pouco com as bebedeiras repetidas."
+  },
+  {
+   "i": 231,
+   "n": 1209,
+   "som": "",
+   "en": "Your hit points have been enhanced a little by repeated use of the autodoc.",
+   "pt": "Seus pontos de vida aumentaram um pouco com o uso repetido do autodoc."
+  },
+  {
+   "i": 232,
+   "n": 1210,
+   "som": "",
+   "en": "Your hit points have been enhanced a little more by repeated use of the autodoc.",
+   "pt": "Seus pontos de vida aumentaram mais um pouco com o uso repetido do autodoc."
+  },
+  {
+   "i": 233,
+   "n": 1211,
+   "som": "",
+   "en": "Your hit points have been lowered slightly by repeated use of the autodoc.",
+   "pt": "Seus pontos de vida caíram um pouco com o uso repetido do autodoc."
+  },
+  {
+   "i": 234,
+   "n": 1212,
+   "som": "",
+   "en": "Your hit points have been lowered slightly by repeated use of the autodoc.",
+   "pt": "Seus pontos de vida caíram um pouco com o uso repetido do autodoc."
+  },
+  {
+   "i": 235,
+   "n": 1217,
+   "som": "",
+   "en": "You can sling bull with the best of them.",
+   "pt": "Você enrola os outros como ninguém."
+  },
+  {
+   "i": 236,
+   "n": 1218,
+   "som": "",
+   "en": "Weapon Enhanced Knockout",
+   "pt": "Arma de Nocaute Reforçado"
+  },
+  {
+   "i": 237,
+   "n": 1219,
+   "som": "",
+   "en": "The good thing is that everyone around you has more critical failures in combat. The bad thing is that you do too!",
+   "pt": "O lado bom é que todos ao seu redor têm mais falhas críticas em combate. O lado ruim é que você também!"
+  }
+ ]
+}

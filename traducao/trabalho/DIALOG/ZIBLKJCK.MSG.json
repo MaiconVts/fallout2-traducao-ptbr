@@ -1,0 +1,355 @@
+{
+ "arquivo": "DIALOG/ZIBLKJCK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Black Jack table.",
+   "pt": "Você vê uma mesa de Blackjack."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Black Jack dealer.",
+   "pt": "Você vê um crupiê de Blackjack."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Care to play some Black Jack? Minimum bet is $",
+   "pt": "Quer jogar um Blackjack? A aposta mínima é de $"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Wuh blak juk?",
+   "pt": "Que blek djek?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Sorry, you don't seem to have the minimum bet amount. Come back when\r\n you have more money.",
+   "pt": "Foi mal, parece que você não tem a aposta mínima. Volte quando tiver mais dinheiro."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Okey, all minimum bets are in.",
+   "pt": "Certo, todas as apostas mínimas estão feitas."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "[deal]",
+   "pt": "[dar as cartas]"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This is a Black Jack table. Minimum bet is $",
+   "pt": "Esta é uma mesa de Blackjack. A aposta mínima é de $"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You draw a ",
+   "pt": "Você tira "
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": " of ",
+   "pt": " de "
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": ", a ",
+   "pt": ", "
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": " and a ",
+   "pt": " e "
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": " for ",
+   "pt": " num total de "
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": ". Black Jack",
+   "pt": ". Blackjack"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": ". Bust",
+   "pt": ". Estourou"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "The dealer has a ",
+   "pt": "A banca tem "
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "[more]",
+   "pt": "[mais]"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "[while reshuffling] Care to play again?",
+   "pt": "[enquanto embaralha] Quer jogar de novo?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Sorry, I think you've reached your limit here. I'm gonna have to ask you to leave.",
+   "pt": "Foi mal, acho que você atingiu o seu limite por aqui. Vou ter que pedir que se retire."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You win the hand.",
+   "pt": "Você ganha a mão."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Dealer wins the hand.",
+   "pt": "A banca ganha a mão."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Game is a push.",
+   "pt": "Empate."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Sure, no problem.",
+   "pt": "Claro, sem problema."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'll show you my limit.",
+   "pt": "Vou te mostrar qual é o meu limite."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You're not allowed to play here anymore. Please leave.",
+   "pt": "Você não pode mais jogar aqui. Retire-se, por favor."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Ohhh, sorry.",
+   "pt": "Aaah, foi mal."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You win $",
+   "pt": "Você ganha $"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 33,
+   "n": 201,
+   "som": "",
+   "en": "ace",
+   "pt": "ás"
+  },
+  {
+   "i": 34,
+   "n": 202,
+   "som": "",
+   "en": "two",
+   "pt": "dois"
+  },
+  {
+   "i": 35,
+   "n": 203,
+   "som": "",
+   "en": "three",
+   "pt": "três"
+  },
+  {
+   "i": 36,
+   "n": 204,
+   "som": "",
+   "en": "four",
+   "pt": "quatro"
+  },
+  {
+   "i": 37,
+   "n": 205,
+   "som": "",
+   "en": "five",
+   "pt": "cinco"
+  },
+  {
+   "i": 38,
+   "n": 206,
+   "som": "",
+   "en": "six",
+   "pt": "seis"
+  },
+  {
+   "i": 39,
+   "n": 207,
+   "som": "",
+   "en": "seven",
+   "pt": "sete"
+  },
+  {
+   "i": 40,
+   "n": 208,
+   "som": "",
+   "en": "eight",
+   "pt": "oito"
+  },
+  {
+   "i": 41,
+   "n": 209,
+   "som": "",
+   "en": "nine",
+   "pt": "nove"
+  },
+  {
+   "i": 42,
+   "n": 210,
+   "som": "",
+   "en": "ten",
+   "pt": "dez"
+  },
+  {
+   "i": 43,
+   "n": 211,
+   "som": "",
+   "en": "jack",
+   "pt": "valete"
+  },
+  {
+   "i": 44,
+   "n": 212,
+   "som": "",
+   "en": "queen",
+   "pt": "dama"
+  },
+  {
+   "i": 45,
+   "n": 213,
+   "som": "",
+   "en": "king",
+   "pt": "rei"
+  },
+  {
+   "i": 46,
+   "n": 251,
+   "som": "",
+   "en": "Hearts",
+   "pt": "Copas"
+  },
+  {
+   "i": 47,
+   "n": 252,
+   "som": "",
+   "en": "Diamonds",
+   "pt": "Ouros"
+  },
+  {
+   "i": 48,
+   "n": 253,
+   "som": "",
+   "en": "Spades",
+   "pt": "Espadas"
+  },
+  {
+   "i": 49,
+   "n": 254,
+   "som": "",
+   "en": "Clubs",
+   "pt": "Paus"
+  }
+ ]
+}

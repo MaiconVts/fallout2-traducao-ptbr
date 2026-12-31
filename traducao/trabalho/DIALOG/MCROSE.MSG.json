@@ -1,0 +1,558 @@
+{
+ "arquivo": "DIALOG/MCROSE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A pleasantly plump woman.",
+   "pt": "Uma mulher agradavelmente rechonchuda."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Rose.",
+   "pt": "Rose."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Her gray hair is done up in a loose bun, and she walks with a slight waddle. You can’t help but\r\n feel relaxed around her.",
+   "pt": "O cabelo grisalho está preso num coque frouxo, e ela anda gingando um pouco. Não dá para não se sentir à vontade perto dela."
+  },
+  {
+   "i": 3,
+   "n": 150,
+   "som": "",
+   "en": "I’m sorry, we’re closed. There’s been a death in the family. [sniff]",
+   "pt": "Sinto muito, estamos fechados. Houve uma morte na família. [snif]"
+  },
+  {
+   "i": 4,
+   "n": 151,
+   "som": "",
+   "en": "Hey! I’m the only one allowed to go through the lost and found box.",
+   "pt": "Ei! Só eu posso mexer na caixa de achados e perdidos."
+  },
+  {
+   "i": 5,
+   "n": 152,
+   "som": "",
+   "en": "I’m beginning to think you’re a thief!",
+   "pt": "Começo a achar que você vive de roubar!"
+  },
+  {
+   "i": 6,
+   "n": 153,
+   "som": "",
+   "en": "Thief! Thief! Thief!",
+   "pt": "Pega ladrão! Pega ladrão! Pega ladrão!"
+  },
+  {
+   "i": 7,
+   "n": 154,
+   "som": "",
+   "en": "Welcome to Rose’s Bed and Breakfast. My, aren’t you the strapping young man. What can Rose help\r\n you with today?",
+   "pt": "Bem-vindo à Pousada da Rose. Ora, mas que rapagão. Em que a Rose pode ajudar hoje?"
+  },
+  {
+   "i": 8,
+   "n": 155,
+   "som": "",
+   "en": "Welcome to Rose’s Bed and Breakfast. Oh my, what a pretty young lady you are. What can Rose do\r\n for you today?",
+   "pt": "Bem-vinda à Pousada da Rose. Nossa, que moça bonita você é. O que a Rose pode fazer por você hoje?"
+  },
+  {
+   "i": 9,
+   "n": 156,
+   "som": "",
+   "en": "I’m starved! What do you have to eat around here?",
+   "pt": "Estou morrendo de fome! O que tem pra comer por aqui?"
+  },
+  {
+   "i": 10,
+   "n": 157,
+   "som": "",
+   "en": "I’d like to rent a room for the night.",
+   "pt": "Gostaria de alugar um quarto para passar a noite."
+  },
+  {
+   "i": 11,
+   "n": 158,
+   "som": "",
+   "en": "You must hear things working here. Mind if I ask you a few questions?",
+   "pt": "Você deve ouvir muita coisa trabalhando aqui. Posso fazer umas perguntas?"
+  },
+  {
+   "i": 12,
+   "n": 159,
+   "som": "",
+   "en": "[You smack your lips with a loud POP]",
+   "pt": "[Você estala os lábios fazendo um POP bem alto]"
+  },
+  {
+   "i": 13,
+   "n": 160,
+   "som": "",
+   "en": "Glad to see you again! What can I do for you?",
+   "pt": "Que bom ver você de novo! O que posso fazer por você?"
+  },
+  {
+   "i": 14,
+   "n": 165,
+   "som": "",
+   "en": "Oh my! It’s you. Everyone is talking about how you risked your life for us, and solved the\r\n mystery of the Ghost Farm. Know that you are always welcome here, and of course all your meals are on\r\n the house. You may also rummage through the lost and found box and take whatever you wish as a special\r\n reward.",
+   "pt": "Nossa! É você. Todo mundo está comentando como você arriscou a vida por nós e desvendou o mistério da Ghost Farm. Saiba que você sempre vai ter as portas abertas aqui e, é claro, todas as suas refeições são por conta da casa. Você também pode vasculhar a caixa de achados e perdidos e pegar o que quiser como recompensa especial."
+  },
+  {
+   "i": 15,
+   "n": 166,
+   "som": "",
+   "en": "It’s the hero of Modoc! Welcome back.",
+   "pt": "É o orgulho de Modoc! Que bom que voltou."
+  },
+  {
+   "i": 16,
+   "n": 167,
+   "som": "",
+   "en": "I’d really love to have one of your delicious omelets right about now.",
+   "pt": "Eu adoraria um dos seus omeletes deliciosos agora."
+  },
+  {
+   "i": 17,
+   "n": 168,
+   "som": "",
+   "en": "That’s what I like to hear. A growing young boy needs to eat to keep up his strength, and I can\r\n tell you haven’t been eating properly. You just sit right down and look at the menu.",
+   "pt": "É isso que eu gosto de ouvir. Um rapaz em fase de crescimento precisa comer para manter a força, e dá pra ver que você não anda comendo direito. Sente-se aí e olhe o cardápio."
+  },
+  {
+   "i": 18,
+   "n": 169,
+   "som": "",
+   "en": "And so you should be. When was the last time you had a good meal, young lady? Why, you’re as\r\n thin as a rail. You just look at the menu and tell Rose what you would like to eat.",
+   "pt": "E devia estar mesmo. Quando foi a última vez que você comeu bem, mocinha? Ora, você está magra feito um palito. Olhe o cardápio e diga à Rose o que quer comer."
+  },
+  {
+   "i": 19,
+   "n": 170,
+   "som": "",
+   "en": "Brahmin fries. [$5]",
+   "pt": "Petiscos de brahmin. [$5]"
+  },
+  {
+   "i": 20,
+   "n": 171,
+   "som": "",
+   "en": "Wasteland omelet. [$25]",
+   "pt": "Omelete dos Ermos. [$25]"
+  },
+  {
+   "i": 21,
+   "n": 172,
+   "som": "",
+   "en": "Water. [$1000]",
+   "pt": "Água. [$1000]"
+  },
+  {
+   "i": 22,
+   "n": 173,
+   "som": "",
+   "en": "Brahmin dogs. [$5]",
+   "pt": "Cachorro-quente de brahmin. [$5]"
+  },
+  {
+   "i": 23,
+   "n": 174,
+   "som": "",
+   "en": "Canis burgers. [$7]",
+   "pt": "Hambúrguer Canis. [$7]"
+  },
+  {
+   "i": 24,
+   "n": 175,
+   "som": "",
+   "en": "Shepherd’s stew. [$3]",
+   "pt": "Ensopado de pastor. [$3]"
+  },
+  {
+   "i": 25,
+   "n": 176,
+   "som": "",
+   "en": "No thank you; I’m not hungry right now.",
+   "pt": "Não, valeu; não estou com fome agora."
+  },
+  {
+   "i": 26,
+   "n": 177,
+   "som": "",
+   "en": "Oh, I’m sorry, but you don’t seem to have enough money. Why don’t you come back later?",
+   "pt": "Ah, sinto muito, mas parece que você não tem dinheiro suficiente. Por que não volta mais tarde?"
+  },
+  {
+   "i": 27,
+   "n": 178,
+   "som": "",
+   "en": "But I’m starving! Maybe I can order something cheaper.",
+   "pt": "Mas estou morrendo de fome! Talvez eu possa pedir algo mais barato."
+  },
+  {
+   "i": 28,
+   "n": 179,
+   "som": "",
+   "en": "Wait! Can I ask you a few questions?",
+   "pt": "Espere! Posso fazer umas perguntas?"
+  },
+  {
+   "i": 29,
+   "n": 180,
+   "som": "",
+   "en": "Back for some more, I see. You must really like brahmin fries. I’m sorry; since you hold the\r\n record, you can’t enter the contest again until somebody else breaks your score.",
+   "pt": "Voltando para repetir, vejo. Você deve adorar os petiscos de brahmin. Sinto muito; como o recorde é seu, você não pode entrar no concurso de novo até alguém quebrar a sua marca."
+  },
+  {
+   "i": 30,
+   "n": 181,
+   "som": "",
+   "en": "Brahmin fries it is, then. We have a contest on who can eat the most Brahmin fries; so far, the\r\n record is 36. If you break the record, you don’t have to pay the tab for your meal. You look like\r\n you’d be able to beat the record with no problem. Are you interested in trying?",
+   "pt": "Petiscos de brahmin, então. Temos um concurso de quem come mais petiscos de brahmin; até agora, o recorde é 36. Se você quebrar o recorde, não precisa pagar a conta. Você tem cara de quem bate o recorde sem problema. Quer tentar?"
+  },
+  {
+   "i": 31,
+   "n": 182,
+   "som": "",
+   "en": "That’s okay, I’m willing to pay to eat your delicious fried brahmin scrotum.",
+   "pt": "Tudo bem, pago com prazer para comer o seu delicioso saco de brahmin frito."
+  },
+  {
+   "i": 32,
+   "n": 183,
+   "som": "",
+   "en": "I’m so hungry I can probably double that score. Bring it on.",
+   "pt": "Estou com tanta fome que provavelmente consigo dobrar essa marca. Manda ver."
+  },
+  {
+   "i": 33,
+   "n": 184,
+   "som": "",
+   "en": "No thanks; just one order, please.",
+   "pt": "Não, valeu; só uma porção, por favor."
+  },
+  {
+   "i": 34,
+   "n": 185,
+   "som": "",
+   "en": "Oh, that’s just grand. Each order consists of 10 pieces. I’ll have to ask you for the money up\r\n front. I’ll refund it as soon as you break the record. That’ll be $20, please.",
+   "pt": "Ah, que ótimo. Cada porção tem 10 unidades. Vou ter que pedir o dinheiro adiantado. Devolvo assim que você quebrar o recorde. São $20, por favor."
+  },
+  {
+   "i": 35,
+   "n": 186,
+   "som": "",
+   "en": "I don’t have that much. Why don’t I try for the record later? I’ll just get one order. Thanks.",
+   "pt": "Não tenho tanto. Que tal eu tentar o recorde depois? Vou querer só uma porção. Valeu."
+  },
+  {
+   "i": 36,
+   "n": 187,
+   "som": "",
+   "en": "Sure, I’ll get it back when I break the record.",
+   "pt": "Claro, pego de volta quando quebrar o recorde."
+  },
+  {
+   "i": 37,
+   "n": 188,
+   "som": "",
+   "en": "[Rose takes the money and comes back with a heaping platter of brahmin fries. They are not\r\n quite what you expected. They appear to be about the size of golf balls, covered in batter and fried in\r\n oil to a deep, golden brown. You take a tentative bite of one of the fries. These are delicious! You\r\n start into the meal with zeal.]",
+   "pt": "[A Rose pega o dinheiro e volta com uma travessa cheia de petiscos de brahmin. Não são bem o que você esperava. Parecem ter o tamanho de bolas de golfe, empanados e fritos no óleo até ficarem bem dourados. Você dá uma mordida cautelosa num deles. Que delícia! Você ataca a refeição com gosto.]"
+  },
+  {
+   "i": 38,
+   "n": 189,
+   "som": "",
+   "en": "[At around the 34th fry, you start to feel the effects of overeating. A crowd has gathered to\r\n witness the historic event of the old record being broken. In an attempt to regain your composure, you\r\n strike up a conversation with Rose.]",
+   "pt": "[Lá pelo 34º petisco, você começa a sentir os efeitos do excesso. Uma multidão se juntou para testemunhar o momento histórico da queda do velho recorde. Tentando recuperar a compostura, você puxa conversa com a Rose.]"
+  },
+  {
+   "i": 39,
+   "n": 190,
+   "som": "",
+   "en": "[You pop a fry into your mouth.] ‘Mmff… splt… mnch…’ Don’t talk with your mouth full, dear. [You\r\n swallow.]",
+   "pt": "[Você joga um petisco na boca.] \"Mmff... splt... nhac...\" Não fale de boca cheia, meu bem. [Você engole.]"
+  },
+  {
+   "i": 40,
+   "n": 191,
+   "som": "",
+   "en": "How do you prepare these? If it’s not a secret or anything, I know some people back home who\r\n would love these.",
+   "pt": "Como você prepara isto? Se não for segredo nem nada, conheço um pessoal lá em casa que ia adorar."
+  },
+  {
+   "i": 41,
+   "n": 192,
+   "som": "",
+   "en": "Oh, it’s no secret. You just dip them in batter, add some salt and fry in grease. [You pop\r\n another one in your mouth.]",
+   "pt": "Ah, não é segredo. É só passar na massa, colocar um pouco de sal e fritar na gordura. [Você joga mais um na boca.]"
+  },
+  {
+   "i": 42,
+   "n": 193,
+   "som": "",
+   "en": "How do you prepare the brahmin meat? It has such a unique texture. [You pop yet another one in\r\n your mouth. These are good!]",
+   "pt": "Como você prepara a carne de brahmin? Tem uma textura tão única. [Você joga mais um na boca. Que bom!]"
+  },
+  {
+   "i": 43,
+   "n": 194,
+   "som": "",
+   "en": "That’s 37! You just broke the record! [The crowd cheers!]",
+   "pt": "São 37! Você acabou de quebrar o recorde! [A multidão vibra!]"
+  },
+  {
+   "i": 44,
+   "n": 195,
+   "som": "",
+   "en": "[You feel like you’ve gotten you’re second wind and pop another fry into your mouth.]",
+   "pt": "[Você sente que ganhou um segundo fôlego e joga mais um petisco na boca.]"
+  },
+  {
+   "i": 45,
+   "n": 196,
+   "som": "",
+   "en": "[The crowd yells, \"38!\"] Well, what makes ours taste so special is that you have to harvest it\r\n while the brahmin is still alive. You just grab the brahmin by the scrotum and ‘snip’ four with one\r\n cut. You’ve got be careful; the brahmin usually gets riled up at that point.",
+   "pt": "[A multidão grita: \"38!\"] Bom, o que dá esse sabor especial aos nossos é que tem que colher enquanto a brahmin ainda está viva. Você agarra a brahmin pelo saco e \"tchac\", corta quatro de uma vez. Tem que ter cuidado; a brahmin costuma ficar meio agitada nessa hora."
+  },
+  {
+   "i": 46,
+   "n": 197,
+   "som": "",
+   "en": "[The 38th brahmin tidbit must have been going at the speed of light as it is suddenly and\r\n forcefully propelled from your mouth.]",
+   "pt": "[O 38º petisco de brahmin devia estar na velocidade da luz, pois é expelido da sua boca de repente e com toda a força.]"
+  },
+  {
+   "i": 47,
+   "n": 198,
+   "som": "",
+   "en": "We can’t count that last one, but you broke the record at 37! Here’s your money back.\r\n Congratulations!",
+   "pt": "Esse último não conta, mas você quebrou o recorde com 37! Aqui está seu dinheiro de volta. Parabéns!"
+  },
+  {
+   "i": 48,
+   "n": 199,
+   "som": "",
+   "en": "[You feel sick.]",
+   "pt": "[Você sente enjoo.]"
+  },
+  {
+   "i": 49,
+   "n": 200,
+   "som": "",
+   "en": "Ah, that’s my specialty. I hope you’re hungry; I guarantee you’ve never tasted an omelet like\r\n this one anywhere. [She leaves and returns with the biggest damn omelet you’ve ever seen.]",
+   "pt": "Ah, essa é a minha especialidade. Espero que esteja com fome; garanto que você nunca provou um omelete como este em lugar nenhum. [Ela sai e volta com o maior omelete que você já viu.]"
+  },
+  {
+   "i": 50,
+   "n": 201,
+   "som": "",
+   "en": "[You feel revitalized after such a big meal.]",
+   "pt": "[Você sente as forças voltarem depois de uma refeição tão farta.]"
+  },
+  {
+   "i": 51,
+   "n": 202,
+   "som": "",
+   "en": "[She quickly disappears behind the counter and returns with your order.]",
+   "pt": "[Ela some rapidinho atrás do balcão e volta com o seu pedido.]"
+  },
+  {
+   "i": 52,
+   "n": 203,
+   "som": "",
+   "en": "Can I ask you a few questions?",
+   "pt": "Posso fazer umas perguntas?"
+  },
+  {
+   "i": 53,
+   "n": 204,
+   "som": "",
+   "en": "I’m sorry, sweetie, I’m quite busy serving customers. Maybe if you ordered something I’ll have\r\n time to chat with you between orders.",
+   "pt": "Sinto muito, amorzinho, estou ocupadíssima atendendo os clientes. Talvez, se você pedir alguma coisa, eu tenha tempo de conversar entre um pedido e outro."
+  },
+  {
+   "i": 54,
+   "n": 205,
+   "som": "",
+   "en": "In that case, I’m starving. What do you have to eat?",
+   "pt": "Nesse caso, estou morrendo de fome. O que tem pra comer?"
+  },
+  {
+   "i": 55,
+   "n": 206,
+   "som": "",
+   "en": "Sure, but make it quick, dear. I don’t want to keep the other customers waiting.",
+   "pt": "Claro, mas seja breve, meu bem. Não quero deixar os outros clientes esperando."
+  },
+  {
+   "i": 56,
+   "n": 207,
+   "som": "",
+   "en": "What can you tell me about Cornelius’s missing watch?",
+   "pt": "O que pode me contar sobre o relógio sumido do Cornelius?"
+  },
+  {
+   "i": 57,
+   "n": 208,
+   "som": "",
+   "en": "Have you ever heard of a GECK?",
+   "pt": "Já ouviu falar de um G.E.C.K.?"
+  },
+  {
+   "i": 58,
+   "n": 209,
+   "som": "",
+   "en": "What do you know about the Ghost Farm?",
+   "pt": "O que você sabe sobre a Ghost Farm?"
+  },
+  {
+   "i": 59,
+   "n": 210,
+   "som": "",
+   "en": "I’ve never seen an omelet the size of the one you served me. What kind of animal lays such a\r\n large egg?",
+   "pt": "Nunca vi um omelete do tamanho daquele que você me serviu. Que tipo de bicho bota um ovo tão grande?"
+  },
+  {
+   "i": 60,
+   "n": 211,
+   "som": "",
+   "en": "What’s a canis burger made of?",
+   "pt": "Do que é feito um hambúrguer Canis?"
+  },
+  {
+   "i": 61,
+   "n": 212,
+   "som": "",
+   "en": "Oh dear! Have you been talking to my husband Cornelius? This whole business with the watch is\r\n just terrible. Cornelius has got the whole town believing that his best friend, Farrel, took his watch.\r\n If you’ve talked to him, I’m sure you’ve noticed his mind isn’t quite functioning properly. I’m pretty\r\n sure the poor dear just left the watch somewhere and forgot where.",
+   "pt": "Ai, meu Deus! Você andou conversando com o meu marido, o Cornelius? Essa história do relógio é simplesmente terrível. O Cornelius botou na cabeça da cidade inteira que o melhor amigo dele, o Farrel, pegou o relógio. Se você falou com ele, deve ter notado que a cabeça dele não anda funcionando muito bem. Tenho quase certeza de que o coitadinho só largou o relógio em algum lugar e esqueceu onde."
+  },
+  {
+   "i": 62,
+   "n": 213,
+   "som": "",
+   "en": "Now, if you don’t need anything else, I have other customers to serve.",
+   "pt": "Agora, se não precisa de mais nada, tenho outros clientes para atender."
+  },
+  {
+   "i": 63,
+   "n": 214,
+   "som": "",
+   "en": "Can I ask you a few more questions?",
+   "pt": "Posso fazer mais umas perguntas?"
+  },
+  {
+   "i": 64,
+   "n": 215,
+   "som": "",
+   "en": "One moment, I’m still hungry.",
+   "pt": "Um momento, ainda estou com fome."
+  },
+  {
+   "i": 65,
+   "n": 216,
+   "som": "",
+   "en": "Did you say GECK? No, I can’t say that I have. I have heard of good soup recipe that requires\r\n three geckos. But no, I haven’t heard of anything about a GECK.",
+   "pt": "Você disse G.E.C.K.? Não, não posso dizer que já. Já ouvi falar de uma boa receita de sopa que leva três lagartixas. Mas não, não ouvi nada sobre um G.E.C.K."
+  },
+  {
+   "i": 66,
+   "n": 217,
+   "som": "",
+   "en": "[She shivers involuntarily.] Stay away from there! I’ve heard tales from travelers about\r\n rotting bodies tied to stakes, and glowing shapes moving through the fields at night. I don’t know how\r\n much of this is true, but I do know a while back Karl moved out there and hasn’t been seen since.",
+   "pt": "[Ela estremece sem querer.] Fique longe de lá! Ouvi viajantes contarem sobre corpos apodrecendo amarrados em estacas e vultos brilhantes andando pelos campos à noite. Não sei o quanto disso é verdade, mas sei que há um tempo o Karl se mudou para lá e nunca mais foi visto."
+  },
+  {
+   "i": 67,
+   "n": 218,
+   "som": "",
+   "en": "Ah, you’ve had the desert omelet. Delicious, wasn’t it? Some people say it has healing\r\n properties. [She looks around nervously.] Oh! Some customers just came in. I’ll be right back. [Hmm…\r\n She never answered your question.]",
+   "pt": "Ah, você comeu o omelete do deserto. Delicioso, não é? Há quem diga que ele tem propriedades curativas. [Ela olha em volta, nervosa.] Ah! Acabaram de chegar uns clientes. Já volto. [Hmm... Ela não chegou a responder sua pergunta.]"
+  },
+  {
+   "i": 68,
+   "n": 220,
+   "som": "",
+   "en": "Our burgers are made of nothing but the choicest, select, grade-A dog. The meat is ground up and\r\n made into half-pound patties. And to give it that unique smoky flavor, they are slow grilled over dried\r\n brahmin dung.",
+   "pt": "Nossos hambúrgueres são feitos só do cachorro mais seleto, de primeiríssima qualidade. A carne é moída e moldada em discos de duzentos e cinquenta gramas. E, para dar aquele sabor defumado único, são grelhados lentamente sobre esterco seco de brahmin."
+  },
+  {
+   "i": 69,
+   "n": 221,
+   "som": "",
+   "en": "You poor thing. You look half starved. Come sit down and let Rose get you something to eat. [She\r\n leaves and returns with a large omelet.] Now, you don’t move from that spot until you finish every bit\r\n of that.",
+   "pt": "Que dó. Parece que você não come há dias. Venha sentar e deixe a Rose arranjar algo para você comer. [Ela sai e volta com um omelete enorme.] Agora não saia daí até raspar o prato."
+  },
+  {
+   "i": 70,
+   "n": 222,
+   "som": "",
+   "en": "Sorry, we’re full up. A large caravan has all the rooms rented.",
+   "pt": "Sinto muito, estamos lotados. Uma caravana grande alugou todos os quartos."
+  },
+  {
+   "i": 71,
+   "n": 225,
+   "som": "",
+   "en": "Really!? You must be really thirsty. I raised the price to discourage customers from ordering it.\r\n Drinking water is at a premium out here, with the lack of rain and the well drying up. Do you still want\r\n some?",
+   "pt": "É mesmo!? Você deve estar com muita sede. Aumentei o preço para os clientes não pedirem. Água potável vale ouro por aqui, com a falta de chuva e o poço secando. Ainda vai querer?"
+  },
+  {
+   "i": 72,
+   "n": 226,
+   "som": "",
+   "en": "Yes! I need water desperately.",
+   "pt": "Sim! Preciso desesperadamente de água."
+  },
+  {
+   "i": 73,
+   "n": 227,
+   "som": "",
+   "en": "Actually, I’m really hungry.",
+   "pt": "Na verdade, estou é com muita fome."
+  },
+  {
+   "i": 74,
+   "n": 228,
+   "som": "",
+   "en": "I’m sorry, we stopped serving omelets. Some fool broke into our coop and killed our… chicken.",
+   "pt": "Sinto muito, paramos de servir omeletes. Algum idiota invadiu nosso galinheiro e matou a nossa... galinha."
+  },
+  {
+   "i": 75,
+   "n": 229,
+   "som": "",
+   "en": "I’m really hungry, so let’s see what else you have.",
+   "pt": "Estou com muita fome, então vamos ver o que mais você tem."
+  },
+  {
+   "i": 76,
+   "n": 230,
+   "som": "",
+   "en": "I was really looking forward to your world-famous omelet. I guess I’ll go hungry.",
+   "pt": "Eu estava com tanta vontade do seu omelete famoso no mundo todo. Acho que vou passar fome."
+  },
+  {
+   "i": 77,
+   "n": 231,
+   "som": "",
+   "en": "Ahh! Oogie!",
+   "pt": "Ahh! Uga!"
+  },
+  {
+   "i": 78,
+   "n": 300,
+   "som": "",
+   "en": "[She quickly returns with a glass of some brownish liquid substance. It appears that there is\r\n more dirt than water in the glass. However, you are so thirsty that you drink it anyway.] I brought\r\n a cookie for you to enjoy with that, sweetie.",
+   "pt": "[Ela volta depressa com um copo de um líquido meio marrom. Parece ter mais terra do que água no copo. Mas a sede é tanta que você bebe mesmo assim.] Trouxe um biscoito para você acompanhar, amorzinho."
+  }
+ ]
+}

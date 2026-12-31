@@ -1,0 +1,502 @@
+{
+ "arquivo": "DIALOG/CCQUINCY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man in a military uniform.",
+   "pt": "Você vê um homem de farda militar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Quincy the mechanic.",
+   "pt": "Você vê Quincy, o mecânico."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a man in a military uniform. Judging by the grease spots you think\r\n he is more of a mechanic than a soldier.",
+   "pt": "Você vê um homem de farda militar. Pelas manchas de graxa, você acha que ele é mais mecânico que soldado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Name's Quincy, soldier. Why are you tapping my shoulder and looking lost?",
+   "pt": "Meu nome é Quincy, soldado. Por que está cutucando o meu ombro com essa cara de quem se perdeu?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Me need ask you something.",
+   "pt": "Eu precisar perguntar coisa."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hi. I need to ask you something.",
+   "pt": "Oi. Preciso perguntar uma coisa."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "All right, but make it quick. I have inventory to do.",
+   "pt": "Tudo bem, mas seja breve. Tenho inventário pra fazer."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What do you need to know?",
+   "pt": "O que você precisa saber?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What this place?",
+   "pt": "Que lugar ser este?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Me look for vertibird plans. Where find?",
+   "pt": "Eu procurar planta de vertibird. Onde achar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Me told by tech me find vertibird plans here.",
+   "pt": "Técnico dizer eu achar planta de vertibird aqui."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Eu ir agora."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm looking for vertibird plans. Do you know where I can find them?",
+   "pt": "Estou procurando as plantas do vertibird. Sabe onde posso encontrá-las?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I was told by a tech that I could find the vertibird plans here.",
+   "pt": "Um técnico me disse que eu podia encontrar as plantas do vertibird aqui."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well, got to go.",
+   "pt": "Bom, tenho que ir."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "This is maintenance. We repair pretty much anything except for the vertibirds.",
+   "pt": "Aqui é a manutenção. A gente conserta praticamente tudo, menos os vertibirds."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Where vertibird get repair?",
+   "pt": "Onde vertibird consertar?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Where do the vertibirds get repaired?",
+   "pt": "Onde os vertibirds são consertados?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "They only fit in the hangar or outdoors. You figure it out from there, okay?",
+   "pt": "Eles só cabem no hangar ou ao ar livre. Agora você descobre o resto, tá?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Oh... okay.",
+   "pt": "Ah... tá."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Oh, yeah. I get it.",
+   "pt": "Ah, é. Saquei."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Well... I've got a copy of the plans but I can't just hand them out to\r\n anyone who asks for them. What do you want with them?",
+   "pt": "Bom... Tenho uma cópia das plantas, mas não posso sair entregando pra qualquer um que pedir. O que você quer com elas?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Me got friends down south who want.",
+   "pt": "Eu ter amigo no sul que querer."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Uh... well...",
+   "pt": "Hã... bem..."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I've got some friends down south who want to get their hands on them",
+   "pt": "Tenho uns amigos lá no sul que querem pôr as mãos nelas"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I was told by the Sarge to get them.",
+   "pt": "O Sargento me mandou buscá-las."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Down south... Holy shit! We've got a spy here! Guards! Alert!",
+   "pt": "Lá no sul... Puta merda! Temos gente espionando aqui! Guardas! Alerta!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Ooops.",
+   "pt": "Ooops."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Ooops. Put my foot in it this time.",
+   "pt": "Ooops. Desta vez meti os pés pelas mãos."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You're one round short of a full clip, aren't you? Well, they call you\r\n grunts for a reason. Look, Einstein, I can't give you the plans without\r\n authorization, okay? So, go back to whoever sent you here and get the proper\r\n paperwork.",
+   "pt": "Falta uma bala no seu pente, hein? Bom, não é à toa que chamam vocês de praças. Olha, Einstein, não posso entregar as plantas sem autorização, tá? Então volte a quem te mandou e traga a papelada certa."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Look, Einstein, I can't give you the plans without authorization, okay?\r\n So, go back to whoever sent you here and get the proper paperwork.",
+   "pt": "Olha, Einstein, não posso entregar as plantas sem autorização, tá? Então volte a quem te mandou e traga a papelada certa."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Okay, me go.",
+   "pt": "Tá, eu ir."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "No, me shoot you first, find plans second, then... what come after two?",
+   "pt": "Não, eu atirar você primeiro, achar planta segundo, depois... que vir depois de dois?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Hey, you got it.",
+   "pt": "Ei, você que manda."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "No, I think I'll shoot you instead and look around for the plans while\r\n you bleed.",
+   "pt": "Não, acho que vou atirar em você e procurar as plantas enquanto você sangra."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "A tech told you... You mean Raul? Did he send you?",
+   "pt": "Um técnico te disse... Você está falando do Raul? Foi ele que te mandou?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Uh, yeah.",
+   "pt": "Hã, é."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Uh, no.",
+   "pt": "Hã, não."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Yeah, that's the guy.",
+   "pt": "É, é esse o cara."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "No, I don't think it was Raul.",
+   "pt": "Não, acho que não foi o Raul."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Damn it! You know, Raul would lose his head if it weren't placed so\r\n firmly up his ass! This is the third time this quarter that he's lost those\r\n plans! And now he doesn't even have the brass bouncing balls to come to me\r\n and ask for them? Fine, they're in the locker over there. Oh and, when you\r\n deliver them, tell that asshole I want to see him.",
+   "pt": "Droga! Sabe, o Raul perderia a cabeça se ela não estivesse tão bem enfiada no rabo! É a terceira vez neste trimestre que ele perde essas plantas! E agora nem tem bagos de aço pra vir aqui me pedir? Beleza, estão naquele armário. Ah, e quando entregar, diga a esse babaca que quero falar com ele."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "So you're back. Did you get the authorization?",
+   "pt": "Então você voltou. Conseguiu a autorização?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You again? What is it now?",
+   "pt": "Você de novo? O que foi agora?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Yeah, me got plasma rifle. That good enough me!",
+   "pt": "É, eu ter fuzil de plasma. Isso ser bom o bastante!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No, not yet.",
+   "pt": "Não, ainda não."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Yeah, I've got a big fucking gun. That's good enough for me!",
+   "pt": "É, tenho uma arma grande pra caralho. Isso basta pra mim!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "No, not yet.",
+   "pt": "Não, ainda não."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Me ask you something.",
+   "pt": "Eu perguntar coisa."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Me just say 'Hi'.",
+   "pt": "Eu só dizer 'Oi'."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I need to ask you something.",
+   "pt": "Preciso perguntar uma coisa."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Nothing, just saying 'Hi'.",
+   "pt": "Nada, só dizendo 'Oi'."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Are you nuts? Walking around here out of uniform? Get suited up!",
+   "pt": "Perdeu o juízo de andar por aqui sem uniforme? Vai se fardar!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "If the sergeant catches you out of uniform, he'll hand you your ass.",
+   "pt": "Se o sargento te pegar sem uniforme, vai arrancar o teu couro."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Why are you out of uniform?",
+   "pt": "Por que você está sem uniforme?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Holy shit! We're being invaded! Alert!",
+   "pt": "Puta merda! Estamos sendo invadidos! Alerta!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Intruders! Call the guard!",
+   "pt": "Intrusos! Chamem a guarda!"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Guard! Intruders in maintenance!",
+   "pt": "Guarda! Intrusos na manutenção!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "What's up? Are we under attack?",
+   "pt": "O que houve? Estamos sendo atacados?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Why the alert? What's happening?",
+   "pt": "Por que o alerta? O que está acontecendo?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "What the hell's going on?",
+   "pt": "Que diabos está acontecendo?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Hey! Don't be rummaging through those drawers.",
+   "pt": "Ei! Não fique fuçando nessas gavetas."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I told you not to go through my stuff! Guards!",
+   "pt": "Eu disse pra não mexer nas minhas coisas! Guardas!"
+  },
+  {
+   "i": 66,
+   "n": 200,
+   "som": "",
+   "en": "Yeah. Well, don't believe everything you hear.",
+   "pt": "É. Bom, não acredite em tudo que ouve."
+  },
+  {
+   "i": 67,
+   "n": 201,
+   "som": "",
+   "en": "Who told you that? 'Cause he's next after I knock some sense into you.",
+   "pt": "Quem te disse isso? Porque é o próximo da lista, depois que eu enfiar um pouco de juízo na sua cabeça."
+  },
+  {
+   "i": 68,
+   "n": 300,
+   "som": "",
+   "en": "Can't you see that I am busy?",
+   "pt": "Não está vendo que estou ocupado?"
+  },
+  {
+   "i": 69,
+   "n": 301,
+   "som": "",
+   "en": "Hey! Don't be rummaging through those drawers!",
+   "pt": "Ei! Não fique fuçando nessas gavetas!"
+  },
+  {
+   "i": 70,
+   "n": 302,
+   "som": "",
+   "en": "I told you not to go through my stuff! Guards!",
+   "pt": "Eu disse pra não mexer nas minhas coisas! Guardas!"
+  }
+ ]
+}

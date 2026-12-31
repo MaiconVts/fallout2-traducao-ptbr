@@ -1,0 +1,460 @@
+{
+ "arquivo": "DIALOG/ACVILLGR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a male villager.",
+   "pt": "Você vê um aldeão."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a female villager.",
+   "pt": "Você vê uma aldeã."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "A kindly member of your village.",
+   "pt": "Uma pessoa gentil da sua aldeia."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "[TALK]",
+   "pt": "[FALAR]"
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "Hello! I hear you are the Chosen One. Now, perhaps, our village can be saved.",
+   "pt": "Olá! Ouvi dizer que você é a Alma Escolhida. Agora, quem sabe, nossa aldeia possa ser salva."
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "Can you tell me where I can find more healing powder?",
+   "pt": "Pode me dizer onde encontro mais pó curativo?"
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "What can you tell me of the traders who trade with us?",
+   "pt": "O que pode me dizer sobre os comerciantes que negociam com a gente?"
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": "It is good to see you, but I must be going.",
+   "pt": "Que bom te ver, mas preciso ir."
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "Gods protect you on your journey.",
+   "pt": "Que os deuses protejam sua viagem."
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "I do have a question for you.",
+   "pt": "Eu tenho uma pergunta pra você."
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "Goodbye, my friend.",
+   "pt": "Adeus, meu amigo."
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "Go see Hakunin in the north corner of the village.  He can help you.",
+   "pt": "Vá ver o Hakunin no canto norte da aldeia. Ele pode ajudar."
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "Thank you.  Goodbye.",
+   "pt": "Valeu. Adeus."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "Oh, it's not my place to deal with the traders. Talk to Mynoc, the guardian of the\r\n great bridge. He sees them all.",
+   "pt": "Ah, não cabe a mim lidar com os comerciantes. Fale com Mynoc, o guardião da grande ponte. Ele vê todos."
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": "Thank you.  Goodbye.",
+   "pt": "Valeu. Adeus."
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "Could you tell me where the great bridge is located?",
+   "pt": "Pode me dizer onde fica a grande ponte?"
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "One more question, if I may.",
+   "pt": "Mais uma pergunta, se puder."
+  },
+  {
+   "i": 17,
+   "n": 165,
+   "som": "",
+   "en": "Good joke, Chosen One! You know where it is. That way -- to the south.",
+   "pt": "Boa piada, Alma Escolhida! Você sabe onde fica. Pra lá -- ao sul."
+  },
+  {
+   "i": 18,
+   "n": 166,
+   "som": "",
+   "en": "Thank you.  Goodbye.",
+   "pt": "Valeu. Adeus."
+  },
+  {
+   "i": 19,
+   "n": 167,
+   "som": "",
+   "en": "One more question, if I may.",
+   "pt": "Mais uma pergunta, se puder."
+  },
+  {
+   "i": 20,
+   "n": 168,
+   "som": "",
+   "en": "Of course, what is it?",
+   "pt": "Claro, qual é?"
+  },
+  {
+   "i": 21,
+   "n": 169,
+   "som": "",
+   "en": "Could you tell me where I can find some healing herbs?",
+   "pt": "Pode me dizer onde encontro umas ervas de cura?"
+  },
+  {
+   "i": 22,
+   "n": 170,
+   "som": "",
+   "en": "What can you tell me of the traders who trade with us?",
+   "pt": "O que pode me dizer sobre os comerciantes que negociam com a gente?"
+  },
+  {
+   "i": 23,
+   "n": 171,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 24,
+   "n": 172,
+   "som": "",
+   "en": "Oh gods -- may the spirit of the Founder guide you. If you're the Chosen One, we're\r\n going to need it.",
+   "pt": "Ah, deuses -- que o espírito do Fundador te guie. Se você é a Alma Escolhida, vamos precisar dele."
+  },
+  {
+   "i": 25,
+   "n": 173,
+   "som": "",
+   "en": "Uun Ga.",
+   "pt": "Uun Ga."
+  },
+  {
+   "i": 26,
+   "n": 174,
+   "som": "",
+   "en": "Have a safe journey.",
+   "pt": "Boa viagem."
+  },
+  {
+   "i": 27,
+   "n": 175,
+   "som": "",
+   "en": "????",
+   "pt": "????"
+  },
+  {
+   "i": 28,
+   "n": 176,
+   "som": "",
+   "en": "We're doomed! You have failed your quest.",
+   "pt": "Estamos perdidos! Você falhou na sua missão."
+  },
+  {
+   "i": 29,
+   "n": 177,
+   "som": "",
+   "en": "You cannot continue like this.",
+   "pt": "Você não pode continuar assim."
+  },
+  {
+   "i": 30,
+   "n": 180,
+   "som": "",
+   "en": "You are a traitor to your own people.",
+   "pt": "Você traiu o seu próprio povo."
+  },
+  {
+   "i": 31,
+   "n": 181,
+   "som": "",
+   "en": "Why do you do this?",
+   "pt": "Por que você faz isso?"
+  },
+  {
+   "i": 32,
+   "n": 182,
+   "som": "",
+   "en": "You are evil. The Chosen One is evil!",
+   "pt": "Você tem o mal dentro de si. A Alma Escolhida é do mal!"
+  },
+  {
+   "i": 33,
+   "n": 183,
+   "som": "",
+   "en": "They come to our village from the east, but their goods are poor.",
+   "pt": "Eles vêm do leste pra nossa aldeia, mas as mercadorias são pobres."
+  },
+  {
+   "i": 34,
+   "n": 184,
+   "som": "",
+   "en": "Could you tell me where I can find some healing herbs?",
+   "pt": "Pode me dizer onde encontro umas ervas de cura?"
+  },
+  {
+   "i": 35,
+   "n": 185,
+   "som": "",
+   "en": "Thank you. Goodbye.",
+   "pt": "Valeu. Adeus."
+  },
+  {
+   "i": 36,
+   "n": 186,
+   "som": "",
+   "en": "One more question, if I may.",
+   "pt": "Mais uma pergunta, se puder."
+  },
+  {
+   "i": 37,
+   "n": 300,
+   "som": "",
+   "en": "Hello, Chosen One. Nice to see you again. I pray that your holy quest is going well. Is there something I can help you with?",
+   "pt": "Olá, Alma Escolhida. Que bom te ver de novo. Rezo pra que sua missão sagrada esteja indo bem. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 38,
+   "n": 301,
+   "som": "",
+   "en": "Chosen One, our people are dying. You must hurry your search for the holy GECK. What may I do to aid you in this most holy of quests?",
+   "pt": "Alma Escolhida, nosso povo está morrendo. Você precisa apressar a busca pelo sagrado G.E.C.K. O que posso fazer para ajudar nesta que é a mais sagrada das missões?"
+  },
+  {
+   "i": 39,
+   "n": 302,
+   "som": "",
+   "en": "We are running out of time, Chosen One. Please, finish your holy quest soon. We can\r\n not afford to wait much longer. If there's anythying I can do to help you to save us, let me know.",
+   "pt": "Nosso tempo está acabando, Alma Escolhida. Por favor, termine logo sua missão sagrada. Não podemos esperar muito mais. Se houver algo que eu possa fazer para ajudar você a nos salvar, me avise."
+  },
+  {
+   "i": 40,
+   "n": 303,
+   "som": "",
+   "en": "Chosen One, our village is almost dead... you're our only hope. Is there anything\r\n I could tell you that would aide you in our salvation?",
+   "pt": "Alma Escolhida, nossa aldeia está quase morta... você é nossa única esperança. Há alguma coisa que eu possa lhe contar que ajude na nossa salvação?"
+  },
+  {
+   "i": 41,
+   "n": 1000,
+   "som": "",
+   "en": "Elder",
+   "pt": "Anciã"
+  },
+  {
+   "i": 42,
+   "n": 1001,
+   "som": "",
+   "en": "Founder",
+   "pt": "Fundador"
+  },
+  {
+   "i": 43,
+   "n": 1002,
+   "som": "",
+   "en": "Vault Dweller",
+   "pt": "Habitante do Refúgio"
+  },
+  {
+   "i": 44,
+   "n": 1003,
+   "som": "",
+   "en": "Arroyo",
+   "pt": "Arroyo"
+  },
+  {
+   "i": 45,
+   "n": 1004,
+   "som": "",
+   "en": "Klamath",
+   "pt": "Klamath"
+  },
+  {
+   "i": 46,
+   "n": 1005,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 47,
+   "n": 1006,
+   "som": "",
+   "en": "Chosen One",
+   "pt": "Alma Escolhida"
+  },
+  {
+   "i": 48,
+   "n": 1007,
+   "som": "",
+   "en": "Shaman",
+   "pt": "Xamã"
+  },
+  {
+   "i": 49,
+   "n": 1008,
+   "som": "",
+   "en": "Hakunin",
+   "pt": "Hakunin"
+  },
+  {
+   "i": 50,
+   "n": 1009,
+   "som": "",
+   "en": "Healing Powder",
+   "pt": "Pó curativo"
+  },
+  {
+   "i": 51,
+   "n": 1010,
+   "som": "",
+   "en": "Bridge",
+   "pt": "Ponte"
+  },
+  {
+   "i": 52,
+   "n": 1011,
+   "som": "",
+   "en": "Mynoc",
+   "pt": "Mynoc"
+  },
+  {
+   "i": 53,
+   "n": 1100,
+   "som": "",
+   "en": "The Elder is your mother and our leader.",
+   "pt": "A Anciã é sua mãe e nossa líder."
+  },
+  {
+   "i": 54,
+   "n": 1101,
+   "som": "",
+   "en": "Our great ancestor who gave us knowledge.",
+   "pt": "Nosso grande ancestral, que nos deu o conhecimento."
+  },
+  {
+   "i": 55,
+   "n": 1102,
+   "som": "",
+   "en": "The first to fight and win over chaos.",
+   "pt": "O primeiro a lutar e a vencer o caos."
+  },
+  {
+   "i": 56,
+   "n": 1103,
+   "som": "",
+   "en": "That would be our beautiful village.",
+   "pt": "Seria a nossa bela aldeia."
+  },
+  {
+   "i": 57,
+   "n": 1104,
+   "som": "",
+   "en": "That’s a trading outpost a few days east of here.",
+   "pt": "É um posto de comércio a uns dias de viagem a leste daqui."
+  },
+  {
+   "i": 58,
+   "n": 1105,
+   "som": "",
+   "en": "The Vault is heaven.",
+   "pt": "O Refúgio é o paraíso."
+  },
+  {
+   "i": 59,
+   "n": 1106,
+   "som": "",
+   "en": "You are the Chosen One.",
+   "pt": "Você é a Alma Escolhida."
+  },
+  {
+   "i": 60,
+   "n": 1107,
+   "som": "",
+   "en": "He heals us with his herbs and magic. He is in the north part\r\n of our village.",
+   "pt": "Ele nos cura com suas ervas e magia. Fica na parte norte da aldeia."
+  },
+  {
+   "i": 61,
+   "n": 1108,
+   "som": "",
+   "en": "He heals us with his herbs and magic. He is in the north part\r\n of our village.",
+   "pt": "Ele nos cura com suas ervas e magia. Fica na parte norte da aldeia."
+  },
+  {
+   "i": 62,
+   "n": 1109,
+   "som": "",
+   "en": "It is a magic powder which will heal you, but will make you\r\n sleepy.",
+   "pt": "É um pó mágico que cura, mas dá sono."
+  },
+  {
+   "i": 63,
+   "n": 1110,
+   "som": "",
+   "en": "The Great Bridge exits our village in the south.",
+   "pt": "A Grande Ponte é a saída sul da nossa aldeia."
+  },
+  {
+   "i": 64,
+   "n": 1111,
+   "som": "",
+   "en": "He guards the bridge leading into our village.",
+   "pt": "Ele guarda a ponte que leva à nossa aldeia."
+  }
+ ]
+}

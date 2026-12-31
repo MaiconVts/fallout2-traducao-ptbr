@@ -1,0 +1,8027 @@
+{
+ "arquivo": "GAME/PIPBOY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Happy New Year's Day!",
+   "pt": "Feliz Ano-Novo!"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Happy Valentine's Day!",
+   "pt": "Feliz Dia dos Namorados!"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Happy All Fool's Day!",
+   "pt": "Feliz Dia da Mentira!"
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Happy Ship Day!",
+   "pt": "Feliz Dia da Nave!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Happy Independence Day!",
+   "pt": "Feliz Dia da Independência!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Happy Halloween!",
+   "pt": "Feliz Dia das Bruxas!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Happy Thanksgiving Day!",
+   "pt": "Feliz Dia de Ação de Graças!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Merry Christmas!",
+   "pt": "Feliz Natal!"
+  },
+  {
+   "i": 8,
+   "n": 200,
+   "som": "",
+   "en": "MORE",
+   "pt": "MAIS"
+  },
+  {
+   "i": 9,
+   "n": 201,
+   "som": "",
+   "en": "BACK",
+   "pt": "VOLTAR"
+  },
+  {
+   "i": 10,
+   "n": 202,
+   "som": "",
+   "en": "STATUS",
+   "pt": "STATUS"
+  },
+  {
+   "i": 11,
+   "n": 203,
+   "som": "",
+   "en": "No current tasks.",
+   "pt": "Sem tarefas atuais."
+  },
+  {
+   "i": 12,
+   "n": 204,
+   "som": "",
+   "en": "CLUES",
+   "pt": "PISTAS"
+  },
+  {
+   "i": 13,
+   "n": 205,
+   "som": "",
+   "en": "AUTOMAPS",
+   "pt": "AUTOMAPAS"
+  },
+  {
+   "i": 14,
+   "n": 206,
+   "som": "",
+   "en": "VIDEO ARCHIVES",
+   "pt": "ARQUIVOS DE VÍDEO"
+  },
+  {
+   "i": 15,
+   "n": 207,
+   "som": "",
+   "en": "DATA",
+   "pt": "DADOS"
+  },
+  {
+   "i": 16,
+   "n": 208,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 17,
+   "n": 209,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 18,
+   "n": 210,
+   "som": "",
+   "en": "Status",
+   "pt": "Status"
+  },
+  {
+   "i": 19,
+   "n": 211,
+   "som": "",
+   "en": "DATA",
+   "pt": "DADOS"
+  },
+  {
+   "i": 20,
+   "n": 212,
+   "som": "",
+   "en": "of",
+   "pt": "de"
+  },
+  {
+   "i": 21,
+   "n": 213,
+   "som": "",
+   "en": "Page",
+   "pt": "Página"
+  },
+  {
+   "i": 22,
+   "n": 214,
+   "som": "",
+   "en": "DONE",
+   "pt": "PRONTO"
+  },
+  {
+   "i": 23,
+   "n": 215,
+   "som": "",
+   "en": "You cannot rest at this location!",
+   "pt": "Você não pode descansar neste local!"
+  },
+  {
+   "i": 24,
+   "n": 300,
+   "som": "",
+   "en": "ALARM CLOCK",
+   "pt": "DESPERTADOR"
+  },
+  {
+   "i": 25,
+   "n": 301,
+   "som": "",
+   "en": "Hit Points",
+   "pt": "Pontos de Vida"
+  },
+  {
+   "i": 26,
+   "n": 302,
+   "som": "",
+   "en": "Rest for ten minutes",
+   "pt": "Descansar dez minutos"
+  },
+  {
+   "i": 27,
+   "n": 303,
+   "som": "",
+   "en": "Rest for thirty minutes",
+   "pt": "Descansar trinta minutos"
+  },
+  {
+   "i": 28,
+   "n": 304,
+   "som": "",
+   "en": "Rest for an hour",
+   "pt": "Descansar uma hora"
+  },
+  {
+   "i": 29,
+   "n": 305,
+   "som": "",
+   "en": "Rest for two hours",
+   "pt": "Descansar duas horas"
+  },
+  {
+   "i": 30,
+   "n": 306,
+   "som": "",
+   "en": "Rest for three hours",
+   "pt": "Descansar três horas"
+  },
+  {
+   "i": 31,
+   "n": 307,
+   "som": "",
+   "en": "Rest for four hours",
+   "pt": "Descansar quatro horas"
+  },
+  {
+   "i": 32,
+   "n": 308,
+   "som": "",
+   "en": "Rest for five hours",
+   "pt": "Descansar cinco horas"
+  },
+  {
+   "i": 33,
+   "n": 309,
+   "som": "",
+   "en": "Rest for six hours",
+   "pt": "Descansar seis horas"
+  },
+  {
+   "i": 34,
+   "n": 310,
+   "som": "",
+   "en": "Rest until morning (0800)",
+   "pt": "Descansar até de manhã (0800)"
+  },
+  {
+   "i": 35,
+   "n": 311,
+   "som": "",
+   "en": "Rest until noon (1200)",
+   "pt": "Descansar até o meio-dia (1200)"
+  },
+  {
+   "i": 36,
+   "n": 312,
+   "som": "",
+   "en": "Rest until evening (1800)",
+   "pt": "Descansar até o fim da tarde (1800)"
+  },
+  {
+   "i": 37,
+   "n": 313,
+   "som": "",
+   "en": "Rest until midnight (0000)",
+   "pt": "Descansar até a meia-noite (0000)"
+  },
+  {
+   "i": 38,
+   "n": 314,
+   "som": "",
+   "en": "Rest until healed",
+   "pt": "Descansar até se curar"
+  },
+  {
+   "i": 39,
+   "n": 315,
+   "som": "",
+   "en": "Rest until party is healed",
+   "pt": "Descansar até o grupo se curar"
+  },
+  {
+   "i": 40,
+   "n": 400,
+   "som": "",
+   "en": "Vault 13 Holodisk",
+   "pt": "Holodisco do Refúgio 13"
+  },
+  {
+   "i": 41,
+   "n": 401,
+   "som": "",
+   "en": "Military Base Outside",
+   "pt": "Exterior da Base Militar"
+  },
+  {
+   "i": 42,
+   "n": 402,
+   "som": "",
+   "en": "Military Base Level 1",
+   "pt": "Base Militar Nível 1"
+  },
+  {
+   "i": 43,
+   "n": 403,
+   "som": "",
+   "en": "Military Base Level 2",
+   "pt": "Base Militar Nível 2"
+  },
+  {
+   "i": 44,
+   "n": 404,
+   "som": "",
+   "en": "Military Base Level 3",
+   "pt": "Base Militar Nível 3"
+  },
+  {
+   "i": 45,
+   "n": 405,
+   "som": "",
+   "en": "Military Base Level 4",
+   "pt": "Base Militar Nível 4"
+  },
+  {
+   "i": 46,
+   "n": 406,
+   "som": "",
+   "en": "Sierra Depot Exp. Log",
+   "pt": "Sierra Depot: Reg. Exp."
+  },
+  {
+   "i": 47,
+   "n": 407,
+   "som": "",
+   "en": "Sierra Depot Medical Log",
+   "pt": "Sierra Depot: Reg. Médico"
+  },
+  {
+   "i": 48,
+   "n": 408,
+   "som": "",
+   "en": "Sierra Depot Evac. Notice",
+   "pt": "Sierra Depot: Aviso Evac."
+  },
+  {
+   "i": 49,
+   "n": 409,
+   "som": "",
+   "en": "Sierra Depot GNN Transcript",
+   "pt": "Sierra Depot: Transcr. GNN"
+  },
+  {
+   "i": 50,
+   "n": 410,
+   "som": "",
+   "en": "Sierra Mission Statement",
+   "pt": "Declaração da Missão Sierra"
+  },
+  {
+   "i": 51,
+   "n": 411,
+   "som": "",
+   "en": "Hubologist Teachings",
+   "pt": "Ensinamentos Hubologistas"
+  },
+  {
+   "i": 52,
+   "n": 412,
+   "som": "",
+   "en": "Vault City Desginer Notes",
+   "pt": "Notas do Projetista de Vault City"
+  },
+  {
+   "i": 53,
+   "n": 413,
+   "som": "",
+   "en": "Vault City Travel Log",
+   "pt": "Diário de Viagem de Vault City"
+  },
+  {
+   "i": 54,
+   "n": 414,
+   "som": "",
+   "en": "NCR Spy Holodisk",
+   "pt": "Disco: Espião NRC"
+  },
+  {
+   "i": 55,
+   "n": 415,
+   "som": "",
+   "en": "NCR History Holodisk",
+   "pt": "Holodisco da História da NRC"
+  },
+  {
+   "i": 56,
+   "n": 416,
+   "som": "",
+   "en": "Westin Holodisk",
+   "pt": "Holodisco de Westin"
+  },
+  {
+   "i": 57,
+   "n": 417,
+   "som": "",
+   "en": "State of the Nation",
+   "pt": "Estado da Nação"
+  },
+  {
+   "i": 58,
+   "n": 418,
+   "som": "",
+   "en": "Word List",
+   "pt": "Palavras"
+  },
+  {
+   "i": 59,
+   "n": 419,
+   "som": "",
+   "en": "The Project",
+   "pt": "O Projeto"
+  },
+  {
+   "i": 60,
+   "n": 420,
+   "som": "",
+   "en": "Power Plant Operations",
+   "pt": "Operação da Usina Elétrica"
+  },
+  {
+   "i": 61,
+   "n": 500,
+   "som": "",
+   "en": "InterPlay Logo",
+   "pt": "Logo da InterPlay"
+  },
+  {
+   "i": 62,
+   "n": 501,
+   "som": "",
+   "en": "Intro",
+   "pt": "Introdução"
+  },
+  {
+   "i": 63,
+   "n": 502,
+   "som": "",
+   "en": "Elder Speech",
+   "pt": "Discurso da Anciã"
+  },
+  {
+   "i": 64,
+   "n": 503,
+   "som": "",
+   "en": "Vault Suit Recovery",
+   "pt": "Resgate do Traje"
+  },
+  {
+   "i": 65,
+   "n": 504,
+   "som": "",
+   "en": "Arroyo Failure",
+   "pt": "Fracasso de Arroyo"
+  },
+  {
+   "i": 66,
+   "n": 505,
+   "som": "",
+   "en": "Arroyo Destroyed",
+   "pt": "Arroyo Destruída"
+  },
+  {
+   "i": 67,
+   "n": 506,
+   "som": "",
+   "en": "Starting the Car",
+   "pt": "Ligando o Carro"
+  },
+  {
+   "i": 68,
+   "n": 507,
+   "som": "",
+   "en": "Family Cartucci",
+   "pt": "Família Cartucci"
+  },
+  {
+   "i": 69,
+   "n": 508,
+   "som": "",
+   "en": "Deathclaw Leader",
+   "pt": "Chefe Destroçador"
+  },
+  {
+   "i": 70,
+   "n": 509,
+   "som": "",
+   "en": "Tanker to Derrick",
+   "pt": "Petroleiro e Plataforma"
+  },
+  {
+   "i": 71,
+   "n": 510,
+   "som": "",
+   "en": "Prisoners in Enclave",
+   "pt": "Prisioneiros no Enclave"
+  },
+  {
+   "i": 72,
+   "n": 511,
+   "som": "",
+   "en": "Derrick Exploding",
+   "pt": "Plataforma Explodindo"
+  },
+  {
+   "i": 73,
+   "n": 512,
+   "som": "",
+   "en": "Arroyo Dream 1",
+   "pt": "Sonho de Arroyo 1"
+  },
+  {
+   "i": 74,
+   "n": 513,
+   "som": "",
+   "en": "Arroyo Dream 2",
+   "pt": "Sonho de Arroyo 2"
+  },
+  {
+   "i": 75,
+   "n": 514,
+   "som": "",
+   "en": "Arroyo Dream 3",
+   "pt": "Sonho de Arroyo 3"
+  },
+  {
+   "i": 76,
+   "n": 515,
+   "som": "",
+   "en": "Arroyo Dream 4",
+   "pt": "Sonho de Arroyo 4"
+  },
+  {
+   "i": 77,
+   "n": 516,
+   "som": "",
+   "en": "Credits",
+   "pt": "Créditos"
+  },
+  {
+   "i": 78,
+   "n": 600,
+   "som": "",
+   "en": "Status",
+   "pt": "Status"
+  },
+  {
+   "i": 79,
+   "n": 601,
+   "som": "",
+   "en": "Clues",
+   "pt": "Pistas"
+  },
+  {
+   "i": 80,
+   "n": 602,
+   "som": "",
+   "en": "Automaps",
+   "pt": "Automapas"
+  },
+  {
+   "i": 81,
+   "n": 603,
+   "som": "",
+   "en": "Archives",
+   "pt": "Arquivos"
+  },
+  {
+   "i": 82,
+   "n": 604,
+   "som": "",
+   "en": "Alarm Clock",
+   "pt": "Despertador"
+  },
+  {
+   "i": 83,
+   "n": 605,
+   "som": "",
+   "en": "Doo da doo da dum dee dee doodly doo dum dum dum doo da doo da doo da doo da doo da doo da doo",
+   "pt": "Tu da tu da dum di di dudli du dum dum dum du da du da du da du da du da du da du"
+  },
+  {
+   "i": 84,
+   "n": 606,
+   "som": "",
+   "en": "Welcome to the Rob Co Pipboy 2000.",
+   "pt": "Boas-vindas ao RobCo Pip-Boy 2000."
+  },
+  {
+   "i": 85,
+   "n": 607,
+   "som": "",
+   "en": "So long.",
+   "pt": "Até logo."
+  },
+  {
+   "i": 86,
+   "n": 608,
+   "som": "",
+   "en": "Wake up.",
+   "pt": "Acorde."
+  },
+  {
+   "i": 87,
+   "n": 700,
+   "som": "",
+   "en": "Vault 13",
+   "pt": "Refúgio 13"
+  },
+  {
+   "i": 88,
+   "n": 701,
+   "som": "",
+   "en": "Calm rebel faction.",
+   "pt": "Acalme a facção rebelde."
+  },
+  {
+   "i": 89,
+   "n": 702,
+   "som": "",
+   "en": "Destroy the Mutant leader.",
+   "pt": "Destrua o líder Mutante."
+  },
+  {
+   "i": 90,
+   "n": 703,
+   "som": "",
+   "en": "Destroy the source of the Mutants.",
+   "pt": "Destrua a fonte dos Mutantes."
+  },
+  {
+   "i": 91,
+   "n": 704,
+   "som": "",
+   "en": "Find the Water Chip.",
+   "pt": "Ache o Chip de Água."
+  },
+  {
+   "i": 92,
+   "n": 705,
+   "som": "",
+   "en": "Find the Water Thief.",
+   "pt": "Ache o Ladrão de Água."
+  },
+  {
+   "i": 93,
+   "n": 710,
+   "som": "",
+   "en": "Buried Vault",
+   "pt": "Refúgio Enterrado"
+  },
+  {
+   "i": 94,
+   "n": 720,
+   "som": "",
+   "en": "Shady Sands",
+   "pt": "Shady Sands"
+  },
+  {
+   "i": 95,
+   "n": 721,
+   "som": "",
+   "en": "Cure Jarvis of Radscorpion Poison.",
+   "pt": "Cure Jarvis do veneno do Escorpião Radioativo."
+  },
+  {
+   "i": 96,
+   "n": 722,
+   "som": "",
+   "en": "Make Poison Antidote.",
+   "pt": "Faça um antídoto de veneno."
+  },
+  {
+   "i": 97,
+   "n": 723,
+   "som": "",
+   "en": "Rescue Tandi from the Raiders.",
+   "pt": "Resgate Tandi dos Invasores."
+  },
+  {
+   "i": 98,
+   "n": 724,
+   "som": "",
+   "en": "Stop the Radscorpions.",
+   "pt": "Detenha os Escorpiões Radioativos."
+  },
+  {
+   "i": 99,
+   "n": 730,
+   "som": "",
+   "en": "Junktown",
+   "pt": "Junktown"
+  },
+  {
+   "i": 100,
+   "n": 731,
+   "som": "",
+   "en": "Help Saul.",
+   "pt": "Ajude Saul."
+  },
+  {
+   "i": 101,
+   "n": 732,
+   "som": "",
+   "en": "Kill Killian.",
+   "pt": "Mate Killian."
+  },
+  {
+   "i": 102,
+   "n": 733,
+   "som": "",
+   "en": "Rescue Sinthia.",
+   "pt": "Resgate Sinthia."
+  },
+  {
+   "i": 103,
+   "n": 734,
+   "som": "",
+   "en": "Save Trish.",
+   "pt": "Salve Trish."
+  },
+  {
+   "i": 104,
+   "n": 735,
+   "som": "",
+   "en": "Stop Gizmo.",
+   "pt": "Detenha Gizmo."
+  },
+  {
+   "i": 105,
+   "n": 736,
+   "som": "",
+   "en": "Bust the Skulz gang.",
+   "pt": "Acabe com a gangue Skulz."
+  },
+  {
+   "i": 106,
+   "n": 740,
+   "som": "",
+   "en": "Raiders",
+   "pt": "Invasores"
+  },
+  {
+   "i": 107,
+   "n": 750,
+   "som": "",
+   "en": "Necropolis",
+   "pt": "Necropolis"
+  },
+  {
+   "i": 108,
+   "n": 751,
+   "som": "",
+   "en": "Destroy the Super Mutants at the Watershed.",
+   "pt": "Destrua os Supermutantes no Watershed."
+  },
+  {
+   "i": 109,
+   "n": 752,
+   "som": "",
+   "en": "Fix the Necropolis water pump.",
+   "pt": "Conserte a bomba d'água de Necropolis."
+  },
+  {
+   "i": 110,
+   "n": 760,
+   "som": "",
+   "en": "Hub",
+   "pt": "Hub"
+  },
+  {
+   "i": 111,
+   "n": 761,
+   "som": "",
+   "en": "Destroy Deathclaw.",
+   "pt": "Destrua o Destroçador."
+  },
+  {
+   "i": 112,
+   "n": 762,
+   "som": "",
+   "en": "Dispose of Jain.",
+   "pt": "Dê um fim em Jain."
+  },
+  {
+   "i": 113,
+   "n": 763,
+   "som": "",
+   "en": "Dispose of merchant.",
+   "pt": "Dê um fim no mercador."
+  },
+  {
+   "i": 114,
+   "n": 764,
+   "som": "",
+   "en": "Find the missing caravans.",
+   "pt": "Ache as caravanas desaparecidas."
+  },
+  {
+   "i": 115,
+   "n": 765,
+   "som": "",
+   "en": "Steal necklace from the Merchants.",
+   "pt": "Roube o colar dos Mercadores."
+  },
+  {
+   "i": 116,
+   "n": 770,
+   "som": "",
+   "en": "Brotherhood",
+   "pt": "Irmandade"
+  },
+  {
+   "i": 117,
+   "n": 771,
+   "som": "",
+   "en": "Become an Initiate.",
+   "pt": "Torne-se Iniciado."
+  },
+  {
+   "i": 118,
+   "n": 772,
+   "som": "",
+   "en": "Rescue Initiate from the Hub.",
+   "pt": "Resgate um Iniciado no Hub."
+  },
+  {
+   "i": 119,
+   "n": 780,
+   "som": "",
+   "en": "Military Base",
+   "pt": "Base Militar"
+  },
+  {
+   "i": 120,
+   "n": 790,
+   "som": "",
+   "en": "Glow",
+   "pt": "Glow"
+  },
+  {
+   "i": 121,
+   "n": 791,
+   "som": "",
+   "en": "Disarm Traps for the Facility.",
+   "pt": "Desarme as armadilhas da Instalação."
+  },
+  {
+   "i": 122,
+   "n": 792,
+   "som": "",
+   "en": "Turn on power for the Glow.",
+   "pt": "Ligue a energia do Glow."
+  },
+  {
+   "i": 123,
+   "n": 800,
+   "som": "",
+   "en": "Boneyard",
+   "pt": "Boneyard"
+  },
+  {
+   "i": 124,
+   "n": 801,
+   "som": "",
+   "en": "Become a Blade.",
+   "pt": "Torne-se um Blade."
+  },
+  {
+   "i": 125,
+   "n": 802,
+   "som": "",
+   "en": "Deliver Locket for Romero.",
+   "pt": "Entregue o medalhão a Romero."
+  },
+  {
+   "i": 126,
+   "n": 803,
+   "som": "",
+   "en": "Deliver package from the Gun Runners.",
+   "pt": "Entregue o pacote dos Gun Runners."
+  },
+  {
+   "i": 127,
+   "n": 804,
+   "som": "",
+   "en": "Find Children spy in the Followers.",
+   "pt": "Ache o espião dos Filhos entre os Seguidores."
+  },
+  {
+   "i": 128,
+   "n": 805,
+   "som": "",
+   "en": "Fix hydroponic farms in Adytum.",
+   "pt": "Conserte as hortas hidropônicas em Adytum."
+  },
+  {
+   "i": 129,
+   "n": 806,
+   "som": "",
+   "en": "Rescue Jason Zimmerman.",
+   "pt": "Resgate Jason Zimmerman."
+  },
+  {
+   "i": 130,
+   "n": 807,
+   "som": "",
+   "en": "Stop the Gangs from attacking Adytum.",
+   "pt": "Impeça as Gangues de atacar Adytum."
+  },
+  {
+   "i": 131,
+   "n": 810,
+   "som": "",
+   "en": "Cathedral",
+   "pt": "Catedral"
+  },
+  {
+   "i": 132,
+   "n": 1000,
+   "som": "",
+   "en": "VAULT 13 HOLO by Ziggy",
+   "pt": "HOLO DO REFÚGIO 13 por Ziggy"
+  },
+  {
+   "i": 133,
+   "n": 1001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 134,
+   "n": 1002,
+   "som": "",
+   "en": "This holodisk gives the location of Vault13. The       ",
+   "pt": "Este holodisco informa a localização do Refúgio 13. O       "
+  },
+  {
+   "i": 135,
+   "n": 1003,
+   "som": "",
+   "en": "location has been marked on your map.                  ",
+   "pt": "local foi marcado no seu mapa.                  "
+  },
+  {
+   "i": 136,
+   "n": 1004,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 137,
+   "n": 2000,
+   "som": "",
+   "en": "To: CHQ",
+   "pt": "Para: QG"
+  },
+  {
+   "i": 138,
+   "n": 2001,
+   "som": "",
+   "en": "Our team of scientists has finished testing the sample",
+   "pt": "Nossos cientistas terminaram de testar a amostra"
+  },
+  {
+   "i": 139,
+   "n": 2002,
+   "som": "",
+   "en": "obtained from the base. It has been confirmed as 99%",
+   "pt": "obtida na base. Foi confirmada como 99%"
+  },
+  {
+   "i": 140,
+   "n": 2003,
+   "som": "",
+   "en": "pure. You can expect the sample to arrive shortly. As",
+   "pt": "pura. Espere a chegada da amostra em breve. Como"
+  },
+  {
+   "i": 141,
+   "n": 2004,
+   "som": "",
+   "en": "expected the worker population has mutated rapidly once",
+   "pt": "esperado, a população de operários sofreu rápida mutação"
+  },
+  {
+   "i": 142,
+   "n": 2005,
+   "som": "",
+   "en": "exposed to the pure source. Heavy, but acceptable losses",
+   "pt": "ao ser exposta à fonte pura. Há relatos de perdas"
+  },
+  {
+   "i": 143,
+   "n": 2006,
+   "som": "",
+   "en": "are reported. I've ordered the evacuation of the base.",
+   "pt": "pesadas, mas aceitáveis. Ordenei a evacuação da base."
+  },
+  {
+   "i": 144,
+   "n": 2007,
+   "som": "",
+   "en": "As soon as the last person is out, we'll blow the",
+   "pt": "Assim que a última pessoa sair, vamos explodir a"
+  },
+  {
+   "i": 145,
+   "n": 2008,
+   "som": "",
+   "en": "entrance to the base and seal the bastards in.",
+   "pt": "entrada da base e trancar os desgraçados lá dentro."
+  },
+  {
+   "i": 146,
+   "n": 2009,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 147,
+   "n": 2010,
+   "som": "",
+   "en": "Colonel Sanders",
+   "pt": "Coronel Sanders"
+  },
+  {
+   "i": 148,
+   "n": 2011,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 149,
+   "n": 3000,
+   "som": "",
+   "en": "This is Captain Pickard reporting at checkpoint 1.",
+   "pt": "Aqui é o Capitão Pickard, reportando do posto 1."
+  },
+  {
+   "i": 150,
+   "n": 3001,
+   "som": "",
+   "en": "Contact with checkpoints 2 & 3 has been cut off. We",
+   "pt": "O contato com os postos 2 & 3 foi cortado. Só"
+  },
+  {
+   "i": 151,
+   "n": 3002,
+   "som": "",
+   "en": "can only assume the worst. The monsters are swarming",
+   "pt": "podemos supor o pior. Os monstros estão subindo"
+  },
+  {
+   "i": 152,
+   "n": 3003,
+   "som": "",
+   "en": "up the mineshafts.  All efforts to delay them have",
+   "pt": "em enxame pelos poços. Todo esforço para atrasá-los"
+  },
+  {
+   "i": 153,
+   "n": 3004,
+   "som": "",
+   "en": "failed. We'll try to hold them at this position as long",
+   "pt": "falhou. Vamos tentar segurá-los nesta posição o"
+  },
+  {
+   "i": 154,
+   "n": 3005,
+   "som": "",
+   "en": "as we can.",
+   "pt": "quanto pudermos."
+  },
+  {
+   "i": 155,
+   "n": 3006,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 156,
+   "n": 4000,
+   "som": "",
+   "en": "Checkpoint 3 is under attack. We have shut down the",
+   "pt": "O posto 3 está sob ataque. Desligamos os elevadores"
+  },
+  {
+   "i": 157,
+   "n": 4001,
+   "som": "",
+   "en": "mine elevators as a precaution, but I can hear them",
+   "pt": "da mina por precaução, mas eu os ouço"
+  },
+  {
+   "i": 158,
+   "n": 4002,
+   "som": "",
+   "en": "coming up the mineshaft. Holy shit! Huge, ugly,",
+   "pt": "subindo pelo poço. Puta merda! Criaturas enormes,"
+  },
+  {
+   "i": 159,
+   "n": 4003,
+   "som": "",
+   "en": "green, creatures are climbing out of the lower levels!",
+   "pt": "feias e verdes estão saindo dos níveis inferiores!"
+  },
+  {
+   "i": 160,
+   "n": 4004,
+   "som": "",
+   "en": "This must be what the brass is after.  Some kind of",
+   "pt": "Deve ser isso que os chefões querem. Algum tipo de"
+  },
+  {
+   "i": 161,
+   "n": 4005,
+   "som": "",
+   "en": "super soldier. As fast as we shoot them two more climb",
+   "pt": "supersoldado. Para cada um que matamos, mais dois saem"
+  },
+  {
+   "i": 162,
+   "n": 4006,
+   "som": "",
+   "en": "out of the mineshaft and the ones we shoot get up and",
+   "pt": "do poço, e os que derrubamos se levantam e"
+  },
+  {
+   "i": 163,
+   "n": 4007,
+   "som": "",
+   "en": "keep coming at us! We need reinforc_",
+   "pt": "continuam vindo! Precisamos de reforç_"
+  },
+  {
+   "i": 164,
+   "n": 4008,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 165,
+   "n": 5000,
+   "som": "",
+   "en": "Sergeant Bracks reporting at checkpoint 3. Everything",
+   "pt": "Sargento Bracks reportando do posto 3. Tudo"
+  },
+  {
+   "i": 166,
+   "n": 5001,
+   "som": "",
+   "en": "is normal, just like yesterday and the day before that.",
+   "pt": "normal, igual a ontem e a anteontem."
+  },
+  {
+   "i": 167,
+   "n": 5002,
+   "som": "",
+   "en": "I don't know why the brass has us guarding these",
+   "pt": "Não sei por que os chefões nos puseram para vigiar"
+  },
+  {
+   "i": 168,
+   "n": 5003,
+   "som": "",
+   "en": "wretched miners. They are so scrawny and weak, they",
+   "pt": "estes mineiros miseráveis. São tão magros e fracos"
+  },
+  {
+   "i": 169,
+   "n": 5004,
+   "som": "",
+   "en": "can barely lift a pickaxe. Anyway, the pencil necks",
+   "pt": "que mal conseguem erguer uma picareta. Enfim, os"
+  },
+  {
+   "i": 170,
+   "n": 5005,
+   "som": "",
+   "en": "passed by a while ago with some kind of sample. They",
+   "pt": "cabeçudos passaram há pouco com algum tipo de"
+  },
+  {
+   "i": 171,
+   "n": 5006,
+   "som": "",
+   "en": "seemed pretty excited by it. Do you know if they found",
+   "pt": "amostra. Pareciam bem animados. Sabe se acharam"
+  },
+  {
+   "i": 172,
+   "n": 5007,
+   "som": "",
+   "en": "what they were looking for? Maybe we can finally get",
+   "pt": "o que procuravam? Quem sabe enfim a gente saia"
+  },
+  {
+   "i": 173,
+   "n": 5008,
+   "som": "",
+   "en": "out of this forsaken place. It gives me the creeps.",
+   "pt": "deste lugar esquecido por Deus. Me dá arrepios."
+  },
+  {
+   "i": 174,
+   "n": 5009,
+   "som": "",
+   "en": "Hold on a second, another load is coming up the",
+   "pt": "Espere um segundo, outra carga sobe pelo poço da"
+  },
+  {
+   "i": 175,
+   "n": 5010,
+   "som": "",
+   "en": "mineshaft. My god! What are they? They're swarming",
+   "pt": "mina. Meu Deus! O que são eles? Estão tomando em"
+  },
+  {
+   "i": 176,
+   "n": 5011,
+   "som": "",
+   "en": "our position! Send help! Repeat, this is check point 3",
+   "pt": "enxame a posição! Mandem ajuda! Repito, posto 3,"
+  },
+  {
+   "i": 177,
+   "n": 5012,
+   "som": "",
+   "en": "send he_",
+   "pt": "mandem_"
+  },
+  {
+   "i": 178,
+   "n": 5013,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 179,
+   "n": 6000,
+   "som": "",
+   "en": "The excavation is going according to schedule. Judging",
+   "pt": "A escavação segue dentro do cronograma. A julgar"
+  },
+  {
+   "i": 180,
+   "n": 6001,
+   "som": "",
+   "en": "by the old base blueprints, we should be reaching the",
+   "pt": "pelas plantas antigas da base, devemos chegar à área"
+  },
+  {
+   "i": 181,
+   "n": 6002,
+   "som": "",
+   "en": "vat area shortly. Increased levels of the FEV virus",
+   "pt": "dos tanques em breve. Há níveis elevados do vírus FEV"
+  },
+  {
+   "i": 182,
+   "n": 6003,
+   "som": "",
+   "en": "are present in both the air and soil samples we've",
+   "pt": "tanto nas amostras de ar quanto de solo que"
+  },
+  {
+   "i": 183,
+   "n": 6004,
+   "som": "",
+   "en": "taken. Luckily our suits filter out the virus. Tell",
+   "pt": "coletamos. Por sorte nossos trajes filtram o vírus."
+  },
+  {
+   "i": 184,
+   "n": 6005,
+   "som": "",
+   "en": "the members of the Enclave they should have a pure",
+   "pt": "Diga aos membros do Enclave que logo terão uma"
+  },
+  {
+   "i": 185,
+   "n": 6006,
+   "som": "",
+   "en": "sample of the mutagen soon.",
+   "pt": "amostra pura do mutagênico."
+  },
+  {
+   "i": 186,
+   "n": 6007,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 187,
+   "n": 6008,
+   "som": "",
+   "en": "Also, I've begun to notice some changes in the miners.",
+   "pt": "Também comecei a notar mudanças nos mineiros."
+  },
+  {
+   "i": 188,
+   "n": 6009,
+   "som": "",
+   "en": "They seem to be showing signs of increased strength,",
+   "pt": "Parecem mostrar sinais de mais força e vigor e uma"
+  },
+  {
+   "i": 189,
+   "n": 6010,
+   "som": "",
+   "en": "stamina and a slight change in skin tone; obvious",
+   "pt": "leve alteração no tom da pele; sinais óbvios de"
+  },
+  {
+   "i": 190,
+   "n": 6011,
+   "som": "",
+   "en": "signs of mutations by the FEV. The men are getting",
+   "pt": "mutação pelo FEV. Os homens estão ficando nervosos,"
+  },
+  {
+   "i": 191,
+   "n": 6012,
+   "som": "",
+   "en": "nervous, as they too have noticed the change. Although I've",
+   "pt": "pois também notaram a mudança. Embora eu tenha"
+  },
+  {
+   "i": 192,
+   "n": 6013,
+   "som": "",
+   "en": "increased the number of guards, I fear if the workers",
+   "pt": "aumentado os guardas, temo que, se os operários"
+  },
+  {
+   "i": 193,
+   "n": 6014,
+   "som": "",
+   "en": "completely mutate, we'll be vastly outnumbered. It is",
+   "pt": "sofrerem mutação total, seremos muito superados."
+  },
+  {
+   "i": 194,
+   "n": 6015,
+   "som": "",
+   "en": "my hope, that since we are using the local inhabitants",
+   "pt": "Espero que, como usamos os habitantes locais como"
+  },
+  {
+   "i": 195,
+   "n": 6016,
+   "som": "",
+   "en": "as a work force, full mutation won't occur",
+   "pt": "mão de obra, a mutação completa não ocorra, a menos"
+  },
+  {
+   "i": 196,
+   "n": 6017,
+   "som": "",
+   "en": "unless they are directly exposed (dipped) in a pure",
+   "pt": "que sejam expostos diretamente (mergulhados) numa"
+  },
+  {
+   "i": 197,
+   "n": 6018,
+   "som": "",
+   "en": "source or prolonged exposure to the virus occurs. As",
+   "pt": "fonte pura ou haja exposição prolongada ao vírus."
+  },
+  {
+   "i": 198,
+   "n": 6019,
+   "som": "",
+   "en": "you recall, minute amounts of the virus have been",
+   "pt": "Como você lembra, quantidades mínimas do vírus foram"
+  },
+  {
+   "i": 199,
+   "n": 6020,
+   "som": "",
+   "en": "detected throughout this region. Tests on subjects",
+   "pt": "detectadas em toda esta região. Testes em quem vive"
+  },
+  {
+   "i": 200,
+   "n": 6021,
+   "som": "",
+   "en": "living in this area have shown that they have built up",
+   "pt": "nesta área mostraram que desenvolveram tolerância"
+  },
+  {
+   "i": 201,
+   "n": 6022,
+   "som": "",
+   "en": "a tolerance to the FEV virus. However, I advise",
+   "pt": "ao vírus FEV. Contudo, recomendo cautela, pois a"
+  },
+  {
+   "i": 202,
+   "n": 6023,
+   "som": "",
+   "en": "caution since exposure to this level of the FEV virus",
+   "pt": "exposição a este nível do vírus FEV nunca entrou"
+  },
+  {
+   "i": 203,
+   "n": 6024,
+   "som": "",
+   "en": "was never entered into the calculations. I advise that",
+   "pt": "nos cálculos. Recomendo que preparem a entrada da"
+  },
+  {
+   "i": 204,
+   "n": 6025,
+   "som": "",
+   "en": "you rig the entrance to the base to collapse as soon",
+   "pt": "base para desabar assim que uma amostra pura for"
+  },
+  {
+   "i": 205,
+   "n": 6026,
+   "som": "",
+   "en": "as a pure sample is obtained. This will seal the",
+   "pt": "obtida. Isso vai trancar os mineiros expostos na base"
+  },
+  {
+   "i": 206,
+   "n": 6027,
+   "som": "",
+   "en": "exposed miners into the base and prevent unfriendlies",
+   "pt": "e impedir que gente hostil obtenha o vírus depois"
+  },
+  {
+   "i": 207,
+   "n": 6028,
+   "som": "",
+   "en": "from obtaining the virus once we are gone.",
+   "pt": "que formos embora."
+  },
+  {
+   "i": 208,
+   "n": 6029,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 209,
+   "n": 7000,
+   "som": "",
+   "en": "Sierra Army Depot - R & D",
+   "pt": "Sierra Army Depot - P & D"
+  },
+  {
+   "i": 210,
+   "n": 7001,
+   "som": "",
+   "en": "Attending Physician - Dr. H. Lector",
+   "pt": "Médico Responsável - Dr. H. Lector"
+  },
+  {
+   "i": 211,
+   "n": 7002,
+   "som": "",
+   "en": "Personal Log",
+   "pt": "Diário Pessoal"
+  },
+  {
+   "i": 212,
+   "n": 7003,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 213,
+   "n": 7004,
+   "som": "",
+   "en": "June 28, 2077",
+   "pt": "28 de junho de 2077"
+  },
+  {
+   "i": 214,
+   "n": 7005,
+   "som": "",
+   "en": "Today the boys in bio storage played a great joke on",
+   "pt": "Hoje a turma do biodepósito me pregou uma ótima"
+  },
+  {
+   "i": 215,
+   "n": 7006,
+   "som": "",
+   "en": "me. One of the little pranksters altered the",
+   "pt": "peça. Um dos engraçadinhos alterou os ajustes do"
+  },
+  {
+   "i": 216,
+   "n": 7007,
+   "som": "",
+   "en": "settings on my Vault-Tec automated organ extractor. ",
+   "pt": "meu extrator automático de órgãos da Vault-Tec. "
+  },
+  {
+   "i": 217,
+   "n": 7008,
+   "som": "",
+   "en": "Boy, was I surprised when Private Callow came out of ",
+   "pt": "Que surpresa quando o Soldado Callow saiu da sala "
+  },
+  {
+   "i": 218,
+   "n": 7009,
+   "som": "",
+   "en": "the operating room without a colon. Good thing he was",
+   "pt": "de cirurgia sem o cólon. Ainda bem que já estava"
+  },
+  {
+   "i": 219,
+   "n": 7010,
+   "som": "",
+   "en": "dead already or I'd be in trouble. I hardwired",
+   "pt": "morto, ou eu estaria encrencado. Programei a máquina"
+  },
+  {
+   "i": 220,
+   "n": 7011,
+   "som": "",
+   "en": "the machine to extract only brains so this wouldn't",
+   "pt": "para extrair só cérebros, para isso não se repetir."
+  },
+  {
+   "i": 221,
+   "n": 7012,
+   "som": "",
+   "en": "happen again.  I'll get them back for this.",
+   "pt": "Eles me pagam."
+  },
+  {
+   "i": 222,
+   "n": 7013,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 223,
+   "n": 7014,
+   "som": "",
+   "en": "June 29, 2077",
+   "pt": "29 de junho de 2077"
+  },
+  {
+   "i": 224,
+   "n": 7015,
+   "som": "",
+   "en": "I removed Private Callow's liver and cooked it.  I",
+   "pt": "Tirei o fígado do Soldado Callow e o cozinhei."
+  },
+  {
+   "i": 225,
+   "n": 7016,
+   "som": "",
+   "en": "then had it sent down to the boys in bio storage",
+   "pt": "Depois mandei para a turma do biodepósito com"
+  },
+  {
+   "i": 226,
+   "n": 7017,
+   "som": "",
+   "en": "with fava beans and a nice Chianti. They think it",
+   "pt": "favas e um belo Chianti. Eles acham que foi um"
+  },
+  {
+   "i": 227,
+   "n": 7018,
+   "som": "",
+   "en": "was a special thank you from the general for a job",
+   "pt": "agradecimento especial do general por um serviço"
+  },
+  {
+   "i": 228,
+   "n": 7019,
+   "som": "",
+   "en": "well done.  I love my job.",
+   "pt": "bem feito. Amo meu trabalho."
+  },
+  {
+   "i": 229,
+   "n": 7020,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 230,
+   "n": 7021,
+   "som": "",
+   "en": "June 30, 2077",
+   "pt": "30 de junho de 2077"
+  },
+  {
+   "i": 231,
+   "n": 7022,
+   "som": "",
+   "en": "I tried a new chem cocktail of Buffout and Psychos",
+   "pt": "Testei um novo coquetel de Anabol e Psycho num dos"
+  },
+  {
+   "i": 232,
+   "n": 7023,
+   "som": "",
+   "en": "on one of my patients and mixed with some special",
+   "pt": "meus pacientes, misturado com uns aditivos especiais"
+  },
+  {
+   "i": 233,
+   "n": 7024,
+   "som": "",
+   "en": "enhancers I've been toying with. The results were",
+   "pt": "com que venho brincando. Os resultados foram"
+  },
+  {
+   "i": 234,
+   "n": 7025,
+   "som": "",
+   "en": "promising, if not messy.  The subject became very",
+   "pt": "promissores, ainda que sujos. O paciente ficou muito"
+  },
+  {
+   "i": 235,
+   "n": 7026,
+   "som": "",
+   "en": "violent and managed to break out of his room.",
+   "pt": "violento e conseguiu sair do quarto. Por sorte, os"
+  },
+  {
+   "i": 236,
+   "n": 7027,
+   "som": "",
+   "en": "Luckily, the new security robots were in place",
+   "pt": "novos robôs de segurança estavam a postos e"
+  },
+  {
+   "i": 237,
+   "n": 7028,
+   "som": "",
+   "en": "and managed to subdue him.  I'll have",
+   "pt": "conseguiram dominá-lo. Vou pedir à manutenção que"
+  },
+  {
+   "i": 238,
+   "n": 7029,
+   "som": "",
+   "en": "maintenance come down and replace that door.",
+   "pt": "venha trocar aquela porta."
+  },
+  {
+   "i": 239,
+   "n": 7030,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 240,
+   "n": 7031,
+   "som": "",
+   "en": "July 1, 2077",
+   "pt": "1 de julho de 2077"
+  },
+  {
+   "i": 241,
+   "n": 7032,
+   "som": "",
+   "en": "My favorite experiment died.  I've been feeding",
+   "pt": "Minha cobaia favorita morreu. Eu vinha dando a ele"
+  },
+  {
+   "i": 242,
+   "n": 7033,
+   "som": "",
+   "en": "him a steady diet of Mentats mixed with my",
+   "pt": "uma dieta constante de Mentats misturados com meus"
+  },
+  {
+   "i": 243,
+   "n": 7034,
+   "som": "",
+   "en": "special enhancers.  He went from an IQ of 39 to",
+   "pt": "aditivos especiais. Ele foi de um QI de 39 para um"
+  },
+  {
+   "i": 244,
+   "n": 7035,
+   "som": "",
+   "en": "an IQ of 200 in just a few weeks.  I am saddened",
+   "pt": "QI de 200 em poucas semanas. Estou triste, pois era"
+  },
+  {
+   "i": 245,
+   "n": 7036,
+   "som": "",
+   "en": "since he was one of the few people I could",
+   "pt": "uma das poucas pessoas com quem eu conseguia mesmo"
+  },
+  {
+   "i": 246,
+   "n": 7037,
+   "som": "",
+   "en": "really talk to.  He will be sorely missed.",
+   "pt": "conversar. Vai fazer muita falta."
+  },
+  {
+   "i": 247,
+   "n": 7038,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 248,
+   "n": 7039,
+   "som": "",
+   "en": "July 5, 2077",
+   "pt": "5 de julho de 2077"
+  },
+  {
+   "i": 249,
+   "n": 7040,
+   "som": "",
+   "en": "We think the new cybernetic brain is finally",
+   "pt": "Achamos que o novo cérebro cibernético enfim está"
+  },
+  {
+   "i": 250,
+   "n": 7041,
+   "som": "",
+   "en": "ready.  We have to run some more tests, but it",
+   "pt": "pronto. Temos de fazer mais testes, mas parece"
+  },
+  {
+   "i": 251,
+   "n": 7042,
+   "som": "",
+   "en": "looks promising.",
+   "pt": "promissor."
+  },
+  {
+   "i": 252,
+   "n": 7043,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 253,
+   "n": 7044,
+   "som": "",
+   "en": "July 6, 2077",
+   "pt": "6 de julho de 2077"
+  },
+  {
+   "i": 254,
+   "n": 7045,
+   "som": "",
+   "en": "Robotics isn't happy that their precious",
+   "pt": "O pessoal da Robótica não gostou de o precioso"
+  },
+  {
+   "i": 255,
+   "n": 7046,
+   "som": "",
+   "en": "computer is being modified to run the base's",
+   "pt": "computador deles ser modificado para cuidar da"
+  },
+  {
+   "i": 256,
+   "n": 7047,
+   "som": "",
+   "en": "security for the evacuation.  I can't say I'm",
+   "pt": "segurança da base na evacuação. Não posso dizer que"
+  },
+  {
+   "i": 257,
+   "n": 7048,
+   "som": "",
+   "en": "happy either, since Skynet has been invaluable",
+   "pt": "também goste, já que a Skynet foi inestimável no"
+  },
+  {
+   "i": 258,
+   "n": 7049,
+   "som": "",
+   "en": "in the development of the new cybernetic brain.",
+   "pt": "desenvolvimento do novo cérebro cibernético."
+  },
+  {
+   "i": 259,
+   "n": 7050,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 260,
+   "n": 7051,
+   "som": "",
+   "en": "July 9, 2077",
+   "pt": "9 de julho de 2077"
+  },
+  {
+   "i": 261,
+   "n": 7052,
+   "som": "",
+   "en": "The evacuation has been moved up. What rotten",
+   "pt": "A evacuação foi antecipada. Que hora péssima."
+  },
+  {
+   "i": 262,
+   "n": 7053,
+   "som": "",
+   "en": "timing. We were just about to start on the",
+   "pt": "Íamos justamente começar a instalação do novo"
+  },
+  {
+   "i": 263,
+   "n": 7054,
+   "som": "",
+   "en": "installation of the new cybernetic brain. They",
+   "pt": "cérebro cibernético. Dizem que a evacuação é"
+  },
+  {
+   "i": 264,
+   "n": 7055,
+   "som": "",
+   "en": "say the evacuation is temporary, so I'll get",
+   "pt": "temporária, então vou poder continuar a pesquisa"
+  },
+  {
+   "i": 265,
+   "n": 7056,
+   "som": "",
+   "en": "to continue my research when I come back.  This",
+   "pt": "quando voltar. Este provavelmente será meu último"
+  },
+  {
+   "i": 266,
+   "n": 7057,
+   "som": "",
+   "en": "will probably be my last log for some time,",
+   "pt": "registro por um tempo, pois estarei ocupado"
+  },
+  {
+   "i": 267,
+   "n": 7058,
+   "som": "",
+   "en": "since I will be busy gathering up as much of my",
+   "pt": "juntando o máximo possível da minha"
+  },
+  {
+   "i": 268,
+   "n": 7059,
+   "som": "",
+   "en": "research as possible.",
+   "pt": "pesquisa."
+  },
+  {
+   "i": 269,
+   "n": 7060,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 270,
+   "n": 8000,
+   "som": "",
+   "en": "July 5, 2077",
+   "pt": "5 de julho de 2077"
+  },
+  {
+   "i": 271,
+   "n": 8001,
+   "som": "",
+   "en": "Sierra Army Depot - Infirmary",
+   "pt": "Sierra Army Depot - Enfermaria"
+  },
+  {
+   "i": 272,
+   "n": 8002,
+   "som": "",
+   "en": "Attending Physician - Dr. Solomon",
+   "pt": "Médico Responsável - Dr. Solomon"
+  },
+  {
+   "i": 273,
+   "n": 8003,
+   "som": "",
+   "en": "Subject - Corporal Dixon",
+   "pt": "Paciente - Cabo Dixon"
+  },
+  {
+   "i": 274,
+   "n": 8004,
+   "som": "",
+   "en": "Accident Report # 8332-523D",
+   "pt": "Relatório de Acidente # 8332-523D"
+  },
+  {
+   "i": 275,
+   "n": 8005,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 276,
+   "n": 8006,
+   "som": "",
+   "en": "Subject was attempting to arm an attack mine in",
+   "pt": "O paciente tentava armar uma mina de ataque no"
+  },
+  {
+   "i": 277,
+   "n": 8007,
+   "som": "",
+   "en": "storage bay as part of Sierra Army Depot's",
+   "pt": "compartimento de armazenagem, como parte das defesas"
+  },
+  {
+   "i": 278,
+   "n": 8008,
+   "som": "",
+   "en": "evacuation defenses.  Mine detonated prematurely",
+   "pt": "de evacuação do Sierra Depot. A mina detonou antes"
+  },
+  {
+   "i": 279,
+   "n": 8009,
+   "som": "",
+   "en": "severely injuring Corporal Dixon and General",
+   "pt": "da hora, ferindo gravemente o Cabo Dixon e o General"
+  },
+  {
+   "i": 280,
+   "n": 8010,
+   "som": "",
+   "en": "Clifton.  Corporal Dixon suffered severe",
+   "pt": "Clifton. O Cabo Dixon sofreu lacerações severas nas"
+  },
+  {
+   "i": 281,
+   "n": 8011,
+   "som": "",
+   "en": "lacerations to hands, chest and facial area.",
+   "pt": "mãos, no peito e na área facial. A mão direita foi"
+  },
+  {
+   "i": 282,
+   "n": 8012,
+   "som": "",
+   "en": "The entire right hand was completely severed",
+   "pt": "completamente decepada e não conseguimos localizar o"
+  },
+  {
+   "i": 283,
+   "n": 8013,
+   "som": "",
+   "en": "and we were unable to locate the missing",
+   "pt": "apêndice perdido. Perfurações severas no peito e"
+  },
+  {
+   "i": 284,
+   "n": 8014,
+   "som": "",
+   "en": "appendage. Severe puncture wounds to the chest",
+   "pt": "no rosto exigiram extensa cirurgia de reparo."
+  },
+  {
+   "i": 285,
+   "n": 8015,
+   "som": "",
+   "en": "and face area required extensive surgery to",
+   "pt": "Foram removidos 32 fragmentos de mina ao todo."
+  },
+  {
+   "i": 286,
+   "n": 8016,
+   "som": "",
+   "en": "repair. 32 mine fragments were removed in all.",
+   "pt": "O olho direito foi danificado sem conserto. Foi"
+  },
+  {
+   "i": 287,
+   "n": 8017,
+   "som": "",
+   "en": "Right eye was damaged beyond repair.  Surgery",
+   "pt": "feita uma cirurgia para remover o olho direito do"
+  },
+  {
+   "i": 288,
+   "n": 8018,
+   "som": "",
+   "en": "was performed to remove Corporal Dixon's right",
+   "pt": "Cabo Dixon. Esperamos que, colocando o olho"
+  },
+  {
+   "i": 289,
+   "n": 8019,
+   "som": "",
+   "en": "eye. It is our hope that by placing the",
+   "pt": "danificado, mas vivo, num novo"
+  },
+  {
+   "i": 290,
+   "n": 8020,
+   "som": "",
+   "en": "damaged, but living eye in a new experimental",
+   "pt": "gel experimental Biomed, o olho"
+  },
+  {
+   "i": 291,
+   "n": 8021,
+   "som": "",
+   "en": "Biomed gel, the eye might be able to",
+   "pt": "consiga se regenerar. Com sorte,"
+  },
+  {
+   "i": 292,
+   "n": 8022,
+   "som": "",
+   "en": "regenerate itself. Hopefully we will be",
+   "pt": "poderemos reimplantá-lo mais tarde."
+  },
+  {
+   "i": 293,
+   "n": 8023,
+   "som": "",
+   "en": "able to reattach the eye at a later date.",
+   "pt": "Este gel experimental Biomed mostra"
+  },
+  {
+   "i": 294,
+   "n": 8024,
+   "som": "",
+   "en": "This experimental Biomed gel shows great",
+   "pt": "grande potencial de estimular o"
+  },
+  {
+   "i": 295,
+   "n": 8025,
+   "som": "",
+   "en": "promise in stimulating growth in living cells.",
+   "pt": "crescimento em células vivas. É"
+  },
+  {
+   "i": 296,
+   "n": 8026,
+   "som": "",
+   "en": "It is however unfortunate to test this new gel",
+   "pt": "uma pena, porém, testar este novo"
+  },
+  {
+   "i": 297,
+   "n": 8027,
+   "som": "",
+   "en": "under such circumstances.",
+   "pt": "gel em tais circunstâncias."
+  },
+  {
+   "i": 298,
+   "n": 8028,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 299,
+   "n": 9000,
+   "som": "",
+   "en": "June 9, 2077",
+   "pt": "9 de junho de 2077"
+  },
+  {
+   "i": 300,
+   "n": 9001,
+   "som": "",
+   "en": "Priority Release",
+   "pt": "Divulgação Prioritária"
+  },
+  {
+   "i": 301,
+   "n": 9002,
+   "som": "",
+   "en": "General Posting",
+   "pt": "Aviso Geral"
+  },
+  {
+   "i": 302,
+   "n": 9003,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 303,
+   "n": 9004,
+   "som": "",
+   "en": "Notice to all personnel. Evacuation of Sierra",
+   "pt": "Aviso a todo o pessoal. A evacuação do Sierra"
+  },
+  {
+   "i": 304,
+   "n": 9005,
+   "som": "",
+   "en": "Army Depot has been advanced 1 week.",
+   "pt": "Army Depot foi antecipada em 1 semana."
+  },
+  {
+   "i": 305,
+   "n": 9006,
+   "som": "",
+   "en": "Installation of security and defense measures",
+   "pt": "A instalação das medidas de segurança e defesa"
+  },
+  {
+   "i": 306,
+   "n": 9007,
+   "som": "",
+   "en": "must be completed by then.  All personnel must",
+   "pt": "deve estar concluída até lá. Todo o pessoal deve"
+  },
+  {
+   "i": 307,
+   "n": 9008,
+   "som": "",
+   "en": "check in with section chiefs for revised",
+   "pt": "se apresentar aos chefes de seção para receber"
+  },
+  {
+   "i": 308,
+   "n": 9009,
+   "som": "",
+   "en": "orders. During this time, security will be",
+   "pt": "ordens revisadas. Nesse período, a segurança será"
+  },
+  {
+   "i": 309,
+   "n": 9010,
+   "som": "",
+   "en": "be strictly enforced; ID badges must be worn",
+   "pt": "aplicada com rigor; crachás devem ser usados"
+  },
+  {
+   "i": 310,
+   "n": 9011,
+   "som": "",
+   "en": "at all times.",
+   "pt": "o tempo todo."
+  },
+  {
+   "i": 311,
+   "n": 9012,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 312,
+   "n": 9013,
+   "som": "",
+   "en": "By order of General Clifton",
+   "pt": "Por ordem do General Clifton"
+  },
+  {
+   "i": 313,
+   "n": 9014,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 314,
+   "n": 10000,
+   "som": "",
+   "en": "Sierra Army Depot",
+   "pt": "Sierra Army Depot"
+  },
+  {
+   "i": 315,
+   "n": 10001,
+   "som": "",
+   "en": "Mission Statement 1942 - 1991",
+   "pt": "Declaração de Missão 1942 - 1991"
+  },
+  {
+   "i": 316,
+   "n": 10002,
+   "som": "",
+   "en": "Store and maintain a defensive supply of military ordnance.",
+   "pt": "Armazenar e manter um suprimento defensivo de material militar."
+  },
+  {
+   "i": 317,
+   "n": 10003,
+   "som": "",
+   "en": "In the event of an invasion Sierra Army Depot is to lend ",
+   "pt": "Em caso de invasão, o Sierra Army Depot deve dar "
+  },
+  {
+   "i": 318,
+   "n": 10004,
+   "som": "",
+   "en": "support to neighboring military bases ensuring they are",
+   "pt": "apoio às bases militares vizinhas, garantindo que"
+  },
+  {
+   "i": 319,
+   "n": 10005,
+   "som": "",
+   "en": "properly supplied and equipped.",
+   "pt": "estejam devidamente abastecidas e equipadas."
+  },
+  {
+   "i": 320,
+   "n": 10006,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 321,
+   "n": 10007,
+   "som": "",
+   "en": "Sierra Army Depot",
+   "pt": "Sierra Army Depot"
+  },
+  {
+   "i": 322,
+   "n": 10008,
+   "som": "",
+   "en": "Mission Statement 1992 - 2050",
+   "pt": "Declaração de Missão 1992 - 2050"
+  },
+  {
+   "i": 323,
+   "n": 10009,
+   "som": "",
+   "en": "Responsible for the demilitarization of stores of surplus",
+   "pt": "Responsável pela desmilitarização dos estoques"
+  },
+  {
+   "i": 324,
+   "n": 10010,
+   "som": "",
+   "en": "ammunition that have been deemed unfit or obsolete for",
+   "pt": "excedentes de munição considerados impróprios ou"
+  },
+  {
+   "i": 325,
+   "n": 10011,
+   "som": "",
+   "en": "military purposes. This mission is to be overseen by the",
+   "pt": "obsoletos para fins militares. Missão supervisionada"
+  },
+  {
+   "i": 326,
+   "n": 10012,
+   "som": "",
+   "en": "Industrial Operations Command (IOC) in cooperation with ",
+   "pt": "pelo Comando de Operações Industriais (IOC), em "
+  },
+  {
+   "i": 327,
+   "n": 10013,
+   "som": "",
+   "en": "the Environmental Protection Agency (EPA), providing a ",
+   "pt": "cooperação com a Agência de Proteção Ambiental (EPA), "
+  },
+  {
+   "i": 328,
+   "n": 10014,
+   "som": "",
+   "en": "greener cleaner way to dispose of military ordnance.",
+   "pt": "para um descarte mais verde e limpo do material."
+  },
+  {
+   "i": 329,
+   "n": 10015,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 330,
+   "n": 10016,
+   "som": "",
+   "en": "Sierra Army Depot",
+   "pt": "Sierra Army Depot"
+  },
+  {
+   "i": 331,
+   "n": 10017,
+   "som": "",
+   "en": "Mission Statement 2050 - 2076",
+   "pt": "Declaração de Missão 2050 - 2076"
+  },
+  {
+   "i": 332,
+   "n": 10018,
+   "som": "",
+   "en": "CLASSIFIED",
+   "pt": "SIGILOSO"
+  },
+  {
+   "i": 333,
+   "n": 10019,
+   "som": "",
+   "en": "Level 5 Clearance Required",
+   "pt": "Exige Autorização de Nível 5"
+  },
+  {
+   "i": 334,
+   "n": 10020,
+   "som": "",
+   "en": "Base is to be refurbished with the latest in technology ",
+   "pt": "A base será reformada com o que há de mais novo em "
+  },
+  {
+   "i": 335,
+   "n": 10021,
+   "som": "",
+   "en": "and is to be used as a secret research installation for ",
+   "pt": "tecnologia e usada como centro secreto de pesquisa "
+  },
+  {
+   "i": 336,
+   "n": 10022,
+   "som": "",
+   "en": "developing and testing robotic, biological and conventional",
+   "pt": "para desenvolver e testar armas robóticas, biológicas e"
+  },
+  {
+   "i": 337,
+   "n": 10023,
+   "som": "",
+   "en": "weapons.",
+   "pt": "comuns."
+  },
+  {
+   "i": 338,
+   "n": 10024,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 339,
+   "n": 10025,
+   "som": "",
+   "en": "Sierra Army Depot",
+   "pt": "Sierra Army Depot"
+  },
+  {
+   "i": 340,
+   "n": 10026,
+   "som": "",
+   "en": "Mission Statement 2077",
+   "pt": "Declaração de Missão 2077"
+  },
+  {
+   "i": 341,
+   "n": 10027,
+   "som": "",
+   "en": "Due to trained personnel shortage, Sierra Army Depot is ",
+   "pt": "Devido à falta de pessoal treinado, o Sierra "
+  },
+  {
+   "i": 342,
+   "n": 10028,
+   "som": "",
+   "en": "to be modified into an automated defense base. All ",
+   "pt": "Army Depot será convertido em base de defesa "
+  },
+  {
+   "i": 343,
+   "n": 10029,
+   "som": "",
+   "en": "personnel to be relocated to neighboring installations or ",
+   "pt": "automatizada. Todo o pessoal será realocado para "
+  },
+  {
+   "i": 344,
+   "n": 10030,
+   "som": "",
+   "en": "sent to the front line. ",
+   "pt": "instalações vizinhas ou enviado à linha de frente. "
+  },
+  {
+   "i": 345,
+   "n": 10031,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 346,
+   "n": 11000,
+   "som": "",
+   "en": "Galaxy News Network",
+   "pt": "Galaxy News Network"
+  },
+  {
+   "i": 347,
+   "n": 11001,
+   "som": "",
+   "en": "Transcript of Broadcast January 11, 2073",
+   "pt": "Transcrição da Transmissão de 11 de janeiro de 2073"
+  },
+  {
+   "i": 348,
+   "n": 11002,
+   "som": "",
+   "en": "Today's top story on GNN. In a financial coup,",
+   "pt": "A notícia principal de hoje na GNN. Num golpe"
+  },
+  {
+   "i": 349,
+   "n": 11003,
+   "som": "",
+   "en": "the US managed to be the first to tap the world's",
+   "pt": "financeiro, os EUA conseguiram ser os primeiros a"
+  },
+  {
+   "i": 350,
+   "n": 11004,
+   "som": "",
+   "en": "last remaining supply of oil. Until recently this",
+   "pt": "explorar a última reserva de petróleo do mundo. Até"
+  },
+  {
+   "i": 351,
+   "n": 11005,
+   "som": "",
+   "en": "reserve of oil was thought to be unattainable",
+   "pt": "há pouco, achava-se que essa reserva era"
+  },
+  {
+   "i": 352,
+   "n": 11006,
+   "som": "",
+   "en": "due to the deposit being located thousands",
+   "pt": "inalcançável, por o depósito ficar milhares de"
+  },
+  {
+   "i": 353,
+   "n": 11007,
+   "som": "",
+   "en": "of feet beneath the surface of the Pacific Ocean.",
+   "pt": "pés abaixo da superfície do Oceano Pacífico."
+  },
+  {
+   "i": 354,
+   "n": 11008,
+   "som": "",
+   "en": "With the world's supply of oil nearing depletion,",
+   "pt": "Com o petróleo do mundo perto de se esgotar,"
+  },
+  {
+   "i": 355,
+   "n": 11009,
+   "som": "",
+   "en": "a race to be the first to create a method to",
+   "pt": "começou uma corrida para criar um método de"
+  },
+  {
+   "i": 356,
+   "n": 11010,
+   "som": "",
+   "en": "extract this deposit ensued. We at the GNN",
+   "pt": "extrair o depósito. Nós, da GNN, temos orgulho de"
+  },
+  {
+   "i": 357,
+   "n": 11011,
+   "som": "",
+   "en": "are proud to announce that US is the first to do",
+   "pt": "anunciar que os EUA foram os primeiros a"
+  },
+  {
+   "i": 358,
+   "n": 11012,
+   "som": "",
+   "en": "so and thus claim the oil as property of the United",
+   "pt": "conseguir e, assim, declaram o petróleo propriedade"
+  },
+  {
+   "i": 359,
+   "n": 11013,
+   "som": "",
+   "en": "States. Way to go US!",
+   "pt": "dos Estados Unidos. Mandou bem, EUA!"
+  },
+  {
+   "i": 360,
+   "n": 11014,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 361,
+   "n": 11015,
+   "som": "",
+   "en": "China cries foul as news of the success circulates",
+   "pt": "A China protesta enquanto a notícia do sucesso"
+  },
+  {
+   "i": 362,
+   "n": 11016,
+   "som": "",
+   "en": "around the globe. According to President Xin of ",
+   "pt": "circula pelo globo. Segundo o Presidente Xin, da "
+  },
+  {
+   "i": 363,
+   "n": 11017,
+   "som": "",
+   "en": "China, their drilling platform project was scheduled",
+   "pt": "China, o projeto de plataforma chinês estava previsto"
+  },
+  {
+   "i": 364,
+   "n": 11018,
+   "som": "",
+   "en": "for completion months before the US project, however",
+   "pt": "para terminar meses antes do americano; porém, a"
+  },
+  {
+   "i": 365,
+   "n": 11019,
+   "som": "",
+   "en": "the Chinese platform had a string of unfortunate",
+   "pt": "plataforma chinesa teve uma série de acidentes"
+  },
+  {
+   "i": 366,
+   "n": 11020,
+   "som": "",
+   "en": "accidents delaying their project significantly.",
+   "pt": "infelizes que atrasaram muito o projeto."
+  },
+  {
+   "i": 367,
+   "n": 11021,
+   "som": "",
+   "en": "President Xin is also quoted in saying that he has",
+   "pt": "O Presidente Xin também é citado dizendo que tem"
+  },
+  {
+   "i": 368,
+   "n": 11022,
+   "som": "",
+   "en": "definitive proof that the US was behind the sabotage",
+   "pt": "provas definitivas de que os EUA sabotaram a"
+  },
+  {
+   "i": 369,
+   "n": 11023,
+   "som": "",
+   "en": "of their oil platform and formally requests that an",
+   "pt": "plataforma e pede formalmente que um painel"
+  },
+  {
+   "i": 370,
+   "n": 11024,
+   "som": "",
+   "en": "international panel be appointed to investigate.",
+   "pt": "internacional seja nomeado para investigar."
+  },
+  {
+   "i": 371,
+   "n": 11025,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 372,
+   "n": 11026,
+   "som": "",
+   "en": "In other news, riots rock the nation as",
+   "pt": "Em outras notícias, tumultos abalam o país com o"
+  },
+  {
+   "i": 373,
+   "n": 11027,
+   "som": "",
+   "en": "gasoline prices skyrocket to all time highs. Records",
+   "pt": "preço da gasolina batendo recordes históricos."
+  },
+  {
+   "i": 374,
+   "n": 11028,
+   "som": "",
+   "en": "were broken as the price of gas surpassed the current",
+   "pt": "O preço da gasolina superou a cotação atual do"
+  },
+  {
+   "i": 375,
+   "n": 11029,
+   "som": "",
+   "en": "rate of gold bullion.",
+   "pt": "ouro em barra."
+  },
+  {
+   "i": 376,
+   "n": 11030,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 377,
+   "n": 11031,
+   "som": "",
+   "en": "Here at home, the winter temperature is a chilly ",
+   "pt": "Por aqui, a temperatura de inverno é um friozinho de "
+  },
+  {
+   "i": 378,
+   "n": 11032,
+   "som": "",
+   "en": "100-110F with lows reaching a freezing 90F along",
+   "pt": "100-110F, com mínimas de gelar de 90F no litoral."
+  },
+  {
+   "i": 379,
+   "n": 11033,
+   "som": "",
+   "en": "the coast. Dress warmly today!",
+   "pt": "Agasalhe-se bem hoje!"
+  },
+  {
+   "i": 380,
+   "n": 11034,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 381,
+   "n": 11035,
+   "som": "",
+   "en": "Galaxy News Network",
+   "pt": "Galaxy News Network"
+  },
+  {
+   "i": 382,
+   "n": 11036,
+   "som": "",
+   "en": "Transcript of Broadcast June 24, 2074",
+   "pt": "Transcrição da Transmissão de 24 de junho de 2074"
+  },
+  {
+   "i": 383,
+   "n": 11037,
+   "som": "",
+   "en": "Negotiations between the US and other world powers",
+   "pt": "As negociações entre os EUA e outras potências"
+  },
+  {
+   "i": 384,
+   "n": 11038,
+   "som": "",
+   "en": "has come to a dramatic end, with the President walking",
+   "pt": "chegaram a um fim dramático, com o Presidente"
+  },
+  {
+   "i": 385,
+   "n": 11039,
+   "som": "",
+   "en": "out of oil talks with the other world powers. After a",
+   "pt": "abandonando as conversas sobre petróleo. Após um"
+  },
+  {
+   "i": 386,
+   "n": 11040,
+   "som": "",
+   "en": "much heated debate, the President stormed out of the",
+   "pt": "debate acalorado, o Presidente saiu furioso da"
+  },
+  {
+   "i": 387,
+   "n": 11041,
+   "som": "",
+   "en": "meeting and declared that the last known supply of",
+   "pt": "reunião e declarou que a última reserva conhecida de"
+  },
+  {
+   "i": 388,
+   "n": 11042,
+   "som": "",
+   "en": "petroleum will be used exclusively by the US and the",
+   "pt": "petróleo será usada só pelos EUA, que não venderão"
+  },
+  {
+   "i": 389,
+   "n": 11043,
+   "som": "",
+   "en": "US will not sell or trade any oil to outside parties.",
+   "pt": "nem trocarão petróleo com gente de fora."
+  },
+  {
+   "i": 390,
+   "n": 11044,
+   "som": "",
+   "en": "Threats of UN sanctions fall on deaf ears.",
+   "pt": "Ameaças de sanções da ONU caem em ouvidos surdos."
+  },
+  {
+   "i": 391,
+   "n": 11045,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 392,
+   "n": 11046,
+   "som": "",
+   "en": "Industry screeches to a halt across the globe as oil",
+   "pt": "A indústria para com um tranco no mundo todo, com o"
+  },
+  {
+   "i": 393,
+   "n": 11047,
+   "som": "",
+   "en": "reserves are depleted. The cries of the desperate,",
+   "pt": "fim das reservas de petróleo. Já os apelos dos"
+  },
+  {
+   "i": 394,
+   "n": 11048,
+   "som": "",
+   "en": "however, do not fall upon deaf ears as exports from",
+   "pt": "desesperados não caem em ouvidos surdos: as vendas"
+  },
+  {
+   "i": 395,
+   "n": 11049,
+   "som": "",
+   "en": "the US increase twentyfold despite UN sanctions. The",
+   "pt": "dos EUA aumentam vinte vezes, apesar das sanções da"
+  },
+  {
+   "i": 396,
+   "n": 11050,
+   "som": "",
+   "en": "US economy is seeing it's greatest growth since the",
+   "pt": "ONU. A economia americana cresce como não se via"
+  },
+  {
+   "i": 397,
+   "n": 11051,
+   "som": "",
+   "en": "Reagan Era.",
+   "pt": "desde Reagan."
+  },
+  {
+   "i": 398,
+   "n": 11052,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 399,
+   "n": 11053,
+   "som": "",
+   "en": "Galaxy News Network",
+   "pt": "Galaxy News Network"
+  },
+  {
+   "i": 400,
+   "n": 11054,
+   "som": "",
+   "en": "Transcript of Broadcast February 14, 2075",
+   "pt": "Transcrição da Transmissão de 14 de fevereiro de 2075"
+  },
+  {
+   "i": 401,
+   "n": 11055,
+   "som": "",
+   "en": "History was made today as Canada, by popular demand",
+   "pt": "Fez-se história hoje: o Canadá, a pedido popular de"
+  },
+  {
+   "i": 402,
+   "n": 11056,
+   "som": "",
+   "en": "of its citizens, agreed to be annexed by the US.",
+   "pt": "seus cidadãos, aceitou ser anexado pelos EUA."
+  },
+  {
+   "i": 403,
+   "n": 11057,
+   "som": "",
+   "en": "The President is quoted as saying, \"Canada is one of",
+   "pt": "O Presidente teria dito: \"O Canadá é uma das maiores"
+  },
+  {
+   "i": 404,
+   "n": 11058,
+   "som": "",
+   "en": "the world's greatest sources of hockey players\" and will",
+   "pt": "fontes de jogadores de hóquei do mundo\" e será uma"
+  },
+  {
+   "i": 405,
+   "n": 11059,
+   "som": "",
+   "en": "be a welcome addition to the U.S. In return, sources say",
+   "pt": "bem-vinda adição aos EUA. Em troca, fontes dizem que"
+  },
+  {
+   "i": 406,
+   "n": 11060,
+   "som": "",
+   "en": "Canada will receive a full 10% of the world's remaining",
+   "pt": "o Canadá receberá 10% cheios do petróleo restante do"
+  },
+  {
+   "i": 407,
+   "n": 11061,
+   "som": "",
+   "en": "supply of oil, controlled exclusively by the US, as well",
+   "pt": "mundo, controlado só pelos EUA, e terá redução de 50%"
+  },
+  {
+   "i": 408,
+   "n": 11062,
+   "som": "",
+   "en": "as a 50% reduction in taxes since they now fall under US",
+   "pt": "nos impostos, já que passa a seguir as leis fiscais dos"
+  },
+  {
+   "i": 409,
+   "n": 11063,
+   "som": "",
+   "en": "tax laws.",
+   "pt": "americanos."
+  },
+  {
+   "i": 410,
+   "n": 11064,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 411,
+   "n": 11065,
+   "som": "",
+   "en": "In sports today, the Little Rock Saints and the Anaheim",
+   "pt": "No esporte de hoje, o Little Rock Saints e o Anaheim"
+  },
+  {
+   "i": 412,
+   "n": 11066,
+   "som": "",
+   "en": "Jets battled it out at Super Bowl CXII. It was a real",
+   "pt": "Jets se enfrentaram no Super Bowl CXII. Foi de roer"
+  },
+  {
+   "i": 413,
+   "n": 11067,
+   "som": "",
+   "en": "nail-biter, but J. Montana IV managed to save the day",
+   "pt": "as unhas, mas J. Montana IV salvou o dia correndo com"
+  },
+  {
+   "i": 414,
+   "n": 11068,
+   "som": "",
+   "en": "by running the ball all the way from the 5 yard line",
+   "pt": "a bola desde a linha de 5 jardas até marcar o"
+  },
+  {
+   "i": 415,
+   "n": 11069,
+   "som": "",
+   "en": "to score the winning touch down during the final seconds",
+   "pt": "touchdown da vitória nos segundos finais"
+  },
+  {
+   "i": 416,
+   "n": 11070,
+   "som": "",
+   "en": "of the game. The final score 95 - 90. The Anaheim",
+   "pt": "do jogo. Placar final: 95 a 90. O Anaheim"
+  },
+  {
+   "i": 417,
+   "n": 11071,
+   "som": "",
+   "en": "Jets win Super Bowl CXII.",
+   "pt": "Jets vence o Super Bowl CXII."
+  },
+  {
+   "i": 418,
+   "n": 11072,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 419,
+   "n": 11073,
+   "som": "",
+   "en": "Galaxy News Network",
+   "pt": "Galaxy News Network"
+  },
+  {
+   "i": 420,
+   "n": 11074,
+   "som": "",
+   "en": "Transcript of Broadcast February 15, 2075",
+   "pt": "Transcrição da Transmissão de 15 de fevereiro de 2075"
+  },
+  {
+   "i": 421,
+   "n": 11075,
+   "som": "",
+   "en": "In a stunning display of solidarity, the House of",
+   "pt": "Numa impressionante demonstração de união, a Câmara"
+  },
+  {
+   "i": 422,
+   "n": 11076,
+   "som": "",
+   "en": "Representatives and Congress both voted unanimously to",
+   "pt": "e o Congresso votaram por unanimidade o impeachment"
+  },
+  {
+   "i": 423,
+   "n": 11077,
+   "som": "",
+   "en": "impeach the President for jaywalking. Both houses stated",
+   "pt": "do Presidente por atravessar fora da faixa. As duas"
+  },
+  {
+   "i": 424,
+   "n": 11078,
+   "som": "",
+   "en": "that the President is not above the law and should have",
+   "pt": "casas disseram que ele não está acima da lei e devia"
+  },
+  {
+   "i": 425,
+   "n": 11079,
+   "som": "",
+   "en": "known better than to jaywalk. Both sides deny this had",
+   "pt": "saber que não se faz isso. Os dois lados negam que"
+  },
+  {
+   "i": 426,
+   "n": 11080,
+   "som": "",
+   "en": "anything to do with the recent annexation of Canada.",
+   "pt": "tenha a ver com a anexação do Canadá."
+  },
+  {
+   "i": 427,
+   "n": 11081,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 428,
+   "n": 11082,
+   "som": "",
+   "en": "Galaxy News Network",
+   "pt": "Galaxy News Network"
+  },
+  {
+   "i": 429,
+   "n": 11083,
+   "som": "",
+   "en": "Transcript of Broadcast March 30, 2076",
+   "pt": "Transcrição da Transmissão de 30 de março de 2076"
+  },
+  {
+   "i": 430,
+   "n": 11084,
+   "som": "",
+   "en": "Today the President ordered the Pacific Fleet to the",
+   "pt": "Hoje o Presidente mandou a Frota do Pacífico"
+  },
+  {
+   "i": 431,
+   "n": 11085,
+   "som": "",
+   "en": "Poseidon deep sea oil derrick located at a secret ",
+   "pt": "para a plataforma de petróleo Poseidon, num local "
+  },
+  {
+   "i": 432,
+   "n": 11086,
+   "som": "",
+   "en": "location out in the Pacific. He cited concerns over that",
+   "pt": "secreto no oceano. Alegou que os exercícios da"
+  },
+  {
+   "i": 433,
+   "n": 11087,
+   "som": "",
+   "en": "military exercises staged by the Chinese fleet are",
+   "pt": "frota chinesa estavam \"perto demais das nossas"
+  },
+  {
+   "i": 434,
+   "n": 11088,
+   "som": "",
+   "en": "\"unacceptably close to our strategic oil reserves.\"",
+   "pt": "reservas estratégicas de petróleo\". O governo"
+  },
+  {
+   "i": 435,
+   "n": 11089,
+   "som": "",
+   "en": "The Chinese government denied any hostile intentions.",
+   "pt": "chinês negou qualquer intenção hostil."
+  },
+  {
+   "i": 436,
+   "n": 11090,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 437,
+   "n": 11091,
+   "som": "",
+   "en": "A recent poll suggests that 54% of GNN viewers think",
+   "pt": "Uma pesquisa recente sugere que 54% do público da"
+  },
+  {
+   "i": 438,
+   "n": 11092,
+   "som": "",
+   "en": "that the President is using this as a diversionary ",
+   "pt": "GNN acha que o Presidente usa isso como distração "
+  },
+  {
+   "i": 439,
+   "n": 11093,
+   "som": "",
+   "en": "tactic to take the public's eye off the President's ",
+   "pt": "para tirar os olhos do povo da recente confissão "
+  },
+  {
+   "i": 440,
+   "n": 11094,
+   "som": "",
+   "en": "recent admission to having multiple extramarital affairs ",
+   "pt": "dele de vários casos extraconjugais com gente da "
+  },
+  {
+   "i": 441,
+   "n": 11095,
+   "som": "",
+   "en": "with campaign staffers. Our poll also suggests that 70% ",
+   "pt": "campanha. A pesquisa também sugere que 70% não "
+  },
+  {
+   "i": 442,
+   "n": 11096,
+   "som": "",
+   "en": "don't care about these affairs and are happy with the way ",
+   "pt": "ligam para os casos e estão felizes com o modo "
+  },
+  {
+   "i": 443,
+   "n": 11097,
+   "som": "",
+   "en": "the President is running the country. A whopping 60% also",
+   "pt": "como o Presidente governa o país. Nada menos que"
+  },
+  {
+   "i": 444,
+   "n": 11098,
+   "som": "",
+   "en": "think he should keep having these affairs if that is what ",
+   "pt": "60% acham que ele deve continuar tendo casos, se "
+  },
+  {
+   "i": 445,
+   "n": 11099,
+   "som": "",
+   "en": "it takes to keep the country running smoothly.",
+   "pt": "é isso que mantém o país funcionando bem."
+  },
+  {
+   "i": 446,
+   "n": 11100,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 447,
+   "n": 11101,
+   "som": "",
+   "en": "Galaxy News Network",
+   "pt": "Galaxy News Network"
+  },
+  {
+   "i": 448,
+   "n": 11102,
+   "som": "",
+   "en": "Transcript of Broadcast October, 10 2077",
+   "pt": "Transcrição da Transmissão de 10 de outubro de 2077"
+  },
+  {
+   "i": 449,
+   "n": 11103,
+   "som": "",
+   "en": "WAR! A state of war is declared as China invades the ",
+   "pt": "GUERRA! Declarado estado de guerra: a China invade "
+  },
+  {
+   "i": 450,
+   "n": 11104,
+   "som": "",
+   "en": "United States by way of Alaska! Protests by the US fall ",
+   "pt": "os Estados Unidos pelo Alasca! Os protestos dos "
+  },
+  {
+   "i": 451,
+   "n": 11105,
+   "som": "",
+   "en": "on deaf ears as the UN council chooses to ignore this ",
+   "pt": "EUA caem em ouvidos surdos, pois o conselho da ONU "
+  },
+  {
+   "i": 452,
+   "n": 11106,
+   "som": "",
+   "en": "blatant act of aggression. The President of the United ",
+   "pt": "prefere ignorar este ato descarado de agressão. O "
+  },
+  {
+   "i": 453,
+   "n": 11107,
+   "som": "",
+   "en": "States is calling on YOU to help defend our country ",
+   "pt": "Presidente dos Estados Unidos convoca VOCÊ a ajudar "
+  },
+  {
+   "i": 454,
+   "n": 11108,
+   "som": "",
+   "en": "against those that would do harm to her. YOU are urged to ",
+   "pt": "a defender o país contra quem lhe quer mal. Vá "
+  },
+  {
+   "i": 455,
+   "n": 11109,
+   "som": "",
+   "en": "go down to your local recruiting office and join the ",
+   "pt": "ao posto de recrutamento local e entre nas forças "
+  },
+  {
+   "i": 456,
+   "n": 11110,
+   "som": "",
+   "en": "armed forces. Uncle Sam needs YOU! For Justice, for ",
+   "pt": "armadas. O Tio Sam precisa de VOCÊ! Pela Justiça, "
+  },
+  {
+   "i": 457,
+   "n": 11111,
+   "som": "",
+   "en": "Freedom and Mom's Apple Pie.",
+   "pt": "pela Liberdade e pela Torta de Maçã da Mamãe."
+  },
+  {
+   "i": 458,
+   "n": 11112,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 459,
+   "n": 11113,
+   "som": "",
+   "en": "Galaxy News Network",
+   "pt": "Galaxy News Network"
+  },
+  {
+   "i": 460,
+   "n": 11114,
+   "som": "",
+   "en": "Transcript of Broadcast October, 22, 2077",
+   "pt": "Transcrição da Transmissão de 22 de outubro de 2077"
+  },
+  {
+   "i": 461,
+   "n": 11115,
+   "som": "",
+   "en": "Thanks to the brave souls of the armed forces and our ",
+   "pt": "Graças às bravas almas das forças armadas e "
+  },
+  {
+   "i": 462,
+   "n": 11116,
+   "som": "",
+   "en": "newly developed power armored combat suits, US forces",
+   "pt": "às novas armaduras potentes, as forças dos"
+  },
+  {
+   "i": 463,
+   "n": 11117,
+   "som": "",
+   "en": "have pushed back the Chinese invaders. Crippled by lack of ",
+   "pt": "EUA repeliram os invasores chineses. Sem "
+  },
+  {
+   "i": 464,
+   "n": 11118,
+   "som": "",
+   "en": "fuel, US forces have pushed the invaders back to their",
+   "pt": "combustível, os invasores foram empurrados"
+  },
+  {
+   "i": 465,
+   "n": 11119,
+   "som": "",
+   "en": "home capital of Beijing.",
+   "pt": "de volta até a capital deles, Pequim."
+  },
+  {
+   "i": 466,
+   "n": 11120,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 467,
+   "n": 12000,
+   "som": "",
+   "en": "Welcome!",
+   "pt": "Boas-vindas!"
+  },
+  {
+   "i": 468,
+   "n": 12001,
+   "som": "",
+   "en": "Welcome to the Hubology Holodisc! Within these electronic",
+   "pt": "Boas-vindas ao Holodisco da Hubologia! Nestas páginas"
+  },
+  {
+   "i": 469,
+   "n": 12002,
+   "som": "",
+   "en": "pages, you'll find a quick description of our beliefs, ",
+   "pt": "eletrônicas, há uma breve descrição das nossas "
+  },
+  {
+   "i": 470,
+   "n": 12003,
+   "som": "",
+   "en": "including the formerly-repressed teachings of the Hub. ",
+   "pt": "crenças, incluindo os ensinamentos antes reprimidos "
+  },
+  {
+   "i": 471,
+   "n": 12004,
+   "som": "",
+   "en": "This holodisc isn't meant to represent the final word on",
+   "pt": "do Hub. Este holodisco não é a palavra final sobre"
+  },
+  {
+   "i": 472,
+   "n": 12005,
+   "som": "",
+   "en": "Hubology - think of it as a primer, and us as your ",
+   "pt": "Hubologia: veja-o como uma cartilha, e a nós como "
+  },
+  {
+   "i": 473,
+   "n": 12006,
+   "som": "",
+   "en": "spiritual guardians.",
+   "pt": "seus guias espirituais."
+  },
+  {
+   "i": 474,
+   "n": 12007,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 475,
+   "n": 12008,
+   "som": "",
+   "en": "MAIN MENU",
+   "pt": "MENU INICIAL"
+  },
+  {
+   "i": 476,
+   "n": 12009,
+   "som": "",
+   "en": "History",
+   "pt": "História"
+  },
+  {
+   "i": 477,
+   "n": 12010,
+   "som": "",
+   "en": "Philosophy",
+   "pt": "Filosofia"
+  },
+  {
+   "i": 478,
+   "n": 12011,
+   "som": "",
+   "en": "Small Glossary of Terms",
+   "pt": "Pequeno Glossário de Termos"
+  },
+  {
+   "i": 479,
+   "n": 12012,
+   "som": "",
+   "en": "Bibliography of The Hub",
+   "pt": "Bibliografia do Hub"
+  },
+  {
+   "i": 480,
+   "n": 12013,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 481,
+   "n": 12014,
+   "som": "",
+   "en": "HISTORY",
+   "pt": "HISTÓRIA"
+  },
+  {
+   "i": 482,
+   "n": 12015,
+   "som": "",
+   "en": "We were founded back before the Great Deluge by an",
+   "pt": "Fomos fundados antes do Grande Dilúvio por um autor"
+  },
+  {
+   "i": 483,
+   "n": 12016,
+   "som": "",
+   "en": "author and visionary of great promise, a man named Dick",
+   "pt": "e visionário de grande futuro, um homem chamado Dick"
+  },
+  {
+   "i": 484,
+   "n": 12017,
+   "som": "",
+   "en": "Hubbell. He saw the failure of the medicine of that time,",
+   "pt": "Hubbell. Ele viu o fracasso da medicina da época, o"
+  },
+  {
+   "i": 485,
+   "n": 12018,
+   "som": "",
+   "en": "and of the failure of religion, and of the failure of ",
+   "pt": "fracasso da religião e o fracasso do governo. Sabia "
+  },
+  {
+   "i": 486,
+   "n": 12019,
+   "som": "",
+   "en": "government. He knew that the world needed something ",
+   "pt": "que o mundo precisava de algo novo... o mundo precisava "
+  },
+  {
+   "i": 487,
+   "n": 12020,
+   "som": "",
+   "en": "new...the world needed Hubology. Inspired by music of the ",
+   "pt": "de Hubologia. Inspirado pela música da época e por sua "
+  },
+  {
+   "i": 488,
+   "n": 12021,
+   "som": "",
+   "en": "time and hs own personal experience with extraterrestrial",
+   "pt": "própria experiência com seres extraterrestres, partiu"
+  },
+  {
+   "i": 489,
+   "n": 12022,
+   "som": "",
+   "en": "beings, he set out to show us wheels in the sky, to keep ",
+   "pt": "para nos mostrar rodas no céu, mantê-las ardendo e "
+  },
+  {
+   "i": 490,
+   "n": 12023,
+   "som": "",
+   "en": "them burning, and to understand the Great Wheel of Life.",
+   "pt": "entender a Grande Roda da Vida."
+  },
+  {
+   "i": 491,
+   "n": 12024,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 492,
+   "n": 12025,
+   "som": "",
+   "en": "We call him the Hub, for it is through him that we",
+   "pt": "Nós o chamamos de Hub, pois é por ele que entendemos"
+  },
+  {
+   "i": 493,
+   "n": 12026,
+   "som": "",
+   "en": "understand our place in the Wheel - he is our center, and",
+   "pt": "nosso lugar na Roda: ele é nosso centro, e"
+  },
+  {
+   "i": 494,
+   "n": 12027,
+   "som": "",
+   "en": "we are his spokes. It is around his teachings that we",
+   "pt": "somos os raios. É em torno dos ensinamentos dele"
+  },
+  {
+   "i": 495,
+   "n": 12028,
+   "som": "",
+   "en": "revolve.",
+   "pt": "que giramos."
+  },
+  {
+   "i": 496,
+   "n": 12029,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 497,
+   "n": 12030,
+   "som": "",
+   "en": "With the publication of countless books and journals,",
+   "pt": "Com a publicação de incontáveis livros e revistas,"
+  },
+  {
+   "i": 498,
+   "n": 12031,
+   "som": "",
+   "en": "the Hub began spreading the word of Hubology - and",
+   "pt": "o Hub começou a espalhar a palavra da Hubologia,"
+  },
+  {
+   "i": 499,
+   "n": 12032,
+   "som": "",
+   "en": "immediately became a target for his detractors. They ",
+   "pt": "e logo virou alvo de detratores. Chamaram sua obra "
+  },
+  {
+   "i": 500,
+   "n": 12033,
+   "som": "",
+   "en": "called his work \"pseudo-science\" and \"dangerous dribble",
+   "pt": "de \"pseudociência\" e \"baboseira perigosa que só"
+  },
+  {
+   "i": 501,
+   "n": 12034,
+   "som": "",
+   "en": "that can only hurt its adherents.\" Despite the collected",
+   "pt": "pode prejudicar os adeptos\". Apesar dos muitos"
+  },
+  {
+   "i": 502,
+   "n": 12035,
+   "som": "",
+   "en": "sightings of Extra-Terrestrial Vehicles across the globe,",
+   "pt": "avistamentos de Veículos Extraterrestres pelo globo,"
+  },
+  {
+   "i": 503,
+   "n": 12036,
+   "som": "",
+   "en": "they insisted on quashing the Hub's word. We know that ",
+   "pt": "insistiram em calar a palavra do Hub. Sabemos que "
+  },
+  {
+   "i": 504,
+   "n": 12037,
+   "som": "",
+   "en": "they were simply stupid and misguided, but they were ",
+   "pt": "eram apenas estúpidos e desorientados, mas eram "
+  },
+  {
+   "i": 505,
+   "n": 12038,
+   "som": "",
+   "en": "powerful; they included governments and corporations and",
+   "pt": "poderosos; incluíam governos, corporações e outras"
+  },
+  {
+   "i": 506,
+   "n": 12039,
+   "som": "",
+   "en": "other such entities, keeping the greatest news of all time",
+   "pt": "entidades, que esconderam a maior notícia de todos"
+  },
+  {
+   "i": 507,
+   "n": 12040,
+   "som": "",
+   "en": "from the people of the earth.",
+   "pt": "os tempos do povo da Terra."
+  },
+  {
+   "i": 508,
+   "n": 12041,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 509,
+   "n": 12042,
+   "som": "",
+   "en": "Hubology was driven underground for a time, marshalling",
+   "pt": "A Hubologia foi forçada à clandestinidade por um"
+  },
+  {
+   "i": 510,
+   "n": 12043,
+   "som": "",
+   "en": "its forces against the attacks of those who envied its",
+   "pt": "tempo, reunindo forças contra os ataques dos que"
+  },
+  {
+   "i": 511,
+   "n": 12044,
+   "som": "",
+   "en": "simplicity and ease of use for the common man. When at",
+   "pt": "invejavam sua simplicidade e facilidade para o"
+  },
+  {
+   "i": 512,
+   "n": 12045,
+   "som": "",
+   "en": "last the Hubologists of that time struck back,  they did",
+   "pt": "homem comum. Quando enfim os Hubologistas da época"
+  },
+  {
+   "i": 513,
+   "n": 12046,
+   "som": "",
+   "en": "it in such a way that few could stand against them - they",
+   "pt": "revidaram, foi de um modo que poucos podiam resistir:"
+  },
+  {
+   "i": 514,
+   "n": 12047,
+   "som": "",
+   "en": "infiltrated the  organizations that sought to destroy them",
+   "pt": "infiltraram as organizações que queriam destruí-los"
+  },
+  {
+   "i": 515,
+   "n": 12048,
+   "som": "",
+   "en": "and created \"television\" shows that sought to expose the",
+   "pt": "e criaram programas de \"televisão\" para expor as"
+  },
+  {
+   "i": 516,
+   "n": 12049,
+   "som": "",
+   "en": "lies the government had fed the people.",
+   "pt": "mentiras que o governo dava ao povo."
+  },
+  {
+   "i": 517,
+   "n": 12050,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 518,
+   "n": 12051,
+   "som": "",
+   "en": "This caused a subtle backlash against our religion. The",
+   "pt": "Isso causou uma reação sutil contra nossa religião."
+  },
+  {
+   "i": 519,
+   "n": 12052,
+   "som": "",
+   "en": "common man found reason to doubt Hubology because of ",
+   "pt": "O homem comum achou motivo para duvidar da Hubologia "
+  },
+  {
+   "i": 520,
+   "n": 12053,
+   "som": "",
+   "en": "the distorted teachings of the media, and we had to wage",
+   "pt": "pelas distorções da mídia, e tivemos de travar uma"
+  },
+  {
+   "i": 521,
+   "n": 12054,
+   "som": "",
+   "en": "a long campaign against those who would call us crackpots.",
+   "pt": "longa campanha contra quem nos chamava de malucos."
+  },
+  {
+   "i": 522,
+   "n": 12055,
+   "som": "",
+   "en": "During this time, sadly, the great Hub passed away.",
+   "pt": "Nesse tempo, infelizmente, o grande Hub faleceu."
+  },
+  {
+   "i": 523,
+   "n": 12056,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 524,
+   "n": 12057,
+   "som": "",
+   "en": "Bolstered by the knowledge that The Hub had achieved",
+   "pt": "Animados por saber que o Hub alcançara a união com"
+  },
+  {
+   "i": 525,
+   "n": 12058,
+   "som": "",
+   "en": "unity with the Star Father, helping to turn the cosmic",
+   "pt": "o Pai das Estrelas, ajudando a girar a roda cósmica a"
+  },
+  {
+   "i": 526,
+   "n": 12059,
+   "som": "",
+   "en": "wheel in our direction, attaining another level of ",
+   "pt": "nosso favor e atingindo outro nível de consciência, "
+  },
+  {
+   "i": 527,
+   "n": 12060,
+   "som": "",
+   "en": "consciousness, we remained confident in ourselves that",
+   "pt": "continuamos certos de que o nosso era o caminho"
+  },
+  {
+   "i": 528,
+   "n": 12061,
+   "som": "",
+   "en": "ours was the true way. Along the way, we gained ",
+   "pt": "verdadeiro. Pelo caminho ganhamos adeptos, muitos "
+  },
+  {
+   "i": 529,
+   "n": 12062,
+   "som": "",
+   "en": "adherents, many of whom who simply wanted to believe ",
+   "pt": "dos quais só queriam crer que havia um lugar "
+  },
+  {
+   "i": 530,
+   "n": 12063,
+   "som": "",
+   "en": "that there was a place out there that is better than ",
+   "pt": "lá fora melhor que este mundo. Oferecemos prova "
+  },
+  {
+   "i": 531,
+   "n": 12064,
+   "som": "",
+   "en": "this world. We offer proof of life on other planets, ",
+   "pt": "de vida em outros planetas e uma filosofia que "
+  },
+  {
+   "i": 532,
+   "n": 12065,
+   "som": "",
+   "en": "and a philosophy that allows us to understand the way ",
+   "pt": "permite entender o rumo do universo. As pessoas "
+  },
+  {
+   "i": 533,
+   "n": 12066,
+   "som": "",
+   "en": "of the universe. People have come to us over the ages, ",
+   "pt": "vieram a nós ao longo das eras, impressionadas com "
+  },
+  {
+   "i": 534,
+   "n": 12067,
+   "som": "",
+   "en": "impressed by the rightness of our minds. And the fact ",
+   "pt": "a retidão das nossas mentes. E o fato de termos "
+  },
+  {
+   "i": 535,
+   "n": 12068,
+   "som": "",
+   "en": "that we have survived the Great Deluge unscathed ",
+   "pt": "sobrevivido incólumes ao Grande Dilúvio ensina "
+  },
+  {
+   "i": 536,
+   "n": 12069,
+   "som": "",
+   "en": "teaches us that the Great Wheel turns toward our",
+   "pt": "que a Grande Roda gira em direção aos nossos"
+  },
+  {
+   "i": 537,
+   "n": 12070,
+   "som": "",
+   "en": "teachings!",
+   "pt": "ensinamentos!"
+  },
+  {
+   "i": 538,
+   "n": 12071,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 539,
+   "n": 12072,
+   "som": "",
+   "en": "PHILOSOPHY",
+   "pt": "FILOSOFIA"
+  },
+  {
+   "i": 540,
+   "n": 12073,
+   "som": "",
+   "en": "Hubology contains a simple philosophy, culled from the",
+   "pt": "A Hubologia traz uma filosofia simples, colhida das"
+  },
+  {
+   "i": 541,
+   "n": 12074,
+   "som": "",
+   "en": "finest religious and philosophical minds of pre-Deluge",
+   "pt": "melhores mentes religiosas e filosóficas da Terra"
+  },
+  {
+   "i": 542,
+   "n": 12075,
+   "som": "",
+   "en": "Earth  -  we believe that life, the universe, and",
+   "pt": "pré-Dilúvio: cremos que a vida, o universo e tudo"
+  },
+  {
+   "i": 543,
+   "n": 12076,
+   "som": "",
+   "en": "everything can best be symbolized by a turning wheel.",
+   "pt": "mais são mais bem simbolizados por uma roda a girar."
+  },
+  {
+   "i": 544,
+   "n": 12077,
+   "som": "",
+   "en": "The outer rim of wheel contains those who do not",
+   "pt": "A borda externa da roda contém os que não entendem"
+  },
+  {
+   "i": 545,
+   "n": 12078,
+   "som": "",
+   "en": "understand our teachings and who do not understand the",
+   "pt": "nossos ensinamentos e não compreendem a verdade. Nós"
+  },
+  {
+   "i": 546,
+   "n": 12079,
+   "som": "",
+   "en": "truth. We call them \"rim meat\", for the Wheel turns over",
+   "pt": "os chamamos de \"carne de borda\", pois a Roda passa por"
+  },
+  {
+   "i": 547,
+   "n": 12080,
+   "som": "",
+   "en": "them and grinds them, and they do not appreciate its",
+   "pt": "cima deles e os mói, e eles não apreciam o seu"
+  },
+  {
+   "i": 548,
+   "n": 12081,
+   "som": "",
+   "en": "workings.",
+   "pt": "funcionamento."
+  },
+  {
+   "i": 549,
+   "n": 12082,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 550,
+   "n": 12083,
+   "som": "",
+   "en": "Those who practice Hubology are the Spokes of the Wheel.",
+   "pt": "Quem pratica a Hubologia são os Raios da Roda."
+  },
+  {
+   "i": 551,
+   "n": 12084,
+   "som": "",
+   "en": "We understand the motion of the Wheel and do our best to",
+   "pt": "Entendemos o movimento da Roda e fazemos o possível"
+  },
+  {
+   "i": 552,
+   "n": 12085,
+   "som": "",
+   "en": "facilitate its turning. Those who control a portion of ",
+   "pt": "para facilitar o giro. Quem controla uma porção da "
+  },
+  {
+   "i": 553,
+   "n": 12086,
+   "som": "",
+   "en": "the wheel are called Hubs - and as far as we know, there",
+   "pt": "roda é chamado de Hub, e, até onde sabemos, houve"
+  },
+  {
+   "i": 554,
+   "n": 12087,
+   "som": "",
+   "en": "have been only a few Hubs, enlightened individuals who ",
+   "pt": "só alguns Hubs, indivíduos iluminados que buscam "
+  },
+  {
+   "i": 555,
+   "n": 12088,
+   "som": "",
+   "en": "seek to better the lots of their fellow earthlings. We ",
+   "pt": "melhorar a sorte dos demais terráqueos. Chamamos o "
+  },
+  {
+   "i": 556,
+   "n": 12089,
+   "som": "",
+   "en": "refer to the founder of Hubology as THE Hub, for he is ",
+   "pt": "fundador da Hubologia de O Hub, pois é dele o "
+  },
+  {
+   "i": 557,
+   "n": 12090,
+   "som": "",
+   "en": "the one with the most correct teaching.",
+   "pt": "ensinamento mais correto."
+  },
+  {
+   "i": 558,
+   "n": 12091,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 559,
+   "n": 12092,
+   "som": "",
+   "en": "In the practice of our religion, we simply apply scientific",
+   "pt": "Na prática da religião, apenas aplicamos técnicas"
+  },
+  {
+   "i": 560,
+   "n": 12093,
+   "som": "",
+   "en": "techniques developed by the Hub and perfected by his ",
+   "pt": "científicas desenvolvidas pelo Hub e aperfeiçoadas "
+  },
+  {
+   "i": 561,
+   "n": 12094,
+   "som": "",
+   "en": "inheritors to align the flawed neurodynes that create ",
+   "pt": "pelos herdeiros para alinhar os neurodinos "
+  },
+  {
+   "i": 562,
+   "n": 12095,
+   "som": "",
+   "en": "disharmony and an asymmetrical wheel. This allows us to",
+   "pt": "defeituosos que criam desarmonia e uma roda"
+  },
+  {
+   "i": 563,
+   "n": 12096,
+   "som": "",
+   "en": "purify ourselves and prepare us for self-examination. It",
+   "pt": "assimétrica. Isso nos permite purificar-nos e"
+  },
+  {
+   "i": 564,
+   "n": 12097,
+   "som": "",
+   "en": "is only through self-examination that we are able to",
+   "pt": "preparar-nos para o autoexame. Só pelo autoexame"
+  },
+  {
+   "i": 565,
+   "n": 12098,
+   "som": "",
+   "en": "succeed, and only through self-examination that we",
+   "pt": "conseguimos vencer, e só pelo autoexame entendemos"
+  },
+  {
+   "i": 566,
+   "n": 12099,
+   "som": "",
+   "en": "understand our place in the cosmos and on the Great ",
+   "pt": "nosso lugar no cosmos e na Grande Roda. Só pelo "
+  },
+  {
+   "i": 567,
+   "n": 12100,
+   "som": "",
+   "en": "Wheel. It is only through self-examination that we ",
+   "pt": "autoexame descobrimos que merecemos embarcar nos "
+  },
+  {
+   "i": 568,
+   "n": 12101,
+   "som": "",
+   "en": "discover ourselves to be worthy of boarding the fiery ",
+   "pt": "anéis de fogo quando nos encontrarem no planeta "
+  },
+  {
+   "i": 569,
+   "n": 12102,
+   "som": "",
+   "en": "rings when they meet us on the planet Quetzel.",
+   "pt": "Quetzel."
+  },
+  {
+   "i": 570,
+   "n": 12103,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 571,
+   "n": 12104,
+   "som": "",
+   "en": "We think of ourselves as a religion combined with the best",
+   "pt": "Vemo-nos como uma religião unida à melhor técnica"
+  },
+  {
+   "i": 572,
+   "n": 12105,
+   "som": "",
+   "en": "scientific technique - scientific spirituality is what we",
+   "pt": "científica: espiritualidade científica é como a"
+  },
+  {
+   "i": 573,
+   "n": 12106,
+   "som": "",
+   "en": "call it...and what we hope you'll be calling it before too",
+   "pt": "chamamos... e como esperamos que você a chame em"
+  },
+  {
+   "i": 574,
+   "n": 12107,
+   "som": "",
+   "en": "long!",
+   "pt": "breve!"
+  },
+  {
+   "i": 575,
+   "n": 12108,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 576,
+   "n": 12109,
+   "som": "",
+   "en": "This is our creation story:",
+   "pt": "Esta é a nossa história da criação:"
+  },
+  {
+   "i": 577,
+   "n": 12110,
+   "som": "",
+   "en": "Aeons ago, all lived peacefully and in harmony with one ",
+   "pt": "Há éons, todos viviam em paz e harmonia uns com os "
+  },
+  {
+   "i": 578,
+   "n": 12111,
+   "som": "",
+   "en": "another. Body, mind, and spirit were joined in all ",
+   "pt": "outros. Corpo, mente e espírito eram unidos em todas "
+  },
+  {
+   "i": 579,
+   "n": 12112,
+   "som": "",
+   "en": "creatures, and the technology that existed boggled the",
+   "pt": "as criaturas, e a tecnologia que existia confundia a"
+  },
+  {
+   "i": 580,
+   "n": 12113,
+   "som": "",
+   "en": "imaginations. It was a time of peace, creativity, and",
+   "pt": "imaginação. Era um tempo de paz, criatividade e"
+  },
+  {
+   "i": 581,
+   "n": 12114,
+   "som": "",
+   "en": "alignment - and then the Dark Days came. Thrakazog the ",
+   "pt": "alinhamento, até que vieram os Dias Sombrios. Thrakazog, "
+  },
+  {
+   "i": 582,
+   "n": 12115,
+   "som": "",
+   "en": "Pot Hole began to teach mind-body dualism and the ",
+   "pt": "o Buraco na Estrada, começou a ensinar o dualismo entre "
+  },
+  {
+   "i": 583,
+   "n": 12116,
+   "som": "",
+   "en": "sundering of the spirit, and war arose. The Great War ",
+   "pt": "mente e corpo e a cisão do espírito, e veio a guerra. A "
+  },
+  {
+   "i": 584,
+   "n": 12117,
+   "som": "",
+   "en": "destroyed souls and bodies and scattered their remnants ",
+   "pt": "Grande Guerra destruiu almas e corpos e espalhou os "
+  },
+  {
+   "i": 585,
+   "n": 12118,
+   "som": "",
+   "en": "across the universe. The Great Wheel came close to ",
+   "pt": "restos pelo universo. A Grande Roda quase "
+  },
+  {
+   "i": 586,
+   "n": 12119,
+   "som": "",
+   "en": "separating from the axle of existence, its spokes broken ",
+   "pt": "se soltou do eixo da existência, com os raios quebrados "
+  },
+  {
+   "i": 587,
+   "n": 12120,
+   "som": "",
+   "en": "in the rut Thrakazog had created. A new life had to arise.",
+   "pt": "no sulco que Thrakazog criara. Uma nova vida precisava"
+  },
+  {
+   "i": 588,
+   "n": 12121,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 589,
+   "n": 12122,
+   "som": "",
+   "en": "And arise it did, on the planet Terra, as on other planets",
+   "pt": "surgir. E surgiu, no planeta Terra, como em outros"
+  },
+  {
+   "i": 590,
+   "n": 12123,
+   "som": "",
+   "en": "across the universe. (We focus mainly on the life that",
+   "pt": "planetas do universo. (Focamos principalmente a vida que"
+  },
+  {
+   "i": 591,
+   "n": 12124,
+   "som": "",
+   "en": "arose on Terra, for while we blieve that we will once ",
+   "pt": "surgiu na Terra, pois, embora creiamos que um dia vamos "
+  },
+  {
+   "i": 592,
+   "n": 12125,
+   "som": "",
+   "en": "again heal the sundered spokes of the Wheel with our ",
+   "pt": "curar os raios partidos da Roda com nossos irmãos das "
+  },
+  {
+   "i": 593,
+   "n": 12126,
+   "som": "",
+   "en": "starry brothers, we must first concentrate on making ",
+   "pt": "estrelas, precisamos primeiro nos concentrar em ser "
+  },
+  {
+   "i": 594,
+   "n": 12127,
+   "som": "",
+   "en": "ourselves useful spokes.) This new life was polluted by",
+   "pt": "raios úteis.) Essa nova vida foi poluída pelos"
+  },
+  {
+   "i": 595,
+   "n": 12128,
+   "som": "",
+   "en": "the soul-pieces of the dead. This led to hate and ",
+   "pt": "pedaços de alma dos mortos. Isso levou a ódio e "
+  },
+  {
+   "i": 596,
+   "n": 12129,
+   "som": "",
+   "en": "misunderstanding, and wars raged across Terra's surface",
+   "pt": "incompreensão, e guerras assolaram a face da Terra"
+  },
+  {
+   "i": 597,
+   "n": 12130,
+   "som": "",
+   "en": "until one day a visionary realized that the only way to",
+   "pt": "até que um dia um visionário percebeu que o único modo"
+  },
+  {
+   "i": 598,
+   "n": 12131,
+   "som": "",
+   "en": "create peace, understanding, and enlightenment was to ",
+   "pt": "de criar paz, compreensão e iluminação era limpar esses "
+  },
+  {
+   "i": 599,
+   "n": 12132,
+   "som": "",
+   "en": "cleanse these soul-pieces from the spirits of humanity.",
+   "pt": "pedaços de alma do espírito da humanidade."
+  },
+  {
+   "i": 600,
+   "n": 12133,
+   "som": "",
+   "en": "That visionary was The Hub. His cleansing continues today.",
+   "pt": "Esse visionário era O Hub. A limpeza dele segue hoje."
+  },
+  {
+   "i": 601,
+   "n": 12134,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 602,
+   "n": 12135,
+   "som": "",
+   "en": "SMALL GLOSSARY",
+   "pt": "PEQUENO GLOSSÁRIO"
+  },
+  {
+   "i": 603,
+   "n": 12136,
+   "som": "",
+   "en": "AHS/Aligned Hub Seeker: The levels of enlightenment are ",
+   "pt": "AHS/Buscador Alinhado ao Hub: Os níveis de iluminação "
+  },
+  {
+   "i": 604,
+   "n": 12137,
+   "som": "",
+   "en": "measured by the cleansing of your neurodynes, cleaning ",
+   "pt": "se medem pela limpeza dos neurodinos, expulsando a "
+  },
+  {
+   "i": 605,
+   "n": 12138,
+   "som": "",
+   "en": "out the base negative energy of your meat and ",
+   "pt": "energia negativa básica da sua carne e "
+  },
+  {
+   "i": 606,
+   "n": 12139,
+   "som": "",
+   "en": "converting it to positive mental energy. When you have ",
+   "pt": "convertendo-a em energia mental positiva. Ao atingir um "
+  },
+  {
+   "i": 607,
+   "n": 12140,
+   "som": "",
+   "en": "achieved a strong enough level of zetan energy, you can ",
+   "pt": "nível forte o bastante de energia zetana, você pode "
+  },
+  {
+   "i": 608,
+   "n": 12141,
+   "som": "",
+   "en": "travel to Quetzel, or you can wait and hope that the ",
+   "pt": "viajar para Quetzel, ou esperar e torcer para que a "
+  },
+  {
+   "i": 609,
+   "n": 12142,
+   "som": "",
+   "en": "Uplifting will come during your lifetime.",
+   "pt": "Elevação venha durante a sua vida."
+  },
+  {
+   "i": 610,
+   "n": 12143,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 611,
+   "n": 12144,
+   "som": "",
+   "en": "Alignment : When a neurodyne is polluted and keeps a ",
+   "pt": "Alinhamento: Quando um neurodino está poluído e mantém "
+  },
+  {
+   "i": 612,
+   "n": 12145,
+   "som": "",
+   "en": "seeker's Zeta levels down, we \"align\" the levels to the ",
+   "pt": "baixos os níveis Zeta do buscador, \"alinhamos\" os níveis "
+  },
+  {
+   "i": 613,
+   "n": 12146,
+   "som": "",
+   "en": "universal Wheel by  running a Zeta Scan on the affected ",
+   "pt": "à Roda universal com uma Varredura Zeta no neurodino "
+  },
+  {
+   "i": 614,
+   "n": 12147,
+   "som": "",
+   "en": "neurodyne, cleansing it of taint. Too much alignment too ",
+   "pt": "afetado, limpando-o da mácula. Alinhamento demais e "
+  },
+  {
+   "i": 615,
+   "n": 12148,
+   "som": "",
+   "en": "quickly is harmful for the spirit, however.",
+   "pt": "rápido demais, porém, faz mal ao espírito."
+  },
+  {
+   "i": 616,
+   "n": 12149,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 617,
+   "n": 12150,
+   "som": "",
+   "en": "Enlightenment: Enlightenment is the state achieved past ",
+   "pt": "Iluminação: É o estado alcançado depois do "
+  },
+  {
+   "i": 618,
+   "n": 12151,
+   "som": "",
+   "en": "AHS-9 - when the seeker has gained so much knowledge he ",
+   "pt": "AHS-9, quando o buscador ganhou tanto saber que "
+  },
+  {
+   "i": 619,
+   "n": 12152,
+   "som": "",
+   "en": "becomes an integral part of the Great Wheel and leaves ",
+   "pt": "se torna parte integrante da Grande Roda e deixa "
+  },
+  {
+   "i": 620,
+   "n": 12153,
+   "som": "",
+   "en": "this earthly existence behind. Some of the Enlightened ",
+   "pt": "para trás a existência terrena. Alguns Iluminados "
+  },
+  {
+   "i": 621,
+   "n": 12154,
+   "som": "",
+   "en": "remain on Terra to guide the rest of us to a state of ",
+   "pt": "permanecem na Terra para guiar os demais a um estado de "
+  },
+  {
+   "i": 622,
+   "n": 12155,
+   "som": "",
+   "en": "grace, to show us how to get behind the Wheel of our own ",
+   "pt": "graça e nos mostrar como tomar a Roda da própria "
+  },
+  {
+   "i": 623,
+   "n": 12156,
+   "som": "",
+   "en": "lives.",
+   "pt": "vida."
+  },
+  {
+   "i": 624,
+   "n": 12157,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 625,
+   "n": 12158,
+   "som": "",
+   "en": "Great Wheel: This refers to the cyclical nature of the ",
+   "pt": "Grande Roda: Refere-se à natureza cíclica do "
+  },
+  {
+   "i": 626,
+   "n": 12159,
+   "som": "",
+   "en": "universe, space, and time. Everything is a part of the ",
+   "pt": "universo, do espaço e do tempo. Tudo faz parte da "
+  },
+  {
+   "i": 627,
+   "n": 12160,
+   "som": "",
+   "en": "Great Wheel. There are some who can take control of the ",
+   "pt": "Grande Roda. Há quem consiga tomar o controle da "
+  },
+  {
+   "i": 628,
+   "n": 12161,
+   "som": "",
+   "en": "Wheel - or perhaps they simply understand the direction ",
+   "pt": "Roda, ou talvez apenas entenda o rumo "
+  },
+  {
+   "i": 629,
+   "n": 12162,
+   "som": "",
+   "en": "in which it travels - and we call them gods, prophets, ",
+   "pt": "em que ela gira, e os chamamos de deuses, profetas "
+  },
+  {
+   "i": 630,
+   "n": 12163,
+   "som": "",
+   "en": "and visionaries. Those who master the Great Wheel are ",
+   "pt": "e visionários. Quem domina a Grande Roda é "
+  },
+  {
+   "i": 631,
+   "n": 12164,
+   "som": "",
+   "en": "truly enlightened.",
+   "pt": "de fato iluminado."
+  },
+  {
+   "i": 632,
+   "n": 12165,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 633,
+   "n": 12166,
+   "som": "",
+   "en": "Neurodyne: Neurodynes are the stations of the spirit. ",
+   "pt": "Neurodino: Os neurodinos são as estações do espírito. "
+  },
+  {
+   "i": 634,
+   "n": 12167,
+   "som": "",
+   "en": "Ancient religions called them \"shakras\". They can be ",
+   "pt": "Religiões antigas os chamavam de \"chacras\". Podem ser "
+  },
+  {
+   "i": 635,
+   "n": 12168,
+   "som": "",
+   "en": "polluted by soul-pieces and negative energy emanating ",
+   "pt": "poluídos por pedaços de alma e energia negativa vinda "
+  },
+  {
+   "i": 636,
+   "n": 12169,
+   "som": "",
+   "en": "from oppressives.",
+   "pt": "dos opressivos."
+  },
+  {
+   "i": 637,
+   "n": 12170,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 638,
+   "n": 12171,
+   "som": "",
+   "en": "Oppressives: Oppressives are those individuals who are ",
+   "pt": "Opressivos: São indivíduos tão "
+  },
+  {
+   "i": 639,
+   "n": 12172,
+   "som": "",
+   "en": "so full of negative energy and polluted soul-pieces that ",
+   "pt": "cheios de energia negativa e pedaços de alma poluídos "
+  },
+  {
+   "i": 640,
+   "n": 12173,
+   "som": "",
+   "en": "they drag down those who seek enlightenment by their ",
+   "pt": "que arrastam para baixo quem busca iluminação só com a "
+  },
+  {
+   "i": 641,
+   "n": 12174,
+   "som": "",
+   "en": "very presence. They are to be avoided - many of them are ",
+   "pt": "presença. Devem ser evitados: muitos estão "
+  },
+  {
+   "i": 642,
+   "n": 12175,
+   "som": "",
+   "en": "so polluted they do not recognize the value to be found ",
+   "pt": "tão poluídos que não reconhecem o valor de uma "
+  },
+  {
+   "i": 643,
+   "n": 12176,
+   "som": "",
+   "en": "in a good cleansing, and they do their best to divert ",
+   "pt": "boa limpeza e fazem de tudo para desviar "
+  },
+  {
+   "i": 644,
+   "n": 12177,
+   "som": "",
+   "en": "the course of the Great Wheel.",
+   "pt": "o curso da Grande Roda."
+  },
+  {
+   "i": 645,
+   "n": 12178,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 646,
+   "n": 12179,
+   "som": "",
+   "en": "Quetzel: The planet to which the Star Father will bring ",
+   "pt": "Quetzel: O planeta para o qual o Pai das Estrelas nos levará "
+  },
+  {
+   "i": 647,
+   "n": 12180,
+   "som": "",
+   "en": "us when we have become Optimized, where we will meet ",
+   "pt": "quando formos Otimizados, onde encontraremos os "
+  },
+  {
+   "i": 648,
+   "n": 12181,
+   "som": "",
+   "en": "with our starry brethren and join them on their flaming ",
+   "pt": "irmãos das estrelas e nos juntaremos a eles em suas "
+  },
+  {
+   "i": 649,
+   "n": 12182,
+   "som": "",
+   "en": "wheels in the sky.",
+   "pt": "rodas de fogo no céu."
+  },
+  {
+   "i": 650,
+   "n": 12183,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 651,
+   "n": 12184,
+   "som": "",
+   "en": "Rim Meat: A basic person, one who has not yet been ",
+   "pt": "Carne de Borda: Uma pessoa comum, que ainda não foi "
+  },
+  {
+   "i": 652,
+   "n": 12185,
+   "som": "",
+   "en": "aligned to purify his neurodynes.",
+   "pt": "alinhada para purificar os neurodinos."
+  },
+  {
+   "i": 653,
+   "n": 12186,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 654,
+   "n": 12187,
+   "som": "",
+   "en": "Star Father: Some would call the Star Father \"god\". We ",
+   "pt": "Pai das Estrelas: Alguns o chamariam de \"deus\". Nós "
+  },
+  {
+   "i": 655,
+   "n": 12188,
+   "som": "",
+   "en": "prefer to think of the Star Father as the universal ",
+   "pt": "preferimos pensar no Pai das Estrelas como a força "
+  },
+  {
+   "i": 656,
+   "n": 12189,
+   "som": "",
+   "en": "force from which we draw our energy, and to which we ",
+   "pt": "universal da qual tiramos energia e à qual "
+  },
+  {
+   "i": 657,
+   "n": 12190,
+   "som": "",
+   "en": "feed our energy in turn - again, a cyclical relationship.",
+   "pt": "a devolvemos: de novo, uma relação cíclica."
+  },
+  {
+   "i": 658,
+   "n": 12191,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 659,
+   "n": 12192,
+   "som": "",
+   "en": "Uplifting: The time when the Star Father calls us home ",
+   "pt": "Elevação: A hora em que o Pai das Estrelas nos chama para "
+  },
+  {
+   "i": 660,
+   "n": 12193,
+   "som": "",
+   "en": "to Quetzel, where we meet our extra-terrestrial brethren ",
+   "pt": "Quetzel, onde encontramos os irmãos extraterrestres "
+  },
+  {
+   "i": 661,
+   "n": 12194,
+   "som": "",
+   "en": "and move closer to the hub of the Great Wheel. Those who ",
+   "pt": "e nos aproximamos do Hub da Grande Roda. Quem "
+  },
+  {
+   "i": 662,
+   "n": 12195,
+   "som": "",
+   "en": "have made an effort to understand and embrace the ",
+   "pt": "se esforçou para entender e abraçar as "
+  },
+  {
+   "i": 663,
+   "n": 12196,
+   "som": "",
+   "en": "words of the Hub, no matter their AHS levels, will be ",
+   "pt": "palavras do Hub, seja qual for o nível AHS, será "
+  },
+  {
+   "i": 664,
+   "n": 12197,
+   "som": "",
+   "en": "invited to join the Star Father in the heavens on planet ",
+   "pt": "convidado a se juntar ao Pai das Estrelas no céu, no planeta "
+  },
+  {
+   "i": 665,
+   "n": 12198,
+   "som": "",
+   "en": "Quetzel.",
+   "pt": "Quetzel."
+  },
+  {
+   "i": 666,
+   "n": 12199,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 667,
+   "n": 12200,
+   "som": "",
+   "en": "Zeta Scan: Another word for \"alignment\", the Zeta Scan ",
+   "pt": "Varredura Zeta: Outra palavra para \"alinhamento\", ela "
+  },
+  {
+   "i": 668,
+   "n": 12201,
+   "som": "",
+   "en": "helps to purify your neurodynes and clear your spirit. ",
+   "pt": "ajuda a purificar os neurodinos e limpar o espírito. "
+  },
+  {
+   "i": 669,
+   "n": 12202,
+   "som": "",
+   "en": "It consists of a machine that runs massive doses of ",
+   "pt": "É uma máquina que passa doses maciças de "
+  },
+  {
+   "i": 670,
+   "n": 12203,
+   "som": "",
+   "en": "electricity through your skin - this electricity has ",
+   "pt": "eletricidade pela pele; essa eletricidade foi "
+  },
+  {
+   "i": 671,
+   "n": 12204,
+   "som": "",
+   "en": "been carefully formulated, to the exact volt, to the ",
+   "pt": "cuidadosamente dosada, volt por volt, na "
+  },
+  {
+   "i": 672,
+   "n": 12205,
+   "som": "",
+   "en": "amount of energy needed to drive the negative energy ",
+   "pt": "quantidade de energia necessária para expulsar a "
+  },
+  {
+   "i": 673,
+   "n": 12206,
+   "som": "",
+   "en": "from a neurodyne. By accepting a Zeta Scan, your course ",
+   "pt": "energia negativa de um neurodino. Ao aceitá-la, seu "
+  },
+  {
+   "i": 674,
+   "n": 12207,
+   "som": "",
+   "en": "is slightly corrected to be more in line with the ",
+   "pt": "curso é levemente corrigido para se alinhar melhor ao "
+  },
+  {
+   "i": 675,
+   "n": 12208,
+   "som": "",
+   "en": "movement of the Wheel.",
+   "pt": "movimento da Roda."
+  },
+  {
+   "i": 676,
+   "n": 12209,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 677,
+   "n": 12210,
+   "som": "",
+   "en": "BIBLIOGRAPHY",
+   "pt": "BIBLIOGRAFIA"
+  },
+  {
+   "i": 678,
+   "n": 12211,
+   "som": "",
+   "en": "Books by The Hub",
+   "pt": "Livros do Hub"
+  },
+  {
+   "i": 679,
+   "n": 12212,
+   "som": "",
+   "en": "(There are hundreds and hundreds of books listed here, ",
+   "pt": "(Há centenas e centenas de livros listados aqui, "
+  },
+  {
+   "i": 680,
+   "n": 12213,
+   "som": "",
+   "en": "including such titles as: Scientific Spirituality,",
+   "pt": "com títulos como: Espiritualidade Científica,"
+  },
+  {
+   "i": 681,
+   "n": 12214,
+   "som": "",
+   "en": "Battleground Quetzel, Star Father Above, Collected ",
+   "pt": "Campo de Batalha Quetzel, Pai das Estrelas no Alto, Listas de "
+  },
+  {
+   "i": 682,
+   "n": 12215,
+   "som": "",
+   "en": "Shopping Lists, Notes and Musings, How to Sue Your ",
+   "pt": "Compras Reunidas, Notas e Devaneios, Como Processar "
+  },
+  {
+   "i": 683,
+   "n": 12216,
+   "som": "",
+   "en": "Enemies Effectively, How to Create a Cult, and Future ",
+   "pt": "Inimigos com Eficácia, Como Criar um Culto e Futuros "
+  },
+  {
+   "i": 684,
+   "n": 12217,
+   "som": "",
+   "en": "Books to be Written When I'm Dead.)",
+   "pt": "Livros a Escrever Depois de Morto.)"
+  },
+  {
+   "i": 685,
+   "n": 12218,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 686,
+   "n": 13000,
+   "som": "",
+   "en": "VAULT CITY DESIGNER NOTES",
+   "pt": "NOTAS DOS PROJETISTAS DE VAULT CITY"
+  },
+  {
+   "i": 687,
+   "n": 13001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 688,
+   "n": 13002,
+   "som": "",
+   "en": "Vault City went trough many incarnations. It was",
+   "pt": "Vault City teve várias versões. Foi"
+  },
+  {
+   "i": 689,
+   "n": 13003,
+   "som": "",
+   "en": "designed by Leonard Boyarsky, Jason Anderson, Feargus",
+   "pt": "projetada por Leonard Boyarsky, Jason Anderson, Feargus"
+  },
+  {
+   "i": 690,
+   "n": 13004,
+   "som": "",
+   "en": "Urquhart, and Chris Avellone. Scott Everts built the",
+   "pt": "Urquhart e Chris Avellone. Scott Everts fez os"
+  },
+  {
+   "i": 691,
+   "n": 13005,
+   "som": "",
+   "en": "maps, and the brave men who scripted this architectural",
+   "pt": "mapas, e os bravos homens que programaram este"
+  },
+  {
+   "i": 692,
+   "n": 13006,
+   "som": "",
+   "en": "Frankenstein were Rob Hertenstein III and Dan Spitzley.",
+   "pt": "Frankenstein arquitetônico foram Rob Hertenstein III e"
+  },
+  {
+   "i": 693,
+   "n": 13007,
+   "som": "",
+   "en": "And finally, Eric Pribish nearly gave his life testing",
+   "pt": "Dan Spitzley. Por fim, Eric Pribish quase deu a vida"
+  },
+  {
+   "i": 694,
+   "n": 13008,
+   "som": "",
+   "en": "the monstrosity that is Vault City.",
+   "pt": "testando a monstruosidade que é Vault City."
+  },
+  {
+   "i": 695,
+   "n": 13009,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 696,
+   "n": 13010,
+   "som": "",
+   "en": "Chris would like to thank the following people who",
+   "pt": "Chris gostaria de agradecer a quem"
+  },
+  {
+   "i": 697,
+   "n": 13011,
+   "som": "",
+   "en": "helped during the production of Fallout 2: Rob, Scotty,",
+   "pt": "ajudou na produção de Fallout 2: Rob, Scotty"
+  },
+  {
+   "i": 698,
+   "n": 13012,
+   "som": "",
+   "en": "and Dan (of course), Eileen Suh, Sarah Smart, Emily",
+   "pt": "e Dan (claro), Eileen Suh, Sarah Smart, Emily"
+  },
+  {
+   "i": 699,
+   "n": 13013,
+   "som": "",
+   "en": "Yance, Thuy Dang (who I never thank for anything),",
+   "pt": "Yance, Thuy Dang (a quem nunca agradeço por nada),"
+  },
+  {
+   "i": 700,
+   "n": 13014,
+   "som": "",
+   "en": "Chris Wright, and Tim Winkle.",
+   "pt": "Chris Wright e Tim Winkle."
+  },
+  {
+   "i": 701,
+   "n": 13015,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 702,
+   "n": 13016,
+   "som": "",
+   "en": "Scotty would like to thank the following people: Don &",
+   "pt": "Scotty gostaria de agradecer a: Don &"
+  },
+  {
+   "i": 703,
+   "n": 13017,
+   "som": "",
+   "en": "Aileen Everts and Avis Andre. And thanks to Bill",
+   "pt": "Aileen Everts e Avis Andre. E obrigado a Bill"
+  },
+  {
+   "i": 704,
+   "n": 13018,
+   "som": "",
+   "en": "Bridges for all the cool Fading Suns books!",
+   "pt": "Bridges por todos os livros legais de Fading Suns!"
+  },
+  {
+   "i": 705,
+   "n": 13019,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 706,
+   "n": 13020,
+   "som": "",
+   "en": "Dan would like to thank the following people:",
+   "pt": "Dan gostaria de agradecer a:"
+  },
+  {
+   "i": 707,
+   "n": 13021,
+   "som": "",
+   "en": "Split Enz for the great tunes, James Cameron for",
+   "pt": "Split Enz pelas ótimas músicas, James Cameron por"
+  },
+  {
+   "i": 708,
+   "n": 13022,
+   "som": "",
+   "en": "True Lies, Joe Viskocil for his kick-ass explosions,",
+   "pt": "True Lies, Joe Viskocil pelas explosões sensacionais,"
+  },
+  {
+   "i": 709,
+   "n": 13023,
+   "som": "",
+   "en": "Chong's at Triangle Square for keeping me fed, Carlos",
+   "pt": "Chong's na Triangle Square por me alimentar, Carlos"
+  },
+  {
+   "i": 710,
+   "n": 13024,
+   "som": "",
+   "en": "Kotkin for finally taking the plunge (you'll be seeing",
+   "pt": "Kotkin por enfim mergulhar de cabeça (vocês vão ver a"
+  },
+  {
+   "i": 711,
+   "n": 13025,
+   "som": "",
+   "en": "the premiere of his first feature film any day now),",
+   "pt": "estreia do primeiro longa dele a qualquer momento),"
+  },
+  {
+   "i": 712,
+   "n": 13026,
+   "som": "",
+   "en": "Jon Land for the entertainingly unlikely Blaine",
+   "pt": "Jon Land pelos romances divertidamente improváveis de"
+  },
+  {
+   "i": 713,
+   "n": 13027,
+   "som": "",
+   "en": "McCracken novels, Red Dwarf for laughs, and finally,",
+   "pt": "Blaine McCracken, Red Dwarf pelas risadas e, por fim,"
+  },
+  {
+   "i": 714,
+   "n": 13028,
+   "som": "",
+   "en": "as always, Mom and Dad for bein' cool.",
+   "pt": "como sempre, mamãe e papai por serem legais."
+  },
+  {
+   "i": 715,
+   "n": 13029,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 716,
+   "n": 13030,
+   "som": "",
+   "en": "Rob Hertenstein would like to thank the following people:",
+   "pt": "Rob Hertenstein gostaria de agradecer a:"
+  },
+  {
+   "i": 717,
+   "n": 13031,
+   "som": "",
+   "en": "Becky Warner (still trying to keep me out of trouble),",
+   "pt": "Becky Warner (ainda tentando me manter longe de encrenca),"
+  },
+  {
+   "i": 718,
+   "n": 13032,
+   "som": "",
+   "en": "Billie Ryder (for keeping me sane throughout this",
+   "pt": "Billie Ryder (por me manter são durante todo este"
+  },
+  {
+   "i": 719,
+   "n": 13033,
+   "som": "",
+   "en": "project), Little Ryder (who is supposed to arrive at",
+   "pt": "projeto), o pequeno Ryder (que deve chegar na"
+  },
+  {
+   "i": 720,
+   "n": 13034,
+   "som": "",
+   "en": "the same time this game does), and Nicole Roman (for",
+   "pt": "mesma época que este jogo) e Nicole Roman (por"
+  },
+  {
+   "i": 721,
+   "n": 13035,
+   "som": "",
+   "en": "being there).",
+   "pt": "estar presente)."
+  },
+  {
+   "i": 722,
+   "n": 13036,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 723,
+   "n": 13037,
+   "som": "",
+   "en": "Eric Pribish would like to thank the following people:",
+   "pt": "Eric Pribish gostaria de agradecer a:"
+  },
+  {
+   "i": 724,
+   "n": 13038,
+   "som": "",
+   "en": "Tommy Hood, Jr., Joe Isip and Julio Mata for not",
+   "pt": "Tommy Hood Jr., Joe Isip e Julio Mata por não me"
+  },
+  {
+   "i": 725,
+   "n": 13039,
+   "som": "",
+   "en": "disowning me when I had to ditch out on D&D. To my old",
+   "pt": "deserdarem quando tive de furar o D&D. Aos velhos"
+  },
+  {
+   "i": 726,
+   "n": 13040,
+   "som": "",
+   "en": "friends Brad and Dave Carnes for keeping in touch",
+   "pt": "amigos Brad e Dave Carnes por manterem contato"
+  },
+  {
+   "i": 727,
+   "n": 13041,
+   "som": "",
+   "en": "(all these years). Lastly, but most important, I would",
+   "pt": "(todos estes anos). Por último, e mais importante,"
+  },
+  {
+   "i": 728,
+   "n": 13042,
+   "som": "",
+   "en": "like to thank my loving girlfriend Rhonda Lauffer for",
+   "pt": "à minha amada namorada Rhonda Lauffer por entender"
+  },
+  {
+   "i": 729,
+   "n": 13043,
+   "som": "",
+   "en": "understanding all the long nights and weekends when",
+   "pt": "as longas noites e fins de semana em que o trabalho"
+  },
+  {
+   "i": 730,
+   "n": 13044,
+   "som": "",
+   "en": "work took me away and for always being there for me",
+   "pt": "me levou e por sempre estar ao meu lado quando eu"
+  },
+  {
+   "i": 731,
+   "n": 13045,
+   "som": "",
+   "en": "when I came home.",
+   "pt": "voltava para casa."
+  },
+  {
+   "i": 732,
+   "n": 13046,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 733,
+   "n": 13047,
+   "som": "",
+   "en": "As a reward for defeating the Enclave, Chris, Scotty,",
+   "pt": "Como recompensa por derrotar o Enclave, Chris, Scotty,"
+  },
+  {
+   "i": 734,
+   "n": 13048,
+   "som": "",
+   "en": "Rob, Dan, and Eric would like to take this opportunity",
+   "pt": "Rob, Dan e Eric querem aproveitar para"
+  },
+  {
+   "i": 735,
+   "n": 13049,
+   "som": "",
+   "en": "to tell you to go to the computer terminal in the upper",
+   "pt": "dizer: vá ao terminal de computador no canto superior"
+  },
+  {
+   "i": 736,
+   "n": 13050,
+   "som": "",
+   "en": "left corner of this level and use it.",
+   "pt": "esquerdo deste andar e use-o."
+  },
+  {
+   "i": 737,
+   "n": 13051,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 738,
+   "n": 13052,
+   "som": "",
+   "en": "Congratulations on saving the world. And thanks again",
+   "pt": "Parabéns por salvar o mundo. E obrigado de novo"
+  },
+  {
+   "i": 739,
+   "n": 13053,
+   "som": "",
+   "en": "for playing Fallout 2.",
+   "pt": "por jogar Fallout 2."
+  },
+  {
+   "i": 740,
+   "n": 13054,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 741,
+   "n": 14000,
+   "som": "",
+   "en": "VAULT CITY NORTHERN CALIFORNIA TRAVEL LOG",
+   "pt": "DIÁRIO DE VIAGEM DE VAULT CITY, NORTE DA CALIFÓRNIA"
+  },
+  {
+   "i": 742,
+   "n": 14001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 743,
+   "n": 14002,
+   "som": "",
+   "en": "WARNING: If Vault Citizens find it necessary to travel",
+   "pt": "AVISO: Se os Cidadãos de Vault City precisarem viajar"
+  },
+  {
+   "i": 744,
+   "n": 14003,
+   "som": "",
+   "en": "outside of Vault City, they should keep the following",
+   "pt": "para fora de Vault City, devem levar consigo a"
+  },
+  {
+   "i": 745,
+   "n": 14004,
+   "som": "",
+   "en": "list of items on their person:",
+   "pt": "seguinte lista de itens:"
+  },
+  {
+   "i": 746,
+   "n": 14005,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 747,
+   "n": 14006,
+   "som": "",
+   "en": "1. A supply of pre-packaged Vault City-issue rations.",
+   "pt": "1. Um estoque de rações embaladas de Vault City."
+  },
+  {
+   "i": 748,
+   "n": 14007,
+   "som": "",
+   "en": "   Never eat any food offered by an Outsider, as you",
+   "pt": "   Nunca coma comida oferecida por um Forasteiro, pois"
+  },
+  {
+   "i": 749,
+   "n": 14008,
+   "som": "",
+   "en": "   introduce bacteria or radioactive particles into",
+   "pt": "   você introduz bactérias ou partículas radioativas no"
+  },
+  {
+   "i": 750,
+   "n": 14009,
+   "som": "",
+   "en": "   your system!",
+   "pt": "   organismo!"
+  },
+  {
+   "i": 751,
+   "n": 14010,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 752,
+   "n": 14011,
+   "som": "",
+   "en": "2. A geiger counter. Always be certain to monitor",
+   "pt": "2. Um contador Geiger. Sempre monitore os"
+  },
+  {
+   "i": 753,
+   "n": 14012,
+   "som": "",
+   "en": "   ambient radiation levels wherever you travel!",
+   "pt": "   níveis de radiação ambiente aonde quer que viaje!"
+  },
+  {
+   "i": 754,
+   "n": 14013,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 755,
+   "n": 14014,
+   "som": "",
+   "en": "3. At least two stim-packs at all times. The slightest",
+   "pt": "3. Ao menos duas stimpaks o tempo todo. O menor"
+  },
+  {
+   "i": 756,
+   "n": 14015,
+   "som": "",
+   "en": "   cut or nick could introduce harmful bacteria into",
+   "pt": "   corte pode introduzir bactérias nocivas em"
+  },
+  {
+   "i": 757,
+   "n": 14016,
+   "som": "",
+   "en": "   your system!",
+   "pt": "   organismo!"
+  },
+  {
+   "i": 758,
+   "n": 14017,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 759,
+   "n": 14018,
+   "som": "",
+   "en": "REDDING: Small mining community located west of Vault",
+   "pt": "REDDING: Pequena comunidade mineira a oeste de Vault"
+  },
+  {
+   "i": 760,
+   "n": 14019,
+   "som": "",
+   "en": "City. Redding trades gold ore for medical supplies",
+   "pt": "City. Redding troca minério de ouro por suprimentos"
+  },
+  {
+   "i": 761,
+   "n": 14020,
+   "som": "",
+   "en": "from Vault City. All Vault Citizens are encouraged",
+   "pt": "médicos de Vault City. Os Cidadãos são orientados"
+  },
+  {
+   "i": 762,
+   "n": 14021,
+   "som": "",
+   "en": "to exercise extreme caution when travelling inside",
+   "pt": "a ter extrema cautela em viagens dentro de"
+  },
+  {
+   "i": 763,
+   "n": 14022,
+   "som": "",
+   "en": "Redding, as the provincial miners are not strongly",
+   "pt": "Redding, pois os mineiros provincianos quase não são"
+  },
+  {
+   "i": 764,
+   "n": 14023,
+   "som": "",
+   "en": "governed.",
+   "pt": "governados."
+  },
+  {
+   "i": 765,
+   "n": 14024,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 766,
+   "n": 14025,
+   "som": "",
+   "en": "POPULATION: A census is unavailable, but Redding is",
+   "pt": "POPULAÇÃO: Não há censo, mas crê-se que Redding"
+  },
+  {
+   "i": 767,
+   "n": 14026,
+   "som": "",
+   "en": "believed to have hundreds of residents.",
+   "pt": "tenha centenas de residentes."
+  },
+  {
+   "i": 768,
+   "n": 14027,
+   "som": "",
+   "en": "GOVERNMENT: Mayor and town council.",
+   "pt": "GOVERNO: Prefeito e conselho municipal."
+  },
+  {
+   "i": 769,
+   "n": 14028,
+   "som": "",
+   "en": "BACKGROUND RADIATION COUNT: Current readings are",
+   "pt": "RADIAÇÃO DE FUNDO: Leituras atuais"
+  },
+  {
+   "i": 770,
+   "n": 14029,
+   "som": "",
+   "en": "unavailable.",
+   "pt": "indisponíveis."
+  },
+  {
+   "i": 771,
+   "n": 14030,
+   "som": "",
+   "en": "MUTATION RATE: Unknown, believed low.",
+   "pt": "TAXA DE MUTAÇÃO: Desconhecida, crê-se baixa."
+  },
+  {
+   "i": 772,
+   "n": 14031,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 773,
+   "n": 14032,
+   "som": "",
+   "en": "NEW RENO: City southwest of Vault City. Trades gold",
+   "pt": "NEW RENO: Cidade a sudoeste de Vault City. Troca"
+  },
+  {
+   "i": 774,
+   "n": 14033,
+   "som": "",
+   "en": "ore for medical supplies from Vault City. Reno",
+   "pt": "minério de ouro por suprimentos médicos de Vault City."
+  },
+  {
+   "i": 775,
+   "n": 14034,
+   "som": "",
+   "en": "suffered little structural damage during the war",
+   "pt": "Reno sofreu poucos danos estruturais na guerra"
+  },
+  {
+   "i": 776,
+   "n": 14035,
+   "som": "",
+   "en": "(though looting and property damage have taken their",
+   "pt": "(embora saques e danos à propriedade tenham cobrado"
+  },
+  {
+   "i": 777,
+   "n": 14036,
+   "som": "",
+   "en": "toll), so many streets and buildings remain intact.",
+   "pt": "seu preço), e muitas ruas e prédios seguem intactos."
+  },
+  {
+   "i": 778,
+   "n": 14037,
+   "som": "",
+   "en": "Warning! There is no central government and no law",
+   "pt": "Aviso! Não há governo central nem policiamento."
+  },
+  {
+   "i": 779,
+   "n": 14038,
+   "som": "",
+   "en": "enforcement. Gambling, prostitution, and chem use",
+   "pt": "Jogatina, prostituição e uso de narcos"
+  },
+  {
+   "i": 780,
+   "n": 14039,
+   "som": "",
+   "en": "are rampant. Vault Citizens are warned to avoid New",
+   "pt": "correm soltos. Os Cidadãos devem evitar New"
+  },
+  {
+   "i": 781,
+   "n": 14040,
+   "som": "",
+   "en": "Reno at ALL costs!",
+   "pt": "Reno a TODO custo!"
+  },
+  {
+   "i": 782,
+   "n": 14041,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 783,
+   "n": 14042,
+   "som": "",
+   "en": "POPULATION: No current census, but believed to be",
+   "pt": "POPULAÇÃO: Sem censo atual, mas crê-se que sejam"
+  },
+  {
+   "i": 784,
+   "n": 14043,
+   "som": "",
+   "en": "several thousand...\"people.\"",
+   "pt": "vários milhares de... \"pessoas\"."
+  },
+  {
+   "i": 785,
+   "n": 14044,
+   "som": "",
+   "en": "GOVERNMENT: New Reno presently exists in a state of",
+   "pt": "GOVERNO: New Reno vive atualmente num estado de"
+  },
+  {
+   "i": 786,
+   "n": 14045,
+   "som": "",
+   "en": "near-anarchy. According to reports, several \"crime",
+   "pt": "quase anarquia. Segundo relatos, várias \"famílias do"
+  },
+  {
+   "i": 787,
+   "n": 14046,
+   "som": "",
+   "en": "families\" have divided the city amongst themselves.",
+   "pt": "crime\" dividiram a cidade entre si."
+  },
+  {
+   "i": 788,
+   "n": 14047,
+   "som": "",
+   "en": "BACKGROUND RADIATION COUNT: Current readings are",
+   "pt": "RADIAÇÃO DE FUNDO: Leituras atuais"
+  },
+  {
+   "i": 789,
+   "n": 14048,
+   "som": "",
+   "en": "unavailable.",
+   "pt": "indisponíveis."
+  },
+  {
+   "i": 790,
+   "n": 14049,
+   "som": "",
+   "en": "MUTATION RATE: Unknown, believed low.",
+   "pt": "TAXA DE MUTAÇÃO: Desconhecida, crê-se baixa."
+  },
+  {
+   "i": 791,
+   "n": 14050,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 792,
+   "n": 14051,
+   "som": "",
+   "en": "NEW CALIFORNIA REPUBLIC: The territories of NCR are",
+   "pt": "NOVA REPÚBLICA DA CALIFÓRNIA: Os territórios da NRC"
+  },
+  {
+   "i": 793,
+   "n": 14052,
+   "som": "",
+   "en": "located far to the south of Vault City. Trades",
+   "pt": "ficam muito ao sul de Vault City. Troca"
+  },
+  {
+   "i": 794,
+   "n": 14053,
+   "som": "",
+   "en": "mechanical equipment, gold, and various surplus",
+   "pt": "equipamento mecânico, ouro e produtos excedentes"
+  },
+  {
+   "i": 795,
+   "n": 14054,
+   "som": "",
+   "en": "products in exchange for Vault City medical technology.",
+   "pt": "variados pela tecnologia médica de Vault City."
+  },
+  {
+   "i": 796,
+   "n": 14055,
+   "som": "",
+   "en": "NCR has recently stepped up efforts to absorb Vault",
+   "pt": "A NRC intensificou os esforços para absorver Vault"
+  },
+  {
+   "i": 797,
+   "n": 14056,
+   "som": "",
+   "en": "City as a border territory, so Vault Citizens should",
+   "pt": "City como território de fronteira; os Cidadãos devem"
+  },
+  {
+   "i": 798,
+   "n": 14057,
+   "som": "",
+   "en": "exercise extreme caution when traveling to NCR.",
+   "pt": "ter extrema cautela em viagens à NRC."
+  },
+  {
+   "i": 799,
+   "n": 14058,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 800,
+   "n": 14059,
+   "som": "",
+   "en": "POPULATION: Though a census has been conducted, we do",
+   "pt": "POPULAÇÃO: Embora tenha havido censo, não temos"
+  },
+  {
+   "i": 801,
+   "n": 14060,
+   "som": "",
+   "en": "not have access to the figures. NCR is believed to have",
+   "pt": "acesso aos números. Crê-se que a NRC tenha"
+  },
+  {
+   "i": 802,
+   "n": 14061,
+   "som": "",
+   "en": "many tens of thousands of people.",
+   "pt": "muitas dezenas de milhares de pessoas."
+  },
+  {
+   "i": 803,
+   "n": 14062,
+   "som": "",
+   "en": "GOVERNMENT: President and a Congress.",
+   "pt": "GOVERNO: Presidente e um Congresso."
+  },
+  {
+   "i": 804,
+   "n": 14063,
+   "som": "",
+   "en": "BACKGROUND RADIATION COUNT: Current readings are",
+   "pt": "RADIAÇÃO DE FUNDO: Leituras atuais"
+  },
+  {
+   "i": 805,
+   "n": 14064,
+   "som": "",
+   "en": "unavailable.",
+   "pt": "indisponíveis."
+  },
+  {
+   "i": 806,
+   "n": 14065,
+   "som": "",
+   "en": "MUTATION RATE: Varies amongst territories.",
+   "pt": "TAXA DE MUTAÇÃO: Varia entre os territórios."
+  },
+  {
+   "i": 807,
+   "n": 14066,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 808,
+   "n": 14067,
+   "som": "",
+   "en": "BROKEN HILLS: A mining community to the south of Vault",
+   "pt": "BROKEN HILLS: Comunidade mineira ao sul de Vault City"
+  },
+  {
+   "i": 809,
+   "n": 14068,
+   "som": "",
+   "en": "City that mines uranium ore. The ore is traded to Vault",
+   "pt": "que extrai minério de urânio. O minério é trocado com"
+  },
+  {
+   "i": 810,
+   "n": 14069,
+   "som": "",
+   "en": "City in exchange for medical supplies, mostly RadX and",
+   "pt": "Vault City por suprimentos médicos, sobretudo RadX e"
+  },
+  {
+   "i": 811,
+   "n": 14070,
+   "som": "",
+   "en": "RadAway. Humans are believed to be forced to live with",
+   "pt": "RadAway. Crê-se que os humanos são forçados a viver"
+  },
+  {
+   "i": 812,
+   "n": 14071,
+   "som": "",
+   "en": "mutants and ghouls within the town. Due to the nature",
+   "pt": "com mutantes e necróticos na cidade. Dada a natureza"
+  },
+  {
+   "i": 813,
+   "n": 14072,
+   "som": "",
+   "en": "of the inhabitants and the high probability of",
+   "pt": "dos habitantes e a alta probabilidade de"
+  },
+  {
+   "i": 814,
+   "n": 14073,
+   "som": "",
+   "en": "contamination, Vault Citizens should avoid Broken Hills",
+   "pt": "contaminação, os Cidadãos devem evitar"
+  },
+  {
+   "i": 815,
+   "n": 14074,
+   "som": "",
+   "en": "at ALL costs!",
+   "pt": "a TODO custo!"
+  },
+  {
+   "i": 816,
+   "n": 14075,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 817,
+   "n": 14076,
+   "som": "",
+   "en": "POPULATION: No current census, bu believed to be in the",
+   "pt": "POPULAÇÃO: Sem censo atual, mas crê-se que haja"
+  },
+  {
+   "i": 818,
+   "n": 14077,
+   "som": "",
+   "en": "hundreds of residents.",
+   "pt": "centenas de residentes."
+  },
+  {
+   "i": 819,
+   "n": 14078,
+   "som": "",
+   "en": "GOVERNMENT: Rumor has it a MUTANT serves as the First",
+   "pt": "GOVERNO: Há boatos de que um MUTANTE é o Primeiro"
+  },
+  {
+   "i": 820,
+   "n": 14079,
+   "som": "",
+   "en": "Citizen of this community. This is extremely unlikely,",
+   "pt": "Cidadão da comunidade. É muito improvável, pois a"
+  },
+  {
+   "i": 821,
+   "n": 14080,
+   "som": "",
+   "en": "as most mutants are incapable of higher reasoning. If",
+   "pt": "maioria dos mutantes não tem raciocínio superior. Se"
+  },
+  {
+   "i": 822,
+   "n": 14081,
+   "som": "",
+   "en": "this rumor IS true, it is another reason to avoid",
+   "pt": "o boato FOR verdade, é mais um motivo para evitar"
+  },
+  {
+   "i": 823,
+   "n": 14082,
+   "som": "",
+   "en": "Broken Hills altogether.",
+   "pt": "Broken Hills de vez."
+  },
+  {
+   "i": 824,
+   "n": 14083,
+   "som": "",
+   "en": "BACKGROUND RADIATION COUNT: Current readings are",
+   "pt": "RADIAÇÃO DE FUNDO: Leituras atuais"
+  },
+  {
+   "i": 825,
+   "n": 14084,
+   "som": "",
+   "en": "unavailable. Believed high.",
+   "pt": "indisponíveis. Deve ser alta."
+  },
+  {
+   "i": 826,
+   "n": 14085,
+   "som": "",
+   "en": "MUTATION RATE: Believed high. Broken Hills most likely",
+   "pt": "TAXA DE MUTAÇÃO: Crê-se alta. Broken Hills deve ter"
+  },
+  {
+   "i": 827,
+   "n": 14086,
+   "som": "",
+   "en": "has a high rate of degenerative mutations.",
+   "pt": "uma alta taxa de mutações degenerativas."
+  },
+  {
+   "i": 828,
+   "n": 14087,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 829,
+   "n": 14088,
+   "som": "",
+   "en": "VAULT CITY: This utopia is free from crimes and other",
+   "pt": "VAULT CITY: Esta utopia é livre de crimes e outros"
+  },
+  {
+   "i": 830,
+   "n": 14089,
+   "som": "",
+   "en": "sociological ills that inflict the other communities",
+   "pt": "males sociais que afligem as demais comunidades do"
+  },
+  {
+   "i": 831,
+   "n": 14090,
+   "som": "",
+   "en": "in Northern California. It has existed independent",
+   "pt": "norte da Califórnia. É independente desde que saiu do"
+  },
+  {
+   "i": 832,
+   "n": 14091,
+   "som": "",
+   "en": "since its emergence from Vault 8, and maintains a",
+   "pt": "Refúgio 8 e mantém uma economia próspera baseada em"
+  },
+  {
+   "i": 833,
+   "n": 14092,
+   "som": "",
+   "en": "thriving economy based on exporting medical technology",
+   "pt": "exportar tecnologia médica para comunidades de"
+  },
+  {
+   "i": 834,
+   "n": 14093,
+   "som": "",
+   "en": "to Outsider communities in Northern California. All",
+   "pt": "Forasteiros no norte da Califórnia. Todos os Cidadãos"
+  },
+  {
+   "i": 835,
+   "n": 14094,
+   "som": "",
+   "en": "Citizens are encouraged to remain in Vault City",
+   "pt": "são incentivados a ficar em Vault City sempre que"
+  },
+  {
+   "i": 836,
+   "n": 14095,
+   "som": "",
+   "en": "whenever possible.",
+   "pt": "possível."
+  },
+  {
+   "i": 837,
+   "n": 14096,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 838,
+   "n": 14097,
+   "som": "",
+   "en": "POPULATION: Current Census 103 Citizens.",
+   "pt": "POPULAÇÃO: Censo atual: 103 Cidadãos."
+  },
+  {
+   "i": 839,
+   "n": 14098,
+   "som": "",
+   "en": "GOVERNMENT: First Citizen and Council.",
+   "pt": "GOVERNO: Primeira Cidadã e Conselho."
+  },
+  {
+   "i": 840,
+   "n": 14099,
+   "som": "",
+   "en": "BACKGROUND RADIATION COUNT: Files have been deleted,",
+   "pt": "RADIAÇÃO DE FUNDO: Arquivos apagados, faltam as"
+  },
+  {
+   "i": 841,
+   "n": 14100,
+   "som": "",
+   "en": "missing the following strings: [-$Gecko-/-$Groundwater",
+   "pt": "seguintes cadeias: [-$Gecko-/-$Contaminação do"
+  },
+  {
+   "i": 842,
+   "n": 14101,
+   "som": "",
+   "en": "Contamination-]",
+   "pt": "lençol freático-]"
+  },
+  {
+   "i": 843,
+   "n": 14102,
+   "som": "",
+   "en": "MUTATION RATE: Files have been deleted, missing the",
+   "pt": "TAXA DE MUTAÇÃO: Arquivos apagados, faltam as"
+  },
+  {
+   "i": 844,
+   "n": 14103,
+   "som": "",
+   "en": "following strings: [-$Birthrate %-]",
+   "pt": "seguintes cadeias: [-$Natalidade %-]"
+  },
+  {
+   "i": 845,
+   "n": 14104,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 846,
+   "n": 15000,
+   "som": "",
+   "en": "NEW CALIFORNIA REPUBLIC INFORMATION DISK 5",
+   "pt": "DISCO INFORMATIVO 5 DA NOVA REPÚBLICA DA CALIFÓRNIA"
+  },
+  {
+   "i": 847,
+   "n": 15001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 848,
+   "n": 15002,
+   "som": "",
+   "en": "This disk is seems to filled with reports about NCR - ",
+   "pt": "O disco parece cheio de relatórios sobre a NRC: "
+  },
+  {
+   "i": 849,
+   "n": 15003,
+   "som": "",
+   "en": "monthly production totals, caravan schedules,         ",
+   "pt": "totais de produção mensal, horários de caravanas,         "
+  },
+  {
+   "i": 850,
+   "n": 15004,
+   "som": "",
+   "en": "security rosters, minutes of Congressional hearings,  ",
+   "pt": "escalas de segurança, atas de audiências do Congresso,  "
+  },
+  {
+   "i": 851,
+   "n": 15005,
+   "som": "",
+   "en": "secret council reports, diplomatic correspondence     ",
+   "pt": "relatórios secretos do conselho, correspondência     "
+  },
+  {
+   "i": 852,
+   "n": 15006,
+   "som": "",
+   "en": "from New Reno, Redding, and Vault City, even several  ",
+   "pt": "diplomática de New Reno, Redding e Vault City, até  "
+  },
+  {
+   "i": 853,
+   "n": 15007,
+   "som": "",
+   "en": "weeks worth of President Tandi's appointment schedule.",
+   "pt": "várias semanas da agenda da Presidente Tandi."
+  },
+  {
+   "i": 854,
+   "n": 15008,
+   "som": "",
+   "en": "There's nothing here about Vault 13 or a GECK, though.",
+   "pt": "Mas não há nada sobre o Refúgio 13 nem um G.E.C.K."
+  },
+  {
+   "i": 855,
+   "n": 15009,
+   "som": "",
+   "en": "All the reports are addressed to Darion and are signed",
+   "pt": "Todos os relatórios são para Darion e assinados"
+  },
+  {
+   "i": 856,
+   "n": 15010,
+   "som": "",
+   "en": "\"F-\".",
+   "pt": "\"F-\"."
+  },
+  {
+   "i": 857,
+   "n": 15011,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 858,
+   "n": 16000,
+   "som": "",
+   "en": "NEW CALIFORNIA REPUBLIC INFORMATION DISK 1",
+   "pt": "DISCO INFORMATIVO 1 DA NOVA REPÚBLICA DA CALIFÓRNIA"
+  },
+  {
+   "i": 859,
+   "n": 16001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 860,
+   "n": 16002,
+   "som": "",
+   "en": "We're Here! Why not join us?",
+   "pt": "Estamos aqui! Por que não se juntar a nós?"
+  },
+  {
+   "i": 861,
+   "n": 16003,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 862,
+   "n": 16004,
+   "som": "",
+   "en": "There's a wonderful future ahead - and it could be   ",
+   "pt": "Há um futuro maravilhoso pela frente, e ele pode ser   "
+  },
+  {
+   "i": 863,
+   "n": 16005,
+   "som": "",
+   "en": "yours with the New California Republic!",
+   "pt": "seu com a Nova República da Califórnia!"
+  },
+  {
+   "i": 864,
+   "n": 16006,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 865,
+   "n": 16007,
+   "som": "",
+   "en": "But what is it, you want to know?",
+   "pt": "Mas o que é isso, você quer saber?"
+  },
+  {
+   "i": 866,
+   "n": 16008,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 867,
+   "n": 16009,
+   "som": "",
+   "en": "HOW BIG IS NCR?",
+   "pt": "TAMANHO DA NRC?"
+  },
+  {
+   "i": 868,
+   "n": 16010,
+   "som": "",
+   "en": "Founded eighty years ago, the NCR is now comprised of ",
+   "pt": "Fundada há oitenta anos, a NRC é hoje formada pelos "
+  },
+  {
+   "i": 869,
+   "n": 16011,
+   "som": "",
+   "en": "the states of Shady, Los Angeles, Maxson, Hub, and    ",
+   "pt": "estados de Shady, Los Angeles, Maxson, Hub e    "
+  },
+  {
+   "i": 870,
+   "n": 16012,
+   "som": "",
+   "en": "Dayglow.  Approximately 700,000 citizens are pleased  ",
+   "pt": "Dayglow. Cerca de 700.000 cidadãos têm o prazer de  "
+  },
+  {
+   "i": 871,
+   "n": 16013,
+   "som": "",
+   "en": "to call NCR home.",
+   "pt": "chamar a NRC de lar."
+  },
+  {
+   "i": 872,
+   "n": 16014,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 873,
+   "n": 16015,
+   "som": "",
+   "en": "WHAT DOES NCR STAND FOR?",
+   "pt": "O QUE A NRC DEFENDE?"
+  },
+  {
+   "i": 874,
+   "n": 16016,
+   "som": "",
+   "en": "The New California Republic is dedicated to bringing  ",
+   "pt": "A Nova República da Califórnia se dedica a levar  "
+  },
+  {
+   "i": 875,
+   "n": 16017,
+   "som": "",
+   "en": "peace, security and justice to the people of the great",
+   "pt": "paz, segurança e justiça ao povo do grande oeste."
+  },
+  {
+   "i": 876,
+   "n": 16018,
+   "som": "",
+   "en": "west.  NCR's fine police forces constantly patrol and ",
+   "pt": "As ótimas forças policiais da NRC patrulham e "
+  },
+  {
+   "i": 877,
+   "n": 16019,
+   "som": "",
+   "en": "arrest any raiders, cannibals, slaverd, and lawless  ",
+   "pt": "prendem invasores, canibais, escravagistas e mutantes  "
+  },
+  {
+   "i": 878,
+   "n": 16020,
+   "som": "",
+   "en": "mutants within the country, and the NCR army valiantly",
+   "pt": "fora da lei no país, e o exército da NRC protege"
+  },
+  {
+   "i": 879,
+   "n": 16021,
+   "som": "",
+   "en": "protects the borders against outside marauders. To    ",
+   "pt": "bravamente as fronteiras contra saqueadores. Para    "
+  },
+  {
+   "i": 880,
+   "n": 16022,
+   "som": "",
+   "en": "ensure justice and liberty, all citizens have access  ",
+   "pt": "garantir justiça e liberdade, todo cidadão tem acesso  "
+  },
+  {
+   "i": 881,
+   "n": 16023,
+   "som": "",
+   "en": "to NCR's courts and the right to vote for a           ",
+   "pt": "aos tribunais da NRC e o direito de votar num           "
+  },
+  {
+   "i": 882,
+   "n": 16024,
+   "som": "",
+   "en": "representative of their choice to sit in the Hall of  ",
+   "pt": "representante à sua escolha no Salão do Congresso.  "
+  },
+  {
+   "i": 883,
+   "n": 16025,
+   "som": "",
+   "en": "Congress. In the words of President Tandi,            ",
+   "pt": "Nas palavras da Presidente Tandi:            "
+  },
+  {
+   "i": 884,
+   "n": 16026,
+   "som": "",
+   "en": "\"A safe people is a strong people.\"",
+   "pt": "\"Um povo seguro é um povo forte.\""
+  },
+  {
+   "i": 885,
+   "n": 16027,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 886,
+   "n": 16028,
+   "som": "",
+   "en": "WHO'S IN CHARGE HERE?",
+   "pt": "QUEM MANDA AQUI?"
+  },
+  {
+   "i": 887,
+   "n": 16029,
+   "som": "",
+   "en": "NCR may be a bit different from what you're used to.  ",
+   "pt": "A NRC pode ser diferente do que você conhece.  "
+  },
+  {
+   "i": 888,
+   "n": 16030,
+   "som": "",
+   "en": "There are no chieftains, town bosses, kings, or       ",
+   "pt": "Aqui não há chefes tribais, chefões, reis nem       "
+  },
+  {
+   "i": 889,
+   "n": 16031,
+   "som": "",
+   "en": "dictators here. Our leaders are elected by the people!",
+   "pt": "ditadores. Nossos líderes são eleitos pelo povo!"
+  },
+  {
+   "i": 890,
+   "n": 16032,
+   "som": "",
+   "en": "That's right -- every state has the right to send     ",
+   "pt": "Isso mesmo: todo estado tem o direito de enviar     "
+  },
+  {
+   "i": 891,
+   "n": 16033,
+   "som": "",
+   "en": "representatives to the Hall of Congress. These        ",
+   "pt": "representantes ao Salão do Congresso. Esses        "
+  },
+  {
+   "i": 892,
+   "n": 16034,
+   "som": "",
+   "en": "representatives select the President and              ",
+   "pt": "representantes escolhem o Presidente e o              "
+  },
+  {
+   "i": 893,
+   "n": 16035,
+   "som": "",
+   "en": "Vice-President to head the council and it is their    ",
+   "pt": "Vice-Presidente para chefiar o conselho, e são os    "
+  },
+  {
+   "i": 894,
+   "n": 16036,
+   "som": "",
+   "en": "advice which guides the President's decisions.  For   ",
+   "pt": "conselhos deles que guiam o Presidente. Há dez   "
+  },
+  {
+   "i": 895,
+   "n": 16037,
+   "som": "",
+   "en": "ten terms now, President Tandi has been the unanimous ",
+   "pt": "mandatos a Presidente Tandi é a escolha unânime do "
+  },
+  {
+   "i": 896,
+   "n": 16038,
+   "som": "",
+   "en": "choice of the council, who respect her wisdom and     ",
+   "pt": "conselho, que respeita sua sabedoria e     "
+  },
+  {
+   "i": 897,
+   "n": 16039,
+   "som": "",
+   "en": "foresight.                                            ",
+   "pt": "visão.                                            "
+  },
+  {
+   "i": 898,
+   "n": 16040,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 899,
+   "n": 16041,
+   "som": "",
+   "en": "SOUNDS GREAT! HOW DO I JOIN THE NCR?",
+   "pt": "LEGAL! COMO EU ENTRO NA NRC?"
+  },
+  {
+   "i": 900,
+   "n": 16042,
+   "som": "",
+   "en": "All law-abiding and peaceful people, human or mutant, ",
+   "pt": "Toda pessoa pacífica e cumpridora da lei, humana ou "
+  },
+  {
+   "i": 901,
+   "n": 16043,
+   "som": "",
+   "en": "are eligible to become citizens of NCR. To become a   ",
+   "pt": "mutante, pode se tornar cidadã da NRC. Para isso,   "
+  },
+  {
+   "i": 902,
+   "n": 16044,
+   "som": "",
+   "en": "citizen all you have to do is move to NCR and present ",
+   "pt": "basta se mudar para a NRC e apresentar o pedido de "
+  },
+  {
+   "i": 903,
+   "n": 16045,
+   "som": "",
+   "en": "your claim for immigration. After citizenship training",
+   "pt": "imigração. Após o treinamento de cidadania e a"
+  },
+  {
+   "i": 904,
+   "n": 16046,
+   "som": "",
+   "en": "and processing your application,  you will be notified",
+   "pt": "análise do pedido, você receberá a notícia do novo"
+  },
+  {
+   "i": 905,
+   "n": 16047,
+   "som": "",
+   "en": "of your new status as a PC (Provisional Citizen). From",
+   "pt": "status de CP (Cidadão Provisório). Daí é só um"
+  },
+  {
+   "i": 906,
+   "n": 16048,
+   "som": "",
+   "en": "there, it's only a short step to full citizenship!",
+   "pt": "pequeno passo para a cidadania plena!"
+  },
+  {
+   "i": 907,
+   "n": 16049,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 908,
+   "n": 16050,
+   "som": "",
+   "en": "Of course, NCR is not for everybody - slavers,        ",
+   "pt": "Claro, a NRC não é para todos: escravagistas,        "
+  },
+  {
+   "i": 909,
+   "n": 16051,
+   "som": "",
+   "en": "unreformed mutants, known raiders, and other          ",
+   "pt": "mutantes não regenerados, invasores conhecidos e          "
+  },
+  {
+   "i": 910,
+   "n": 16052,
+   "som": "",
+   "en": "undesirables need not apply!                          ",
+   "pt": "outros indesejáveis nem precisam se inscrever!                          "
+  },
+  {
+   "i": 911,
+   "n": 16053,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 912,
+   "n": 16054,
+   "som": "",
+   "en": "BUT I WHAT IF MY ENTIRE TOWN WANTS TO JOIN?",
+   "pt": "MAS E SE MINHA CIDADE INTEIRA QUISER ENTRAR?"
+  },
+  {
+   "i": 913,
+   "n": 16055,
+   "som": "",
+   "en": "Depending on where your town is located, NCR does     ",
+   "pt": "Dependendo de onde fica a cidade, a NRC aceita     "
+  },
+  {
+   "i": 914,
+   "n": 16056,
+   "som": "",
+   "en": "accept petitions by villages, towns, bases,           ",
+   "pt": "pedidos de aldeias, cidades, bases, cidades-estado e           "
+  },
+  {
+   "i": 915,
+   "n": 16057,
+   "som": "",
+   "en": "city-states, even minor kingdoms for annexation by    ",
+   "pt": "até pequenos reinos para anexação pela NRC. Aceito o    "
+  },
+  {
+   "i": 916,
+   "n": 16058,
+   "som": "",
+   "en": "NCR. Once the petition is accepted, NCR will grant    ",
+   "pt": "pedido, a NRC concede à sua cidade o status de    "
+  },
+  {
+   "i": 917,
+   "n": 16059,
+   "som": "",
+   "en": "your town territorial status. Once the needed police  ",
+   "pt": "território. Quando houver a presença necessária de  "
+  },
+  {
+   "i": 918,
+   "n": 16060,
+   "som": "",
+   "en": "and army presence is established and any banditry or  ",
+   "pt": "polícia e exército e o banditismo ou outra  "
+  },
+  {
+   "i": 919,
+   "n": 16061,
+   "som": "",
+   "en": "other lawlessness has been dealt with, your village   ",
+   "pt": "ilegalidade for resolvida, sua aldeia poderá pedir   "
+  },
+  {
+   "i": 920,
+   "n": 16062,
+   "som": "",
+   "en": "can apply for full statehood in the NCR. It's that    ",
+   "pt": "o status pleno de estado na NRC. Simples    "
+  },
+  {
+   "i": 921,
+   "n": 16063,
+   "som": "",
+   "en": "simple!",
+   "pt": "assim!"
+  },
+  {
+   "i": 922,
+   "n": 16064,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 923,
+   "n": 16065,
+   "som": "",
+   "en": "So remember - WE'RE HERE. WHY NOT JOIN US?",
+   "pt": "Então lembre: ESTAMOS AQUI. POR QUE NÃO SE JUNTAR?"
+  },
+  {
+   "i": 924,
+   "n": 16066,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 925,
+   "n": 16067,
+   "som": "",
+   "en": "Prepared by the New California Relations Advisory Panel",
+   "pt": "Preparado pelo Painel de Relações da Nova Califórnia"
+  },
+  {
+   "i": 926,
+   "n": 16068,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 927,
+   "n": 16069,
+   "som": "",
+   "en": "NCRAP Pub. #A7-7893b",
+   "pt": "Publ. NCRAP #A7-7893b"
+  },
+  {
+   "i": 928,
+   "n": 16070,
+   "som": "",
+   "en": "This page was intentionally left blank.",
+   "pt": "Esta página foi deixada em branco de propósito."
+  },
+  {
+   "i": 929,
+   "n": 16071,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 930,
+   "n": 17000,
+   "som": "",
+   "en": "First Citizen Lynette;",
+   "pt": "Primeira Cidadã Lynette;"
+  },
+  {
+   "i": 931,
+   "n": 17001,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 932,
+   "n": 17002,
+   "som": "",
+   "en": "The courier has delivered the disk you sent. You were ",
+   "pt": "O mensageiro entregou o disco que você enviou. Você "
+  },
+  {
+   "i": 933,
+   "n": 17003,
+   "som": "",
+   "en": "correct, of course. The information should prove most ",
+   "pt": "tinha razão, claro. A informação deve ser muito útil "
+  },
+  {
+   "i": 934,
+   "n": 17004,
+   "som": "",
+   "en": "useful at the next council debate. With what you have ",
+   "pt": "no próximo debate do conselho. Com o que me mandou, "
+  },
+  {
+   "i": 935,
+   "n": 17005,
+   "som": "",
+   "en": "sent me I'm certain I can hinder, if not thwart, any  ",
+   "pt": "estou certo de poder atrapalhar, se não frustrar,  "
+  },
+  {
+   "i": 936,
+   "n": 17006,
+   "som": "",
+   "en": "further attempts at an NCR/New Reno Alliance.         ",
+   "pt": "novas tentativas de uma Aliança NRC/New Reno.         "
+  },
+  {
+   "i": 937,
+   "n": 17007,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 938,
+   "n": 17008,
+   "som": "",
+   "en": "    I can only assure you that if given my way as I   ",
+   "pt": "    Só posso garantir que, se as coisas forem do meu   "
+  },
+  {
+   "i": 939,
+   "n": 17009,
+   "som": "",
+   "en": "expect, there will be no more interference or          ",
+   "pt": "jeito, como espero, não haverá mais interferência nem          "
+  },
+  {
+   "i": 940,
+   "n": 17010,
+   "som": "",
+   "en": "provocation by the NCR in any of Vault City's affairs.",
+   "pt": "provocação da NRC nos assuntos de Vault City."
+  },
+  {
+   "i": 941,
+   "n": 17011,
+   "som": "",
+   "en": "I, for one, respect your sovereignty, and do not agree",
+   "pt": "Eu, por mim, respeito sua soberania e não concordo"
+  },
+  {
+   "i": 942,
+   "n": 17012,
+   "som": "",
+   "en": "with the troublemakers who wish to deprive our        ",
+   "pt": "com os encrenqueiros que querem privar nossos        "
+  },
+  {
+   "i": 943,
+   "n": 17013,
+   "som": "",
+   "en": "innocent neighbors of their freedoms.                 ",
+   "pt": "vizinhos inocentes das suas liberdades.                 "
+  },
+  {
+   "i": 944,
+   "n": 17014,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 945,
+   "n": 17015,
+   "som": "",
+   "en": "Your friend and ally,",
+   "pt": "Seu amigo e aliado,"
+  },
+  {
+   "i": 946,
+   "n": 17016,
+   "som": "",
+   "en": "Roger Westin",
+   "pt": "Roger Westin"
+  },
+  {
+   "i": 947,
+   "n": 17017,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 948,
+   "n": 18000,
+   "som": "",
+   "en": "Memo: State of the Nation",
+   "pt": "Memorando: Estado da Nação"
+  },
+  {
+   "i": 949,
+   "n": 18001,
+   "som": "",
+   "en": "From: President Dick Richardson",
+   "pt": "De: Presidente Dick Richardson"
+  },
+  {
+   "i": 950,
+   "n": 18002,
+   "som": "",
+   "en": "To: The People of this Great Nation",
+   "pt": "Para: O Povo desta Grande Nação"
+  },
+  {
+   "i": 951,
+   "n": 18003,
+   "som": "",
+   "en": "Subject: The State of the Union Address",
+   "pt": "Assunto: Discurso sobre o Estado da União"
+  },
+  {
+   "i": 952,
+   "n": 18004,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 953,
+   "n": 18005,
+   "som": "",
+   "en": "Fellow Americans, I have been honored to be the steward",
+   "pt": "Compatriotas americanos, tive a honra de ser o"
+  },
+  {
+   "i": 954,
+   "n": 18006,
+   "som": "",
+   "en": "that will take the American people back to the mainland",
+   "pt": "guardião que levará o povo americano de volta ao"
+  },
+  {
+   "i": 955,
+   "n": 18007,
+   "som": "",
+   "en": "to reclaim the United States for its own citizens. We ",
+   "pt": "continente para retomar os Estados Unidos para seus "
+  },
+  {
+   "i": 956,
+   "n": 18008,
+   "som": "",
+   "en": "will be the first generation free of the mutant threat ",
+   "pt": "cidadãos. Seremos a primeira geração livre da ameaça "
+  },
+  {
+   "i": 957,
+   "n": 18009,
+   "som": "",
+   "en": "in over one hundred years.",
+   "pt": "mutante em mais de cem anos."
+  },
+  {
+   "i": 958,
+   "n": 18010,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 959,
+   "n": 18011,
+   "som": "",
+   "en": "It's been a long wait, and the work that has made this ",
+   "pt": "Foi uma longa espera, e o trabalho que tornou isto "
+  },
+  {
+   "i": 960,
+   "n": 18012,
+   "som": "",
+   "en": "possible has been difficult. At times it seemed ",
+   "pt": "possível foi difícil. Às vezes parecia impossível, "
+  },
+  {
+   "i": 961,
+   "n": 18013,
+   "som": "",
+   "en": "impossible, however through the brave and tireless ",
+   "pt": "mas, pelos esforços bravos e incansáveis do nosso "
+  },
+  {
+   "i": 962,
+   "n": 18014,
+   "som": "",
+   "en": "efforts of our own head of the Chemical Corps, Dr. ",
+   "pt": "chefe do Corpo Químico, o Dr. Charles Curling, a "
+  },
+  {
+   "i": 963,
+   "n": 18015,
+   "som": "",
+   "en": "Charles Curling, the hour of our salvation is now at ",
+   "pt": "hora da nossa salvação enfim "
+  },
+  {
+   "i": 964,
+   "n": 18016,
+   "som": "",
+   "en": "hand.",
+   "pt": "chegou."
+  },
+  {
+   "i": 965,
+   "n": 18017,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 966,
+   "n": 18018,
+   "som": "",
+   "en": "Brave, steadfast, blah, blah, blah. Jeez, does anyone ",
+   "pt": "Bravos, firmes, blá, blá, blá. Puxa, alguém "
+  },
+  {
+   "i": 967,
+   "n": 18019,
+   "som": "",
+   "en": "really listen to this stuff?",
+   "pt": "escuta mesmo essas coisas?"
+  },
+  {
+   "i": 968,
+   "n": 18020,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 969,
+   "n": 18021,
+   "som": "",
+   "en": "--Notes to self-",
+   "pt": "--Notas pessoais--"
+  },
+  {
+   "i": 970,
+   "n": 18022,
+   "som": "",
+   "en": "1)  Go on like this for a bit to cover Curling's project.",
+   "pt": "1) Enrolar assim um pouco para encobrir o Curling."
+  },
+  {
+   "i": 971,
+   "n": 18023,
+   "som": "",
+   "en": "2)  Tell everyone how steadfast, etc., they are",
+   "pt": "2) Dizer a todos como são firmes etc."
+  },
+  {
+   "i": 972,
+   "n": 18024,
+   "som": "",
+   "en": "     Yadda, yadda, yadda",
+   "pt": "     Blá-blá-blá, e por aí vai"
+  },
+  {
+   "i": 973,
+   "n": 18025,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 974,
+   "n": 18026,
+   "som": "",
+   "en": "Be sure to make a plug for reelection.",
+   "pt": "Não esquecer de fazer campanha pela reeleição."
+  },
+  {
+   "i": 975,
+   "n": 18027,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 976,
+   "n": 18028,
+   "som": "",
+   "en": "Remember NOT to hug my intern on the way down from the",
+   "pt": "Lembrar de NÃO abraçar a estagiária ao descer do"
+  },
+  {
+   "i": 977,
+   "n": 18029,
+   "som": "",
+   "en": "podium.",
+   "pt": "palanque."
+  },
+  {
+   "i": 978,
+   "n": 18030,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 979,
+   "n": 18031,
+   "som": "",
+   "en": "Important: Finish writing this soon. We'll be able to ",
+   "pt": "Importante: Terminar logo. Vamos poder dar gás naqueles "
+  },
+  {
+   "i": 980,
+   "n": 18032,
+   "som": "",
+   "en": "gas those damn mutants any week now if Curling's report",
+   "pt": "malditos mutantes a qualquer semana, se Curling"
+  },
+  {
+   "i": 981,
+   "n": 18033,
+   "som": "",
+   "en": "is correct.",
+   "pt": "estiver certo."
+  },
+  {
+   "i": 982,
+   "n": 18034,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 983,
+   "n": 19000,
+   "som": "",
+   "en": "Memo: Word List",
+   "pt": "Memorando: Palavras"
+  },
+  {
+   "i": 984,
+   "n": 19001,
+   "som": "",
+   "en": "From: Vice-President Daniel Bird",
+   "pt": "De: Vice-Presidente Daniel Bird"
+  },
+  {
+   "i": 985,
+   "n": 19002,
+   "som": "",
+   "en": "To: Me",
+   "pt": "Para: Mim"
+  },
+  {
+   "i": 986,
+   "n": 19003,
+   "som": "",
+   "en": "Subject: My Word List",
+   "pt": "Assunto: Minha Lista de Palavras"
+  },
+  {
+   "i": 987,
+   "n": 19004,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 988,
+   "n": 19005,
+   "som": "",
+   "en": "Difficult Words:",
+   "pt": "Palavras Difíceis:"
+  },
+  {
+   "i": 989,
+   "n": 19006,
+   "som": "",
+   "en": "--------------------",
+   "pt": "--------------------"
+  },
+  {
+   "i": 990,
+   "n": 19007,
+   "som": "",
+   "en": "Potato",
+   "pt": "Batata"
+  },
+  {
+   "i": 991,
+   "n": 19008,
+   "som": "",
+   "en": "Tomato",
+   "pt": "Tomate"
+  },
+  {
+   "i": 992,
+   "n": 19009,
+   "som": "",
+   "en": "Psycho",
+   "pt": "Psycho"
+  },
+  {
+   "i": 993,
+   "n": 19010,
+   "som": "",
+   "en": "California",
+   "pt": "Califórnia"
+  },
+  {
+   "i": 994,
+   "n": 19011,
+   "som": "",
+   "en": "To be prepared",
+   "pt": "Estar preparado"
+  },
+  {
+   "i": 995,
+   "n": 19012,
+   "som": "",
+   "en": "Verbosity",
+   "pt": "Verbosidade"
+  },
+  {
+   "i": 996,
+   "n": 19013,
+   "som": "",
+   "en": "Inarticulate",
+   "pt": "Inarticulado"
+  },
+  {
+   "i": 997,
+   "n": 19014,
+   "som": "",
+   "en": "Subtle",
+   "pt": "Sutil"
+  },
+  {
+   "i": 998,
+   "n": 19015,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 999,
+   "n": 19016,
+   "som": "",
+   "en": "Words to Change:",
+   "pt": "Palavras a Mudar:"
+  },
+  {
+   "i": 1000,
+   "n": 19017,
+   "som": "",
+   "en": "----------------------",
+   "pt": "----------------------"
+  },
+  {
+   "i": 1001,
+   "n": 19018,
+   "som": "",
+   "en": "Potatoe",
+   "pt": "Batatta"
+  },
+  {
+   "i": 1002,
+   "n": 19019,
+   "som": "",
+   "en": "Tomatoe",
+   "pt": "Tomatte"
+  },
+  {
+   "i": 1003,
+   "n": 19020,
+   "som": "",
+   "en": "Sycho",
+   "pt": "Sico"
+  },
+  {
+   "i": 1004,
+   "n": 19021,
+   "som": "",
+   "en": "Kalifornia",
+   "pt": "Kalifórnia"
+  },
+  {
+   "i": 1005,
+   "n": 19022,
+   "som": "",
+   "en": "To be prepared",
+   "pt": "Estar preparado"
+  },
+  {
+   "i": 1006,
+   "n": 19023,
+   "som": "",
+   "en": "Suttell",
+   "pt": "Sutill"
+  },
+  {
+   "i": 1007,
+   "n": 19024,
+   "som": "",
+   "en": "Jackelope-make this the new national mascot (is this ",
+   "pt": "Jackalope: fazer deste o novo mascote nacional (é um "
+  },
+  {
+   "i": 1008,
+   "n": 19025,
+   "som": "",
+   "en": "an American creature?)",
+   "pt": "bicho americano?)"
+  },
+  {
+   "i": 1009,
+   "n": 19026,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 1010,
+   "n": 20000,
+   "som": "",
+   "en": "Memo: The Projects, Quarterly Status Brief",
+   "pt": "Memorando: O Projeto, Relatório Trimestral"
+  },
+  {
+   "i": 1011,
+   "n": 20001,
+   "som": "",
+   "en": "From: Lt. Col., Dr Charles Curling, U.S. Chemical Corps.",
+   "pt": "De: Ten.-Cel. Dr. Charles Curling, Corpo Químico dos EUA."
+  },
+  {
+   "i": 1012,
+   "n": 20002,
+   "som": "",
+   "en": "To: Cabinet",
+   "pt": "Para: Gabinete"
+  },
+  {
+   "i": 1013,
+   "n": 20003,
+   "som": "",
+   "en": "Subject: Project near reaching full operational status.",
+   "pt": "Assunto: Projeto perto da plena operação."
+  },
+  {
+   "i": 1014,
+   "n": 20004,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1015,
+   "n": 20005,
+   "som": "",
+   "en": "It is my honor, and happy privilege, to report the near",
+   "pt": "É uma honra e um feliz privilégio informar que O"
+  },
+  {
+   "i": 1016,
+   "n": 20006,
+   "som": "",
+   "en": "completion of The Project. After years of work, we've ",
+   "pt": "Projeto está quase concluído. Após anos de trabalho, "
+  },
+  {
+   "i": 1017,
+   "n": 20007,
+   "som": "",
+   "en": "managed to isolate the most toxic elements of the F.E.V.",
+   "pt": "conseguimos isolar os elementos mais tóxicos do vírus"
+  },
+  {
+   "i": 1018,
+   "n": 20008,
+   "som": "",
+   "en": "virus. Some of the only recently decoded information",
+   "pt": "F.E.V. Algumas informações só há pouco decifradas, que"
+  },
+  {
+   "i": 1019,
+   "n": 20009,
+   "som": "",
+   "en": "that we retrieved from the abandoned military base on the",
+   "pt": "recuperamos da base militar abandonada no"
+  },
+  {
+   "i": 1020,
+   "n": 20010,
+   "som": "",
+   "en": "mainland has been instrumental in advancing our research.",
+   "pt": "continente, foram essenciais à nossa pesquisa."
+  },
+  {
+   "i": 1021,
+   "n": 20011,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1022,
+   "n": 20012,
+   "som": "",
+   "en": "We've discovered that the F.E.V. virus was not originally",
+   "pt": "Descobrimos que o vírus F.E.V. não foi criado"
+  },
+  {
+   "i": 1023,
+   "n": 20013,
+   "som": "",
+   "en": "designed to be used as an agent for the creation of super-",
+   "pt": "originalmente para fazer supersoldados. A"
+  },
+  {
+   "i": 1024,
+   "n": 20014,
+   "som": "",
+   "en": "soldiers. Initially, it appears, the F.E.V. was ",
+   "pt": "princípio, ao que parece, o F.E.V. foi projetado "
+  },
+  {
+   "i": 1025,
+   "n": 20015,
+   "som": "",
+   "en": "designed as a virulent toxin. Only later was the F.E.V.",
+   "pt": "como toxina virulenta. Só depois o vírus foi"
+  },
+  {
+   "i": 1026,
+   "n": 20016,
+   "som": "",
+   "en": "virus manipulated in an attempt to create super-soldiers.",
+   "pt": "manipulado na tentativa de criar supersoldados."
+  },
+  {
+   "i": 1027,
+   "n": 20017,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1028,
+   "n": 20018,
+   "som": "",
+   "en": "By backtracking somewhat in our research, and with the",
+   "pt": "Voltando um pouco na pesquisa e com a ajuda"
+  },
+  {
+   "i": 1029,
+   "n": 20019,
+   "som": "",
+   "en": "help of the additional information from the military ",
+   "pt": "das informações extras dos registros da base "
+  },
+  {
+   "i": 1030,
+   "n": 20020,
+   "som": "",
+   "en": "base's records, we've been able to turn our version of ",
+   "pt": "militar, conseguimos transformar nossa versão "
+  },
+  {
+   "i": 1031,
+   "n": 20021,
+   "som": "",
+   "en": "the F.E.V. (F.E.V. Curling-13) into a far more toxic ",
+   "pt": "do F.E.V. (F.E.V. Curling-13) num agente muito "
+  },
+  {
+   "i": 1032,
+   "n": 20022,
+   "som": "",
+   "en": "agent.",
+   "pt": "mais tóxico."
+  },
+  {
+   "i": 1033,
+   "n": 20023,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1034,
+   "n": 20024,
+   "som": "",
+   "en": "Final tests conducted on the vault-descendant subjects,",
+   "pt": "Testes finais nos descendentes do refúgio, da aldeia"
+  },
+  {
+   "i": 1035,
+   "n": 20025,
+   "som": "",
+   "en": "from the village \"Arroyo,\" have shown a survival rate",
+   "pt": "\"Arroyo\", mostraram taxa de sobrevivência de zero por"
+  },
+  {
+   "i": 1036,
+   "n": 20026,
+   "som": "",
+   "en": "of zero-percent, with most deaths occurring within ",
+   "pt": "cento, com a maioria das mortes em até uma hora de "
+  },
+  {
+   "i": 1037,
+   "n": 20027,
+   "som": "",
+   "en": "one-hour of exposure to a .0001% aerosol solution. By ",
+   "pt": "exposição a uma solução aerossol de 0,0001%. Já os "
+  },
+  {
+   "i": 1038,
+   "n": 20028,
+   "som": "",
+   "en": "contrast, the subjects extracted from Vault 13 tend ",
+   "pt": "indivíduos tirados do Refúgio 13 costumam sofrer "
+  },
+  {
+   "i": 1039,
+   "n": 20029,
+   "som": "",
+   "en": "to suffer subdural hemorrhaging and convulsions within ",
+   "pt": "hemorragia subdural e convulsões em até uma hora, e a "
+  },
+  {
+   "i": 1040,
+   "n": 20030,
+   "som": "",
+   "en": "one-hour of exposure, with death not occurring, on ",
+   "pt": "morte só ocorre, em média, depois de mais 14,5 "
+  },
+  {
+   "i": 1041,
+   "n": 20031,
+   "som": "",
+   "en": "average, for another 14.5-hours.",
+   "pt": "horas."
+  },
+  {
+   "i": 1042,
+   "n": 20032,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1043,
+   "n": 20033,
+   "som": "",
+   "en": "In either case, the F.E.V.'s toxicity levels are now ",
+   "pt": "Em ambos os casos, a toxicidade do F.E.V. já basta "
+  },
+  {
+   "i": 1044,
+   "n": 20034,
+   "som": "",
+   "en": "sufficient to insure a \"clean-sweep\" of all infested ",
+   "pt": "para garantir uma \"limpeza total\" de todos os locais "
+  },
+  {
+   "i": 1045,
+   "n": 20035,
+   "som": "",
+   "en": "(i.e. non-Enclave) locales. Current releasable levels ",
+   "pt": "infestados (isto é, fora do Enclave). Os níveis "
+  },
+  {
+   "i": 1046,
+   "n": 20036,
+   "som": "",
+   "en": "of F.E.V. Curling-13 show a 95% probability of .00007%",
+   "pt": "atuais liberáveis de F.E.V. Curling-13 indicam 95% de"
+  },
+  {
+   "i": 1047,
+   "n": 20037,
+   "som": "",
+   "en": "average saturation. While the consensus of the Chemical",
+   "pt": "chance de saturação média de 0,00007%. Embora o"
+  },
+  {
+   "i": 1048,
+   "n": 20038,
+   "som": "",
+   "en": "Corps is that this would be a sufficient level to insure",
+   "pt": "Corpo Químico concorde que isso bastaria para o"
+  },
+  {
+   "i": 1049,
+   "n": 20039,
+   "som": "",
+   "en": "the success of the Project, we believe that it is worth",
+   "pt": "sucesso do Projeto, achamos que vale a pena esperar"
+  },
+  {
+   "i": 1050,
+   "n": 20040,
+   "som": "",
+   "en": "waiting until we can accumulate enough F.E.V. toxin to",
+   "pt": "até juntar toxina F.E.V. suficiente para atingir a"
+  },
+  {
+   "i": 1051,
+   "n": 20041,
+   "som": "",
+   "en": "reach our .0001% saturation and 99.5% extermination ",
+   "pt": "meta de 0,0001% de saturação e 99,5% de "
+  },
+  {
+   "i": 1052,
+   "n": 20042,
+   "som": "",
+   "en": "level goal.",
+   "pt": "extermínio."
+  },
+  {
+   "i": 1053,
+   "n": 20043,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1054,
+   "n": 20044,
+   "som": "",
+   "en": "Current F.E.V. Curling-13, production levels show that",
+   "pt": "Os níveis de produção do F.E.V. Curling-13 mostram que"
+  },
+  {
+   "i": 1055,
+   "n": 20045,
+   "som": "",
+   "en": "we'll reach our release goal, of 250,000 gallons, within",
+   "pt": "atingiremos a meta de liberação, 250.000 galões, em"
+  },
+  {
+   "i": 1056,
+   "n": 20046,
+   "som": "",
+   "en": "six weeks.",
+   "pt": "6 semanas."
+  },
+  {
+   "i": 1057,
+   "n": 20047,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1058,
+   "n": 20048,
+   "som": "",
+   "en": "Congratulations, ladies and gentlemen, our long years of",
+   "pt": "Parabéns, senhoras e senhores: nossos longos anos de"
+  },
+  {
+   "i": 1059,
+   "n": 20049,
+   "som": "",
+   "en": "work are nearly at an end.",
+   "pt": "trabalho estão quase no fim."
+  },
+  {
+   "i": 1060,
+   "n": 20050,
+   "som": "",
+   "en": "God bless America.",
+   "pt": "Deus abençoe a América."
+  },
+  {
+   "i": 1061,
+   "n": 20051,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  },
+  {
+   "i": 1062,
+   "n": 21000,
+   "som": "",
+   "en": "Memo: A.E.C., Status Brief",
+   "pt": "Memorando: C.E.A., Relatório"
+  },
+  {
+   "i": 1063,
+   "n": 21001,
+   "som": "",
+   "en": "From: Tom Murray, Chairman, Atomic Energy Commission",
+   "pt": "De: Tom Murray, Presidente, Comissão de Energia Atômica"
+  },
+  {
+   "i": 1064,
+   "n": 21002,
+   "som": "",
+   "en": "To: Cabinet",
+   "pt": "Para: Gabinete"
+  },
+  {
+   "i": 1065,
+   "n": 21003,
+   "som": "",
+   "en": "Subject: Danger of overdependence  upon central computer ",
+   "pt": "Assunto: Perigo da dependência excessiva do computador "
+  },
+  {
+   "i": 1066,
+   "n": 21004,
+   "som": "",
+   "en": "for all reactor control.",
+   "pt": "central para todo o controle do reator."
+  },
+  {
+   "i": 1067,
+   "n": 21005,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1068,
+   "n": 21006,
+   "som": "",
+   "en": "NOTE to the CABINET: I hate to be a nag by bringing ",
+   "pt": "NOTA ao GABINETE: Odeio ficar pegando no pé com isso "
+  },
+  {
+   "i": 1069,
+   "n": 21007,
+   "som": "",
+   "en": "this up all the time, but I cannot overemphasize the ",
+   "pt": "toda hora, mas nunca é demais frisar a importância de "
+  },
+  {
+   "i": 1070,
+   "n": 21008,
+   "som": "",
+   "en": "importance of diversifying our Atomic Powerplant's ",
+   "pt": "diversificar os sistemas de controle da nossa Usina "
+  },
+  {
+   "i": 1071,
+   "n": 21009,
+   "som": "",
+   "en": "control systems. Here's my official report. I think that",
+   "pt": "Atômica. Eis meu relatório oficial. Acho que, ao lê-lo,"
+  },
+  {
+   "i": 1072,
+   "n": 21010,
+   "som": "",
+   "en": "once you read it, you'll understand why we need to have ",
+   "pt": "vocês vão entender por que precisamos de um sistema "
+  },
+  {
+   "i": 1073,
+   "n": 21011,
+   "som": "",
+   "en": "a backup system.",
+   "pt": "reserva."
+  },
+  {
+   "i": 1074,
+   "n": 21012,
+   "som": "",
+   "en": "--Tom",
+   "pt": "--Tom"
+  },
+  {
+   "i": 1075,
+   "n": 21013,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1076,
+   "n": 21014,
+   "som": "",
+   "en": "Atomic Energy Reactor Regulator",
+   "pt": "Regulador do Reator de Energia Atômica"
+  },
+  {
+   "i": 1077,
+   "n": 21015,
+   "som": "",
+   "en": "------------------------------------------",
+   "pt": "------------------------------------------"
+  },
+  {
+   "i": 1078,
+   "n": 21016,
+   "som": "",
+   "en": "Vault-Tec's new Uranium Nuclear Reactor has been working",
+   "pt": "O novo Reator Nuclear de Urânio da Vault-Tec tem"
+  },
+  {
+   "i": 1079,
+   "n": 21017,
+   "som": "",
+   "en": "to top efficiency so far. With the state of the art ",
+   "pt": "funcionado com máxima eficiência até agora. Com os "
+  },
+  {
+   "i": 1080,
+   "n": 21018,
+   "som": "",
+   "en": "computer systems that were made specifically for the ",
+   "pt": "computadores de última geração feitos especialmente "
+  },
+  {
+   "i": 1081,
+   "n": 21019,
+   "som": "",
+   "en": "task of regulating the coolant temperature as well as ",
+   "pt": "para regular a temperatura do refrigerante e "
+  },
+  {
+   "i": 1082,
+   "n": 21020,
+   "som": "",
+   "en": "many other key functions, we are able to allow the ",
+   "pt": "muitas outras funções vitais, podemos deixar o "
+  },
+  {
+   "i": 1083,
+   "n": 21021,
+   "som": "",
+   "en": "reactor to run with minimal supervision.",
+   "pt": "reator funcionar com supervisão mínima."
+  },
+  {
+   "i": 1084,
+   "n": 21022,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1085,
+   "n": 21023,
+   "som": "",
+   "en": "The new Synchronic multi-processors that we had built",
+   "pt": "Os novos multiprocessadores Sincrônicos que pusemos"
+  },
+  {
+   "i": 1086,
+   "n": 21024,
+   "som": "",
+   "en": "into the tri-processor motherboard are able to multitask",
+   "pt": "na placa-mãe triprocessada conseguem cuidar ao mesmo"
+  },
+  {
+   "i": 1087,
+   "n": 21025,
+   "som": "",
+   "en": "the coolant temperature, the intake of cool sea water,",
+   "pt": "tempo da temperatura do refrigerante, da entrada de"
+  },
+  {
+   "i": 1088,
+   "n": 21026,
+   "som": "",
+   "en": "the outtake of expended coolant and waste from the ",
+   "pt": "água fria do mar, da saída do refrigerante gasto e dos "
+  },
+  {
+   "i": 1089,
+   "n": 21027,
+   "som": "",
+   "en": "reactions, and the regulation of the neutron bombardment",
+   "pt": "resíduos das reações e da regulagem do bombardeio de"
+  },
+  {
+   "i": 1090,
+   "n": 21028,
+   "som": "",
+   "en": "upon the uranium. Without the computer systems, the ",
+   "pt": "nêutrons sobre o urânio. Sem os computadores, o "
+  },
+  {
+   "i": 1091,
+   "n": 21029,
+   "som": "",
+   "en": "reactor would go out of balance almost immediately, ",
+   "pt": "reator perderia o equilíbrio quase de imediato, "
+  },
+  {
+   "i": 1092,
+   "n": 21030,
+   "som": "",
+   "en": "causing a chain-reaction bombardment of the uranium ",
+   "pt": "causando um bombardeio em cadeia dos isótopos de "
+  },
+  {
+   "i": 1093,
+   "n": 21031,
+   "som": "",
+   "en": "isotopes. Within two hours, or less, this would result",
+   "pt": "urânio. Em duas horas ou menos, isso resultaria"
+  },
+  {
+   "i": 1094,
+   "n": 21032,
+   "som": "",
+   "en": "in a nuclear explosion equivalent in the 100-kiloton",
+   "pt": "numa explosão nuclear na faixa dos 100"
+  },
+  {
+   "i": 1095,
+   "n": 21033,
+   "som": "",
+   "en": "range.",
+   "pt": "quilotons."
+  },
+  {
+   "i": 1096,
+   "n": 21034,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1097,
+   "n": 21035,
+   "som": "",
+   "en": "The sum of the main portions of the reactor are placed",
+   "pt": "As partes principais do reator ficam"
+  },
+  {
+   "i": 1098,
+   "n": 21036,
+   "som": "",
+   "en": "underwater, beneath the station. This arrangement ",
+   "pt": "submersas, sob a estação. Esse arranjo "
+  },
+  {
+   "i": 1099,
+   "n": 21037,
+   "som": "",
+   "en": "allows the ocean's natural temperature to keep the ",
+   "pt": "permite que a temperatura natural do oceano mantenha o "
+  },
+  {
+   "i": 1100,
+   "n": 21038,
+   "som": "",
+   "en": "exterior cooler. Seawater, from 500 meters, is pumped ",
+   "pt": "exterior mais frio. A água do mar, de 500 metros, é "
+  },
+  {
+   "i": 1101,
+   "n": 21039,
+   "som": "",
+   "en": "into the coolant chamber. A portion of the cool seawater",
+   "pt": "bombeada para a câmara de refrigeração. Uma parte da"
+  },
+  {
+   "i": 1102,
+   "n": 21040,
+   "som": "",
+   "en": "is diverted to the containment unit, where the core and",
+   "pt": "água fria é desviada para a unidade de contenção, onde"
+  },
+  {
+   "i": 1103,
+   "n": 21041,
+   "som": "",
+   "en": "control rods are. There, it circulates through the core,",
+   "pt": "ficam o núcleo e as hastes. Lá ela circula pelo núcleo,"
+  },
+  {
+   "i": 1104,
+   "n": 21042,
+   "som": "",
+   "en": "becoming heated from the nuclear reaction taking place. ",
+   "pt": "aquecendo com a reação nuclear em curso. "
+  },
+  {
+   "i": 1105,
+   "n": 21043,
+   "som": "",
+   "en": "The seawater reaches the boiling point and the resulting",
+   "pt": "A água do mar chega ao ponto de ebulição, e o vapor"
+  },
+  {
+   "i": 1106,
+   "n": 21044,
+   "som": "",
+   "en": "steam is used to turn the turbine generator to create ",
+   "pt": "gira o gerador de turbina que produz "
+  },
+  {
+   "i": 1107,
+   "n": 21045,
+   "som": "",
+   "en": "all of our electricity. The steam then condenses and ",
+   "pt": "toda a nossa eletricidade. O vapor então condensa e "
+  },
+  {
+   "i": 1108,
+   "n": 21046,
+   "som": "",
+   "en": "returns to a filter tank. The cleansed water is entered",
+   "pt": "volta a um tanque de filtragem. A água limpa volta a"
+  },
+  {
+   "i": 1109,
+   "n": 21047,
+   "som": "",
+   "en": "back into a preparation tank, ready to start the cycle ",
+   "pt": "um tanque de preparo, pronta para começar o ciclo "
+  },
+  {
+   "i": 1110,
+   "n": 21048,
+   "som": "",
+   "en": "all over again.",
+   "pt": "todo de novo."
+  },
+  {
+   "i": 1111,
+   "n": 21049,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1112,
+   "n": 21050,
+   "som": "",
+   "en": "Severely radiated water, and miscellaneous toxic ",
+   "pt": "Água muito radioativa e materiais tóxicos diversos "
+  },
+  {
+   "i": 1113,
+   "n": 21051,
+   "som": "",
+   "en": "materials, are pumped out of the station through a ",
+   "pt": "são bombeados para fora da estação por um duto de "
+  },
+  {
+   "i": 1114,
+   "n": 21052,
+   "som": "",
+   "en": "waste-conduit, terminating one mile to the south. ",
+   "pt": "resíduos que termina uma milha ao sul. "
+  },
+  {
+   "i": 1115,
+   "n": 21053,
+   "som": "",
+   "en": "Reports from our survey crews state that our effluvia",
+   "pt": "Relatórios das equipes de campo dizem que os efluentes"
+  },
+  {
+   "i": 1116,
+   "n": 21054,
+   "som": "",
+   "en": "drifts down the coast of southern California and Mexico,",
+   "pt": "descem a costa do sul da Califórnia e do México,"
+  },
+  {
+   "i": 1117,
+   "n": 21055,
+   "som": "",
+   "en": "causing irreversible ecological damage. Many of the ",
+   "pt": "causando dano ecológico irreversível. Muitas das "
+  },
+  {
+   "i": 1118,
+   "n": 21056,
+   "som": "",
+   "en": "beaches are now saturated with toxic waste, and highly",
+   "pt": "praias já estão saturadas de resíduo tóxico e vida"
+  },
+  {
+   "i": 1119,
+   "n": 21057,
+   "som": "",
+   "en": "radiated sea life. Fortunately, this doesn't effect us.",
+   "pt": "marinha radioativa. Felizmente, isso não nos afeta."
+  },
+  {
+   "i": 1120,
+   "n": 21058,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1121,
+   "n": 21059,
+   "som": "",
+   "en": "In any case, if our reactor is shut down, we do have ",
+   "pt": "Em todo caso, se o reator for desligado, temos "
+  },
+  {
+   "i": 1122,
+   "n": 21060,
+   "som": "",
+   "en": "some backup batteries that can be used to power vital ",
+   "pt": "algumas baterias reserva para alimentar sistemas "
+  },
+  {
+   "i": 1123,
+   "n": 21061,
+   "som": "",
+   "en": "systems throughout the Enclave until power is restored.",
+   "pt": "vitais em todo o Enclave até a energia voltar."
+  },
+  {
+   "i": 1124,
+   "n": 21062,
+   "som": "",
+   "en": "However, these do not include extraneous and high energy ",
+   "pt": "Porém, elas não cobrem itens supérfluos e gastadores, "
+  },
+  {
+   "i": 1125,
+   "n": 21063,
+   "som": "",
+   "en": "items such as forcefields. Also, as a safety precaution,",
+   "pt": "como campos de força. E, por precaução,"
+  },
+  {
+   "i": 1126,
+   "n": 21064,
+   "som": "",
+   "en": "certain watertight doors throughout the station, will ",
+   "pt": "certas portas estanques pela estação se "
+  },
+  {
+   "i": 1127,
+   "n": 21065,
+   "som": "",
+   "en": "close when power is reduced (to prevent flooding in case ",
+   "pt": "fecharão quando a energia cair (para evitar inundação "
+  },
+  {
+   "i": 1128,
+   "n": 21066,
+   "som": "",
+   "en": "of an emergency). This will restrict movement through the",
+   "pt": "em caso de emergência). Isso limitará a circulação,"
+  },
+  {
+   "i": 1129,
+   "n": 21067,
+   "som": "",
+   "en": "station but movement to the top of the station is still",
+   "pt": "mas ainda será possível chegar ao topo da estação"
+  },
+  {
+   "i": 1130,
+   "n": 21068,
+   "som": "",
+   "en": "possible, through alternate routes.",
+   "pt": "por rotas alternativas."
+  },
+  {
+   "i": 1131,
+   "n": 21069,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1132,
+   "n": 21070,
+   "som": "",
+   "en": "The real problem is that if the computer is",
+   "pt": "O verdadeiro problema é que, se o computador for"
+  },
+  {
+   "i": 1133,
+   "n": 21071,
+   "som": "",
+   "en": "shut down or destroyed, unlikely though both of those ",
+   "pt": "desligado ou destruído, por mais improvável que isso "
+  },
+  {
+   "i": 1134,
+   "n": 21072,
+   "som": "",
+   "en": "events may be, the reactor will go critical to the point",
+   "pt": "seja, o reator entrará em estado crítico até o"
+  },
+  {
+   "i": 1135,
+   "n": 21073,
+   "som": "",
+   "en": "of meltdown within two-hours. We need to install some",
+   "pt": "derretimento em duas horas. Precisamos instalar algum"
+  },
+  {
+   "i": 1136,
+   "n": 21074,
+   "som": "",
+   "en": "sort of a human-maintained backup system. I know that",
+   "pt": "sistema reserva operado por gente. Sei que"
+  },
+  {
+   "i": 1137,
+   "n": 21075,
+   "som": "",
+   "en": "you may think I'm an alarmist for bringing up these ",
+   "pt": "vocês podem me achar alarmista por propor essas "
+  },
+  {
+   "i": 1138,
+   "n": 21076,
+   "som": "",
+   "en": "provisions for an unthinkable event, however it always",
+   "pt": "medidas para um evento impensável, mas sempre"
+  },
+  {
+   "i": 1139,
+   "n": 21077,
+   "som": "",
+   "en": "pays to be prepared.",
+   "pt": "vale a pena estar preparado."
+  },
+  {
+   "i": 1140,
+   "n": 21078,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1141,
+   "n": 21079,
+   "som": "",
+   "en": "In the meantime, let's just make sure no one blows up our",
+   "pt": "Enquanto isso, só vamos cuidar para ninguém explodir o"
+  },
+  {
+   "i": 1142,
+   "n": 21080,
+   "som": "",
+   "en": "computer (hah, hah).",
+   "pt": "nosso computador (rá, rá)."
+  },
+  {
+   "i": 1143,
+   "n": 21081,
+   "som": "",
+   "en": "**END-PAR**",
+   "pt": "**END-PAR**"
+  },
+  {
+   "i": 1144,
+   "n": 21082,
+   "som": "",
+   "en": "Yours, Tom Murray, Chairman, A.E.C.",
+   "pt": "Atenciosamente, Tom Murray, Presidente, C.E.A."
+  },
+  {
+   "i": 1145,
+   "n": 21083,
+   "som": "",
+   "en": "**END-DISK**",
+   "pt": "**END-DISK**"
+  }
+ ]
+}

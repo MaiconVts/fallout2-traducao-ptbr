@@ -1,0 +1,119 @@
+# 0. Male Look - Primitive
+{100}{}{Você vê um homem grande, de aparência primitiva.}
+{101}{}{Este homem parece bem forte e alerta.}
+
+# 1. Female Look - Primitive
+{110}{}{Você vê uma mulher primitiva e esguia.}
+{111}{}{Ela parece forte apesar do tamanho.}
+
+# 2. Male Look - Nomad
+{120}{}{Você vê um homem de aparência estranha.}
+{121}{}{Ele parece magro demais.}
+
+{130}{}{Você vê um homem maltrapilho.}
+{131}{}{Este parece bem forte.}
+
+{140}{}{Você vê um homem com a roupa em farrapos.}
+{141}{}{O jeito dele se mexer sugere que é veloz.}
+
+# 3. Female Look - Nomad
+{150}{}{Você vê uma mulher muito encardida.}
+{151}{}{Parece que ela nunca tomou banho.}
+
+{160}{}{Você vê uma mulher bem grande.}
+{161}{}{Ela parece boa de briga.}
+
+{170}{}{Você vê uma mulher mirrada.}
+{171}{}{Esta não parece que vai dar muito trabalho.}
+
+# 4. CF: Hostile Primitive
+{200}{}{Morre!}
+{201}{}{Cadê você?}
+{202}{}{Eu vou te machucar!}
+
+# 5. CF: Hostile Nomad
+{210}{}{Você vai pagar por isso!}
+{211}{}{Malditos escravagistas!}
+{212}{}{Vocês vão pagar por isso!}
+
+# 6. CF: Fleeing Primitive
+{220}{}{Deixar em paz!}
+{221}{}{Não machucar!}
+{222}{}{Não machucar você!}
+{223}{}{Eu não lutar!}
+
+# 7. CF: Fleeing Nomad
+{230}{}{Eu conheço essa tatuagem!}
+{231}{}{Não, por favor!}
+{232}{}{Por favor, não me mate!}
+{233}{}{Não vou lutar; não me mate!}
+{234}{}{Por favor, eu não quero morrer!}
+{235}{}{Vocês são escravagistas, não são? Ai, meu Deus.}
+
+# 8. BF: Hostile Primitive
+{245}{}{Quietos! Eles perto.}
+{246}{}{Matar homens maus.}
+{247}{}{Não tirar família de mim.}
+{248}{}{Eu proteger família.}
+{249}{}{Não poder achar a gente.}
+{250}{}{Eles gente ruim.}
+
+# 9. BF: Hostile Nomad
+{260}{}{Os escravagistas estão vindo. Silêncio, todo mundo.}
+{261}{}{Preparem-se; acho que eles já estão perto.}
+{262}{}{Não vou cair sem lutar.}
+{263}{}{Eles nunca vão escravizar a gente.}
+{264}{}{Esses escravagistas vão pagar por isso.}
+{265}{}{Nenhum escravagista vai levar a minha família.}
+
+# 10. BF: Fleeing Primitive
+{270}{}{Eles não achar eu.}
+{271}{}{Precisar esconder. Precisar esconder.}
+{272}{}{Por que eles querer machucar.}
+{273}{}{Eu medo.}
+{274}{}{Eu não lutar.}
+{275}{}{Eu querer viver.}
+{276}{}{Não machucar família.}
+
+# 11. BF: Fleeing Nomad
+{280}{}{Ah, merda!}
+{281}{}{Por que estão fazendo isso?}
+{282}{}{E a minha família?}
+{283}{}{Eu não quero morrer.}
+{284}{}{Eu não quero viver na escravidão.}
+{285}{}{Eu mereço coisa melhor que isso.}
+
+# 12. Combat Float: Hostile Primitive
+{290}{}{Você morrer agora!}
+{291}{}{Eu matar!}
+{292}{}{Você não machucar família!}
+{293}{}{Você não levar família!}
+{294}{}{Eu proteger!}
+{295}{}{Eu machucar você!}
+{296}{}{Você pagar!}
+
+# 13. Combat Float: Hostile Nomad
+{300}{}{Você não vai levar a minha família, escravagista!}
+{301}{}{Morra, escravagista imundo!}
+{302}{}{Você vai pagar, sua peste!}
+{303}{}{Vou lutar até a morte pela minha família!}
+{304}{}{Você não vai se safar dessa!}
+{305}{}{Você não vai sair daqui com os meus amigos!}
+
+# 14. Combat Float: Fleeing Primitive
+{310}{}{Ahhh!}
+{311}{}{Não matar! Não matar!}
+{312}{}{Parem!}
+{313}{}{Socooorro!}
+{314}{}{Corram!}
+{315}{}{Não fazer isso!}
+
+# 15. Combat Float: Fleeing Nomad
+{320}{}{Corram, salvem-se!}
+{321}{}{Não deixem eles pegarem vocês!}
+{322}{}{Escravagistas! Corram!}
+{323}{}{Socorro, alguém! Por favor!}
+{324}{}{Corre, Marty!}
+{325}{}{Ahhh!}
+{326}{}{Parem com essa loucura!}
+{327}{}{A gente não fez nada! Deixem a gente em paz!}

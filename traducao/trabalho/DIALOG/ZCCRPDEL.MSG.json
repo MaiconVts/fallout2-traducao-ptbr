@@ -1,0 +1,1027 @@
+{
+ "arquivo": "DIALOG/ZCCRPDEL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man with a sharp eye, and a business attitude.",
+   "pt": "Você vê um homem de olhar atento e jeito de negócios."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a craps dealer.",
+   "pt": "Você vê um crupiê de dados."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He has a stick and lots of chips. You could try your luck with him.",
+   "pt": "Ele tem um bastão e muitas fichas. Dá para tentar a sorte com ele."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Place your bets. We have another roller.",
+   "pt": "Façam suas apostas. Temos mais alguém nos dados."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "How much will you bet on the PASSLINE?",
+   "pt": "Quanto você vai apostar na PASSLINE?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "How much will you bet on the DON'T PASSLINE?",
+   "pt": "Quanto você vai apostar na DON'T PASSLINE?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "How much will you bet on the COMELINE?",
+   "pt": "Quanto você vai apostar na COMELINE?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "How much will you bet on the DON'T COMELINE?",
+   "pt": "Quanto você vai apostar na DON'T COMELINE?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "How much will you bet on the FIELD?",
+   "pt": "Quanto você vai apostar no FIELD?"
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "How much will you bet on your PLACEBET?",
+   "pt": "Quanto você vai apostar no seu PLACEBET?"
+  },
+  {
+   "i": 10,
+   "n": 109,
+   "som": "",
+   "en": "Point's on",
+   "pt": "Point marcado"
+  },
+  {
+   "i": 11,
+   "n": 110,
+   "som": "",
+   "en": "Pass line.",
+   "pt": "Pass line."
+  },
+  {
+   "i": 12,
+   "n": 111,
+   "som": "",
+   "en": "Don't Pass line.",
+   "pt": "Don't Pass line."
+  },
+  {
+   "i": 13,
+   "n": 112,
+   "som": "",
+   "en": "Come line.",
+   "pt": "Come line."
+  },
+  {
+   "i": 14,
+   "n": 113,
+   "som": "",
+   "en": "Don't Come line.",
+   "pt": "Don't Come line."
+  },
+  {
+   "i": 15,
+   "n": 114,
+   "som": "",
+   "en": "Proposition bets...",
+   "pt": "Apostas Proposition..."
+  },
+  {
+   "i": 16,
+   "n": 115,
+   "som": "",
+   "en": "Place bets...",
+   "pt": "Apostas Place..."
+  },
+  {
+   "i": 17,
+   "n": 116,
+   "som": "",
+   "en": "Place Field bet",
+   "pt": "Apostar no Field"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Roll",
+   "pt": "Jogar"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Pass line bet set at:",
+   "pt": "Aposta na Pass line:"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Don't pass line bet set at:",
+   "pt": "Aposta na Don't Pass line:"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Come line bet set at:",
+   "pt": "Aposta na Come line:"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Don't come line set at:",
+   "pt": "Aposta na Don't Come line:"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "7:",
+   "pt": "7:"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "d3s:",
+   "pt": "d3s:"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "d4s:",
+   "pt": "d4s:"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "d5s:",
+   "pt": "d5s:"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "d2s:",
+   "pt": "d2s:"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "1&2:",
+   "pt": "1&2:"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "5&6:",
+   "pt": "5&6:"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "1&1:",
+   "pt": "1&1:"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "6&6:",
+   "pt": "6&6:"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Craps:",
+   "pt": "Craps:"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Pls 4:",
+   "pt": "Pls 4:"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Pls 5:",
+   "pt": "Pls 5:"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Pls 6:",
+   "pt": "Pls 6:"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Pls 8:",
+   "pt": "Pls 8:"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Pls 9:",
+   "pt": "Pls 9:"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Pls 10:",
+   "pt": "Pls 10:"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "On 4:",
+   "pt": "On 4:"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "On 5:",
+   "pt": "On 5:"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "On 6:",
+   "pt": "On 6:"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "On 8:",
+   "pt": "On 8:"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "On 9:",
+   "pt": "On 9:"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "On 10:",
+   "pt": "On 10:"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Odds 4:",
+   "pt": "Odds 4:"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Odds 5:",
+   "pt": "Odds 5:"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Odds 6:",
+   "pt": "Odds 6:"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Odds 8:",
+   "pt": "Odds 8:"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Odds 9:",
+   "pt": "Odds 9:"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Odds 10:",
+   "pt": "Odds 10:"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Field bet set at:",
+   "pt": "Aposta no Field:"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Which PROPOSITION BET?",
+   "pt": "Qual PROPOSITION BET?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Single Roll bets...",
+   "pt": "Apostas Single Roll..."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Hardway bets...",
+   "pt": "Apostas Hardway..."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "What type of bet?",
+   "pt": "Que tipo de aposta?"
+  },
+  {
+   "i": 57,
+   "n": 200,
+   "som": "",
+   "en": "roll 7 (5 to 1 pay off)",
+   "pt": "sair 7 (paga 5 por 1)"
+  },
+  {
+   "i": 58,
+   "n": 201,
+   "som": "",
+   "en": "double 3s (10 to 1 pay off)",
+   "pt": "duplo 3 (paga 10 por 1)"
+  },
+  {
+   "i": 59,
+   "n": 202,
+   "som": "",
+   "en": "double 4s (10 to 1 pay off)",
+   "pt": "duplo 4 (paga 10 por 1)"
+  },
+  {
+   "i": 60,
+   "n": 203,
+   "som": "",
+   "en": "double 5s (8 to 1 pay off)",
+   "pt": "duplo 5 (paga 8 por 1)"
+  },
+  {
+   "i": 61,
+   "n": 204,
+   "som": "",
+   "en": "double 2s (8 to 1 pay off)",
+   "pt": "duplo 2 (paga 8 por 1)"
+  },
+  {
+   "i": 62,
+   "n": 205,
+   "som": "",
+   "en": "1 & 2 (15 to 1 pay off)",
+   "pt": "1 & 2 (paga 15 por 1)"
+  },
+  {
+   "i": 63,
+   "n": 206,
+   "som": "",
+   "en": "5 & 6 (15 to 1 pay off)",
+   "pt": "5 & 6 (paga 15 por 1)"
+  },
+  {
+   "i": 64,
+   "n": 207,
+   "som": "",
+   "en": "1 & 1 (30 to 1 pay off)",
+   "pt": "1 & 1 (paga 30 por 1)"
+  },
+  {
+   "i": 65,
+   "n": 208,
+   "som": "",
+   "en": "6 & 6 (30 to 1 pay off)",
+   "pt": "6 & 6 (paga 30 por 1)"
+  },
+  {
+   "i": 66,
+   "n": 209,
+   "som": "",
+   "en": "Any Craps (8 to 1 pay off)",
+   "pt": "Any Craps (paga 8 por 1)"
+  },
+  {
+   "i": 67,
+   "n": 299,
+   "som": "",
+   "en": "Which PLACE BET?",
+   "pt": "Qual PLACE BET?"
+  },
+  {
+   "i": 68,
+   "n": 300,
+   "som": "",
+   "en": "on 4 (1.8 pay off)",
+   "pt": "no 4 (paga 1,8)"
+  },
+  {
+   "i": 69,
+   "n": 301,
+   "som": "",
+   "en": "on 5 (1.4 pay off)",
+   "pt": "no 5 (paga 1,4)"
+  },
+  {
+   "i": 70,
+   "n": 302,
+   "som": "",
+   "en": "on 6 (1.16 pay off)",
+   "pt": "no 6 (paga 1,16)"
+  },
+  {
+   "i": 71,
+   "n": 303,
+   "som": "",
+   "en": "on 8 (1.16 pay off)",
+   "pt": "no 8 (paga 1,16)"
+  },
+  {
+   "i": 72,
+   "n": 304,
+   "som": "",
+   "en": "on 9 (1.4 pay off)",
+   "pt": "no 9 (paga 1,4)"
+  },
+  {
+   "i": 73,
+   "n": 305,
+   "som": "",
+   "en": "on 10 (1.8 pay off)",
+   "pt": "no 10 (paga 1,8)"
+  },
+  {
+   "i": 74,
+   "n": 400,
+   "som": "",
+   "en": "Back...",
+   "pt": "Voltar..."
+  },
+  {
+   "i": 75,
+   "n": 500,
+   "som": "",
+   "en": "$",
+   "pt": "$"
+  },
+  {
+   "i": 76,
+   "n": 501,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 77,
+   "n": 600,
+   "som": "",
+   "en": "Seven pay the lines, point off.",
+   "pt": "Sete paga a linha, point encerrado."
+  },
+  {
+   "i": 78,
+   "n": 601,
+   "som": "",
+   "en": "Eleven pay the lines.",
+   "pt": "Onze paga a linha."
+  },
+  {
+   "i": 79,
+   "n": 602,
+   "som": "",
+   "en": "Two, craps loose the lines.",
+   "pt": "Dois, craps, a linha perde."
+  },
+  {
+   "i": 80,
+   "n": 603,
+   "som": "",
+   "en": "Three, craps loose the lines.",
+   "pt": "Três, craps, a linha perde."
+  },
+  {
+   "i": 81,
+   "n": 604,
+   "som": "",
+   "en": "Twelve, craps loose the lines.",
+   "pt": "Doze, craps, a linha perde."
+  },
+  {
+   "i": 82,
+   "n": 610,
+   "som": "",
+   "en": "Seven loose the don't lines, point off.",
+   "pt": "Sete derruba a don't line, point encerrado."
+  },
+  {
+   "i": 83,
+   "n": 611,
+   "som": "",
+   "en": "Eleven loose the don't lines.",
+   "pt": "Onze derruba a don't line."
+  },
+  {
+   "i": 84,
+   "n": 612,
+   "som": "",
+   "en": "Two, craps pay the don't lines.",
+   "pt": "Dois, craps, a don't line ganha."
+  },
+  {
+   "i": 85,
+   "n": 613,
+   "som": "",
+   "en": "Three, craps pay the don't lines.",
+   "pt": "Três, craps, a don't line ganha."
+  },
+  {
+   "i": 86,
+   "n": 614,
+   "som": "",
+   "en": "Twelve, craps push the don't lines.",
+   "pt": "Doze, craps, a don't line empata."
+  },
+  {
+   "i": 87,
+   "n": 620,
+   "som": "",
+   "en": "Prop bet 7",
+   "pt": "Prop bet 7"
+  },
+  {
+   "i": 88,
+   "n": 621,
+   "som": "",
+   "en": "Prop beg double 3s",
+   "pt": "Prop bet duplo 3"
+  },
+  {
+   "i": 89,
+   "n": 622,
+   "som": "",
+   "en": "Prop bet double 4s",
+   "pt": "Prop bet duplo 4"
+  },
+  {
+   "i": 90,
+   "n": 623,
+   "som": "",
+   "en": "Prop bet double 5s",
+   "pt": "Prop bet duplo 5"
+  },
+  {
+   "i": 91,
+   "n": 624,
+   "som": "",
+   "en": "Prop bet double 2s",
+   "pt": "Prop bet duplo 2"
+  },
+  {
+   "i": 92,
+   "n": 625,
+   "som": "",
+   "en": "Prop bet 1 and 2",
+   "pt": "Prop bet 1 e 2"
+  },
+  {
+   "i": 93,
+   "n": 626,
+   "som": "",
+   "en": "Prop bet 5 and 6",
+   "pt": "Prop bet 5 e 6"
+  },
+  {
+   "i": 94,
+   "n": 627,
+   "som": "",
+   "en": "Prop bet 1 and 1",
+   "pt": "Prop bet 1 e 1"
+  },
+  {
+   "i": 95,
+   "n": 628,
+   "som": "",
+   "en": "Prop bet 6 and 6",
+   "pt": "Prop bet 6 e 6"
+  },
+  {
+   "i": 96,
+   "n": 629,
+   "som": "",
+   "en": "Prop bet Craps 2,3,12",
+   "pt": "Prop bet Craps 2,3,12"
+  },
+  {
+   "i": 97,
+   "n": 630,
+   "som": "",
+   "en": "Loses!",
+   "pt": "Perdeu!"
+  },
+  {
+   "i": 98,
+   "n": 631,
+   "som": "",
+   "en": "Wins!",
+   "pt": "Ganhou!"
+  },
+  {
+   "i": 99,
+   "n": 650,
+   "som": "",
+   "en": "Place bet 4",
+   "pt": "Place bet 4"
+  },
+  {
+   "i": 100,
+   "n": 651,
+   "som": "",
+   "en": "Place bet 5",
+   "pt": "Place bet 5"
+  },
+  {
+   "i": 101,
+   "n": 652,
+   "som": "",
+   "en": "Place bet 6",
+   "pt": "Place bet 6"
+  },
+  {
+   "i": 102,
+   "n": 653,
+   "som": "",
+   "en": "Place bet 8",
+   "pt": "Place bet 8"
+  },
+  {
+   "i": 103,
+   "n": 654,
+   "som": "",
+   "en": "Place bet 9",
+   "pt": "Place bet 9"
+  },
+  {
+   "i": 104,
+   "n": 655,
+   "som": "",
+   "en": "Place bet 10",
+   "pt": "Place bet 10"
+  },
+  {
+   "i": 105,
+   "n": 660,
+   "som": "",
+   "en": "Field bet 2 wins double.",
+   "pt": "Field bet 2 paga em dobro."
+  },
+  {
+   "i": 106,
+   "n": 661,
+   "som": "",
+   "en": "Field bet 3 wins.",
+   "pt": "Field bet 3 ganha."
+  },
+  {
+   "i": 107,
+   "n": 662,
+   "som": "",
+   "en": "Field bet 4 wins.",
+   "pt": "Field bet 4 ganha."
+  },
+  {
+   "i": 108,
+   "n": 663,
+   "som": "",
+   "en": "Field bet 9 wins.",
+   "pt": "Field bet 9 ganha."
+  },
+  {
+   "i": 109,
+   "n": 664,
+   "som": "",
+   "en": "Field bet 10 wins.",
+   "pt": "Field bet 10 ganha."
+  },
+  {
+   "i": 110,
+   "n": 665,
+   "som": "",
+   "en": "Field bet 11 wins.",
+   "pt": "Field bet 11 ganha."
+  },
+  {
+   "i": 111,
+   "n": 666,
+   "som": "",
+   "en": "Field bet 12 wins triple.",
+   "pt": "Field bet 12 paga o triplo."
+  },
+  {
+   "i": 112,
+   "n": 667,
+   "som": "",
+   "en": "Field bet loses.",
+   "pt": "Field bet perde."
+  },
+  {
+   "i": 113,
+   "n": 670,
+   "som": "",
+   "en": "Flat bet 4",
+   "pt": "Flat bet 4"
+  },
+  {
+   "i": 114,
+   "n": 671,
+   "som": "",
+   "en": "Flat bet 5",
+   "pt": "Flat bet 5"
+  },
+  {
+   "i": 115,
+   "n": 672,
+   "som": "",
+   "en": "Flat bet 6",
+   "pt": "Flat bet 6"
+  },
+  {
+   "i": 116,
+   "n": 673,
+   "som": "",
+   "en": "Flat bet 8",
+   "pt": "Flat bet 8"
+  },
+  {
+   "i": 117,
+   "n": 674,
+   "som": "",
+   "en": "Flat bet 9",
+   "pt": "Flat bet 9"
+  },
+  {
+   "i": 118,
+   "n": 675,
+   "som": "",
+   "en": "Flat bet 10",
+   "pt": "Flat bet 10"
+  },
+  {
+   "i": 119,
+   "n": 680,
+   "som": "",
+   "en": "Odds bet 4",
+   "pt": "Odds bet 4"
+  },
+  {
+   "i": 120,
+   "n": 681,
+   "som": "",
+   "en": "Odds bet 5",
+   "pt": "Odds bet 5"
+  },
+  {
+   "i": 121,
+   "n": 682,
+   "som": "",
+   "en": "Odds bet 6",
+   "pt": "Odds bet 6"
+  },
+  {
+   "i": 122,
+   "n": 683,
+   "som": "",
+   "en": "Odds bet 8",
+   "pt": "Odds bet 8"
+  },
+  {
+   "i": 123,
+   "n": 684,
+   "som": "",
+   "en": "Odds bet 9",
+   "pt": "Odds bet 9"
+  },
+  {
+   "i": 124,
+   "n": 685,
+   "som": "",
+   "en": "Odds bet 10",
+   "pt": "Odds bet 10"
+  },
+  {
+   "i": 125,
+   "n": 700,
+   "som": "",
+   "en": "No Point odds returned.",
+   "pt": "Sem point, odds devolvidas."
+  },
+  {
+   "i": 126,
+   "n": 701,
+   "som": "",
+   "en": "Play",
+   "pt": "Play"
+  },
+  {
+   "i": 127,
+   "n": 702,
+   "som": "",
+   "en": "Don't",
+   "pt": "Don't"
+  },
+  {
+   "i": 128,
+   "n": 710,
+   "som": "",
+   "en": "Die1:",
+   "pt": "Dado1:"
+  },
+  {
+   "i": 129,
+   "n": 711,
+   "som": "",
+   "en": "Die2:",
+   "pt": "Dado2:"
+  },
+  {
+   "i": 130,
+   "n": 712,
+   "som": "",
+   "en": "Sorry, I have to leave.",
+   "pt": "Foi mal, preciso ir."
+  },
+  {
+   "i": 131,
+   "n": 713,
+   "som": "",
+   "en": "Sorry, I don't want to make this bet.",
+   "pt": "Foi mal, não quero fazer essa aposta."
+  },
+  {
+   "i": 132,
+   "n": 714,
+   "som": "",
+   "en": "Point's off.",
+   "pt": "Point encerrado."
+  },
+  {
+   "i": 133,
+   "n": 800,
+   "som": "",
+   "en": "Take Odds on Play Numbers.",
+   "pt": "Apostar Odds nos números Play."
+  },
+  {
+   "i": 134,
+   "n": 801,
+   "som": "",
+   "en": "Choose odds multiplier. Odds on:",
+   "pt": "Escolha o multiplicador das odds. Odds em:"
+  },
+  {
+   "i": 135,
+   "n": 802,
+   "som": "",
+   "en": "x's odds.",
+   "pt": "x de odds."
+  },
+  {
+   "i": 136,
+   "n": 803,
+   "som": "",
+   "en": "currently at:",
+   "pt": "atualmente em:"
+  },
+  {
+   "i": 137,
+   "n": 804,
+   "som": "",
+   "en": "Odds bet on 4.",
+   "pt": "Odds bet no 4."
+  },
+  {
+   "i": 138,
+   "n": 805,
+   "som": "",
+   "en": "Odds bet on 5.",
+   "pt": "Odds bet no 5."
+  },
+  {
+   "i": 139,
+   "n": 806,
+   "som": "",
+   "en": "Odds bet on 6.",
+   "pt": "Odds bet no 6."
+  },
+  {
+   "i": 140,
+   "n": 807,
+   "som": "",
+   "en": "Odds bet on 8.",
+   "pt": "Odds bet no 8."
+  },
+  {
+   "i": 141,
+   "n": 808,
+   "som": "",
+   "en": "Odds bet on 9.",
+   "pt": "Odds bet no 9."
+  },
+  {
+   "i": 142,
+   "n": 809,
+   "som": "",
+   "en": "Odds bet on 10.",
+   "pt": "Odds bet no 10."
+  },
+  {
+   "i": 143,
+   "n": 810,
+   "som": "",
+   "en": "Bet on what number?",
+   "pt": "Apostar em qual número?"
+  },
+  {
+   "i": 144,
+   "n": 1100,
+   "som": "",
+   "en": "You see a woman with a sharp eye, and a business attitude.",
+   "pt": "Você vê uma mulher de olhar atento e jeito de negócios."
+  },
+  {
+   "i": 145,
+   "n": 1102,
+   "som": "",
+   "en": "She has a stick and lots of chips. You could try your luck with her.",
+   "pt": "Ela tem um bastão e muitas fichas. Dá para tentar a sorte com ela."
+  }
+ ]
+}

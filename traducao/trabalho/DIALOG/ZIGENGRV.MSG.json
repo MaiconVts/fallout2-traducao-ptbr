@@ -1,0 +1,810 @@
+{
+ "arquivo": "DIALOG/ZIGENGRV.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a grave.",
+   "pt": "Você vê uma cova."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see an uncovered grave.",
+   "pt": "Você vê uma cova aberta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This is a grave site.",
+   "pt": "Este é um túmulo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This grave site has been uncovered.",
+   "pt": "Este túmulo foi aberto."
+  },
+  {
+   "i": 4,
+   "n": 150,
+   "som": "",
+   "en": "The grave site has been covered.",
+   "pt": "O túmulo foi coberto."
+  },
+  {
+   "i": 5,
+   "n": 151,
+   "som": "",
+   "en": "The grave site has been uncovered.",
+   "pt": "O túmulo foi aberto."
+  },
+  {
+   "i": 6,
+   "n": 200,
+   "som": "",
+   "en": "You see a headstone.",
+   "pt": "Você vê uma lápide."
+  },
+  {
+   "i": 7,
+   "n": 201,
+   "som": "",
+   "en": "You see a grave marker.",
+   "pt": "Você vê um marco de sepultura."
+  },
+  {
+   "i": 8,
+   "n": 250,
+   "som": "",
+   "en": "There are no markings on this headstone.",
+   "pt": "Não há nenhuma inscrição nesta lápide."
+  },
+  {
+   "i": 9,
+   "n": 251,
+   "som": "",
+   "en": "The name on the headstone has been scratched out.",
+   "pt": "O nome na lápide foi riscado."
+  },
+  {
+   "i": 10,
+   "n": 252,
+   "som": "",
+   "en": "The name on the headstone reads John Doe.",
+   "pt": "O nome na lápide diz: João Ninguém."
+  },
+  {
+   "i": 11,
+   "n": 253,
+   "som": "",
+   "en": "The name and date on this headstone have been worn off by the weather.",
+   "pt": "O nome e a data nesta lápide foram apagados pelo tempo."
+  },
+  {
+   "i": 12,
+   "n": 260,
+   "som": "",
+   "en": "There are no markings on this grave marker.",
+   "pt": "Não há nenhuma inscrição neste marco de sepultura."
+  },
+  {
+   "i": 13,
+   "n": 261,
+   "som": "",
+   "en": "The name on the grave marker has been scratched out.",
+   "pt": "O nome no marco de sepultura foi riscado."
+  },
+  {
+   "i": 14,
+   "n": 262,
+   "som": "",
+   "en": "The name on the grave marker reads John Doe.",
+   "pt": "O nome no marco de sepultura diz: João Ninguém."
+  },
+  {
+   "i": 15,
+   "n": 263,
+   "som": "",
+   "en": "The name and date on this headstone have been worn off by the weather.",
+   "pt": "O nome e a data nesta lápide foram apagados pelo tempo."
+  },
+  {
+   "i": 16,
+   "n": 275,
+   "som": "",
+   "en": "The headstone reads: ",
+   "pt": "A lápide diz: "
+  },
+  {
+   "i": 17,
+   "n": 276,
+   "som": "",
+   "en": "The grave marker reads: ",
+   "pt": "O marco de sepultura diz: "
+  },
+  {
+   "i": 18,
+   "n": 300,
+   "som": "",
+   "en": "\"Here lies Chris Avellone, King of the Dance Floor.\"",
+   "pt": "\"Aqui jaz Chris Avellone, Rei da Pista de Dança.\""
+  },
+  {
+   "i": 19,
+   "n": 301,
+   "som": "",
+   "en": "\"Chris Jones. Nightwing.\"",
+   "pt": "\"Chris Jones. Nightwing.\""
+  },
+  {
+   "i": 20,
+   "n": 302,
+   "som": "",
+   "en": "\"Christopher Michael Holland, aka 'Chris Holland', aka 'Chris': There are two and a half reasons to read this headstone... Normally you would expect those reasons to be listed.\"",
+   "pt": "\"Christopher Michael Holland, vulgo 'Chris Holland', vulgo 'Chris': há dois motivos e meio para ler esta lápide... Normalmente era de se esperar que os motivos estivessem listados.\""
+  },
+  {
+   "i": 21,
+   "n": 303,
+   "som": "",
+   "en": "\"Colin McComb: Another pointless life\"",
+   "pt": "\"Colin McComb: mais uma vida sem sentido\""
+  },
+  {
+   "i": 22,
+   "n": 304,
+   "som": "",
+   "en": "\"David Hendee: the loudest amoung the dead. May he rest in peace, quietly.\"",
+   "pt": "\"David Hendee: o mais barulhento entre os mortos. Que descanse em paz, em silêncio.\""
+  },
+  {
+   "i": 23,
+   "n": 305,
+   "som": "",
+   "en": "\"Ed Hyland. He told the world to 'suck it.'\"",
+   "pt": "\"Ed Hyland. Mandou o mundo 'chupar'.\""
+  },
+  {
+   "i": 24,
+   "n": 306,
+   "som": "",
+   "en": "\"Eric Demilt. The TRUE Combat Boy.\"",
+   "pt": "\"Eric Demilt. O VERDADEIRO Combat Boy.\""
+  },
+  {
+   "i": 25,
+   "n": 307,
+   "som": "",
+   "en": "\"Feargus Urquhart: Made just one damn list too many.\"",
+   "pt": "\"Feargus Urquhart: fez só uma maldita lista a mais.\""
+  },
+  {
+   "i": 26,
+   "n": 308,
+   "som": "",
+   "en": "\"Fred Hatch. Died getting Myron's voice recorded.\"",
+   "pt": "\"Fred Hatch. Morreu tentando gravar a voz do Myron.\""
+  },
+  {
+   "i": 27,
+   "n": 309,
+   "som": "",
+   "en": "\"Gary Platner. Killed for not making more Vault Citizen models.\"",
+   "pt": "\"Gary Platner. Morto por não fazer mais modelos de Cidadãos de Vault City.\""
+  },
+  {
+   "i": 28,
+   "n": 310,
+   "som": "",
+   "en": "\"Jason Anderson: no longer a living god.\"",
+   "pt": "\"Jason Anderson: não é mais um deus vivo.\""
+  },
+  {
+   "i": 29,
+   "n": 311,
+   "som": "",
+   "en": "\"Jason G. Suinn.\"",
+   "pt": "\"Jason G. Suinn.\""
+  },
+  {
+   "i": 30,
+   "n": 312,
+   "som": "",
+   "en": "\"Jason Taylor.\"",
+   "pt": "\"Jason Taylor.\""
+  },
+  {
+   "i": 31,
+   "n": 313,
+   "som": "",
+   "en": "\"Jeremy Barnes. The bald headed monkey of Black Isle.\"",
+   "pt": "\"Jeremy Barnes. O macaco careca da Black Isle.\""
+  },
+  {
+   "i": 32,
+   "n": 314,
+   "som": "",
+   "en": "\"Jesse Reynolds. Liked ginger snaps. Too much.\"",
+   "pt": "\"Jesse Reynolds. Gostava de biscoito de gengibre. Demais.\""
+  },
+  {
+   "i": 33,
+   "n": 315,
+   "som": "",
+   "en": "\"John Deiley.\"",
+   "pt": "\"John Deiley.\""
+  },
+  {
+   "i": 34,
+   "n": 316,
+   "som": "",
+   "en": "\"John Price.\"",
+   "pt": "\"John Price.\""
+  },
+  {
+   "i": 35,
+   "n": 317,
+   "som": "",
+   "en": "\"Leonard Boyarski. Exile from Vault City.\"",
+   "pt": "\"Leonard Boyarski. Exilado de Vault City.\""
+  },
+  {
+   "i": 36,
+   "n": 318,
+   "som": "",
+   "en": "\"Rupert Dinkos, died Winter '00.\"",
+   "pt": "\"Rupert Dinkos, morreu no inverno de '00.\""
+  },
+  {
+   "i": 37,
+   "n": 319,
+   "som": "",
+   "en": "\"Matt Norton. He coulda been someone. He coulda been a contenda, instead of a bum, which is what he was.\"",
+   "pt": "\"Matt Norton. Podia ter sido alguém. Podia ter sido um campeão, em vez de um vagabundo, que é o que ele foi.\""
+  },
+  {
+   "i": 38,
+   "n": 320,
+   "som": "",
+   "en": "\"Nick Kesting.\" [There's a small bucket of round copper slugs on top]",
+   "pt": "\"Nick Kesting.\" [Há um baldinho de balas redondas de cobre em cima]"
+  },
+  {
+   "i": 39,
+   "n": 321,
+   "som": "",
+   "en": "\"Robert Collier. Silent. Deadly. Rob.\"",
+   "pt": "\"Robert Collier. Silencioso. Mortal. Rob.\""
+  },
+  {
+   "i": 40,
+   "n": 322,
+   "som": "",
+   "en": "\"Robert Hertenstein 2. His doctor tried to tell him, but he insisted, 'That's a bit too much information.'\"",
+   "pt": "\"Robert Hertenstein 2. O médico tentou avisar, mas ele insistiu: 'Isso é informação demais.'\""
+  },
+  {
+   "i": 41,
+   "n": 323,
+   "som": "",
+   "en": "\"Scott Campbell. Not the soup.\"",
+   "pt": "\"Scott Campbell. Não a sopa.\""
+  },
+  {
+   "i": 42,
+   "n": 324,
+   "som": "",
+   "en": "\"Here lies Scott Everts. Late for work. Late for life.\"",
+   "pt": "\"Aqui jaz Scott Everts. Atrasado para o trabalho. Atrasado para a vida.\""
+  },
+  {
+   "i": 43,
+   "n": 325,
+   "som": "",
+   "en": "\"Scott Rodenhizer. Built 3D heads.\"",
+   "pt": "\"Scott Rodenhizer. Construiu cabeças em 3D.\""
+  },
+  {
+   "i": 44,
+   "n": 326,
+   "som": "",
+   "en": "\"Thomas French:  Died while attempting to master the Flying Guillotine.\"",
+   "pt": "\"Thomas French:  morreu tentando dominar a Guilhotina Voadora.\""
+  },
+  {
+   "i": 45,
+   "n": 327,
+   "som": "",
+   "en": "\"Tim Cain. Founder, Lover, Fighter, Programmer.\"",
+   "pt": "\"Tim Cain. Fundador, Amante, Lutador, Programador.\""
+  },
+  {
+   "i": 46,
+   "n": 328,
+   "som": "",
+   "en": "\"Tramell Ray Isaac: Hear lies one of the hardest working men in this business. Animator extraordinare(sp?). I think. R.I.P. T.Ray\"",
+   "pt": "\"Tramell Ray Isaac: aqui jaz um dos homens que mais trabalharam neste ramo. Animador extraordinário (é assim que se escreve?). Eu acho. R.I.P. T.Ray\""
+  },
+  {
+   "i": 47,
+   "n": 329,
+   "som": "",
+   "en": "\"Zeb -- Still Older Than Dirt\"",
+   "pt": "\"Zeb -- Ainda Mais Velho Que a Terra\""
+  },
+  {
+   "i": 48,
+   "n": 330,
+   "som": "",
+   "en": "\"Dennis Presnell. We can almost here him now. 'You call that a funeral?! That sucked! You guys are !@#holes! I'm never dying again! Blah blah blah...'\" Scratched below it says, \"God rest 'Cryin' D, shoulda kept on the patch.\"",
+   "pt": "\"Dennis Presnell. Quase dá para ouvir o cara agora. 'Vocês chamam isso de enterro?! Foi uma droga! Vocês são uns !@#otas! Nunca mais eu morro! Blá blá blá...'\" Riscado embaixo está escrito: \"Que Deus dê descanso ao 'Chorão' D, devia ter continuado com o adesivo.\""
+  },
+  {
+   "i": 49,
+   "n": 331,
+   "som": "",
+   "en": "\"Rupert Diukos, died 9/24/96\"",
+   "pt": "\"Rupert Diukos, morreu em 24/9/96\""
+  },
+  {
+   "i": 50,
+   "n": 332,
+   "som": "",
+   "en": "\"Sal De Ban, died 9/24/96\"",
+   "pt": "\"Sal De Ban, morreu em 24/9/96\""
+  },
+  {
+   "i": 51,
+   "n": 333,
+   "som": "",
+   "en": "\"Greg Zeschule, Fall '99\"",
+   "pt": "\"Greg Zeschule, outono de '99\""
+  },
+  {
+   "i": 52,
+   "n": 334,
+   "som": "",
+   "en": "\"Ray Muzyka, Summer '98\"",
+   "pt": "\"Ray Muzyka, verão de '98\""
+  },
+  {
+   "i": 53,
+   "n": 335,
+   "som": "",
+   "en": "\"Evan Chantland, 74-??: He wasn't paranoid, they really were after him.\"",
+   "pt": "\"Evan Chantland, 74-??: não era paranoia, estavam mesmo atrás dele.\""
+  },
+  {
+   "i": 54,
+   "n": 336,
+   "som": "",
+   "en": "\"Here lies Moose, cold and dead. We found him here, without his head.\"",
+   "pt": "\"Aqui jaz Moose, frio e morto. Nós o achamos aqui, sem a cabeça.\""
+  },
+  {
+   "i": 55,
+   "n": 337,
+   "som": "",
+   "en": "\"Amy Presnell\"",
+   "pt": "\"Amy Presnell\""
+  },
+  {
+   "i": 56,
+   "n": 338,
+   "som": "",
+   "en": "\"Stephen Bokkes, age 25. Cut down in his prime by the slings and arrows of outrageous fortune.\" ",
+   "pt": "\"Stephen Bokkes, 25 anos. Ceifado na flor da idade pelas fundas e flechas da fortuna ultrajante.\" "
+  },
+  {
+   "i": 57,
+   "n": 339,
+   "som": "",
+   "en": "\"R.I.P. Doug \"Skully\" Finch (Date does not matter) Killed for smoking in the French Market. Last words - `Donkey Punches to ya!'\"",
+   "pt": "\"R.I.P. Doug \"Skully\" Finch (a data não importa) Morto por fumar no French Market. Últimas palavras - `Donkey Punches pra vocês!'\""
+  },
+  {
+   "i": 58,
+   "n": 340,
+   "som": "",
+   "en": "\"Here lies Donnie Cornwell, good and dead.  In an extra large coffin to fit his extra large head.\"",
+   "pt": "\"Aqui jaz Donnie Cornwell, bem morto.  Num caixão extragrande para caber a cabeça extragrande.\""
+  },
+  {
+   "i": 59,
+   "n": 341,
+   "som": "",
+   "en": "\"Rob Giampa lived his life like he liked his women: fast, cheap, and easy.\"",
+   "pt": "\"Rob Giampa viveu a vida como gostava das mulheres: rápida, barata e fácil.\""
+  },
+  {
+   "i": 60,
+   "n": 342,
+   "som": "",
+   "en": "\"T. D. Hamilton: Hear lies a stank hoe that should have been dead a long time ago. rest in hell, BITCH!\"",
+   "pt": "\"T. D. Hamilton: aqui jaz uma piranha fedorenta que já devia ter morrido há muito tempo. descanse no inferno, VACA!\""
+  },
+  {
+   "i": 61,
+   "n": 343,
+   "som": "",
+   "en": "\"Another victim of the deadline.\"",
+   "pt": "\"Mais uma vítima do prazo.\""
+  },
+  {
+   "i": 62,
+   "n": 344,
+   "som": "",
+   "en": "\"Dogbomb is dead. Long live the Dog.\"",
+   "pt": "\"Dogbomb morreu. Vida longa ao Dog.\""
+  },
+  {
+   "i": 63,
+   "n": 345,
+   "som": "",
+   "en": "\"Kris Snider: Too competitive\"",
+   "pt": "\"Kris Snider: competitivo demais\""
+  },
+  {
+   "i": 64,
+   "n": 346,
+   "som": "",
+   "en": "\"Are you doing anything useful with your life?\"",
+   "pt": "\"Você está fazendo alguma coisa útil da vida?\""
+  },
+  {
+   "i": 65,
+   "n": 347,
+   "som": "",
+   "en": "\"Why not just kill yourself and save someone else the hassle?\"",
+   "pt": "\"Por que não se mata logo e poupa o trabalho de outra pessoa?\""
+  },
+  {
+   "i": 66,
+   "n": 348,
+   "som": "",
+   "en": "\"Charles Cuevas: He once said, 'Give me hockey or give me death.' He didn't quite get hockey.\"",
+   "pt": "\"Charles Cuevas: certa vez ele disse: 'Deem-me hóquei ou deem-me a morte.' Ele não entendeu muito bem o hóquei.\""
+  },
+  {
+   "i": 67,
+   "n": 349,
+   "som": "",
+   "en": "\"William Lebus\"",
+   "pt": "\"William Lebus\""
+  },
+  {
+   "i": 68,
+   "n": 350,
+   "som": "",
+   "en": "\"Reg Arnedo: we can still hear his voice in the halls.\"",
+   "pt": "\"Reg Arnedo: ainda ouvimos a voz dele pelos corredores.\""
+  },
+  {
+   "i": 69,
+   "n": 351,
+   "som": "",
+   "en": "\"Shanna SanPaolo\"",
+   "pt": "\"Shanna SanPaolo\""
+  },
+  {
+   "i": 70,
+   "n": 352,
+   "som": "",
+   "en": "\"Brahmin Wrangler\"",
+   "pt": "\"Vaqueiro de Brahmin\""
+  },
+  {
+   "i": 71,
+   "n": 353,
+   "som": "",
+   "en": "\"Josh Walters, 1971-2011.  Died of complications during his fifth liver transplant.\"",
+   "pt": "\"Josh Walters, 1971-2011.  Morreu de complicações durante o quinto transplante de fígado.\""
+  },
+  {
+   "i": 72,
+   "n": 354,
+   "som": "",
+   "en": "\"Doug Avery. Hated the war for destroying his trailer park lifestyle.\"",
+   "pt": "\"Doug Avery. Odiava a guerra por ter destruído o seu estilo de vida no parque de trailers.\""
+  },
+  {
+   "i": 73,
+   "n": 355,
+   "som": "",
+   "en": "\"Here lies Ezekial Aikle, age 102. The good die young.\"",
+   "pt": "\"Aqui jaz Ezekial Aikle, 102 anos. Os bons morrem jovens.\""
+  },
+  {
+   "i": 74,
+   "n": 356,
+   "som": "",
+   "en": "\"Here lies Ann Mann, who lived an old maid but died an old Mann. Dec. 8, 1767\"",
+   "pt": "\"Aqui jaz Ann Mann, que viveu solteirona, mas morreu uma velha Mann. 8 de dez. de 1767\""
+  },
+  {
+   "i": 75,
+   "n": 357,
+   "som": "",
+   "en": "\"The children of Israel wanted bread and the Lord sent them manna, old clerk Wallace wanted a wife, and the Devil sent him Anna.\"",
+   "pt": "\"Os filhos de Israel queriam pão e o Senhor lhes mandou maná; o velho escrivão Wallace queria uma esposa, e o Diabo lhe mandou Anna.\""
+  },
+  {
+   "i": 76,
+   "n": 358,
+   "som": "",
+   "en": "\"Here lies Johnny Yeast. Pardon me for not rising.\"",
+   "pt": "\"Aqui jaz Johnny Yeast. Desculpe não me levantar.\""
+  },
+  {
+   "i": 77,
+   "n": 359,
+   "som": "",
+   "en": "\"Here lies the body of Jonathan Blake stepped on the gas instead of the brake.\"",
+   "pt": "\"Aqui jaz o corpo de Jonathan Blake, que pisou no acelerador em vez do freio.\""
+  },
+  {
+   "i": 78,
+   "n": 360,
+   "som": "",
+   "en": "\"Here lays Butch, we planted him raw. He was quick on the trigger, but slow on the draw.\"",
+   "pt": "\"Aqui jaz Butch, plantado cru. Era rápido no gatilho, mas lento no saque.\""
+  },
+  {
+   "i": 79,
+   "n": 361,
+   "som": "",
+   "en": "\"Sacred to the memory of my husband John Barnes who died January 3, 1803. His comely young widow, aged 23, has many qualifications of a good wife, and yearns to be comforted.\"",
+   "pt": "\"Consagrado à memória do meu marido John Barnes, falecido em 3 de janeiro de 1803. Sua jovem e formosa viúva, de 23 anos, tem muitas qualidades de boa esposa e anseia por consolo.\""
+  },
+  {
+   "i": 80,
+   "n": 362,
+   "som": "",
+   "en": "\"Sir John Strange, here lies an honest lawyer, and that is Strange.\"",
+   "pt": "\"Sir John Strange, aqui jaz um advogado honesto, e isso é Strange (estranho).\""
+  },
+  {
+   "i": 81,
+   "n": 363,
+   "som": "",
+   "en": "\"I was somebody. Who, is no business of yours.\"",
+   "pt": "\"Eu fui alguém. Quem, não é da sua conta.\""
+  },
+  {
+   "i": 82,
+   "n": 364,
+   "som": "",
+   "en": "\"Here lies Lester Moore, four slugs from a .44, no less, no more.\"",
+   "pt": "\"Aqui jaz Lester Moore, quatro tiros de uma .44, nem mais, nem menos.\""
+  },
+  {
+   "i": 83,
+   "n": 365,
+   "som": "",
+   "en": "\"I told you I was sick!\"",
+   "pt": "\"Eu falei que estava doente!\""
+  },
+  {
+   "i": 84,
+   "n": 366,
+   "som": "",
+   "en": "\"Reader if cash thou art in want of any dig 4 feet deep and thou wilt find a Penny.\"",
+   "pt": "\"Leitor, se precisa de dinheiro, cave 4 pés de fundo e achará um Penny (um centavo).\""
+  },
+  {
+   "i": 85,
+   "n": 367,
+   "som": "",
+   "en": "\"She always said her feet were killing her but nobody believed her.\"",
+   "pt": "\"Ela sempre dizia que os pés a estavam matando, mas ninguém acreditava.\""
+  },
+  {
+   "i": 86,
+   "n": 368,
+   "som": "",
+   "en": "\"On the 22nd of June - Jonathan Fiddle - Went out of tune.\"",
+   "pt": "\"Em 22 de junho - Jonathan Fiddle - Desafinou.\""
+  },
+  {
+   "i": 87,
+   "n": 369,
+   "som": "",
+   "en": "\"Here lies the body of our Anna done to death by a banana. It wasn't the fruit that laid her low but the skin of the thing that made her go.\"",
+   "pt": "\"Aqui jaz o corpo da nossa Anna, levada à morte por uma banana. Não foi a fruta que a derrubou, mas a casca que a fez se ir.\""
+  },
+  {
+   "i": 88,
+   "n": 370,
+   "som": "",
+   "en": "\"Gone away Owen Moore than he could afford.\"",
+   "pt": "\"Foi-se embora Owen Moore, devendo mais do que podia pagar.\""
+  },
+  {
+   "i": 89,
+   "n": 371,
+   "som": "",
+   "en": "\"In Memory of Little Chris Wood. Here lies one Wood enclosed in wood, one Wood within another. The outer wood is very good, though we cannot praise the other.",
+   "pt": "\"Em memória do pequeno Chris Wood. Aqui jaz um Wood (madeira) envolto em madeira, um Wood dentro de outro. A madeira de fora é muito boa, mas da outra não se pode dizer o mesmo."
+  },
+  {
+   "i": 90,
+   "n": 372,
+   "som": "",
+   "en": "\"Under the sod and under the trees lies the body of Jonathan Pease. He is not here, there's only the pod: Pease shelled out and went to God.\"",
+   "pt": "\"Sob a relva e sob as árvores jaz o corpo de Jonathan Pease. Ele não está aqui, só ficou a vagem: Pease (ervilha) saiu da casca e foi para Deus.\""
+  },
+  {
+   "i": 91,
+   "n": 373,
+   "som": "",
+   "en": "\"Who was fatally burned March 21, 1870 by the explosion of a lamp filled with \"R.E. Danforth's Non-Explosive Burning Fluid\"\"",
+   "pt": "\"Fatalmente queimado em 21 de março de 1870 pela explosão de um lampião cheio do \"Fluido de Queima Não Explosivo de R.E. Danforth\"\""
+  },
+  {
+   "i": 92,
+   "n": 374,
+   "som": "",
+   "en": "\"Born 1903 -- Died 1942. Looked up the elevator shaft to see if the car was on the way down. It was.\"",
+   "pt": "\"Nasceu em 1903 -- Morreu em 1942. Olhou pelo poço do elevador para ver se a cabine estava descendo. Estava.\""
+  },
+  {
+   "i": 93,
+   "n": 375,
+   "som": "",
+   "en": "\"Here lies an Atheist all dressed up and no place to go.\"",
+   "pt": "\"Aqui jaz uma pessoa ateia, toda arrumada e sem lugar para ir.\""
+  },
+  {
+   "i": 94,
+   "n": 376,
+   "som": "",
+   "en": "\"Eileen Suh: Went to W&M Law School, Now it's Eileen Sue\"",
+   "pt": "\"Eileen Suh: cursou Direito na W&M, agora é Eileen Sue\""
+  },
+  {
+   "i": 95,
+   "n": 377,
+   "som": "",
+   "en": "\"Sarah Smart: Orator, Author, Professor, De Amicitia.\"",
+   "pt": "\"Sarah Smart: Oradora, Autora, Professora, De Amicitia.\""
+  },
+  {
+   "i": 96,
+   "n": 378,
+   "som": "",
+   "en": "\"Tim Winkle - I abide no hypocrisy but my own\"",
+   "pt": "\"Tim Winkle - não tolero hipocrisia que não seja a minha\""
+  },
+  {
+   "i": 97,
+   "n": 379,
+   "som": "",
+   "en": "\"Jughead - King of Queen Archie's World\"",
+   "pt": "\"Jughead - Rei do Mundo da Rainha Archie\""
+  },
+  {
+   "i": 98,
+   "n": 380,
+   "som": "",
+   "en": "\"R.I.P Casey Donahue Died 8/6/98  Killed by Mutated Ill-Tempered Sea Bass.\"",
+   "pt": "\"R.I.P Casey Donahue Morreu em 6/8/98  Morto por um Robalo Mutante Mal-Humorado.\""
+  },
+  {
+   "i": 99,
+   "n": 381,
+   "som": "",
+   "en": "\"Christopher 'Nightwing' Jones: administrator of the mushroom bruise\"",
+   "pt": "\"Christopher 'Nightwing' Jones: administrador do hematoma de cogumelo\""
+  },
+  {
+   "i": 100,
+   "n": 382,
+   "som": "",
+   "en": "\"Jay \"Potato Feet\" Nielson.  Musician.  Passed on at the age of 104, during a drum solo.\"",
+   "pt": "\"Jay \"Pé de Batata\" Nielson.  Músico.  Faleceu aos 104 anos, durante um solo de bateria.\""
+  },
+  {
+   "i": 101,
+   "n": 383,
+   "som": "",
+   "en": "\"Nitsa - The reason Charles didn't quite get hockey.\"",
+   "pt": "\"Nitsa - o motivo de Charles não ter entendido muito bem o hóquei.\""
+  },
+  {
+   "i": 102,
+   "n": 384,
+   "som": "",
+   "en": "\"Thuy Dang. May God have mercy on his name.\"",
+   "pt": "\"Thuy Dang. Que Deus tenha piedade do seu nome.\""
+  },
+  {
+   "i": 103,
+   "n": 500,
+   "som": "",
+   "en": "You skillfully set a trap in the grave.",
+   "pt": "Você arma habilmente uma armadilha na cova."
+  },
+  {
+   "i": 104,
+   "n": 501,
+   "som": "",
+   "en": "You fail to properly set the trap in the grave.",
+   "pt": "Você não consegue armar a armadilha na cova."
+  },
+  {
+   "i": 105,
+   "n": 510,
+   "som": "",
+   "en": " skillfully sets a trap in the grave.",
+   "pt": " arma habilmente uma armadilha na cova."
+  },
+  {
+   "i": 106,
+   "n": 511,
+   "som": "",
+   "en": " fails to properly set the trap in the grave.",
+   "pt": " não consegue armar a armadilha na cova."
+  },
+  {
+   "i": 107,
+   "n": 515,
+   "som": "",
+   "en": "You find a trap on the grave.",
+   "pt": "Você acha uma armadilha na cova."
+  },
+  {
+   "i": 108,
+   "n": 516,
+   "som": "",
+   "en": "You do not find any traps on the grave.",
+   "pt": "Você não acha nenhuma armadilha na cova."
+  },
+  {
+   "i": 109,
+   "n": 520,
+   "som": "",
+   "en": " finds a trap on the grave.",
+   "pt": " acha uma armadilha na cova."
+  },
+  {
+   "i": 110,
+   "n": 521,
+   "som": "",
+   "en": " does not find any traps on the grave.",
+   "pt": " não acha nenhuma armadilha na cova."
+  },
+  {
+   "i": 111,
+   "n": 525,
+   "som": "",
+   "en": "You skillfully disarm the trap.",
+   "pt": "Você desarma habilmente a armadilha."
+  },
+  {
+   "i": 112,
+   "n": 526,
+   "som": "",
+   "en": "You fail to disarm the trap.",
+   "pt": "Você não consegue desarmar a armadilha."
+  },
+  {
+   "i": 113,
+   "n": 530,
+   "som": "",
+   "en": " skillfully disarms the trap.",
+   "pt": " desarma habilmente a armadilha."
+  },
+  {
+   "i": 114,
+   "n": 531,
+   "som": "",
+   "en": " fail to disarm the trap.",
+   "pt": " não consegue desarmar a armadilha."
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "arquivo": "DIALOG/SCGUNTHR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a slender young man wearing glasses.",
+   "pt": "Você vê um rapaz magro de óculos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's Gunther, aide to President Tandi. At least that's what the sign on the door said.",
+   "pt": "É Gunther, assessor da presidenta Tandi. Pelo menos é o que dizia a placa na porta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He looks officious and busy, the type born to be a bureaucrat that other folks hate.",
+   "pt": "Tem um ar metido e atarefado, o tipo que nasceu pra ser o burocrata que todo mundo odeia."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You again?",
+   "pt": "Você de novo?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uhhhh - work. Work Tandi.",
+   "pt": "Hãããã... serviço. Serviço Tandi."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm here to see President Tandi about a job.",
+   "pt": "Vim falar com a presidenta Tandi sobre um serviço."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sorry, wrong office.",
+   "pt": "Foi mal, sala errada."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You want job?",
+   "pt": "Você quer serviço?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Let's try this again. You help Tandi? Do job for Tandi?",
+   "pt": "Vamos tentar de novo. Você ajudar Tandi? Fazer serviço pra Tandi?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Yesyesyesyes!",
+   "pt": "Simsimsimsim!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Tandi job. Me want.",
+   "pt": "Serviço Tandi. Mim querer."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What you do?",
+   "pt": "O que você fazer?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Uhhhh...me kill, me kill big!",
+   "pt": "Hãããã... mim matar, mim matar grandão!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Uhhhh...me smart. Elder say I got brain-of-child. I got 2 brain. Me smart.",
+   "pt": "Hãããã... mim ser gênio. Anciã falar mim ter cérebro de criança. Mim ter 2 cérebro. Mim ser gênio."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You can't take the president's job!",
+   "pt": "Você não pode pegar o cargo da presidenta!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "No?",
+   "pt": "Não?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Oh. Okay.",
+   "pt": "Ah. Tá bom."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Right. I'm not sure that's what she's looking for. Oh well, she said send them all in.\r\n\r\nYou go. Talk Tandi now.",
+   "pt": "Certo. Não sei se é bem isso que ela está procurando. Enfim, ela disse pra mandar todo mundo entrar. Você ir. Falar Tandi agora."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "NO! You are dumb. President must be smart, talk in two-syllable words! You no president.",
+   "pt": "NÃO! Você cabeça oca. Presidente tem que ser inteligente, falar palavras de duas sílabas! Você não presidente."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Oh. What me do?",
+   "pt": "Ah. O que mim fazer?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Me no like you. You yell. Bad man.",
+   "pt": "Mim não gostar de você. Você gritar. Homem mau."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "My name is Gunther, personal assistant to President Tandi. Now, what can I do for you?",
+   "pt": "Meu nome é Gunther, assistente pessoal da presidenta Tandi. O que posso fazer por você?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'm searching for Vault 13.",
+   "pt": "Estou procurando o Refúgio 13."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I'm looking for the GECK.",
+   "pt": "Estou procurando o G.E.C.K."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I understand the president has a job to be done.",
+   "pt": "Soube que a presidenta tem um serviço pra ser feito."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Madam President no longer grants interviews regarding Vault 13. I'm sorry. She's too busy to see every prospector who comes through.",
+   "pt": "A senhora presidenta não concede mais entrevistas sobre o Refúgio 13. Sinto muito. Ela é ocupada demais pra receber cada garimpeiro que aparece."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Huh? I don't get it.",
+   "pt": "Hã? Não entendi."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "What about a GECK. She might know something about that?",
+   "pt": "E um G.E.C.K.? Será que ela sabe alguma coisa sobre isso?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "There was some talk about a job.",
+   "pt": "Ouvi falar de um serviço."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You're useless. I'm going.",
+   "pt": "Você não serve pra nada. Tô indo."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Then I suggest you read the plaque on the statue outside. Now, good day.",
+   "pt": "Então sugiro que leia a placa na estátua lá fora. Agora, passe bem."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I have no idea what you are talking about. Do you have real question?",
+   "pt": "Não faço ideia do que você está falando. Tem alguma pergunta de verdade?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I'm searching for Vault 13.",
+   "pt": "Estou procurando o Refúgio 13."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I understand the president has a job to be done.",
+   "pt": "Soube que a presidenta tem um serviço pra ser feito."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Ah yes. Well, she's instructed me to send in anyone asking about it. You're buzzed in. It's the door to my right.",
+   "pt": "Ah, sim. Pois bem, ela me instruiu a mandar entrar qualquer pessoa que perguntasse sobre isso. Já liberei. É a porta à minha direita."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Madam President is finished with you? How did things go?",
+   "pt": "A senhora presidenta já terminou com você? Como foi?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Good. Me bye-bye.",
+   "pt": "Bom. Mim tchau."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Just fine. Now, I'm out of here.",
+   "pt": "Tudo certo. Agora, vou nessa."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Here to report the outcome of Vault 15?",
+   "pt": "Veio informar o resultado do Refúgio 15?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Well, I'm sorry, but Madam President is very busy. Why don't you come back when the job is done?",
+   "pt": "Bom, sinto muito, mas a senhora presidenta está muito ocupada. Por que não volta quando o serviço estiver feito?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Excellent! I'll buzz you right in.",
+   "pt": "Excelente! Vou liberar a sua entrada."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You bastard! Guards! Assassin! Murderer!",
+   "pt": "Seu desgraçado! Guardas! Assassino! Homicida!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Back so soon! Now what?",
+   "pt": "Já de volta! E agora, o que foi?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Re-ward.",
+   "pt": "Re-com-pensa."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "The president said to see you about a reward.",
+   "pt": "A presidenta disse pra falar com você sobre uma recompensa."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Mon-ey.",
+   "pt": "Di-nheiro."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I'm here to collect my pay.",
+   "pt": "Vim receber o meu pagamento."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Your president said you should know there's a spy in your house - somebody named Feargus.",
+   "pt": "A sua presidenta disse que você precisa saber que há um espião na sua casa: alguém chamado Feargus."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Of course, she just buzzed me about it. A reward of $6000 and NCR thanks you, she said. Now, there is work to be done. Goodbye.",
+   "pt": "Claro, ela acabou de me chamar sobre isso. Uma recompensa de $6000 e a NRC agradece, disse ela. Agora, há trabalho a fazer. Até logo."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Let's see. Contract says $500. Here you are.",
+   "pt": "Vejamos. O contrato diz $500. Aqui está."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "In fact, she just buzzed me to change your amount - seems you earned a bonus. Here it is, $900 and NCR's thanks. Now, there is work to be done, so goodbye.",
+   "pt": "Na verdade, ela acabou de me chamar pra mudar o seu valor: parece que você ganhou um bônus. Aqui está, $900 e o agradecimento da NRC. Agora, há trabalho a fazer, então até logo."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Your president said you should know there's a spy in your house - somebody named Feargus.",
+   "pt": "A sua presidenta disse que você precisa saber que há um espião na sua casa: alguém chamado Feargus."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Feargus? I don't believe it!",
+   "pt": "Feargus? Não acredito!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Take a look at this disk.",
+   "pt": "Dê uma olhada neste disco."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Whatever. I'm out of here.",
+   "pt": "Que seja. Vou nessa."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Damn. Looks solid. Look, we'll take care of this. Here's $4000 for the info.",
+   "pt": "Droga. Parece sólido. Olhe, vamos cuidar disso. Aqui estão $4000 pela informação."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I don't take blood money. I'm out of here.",
+   "pt": "Não aceito dinheiro sujo de sangue. Vou nessa."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Thanks. Have a nice day.",
+   "pt": "Obrigado. Tenha um bom dia."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Oh, it's you. Look, this is not a good time. In fact, I think Madam President would rather not get you involved in anything else. Thank you and good day.",
+   "pt": "Ah, é você. Olhe, não é um bom momento. Na verdade, acho que a senhora presidenta prefere não envolver você em mais nada. Obrigado e passe bem."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Let me make myself clear. The President is not going to see you - now or ever. You've been paid. Now just leave.",
+   "pt": "Vou deixar bem claro. A presidenta não vai te receber, nem agora nem nunca. Você já recebeu o pagamento. Agora vá embora."
+  },
+  {
+   "i": 68,
+   "n": 171,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Mim ir."
+  },
+  {
+   "i": 69,
+   "n": 172,
+   "som": "",
+   "en": "Absolutely nothing.",
+   "pt": "Absolutamente nada."
+  },
+  {
+   "i": 70,
+   "n": 173,
+   "som": "",
+   "en": "You bitch! Guards! Assassin. Murderer!",
+   "pt": "Sua desgraçada! Guardas! Assassina! Homicida!"
+  },
+  {
+   "i": 71,
+   "n": 174,
+   "som": "",
+   "en": "I've been to Vault 15 and I need to talk to your boss about it.",
+   "pt": "Estive no Refúgio 15 e preciso falar com a sua chefe sobre isso."
+  },
+  {
+   "i": 72,
+   "n": 175,
+   "som": "",
+   "en": "Me need talk about Vault 15.",
+   "pt": "Mim precisar falar sobre Refúgio 15."
+  },
+  {
+   "i": 73,
+   "n": 176,
+   "som": "",
+   "en": "You should know there's a spy in your house - somebody named F.",
+   "pt": "Você precisa saber que há um espião na sua casa: alguém chamado F."
+  },
+  {
+   "i": 74,
+   "n": 500,
+   "som": "",
+   "en": "We keep the doors locked for a reason.",
+   "pt": "As portas ficam trancadas por um motivo."
+  },
+  {
+   "i": 75,
+   "n": 501,
+   "som": "",
+   "en": "I must ask you to leave.",
+   "pt": "Preciso pedir que se retire."
+  },
+  {
+   "i": 76,
+   "n": 502,
+   "som": "",
+   "en": "This is your last warning. Leave before I have you removed.",
+   "pt": "Este é o último aviso. Saia antes que eu mande te retirar."
+  },
+  {
+   "i": 77,
+   "n": 503,
+   "som": "",
+   "en": "Security - please deal with this pest.",
+   "pt": "Segurança, por favor, cuidem desta praga."
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "arquivo": "DIALOG/FSBIOSTA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a computer terminal.",
+   "pt": "Você vê um terminal de computador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the biology workstation.",
+   "pt": "Você vê a estação de trabalho de biologia."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a functional computer terminal.",
+   "pt": "Você vê um terminal de computador em funcionamento."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Greetings. Please confirm your identity.",
+   "pt": "Saudações. Confirme a sua identidade, por favor."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "[Oooh! Look at the flashing lights!]",
+   "pt": "[Uau! Olha as luzinhas piscando!]"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "::guess password::",
+   "pt": "::adivinhar a senha::"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "INTLVR-Dnky-Pnch-98790",
+   "pt": "INTLVR-Dnky-Pnch-98790"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "::hack into computer::",
+   "pt": "::invadir o computador::"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Log Out",
+   "pt": "Sair"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Data to find: -Botany program- -Genetic program- -Xeno program-",
+   "pt": "Dados a localizar: -Programa de botânica- -Programa genético- -Programa xeno-"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Botany program.",
+   "pt": "Programa de botânica."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Genetic program.",
+   "pt": "Programa genético."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Xeno program.",
+   "pt": "Programa xeno."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Personnel note.",
+   "pt": "Nota de pessoal."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Deactivate workstation.",
+   "pt": "Desativar a estação de trabalho."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Incorrect password. Please speak to the system administrator. Goodbye.",
+   "pt": "Senha incorreta. Fale com o administrador do sistema. Até logo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "::hack into computer::",
+   "pt": "::invadir o computador::"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "::leave::",
+   "pt": "::sair::"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Intruder alert activated. Shutting down. Have a nice day.",
+   "pt": "Alerta de intrusão ativado. Desligando. Tenha um bom dia."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "(after about twenty minutes, you discover this: Initial results of botanical radiation disruption prove unpromising. Dr. Sheng develops radiation resistant plant-life - unpleasant side-effects follow. Resultant plant life deemed too dangerous. Sheng insists on pursuing line and mixing it with genetic program.)",
+   "pt": "(depois de uns vinte minutos, você descobre o seguinte: Os resultados iniciais da disrupção botânica por radiação se mostram pouco promissores. O Dr. Sheng desenvolve plantas resistentes à radiação - seguem-se efeitos colaterais desagradáveis. A vegetação resultante é considerada perigosa demais. Sheng insiste em prosseguir com a linha e misturá-la ao programa genético.)"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Genetic program.",
+   "pt": "Programa genético."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Xeno program.",
+   "pt": "Programa xeno."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Recent Personnel Notes.",
+   "pt": "Notas de pessoal recentes."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Back.",
+   "pt": "Voltar."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "(after about twenty minutes you piece together this information: Using the basics of FEV virus, Dr. Long Wang is convinced of success in creating mutant soldiers. He creates a serum providing interesting results with rodent experiments. He injects himself and dissolves into a puddle of goo. Dr. Sheng disables line of inquiry. With the death of Dr. Long, Dr. Sheng is in charge. Sheng demands focus on radiation-consuming plant life.)",
+   "pt": "(depois de uns vinte minutos, você junta as seguintes informações: Usando os fundamentos do vírus FEV, o Dr. Long Wang está convencido de que terá sucesso na criação de soldados mutantes. Ele cria um soro com resultados interessantes em experimentos com roedores. Injeta o soro em si mesmo e se dissolve numa poça de gosma. O Dr. Sheng encerra a linha de pesquisa. Com a morte do Dr. Long, o Dr. Sheng assume. Sheng exige foco em plantas que consomem radiação.)"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Botany program.",
+   "pt": "Programa de botânica."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Xeno program.",
+   "pt": "Programa xeno."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Recent Personnel Notes.",
+   "pt": "Notas de pessoal recentes."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Back.",
+   "pt": "Voltar."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "\"The subject on which we had hoped to establish a series of meaningful experiments has disappeared, presumed either destroyed or stolen by the Hubologists. Further inquiries have proven fruitless. Until such time as further specimens are obtained, this database will remain inoperative.\"\r\n- Dr. Sheng",
+   "pt": "\"A cobaia com a qual esperávamos estabelecer uma série de experimentos significativos desapareceu, presumivelmente destruída ou roubada pelos hubologistas. As buscas posteriores se mostraram infrutíferas. Até que novos espécimes sejam obtidos, este banco de dados permanecerá inoperante.\" - Dr. Sheng"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Botany program.",
+   "pt": "Programa de botânica."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Genetic program.",
+   "pt": "Programa genético."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Recent Personnel Notes.",
+   "pt": "Notas de pessoal recentes."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Back.",
+   "pt": "Voltar."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Dr. Wong: New head of Biology Project, in addition to Physics Research.\r\nDr. Sheng: Biology Project Head until two months ago. One month sabbatical with new \"botany sentience serum\" accounted for; further absence a puzzle. Dr. Wong assumes control of Biology Program.\r\nDr. Long: Recently deceased via FEV serum.",
+   "pt": "Dr. Wong: Novo chefe do Projeto de Biologia, além das Pesquisas de Física. Dr. Sheng: Chefe do Projeto de Biologia até dois meses atrás. Licença sabática de um mês com o novo \"soro de senciência botânica\" justificada; a ausência posterior é um mistério. Dr. Wong assume o controle do Programa de Biologia. Dr. Long: Falecido recentemente por causa do soro FEV."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Botany program.",
+   "pt": "Programa de botânica."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Genetic program.",
+   "pt": "Programa genético."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Xeno program.",
+   "pt": "Programa xeno."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Back.",
+   "pt": "Voltar."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Station deactivated.",
+   "pt": "Estação desativada."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Activate station.",
+   "pt": "Ativar a estação."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "-leave-",
+   "pt": "-sair-"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "[Your hamfisted approach across the keys triggers the correct password... your luck is incredible!]",
+   "pt": "[O seu jeito desastrado de bater nas teclas aciona a senha correta... a sua sorte é inacreditável!]"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "-more-",
+   "pt": "-mais-"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "The computer does not respond to any input.",
+   "pt": "O computador não responde a nenhum comando."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You can't seem to find anywhere to put that.",
+   "pt": "Você não consegue achar onde colocar isso."
+  }
+ ]
+}

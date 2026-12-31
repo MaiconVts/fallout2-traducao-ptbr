@@ -1,0 +1,838 @@
+{
+ "arquivo": "DIALOG/AHELDER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Elder of your village.",
+   "pt": "Você vê a Anciã da sua aldeia."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It is the Elder.",
+   "pt": "É a Anciã."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The Elder is just that - old, older than you can remember. Still, she has the\r\n strength and fire to lead the village through these hard times.",
+   "pt": "A Anciã faz jus ao nome: é velha, mais velha do que a sua memória alcança. Ainda assim, tem força e fogo para guiar a aldeia nestes tempos difíceis."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "aeld1",
+   "en": "Congratulations, Chosen One, you have survived the Temple of Trials. Are\r\n you ready for your quest?",
+   "pt": "Meus parabéns, Alma Escolhida, você sobreviveu ao Templo das Provações. Já se sente à altura da sua missão?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What were you doing - trying to get me killed in the temple?",
+   "pt": "O que você queria, que eu morresse naquele templo?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Of course.",
+   "pt": "Claro."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'd like to think about it some more.",
+   "pt": "Queria pensar mais um pouco."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "aeld2a",
+   "en": "I am proud of you, Chosen. You have overcome much. Now. You must go find Vault\r\n 13. Vault 13. Bring the GECK home. GECK. Here is a shiny bottle. Vic gave us this. Vic.\r\n He is a trader in Klamath. Klamath. Go to Vic. Find Vault 13. Find GECK. Come home. Do\r\n your best, child.",
+   "pt": "Tenho orgulho de você, Alma Escolhida. Você superou muita coisa. Agora. Você precisa ir achar o Refúgio Treze. Refúgio Treze. Traga o G.E.C.K. para casa. G.E.C.K. Aqui está uma garrafa brilhante. Vic nos deu isto. Vic. Ele é um mercador em Klamath. Klamath. Vá até o Vic. Ache o Refúgio Treze. Ache o G.E.C.K. Volte para casa. Faça o seu melhor, criança."
+  },
+  {
+   "i": 8,
+   "n": 112,
+   "som": "aeld2b",
+   "en": "You not find vault. Find vault! Vault 13.",
+   "pt": "Você não achar Refúgio. Achar Refúgio! Refúgio Treze."
+  },
+  {
+   "i": 9,
+   "n": 113,
+   "som": "",
+   "en": "Uh.",
+   "pt": "Hã."
+  },
+  {
+   "i": 10,
+   "n": 114,
+   "som": "aeld3",
+   "en": "Chosen One, do you wish us all dead? You must find the Vault!",
+   "pt": "Alma Escolhida, você quer ver todos nós mortos? Você tem que encontrar o Refúgio!"
+  },
+  {
+   "i": 11,
+   "n": 115,
+   "som": "",
+   "en": "I'm sorry, Elder. I will not fail.",
+   "pt": "Perdão, Anciã. Não vou falhar."
+  },
+  {
+   "i": 12,
+   "n": 116,
+   "som": "",
+   "en": "Yeah, yeah. Stop yelling.",
+   "pt": "Tá, tá. Para de gritar."
+  },
+  {
+   "i": 13,
+   "n": 117,
+   "som": "aeld4",
+   "en": "Chosen One, why are you here?",
+   "pt": "Alma Escolhida, por que você está aqui?"
+  },
+  {
+   "i": 14,
+   "n": 118,
+   "som": "",
+   "en": "I know where Vault 13 is!",
+   "pt": "Eu sei onde fica o Refúgio 13!"
+  },
+  {
+   "i": 15,
+   "n": 119,
+   "som": "",
+   "en": "I am ready for the holy quest.",
+   "pt": "Estou à disposição para a missão sagrada."
+  },
+  {
+   "i": 16,
+   "n": 120,
+   "som": "",
+   "en": "I need some more info.",
+   "pt": "Preciso de mais informações."
+  },
+  {
+   "i": 17,
+   "n": 121,
+   "som": "",
+   "en": "I'm not going to get myself killed!",
+   "pt": "Não vou morrer por causa disso!"
+  },
+  {
+   "i": 18,
+   "n": 122,
+   "som": "",
+   "en": "What was I supposed to do again?",
+   "pt": "O que era mesmo que eu tinha que fazer?"
+  },
+  {
+   "i": 19,
+   "n": 123,
+   "som": "",
+   "en": "I'm going now.",
+   "pt": "Estou indo."
+  },
+  {
+   "i": 20,
+   "n": 124,
+   "som": "aeld5",
+   "en": "That is good news, but not enough to save us. You must come back soon with the\r\n GECK or our people will die!",
+   "pt": "São boas notícias, mas não bastam para nos salvar. Volte logo com o G.E.C.K., ou o nosso povo morrerá!"
+  },
+  {
+   "i": 21,
+   "n": 125,
+   "som": "",
+   "en": "I need some more info.",
+   "pt": "Preciso de mais informações."
+  },
+  {
+   "i": 22,
+   "n": 126,
+   "som": "",
+   "en": "Fine, I'm going now.",
+   "pt": "Tá bom, estou indo."
+  },
+  {
+   "i": 23,
+   "n": 127,
+   "som": "aeld6",
+   "en": "You survived. The Chosen One cannot be weak or we are all doomed. Are you\r\n prepared for your quest?",
+   "pt": "Você sobreviveu. A Alma Escolhida não pode ser fraca, ou será o fim de todos nós. Você se preparou para a sua missão?"
+  },
+  {
+   "i": 24,
+   "n": 128,
+   "som": "",
+   "en": "I've passed the test. Of course, I'm ready.",
+   "pt": "Passei no teste. Claro que dou conta."
+  },
+  {
+   "i": 25,
+   "n": 129,
+   "som": "",
+   "en": "I need to think about this.",
+   "pt": "Preciso pensar nisso."
+  },
+  {
+   "i": 26,
+   "n": 130,
+   "som": "",
+   "en": "I'm not going to get myself killed!",
+   "pt": "Não vou morrer por causa disso!"
+  },
+  {
+   "i": 27,
+   "n": 131,
+   "som": "aeld7",
+   "en": "Pay attention. Find the holy Vault 13 and bring back the GECK. Vic, the trader\r\n from Klamath, brought us the flask from the holy Thirteen. Start your search with him.\r\n The disk will remind you of your task. May the gods of the Vault watch over you.",
+   "pt": "Preste atenção. Encontre o sagrado Refúgio Treze e traga o G.E.C.K. Vic, o mercador de Klamath, nos trouxe o frasco do sagrado Treze. Comece a sua busca com ele. O disco vai lembrar você da sua tarefa. Que os deuses do Refúgio velem por você."
+  },
+  {
+   "i": 28,
+   "n": 133,
+   "som": "",
+   "en": "Before I go, I have some questions.",
+   "pt": "Antes de ir, tenho algumas perguntas."
+  },
+  {
+   "i": 29,
+   "n": 134,
+   "som": "",
+   "en": "Goodbye. I will not fail the tribe.",
+   "pt": "Adeus. Não vou falhar com a tribo."
+  },
+  {
+   "i": 30,
+   "n": 135,
+   "som": "aeld8",
+   "en": "Very well. See me when you decide - but do not wait too long.",
+   "pt": "Muito bem. Venha me ver quando decidir... mas não demore demais."
+  },
+  {
+   "i": 31,
+   "n": 136,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 32,
+   "n": 137,
+   "som": "aeld9",
+   "en": "I cannot help much. So much has been lost from the Long Ago. What wisdom do you seek?",
+   "pt": "Não posso ajudar muito. Tanto se perdeu do Tempo Antigo. Que sabedoria você busca?"
+  },
+  {
+   "i": 33,
+   "n": 138,
+   "som": "aeld9b",
+   "en": "What do you need?",
+   "pt": "Do que você precisa?"
+  },
+  {
+   "i": 34,
+   "n": 139,
+   "som": "",
+   "en": "Tell me more about the GECK.",
+   "pt": "Fale mais sobre o G.E.C.K."
+  },
+  {
+   "i": 35,
+   "n": 140,
+   "som": "",
+   "en": "How do I get to Klamath?",
+   "pt": "Como chego a Klamath?"
+  },
+  {
+   "i": 36,
+   "n": 141,
+   "som": "",
+   "en": "Where is Vault 13?",
+   "pt": "Onde fica o Refúgio 13?"
+  },
+  {
+   "i": 37,
+   "n": 142,
+   "som": "",
+   "en": "On second thought, I don't need any help now. Goodbye.",
+   "pt": "Pensando bem, não preciso de ajuda agora. Adeus."
+  },
+  {
+   "i": 38,
+   "n": 143,
+   "som": "aeld10",
+   "en": "It is a holy artifact - the Garden of Eden Creation Kit. The disks promise it\r\n will make our lands green and our village prosperous. It will save us. More, I do not know.",
+   "pt": "É um artefato sagrado, o Gerador do Éden Contido em Kit. Os discos prometem que ele tornará nossas terras verdes e nossa aldeia próspera. Ele vai nos salvar. Mais do que isso, eu não sei."
+  },
+  {
+   "i": 39,
+   "n": 144,
+   "som": "",
+   "en": "There's more I want to know.",
+   "pt": "Há mais coisas que quero saber."
+  },
+  {
+   "i": 40,
+   "n": 145,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 41,
+   "n": 146,
+   "som": "aeld11",
+   "en": "Klamath is to the east.",
+   "pt": "Klamath fica a leste."
+  },
+  {
+   "i": 42,
+   "n": 147,
+   "som": "",
+   "en": "There are other things I would learn.",
+   "pt": "Há outras coisas que eu gostaria de aprender."
+  },
+  {
+   "i": 43,
+   "n": 148,
+   "som": "",
+   "en": "I am ready. Goodbye.",
+   "pt": "Chegou a hora. Adeus."
+  },
+  {
+   "i": 44,
+   "n": 149,
+   "som": "aeld12",
+   "en": "The holy Thirteen? I can not help you. Only the Vault Dweller knew. His tales have\r\n the sound of a perilous journey. ",
+   "pt": "O sagrado Treze? Não posso ajudar você. Só o Habitante do Refúgio sabia. Pelas histórias dele, parece ter sido uma jornada perigosa. "
+  },
+  {
+   "i": 45,
+   "n": 150,
+   "som": "",
+   "en": "I see. There is much I need to know.",
+   "pt": "Entendo. Há muito que preciso saber."
+  },
+  {
+   "i": 46,
+   "n": 151,
+   "som": "",
+   "en": "Goodbye, Elder.",
+   "pt": "Adeus, Anciã."
+  },
+  {
+   "i": 47,
+   "n": 152,
+   "som": "aeld13",
+   "en": "Being a coward will kill us all! Including you. You passed\r\n the Temple Trials. We have faith in you. We need you.",
+   "pt": "A covardia vai matar todos nós! Inclusive você. Você passou pelas provações do Templo. Temos fé em você. Precisamos de você."
+  },
+  {
+   "i": 48,
+   "n": 153,
+   "som": "",
+   "en": "Not so fast, old woman. I need time to think about this!",
+   "pt": "Calma lá, velha. Preciso de um tempo pra pensar!"
+  },
+  {
+   "i": 49,
+   "n": 154,
+   "som": "",
+   "en": "As you wish, Elder.",
+   "pt": "Como quiser, Anciã."
+  },
+  {
+   "i": 50,
+   "n": 155,
+   "som": "aeld14a",
+   "en": "You've betrayed us. You will perish.",
+   "pt": "Você nos traiu. Você vai perecer."
+  },
+  {
+   "i": 51,
+   "n": 156,
+   "som": "aeld14b",
+   "en": "You are a traitor!",
+   "pt": "Isso é traição!"
+  },
+  {
+   "i": 52,
+   "n": 157,
+   "som": "aeld14c",
+   "en": "Why do you do this?",
+   "pt": "Por que você faz isso?"
+  },
+  {
+   "i": 53,
+   "n": 158,
+   "som": "aeld14d",
+   "en": "I knew you had the soul of darkness!",
+   "pt": "Eu sabia que a sua alma era feita de trevas!"
+  },
+  {
+   "i": 54,
+   "n": 159,
+   "som": "aeld15",
+   "en": "Then take this flask. It is from the holy Vault 13.  Vic, a trader in Klamath,\r\n brought it to us. He may know where the vault is. You may also need some of what they\r\n call money. Here.",
+   "pt": "Então leve este frasco. Ele vem do sagrado Refúgio Treze. Vic, um mercador de Klamath, o trouxe para nós. Ele talvez saiba onde fica o Refúgio. Você também pode precisar de um pouco do que chamam de dinheiro. Tome."
+  },
+  {
+   "i": 55,
+   "n": 160,
+   "som": "",
+   "en": "Uh… What was my quest again?",
+   "pt": "Hã... Qual era mesmo a minha missão?"
+  },
+  {
+   "i": 56,
+   "n": 161,
+   "som": "",
+   "en": "Is there more you can tell me?",
+   "pt": "Há mais alguma coisa que você possa me contar?"
+  },
+  {
+   "i": 57,
+   "n": 162,
+   "som": "",
+   "en": "Wish me luck, Elder, and I will not fail you.",
+   "pt": "Me deseje sorte, Anciã, e não vou falhar com você."
+  },
+  {
+   "i": 58,
+   "n": 163,
+   "som": "aeld16",
+   "en": "Find Vic in Klamath. We are counting on you.",
+   "pt": "Encontre o Vic em Klamath. Contamos com você."
+  },
+  {
+   "i": 59,
+   "n": 164,
+   "som": "aeld17",
+   "en": "It's good to see you again, Child. I don't mean to be abrupt but I see you\r\n haven't completed your quest to find the holy Thirteen. Please, let's not waste time\r\n talking. The need of our people is great. Go find the Vault!",
+   "pt": "É bom ver você de novo, criança. Não quero ser brusca, mas vejo que você não cumpriu a missão de encontrar o sagrado Treze. Por favor, não vamos perder tempo com conversa. A necessidade do nosso povo é grande. Vá encontrar o Refúgio!"
+  },
+  {
+   "i": 60,
+   "n": 165,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Eu ir agora."
+  },
+  {
+   "i": 61,
+   "n": 166,
+   "som": "",
+   "en": "All right, I'm going.",
+   "pt": "Está bem, estou indo."
+  },
+  {
+   "i": 62,
+   "n": 167,
+   "som": "",
+   "en": "I will not fail you elder.",
+   "pt": "Não vou falhar com você, Anciã."
+  },
+  {
+   "i": 63,
+   "n": 168,
+   "som": "",
+   "en": "I'm working on it, Ok?",
+   "pt": "Estou cuidando disso, tá?"
+  },
+  {
+   "i": 64,
+   "n": 169,
+   "som": "aeld18",
+   "en": "Once again you return without the GECK.  Our crops begin to fail us, Chosen. Our\r\n need becomes greater with the passage of time. Go find the holy Thirteen!",
+   "pt": "Mais uma vez você volta sem o G.E.C.K. Nossas plantações começam a nos faltar, Alma Escolhida. Nossa necessidade cresce com o passar do tempo. Vá encontrar o sagrado Treze!"
+  },
+  {
+   "i": 65,
+   "n": 170,
+   "som": "",
+   "en": "Ok, me go now.",
+   "pt": "Tá, eu ir agora."
+  },
+  {
+   "i": 66,
+   "n": 171,
+   "som": "",
+   "en": "Yes, Elder.",
+   "pt": "Sim, Anciã."
+  },
+  {
+   "i": 67,
+   "n": 172,
+   "som": "",
+   "en": "I will not fail you or our people, Elder.",
+   "pt": "Não vou falhar com você nem com o nosso povo, Anciã."
+  },
+  {
+   "i": 68,
+   "n": 173,
+   "som": "",
+   "en": "Look. If you think you can do better... ",
+   "pt": "Olha. Se você acha que faz melhor... "
+  },
+  {
+   "i": 69,
+   "n": 174,
+   "som": "aeld19",
+   "en": "Chosen One, things are not well here. We need the GECK if our village is to\r\n survive. Our people grow weak with hunger and our food reserves will not last much\r\n longer. Please, find the holy Thirteen and return to us. Go now.",
+   "pt": "Alma Escolhida, as coisas não vão bem por aqui. Precisamos do G.E.C.K. para que a nossa aldeia sobreviva. Nosso povo enfraquece de fome, e nossas reservas de comida não vão durar muito mais. Por favor, encontre o sagrado Treze e volte para nós. Vá agora."
+  },
+  {
+   "i": 70,
+   "n": 175,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Eu ir."
+  },
+  {
+   "i": 71,
+   "n": 176,
+   "som": "",
+   "en": "Very well. I'm on my way.",
+   "pt": "Muito bem. Já estou a caminho."
+  },
+  {
+   "i": 72,
+   "n": 177,
+   "som": "",
+   "en": "I will do my best to find the GECK and save our village.",
+   "pt": "Farei o possível para encontrar o G.E.C.K. e salvar a nossa aldeia."
+  },
+  {
+   "i": 73,
+   "n": 178,
+   "som": "",
+   "en": "Don't push me, old woman. I'm doing my best.",
+   "pt": "Não me pressiona, velha. Estou fazendo o que posso."
+  },
+  {
+   "i": 74,
+   "n": 179,
+   "som": "aeld20",
+   "en": "Child, our need is greater than ever before. Our people sicken, the brahmin\r\n are dying, and our food is all but gone. The blight of the land can only be cured with\r\n the GECK. Go, find the GECK and save our people.",
+   "pt": "Criança, nossa necessidade é maior do que nunca. Nosso povo adoece, os brahmin estão morrendo e a comida está quase no fim. A praga da terra só pode ser curada com o G.E.C.K. Vá, encontre o G.E.C.K. e salve o nosso povo."
+  },
+  {
+   "i": 75,
+   "n": 180,
+   "som": "",
+   "en": "Me understand.",
+   "pt": "Eu entender."
+  },
+  {
+   "i": 76,
+   "n": 181,
+   "som": "",
+   "en": "I'm on my way.",
+   "pt": "Estou a caminho."
+  },
+  {
+   "i": 77,
+   "n": 182,
+   "som": "",
+   "en": "Forgive me Elder. I will find the GECK without delay.",
+   "pt": "Perdoe-me, Anciã. Vou encontrar o G.E.C.K. sem demora."
+  },
+  {
+   "i": 78,
+   "n": 183,
+   "som": "",
+   "en": "Yeah, yeah. You're beginning to sound like a broken disk...",
+   "pt": "Tá, tá. Você está parecendo um disco riscado..."
+  },
+  {
+   "i": 79,
+   "n": 200,
+   "som": "eeld1",
+   "en": "Chosen One! How did you get here?",
+   "pt": "Alma Escolhida! Como você chegou aqui?"
+  },
+  {
+   "i": 80,
+   "n": 201,
+   "som": "",
+   "en": "Uhh… duh?",
+   "pt": "Hã... dã?"
+  },
+  {
+   "i": 81,
+   "n": 202,
+   "som": "",
+   "en": "I've come to rescue you.",
+   "pt": "Vim resgatar você."
+  },
+  {
+   "i": 82,
+   "n": 203,
+   "som": "",
+   "en": "What the hell's going on here?",
+   "pt": "Que diabos está acontecendo aqui?"
+  },
+  {
+   "i": 83,
+   "n": 204,
+   "som": "eeld2",
+   "en": "You monster! Have you come to kill me, too?",
+   "pt": "Monstro! Veio me matar também?"
+  },
+  {
+   "i": 84,
+   "n": 205,
+   "som": "",
+   "en": "Uhhh?",
+   "pt": "Hãã?"
+  },
+  {
+   "i": 85,
+   "n": 206,
+   "som": "",
+   "en": "No, it's me, the Chosen One!",
+   "pt": "Não, sou eu, a Alma Escolhida!"
+  },
+  {
+   "i": 86,
+   "n": 207,
+   "som": "",
+   "en": "Oh, shut up, you old bitch! It's me, your Chosen One.",
+   "pt": "Ah, cala a boca, sua velha vadia! Sou eu, a sua Alma Escolhida."
+  },
+  {
+   "i": 87,
+   "n": 208,
+   "som": "eeld3",
+   "en": "Oh, gods... Listen - go down. Find machine that makes power. Kill machine. Kill bad men. Kill everybody! You kill, we go home. Also, if you not have GECK then look for GECK here. Must have GECK to save village! Freedom is nothing without home to return to. Understand? Oh, gods.",
+   "pt": "Ah, deuses... Escutar: descer. Achar máquina que fazer força. Matar máquina. Matar homem mau. Matar todo mundo! Você matar, nós ir pra casa. E se você não ter G.E.C.K., procurar G.E.C.K. aqui. Precisar G.E.C.K. pra salvar aldeia! Liberdade ser nada sem casa pra voltar. Entender? Ah, deuses."
+  },
+  {
+   "i": 88,
+   "n": 209,
+   "som": "",
+   "en": "Uh -huh!",
+   "pt": "Ahã!"
+  },
+  {
+   "i": 89,
+   "n": 210,
+   "som": "eeld4",
+   "en": "Careful, do not touch the glow wall. I think the machine that feeds it is beneath us. Destroy it so we may escape. How did you get here?",
+   "pt": "Cuidado, não toque na parede que brilha. Acho que a máquina que a alimenta está abaixo de nós. Destrua a máquina para que possamos escapar. Como você chegou aqui?"
+  },
+  {
+   "i": 90,
+   "n": 211,
+   "som": "",
+   "en": "I have a ship. ",
+   "pt": "Eu tenho um navio. "
+  },
+  {
+   "i": 91,
+   "n": 212,
+   "som": "eeld5",
+   "en": "Men came to our village in flying machines and took us. There were others, too - from the holy Thirteen! I thought we were saved. I thought we were going to heaven. (sigh)",
+   "pt": "Homens chegaram à nossa aldeia em máquinas voadoras e nos levaram. Havia outros, também... do sagrado Treze! Pensei que estávamos salvos. Pensei que íamos para o paraíso. [suspira]"
+  },
+  {
+   "i": 92,
+   "n": 213,
+   "som": "",
+   "en": "And then?",
+   "pt": "E depois?"
+  },
+  {
+   "i": 93,
+   "n": 214,
+   "som": "eeld5a",
+   "en": "Then they brought us here, to hell. They have killed most of us with something they call effeevee. They will kill us all before they are through!\r\n Do you know what must be done, Chosen One?",
+   "pt": "Depois nos trouxeram para cá, para o inferno. Mataram quase todos nós com uma coisa que chamam de éfe-é-vê. Vão matar todos nós antes de terminar! Você sabe o que precisa ser feito, Alma Escolhida?"
+  },
+  {
+   "i": 94,
+   "n": 215,
+   "som": "",
+   "en": "Effeevee?",
+   "pt": "Éfe-é-vê?"
+  },
+  {
+   "i": 95,
+   "n": 216,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 96,
+   "n": 217,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 97,
+   "n": 218,
+   "som": "eeld6",
+   "en": "If you destroy the machine, we will find the ship. Hurry, there are not many of us left. ",
+   "pt": "Se você destruir a máquina, nós encontraremos o navio. Depressa, não restam muitos de nós. "
+  },
+  {
+   "i": 98,
+   "n": 219,
+   "som": "",
+   "en": "What happened?",
+   "pt": "O que aconteceu?"
+  },
+  {
+   "i": 99,
+   "n": 220,
+   "som": "",
+   "en": "I understand.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 100,
+   "n": 221,
+   "som": "eeld7",
+   "en": "You must destroy the machine and kill the devils in this place. We will meet you outside! And Chosen One, if you have not found the GECK, seek it here. Our freedom is nothing if we can not save our village. Now go!",
+   "pt": "Você precisa destruir a máquina e matar os demônios deste lugar. Encontraremos você lá fora! E, Alma Escolhida, se você não achou o G.E.C.K., procure-o aqui. Nossa liberdade não vale nada se não pudermos salvar a nossa aldeia. Agora vá!"
+  },
+  {
+   "i": 101,
+   "n": 222,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 102,
+   "n": 223,
+   "som": "eeld8",
+   "en": "I am still the Elder. Remember your place! Apologize or I will not help you anymore.",
+   "pt": "Eu ainda sou a Anciã. Lembre-se do seu lugar! Peça desculpas, ou não ajudo mais você."
+  },
+  {
+   "i": 103,
+   "n": 224,
+   "som": "",
+   "en": "Sorry, you're not an old bitch. What's going on?",
+   "pt": "Desculpa, você não é uma velha vadia. O que está acontecendo?"
+  },
+  {
+   "i": 104,
+   "n": 225,
+   "som": "",
+   "en": "Like you could help me in there? Fuck off and die.",
+   "pt": "Como se você pudesse me ajudar aí dentro. Vai se foder e morre."
+  },
+  {
+   "i": 105,
+   "n": 226,
+   "som": "eeld9",
+   "en": "Go away. You are no better than these devils. I weep you were named the Chosen One.",
+   "pt": "Vá embora. Você não é melhor que esses demônios. Choro por terem dado a você o nome de Alma Escolhida."
+  },
+  {
+   "i": 106,
+   "n": 227,
+   "som": "eeld10",
+   "en": "Why are you here? Every minute you waste another of our people could be killed. And don't forget the GECK! We must have it.",
+   "pt": "Por que você está aqui? A cada minuto que você desperdiça, mais alguém do nosso povo pode morrer. E não se esqueça do G.E.C.K.! Precisamos dele."
+  },
+  {
+   "i": 107,
+   "n": 228,
+   "som": "",
+   "en": "Nuh??",
+   "pt": "Hein??"
+  },
+  {
+   "i": 108,
+   "n": 229,
+   "som": "",
+   "en": "Where was I supposed to go?",
+   "pt": "Pra onde era que eu tinha que ir?"
+  },
+  {
+   "i": 109,
+   "n": 230,
+   "som": "",
+   "en": "Just wanted to annoy you. I'm on it. Don't worry.",
+   "pt": "Só queria te encher o saco. Já estou cuidando disso. Relaxa."
+  },
+  {
+   "i": 110,
+   "n": 231,
+   "som": "eeld11",
+   "en": "(sigh) Go below. Kill. Smash machines. Go now!",
+   "pt": "[suspira] Descer. Matar. Quebrar máquinas. Ir agora!"
+  },
+  {
+   "i": 111,
+   "n": 232,
+   "som": "eeld12",
+   "en": "Listen this time! Go to the levels below us. Find the machine that makes power. Stop it and we can escape. The men here are not true to the Vault dream. They are evil. Also, if you have not yet found the GECK, seek it here. Our freedom is nothing if our village can not be saved. Now go!",
+   "pt": "Escute desta vez! Vá aos andares abaixo de nós. Encontre a máquina que gera energia. Desligue-a, e poderemos escapar. Os homens daqui não são fiéis ao sonho do Refúgio. Eles são maus. E, se você ainda não achou o G.E.C.K., procure-o aqui. Nossa liberdade não vale nada se a nossa aldeia não puder ser salva. Agora vá!"
+  },
+  {
+   "i": 112,
+   "n": 233,
+   "som": "",
+   "en": "Got it.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 113,
+   "n": 234,
+   "som": "eeld13",
+   "en": "That is what they call it. They stick needles into our skin, like stimpacks, but then terrible things happen. Then... (chokes up)",
+   "pt": "É assim que eles chamam. Enfiam agulhas na nossa pele, como Stimpaks, mas depois coisas terríveis acontecem. Depois... [a voz embarga]"
+  },
+  {
+   "i": 114,
+   "n": 235,
+   "som": "",
+   "en": "Then what?",
+   "pt": "Depois o quê?"
+  },
+  {
+   "i": 115,
+   "n": 236,
+   "som": "",
+   "en": "This is going to make me sick, isn't it?",
+   "pt": "Isso vai me dar enjoo, não vai?"
+  },
+  {
+   "i": 116,
+   "n": 237,
+   "som": "eeld13a",
+   "en": "Then the skin bubbles like maggots beneath it. Boils grow and burst. Blood runs from your ears and your tongue swells. Those who are lucky choke to death. Those who are not…",
+   "pt": "Depois a pele borbulha, como se houvesse vermes por baixo. Furúnculos crescem e estouram. O sangue escorre dos ouvidos e a língua incha. Os que têm sorte morrem sufocados. Os que não têm..."
+  },
+  {
+   "i": 117,
+   "n": 238,
+   "som": "",
+   "en": "They'll pay.",
+   "pt": "Eles vão pagar."
+  },
+  {
+   "i": 118,
+   "n": 239,
+   "som": "",
+   "en": "That certainly was disgusting. What am I supposed to do?",
+   "pt": "Isso foi mesmo nojento. O que eu tenho que fazer?"
+  }
+ ]
+}

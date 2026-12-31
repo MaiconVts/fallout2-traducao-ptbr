@@ -1,0 +1,936 @@
+{
+ "arquivo": "GAME/QUESTS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Kill the evil plants that infest Hakunin's garden.",
+   "pt": "Matar as plantas malignas que infestam a horta de Hakunin."
+  },
+  {
+   "i": 1,
+   "n": 110,
+   "som": "",
+   "en": "Obtain flint to have Mynoc sharpen your spear.",
+   "pt": "Conseguir sílex para Mynoc afiar sua lança."
+  },
+  {
+   "i": 2,
+   "n": 120,
+   "som": "",
+   "en": "Rescue Nagor's dog, Smoke, from the wilds.",
+   "pt": "Resgatar Smoke, o cachorro de Nagor, no mato."
+  },
+  {
+   "i": 3,
+   "n": 130,
+   "som": "",
+   "en": "Retrieve the GECK for Arroyo.",
+   "pt": "Recuperar o G.E.C.K. para Arroyo."
+  },
+  {
+   "i": 4,
+   "n": 140,
+   "som": "",
+   "en": "Find Vic the Trader.",
+   "pt": "Encontrar Vic, o comerciante."
+  },
+  {
+   "i": 5,
+   "n": 200,
+   "som": "",
+   "en": "Free Vic from his debt by getting his radio from his house in Klamath and paying Metzger.",
+   "pt": "Livrar Vic da dívida pegando o rádio na casa dele em Klamath e pagando Metzger."
+  },
+  {
+   "i": 6,
+   "n": 201,
+   "som": "",
+   "en": "Sabotage Becky's still.",
+   "pt": "Sabotar o alambique de Becky."
+  },
+  {
+   "i": 7,
+   "n": 202,
+   "som": "",
+   "en": "Get car part for Smitty.",
+   "pt": "Conseguir uma peça de carro para Smitty."
+  },
+  {
+   "i": 8,
+   "n": 203,
+   "som": "",
+   "en": "Return Anna's locket.",
+   "pt": "Devolver o medalhão de Anna."
+  },
+  {
+   "i": 9,
+   "n": 204,
+   "som": "",
+   "en": "Collect money from Fred.",
+   "pt": "Cobrar o dinheiro de Fred."
+  },
+  {
+   "i": 10,
+   "n": 205,
+   "som": "",
+   "en": "Get book from Derek.",
+   "pt": "Pegar o livro com Derek."
+  },
+  {
+   "i": 11,
+   "n": 206,
+   "som": "",
+   "en": "Deliver a meal to Smitty for Mom.",
+   "pt": "Entregar uma refeição a Smitty, a pedido de Mom."
+  },
+  {
+   "i": 12,
+   "n": 207,
+   "som": "",
+   "en": "Lara wants to know what is being guarded in the church.",
+   "pt": "Lara quer saber o que estão guardando na igreja."
+  },
+  {
+   "i": 13,
+   "n": 208,
+   "som": "",
+   "en": "Get permission from Metzger for gang war.",
+   "pt": "Conseguir a permissão de Metzger para uma guerra de gangues."
+  },
+  {
+   "i": 14,
+   "n": 209,
+   "som": "",
+   "en": "Find weakness in Tyler's gang guarding the church.",
+   "pt": "Descobrir o ponto fraco da gangue de Tyler, que guarda a igreja."
+  },
+  {
+   "i": 15,
+   "n": 210,
+   "som": "",
+   "en": "Help Lara attack Tyler's gang.",
+   "pt": "Ajudar Lara a atacar a gangue de Tyler."
+  },
+  {
+   "i": 16,
+   "n": 300,
+   "som": "",
+   "en": "Refuel the still.",
+   "pt": "Reabastecer o alambique."
+  },
+  {
+   "i": 17,
+   "n": 301,
+   "som": "",
+   "en": "Rescue Smiley the Trapper.",
+   "pt": "Resgatar Smiley, o Armadilheiro."
+  },
+  {
+   "i": 18,
+   "n": 302,
+   "som": "",
+   "en": "Guard the brahmin.",
+   "pt": "Vigiar os brahmin."
+  },
+  {
+   "i": 19,
+   "n": 303,
+   "som": "",
+   "en": "Rustle the brahmin.",
+   "pt": "Roubar os brahmin."
+  },
+  {
+   "i": 20,
+   "n": 304,
+   "som": "",
+   "en": "Kill the rat god.",
+   "pt": "Matar o deus rato."
+  },
+  {
+   "i": 21,
+   "n": 305,
+   "som": "",
+   "en": "Rescue Torr.",
+   "pt": "Resgatar Torr."
+  },
+  {
+   "i": 22,
+   "n": 400,
+   "som": "",
+   "en": "Something strange is happening at the farm northeast of Modoc. Investigate and report back to Jo.",
+   "pt": "Algo estranho está acontecendo na fazenda a nordeste de Modoc. Investigue e informe Jo."
+  },
+  {
+   "i": 23,
+   "n": 401,
+   "som": "",
+   "en": "Cornelius has lost his gold pocket watch. Find it and return it to him.",
+   "pt": "Cornelius perdeu o relógio de bolso de ouro. Encontre o relógio e devolva a ele."
+  },
+  {
+   "i": 24,
+   "n": 402,
+   "som": "",
+   "en": "Farrel wants you to find Cornelius's gold pocket watch. Find it and return it to Farrel.",
+   "pt": "Farrel quer que você ache o relógio de bolso de ouro de Cornelius. Encontre o relógio e devolva a Farrel."
+  },
+  {
+   "i": 25,
+   "n": 403,
+   "som": "",
+   "en": "Jonny is missing. Find him and bring him home to Balthas.",
+   "pt": "Jonny sumiu. Encontre o menino e leve-o de volta para Balthas."
+  },
+  {
+   "i": 26,
+   "n": 404,
+   "som": "",
+   "en": "Jonny's in the Slag caves. Find a way to get Jonny back home to Balthas.",
+   "pt": "Jonny está nas cavernas dos Slags. Dê um jeito de levar Jonny de volta para Balthas."
+  },
+  {
+   "i": 27,
+   "n": 405,
+   "som": "",
+   "en": "Farrel has a rodent problem in his garden. Remove the infestation.",
+   "pt": "Farrel está com problema de roedores na horta. Acabe com a infestação."
+  },
+  {
+   "i": 28,
+   "n": 406,
+   "som": "",
+   "en": "Deliver Slag message to Jo in Modoc.",
+   "pt": "Entregar o recado dos Slags a Jo em Modoc."
+  },
+  {
+   "i": 29,
+   "n": 407,
+   "som": "",
+   "en": "Jo is suspecious of the Slags. Find out about the dead bodies at the Ghost Farm and find out what happened to Karl.",
+   "pt": "Jo desconfia dos Slags. Descubra a verdade sobre os corpos na Ghost Farm e o que aconteceu com Karl."
+  },
+  {
+   "i": 30,
+   "n": 408,
+   "som": "",
+   "en": "Go to the Den and tell Karl it's alright to come back home.",
+   "pt": "Ir até o Den e dizer a Karl que ele pode voltar para casa."
+  },
+  {
+   "i": 31,
+   "n": 500,
+   "som": "",
+   "en": "Get a plow for Mr. Smith.",
+   "pt": "Conseguir um arado para o Sr. Smith."
+  },
+  {
+   "i": 32,
+   "n": 501,
+   "som": "",
+   "en": "Deliver Moore's briefcase to Mr. Bishop in New Reno.",
+   "pt": "Entregar a maleta de Moore ao Sr. Bishop em New Reno."
+  },
+  {
+   "i": 33,
+   "n": 502,
+   "som": "",
+   "en": "Deliver a sample of jet to Dr. Troy.",
+   "pt": "Entregar uma amostra de Jet à Dra. Troy."
+  },
+  {
+   "i": 34,
+   "n": 503,
+   "som": "",
+   "en": "Solve the Gecko powerplant problem.",
+   "pt": "Resolver o problema da usina de Gecko."
+  },
+  {
+   "i": 35,
+   "n": 504,
+   "som": "",
+   "en": "Deliver Lynette's holodisk to Westin in NCR.",
+   "pt": "Entregar o holodisco de Lynette a Westin na NRC."
+  },
+  {
+   "i": 36,
+   "n": 505,
+   "som": "",
+   "en": "Rescue Amanda's husband, Joshua.",
+   "pt": "Resgatar Joshua, o marido de Amanda."
+  },
+  {
+   "i": 37,
+   "n": 506,
+   "som": "",
+   "en": "Deliver beer and booze (10 each) to Lydia.",
+   "pt": "Entregar cerveja e birita (10 de cada) a Lydia."
+  },
+  {
+   "i": 38,
+   "n": 507,
+   "som": "",
+   "en": "Deliver pliers (tools) and a wrench to Valerie.",
+   "pt": "Entregar um alicate (ferramentas) e uma chave inglesa a Valerie."
+  },
+  {
+   "i": 39,
+   "n": 508,
+   "som": "",
+   "en": "Scout the eight sectors around Gecko and return to Stark.",
+   "pt": "Explorar os oito setores ao redor de Gecko e voltar a Stark."
+  },
+  {
+   "i": 40,
+   "n": 509,
+   "som": "",
+   "en": "Enter NCR and return to Stark.",
+   "pt": "Entrar na NRC e voltar a Stark."
+  },
+  {
+   "i": 41,
+   "n": 600,
+   "som": "",
+   "en": "Solve the Gecko powerplant problem.",
+   "pt": "Resolver o problema da usina de Gecko."
+  },
+  {
+   "i": 42,
+   "n": 601,
+   "som": "",
+   "en": "Repair the powerplant.",
+   "pt": "Consertar a usina."
+  },
+  {
+   "i": 43,
+   "n": 602,
+   "som": "",
+   "en": "Optimize the powerplant.",
+   "pt": "Otimizar a usina."
+  },
+  {
+   "i": 44,
+   "n": 603,
+   "som": "",
+   "en": "Get super repair kit for Skeeter.",
+   "pt": "Conseguir um kit de super conserto para Skeeter."
+  },
+  {
+   "i": 45,
+   "n": 604,
+   "som": "",
+   "en": "Get 3-step plasma transformer for Skeeter.",
+   "pt": "Conseguir um transformador de plasma de 3 estágios para Skeeter."
+  },
+  {
+   "i": 46,
+   "n": 605,
+   "som": "",
+   "en": "Find Woody the ghoul for Percy. Try the Den.",
+   "pt": "Encontrar o necrótico Woody para Percy. Procure no Den."
+  },
+  {
+   "i": 47,
+   "n": 700,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 48,
+   "n": 701,
+   "som": "",
+   "en": "Fix the mine's air purifier.",
+   "pt": "Consertar o purificador de ar da mina."
+  },
+  {
+   "i": 49,
+   "n": 702,
+   "som": "",
+   "en": "Find the missing people for Marcus.",
+   "pt": "Encontrar os desaparecidos para Marcus."
+  },
+  {
+   "i": 50,
+   "n": 703,
+   "som": "",
+   "en": "Beat Francis at armwrestling.",
+   "pt": "Vencer Francis na queda de braço."
+  },
+  {
+   "i": 51,
+   "n": 704,
+   "som": "",
+   "en": "Break Manson and Franc out of prison.",
+   "pt": "Tirar Manson e Franc da prisão."
+  },
+  {
+   "i": 52,
+   "n": 705,
+   "som": "",
+   "en": "Blow up the mine's air purifier.",
+   "pt": "Explodir o purificador de ar da mina."
+  },
+  {
+   "i": 53,
+   "n": 706,
+   "som": "",
+   "en": "Divert more electrical power to Eric's home.",
+   "pt": "Desviar mais energia elétrica para a casa de Eric."
+  },
+  {
+   "i": 54,
+   "n": 800,
+   "som": "",
+   "en": "Recover your stolen car.",
+   "pt": "Recuperar seu carro roubado."
+  },
+  {
+   "i": 55,
+   "n": 801,
+   "som": "",
+   "en": "Find out who was responsible for Richard Wright's overdose.",
+   "pt": "Descobrir quem causou a overdose de Richard Wright."
+  },
+  {
+   "i": 56,
+   "n": 802,
+   "som": "",
+   "en": "     Suspect: Jagged Jimmy J",
+   "pt": "     Suspeito: Jagged Jimmy J"
+  },
+  {
+   "i": 57,
+   "n": 803,
+   "som": "",
+   "en": "     Suspect: Jules",
+   "pt": "     Suspeito: Jules"
+  },
+  {
+   "i": 58,
+   "n": 804,
+   "som": "",
+   "en": "     Suspect: Lil' Jesus Mordino",
+   "pt": "     Suspeito: Lil' Jesus Mordino"
+  },
+  {
+   "i": 59,
+   "n": 805,
+   "som": "",
+   "en": "     Suspect: Renesco",
+   "pt": "     Suspeito: Renesco"
+  },
+  {
+   "i": 60,
+   "n": 806,
+   "som": "",
+   "en": "Find a way into the Sierra Army Base.",
+   "pt": "Encontrar um jeito de entrar na Base do Exército de Sierra."
+  },
+  {
+   "i": 61,
+   "n": 807,
+   "som": "",
+   "en": "Track down Pretty Boy Lloyd, recover the stolen money, and make an… example of him.",
+   "pt": "Localizar Pretty Boy Lloyd, recuperar o dinheiro roubado e fazer dele... um exemplo."
+  },
+  {
+   "i": 62,
+   "n": 808,
+   "som": "",
+   "en": "Go visit Renesco the Rocketman and collect Mr. Salvatore's tribute of $1000.",
+   "pt": "Visitar Renesco, o \"Rocketman\", e cobrar o tributo de $1000 para o Sr. Salvatore."
+  },
+  {
+   "i": 63,
+   "n": 809,
+   "som": "",
+   "en": "Help guard a secret transaction taking place in the desert.",
+   "pt": "Ajudar a proteger uma transação secreta no deserto."
+  },
+  {
+   "i": 64,
+   "n": 810,
+   "som": "",
+   "en": "Find some endorphin blockers to make a cure for Jet.",
+   "pt": "Achar bloqueadores de endorfina para criar uma cura para o Jet."
+  },
+  {
+   "i": 65,
+   "n": 811,
+   "som": "",
+   "en": "Bust up Wright's still beneath the train station.",
+   "pt": "Destruir o alambique de Wright embaixo da estação de trem."
+  },
+  {
+   "i": 66,
+   "n": 812,
+   "som": "",
+   "en": "Assassinate Westin in NCR without making it look like a murder.",
+   "pt": "Assassinar Westin na NRC sem que pareça assassinato."
+  },
+  {
+   "i": 67,
+   "n": 813,
+   "som": "",
+   "en": "Murder Carlson in NCR.",
+   "pt": "Matar Carlson na NRC."
+  },
+  {
+   "i": 68,
+   "n": 814,
+   "som": "",
+   "en": "Deliver ten Cat's Paw magazines to Miss Kitty.",
+   "pt": "Entregar dez revistas Cat's Paw à Srta. Kitty."
+  },
+  {
+   "i": 69,
+   "n": 815,
+   "som": "",
+   "en": "Deliver a laser pistol to Eldridge.",
+   "pt": "Entregar uma pistola laser a Eldridge."
+  },
+  {
+   "i": 70,
+   "n": 816,
+   "som": "",
+   "en": "Deliver Big Jesus's package to Ramirez at the Stables.",
+   "pt": "Entregar o pacote de Big Jesus a Ramirez nos Stables."
+  },
+  {
+   "i": 71,
+   "n": 817,
+   "som": "",
+   "en": "Collect tribute from the Corsican Brothers.",
+   "pt": "Cobrar o tributo dos Corsican Brothers."
+  },
+  {
+   "i": 72,
+   "n": 818,
+   "som": "",
+   "en": "Assassinate Boss Salvatore for Big Jesus Mordino.",
+   "pt": "Assassinar o chefão Salvatore para Big Jesus Mordino."
+  },
+  {
+   "i": 73,
+   "n": 900,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 74,
+   "n": 1000,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 75,
+   "n": 1100,
+   "som": "",
+   "en": "Retrive Parts/Gain Access to Vault 15.",
+   "pt": "Recuperar peças/Conseguir acesso ao Refúgio 15."
+  },
+  {
+   "i": 76,
+   "n": 1101,
+   "som": "",
+   "en": "\"Take care of Officer Jack\" for Mira.",
+   "pt": "\"Cuidar do Oficial Jack\" para Mira."
+  },
+  {
+   "i": 77,
+   "n": 1102,
+   "som": "",
+   "en": "Complete brahmin drive.",
+   "pt": "Concluir a condução dos brahmin."
+  },
+  {
+   "i": 78,
+   "n": 1103,
+   "som": "",
+   "en": "Retrive papers from Dr Henry.",
+   "pt": "Recuperar os documentos do Dr. Henry."
+  },
+  {
+   "i": 79,
+   "n": 1104,
+   "som": "",
+   "en": "Test mutagenic serum on a super-mutant. Try Broken Hills.",
+   "pt": "Testar o soro mutagênico num supermutante. Tente Broken Hills."
+  },
+  {
+   "i": 80,
+   "n": 1105,
+   "som": "",
+   "en": "Eliminate Mr. Bishop.",
+   "pt": "Eliminar o Sr. Bishop."
+  },
+  {
+   "i": 81,
+   "n": 1106,
+   "som": "",
+   "en": "Deliver Westin's holodisk to Lynette in Vault City.",
+   "pt": "Entregar o holodisco de Westin a Lynette em Vault City."
+  },
+  {
+   "i": 82,
+   "n": 1107,
+   "som": "",
+   "en": "Get the map from the NCR Rangers, for Vortis the slaver.",
+   "pt": "Obter o mapa dos Vigias da NRC para o escravagista Vortis."
+  },
+  {
+   "i": 83,
+   "n": 1108,
+   "som": "",
+   "en": "Free the slaves in the slave pen, for the Rangers.",
+   "pt": "Libertar os escravos do cercado de escravos, para os Vigias."
+  },
+  {
+   "i": 84,
+   "n": 1109,
+   "som": "",
+   "en": "Deliver Hubologist's field report to AHS-9 in San Francisco.",
+   "pt": "Entregar o relatório de campo do hubologista a AHS-9 em San Francisco."
+  },
+  {
+   "i": 85,
+   "n": 1110,
+   "som": "",
+   "en": "Kill Hubologist in NCR for Merk.",
+   "pt": "Matar o hubologista na NRC para Merk."
+  },
+  {
+   "i": 86,
+   "n": 1111,
+   "som": "",
+   "en": "Stop brahmin raids",
+   "pt": "Acabar com os ataques aos brahmin"
+  },
+  {
+   "i": 87,
+   "n": 1200,
+   "som": "",
+   "en": "Fix the Vault 13 computer.",
+   "pt": "Consertar o computador do Refúgio 13."
+  },
+  {
+   "i": 88,
+   "n": 1201,
+   "som": "",
+   "en": "Talk to Goris.",
+   "pt": "Falar com Goris."
+  },
+  {
+   "i": 89,
+   "n": 1300,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 90,
+   "n": 1400,
+   "som": "",
+   "en": "Find out who cut the whore.",
+   "pt": "Descobrir quem cortou a prostituta."
+  },
+  {
+   "i": 91,
+   "n": 1401,
+   "som": "",
+   "en": "Find the excavator chip",
+   "pt": "Encontrar o chip escavador"
+  },
+  {
+   "i": 92,
+   "n": 1402,
+   "som": "",
+   "en": "Break up the bar brawl.",
+   "pt": "Apartar a briga no bar."
+  },
+  {
+   "i": 93,
+   "n": 1403,
+   "som": "",
+   "en": "Kill Frog Morton.",
+   "pt": "Matar Frog Morton."
+  },
+  {
+   "i": 94,
+   "n": 1500,
+   "som": "",
+   "en": "The tanker needs fuel.",
+   "pt": "O navio-tanque precisa de combustível."
+  },
+  {
+   "i": 95,
+   "n": 1501,
+   "som": "",
+   "en": "The navigation computer needs the NavComp part to work.",
+   "pt": "O computador de navegação precisa da peça NavComp para funcionar."
+  },
+  {
+   "i": 96,
+   "n": 1502,
+   "som": "",
+   "en": "You need to use a FOB to access the navigation computer.",
+   "pt": "É preciso um FOB para acessar o computador de navegação."
+  },
+  {
+   "i": 97,
+   "n": 1503,
+   "som": "",
+   "en": "Kill the Shi Emperor.",
+   "pt": "Matar o Imperador dos Shi."
+  },
+  {
+   "i": 98,
+   "n": 1504,
+   "som": "",
+   "en": "The Hubologists need plans for a vertibird from Navarro.",
+   "pt": "Os hubologistas precisam das plantas de um Vertibird de Navarro."
+  },
+  {
+   "i": 99,
+   "n": 1505,
+   "som": "",
+   "en": "Steal the vertibird plans from the Shi.",
+   "pt": "Roubar dos Shi as plantas do Vertibird."
+  },
+  {
+   "i": 100,
+   "n": 1506,
+   "som": "",
+   "en": "The Hubologists need fuel for their spaceship.",
+   "pt": "Os hubologistas precisam de combustível para a nave espacial."
+  },
+  {
+   "i": 101,
+   "n": 1507,
+   "som": "",
+   "en": "Kill Badger so the tanker vagrants will embrace the Hub.",
+   "pt": "Matar Badger para que os vagabundos do navio-tanque se unam ao Hub."
+  },
+  {
+   "i": 102,
+   "n": 1508,
+   "som": "",
+   "en": "Kill the AHS-9.",
+   "pt": "Matar o AHS-9."
+  },
+  {
+   "i": 103,
+   "n": 1509,
+   "som": "",
+   "en": "The Shi need plans for a vertibird from Navarro.",
+   "pt": "Os Shi precisam das plantas de um Vertibird de Navarro."
+  },
+  {
+   "i": 104,
+   "n": 1510,
+   "som": "",
+   "en": "Steal the vertibird plans from the Hubologists.",
+   "pt": "Roubar dos hubologistas as plantas do Vertibird."
+  },
+  {
+   "i": 105,
+   "n": 1511,
+   "som": "",
+   "en": "Find Badger's girlfriend in the hold below the ship.",
+   "pt": "Encontrar a namorada de Badger no porão do navio."
+  },
+  {
+   "i": 106,
+   "n": 1512,
+   "som": "",
+   "en": "The Dragon wants you to take out Lo Pan - hand to hand.",
+   "pt": "The Dragon quer que você acabe com Lo Pan, no mano a mano."
+  },
+  {
+   "i": 107,
+   "n": 1513,
+   "som": "",
+   "en": "Lo Pan wants you to take out the Dragon - hand to hand, if possible.",
+   "pt": "Lo Pan quer que você acabe com The Dragon, no mano a mano, se possível."
+  },
+  {
+   "i": 108,
+   "n": 1514,
+   "som": "",
+   "en": "Get Chip's spleen.",
+   "pt": "Conseguir o baço de Chip."
+  },
+  {
+   "i": 109,
+   "n": 1515,
+   "som": "",
+   "en": "Get some hardened power armor from Crockett.",
+   "pt": "Conseguir uma armadura potente reforçada com Crockett."
+  },
+  {
+   "i": 110,
+   "n": 1516,
+   "som": "",
+   "en": "Get the vertibird plans for the Brotherhood of Steel.",
+   "pt": "Obter as plantas do Vertibird para a Irmandade do Aço."
+  },
+  {
+   "i": 111,
+   "n": 1600,
+   "som": "",
+   "en": "Deal with the deathclaw.",
+   "pt": "Dar um jeito no Destroçador."
+  },
+  {
+   "i": 112,
+   "n": 1601,
+   "som": "",
+   "en": "Fix K9.",
+   "pt": "Consertar o K9."
+  },
+  {
+   "i": 113,
+   "n": 1602,
+   "som": "",
+   "en": "Retrieve the FOB from the base Commander.",
+   "pt": "Pegar o FOB com o Comandante da base."
+  },
+  {
+   "i": 114,
+   "n": 1700,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 115,
+   "n": 1800,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 116,
+   "n": 1900,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 117,
+   "n": 2000,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 118,
+   "n": 2100,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 119,
+   "n": 2200,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 120,
+   "n": 2300,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 121,
+   "n": 2400,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 122,
+   "n": 2500,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 123,
+   "n": 2600,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 124,
+   "n": 2700,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 125,
+   "n": 2800,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 126,
+   "n": 2900,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 127,
+   "n": 3000,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 128,
+   "n": 3100,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 129,
+   "n": 3200,
+   "som": "",
+   "en": "Rescue Chrissy",
+   "pt": "Resgatar Chrissy"
+  },
+  {
+   "i": 130,
+   "n": 3201,
+   "som": "",
+   "en": "Kill Darion",
+   "pt": "Matar Darion"
+  },
+  {
+   "i": 131,
+   "n": 3202,
+   "som": "",
+   "en": "Complete Deal with NCR.",
+   "pt": "Fechar o acordo com a NRC."
+  },
+  {
+   "i": 132,
+   "n": 3203,
+   "som": "",
+   "en": "Give Spy Holodisk to authority in NCR.",
+   "pt": "Entregar o Holodisco do Espião a uma autoridade na NRC."
+  }
+ ]
+}

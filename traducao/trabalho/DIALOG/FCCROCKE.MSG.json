@@ -1,0 +1,607 @@
+{
+ "arquivo": "DIALOG/FCCROCKE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a fairly young, balding scientist. He looks intent on his job.",
+   "pt": "Você vê um cientista bem jovem, ficando careca. Parece concentrado no serviço."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Crocket, the Hubologist scientist.",
+   "pt": "Você vê Crocket, o cientista hubologista."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a relatively young, balding scientist. He seems like a slovenly geek.",
+   "pt": "Você vê um cientista relativamente jovem, ficando careca. Parece um nerd desleixado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Yeah? Whaddya want?",
+   "pt": "Fala? Que que cê quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Agh. Um. Duur.",
+   "pt": "Agh. Hum. Duur."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Dr. Jing sent me. He wants some hardened power armor.",
+   "pt": "O Dr. Jing me mandou. Ele quer uma armadura potente reforçada."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You can upgrade power armor?",
+   "pt": "Você consegue aprimorar armadura potente?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I swear, there are more subhumans running around every single day. Shoo! Shoo!",
+   "pt": "Juro, cada dia tem mais sub-humano correndo por aí. Xô! Xô!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Awww.",
+   "pt": "Aaah."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yeah, I can do that. But what are you willing to trade for it?",
+   "pt": "É, consigo fazer isso. Mas o que você tem pra trocar por isso?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Dr. Jing will probably be willing to sell you fuel for the spaceship.",
+   "pt": "O Dr. Jing provavelmente vai topar vender combustível pra nave espacial."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I can pay for it.",
+   "pt": "Posso pagar."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'll let you live.",
+   "pt": "Deixo você viver."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Nothing. Forget it.",
+   "pt": "Nada. Esquece."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm Crocket. I'm a scientist and fix-it guy. Can I get back to it?",
+   "pt": "Eu sou o Crocket. Sou cientista e faz-tudo. Posso voltar ao serviço?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "No. I have more questions.",
+   "pt": "Não. Tenho mais perguntas."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yeah, sure.",
+   "pt": "Sim, claro."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I develop new technology and I get my share of cultist tail, if you catch my meaning.",
+   "pt": "Eu desenvolvo tecnologia nova e pego a minha cota de rabo de saia da seita, se é que me entende."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "So you're not an Hubologist?",
+   "pt": "Então você não é hubologista?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I got it. I have more questions.",
+   "pt": "Entendi. Tenho mais perguntas."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "No. What do you mean?",
+   "pt": "Não. Como assim?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "What new tech have you developed?",
+   "pt": "Que tecnologia nova você desenvolveu?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Loud and clear. See ya.",
+   "pt": "Alto e claro. Até mais."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Well... I *guess* that'll have to do.  It's a deal. Do you have the armor to be hardened on you?",
+   "pt": "Bom... *acho* que vai ter que servir.  Fechado. A armadura que é pra reforçar está aí com você?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Great. That'll cost you $10,000, straight up, no bartering. I need some new equipment.",
+   "pt": "Ótimo. Vai custar $10.000, na lata, sem pechincha. Preciso de equipamento novo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "$10,000? That's outrageous! I don't have that kind of money!",
+   "pt": "$10.000? Que absurdo! Não tenho esse dinheiro todo!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "All right. Here you go.",
+   "pt": "Tudo bem. Aqui está."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'll get back to you.",
+   "pt": "Depois eu volto a falar com você."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "::he looks amused::\r\nAre you really threatening me for this?",
+   "pt": "::ele parece achar graça:: Você está mesmo me ameaçando por isso?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Yes. Do it or die.",
+   "pt": "Sim. Faça ou morra."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "No, I was just kidding.",
+   "pt": "Não, eu só estava brincando."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Leave it here for a day and I'll do it. Before you go, you ought to know I've only got the material to do this for two sets of armor.",
+   "pt": "Deixe aqui por um dia que eu faço. Antes de ir, é bom saber que só tenho material pra fazer isso em duas armaduras."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Sure thing. I have more questions.",
+   "pt": "Com certeza. Tenho mais perguntas."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I'll be back for the armor.",
+   "pt": "Volto pra buscar a armadura."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I can't very well work my magic on it if you don't have it. Come back when you do.",
+   "pt": "Não dá pra fazer a minha mágica numa coisa que você não tem. Volte quando tiver."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho mais perguntas."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "::he shrugs::\r\nYou want this armor or not? It's $10,000 flat out.",
+   "pt": "::ele dá de ombros:: Quer a armadura ou não? São $10.000 e ponto final."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I'll get back to you.",
+   "pt": "Depois eu volto a falar com você."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Fine. Here.",
+   "pt": "Tá. Aqui."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Highway robbery. No way.",
+   "pt": "Isso é um assalto. De jeito nenhum."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "::he looks into your eyes and decides that you're serious::\r\nDo you have the armor here?",
+   "pt": "::ele olha nos seus olhos e conclui que é sério:: Está com a armadura aí?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "::he looks into your eyes and decides that you're bluffing::\r\nTry it, bucko. You'll have guards down on your ass and you'll never learn how to harden your armor.",
+   "pt": "::ele olha nos seus olhos e conclui que é blefe:: Tenta, bonitão. Vai chover guarda em cima de você, e você nunca vai aprender a reforçar a sua armadura."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Fine. Die, pencil neck.",
+   "pt": "Tá. Morra, pescoço de lápis."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Shit. You called my bluff.",
+   "pt": "Merda. Você pagou pra ver o meu blefe."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Bluffer. I think we'll see what the guards have to say about this.",
+   "pt": "Blefe puro. Vamos ver o que os guardas têm a dizer sobre isto."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Dammit!",
+   "pt": "Droga!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "These guys don't know real science - I help them justify their extravagance in exchange for some downtime with the ladies and a hefty salary.",
+   "pt": "Esse pessoal não sabe o que é ciência de verdade - eu ajudo a justificar as extravagâncias deles em troca de um tempinho com as moças e um salário gordo."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Hmm. I had more questions I wanted to ask.",
+   "pt": "Hmm. Eu tinha mais perguntas que queria fazer."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Not bad at all. See ya.",
+   "pt": "Nada mau. Até mais."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Let's see... I built a nuclear reactor for the spaceship. I created the hardening process for power armor. And I fix things that are broken.",
+   "pt": "Vejamos... construí um reator nuclear pra nave espacial. Criei o processo de reforço de armaduras potentes. E conserto coisas quebradas."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I see. Well, I have more questions.",
+   "pt": "Entendi. Bom, tenho mais perguntas."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Hmm. Gotta go. Bye.",
+   "pt": "Hmm. Tenho que ir. Tchau."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Hey, I got no beef with you. Just don't hurt me.",
+   "pt": "Ei, não tenho nada contra você. Só não me machuque."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I have some questions for you.",
+   "pt": "Tenho umas perguntas pra você."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I'm here for my armor.",
+   "pt": "Vim buscar a minha armadura."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Too late.",
+   "pt": "Tarde demais."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "It's not ready yet. You have to give me time!",
+   "pt": "Ainda não está pronta. Você tem que me dar tempo!"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Fine. I have some questions.",
+   "pt": "Tá. Tenho umas perguntas."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Fine. I'll be back.",
+   "pt": "Tá. Eu volto."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I've got it right here for you. Take it, take it.",
+   "pt": "Está aqui, prontinha pra você. Leve, leve."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Thanks. I have questions.",
+   "pt": "Valeu. Tenho perguntas."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Thanks. NOW you can die.",
+   "pt": "Valeu. AGORA você pode morrer."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I'm out of chemicals for it. Sorry.",
+   "pt": "Acabaram os produtos químicos pra isso. Sinto muito."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Then you can answer me some questions.",
+   "pt": "Então pode responder umas perguntas minhas."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Then you can die.",
+   "pt": "Então pode morrer."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Oh. Damn. Bye.",
+   "pt": "Ah. Droga. Tchau."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "So where's my fuel? You promised me fuel, asshole.",
+   "pt": "E cadê o meu combustível? Você me prometeu combustível, cuzão."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "You'll get it, you'll get it. Now answer some questions.",
+   "pt": "Você vai receber, vai receber. Agora responda umas perguntas."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Yeah, well, I screwed you.",
+   "pt": "É, pois eu te passei a perna."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "And for the last time, too. GUARDS!",
+   "pt": "E pela última vez, ainda por cima. GUARDAS!"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Die, asshole.",
+   "pt": "Morra, cuzão."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Shit. I'm outta here.",
+   "pt": "Merda. Vou dar o fora daqui."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Ok, now what do ya want?",
+   "pt": "Tá, e agora o que que cê quer?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "You ready to pay the $10k this time?",
+   "pt": "Pronto pra pagar os $10 mil desta vez?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Leave it here for a day and I'll do it. Remember though, this is the last set I can make.",
+   "pt": "Deixe aqui por um dia que eu faço. Mas lembre: é a última que consigo fazer."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Hey, I have another suit for you to upgrade.",
+   "pt": "Ei, tenho outra armadura pra você aprimorar."
+  }
+ ]
+}

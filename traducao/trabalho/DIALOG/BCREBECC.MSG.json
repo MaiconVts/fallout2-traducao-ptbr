@@ -1,0 +1,775 @@
+{
+ "arquivo": "DIALOG/BCREBECC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an older woman.",
+   "pt": "Você vê uma mulher mais velha."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Rebecca.",
+   "pt": "Você vê Rebecca."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see an older woman. Although she appears to have lived a hard life, she has not lost any of\r\n her natural beauty.",
+   "pt": "Você vê uma mulher mais velha. Apesar de parecer ter levado uma vida dura, ela não perdeu nada da beleza natural."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hi, I'm Rebecca. Can we talk privately, please?",
+   "pt": "Oi, eu sou a Rebecca. A gente pode conversar em particular, por favor?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What talk about?",
+   "pt": "Conversar o quê?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Why need talk private?",
+   "pt": "Por que precisar falar escondido?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "No. Me leave.",
+   "pt": "Não. Eu ir."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sorry, not interested.",
+   "pt": "Foi mal, não tenho interesse."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What do you want to talk to me about?",
+   "pt": "Sobre o que você quer falar comigo?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Sure, where can we go for privacy?",
+   "pt": "Claro, onde podemos ter privacidade?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Why the need for privacy?",
+   "pt": "Por que precisa de privacidade?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "(whispering) My daughter is missing and I need help finding her. I can't talk about it here,\r\n though. Can we go somewhere private?",
+   "pt": "(sussurrando) Minha filha sumiu e eu preciso de ajuda pra encontrá-la. Mas não posso falar disso aqui. Podemos ir a um lugar reservado?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Why need talk private?",
+   "pt": "Por que precisar falar escondido?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No, me go.",
+   "pt": "Não, eu ir."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "All right, let's go.",
+   "pt": "Tudo bem, vamos."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Why the need for privacy?",
+   "pt": "Por que precisa de privacidade?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "No thanks, I don't want to get involved.",
+   "pt": "Não, valeu, não quero me envolver."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "(whispering) You may think I'm crazy but I get the feeling I'm being watched all the time. It's\r\n rather disturbing, and I'm a bit on edge because of it.",
+   "pt": "(sussurrando) Você pode achar que sou louca, mas tenho a sensação de que me vigiam o tempo todo. É bem perturbador, e estou meio nervosa por causa disso."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Okay, we go private.",
+   "pt": "Tá, nós ir escondido."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "No time for sicky in head.",
+   "pt": "Não ter tempo pra doente da cabeça."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "All right; where can we go to talk?",
+   "pt": "Tudo bem; onde podemos conversar?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Sorry, I don't like the sound of this.",
+   "pt": "Foi mal, não estou gostando nada disso."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Thanks; we can go to my tent.",
+   "pt": "Obrigada; podemos ir até a minha barraca."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "We should be able to talk here.",
+   "pt": "Aqui a gente deve poder conversar."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Okay, what problem?",
+   "pt": "Tá, qual problema?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Me got questions first.",
+   "pt": "Eu ter pergunta antes."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Okay, so what's so important?",
+   "pt": "Tá, o que é tão importante?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I have some questions for you, first.",
+   "pt": "Antes, tenho umas perguntas pra você."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I have a daughter named Chrissy who's a bit of a tomboy. She likes to run around, explore,\r\n and pretty much stick her nose into things. Chrissy's a good kid, though. She doesn't\r\n cause trouble, she's always home on time and she's shown herself to be a very responsible young lady.\r\n I let her do as she pleases most of the time. Last week Chrissy didn't come home. I've asked\r\n around, and nobody's seen or heard from her. I tried to find her myself, but Zeke, he's... sort of the\r\n mayor here... stopped me. He said it wasn't safe for me to go out looking on my own; he'd have some of\r\n his men do it. They couldn't find her, either, and said that maybe the slavers got her.",
+   "pt": "Eu tenho uma filha chamada Chrissy que é meio moleca. Ela gosta de correr por aí, explorar e meter o nariz em tudo. Mas a Chrissy é uma boa menina. Não arruma confusão, sempre chega em casa na hora e já mostrou que é uma moça muito responsável. Na maior parte do tempo, deixo ela fazer o que quiser. Semana passada a Chrissy não voltou pra casa. Saí perguntando, e ninguém a viu nem ouviu falar dela. Tentei procurar por conta própria, mas o Zeke, que é... tipo o prefeito daqui... me impediu. Disse que não era seguro eu sair procurando sozinha; que ia mandar alguns homens dele. Eles também não a encontraram, e disseram que talvez os escravagistas tenham pegado ela."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "No, not get involved.",
+   "pt": "Não, não me meter."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Need think before decide.",
+   "pt": "Precisar pensar antes de decidir."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Ok, me seem be hero type lately.",
+   "pt": "Tá, eu parecer tipo herói ultimamente."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Sorry, not interested.",
+   "pt": "Foi mal, não tenho interesse."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I need to think about this.",
+   "pt": "Preciso pensar nisso."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "All right, Rebecca. I'll try to help you.",
+   "pt": "Tudo bem, Rebecca. Vou tentar ajudar você."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "If I help you, what's in it for me?",
+   "pt": "Se eu ajudar você, o que eu ganho com isso?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What do you want to know?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "What go on here?",
+   "pt": "Que acontecer aqui?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Who boss?",
+   "pt": "Quem chefe?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Me try find Vault 13. You know where is?",
+   "pt": "Eu tentar achar Refúgio 13. Você saber onde ser?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Tell about vault.",
+   "pt": "Contar do refúgio."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Tell about Darion.",
+   "pt": "Contar de Darion."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Thanks. We talk you problem?",
+   "pt": "Valeu. Nós falar problema seu?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "What's going on around here?",
+   "pt": "O que está acontecendo por aqui?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Who's in charge around here?",
+   "pt": "Quem manda por aqui?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I'm looking for Vault 13. Do you know anything about it?",
+   "pt": "Estou procurando o Refúgio 13. Sabe alguma coisa sobre ele?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Tell me about the vault.",
+   "pt": "Me fala sobre o refúgio."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "So tell me about Darion.",
+   "pt": "Então me fala sobre o Darion."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Thanks Rebecca. Let's talk about your problem now.",
+   "pt": "Valeu, Rebecca. Agora vamos falar do seu problema."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "We call this place the 'Squat' because it was settled by the homeless of many cities. It's not\r\n much, but it's all we have. To the west is a city called the NCR. They've known about us for quite some\r\n time, and never offered us any kind of help or hindrance. Now, they are suddenly claiming this area as their\r\n ancestral home, and they want it back.",
+   "pt": "A gente chama este lugar de 'Squat' porque quem se instalou aqui foi gente sem teto de várias cidades. Não é grande coisa, mas é tudo o que temos. A oeste fica uma cidade chamada NRC. Eles sabem da gente há um bom tempo e nunca ofereceram nem ajuda nem atrapalharam. Agora, de repente, dizem que esta área é a terra ancestral deles e querem ela de volta."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "What here they want?",
+   "pt": "Que eles querer aqui?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "What is here that they want so badly?",
+   "pt": "O que tem aqui que eles querem tanto?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Well... there is a vault here; I think it's number 15. They want to loot it for any of the old\r\n technology that may still be there.",
+   "pt": "Bom... tem um refúgio aqui; acho que é o número 15. Eles querem saquear a tecnologia antiga que talvez ainda esteja lá."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Ah. Me understand.",
+   "pt": "Ah. Eu entender."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I knew there had to be something here other than the waste-of-flesh inhabitants.",
+   "pt": "Eu sabia que tinha de haver alguma coisa aqui além desses moradores que só gastam ar."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Got it.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "That explains a lot. You've been very helpful. I need to ask some more questions, though.",
+   "pt": "Isso explica muita coisa. Você ajudou bastante. Mas preciso fazer mais umas perguntas."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "That would be Zeke. He runs everything up here. You can find him in the building over there.\r\n ::points north-east::",
+   "pt": "Esse é o Zeke. Ele manda em tudo aqui em cima. Você pode encontrá-lo naquele prédio ali. ::aponta para o nordeste::"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Thanks. Ask more.",
+   "pt": "Valeu. Perguntar mais."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Thank you. I need to ask you some more questions.",
+   "pt": "Valeu mesmo. Preciso fazer mais umas perguntas."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I'm sorry, I have no idea. I would ask about it in NCR. They've taken a great interest in\r\n vaults lately.",
+   "pt": "Sinto muito, não faço ideia. Eu perguntaria sobre isso em NRC. Ultimamente eles têm se interessado muito por refúgios."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Okay, me do.",
+   "pt": "Tá, eu fazer."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "All right, I will.",
+   "pt": "Tudo bem, vou fazer isso."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Well... we're not supposed to talk about it, but since I need your help... The vault is being\r\n repaired by Darion. He's our benefactor. When it's fully functional, we're all supposed to move in\r\n where we'll be safe from raiders, slavers, and such. So far he has the food and water systems up, but\r\n that's about it.",
+   "pt": "Bom... a gente não deveria falar disso, mas já que preciso da sua ajuda... O refúgio está sendo consertado pelo Darion. Ele é o nosso benfeitor. Quando estiver totalmente funcionando, todos nós vamos nos mudar pra lá, onde vamos ficar a salvo de invasores, escravagistas e coisas do tipo. Até agora ele fez funcionar os sistemas de comida e água, mas é só isso."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Me see. Need know more.",
+   "pt": "Eu entender. Precisar saber mais."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I need to know more.",
+   "pt": "Preciso saber mais."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "There's not much to say, really. Darion keeps to himself and never leaves the vault. If he has\r\n anything to say, he says it through Zeke. I've only met him once, and he seemed like a nice guy.",
+   "pt": "Não tem muito o que dizer, na verdade. O Darion fica na dele e nunca sai do refúgio. Se tem algo a dizer, ele manda o recado pelo Zeke. Só encontrei com ele uma vez, e ele pareceu um cara legal."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Nice guys finish last. I wonder what he's up to?",
+   "pt": "Gente boazinha acaba por último. O que será que ele está tramando?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "That's okay. You are very helpful.",
+   "pt": "Tudo bem. Você ajudou muito."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I have nothing to give you other than my undying gratitude.",
+   "pt": "Não tenho nada pra dar a você além da minha gratidão eterna."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "That's more than enough. I'll help you.",
+   "pt": "Isso é mais que suficiente. Vou ajudar você."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "It'll take more than that to buy my help.",
+   "pt": "Vai precisar de mais que isso pra comprar a minha ajuda."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "What the hell, I'll help you.",
+   "pt": "Que se dane, vou ajudar você."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Thank you so much. I'll never be able to repay you for this. I'll wait here until you bring...\r\n Hey, there was someone outside listening to us! I saw their shadow on the tent wall. They just ran off\r\n that way! ::points north-east:: They must have heard everything!",
+   "pt": "Muito, muito obrigada. Nunca vou conseguir retribuir. Vou esperar aqui até você trazer... Ei, tinha alguém lá fora escutando a gente! Eu vi a sombra na lona da barraca. Saíram correndo pra lá! ::aponta para o nordeste:: Devem ter ouvido tudo!"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Me stop, no get away!",
+   "pt": "Eu parar, não deixar fugir!"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "You no worry, me find girl.",
+   "pt": "Você não preocupar, eu achar menina."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Ooops.",
+   "pt": "Ops."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I'll try and stop them.",
+   "pt": "Vou tentar detê-los."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "They won't stop me from finding your daughter.",
+   "pt": "Eles não vão me impedir de encontrar a sua filha."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Oh well. Shit happens.",
+   "pt": "Ah, fazer o quê. Merdas acontecem."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Please, just go away.",
+   "pt": "Por favor, vai embora."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Have you thought things through?",
+   "pt": "Você pensou bem em tudo?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Me ask questions.",
+   "pt": "Eu fazer pergunta."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "No, still think.",
+   "pt": "Não, ainda pensar."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "No, I'm still considering everything.",
+   "pt": "Não, ainda estou pensando em tudo."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "I want to ask you some questions.",
+   "pt": "Quero fazer umas perguntas."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Have you changed your mind? Will you help me?",
+   "pt": "Mudou de ideia? Vai me ajudar?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Sorry, no.",
+   "pt": "Foi mal, não."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Me help.",
+   "pt": "Eu ajudar."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Yes, I'll help you.",
+   "pt": "Sim, vou ajudar você."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "You must be the person who saved my daughter. I can never repay you for your kindness.Thank you.\r\n Please wait here, I need to talk to Chrissy and then I'd like to talk to you.",
+   "pt": "Você deve ser a pessoa que salvou minha filha. Nunca vou conseguir retribuir a sua bondade. Obrigada. Por favor, espere aqui, preciso falar com a Chrissy e depois quero conversar com você."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "You saved my daughter. I can never repay you for your kindness. Thank you.\r\n Please wait here, I need to talk to Chrissy and then I'd like to talk to you.",
+   "pt": "Você salvou minha filha. Nunca vou conseguir retribuir a sua bondade. Obrigada. Por favor, espere aqui, preciso falar com a Chrissy e depois quero conversar com você."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "My daughter has told me everything. I find it hard to believe that Darion is such a monster\r\n after all he's been doing for us. And to think, we've been helping him hide his operations as a raider.\r\n I can guarantee you we won't stand for it any longer. I've already talked to Zeke, and he wants to see\r\n you. You should go see him now.",
+   "pt": "Minha filha me contou tudo. É difícil acreditar que o Darion seja um monstro desses depois de tudo o que ele vem fazendo por nós. E pensar que a gente vinha ajudando ele a esconder as operações dele como invasor. Posso garantir que não vamos mais aceitar isso. Já falei com o Zeke, e ele quer ver você. É bom ir até ele agora."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "I find it hard to believe that Darion is such a monster after all he's been doing for us. And to\r\n think, we've been helping him hide his operations as a raider. I can guarantee you we won't stand for\r\n it any longer. I'll talk to Zeke and explain everything. I'm sure he'll want to see you. You should go\r\n talk to him later.",
+   "pt": "É difícil acreditar que o Darion seja um monstro desses depois de tudo o que ele vem fazendo por nós. E pensar que a gente vinha ajudando ele a esconder as operações dele como invasor. Posso garantir que não vamos mais aceitar isso. Vou falar com o Zeke e explicar tudo. Tenho certeza de que ele vai querer ver você. Vá conversar com ele mais tarde."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Obrigada."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "I hope you find Chrissy soon.",
+   "pt": "Espero que você encontre a Chrissy logo."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Me looking.",
+   "pt": "Eu procurar."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I'll continue to search for her.",
+   "pt": "Vou continuar procurando por ela."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Thanks for everything you've done for me.",
+   "pt": "Obrigada por tudo o que você fez por mim."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "I can't explain why, but I don't believe the slavers took her. I've an uneasy feeling that\r\n something else is going on. And then there's this feeling that I'm being followed. I've had it ever\r\n since I talked to Zeke about Chrissy. I need someone to help me find my daughter. Will you help me,\r\n please?",
+   "pt": "Não sei explicar por quê, mas não acredito que os escravagistas a tenham levado. Tenho um pressentimento ruim de que tem outra coisa acontecendo. E ainda tem essa sensação de estar sendo seguida. Estou com ela desde que falei com o Zeke sobre a Chrissy. Preciso de alguém que me ajude a encontrar minha filha. Você me ajuda, por favor?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "They keep sending people here to try and talk us out of our home, but they don't understand\r\n that we have nowhere else to go. We don't have the skills necessary to survive on our own if we leave\r\n here.",
+   "pt": "Eles vivem mandando gente pra cá pra tentar nos convencer a largar nosso lar, mas não entendem que não temos pra onde ir. Não temos as habilidades necessárias pra sobreviver por conta própria se sairmos daqui."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "You know, it's kind of funny that they managed to get something that complex fixed, but not the\r\n lights. The damn place is lit by torches. Anyway, Darion doesn't want anyone to know what's going on\r\n with the vault. He's afraid that someone will take it all away from us if they find out. So, we're told\r\n to drive off anyone who shows up here -- especially the NCR.",
+   "pt": "Sabe, é até engraçado eles conseguirem consertar uma coisa tão complicada, mas não as luzes. O maldito lugar é iluminado por tochas. Enfim, o Darion não quer que ninguém saiba o que está acontecendo com o refúgio. Ele tem medo de que tirem tudo de nós se descobrirem. Então nos mandam enxotar qualquer um que apareça aqui -- principalmente o pessoal da NRC."
+  }
+ ]
+}

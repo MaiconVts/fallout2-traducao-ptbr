@@ -1,0 +1,9740 @@
+[
+ {
+  "arquivo": "ART/INTRFACE/BURST.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   49,
+   11
+  ],
+  "en": "BURST",
+  "pt": "RAJADA",
+  "modo": "transp",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/KICK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   34,
+   11
+  ],
+  "en": "KICK",
+  "pt": "CHUTE",
+  "modo": "transp",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/PUNCH.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   54,
+   11
+  ],
+  "en": "PUNCH",
+  "pt": "SOCO",
+  "modo": "transp",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/RELOAD.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   53,
+   11
+  ],
+  "en": "RELOAD",
+  "pt": "RECARGA",
+  "modo": "transp",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/SINGLE.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   52,
+   11
+  ],
+  "en": "SINGLE",
+  "pt": "TIRO",
+  "modo": "transp",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/SWING.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   50,
+   11
+  ],
+  "en": "SWING",
+  "pt": "GOLPE",
+  "modo": "transp",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/THROW.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   56,
+   12
+  ],
+  "en": "THROW",
+  "pt": "LANÇAR",
+  "modo": "transp",
+  "alinhar": "esq",
+  "altura": 9,
+  "dy": -2
+ },
+ {
+  "arquivo": "ART/INTRFACE/THRUST.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   59,
+   11
+  ],
+  "en": "THRUST",
+  "pt": "ESTOCADA",
+  "modo": "transp",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/UNARMED.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   68,
+   12
+  ],
+  "en": "UNARMED",
+  "pt": "DESARMADO",
+  "modo": "transp",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/USEON.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   64,
+   12
+  ],
+  "en": "USE ON",
+  "pt": "USAR EM",
+  "modo": "transp",
+  "alinhar": "esq",
+  "tela": 64
+ },
+ {
+  "arquivo": "ART/INTRFACE/USET.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   38,
+   12
+  ],
+  "en": "USE",
+  "pt": "USAR",
+  "modo": "transp",
+  "alinhar": "esq",
+  "tela": 38
+ },
+ {
+  "arquivo": "ART/INTRFACE/IFACE.FRM",
+  "quadro": 0,
+  "caixa": [
+   388,
+   37,
+   58,
+   13
+  ],
+  "en": "BURST",
+  "pt": "RAJADA",
+  "modo": "escuro",
+  "limiar": 140,
+  "fonte": "negrito"
+ },
+ {
+  "arquivo": "ART/INTRFACE/IFACE.FRM",
+  "quadro": 0,
+  "caixa": [
+   275,
+   69,
+   58,
+   13
+  ],
+  "en": "SINGLE",
+  "pt": "TIRO",
+  "modo": "escuro",
+  "limiar": 140,
+  "fonte": "negrito",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/HR_IFACE_800.FRM",
+  "quadro": 0,
+  "caixa": [
+   548,
+   37,
+   58,
+   13
+  ],
+  "en": "BURST",
+  "pt": "RAJADA",
+  "modo": "escuro",
+  "limiar": 140,
+  "fonte": "negrito"
+ },
+ {
+  "arquivo": "ART/INTRFACE/HR_IFACE_800.FRM",
+  "quadro": 0,
+  "caixa": [
+   435,
+   69,
+   58,
+   13
+  ],
+  "en": "SINGLE",
+  "pt": "TIRO",
+  "modo": "escuro",
+  "limiar": 140,
+  "fonte": "negrito",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_DONE1.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   6,
+   74,
+   30
+  ],
+  "en": "DONE",
+  "pt": "PRONTO",
+  "largura_max": 64
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_DONE2.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   6,
+   74,
+   30
+  ],
+  "en": "DONE",
+  "pt": "PRONTO",
+  "largura_max": 64
+ },
+ {
+  "arquivo": "ART/INTRFACE/ENDCMBTD.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   3,
+   36,
+   15
+  ],
+  "en": "CMBT",
+  "pt": "COMB"
+ },
+ {
+  "arquivo": "ART/INTRFACE/ENDCMBTU.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   3,
+   36,
+   15
+  ],
+  "en": "CMBT",
+  "pt": "COMB"
+ },
+ {
+  "arquivo": "ART/INTRFACE/ENDTURND.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   2,
+   36,
+   17
+  ],
+  "en": "TURN",
+  "pt": "TURNO"
+ },
+ {
+  "arquivo": "ART/INTRFACE/ENDTURNU.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   2,
+   36,
+   17
+  ],
+  "en": "TURN",
+  "pt": "TURNO"
+ },
+ {
+  "arquivo": "ART/INTRFACE/PICKCHAR.FRM",
+  "quadro": 0,
+  "caixa": [
+   119,
+   317,
+   150,
+   23
+  ],
+  "en": "TAKE",
+  "pt": "ESCOLHER",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/PICKCHAR.FRM",
+  "quadro": 0,
+  "caixa": [
+   473,
+   313,
+   104,
+   23
+  ],
+  "en": "MODIFY",
+  "pt": "MODIFICAR",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/PICKCHAR.FRM",
+  "quadro": 0,
+  "caixa": [
+   62,
+   348,
+   506,
+   39
+  ],
+  "en": "CHARACTER SELECTION",
+  "pt": "SELEÇÃO DE PERSONAGEM"
+ },
+ {
+  "arquivo": "ART/INTRFACE/PICKCHAR.FRM",
+  "quadro": 0,
+  "caixa": [
+   115,
+   422,
+   247,
+   23
+  ],
+  "en": "CREATE CHARACTER",
+  "pt": "CRIAR PERSONAGEM",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/PICKCHAR.FRM",
+  "quadro": 0,
+  "caixa": [
+   494,
+   420,
+   84,
+   22
+  ],
+  "en": "BACK",
+  "pt": "VOLTAR",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTRCRTE.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   37,
+   52,
+   26
+  ],
+  "en": "ST-",
+  "pt": "FOR-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTRCRTE.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   70,
+   52,
+   26
+  ],
+  "en": "PE-",
+  "pt": "PER-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTRCRTE.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   103,
+   52,
+   26
+  ],
+  "en": "EN-",
+  "pt": "RES-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTRCRTE.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   136,
+   52,
+   26
+  ],
+  "en": "CH-",
+  "pt": "CAR-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTRCRTE.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   170,
+   52,
+   26
+  ],
+  "en": "IN-",
+  "pt": "INT-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTRCRTE.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   200,
+   52,
+   28
+  ],
+  "en": "AG-",
+  "pt": "AGI-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTRCRTE.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   235,
+   52,
+   26
+  ],
+  "en": "LK-",
+  "pt": "SOR-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTREDT.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   37,
+   52,
+   26
+  ],
+  "en": "ST-",
+  "pt": "FOR-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTREDT.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   70,
+   52,
+   26
+  ],
+  "en": "PE-",
+  "pt": "PER-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTREDT.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   103,
+   52,
+   26
+  ],
+  "en": "EN-",
+  "pt": "RES-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTREDT.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   136,
+   52,
+   26
+  ],
+  "en": "CH-",
+  "pt": "CAR-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTREDT.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   170,
+   52,
+   26
+  ],
+  "en": "IN-",
+  "pt": "INT-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTREDT.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   200,
+   52,
+   28
+  ],
+  "en": "AG-",
+  "pt": "AGI-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/EDTREDT.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   235,
+   52,
+   26
+  ],
+  "en": "LK-",
+  "pt": "SOR-",
+  "alinhar": "dir",
+  "largura_max": 48
+ },
+ {
+  "arquivo": "ART/INTRFACE/PIP.FRM",
+  "quadro": 0,
+  "caixa": [
+   70,
+   393,
+   92,
+   17
+  ],
+  "en": "AUTOMAPS",
+  "pt": "AUTOMAPAS",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/PIP.FRM",
+  "quadro": 0,
+  "caixa": [
+   70,
+   419,
+   92,
+   17
+  ],
+  "en": "ARCHIVES",
+  "pt": "ARQUIVOS",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/PIP.FRM",
+  "quadro": 0,
+  "caixa": [
+   70,
+   446,
+   60,
+   17
+  ],
+  "en": "CLOSE",
+  "pt": "FECHAR",
+  "alinhar": "esq"
+ },
+ {
+  "arquivo": "ART/INTRFACE/REVIEW.FRM",
+  "quadro": 0,
+  "caixa": [
+   505,
+   291,
+   75,
+   16
+  ],
+  "en": "KEEP CLEAR",
+  "pt": "MANTENHA LIVRE"
+ },
+ {
+  "arquivo": "ART/INTRFACE/REVIEW.FRM",
+  "quadro": 0,
+  "caixa": [
+   511,
+   406,
+   72,
+   25
+  ],
+  "en": "DONE",
+  "pt": "PRONTO"
+ },
+ {
+  "arquivo": "ART/INTRFACE/ABOUT.FRM",
+  "quadro": 0,
+  "caixa": [
+   570,
+   14,
+   58,
+   21
+  ],
+  "en": "BARTER",
+  "pt": "NEGOCIAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/ABOUT.FRM",
+  "quadro": 0,
+  "caixa": [
+   579,
+   68,
+   50,
+   20
+  ],
+  "en": "TALK",
+  "pt": "FALAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/BARTER.FRM",
+  "quadro": 0,
+  "caixa": [
+   23,
+   138,
+   50,
+   18
+  ],
+  "en": "OFFER",
+  "pt": "OFERTA"
+ },
+ {
+  "arquivo": "ART/INTRFACE/BARTER.FRM",
+  "quadro": 0,
+  "caixa": [
+   570,
+   137,
+   44,
+   20
+  ],
+  "en": "TALK",
+  "pt": "FALAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_TALK.FRM",
+  "quadro": 0,
+  "caixa": [
+   12,
+   128,
+   56,
+   18
+  ],
+  "en": "REVIEW",
+  "pt": "REVISAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_TALK.FRM",
+  "quadro": 0,
+  "caixa": [
+   570,
+   10,
+   58,
+   22
+  ],
+  "en": "BARTER",
+  "pt": "NEGOCIAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_TALK.FRM",
+  "quadro": 0,
+  "caixa": [
+   569,
+   69,
+   60,
+   17
+  ],
+  "en": "TELL ME",
+  "pt": "ME FALE"
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_TALK.FRM",
+  "quadro": 0,
+  "caixa": [
+   574,
+   87,
+   51,
+   17
+  ],
+  "en": "ABOUT",
+  "pt": "SOBRE"
+ },
+ {
+  "arquivo": "ART/INTRFACE/INVBOX.FRM",
+  "quadro": 0,
+  "caixa": [
+   166,
+   157,
+   59,
+   16
+  ],
+  "en": "ARMOR",
+  "pt": "ARMADURA"
+ },
+ {
+  "arquivo": "ART/INTRFACE/INVBOX.FRM",
+  "quadro": 0,
+  "caixa": [
+   366,
+   327,
+   62,
+   19
+  ],
+  "en": "DONE",
+  "pt": "PRONTO"
+ },
+ {
+  "arquivo": "ART/INTRFACE/MOVEMULT.FRM",
+  "quadro": 0,
+  "caixa": [
+   47,
+   129,
+   48,
+   16
+  ],
+  "en": "DONE",
+  "pt": "PRONTO"
+ },
+ {
+  "arquivo": "ART/INTRFACE/MOVEMULT.FRM",
+  "quadro": 0,
+  "caixa": [
+   167,
+   126,
+   78,
+   19
+  ],
+  "en": "CANCEL",
+  "pt": "CANCELAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/MONTHS.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   15,
+   29,
+   14
+  ],
+  "en": "FEB",
+  "pt": "FEV",
+  "modo": "claro",
+  "limiar": 330,
+  "fonte": "negrito"
+ },
+ {
+  "arquivo": "ART/INTRFACE/MONTHS.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   45,
+   29,
+   14
+  ],
+  "en": "APR",
+  "pt": "ABR",
+  "modo": "claro",
+  "limiar": 330,
+  "fonte": "negrito"
+ },
+ {
+  "arquivo": "ART/INTRFACE/MONTHS.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   60,
+   29,
+   14
+  ],
+  "en": "MAY",
+  "pt": "MAI",
+  "modo": "claro",
+  "limiar": 330,
+  "fonte": "negrito"
+ },
+ {
+  "arquivo": "ART/INTRFACE/MONTHS.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   105,
+   29,
+   14
+  ],
+  "en": "AUG",
+  "pt": "AGO",
+  "modo": "claro",
+  "limiar": 330,
+  "fonte": "negrito"
+ },
+ {
+  "arquivo": "ART/INTRFACE/MONTHS.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   120,
+   29,
+   14
+  ],
+  "en": "SEP",
+  "pt": "SET",
+  "modo": "claro",
+  "limiar": 330,
+  "fonte": "negrito"
+ },
+ {
+  "arquivo": "ART/INTRFACE/MONTHS.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   135,
+   29,
+   14
+  ],
+  "en": "OCT",
+  "pt": "OUT",
+  "modo": "claro",
+  "limiar": 330,
+  "fonte": "negrito"
+ },
+ {
+  "arquivo": "ART/INTRFACE/MONTHS.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   165,
+   29,
+   14
+  ],
+  "en": "DEC",
+  "pt": "DEZ",
+  "modo": "claro",
+  "limiar": 330,
+  "fonte": "negrito"
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPLABS.FRM",
+  "quadro": 0,
+  "caixa": [
+   2,
+   0,
+   78,
+   17
+  ],
+  "en": "VAULT 13",
+  "pt": "REFÚGIO 13",
+  "modo": "claro",
+  "limiar": 400,
+  "fonte": "bahn"
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPLABS.FRM",
+  "quadro": 0,
+  "caixa": [
+   2,
+   18,
+   78,
+   17
+  ],
+  "en": "VAULT 15",
+  "pt": "REFÚGIO 15",
+  "modo": "claro",
+  "limiar": 400,
+  "fonte": "bahn"
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPLABS.FRM",
+  "quadro": 0,
+  "caixa": [
+   2,
+   72,
+   78,
+   17
+  ],
+  "en": "RAIDERS",
+  "pt": "INVASORES",
+  "modo": "claro",
+  "limiar": 400,
+  "fonte": "bahn"
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPLABS.FRM",
+  "quadro": 0,
+  "caixa": [
+   2,
+   108,
+   78,
+   17
+  ],
+  "en": "THE HUB",
+  "pt": "O HUB",
+  "modo": "claro",
+  "limiar": 400,
+  "fonte": "bahn"
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPLABS.FRM",
+  "quadro": 0,
+  "caixa": [
+   2,
+   126,
+   78,
+   17
+  ],
+  "en": "BROTHERHOOD",
+  "pt": "IRMANDADE",
+  "modo": "claro",
+  "limiar": 400,
+  "fonte": "bahn",
+  "largura_max": 70
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPLABS.FRM",
+  "quadro": 0,
+  "caixa": [
+   2,
+   144,
+   78,
+   17
+  ],
+  "en": "MILITARY BASE",
+  "pt": "BASE MILITAR",
+  "modo": "claro",
+  "limiar": 400,
+  "fonte": "bahn",
+  "largura_max": 72
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPLABS.FRM",
+  "quadro": 0,
+  "caixa": [
+   2,
+   162,
+   78,
+   17
+  ],
+  "en": "THE GLOW",
+  "pt": "O GLOW",
+  "modo": "claro",
+  "limiar": 400,
+  "fonte": "bahn"
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPLABS.FRM",
+  "quadro": 0,
+  "caixa": [
+   2,
+   198,
+   78,
+   17
+  ],
+  "en": "CATHEDRAL",
+  "pt": "CATEDRAL",
+  "modo": "claro",
+  "limiar": 400,
+  "fonte": "bahn"
+ },
+ {
+  "arquivo": "ART/SCENERY/CARVSIGN.FRM",
+  "quadro": 0,
+  "caixa": [
+   5,
+   18,
+   50,
+   34
+  ],
+  "en": "Caravan Office",
+  "pt": "Caravanas",
+  "inclina": -0.25,
+  "modo": "escuro",
+  "limiar": 110,
+  "fonte": "C:/Windows/Fonts/timesbd.ttf",
+  "linha": "claro",
+  "pct": 0.5,
+  "altura": 13,
+  "dy": -10,
+  "tinta": [
+   10,
+   10,
+   6
+  ],
+  "espessura": 110,
+  "largura_max": 43
+ },
+ {
+  "arquivo": "ART/INTRFACE/IFACE.FRM",
+  "quadro": 0,
+  "caixa": [
+   477,
+   27,
+   26,
+   11
+  ],
+  "en": "HP",
+  "pt": "PV",
+  "modo": "claro",
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/INTRFACE/IFACE.FRM",
+  "quadro": 0,
+  "caixa": [
+   477,
+   63,
+   26,
+   11
+  ],
+  "en": "AC",
+  "pt": "CA",
+  "modo": "claro",
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/INTRFACE/IFACE.FRM",
+  "quadro": 0,
+  "caixa": [
+   532,
+   62,
+   31,
+   12
+  ],
+  "en": "CHA",
+  "pt": "FIC",
+  "modo": "claro",
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/INTRFACE/HR_IFACE_800.FRM",
+  "quadro": 0,
+  "caixa": [
+   637,
+   27,
+   26,
+   11
+  ],
+  "en": "HP",
+  "pt": "PV",
+  "modo": "claro",
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/INTRFACE/HR_IFACE_800.FRM",
+  "quadro": 0,
+  "caixa": [
+   637,
+   63,
+   26,
+   11
+  ],
+  "en": "AC",
+  "pt": "CA",
+  "modo": "claro",
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/INTRFACE/HR_IFACE_800.FRM",
+  "quadro": 0,
+  "caixa": [
+   692,
+   62,
+   31,
+   12
+  ],
+  "en": "CHA",
+  "pt": "FIC",
+  "modo": "claro",
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/INTRFACE/CHAUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   5,
+   3,
+   31,
+   12
+  ],
+  "en": "CHA",
+  "pt": "FIC",
+  "modo": "claro",
+  "limiar": 230
+ },
+ {
+  "arquivo": "ART/INTRFACE/LOOT.FRM",
+  "quadro": 0,
+  "caixa": [
+   405,
+   329,
+   64,
+   19
+  ],
+  "en": "DONE",
+  "pt": "PRONTO"
+ },
+ {
+  "arquivo": "ART/INTRFACE/SPUNCH.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   112,
+   12
+  ],
+  "en": "STRONG PUNCH",
+  "pt": "SOCO FORTE",
+  "modo": "transp",
+  "tela": 112,
+  "largura_max": 112
+ },
+ {
+  "arquivo": "ART/INTRFACE/HAMPNCH.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   110,
+   11
+  ],
+  "en": "HAMMER PUNCH",
+  "pt": "SOCO MARTELO",
+  "modo": "transp",
+  "tela": 110,
+  "largura_max": 110
+ },
+ {
+  "arquivo": "ART/INTRFACE/CM_HYMKR.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   72,
+   11
+  ],
+  "en": "HAYMAKER",
+  "pt": "CRUZADO",
+  "modo": "transp",
+  "tela": 72,
+  "largura_max": 72
+ },
+ {
+  "arquivo": "ART/INTRFACE/CM_PLMST.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   114,
+   11
+  ],
+  "en": "PALM STRIKE",
+  "pt": "GOLPE DE PALMA",
+  "modo": "transp",
+  "tela": 114,
+  "largura_max": 114
+ },
+ {
+  "arquivo": "ART/INTRFACE/CM_PSTRK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   120,
+   11
+  ],
+  "en": "PIERCING STRIKE",
+  "pt": "GOLPE PERFURANTE",
+  "modo": "transp",
+  "tela": 120,
+  "largura_max": 120
+ },
+ {
+  "arquivo": "ART/INTRFACE/SKICK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   100,
+   12
+  ],
+  "en": "STRONG KICK",
+  "pt": "CHUTE FORTE",
+  "modo": "transp",
+  "tela": 100,
+  "largura_max": 100
+ },
+ {
+  "arquivo": "ART/INTRFACE/SNAPKICK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   101,
+   11
+  ],
+  "en": "SNAP KICK",
+  "pt": "CHUTE RÁPIDO",
+  "modo": "transp",
+  "tela": 101,
+  "largura_max": 101,
+  "altura": 8
+ },
+ {
+  "arquivo": "ART/INTRFACE/CM_PWKCK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   115,
+   11
+  ],
+  "en": "POWER KICK",
+  "pt": "CHUTE POTENTE",
+  "modo": "transp",
+  "tela": 115,
+  "largura_max": 115
+ },
+ {
+  "arquivo": "ART/INTRFACE/HIPK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   114,
+   11
+  ],
+  "en": "HIP KICK",
+  "pt": "CHUTE DE QUADRIL",
+  "modo": "transp",
+  "tela": 114,
+  "largura_max": 114
+ },
+ {
+  "arquivo": "ART/INTRFACE/CM_HOOKK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   130,
+   10
+  ],
+  "en": "HOOK KICK",
+  "pt": "CHUTE DE GANCHO",
+  "modo": "transp",
+  "tela": 130,
+  "largura_max": 130
+ },
+ {
+  "arquivo": "ART/INTRFACE/CM_PRCKK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   119,
+   11
+  ],
+  "en": "PIERCING KICK",
+  "pt": "CHUTE PERFURANTE",
+  "modo": "transp",
+  "tela": 119,
+  "largura_max": 119
+ },
+ {
+  "arquivo": "ART/INTRFACE/JUMPK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   98,
+   11
+  ],
+  "en": "JUMP KICK",
+  "pt": "CHUTE VOADOR",
+  "modo": "transp",
+  "tela": 98,
+  "largura_max": 98
+ },
+ {
+  "arquivo": "ART/INTRFACE/ROUNDK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   131,
+   11
+  ],
+  "en": "ROUNDHOUSE KICK",
+  "pt": "CHUTE CIRCULAR",
+  "modo": "transp",
+  "tela": 131,
+  "largura_max": 131
+ },
+ {
+  "arquivo": "ART/INTRFACE/DBLOSSK.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   164,
+   11
+  ],
+  "en": "DEATH BLOSSOM KICK",
+  "pt": "CHUTE FLOR DA MORTE",
+  "modo": "transp",
+  "tela": 164,
+  "largura_max": 164
+ },
+ {
+  "arquivo": "ART/INTRFACE/CHOPUCH.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   100,
+   11
+  ],
+  "en": "CHOP PUNCH",
+  "pt": "SOCO CUTELO",
+  "modo": "transp",
+  "tela": 100,
+  "largura_max": 100
+ },
+ {
+  "arquivo": "ART/INTRFACE/FORCPUCH.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   115,
+   11
+  ],
+  "en": "FORCE PUNCH",
+  "pt": "SOCO DE FORÇA",
+  "modo": "transp",
+  "tela": 115,
+  "largura_max": 115,
+  "altura": 8,
+  "dy": -2
+ },
+ {
+  "arquivo": "ART/INTRFACE/DRAGPUCH.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   129,
+   11
+  ],
+  "en": "DRAGON PUNCH",
+  "pt": "SOCO DO DRAGÃO",
+  "modo": "transp",
+  "tela": 129,
+  "largura_max": 129,
+  "altura": 8
+ },
+ {
+  "arquivo": "ART/INTRFACE/LIGNPUCH.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   121,
+   11
+  ],
+  "en": "LIGHTNING PUNCH",
+  "pt": "SOCO RELÂMPAGO",
+  "modo": "transp",
+  "tela": 121,
+  "largura_max": 121,
+  "altura": 8
+ },
+ {
+  "arquivo": "ART/INTRFACE/MVEPNT.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   0,
+   17,
+   12
+  ],
+  "en": "AP",
+  "pt": "PA",
+  "modo": "transp"
+ },
+ {
+  "arquivo": "ART/INTRFACE/AGGDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Aggressive",
+  "pt": "Agressivo",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/AGGOFF.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Aggressive",
+  "pt": "Agressivo",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 2,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/AGGUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Aggressive",
+  "pt": "Agressivo",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/ATTACKDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Attack Who",
+  "pt": "Atacar quem",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/ATTACKUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Attack Who",
+  "pt": "Atacar quem",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/BERDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Berserk",
+  "pt": "Furioso",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/BEROFF.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Berserk",
+  "pt": "Furioso",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 2,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/BERUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Berserk",
+  "pt": "Furioso",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/BURSTDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Burst",
+  "pt": "Rajada",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/BURSTUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Burst",
+  "pt": "Rajada",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/CHEMDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Chem Use",
+  "pt": "Uso de narcos",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/CHEMUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Chem Use",
+  "pt": "Uso de narcos",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/COWDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Coward",
+  "pt": "Covarde",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/COWOFF.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Coward",
+  "pt": "Covarde",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 2,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/COWUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Coward",
+  "pt": "Covarde",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Custom",
+  "pt": "Personalizar",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSOFF.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Custom",
+  "pt": "Personalizar",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 2,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Custom",
+  "pt": "Personalizar",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/DEFDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Defensive",
+  "pt": "Defensivo",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/DEFOFF.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Defensive",
+  "pt": "Defensivo",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 2,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/DEFUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Defensive",
+  "pt": "Defensivo",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/DISTDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Distance",
+  "pt": "Distância",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/DISTUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Distance",
+  "pt": "Distância",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/RUNDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Run Away",
+  "pt": "Fugir",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/RUNUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Run Away",
+  "pt": "Fugir",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/WEAPDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Weapon Pref",
+  "pt": "Arma",
+  "modo": "escuro",
+  "limiar": 75,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNDN.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPDN.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/WEAPUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   4,
+   94,
+   20
+  ],
+  "en": "Weapon Pref",
+  "pt": "Arma",
+  "modo": "escuro",
+  "limiar": 55,
+  "alinhar": "esq",
+  "altura": 11,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "limpo": [
+   [
+    "ART/INTRFACE/AGGUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/ATTACKUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BERUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/BURSTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CHEMUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/COWUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/CUSUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DEFUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/DISTUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/RUNUP.FRM",
+    0,
+    0
+   ],
+   [
+    "ART/INTRFACE/WEAPUP.FRM",
+    0,
+    0
+   ]
+  ],
+  "topo": true,
+  "dy": 1,
+  "resto": [
+   11,
+   7,
+   88,
+   13,
+   "escuro",
+   120
+  ],
+  "expandir": 1
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   7,
+   13,
+   96,
+   18
+  ],
+  "en": "Weapon Used:",
+  "pt": "Arma usada:",
+  "altura": 11,
+  "modo": "contraste",
+  "limiar": 34,
+  "expandir": 2,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "tinta": [
+   172,
+   150,
+   44
+  ],
+  "sombra": [
+   18,
+   16,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   7,
+   43,
+   96,
+   18
+  ],
+  "en": "Armor Used:",
+  "pt": "Armadura:",
+  "altura": 11,
+  "modo": "contraste",
+  "limiar": 34,
+  "expandir": 2,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "tinta": [
+   172,
+   150,
+   44
+  ],
+  "sombra": [
+   18,
+   16,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   255,
+   13,
+   165,
+   19
+  ],
+  "en": "Use Best Weapon",
+  "pt": "Usar melhor arma",
+  "alinhar": "esq",
+  "altura": 11,
+  "modo": "contraste",
+  "limiar": 34,
+  "expandir": 2,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "tinta": [
+   172,
+   150,
+   44
+  ],
+  "sombra": [
+   18,
+   16,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   255,
+   44,
+   165,
+   19
+  ],
+  "en": "Use Best Armor",
+  "pt": "Usar melhor armadura",
+  "alinhar": "esq",
+  "altura": 11,
+  "modo": "contraste",
+  "limiar": 34,
+  "expandir": 2,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "tinta": [
+   172,
+   150,
+   44
+  ],
+  "sombra": [
+   18,
+   16,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   436,
+   13,
+   110,
+   19
+  ],
+  "en": "DISPOSITION",
+  "pt": "POSTURA",
+  "altura": 10
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   445,
+   43,
+   96,
+   18
+  ],
+  "en": "Berserk",
+  "pt": "Furioso",
+  "modo": "escuro",
+  "limiar": 40,
+  "alinhar": "esq",
+  "topo": true,
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   445,
+   72,
+   96,
+   18
+  ],
+  "en": "Aggressive",
+  "pt": "Agressivo",
+  "modo": "escuro",
+  "limiar": 40,
+  "alinhar": "esq",
+  "topo": true,
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   445,
+   102,
+   96,
+   18
+  ],
+  "en": "Defensive",
+  "pt": "Defensivo",
+  "modo": "escuro",
+  "limiar": 40,
+  "alinhar": "esq",
+  "topo": true,
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   445,
+   132,
+   96,
+   18
+  ],
+  "en": "Coward",
+  "pt": "Covarde",
+  "modo": "escuro",
+  "limiar": 40,
+  "alinhar": "esq",
+  "topo": true,
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   445,
+   162,
+   96,
+   18
+  ],
+  "en": "Custom",
+  "pt": "Personalizar",
+  "modo": "escuro",
+  "limiar": 40,
+  "alinhar": "esq",
+  "topo": true,
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   573,
+   14,
+   52,
+   19
+  ],
+  "en": "TALK",
+  "pt": "FALAR",
+  "altura": 10
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   570,
+   70,
+   60,
+   19
+  ],
+  "en": "TRADE",
+  "pt": "TROCAR",
+  "altura": 10
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   94,
+   89,
+   131,
+   17
+  ],
+  "en": "Hit Points:",
+  "pt": "Pontos de Vida:",
+  "alinhar": "dir",
+  "altura": 11,
+  "modo": "contraste",
+  "limiar": 28,
+  "expandir": 2,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "tinta": [
+   132,
+   112,
+   28
+  ],
+  "sombra": [
+   18,
+   16,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   94,
+   107,
+   131,
+   16
+  ],
+  "en": "Skill:",
+  "pt": "Perícia:",
+  "alinhar": "dir",
+  "altura": 11,
+  "modo": "contraste",
+  "limiar": 28,
+  "expandir": 2,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "tinta": [
+   132,
+   112,
+   28
+  ],
+  "sombra": [
+   18,
+   16,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   94,
+   124,
+   131,
+   17
+  ],
+  "en": "Carrying:",
+  "pt": "Carga:",
+  "alinhar": "dir",
+  "altura": 11,
+  "modo": "contraste",
+  "limiar": 28,
+  "expandir": 2,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 95,
+  "tinta": [
+   132,
+   112,
+   28
+  ],
+  "sombra": [
+   18,
+   16,
+   8
+  ],
+  "dy": -3
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   94,
+   141,
+   131,
+   18
+  ],
+  "en": "Melee Damage:",
+  "pt": "Dano C. a C.:",
+  "alinhar": "dir",
+  "altura": 11,
+  "modo": "contraste",
+  "limiar": 28,
+  "expandir": 2,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "tinta": [
+   132,
+   112,
+   28
+  ],
+  "sombra": [
+   18,
+   16,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CONTROL.FRM",
+  "quadro": 0,
+  "caixa": [
+   94,
+   159,
+   131,
+   18
+  ],
+  "en": "APs:",
+  "pt": "PA:",
+  "alinhar": "dir",
+  "altura": 11,
+  "modo": "contraste",
+  "limiar": 28,
+  "expandir": 2,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "tinta": [
+   132,
+   112,
+   28
+  ],
+  "sombra": [
+   18,
+   16,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSTOM.FRM",
+  "quadro": 0,
+  "caixa": [
+   102,
+   13,
+   103,
+   18
+  ],
+  "en": "Burst",
+  "pt": "Rajada",
+  "modo": "escuro",
+  "limiar": 60,
+  "alinhar": "esq",
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSTOM.FRM",
+  "quadro": 0,
+  "caixa": [
+   102,
+   43,
+   103,
+   18
+  ],
+  "en": "Run Away",
+  "pt": "Fugir",
+  "modo": "escuro",
+  "limiar": 60,
+  "alinhar": "esq",
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6,
+  "resto": [
+   140,
+   46,
+   60,
+   12,
+   "escuro",
+   100
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSTOM.FRM",
+  "quadro": 0,
+  "caixa": [
+   102,
+   72,
+   103,
+   18
+  ],
+  "en": "Weapon Pref",
+  "pt": "Arma",
+  "modo": "escuro",
+  "limiar": 60,
+  "alinhar": "esq",
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6,
+  "resto": [
+   140,
+   75,
+   60,
+   12,
+   "escuro",
+   100
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSTOM.FRM",
+  "quadro": 0,
+  "caixa": [
+   102,
+   102,
+   103,
+   18
+  ],
+  "en": "Distance",
+  "pt": "Distância",
+  "modo": "escuro",
+  "limiar": 60,
+  "alinhar": "esq",
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSTOM.FRM",
+  "quadro": 0,
+  "caixa": [
+   102,
+   132,
+   103,
+   18
+  ],
+  "en": "Attack Who",
+  "pt": "Atacar quem",
+  "modo": "escuro",
+  "limiar": 60,
+  "alinhar": "esq",
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSTOM.FRM",
+  "quadro": 0,
+  "caixa": [
+   102,
+   162,
+   103,
+   18
+  ],
+  "en": "Chem Use",
+  "pt": "Uso de narcos",
+  "modo": "escuro",
+  "limiar": 60,
+  "alinhar": "esq",
+  "altura": 10,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "espessura": 105,
+  "topo": true,
+  "dy": 1,
+  "suave": 1,
+  "expandir": 1,
+  "grao": 0.6
+ },
+ {
+  "arquivo": "ART/INTRFACE/CUSTOM.FRM",
+  "quadro": 0,
+  "caixa": [
+   570,
+   123,
+   60,
+   19
+  ],
+  "en": "DONE",
+  "pt": "PRONTO"
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_TALKP.FRM",
+  "quadro": 0,
+  "caixa": [
+   9,
+   127,
+   66,
+   18
+  ],
+  "en": "REVIEW",
+  "pt": "REVISAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_TALKP.FRM",
+  "quadro": 0,
+  "caixa": [
+   570,
+   14,
+   66,
+   19
+  ],
+  "en": "TRADE",
+  "pt": "TROCAR",
+  "altura": 11
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_TALKP.FRM",
+  "quadro": 0,
+  "caixa": [
+   569,
+   68,
+   68,
+   18
+  ],
+  "en": "COMBAT",
+  "pt": "CONTROLE"
+ },
+ {
+  "arquivo": "ART/INTRFACE/DI_TALKP.FRM",
+  "quadro": 0,
+  "caixa": [
+   569,
+   86,
+   68,
+   18
+  ],
+  "en": "CONTROL",
+  "pt": "DE COMBATE"
+ },
+ {
+  "arquivo": "ART/INTRFACE/TRADE.FRM",
+  "quadro": 0,
+  "caixa": [
+   18,
+   136,
+   62,
+   19
+  ],
+  "en": "TRADE",
+  "pt": "TROCAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/TRADE.FRM",
+  "quadro": 0,
+  "caixa": [
+   564,
+   135,
+   56,
+   19
+  ],
+  "en": "TALK",
+  "pt": "FALAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/USE.FRM",
+  "quadro": 0,
+  "caixa": [
+   155,
+   326,
+   76,
+   21
+  ],
+  "en": "CANCEL",
+  "pt": "CANCELAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/CALLED.FRM",
+  "quadro": 0,
+  "caixa": [
+   228,
+   267,
+   68,
+   18
+  ],
+  "en": "CANCEL",
+  "pt": "CANCELAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/AUTOMAP.FRM",
+  "quadro": 0,
+  "caixa": [
+   298,
+   453,
+   66,
+   19
+  ],
+  "en": "CANCEL",
+  "pt": "CANCELAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPBOX.FRM",
+  "quadro": 0,
+  "caixa": [
+   537,
+   429,
+   68,
+   19
+  ],
+  "en": "TOWN",
+  "pt": "CIDADE",
+  "altura": 9,
+  "espessura": 100,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "tinta": [
+   152,
+   122,
+   48
+  ],
+  "modo": "contraste",
+  "limiar": 22,
+  "expandir": 1,
+  "fundo": [
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    80,
+    80,
+    72
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    44,
+    44
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    24,
+    20
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    48,
+    40,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    60,
+    36,
+    36
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    140,
+    112,
+    96
+   ],
+   [
+    136,
+    104,
+    76
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    120,
+    84,
+    84
+   ],
+   [
+    120,
+    84,
+    84
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    100,
+    60,
+    20
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMAPBOX.FRM",
+  "quadro": 0,
+  "caixa": [
+   537,
+   449,
+   68,
+   19
+  ],
+  "en": "WORLD",
+  "pt": "MUNDO",
+  "altura": 9,
+  "espessura": 100,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "tinta": [
+   152,
+   122,
+   48
+  ],
+  "modo": "contraste",
+  "limiar": 22,
+  "expandir": 1,
+  "fundo": [
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    80,
+    80,
+    72
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    44,
+    44
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    24,
+    20
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    48,
+    40,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    60,
+    36,
+    36
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    140,
+    112,
+    96
+   ],
+   [
+    136,
+    104,
+    76
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    120,
+    84,
+    84
+   ],
+   [
+    120,
+    84,
+    84
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    100,
+    60,
+    20
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMINFCE2.FRM",
+  "quadro": 0,
+  "caixa": [
+   69,
+   428,
+   68,
+   19
+  ],
+  "en": "TOWN",
+  "pt": "CIDADE",
+  "altura": 9,
+  "espessura": 100,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "tinta": [
+   152,
+   122,
+   48
+  ],
+  "modo": "contraste",
+  "limiar": 22,
+  "expandir": 1,
+  "fundo": [
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    44,
+    44
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    88,
+    56,
+    56
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    88,
+    56,
+    56
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    88,
+    56,
+    56
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    60,
+    36,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    60,
+    36,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    24,
+    20
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    60,
+    36,
+    36
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    56,
+    56
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    48,
+    40,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    136,
+    104,
+    76
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    140,
+    112,
+    96
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/WMINFCE2.FRM",
+  "quadro": 0,
+  "caixa": [
+   69,
+   448,
+   68,
+   19
+  ],
+  "en": "WORLD",
+  "pt": "MUNDO",
+  "altura": 9,
+  "espessura": 100,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "tinta": [
+   152,
+   122,
+   48
+  ],
+  "modo": "contraste",
+  "limiar": 22,
+  "expandir": 1,
+  "fundo": [
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    44,
+    44
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    88,
+    56,
+    56
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    88,
+    56,
+    56
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    88,
+    56,
+    56
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    60,
+    36,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    60,
+    36,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    24,
+    20
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    60,
+    36,
+    36
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    56,
+    56
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    48,
+    40,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    76,
+    68,
+    36
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    72,
+    36,
+    28
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    72,
+    56,
+    40
+   ],
+   [
+    56,
+    48,
+    32
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    136,
+    104,
+    76
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    112,
+    72,
+    36
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    104,
+    80,
+    56
+   ],
+   [
+    124,
+    88,
+    52
+   ],
+   [
+    84,
+    72,
+    52
+   ],
+   [
+    112,
+    96,
+    80
+   ],
+   [
+    140,
+    112,
+    96
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/INVMAUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   3,
+   5,
+   33,
+   14
+  ],
+  "en": "TAKE",
+  "pt": "PEGAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/INVMAUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   3,
+   20,
+   33,
+   14
+  ],
+  "en": "ALL",
+  "pt": "TUDO"
+ },
+ {
+  "arquivo": "ART/INTRFACE/INVMADN.FRM",
+  "quadro": 0,
+  "caixa": [
+   3,
+   5,
+   33,
+   14
+  ],
+  "en": "TAKE",
+  "pt": "PEGAR"
+ },
+ {
+  "arquivo": "ART/INTRFACE/INVMADN.FRM",
+  "quadro": 0,
+  "caixa": [
+   3,
+   20,
+   33,
+   14
+  ],
+  "en": "ALL",
+  "pt": "TUDO"
+ },
+ {
+  "arquivo": "ART/INTRFACE/EL_BASE1.FRM",
+  "quadro": 0,
+  "caixa": [
+   117,
+   103,
+   106,
+   17
+  ],
+  "en": "MAX WEIGHT",
+  "pt": "PESO MÁXIMO",
+  "modo": "contraste",
+  "tinta": [
+   88,
+   28,
+   24
+  ],
+  "expandir": 1,
+  "altura": 12,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "limiar": 36,
+  "fundo": "auto"
+ },
+ {
+  "arquivo": "ART/INTRFACE/EL_BASE1.FRM",
+  "quadro": 0,
+  "caixa": [
+   130,
+   207,
+   87,
+   15
+  ],
+  "en": "WARNING",
+  "pt": "AVISO",
+  "modo": "claro",
+  "limiar": 300,
+  "expandir": 1,
+  "fundo": "auto"
+ },
+ {
+  "arquivo": "ART/INTRFACE/EL_BOS.FRM",
+  "quadro": 0,
+  "caixa": [
+   117,
+   103,
+   106,
+   17
+  ],
+  "en": "MAX WEIGHT",
+  "pt": "PESO MÁXIMO",
+  "modo": "contraste",
+  "tinta": [
+   88,
+   28,
+   24
+  ],
+  "expandir": 1,
+  "altura": 12,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "limiar": 36,
+  "fundo": "auto"
+ },
+ {
+  "arquivo": "ART/INTRFACE/EL_BOS.FRM",
+  "quadro": 0,
+  "caixa": [
+   130,
+   207,
+   87,
+   15
+  ],
+  "en": "WARNING",
+  "pt": "AVISO",
+  "modo": "claro",
+  "limiar": 300,
+  "expandir": 1,
+  "fundo": "auto"
+ },
+ {
+  "arquivo": "ART/INTRFACE/EL_MIL1.FRM",
+  "quadro": 0,
+  "caixa": [
+   117,
+   103,
+   106,
+   17
+  ],
+  "en": "MAX WEIGHT",
+  "pt": "PESO MÁXIMO",
+  "modo": "contraste",
+  "tinta": [
+   88,
+   28,
+   24
+  ],
+  "expandir": 1,
+  "altura": 12,
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "limiar": 36,
+  "fundo": "auto"
+ },
+ {
+  "arquivo": "ART/INTRFACE/EL_MIL1.FRM",
+  "quadro": 0,
+  "caixa": [
+   130,
+   207,
+   87,
+   15
+  ],
+  "en": "WARNING",
+  "pt": "AVISO",
+  "modo": "claro",
+  "limiar": 300,
+  "expandir": 1,
+  "fundo": "auto"
+ },
+ {
+  "arquivo": "ART/INTRFACE/WM_VLT13.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   1,
+   82,
+   16
+  ],
+  "en": "VAULT 13",
+  "pt": "REFÚGIO 13",
+  "modo": "claro",
+  "fonte": "bahn",
+  "largura_max": 78,
+  "limiar": 330
+ },
+ {
+  "arquivo": "ART/INTRFACE/WM_VLT15.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   1,
+   82,
+   16
+  ],
+  "en": "VAULT 15",
+  "pt": "REFÚGIO 15",
+  "modo": "claro",
+  "fonte": "bahn",
+  "largura_max": 78,
+  "limiar": 330
+ },
+ {
+  "arquivo": "ART/INTRFACE/WM_MLTRY.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   1,
+   82,
+   16
+  ],
+  "en": "MILITARY BASE",
+  "pt": "BASE MILITAR",
+  "modo": "claro",
+  "fonte": "bahn",
+  "largura_max": 78,
+  "limiar": 330
+ },
+ {
+  "arquivo": "ART/INTRFACE/WM_TRIBE.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   1,
+   82,
+   16
+  ],
+  "en": "PRIMITIVE TRIBE",
+  "pt": "TRIBO PRIMITIVA",
+  "modo": "claro",
+  "fonte": "bahn",
+  "largura_max": 78,
+  "limiar": 330
+ },
+ {
+  "arquivo": "ART/INTRFACE/WM_ENCLV.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   1,
+   82,
+   16
+  ],
+  "en": "THE ENCLAVE",
+  "pt": "O ENCLAVE",
+  "modo": "claro",
+  "fonte": "bahn",
+  "largura_max": 78,
+  "limiar": 330
+ },
+ {
+  "arquivo": "ART/INTRFACE/WM_ABBEY.FRM",
+  "quadro": 0,
+  "caixa": [
+   0,
+   1,
+   82,
+   16
+  ],
+  "en": "ABBEY",
+  "pt": "ABADIA",
+  "modo": "claro",
+  "fonte": "bahn",
+  "largura_max": 78,
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   150,
+   5,
+   160,
+   34
+  ],
+  "en": "Quick Help",
+  "pt": "Ajuda Rápida",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 27,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   49,
+   65,
+   88,
+   20
+  ],
+  "en": "Move Cursor",
+  "pt": "Movimento",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   140,
+   64,
+   136,
+   20
+  ],
+  "en": "(Shift + Left Click to run)",
+  "pt": "(Shift + clique esq. = correr)",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   49,
+   95,
+   120,
+   20
+  ],
+  "en": "Targeting Cursor",
+  "pt": "Cursor de Mira",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   49,
+   128,
+   135,
+   20
+  ],
+  "en": "Command Cursor",
+  "pt": "Cursor de Comando",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   49,
+   159,
+   136,
+   20
+  ],
+  "en": "Use Cursor",
+  "pt": "Cursor de Uso",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   186,
+   112,
+   74,
+   18
+  ],
+  "en": "Right Click",
+  "pt": "Botão direito",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   186,
+   130,
+   74,
+   18
+  ],
+  "en": "to change",
+  "pt": "muda o modo",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   186,
+   148,
+   74,
+   18
+  ],
+  "en": "cursor mode.",
+  "pt": "do cursor.",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   50,
+   198,
+   74,
+   20
+  ],
+  "en": "Use/Get",
+  "pt": "Usar/Pegar",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   169,
+   198,
+   70,
+   20
+  ],
+  "en": "Talk",
+  "pt": "Falar",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   281,
+   198,
+   72,
+   20
+  ],
+  "en": "Cancel",
+  "pt": "Cancelar",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   50,
+   239,
+   74,
+   20
+  ],
+  "en": "Rotate",
+  "pt": "Girar",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   169,
+   239,
+   100,
+   20
+  ],
+  "en": "Drop Item",
+  "pt": "Largar Item",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   50,
+   281,
+   74,
+   20
+  ],
+  "en": "Examine",
+  "pt": "Examinar",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   169,
+   273,
+   110,
+   20
+  ],
+  "en": "Use Inventory",
+  "pt": "Usar Item do",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   169,
+   291,
+   110,
+   20
+  ],
+  "en": "Item On",
+  "pt": "Inventário Em",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   50,
+   322,
+   74,
+   20
+  ],
+  "en": "Unload",
+  "pt": "Descarregar",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   169,
+   322,
+   100,
+   20
+  ],
+  "en": "Push NPC",
+  "pt": "Empurrar NPC",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   50,
+   364,
+   74,
+   20
+  ],
+  "en": "Skills",
+  "pt": "Perícias",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "expandir": 2,
+  "altura": 14,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   13,
+   122,
+   18
+  ],
+  "en": "Attack!!!",
+  "pt": "Atacar!!!",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   32,
+   122,
+   15
+  ],
+  "en": "Character Screen",
+  "pt": "Tela do Personagem",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   50,
+   60,
+   16
+  ],
+  "en": "Inventory",
+  "pt": "Inventário",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   86,
+   122,
+   18
+  ],
+  "en": "PIPBoy Clock",
+  "pt": "Relógio do PIPBoy",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   104,
+   122,
+   18
+  ],
+  "en": "Options",
+  "pt": "Opções",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   122,
+   122,
+   18
+  ],
+  "en": "Toggle Active Items",
+  "pt": "Trocar Item Ativo",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   140,
+   122,
+   18
+  ],
+  "en": "Toggle Mouse Mode",
+  "pt": "Modo do Mouse",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   158,
+   122,
+   18
+  ],
+  "en": "Toggle Item Mode",
+  "pt": "Modo do Item",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   194,
+   122,
+   18
+  ],
+  "en": "Use Sneak",
+  "pt": "Usar Furtividade",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   212,
+   104,
+   18
+  ],
+  "en": "Use Lockpick",
+  "pt": "Usar Arrombamento",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   230,
+   104,
+   18
+  ],
+  "en": "Use Steal",
+  "pt": "Usar Roubar",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   248,
+   104,
+   18
+  ],
+  "en": "Use Traps",
+  "pt": "Usar Armadilhas",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   266,
+   104,
+   18
+  ],
+  "en": "Use First Aid",
+  "pt": "Usar Prim. Socorros",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   284,
+   104,
+   18
+  ],
+  "en": "Use Doctor",
+  "pt": "Usar Médico",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   302,
+   104,
+   18
+  ],
+  "en": "Use Science",
+  "pt": "Usar Ciência",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   320,
+   104,
+   18
+  ],
+  "en": "Use Repair",
+  "pt": "Usar Consertar",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   369,
+   338,
+   104,
+   18
+  ],
+  "en": "Show Date & Time",
+  "pt": "Ver Data e Hora",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   32,
+   112,
+   18
+  ],
+  "en": "Rotate CCW",
+  "pt": "Girar Anti-horário",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   50,
+   112,
+   18
+  ],
+  "en": "Rotate CW",
+  "pt": "Girar Horário",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   68,
+   112,
+   18
+  ],
+  "en": "End Combat Turn",
+  "pt": "Encerrar Turno",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   86,
+   112,
+   18
+  ],
+  "en": "End Combat/DONE",
+  "pt": "Fim de Combate",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   104,
+   112,
+   18
+  ],
+  "en": "Automap",
+  "pt": "Automapa",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   122,
+   112,
+   18
+  ],
+  "en": "Center on the PC",
+  "pt": "Centralizar no PJ",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   140,
+   112,
+   18
+  ],
+  "en": "Decrease Brightness",
+  "pt": "Menos Brilho",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   158,
+   112,
+   18
+  ],
+  "en": "Increase Brightness",
+  "pt": "Mais Brilho",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   176,
+   112,
+   18
+  ],
+  "en": "Help",
+  "pt": "Ajuda",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   194,
+   112,
+   18
+  ],
+  "en": "Master Volume Down",
+  "pt": "Baixar Volume",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   212,
+   112,
+   18
+  ],
+  "en": "Master Volume Up",
+  "pt": "Aumentar Volume",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   230,
+   112,
+   18
+  ],
+  "en": "Save Game",
+  "pt": "Salvar Jogo",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   248,
+   112,
+   18
+  ],
+  "en": "Load Game",
+  "pt": "Carregar Jogo",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   266,
+   112,
+   18
+  ],
+  "en": "Quick Save",
+  "pt": "Salvar Rápido",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   284,
+   112,
+   18
+  ],
+  "en": "Quick Load",
+  "pt": "Carregar Rápido",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   302,
+   112,
+   18
+  ],
+  "en": "Exit/Main Menu",
+  "pt": "Sair/Menu Principal",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   320,
+   112,
+   18
+  ],
+  "en": "Save Screenshot",
+  "pt": "Capturar Tela",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   528,
+   338,
+   112,
+   18
+  ],
+  "en": "Pause",
+  "pt": "Pausa",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "esq",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   138,
+   373,
+   112,
+   18
+  ],
+  "en": "Toggle Active Item",
+  "pt": "Alternar Item Ativo",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   288,
+   373,
+   82,
+   18
+  ],
+  "en": "Action Points",
+  "pt": "Pontos de Ação",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   380,
+   373,
+   56,
+   18
+  ],
+  "en": "Automap",
+  "pt": "Automapa",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   446,
+   373,
+   48,
+   18
+  ],
+  "en": "Skills",
+  "pt": "Perícias",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   508,
+   416,
+   90,
+   18
+  ],
+  "en": "Combat Button",
+  "pt": "Botão de Combate",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   513,
+   434,
+   80,
+   15
+  ],
+  "en": "(Closed)",
+  "pt": "(Fechado)",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   175,
+   455,
+   58,
+   18
+  ],
+  "en": "Inventory",
+  "pt": "Inventário",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   234,
+   462,
+   44,
+   18
+  ],
+  "en": "Options",
+  "pt": "Opções",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   304,
+   455,
+   66,
+   18
+  ],
+  "en": "Active Item",
+  "pt": "Item Ativo",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 2,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   366,
+   462,
+   56,
+   18
+  ],
+  "en": "Ammo Bar",
+  "pt": "Munição",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 1,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/HELPSCRN.FRM",
+  "quadro": 0,
+  "caixa": [
+   429,
+   455,
+   46,
+   18
+  ],
+  "en": "Character",
+  "pt": "Ficha",
+  "modo": "claro",
+  "fonte": "impact",
+  "alinhar": "centro",
+  "limiar": 250,
+  "tinta": [
+   168,
+   134,
+   92
+  ],
+  "expandir": 1,
+  "altura": 10,
+  "suave": 1,
+  "contorno": 45,
+  "grao": 0.5,
+  "sombra": [
+   14,
+   10,
+   8
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/CONSIGN1.FRM",
+  "quadro": 0,
+  "caixa": [
+   3,
+   64,
+   87,
+   12
+  ],
+  "en": "CONTROL ROOM",
+  "pt": "SALA DE CONTROLE",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   88,
+   64,
+   3,
+   12
+  ],
+  "tinta": [
+   196,
+   188,
+   176
+  ],
+  "altura": 8
+ },
+ {
+  "arquivo": "ART/SCENERY/SUPLSIGN.FRM",
+  "quadro": 0,
+  "caixa": [
+   3,
+   64,
+   87,
+   12
+  ],
+  "en": "SUPPLY ROOM",
+  "pt": "ALMOXARIFADO",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   88,
+   64,
+   3,
+   12
+  ],
+  "tinta": [
+   196,
+   188,
+   176
+  ],
+  "altura": 8
+ },
+ {
+  "arquivo": "ART/SCENERY/MACHSIGN.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   71,
+   108,
+   13
+  ],
+  "en": "Machine Shop",
+  "pt": "Oficina Mecânica",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "tinta": [
+   190,
+   150,
+   105
+  ],
+  "altura": 10,
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "linha": "escuro",
+  "pct": 0.3
+ },
+ {
+  "arquivo": "ART/SCENERY/MANGSIGN.FRM",
+  "quadro": 0,
+  "caixa": [
+   4,
+   71,
+   112,
+   12
+  ],
+  "en": "Manager's Office",
+  "pt": "Gerência",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "tinta": [
+   190,
+   150,
+   105
+  ],
+  "altura": 9,
+  "sombra": [
+   14,
+   10,
+   8
+  ],
+  "fundo": [
+   [
+    24,
+    22,
+    22
+   ],
+   [
+    24,
+    22,
+    22
+   ],
+   [
+    22,
+    20,
+    20
+   ],
+   [
+    40,
+    24,
+    24
+   ]
+  ],
+  "dy": 0
+ },
+ {
+  "arquivo": "ART/SCENERY/MINESIGN.FRM",
+  "quadro": 0,
+  "caixa": [
+   28,
+   38,
+   36,
+   11
+  ],
+  "en": "OUT OF ORDER",
+  "pt": "DEFEITO",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "fonte": "negrito",
+  "limiar": 30,
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 8,
+  "fundo": [
+   [
+    150,
+    142,
+    128
+   ],
+   [
+    136,
+    128,
+    114
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/OUTBUS01.FRM",
+  "quadro": 0,
+  "caixa": [
+   10,
+   8,
+   49,
+   22
+  ],
+  "en": "OUT OF BUSINESS",
+  "pt": "FECHADO",
+  "inclina": -0.1,
+  "modo": "contraste",
+  "altura": 10,
+  "limiar": 30,
+  "amostra": [
+   12,
+   17,
+   44,
+   2
+  ],
+  "tinta": [
+   196,
+   188,
+   176
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/OUTBUS02.FRM",
+  "quadro": 0,
+  "caixa": [
+   3,
+   5,
+   32,
+   24
+  ],
+  "en": "OUT OF BUSINESS",
+  "pt": "FECHADO",
+  "inclina": 1.0,
+  "modo": "contraste",
+  "altura": 8,
+  "limiar": 30,
+  "amostra": [
+   4,
+   16,
+   30,
+   1
+  ],
+  "tinta": [
+   196,
+   188,
+   176
+  ],
+  "fonte": "bahn"
+ },
+ {
+  "arquivo": "ART/SCENERY/CONSTRC1.FRM",
+  "quadro": 0,
+  "caixa": [
+   21,
+   27,
+   57,
+   9
+  ],
+  "en": "CAUTION",
+  "pt": "CUIDADO",
+  "inclina": -0.25,
+  "modo": "escuro",
+  "limiar": 170,
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 7,
+  "fundo": [
+   [
+    150,
+    140,
+    126
+   ],
+   [
+    136,
+    126,
+    114
+   ],
+   [
+    120,
+    104,
+    90
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/CONSTRC1.FRM",
+  "quadro": 0,
+  "caixa": [
+   19,
+   37,
+   67,
+   14
+  ],
+  "en": "CONSTRUCTION",
+  "pt": "ÁREA EM",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   18,
+   51,
+   70,
+   3
+  ],
+  "tinta": [
+   215,
+   205,
+   190
+  ],
+  "altura": 10,
+  "sombra": [
+   90,
+   55,
+   30
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/CONSTRC1.FRM",
+  "quadro": 0,
+  "caixa": [
+   19,
+   54,
+   67,
+   13
+  ],
+  "en": "ZONE",
+  "pt": "OBRAS",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   18,
+   53,
+   70,
+   2
+  ],
+  "tinta": [
+   215,
+   205,
+   190
+  ],
+  "altura": 9,
+  "sombra": [
+   90,
+   55,
+   30
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/CONSTRC1.FRM",
+  "quadro": 0,
+  "caixa": [
+   22,
+   69,
+   59,
+   10
+  ],
+  "en": "CAUTION",
+  "pt": "CUIDADO",
+  "inclina": -0.25,
+  "modo": "escuro",
+  "limiar": 170,
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 8,
+  "fundo": [
+   [
+    150,
+    140,
+    126
+   ],
+   [
+    136,
+    126,
+    114
+   ],
+   [
+    120,
+    104,
+    90
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/CONSTRC2.FRM",
+  "quadro": 0,
+  "caixa": [
+   23,
+   22,
+   69,
+   10
+  ],
+  "en": "CAUTION",
+  "pt": "CUIDADO",
+  "inclina": -0.25,
+  "modo": "escuro",
+  "limiar": 170,
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 7,
+  "fundo": [
+   [
+    150,
+    140,
+    126
+   ],
+   [
+    136,
+    126,
+    114
+   ],
+   [
+    120,
+    104,
+    90
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/CONSTRC2.FRM",
+  "quadro": 0,
+  "caixa": [
+   18,
+   34,
+   78,
+   17
+  ],
+  "en": "CONSTRUCTION",
+  "pt": "ÁREA EM",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   18,
+   50,
+   78,
+   2
+  ],
+  "tinta": [
+   215,
+   205,
+   190
+  ],
+  "altura": 10,
+  "sombra": [
+   90,
+   55,
+   30
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/CONSTRC2.FRM",
+  "quadro": 0,
+  "caixa": [
+   18,
+   52,
+   78,
+   13
+  ],
+  "en": "ZONE",
+  "pt": "OBRAS",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   18,
+   51,
+   78,
+   2
+  ],
+  "tinta": [
+   215,
+   205,
+   190
+  ],
+  "altura": 9,
+  "sombra": [
+   90,
+   55,
+   30
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/CONSTRC2.FRM",
+  "quadro": 0,
+  "caixa": [
+   25,
+   65,
+   64,
+   11
+  ],
+  "en": "CAUTION",
+  "pt": "CUIDADO",
+  "inclina": -0.25,
+  "modo": "escuro",
+  "limiar": 170,
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 8,
+  "fundo": [
+   [
+    150,
+    140,
+    126
+   ],
+   [
+    136,
+    126,
+    114
+   ],
+   [
+    120,
+    104,
+    90
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/SIGN20.FRM",
+  "quadro": 0,
+  "caixa": [
+   6,
+   16,
+   34,
+   19
+  ],
+  "en": "CLINIC",
+  "pt": "CLÍNICA",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "tinta": [
+   30,
+   20,
+   18
+  ],
+  "limiar": 30,
+  "altura": 12,
+  "fonte": "negrito",
+  "fundo": [
+   [
+    150,
+    142,
+    134
+   ],
+   [
+    135,
+    128,
+    122
+   ],
+   [
+    160,
+    150,
+    140
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/SIGN21.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   32,
+   69,
+   10
+  ],
+  "en": "CORRECTIONS",
+  "pt": "CENTRO DE",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   12,
+   51,
+   58,
+   1
+  ],
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 8
+ },
+ {
+  "arquivo": "ART/SCENERY/SIGN21.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   42,
+   69,
+   9
+  ],
+  "en": "CENTER",
+  "pt": "CORREÇÃO",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   12,
+   51,
+   58,
+   1
+  ],
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 7
+ },
+ {
+  "arquivo": "ART/SCENERY/SIGN50.FRM",
+  "quadro": 0,
+  "caixa": [
+   15,
+   25,
+   38,
+   16
+  ],
+  "en": "TANNERY",
+  "pt": "CURTUME",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "fonte": "C:/Windows/Fonts/timesbd.ttf",
+  "limiar": 30,
+  "amostra": [
+   16,
+   41,
+   36,
+   3
+  ],
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 9
+ },
+ {
+  "arquivo": "ART/SCENERY/SIGN55.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   40,
+   72,
+   10
+  ],
+  "en": "ASSOCIATION",
+  "pt": "PECUARISTAS",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   9,
+   49,
+   68,
+   2
+  ],
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 8
+ },
+ {
+  "arquivo": "ART/SCENERY/SIGN55.FRM",
+  "quadro": 0,
+  "caixa": [
+   8,
+   26,
+   71,
+   14
+  ],
+  "en": "STOCKMAN'S",
+  "pt": "ASSOCIAÇÃO DOS",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "amostra": [
+   9,
+   24,
+   68,
+   2
+  ],
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 9
+ },
+ {
+  "arquivo": "ART/SCENERY/SIGN56.FRM",
+  "quadro": 0,
+  "caixa": [
+   30,
+   36,
+   57,
+   15
+  ],
+  "en": "SLAUGHTER-",
+  "pt": "MATA-",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "amostra": [
+   31,
+   57,
+   52,
+   3
+  ],
+  "tinta": [
+   170,
+   20,
+   14
+  ],
+  "limiar": 30,
+  "altura": 11,
+  "sombra": [
+   70,
+   20,
+   10
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/SIGN56.FRM",
+  "quadro": 0,
+  "caixa": [
+   31,
+   50,
+   54,
+   9
+  ],
+  "en": "HOUSE",
+  "pt": "DOURO",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "amostra": [
+   31,
+   57,
+   52,
+   3
+  ],
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "limiar": 30,
+  "altura": 6
+ },
+ {
+  "arquivo": "ART/SCENERY/SADSIGN1.FRM",
+  "quadro": 0,
+  "caixa": [
+   7,
+   21,
+   66,
+   15
+  ],
+  "en": "AUTOMATED",
+  "pt": "OFICINA",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 11,
+  "fundo": [
+   [
+    112,
+    106,
+    94
+   ],
+   [
+    100,
+    94,
+    82
+   ],
+   [
+    122,
+    114,
+    100
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/SADSIGN1.FRM",
+  "quadro": 0,
+  "caixa": [
+   7,
+   36,
+   66,
+   13
+  ],
+  "en": "REPAIR BAY",
+  "pt": "AUTOMATIZADA",
+  "inclina": -0.25,
+  "modo": "contraste",
+  "limiar": 30,
+  "tinta": [
+   16,
+   14,
+   12
+  ],
+  "altura": 9,
+  "fundo": [
+   [
+    112,
+    106,
+    94
+   ],
+   [
+    100,
+    94,
+    82
+   ],
+   [
+    122,
+    114,
+    100
+   ]
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/SADSIGN2.FRM",
+  "quadro": 0,
+  "caixa": [
+   5,
+   11,
+   41,
+   19
+  ],
+  "en": "DANGER",
+  "pt": "PERIGO",
+  "inclina": -0.22,
+  "modo": "escuro",
+  "linha": "claro",
+  "pct": 0.5,
+  "limiar": 300,
+  "tinta": [
+   140,
+   0,
+   0
+  ],
+  "fonte": "C:/Windows/Fonts/arialbd.ttf",
+  "altura": 10,
+  "dy": 0,
+  "resto": [
+   2,
+   3,
+   47,
+   29,
+   "vermelho",
+   30
+  ]
+ },
+ {
+  "arquivo": "ART/SCENERY/SADSIGN2.FRM",
+  "quadro": 0,
+  "caixa": [
+   10,
+   36,
+   32,
+   15
+  ],
+  "en": "HIGH",
+  "pt": "ALTA",
+  "inclina": -0.22,
+  "modo": "claro",
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/SCENERY/SADSIGN2.FRM",
+  "quadro": 0,
+  "caixa": [
+   3,
+   53,
+   46,
+   15
+  ],
+  "en": "VOLTAGE",
+  "pt": "TENSÃO",
+  "inclina": -0.22,
+  "modo": "claro",
+  "limiar": 300,
+  "altura": 10,
+  "dy": 1
+ },
+ {
+  "arquivo": "ART/SCENERY/KLASIGN3.FRM",
+  "quadro": 0,
+  "caixa": [
+   5,
+   16,
+   49,
+   12
+  ],
+  "en": "BATHHOUSE",
+  "pt": "BANHOS",
+  "inclina": -0.25,
+  "modo": "escuro",
+  "limiar": 100
+ },
+ {
+  "arquivo": "ART/SCENERY/SIGN04.FRM",
+  "quadro": 0,
+  "caixa": [
+   10,
+   24,
+   38,
+   22
+  ],
+  "en": "GUNS",
+  "pt": "ARMAS",
+  "inclina": -0.25,
+  "modo": "escuro",
+  "limiar": 100,
+  "linha": "claro",
+  "pct": 0.45,
+  "tinta": [
+   18,
+   14,
+   14
+  ]
+ },
+ {
+  "arquivo": "ART/INTRFACE/IFACE.FRM",
+  "quadro": 0,
+  "caixa": [
+   532,
+   43,
+   31,
+   12
+  ],
+  "en": "MAP",
+  "pt": "MAPA",
+  "modo": "claro",
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/INTRFACE/HR_IFACE_800.FRM",
+  "quadro": 0,
+  "caixa": [
+   692,
+   43,
+   31,
+   12
+  ],
+  "en": "MAP",
+  "pt": "MAPA",
+  "modo": "claro",
+  "limiar": 300
+ },
+ {
+  "arquivo": "ART/INTRFACE/MAPUP.FRM",
+  "quadro": 0,
+  "caixa": [
+   5,
+   3,
+   31,
+   12
+  ],
+  "en": "MAP",
+  "pt": "MAPA",
+  "modo": "claro",
+  "limiar": 230
+ },
+ {
+  "arquivo": "ART/INTRFACE/MAPDN.FRM",
+  "quadro": 0,
+  "caixa": [
+   5,
+   3,
+   31,
+   12
+  ],
+  "en": "MAP",
+  "pt": "MAPA",
+  "modo": "claro",
+  "limiar": 500
+ },
+ {
+  "arquivo": "ART/INTRFACE/CHADN.FRM",
+  "quadro": 0,
+  "caixa": [
+   5,
+   3,
+   31,
+   12
+  ],
+  "en": "CHA",
+  "pt": "FIC",
+  "modo": "claro",
+  "limiar": 500
+ }
+]

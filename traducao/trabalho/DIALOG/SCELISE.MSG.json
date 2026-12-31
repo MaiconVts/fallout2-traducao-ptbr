@@ -1,0 +1,586 @@
+{
+ "arquivo": "DIALOG/SCELISE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a pretty young woman dressed in combat clothes.",
+   "pt": "Você vê uma moça bonita com roupa de combate."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's Elise.",
+   "pt": "É Elise."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "She's got a no-nonsense air about her, like she's used to giving orders and having folks obey them.",
+   "pt": "Tem um ar de quem não está pra brincadeira, como se vivesse dando ordens e sendo obedecida."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You again?",
+   "pt": "Você de novo?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Karl sent me.",
+   "pt": "O Karl me mandou."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Doc Jubilee said I should talk to you.",
+   "pt": "O Doutor Jubilee disse que eu devia falar com você."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Guh?",
+   "pt": "Guh?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm looking for an outfit. One that hates slavery. Calls itself the New California Rangers.",
+   "pt": "Estou procurando um bando. Um que odeia escravidão. Se chama Vigias da Nova Califórnia."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Can you fix my car?",
+   "pt": "Você pode consertar o meu carro?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Uh - I thought this place was deserted.",
+   "pt": "Hã... Achei que este lugar estava abandonado."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Did he now? What did he tell you?",
+   "pt": "Ele disse, é? E o que foi que ele te falou?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Not much. That you were good folks and I might want to hook up with you.",
+   "pt": "Pouca coisa. Que vocês são gente boa e que eu devia me juntar a vocês."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Said you'd paid good money.",
+   "pt": "Disse que você pagava bem."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm Elise. That's Gond. We're members of a 'group' that's trying to do right for folks.",
+   "pt": "Eu sou Elise. Aquele é o Gond. Somos de um \"grupo\" que tenta fazer o bem pras pessoas."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You don't look like a charity or a church.",
+   "pt": "Vocês não têm cara de instituição de caridade nem de igreja."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Sounds interesting. Right in what way?",
+   "pt": "Parece interessante. Bem de que jeito?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I just want to get my car fixed.",
+   "pt": "Só quero consertar o meu carro."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Just get yourself out of here. Saloon's back on main street.",
+   "pt": "Só se mande daqui. O saloon fica lá na rua principal."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hates slavery, huh. Interesting. What would you do if you found this outfit?",
+   "pt": "Odeia escravidão, hein. Interessante. O que você faria se encontrasse esse bando?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'd ask to join them.",
+   "pt": "Pediria pra entrar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'd kick their butts.",
+   "pt": "Dava uma surra neles."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "None of your business. Now get out.",
+   "pt": "Não é da sua conta. Agora cai fora."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "We've gotten out of the car business. Closed permanently. Goodbye.",
+   "pt": "A gente saiu do ramo de carros. Fechado em definitivo. Tchau."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "It's not. Goodbye.",
+   "pt": "Não é. Tchau."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "All right, so tell me. What's your opinion of slavers?",
+   "pt": "Certo, então me diz. Qual a sua opinião sobre escravagistas?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Hate 'em. Disgusting, vile scum of the earth.",
+   "pt": "Odeio. A escória nojenta e desprezível da terra."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "If they leave me alone, I leave them alone.",
+   "pt": "Se me deixam em paz, eu deixo em paz."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Some of my best friends are slavers.",
+   "pt": "Tenho grandes amizades entre escravagistas."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Money all you care about?",
+   "pt": "Só pensa em dinheiro?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Of course not. I believe in truth, justice and fighting for the oppressed,",
+   "pt": "Claro que não. Acredito na verdade, na justiça e em lutar pelos oprimidos,"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "It's a start - until somebody names a better cause to fight for.",
+   "pt": "Já é um começo, até alguém aparecer com uma causa melhor pra lutar."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "What else is there?",
+   "pt": "E o que mais existe?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Don't bullshit me. I can see what kind of person you are. Goodbye.",
+   "pt": "Não me vem com papo furado. Dá pra ver que tipo de pessoa você é. Tchau."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "If you don't know, then I'm wasting my time. Goodbye.",
+   "pt": "Se você não sabe, então estou perdendo meu tempo. Tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "No, we are not a religious organization. Mind if I ask you a question?",
+   "pt": "Não, não somos uma organização religiosa. Posso te fazer uma pergunta?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "No, go ahead.",
+   "pt": "Não, pode perguntar."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Not so fast. You've got to pass a test to join the Rangers.",
+   "pt": "Calma lá. Você precisa passar num teste pra entrar para os Vigias."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Fine. Just tell me.",
+   "pt": "Beleza. Só me diz qual é."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Test? What is this - school?",
+   "pt": "Teste? Isto aqui é o quê, escola?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "There's a slaver just outside town. Maybe you've seen his place. Free the slaves there and then come back and talk to us.",
+   "pt": "Tem um escravagista logo na saída da cidade. Talvez você tenha visto o lugar dele. Liberte as pessoas escravizadas lá e depois volte pra falar com a gente."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I can do that.",
+   "pt": "Isso eu faço."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "No way. I'm don't want to make any trouble here.",
+   "pt": "Nem pensar. Não quero arrumar encrenca aqui."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Well, it's your lucky day.",
+   "pt": "Então é o seu dia de sorte."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "That's the kind of attitude that allows the atrocity of slavery to exist in the first place. I'm sorry, but there is no place for you in our organization.",
+   "pt": "É esse tipo de atitude que permite que a atrocidade da escravidão exista, pra começo de conversa. Lamento, mas não há lugar pra você na nossa organização."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Tá."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "So, changed your mind? Ready to prove your worth?",
+   "pt": "E aí, mudou de ideia? Quer provar o seu valor?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "What was it you wanted done?",
+   "pt": "O que era mesmo que vocês queriam que fosse feito?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Shouldn't you be doing something? Don't come back here until the job's done.",
+   "pt": "Você não devia estar fazendo alguma coisa? Não volte aqui antes de terminar o serviço."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I've heard the news already. You freed the slaves. Good work! So, you ready to become a Ranger?",
+   "pt": "Já soube da notícia. Você libertou os escravos. Bom trabalho! E então, quer virar Vigia?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I hear you're the one who freed all the slaves outside the city gates. That was a fine thing you did and I just want to shake your hand.",
+   "pt": "Ouvi dizer que foi você quem libertou todos os escravos fora dos portões da cidade. Foi uma bela coisa, e só quero apertar a sua mão."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Simple. We believe slavery is wrong and we'll do what we must to fight it. In NCR, we got a lot of friends in high places. Thanks to them we've already banned slavery down south, but now we're hoping to spread the word north.",
+   "pt": "Simples. Acreditamos que a escravidão é errada e vamos fazer o que for preciso pra combatê-la. Na NRC temos muita amizade em altos escalões. Graças a isso já proibimos a escravidão no sul, e agora esperamos levar a mensagem pro norte."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "The Rangers sound like a group I'd be proud to join. Sign me up.",
+   "pt": "Os Vigias parecem um grupo do qual eu teria orgulho de participar. Pode me alistar."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Interesting... I'll have to think about what you've said.",
+   "pt": "Interessante... Vou ter que pensar no que você disse."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Do you swear to fight slavery whenever the opportunity arises and to help your fellow Rangers whenever they're in need?",
+   "pt": "Você jura combater a escravidão sempre que a oportunidade surgir e ajudar os demais Vigias sempre que precisarem?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "No,",
+   "pt": "Não,"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Congratulations, you're now a Ranger.",
+   "pt": "Parabéns, agora você é Vigia."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Well-met, fellow Ranger. Afraid there's not much for you to do around here at this time. Most our people are already out on patrol. I'll spread the word that you're one of us now. I wouldn't want you getting shot by one of us.",
+   "pt": "Salve, Vigia! Receio que não haja muito pra você fazer por aqui no momento. A maior parte do nosso pessoal já está em patrulha. Vou espalhar que agora você é dos nossos. Não quero ver ninguém do grupo atirando em você."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Well, we're always looking for good people to further our cause. If you change your mind, look me up. Are you sure you won't take the opportunity to join now?",
+   "pt": "Bom, a gente está sempre atrás de gente boa pra fortalecer a causa. Se mudar de ideia, me procure. Tem certeza que não quer aproveitar pra entrar agora?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm sure.",
+   "pt": "Tenho certeza."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Well, now that you mention it, I think I would like to be a Ranger.",
+   "pt": "Bom, já que você falou, acho que eu gostaria de ser Vigia."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I see. Well, I represent a group called the New California Rangers. Someone with views such as yours could qualify for membership. You interested?",
+   "pt": "Entendo. Pois eu represento um grupo chamado Vigias da Nova Califórnia. Alguém com opiniões como as suas pode se qualificar pra entrar. Tem interesse?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Great! Sign me up.",
+   "pt": "Ótimo! Pode me alistar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Sounds interesting. What can you tell me about the Rangers?",
+   "pt": "Parece interessante. O que você pode me contar sobre os Vigias?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I see. Well thanks for stopping by but I can't see that we have anything more to say to each other. If you change your mind, come back and see me.",
+   "pt": "Entendo. Bom, obrigada pela visita, mas não vejo mais o que a gente tenha pra dizer. Se mudar de ideia, volte pra me ver."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Tá."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "That being the case, I have to ask you to get out of my sight. Now!",
+   "pt": "Sendo assim, preciso pedir que suma da minha frente. Agora!"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Tá."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "A slaver! Get out of here before I remove that tattoo of yours with a bullet!",
+   "pt": "Escravagista! Saia daqui antes que eu arranque essa sua tatuagem com uma bala!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Try it!",
+   "pt": "Tenta!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "We've got agents and sympathizers in some of the towns up north. We're spreading the word and hitting slavers wherever we can.",
+   "pt": "Temos agentes e simpatizantes em algumas cidades do norte. Estamos espalhando a mensagem e atacando os escravagistas onde der."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Hello again. Have you changed your mind about joining us?",
+   "pt": "Olá de novo. Mudou de ideia sobre se juntar a nós?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "That doesn't belong to you. Now leave or I will get violent.",
+   "pt": "Isso não é seu. Agora vá embora, ou vou partir pra violência."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I don't know what you did to Gond, but you're going to pay!",
+   "pt": "Não sei o que você fez com o Gond, mas vai pagar caro!"
+  }
+ ]
+}

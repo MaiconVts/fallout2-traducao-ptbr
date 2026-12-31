@@ -1,0 +1,418 @@
+{
+ "arquivo": "DIALOG/BCDALIA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a young woman in tattered clothing.",
+   "pt": "Você vê uma moça de roupas esfarrapadas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Dalia.",
+   "pt": "Você vê Dalia."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a young woman in tattered clothing. She seems very alert, and watches her surroundings\r\n carefully.",
+   "pt": "Você vê uma moça de roupas esfarrapadas. Ela parece muito alerta e observa tudo em volta com atenção."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hi. I'm Dalia. What can I help you with?",
+   "pt": "Oi. Eu sou a Dalia. Em que posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Nothing, just say hi.",
+   "pt": "Nada, só dizer oi."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uh, who you?",
+   "pt": "Hã, quem você?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "What you do here?",
+   "pt": "Que você fazer aqui?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You look like guard.",
+   "pt": "Você parecer guarda."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Eu ir agora."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Just saying hello.",
+   "pt": "Só passei pra dar um oi."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What are you doing?",
+   "pt": "O que você está fazendo?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You look like you're guarding that trail.",
+   "pt": "Parece que você está vigiando essa trilha."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I'll be going now.",
+   "pt": "Já vou indo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Well, hello to you. Now, I'm sorry, but you should go.",
+   "pt": "Então, olá pra você. Agora, sinto muito, mas é melhor você ir."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Me want talk.",
+   "pt": "Eu querer falar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Ok, me go.",
+   "pt": "Tá, eu ir."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I want to talk to you.",
+   "pt": "Eu quero falar com você."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I said I'm Dalia. Look, I don't mean to be rude, but I don't want to talk to anyone right now. Okay?",
+   "pt": "Eu disse que sou a Dalia. Olha, não quero ser grossa, mas não quero falar com ninguém agora. Tá bom?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Okay, bye.",
+   "pt": "Tá, tchau."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Just little more.",
+   "pt": "Só mais pouquinho."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Then I'll leave.",
+   "pt": "Aí eu ir embora."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I just want to ask you a question.",
+   "pt": "Só quero fazer uma pergunta."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I like the fresh air, I like the trees, so I'm standing here. Do you have a problem with that?",
+   "pt": "Eu gosto de ar puro, gosto das árvores, então fico aqui parada. Algum problema com isso?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Sorry, me go.",
+   "pt": "Desculpa, eu ir."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "No, not problem. Me ask you something.",
+   "pt": "Não, não problema. Eu perguntar coisa."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I don't have a problem, but I am curious about something.",
+   "pt": "Problema nenhum, mas tenho uma curiosidade."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Sorry, I'll be going then.",
+   "pt": "Desculpa, então já vou."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "No, I'm not guarding the trail. There's nothing in this hole worth guarding. I told you, I'm\r\n enjoying the fresh air. Now go away.",
+   "pt": "Não, não estou vigiando a trilha. Não tem nada neste buraco que valha a pena vigiar. Eu já disse, estou curtindo o ar puro. Agora vai embora."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You nice talk to. Me talk more.",
+   "pt": "Bom falar com você. Eu falar mais."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Sorry me bother. Me go.",
+   "pt": "Desculpa eu incomodar. Eu ir."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "But we're having such a nice conversation, why stop?",
+   "pt": "Mas a conversa está tão boa, pra que parar?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I guess it's time to leave.",
+   "pt": "Acho que é hora de ir."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Oh no, it's the pest again. Look, I have nothing to say to you. Go away!",
+   "pt": "Ah, não, a praga de novo. Olha, não tenho nada pra dizer a você. Vai embora!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I have no quarrel with you. Leave me be.",
+   "pt": "Não tenho nada contra você. Me deixa quieta."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Hi. I'm Dalia. What can I help you with?",
+   "pt": "Oi. Eu sou a Dalia. Em que posso ajudar?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Person go by here? In hurry?",
+   "pt": "Pessoa passar aqui? Com pressa?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Did you see someone go by here in a hurry?",
+   "pt": "Você viu alguém passar por aqui com pressa?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I see people go by here every day. I really don't pay much attention to them.",
+   "pt": "Vejo gente passar aqui todo dia. Não presto muita atenção."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Me not have time for you crap.",
+   "pt": "Eu não ter tempo pra sua merda."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Oh, okay.",
+   "pt": "Ah, tá bom."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Girl life at stake. Young girl. Someone daughter. You please help?",
+   "pt": "Vida de menina em perigo. Menina nova. Filha de alguém. Você ajudar, por favor?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I don't have time for your crap.",
+   "pt": "Não tenho tempo pra sua merda."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Fine, bye.",
+   "pt": "Beleza, tchau."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Look, a young girl's life is at stake here. The daughter of a worried mother. Can you please\r\n help me out?",
+   "pt": "Olha, a vida de uma menina está em jogo. A filha de uma mãe aflita. Você pode me ajudar, por favor?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I don't give a radrat's ass... I'm sorry. I'm just a gun who was hired to stand here and guard\r\n this trail. Other than that, I don't know what's going on around here. I had a daughter once, though,\r\n and...yeah, some guy went by here. I let him through because he knew the proper sign...just like the\r\n sign you gave me. Go on. I'm outta here. ",
+   "pt": "Não dou a mínima, nem um peido de rato radioativo... Foi mal. Sou só uma arma de aluguel, contratada pra ficar aqui vigiando essa trilha. Fora isso, não sei o que rola por aqui. Mas eu já tive uma filha, e... é, um cara passou por aqui. Deixei passar porque ele sabia o sinal certo... igualzinho ao sinal que você me deu. Vai lá. Tô caindo fora. "
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Thanks. Me no forget this, Dalia.",
+   "pt": "Valeu. Eu não esquecer isso, Dalia."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Thanks. I won't forget this, Dalia.",
+   "pt": "Valeu. Não vou esquecer isso, Dalia."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Then go the hell away and leave me be!",
+   "pt": "Então some daqui e me deixa em paz!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Done.",
+   "pt": "Pronto."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Then go the hell away and leave me be!",
+   "pt": "Então some daqui e me deixa em paz!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Done.",
+   "pt": "Pronto."
+  }
+ ]
+}

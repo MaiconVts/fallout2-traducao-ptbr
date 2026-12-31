@@ -1,0 +1,263 @@
+# QUICK LOOK
+{100}{}{Você vê um dos homens do Bishop.}
+
+# EXAMINES
+{150}{}{Você vê um homem de aparência dura vestido com armadura de couro. Inúmeras cicatrizes e ferimentos de bala cobrem o corpo dele.}
+{151}{}{Você vê um dos homens do Bishop. Ele varre a área com os olhos e alisa a arma.}
+
+# 1. FLOAT DIALOGUE: ENCLAVE DESTROYED IS TRUE
+{200}{}{Ei! }
+{201}{}{::aclama::}
+{202}{}{::aplaude::}
+{203}{}{::assobia::}
+
+# 2. FLOAT DIALOGUE: POWER ARMOR
+{205}{}{Como diabos você vai ao banheiro com essa coisa no corpo?}
+
+# 3. FLOAT DIALOGUE: PLAYER = FEMALE/MALE, MADE MAN, FA=BISHOP [ARMED]
+{210}{}{Belo trabuco você tem aí, }
+
+# 4. FLOAT DIALOGUE: PLAYER = FEMALE/MALE, MADE MAN, FA=BISHOP [SNEAK]
+{215}{}{Ahn, por que está se esgueirando, }
+{216}{}{Ahn, ei, }
+
+# 5. FLOAT DIALOGUE: PLAYER = FEMALE/MALE, MADE MAN, FA=BISHOP [NORMAL]
+{220}{}{E aí, }
+{221}{}{Ei, }
+{222}{}{Ei, }
+
+# 6. FLOAT/CLICK DIALOGUE: MADE MAN, FA=NOT BISHOP
+{225}{}{Você acabou de entrar no lugar errado, seu merda.}
+{226}{}{Olha só a cara de pau desse filho da puta... vaza, moleque, antes que a gente encha você de bala.}
+{227}{}{Esse cara está pedindo encrenca...}
+{228}{}{Ouvi dizer que a família }
+{229}{}{É melhor você ir embora, }
+{230}{}{Ora, se não é }
+{231}{}{Não achei que os membros da família }
+{232}{}{Você acabou de entrar no lugar errado, vadia.}
+{233}{}{Olha só a marra dessa vadia...}
+{234}{}{Vaza, garota. Antes que a gente encha você de bala.}
+{235}{}{Essa vadia está pedindo encrenca...}
+{236}{}{Ouvi dizer que a família }
+
+# 8. FLOAT DIALOGUE: MALE, PRIZEFIGHTER [ARMED]
+{250}{}{E aí, campeão. Arma aqui não, falou?}
+{251}{}{E aí, campeão! Guarda essa arma.}
+{252}{}{Ei, }
+
+# 9. FLOAT DIALOGUE: MALE, PRIZEFIGHTER AND MALE PORN STAR [SNEAK]
+{255}{}{Pra que está se esgueirando por aí?}
+{256}{}{Está tentando fugir dos fãs?}
+{257}{}{Ahn, pra que tanto segredo?}
+
+# 10. FLOAT DIALOGUE: MALE/FEMALE, PRIZEFIGHTER
+{260}{}{E aí, }
+{261}{}{E aí, }
+
+# 11. FLOAT DIALOGUE: PORN STAR [ARMED]
+{265}{}{E aí, garanhão. Arma aqui não, falou?}
+{266}{}{Ei, }
+{267}{}{E aí, }
+{268}{}{Amor, você não pode andar armada aqui. He-he... você já é perigosa demais do jeito que está.}
+{269}{}{Ei, }
+
+# 13. FLOAT DIALOGUE: [PORN STAR, FEMALE] [SNEAK]
+{275}{}{Amor, com um corpo desses, você não vai conseguir se esgueirar em lugar nenhum.}
+
+# 14. FLOAT DIALOGUE: [PORN STAR, NORMAL]
+{280}{}{Adoro os filmes, }
+{281}{}{Adorei você em Great Balls for Hire.}
+{282}{}{Adorei você em Good Will Humping.}
+{283}{}{Sou muito fã do seu trabalho em Pokeahotass.}
+{284}{}{Adorei "Vault Sex-Teen". Foi inspirado. Uma proeza cinematográfica.}
+{285}{}{::Assobia::}
+
+# 16. FLOAT DIALOGUE: SLAVER [ARMED]
+{295}{}{Está querendo encher uma cova em Golgotha, escravagista? Guarda essa coisa.}
+{296}{}{Guarda essa arma, escravagista, senão uso você de alvo.}
+{297}{}{Escravagista, é melhor você guardar essa arma AGORA.}
+
+# 17. FLOAT DIALOGUE: SLAVER [SNEAK]
+{300}{}{Está querendo encher uma cova em Golgotha, escravagista? Para de se esgueirar.}
+{301}{}{Para de se esgueirar, escravagista, senão uso você de alvo.}
+{302}{}{Talvez seja melhor voltar pra escola de ninja, escravagista. Agora para de se esgueirar.}
+{303}{}{Escravagista, é melhor parar com essa merda de se esgueirar AGORA.}
+
+# 18. FLOAT DIALOGUE: MALE/FEMALE, NO REP [ARMED]
+{305}{}{Está querendo encher uma cova em Golgotha, tribal? Guarda essa coisa.}
+{306}{}{Guarda essa arma, tribal, senão uso você de alvo.}
+{307}{}{Tribal, é melhor você guardar essa arma AGORA.}
+
+# 19. FLOAT DIALOGUE: MALE/FEMALE, NO REP [SNEAK]
+{310}{}{Está querendo encher uma cova em Golgotha, tribal? Para de se esgueirar.}
+{311}{}{Para de se esgueirar, tribal, senão uso você de alvo.}
+{312}{}{Talvez seja melhor voltar pra escola de ninja, tribal. Agora para de se esgueirar.}
+{313}{}{Tribal, é melhor parar com essa merda de se esgueirar AGORA.}
+
+# 20. FLOAT DIALOGUE: COMPANION: ROBOBRAIN
+{315}{}{Tira esse robô daqui. Agora.}
+{316}{}{Tira esse robô daqui antes que a gente transforme ele em fogueira de lata de lixo.}
+{317}{}{Se esse robô ficar, vai virar sucata de peça.}
+
+# 21. FLOAT DIALOGUE: COMPANION: MARCUS
+{320}{}{Bem que eu *achei* que senti cheiro de mutante. Tira essa bunda amarela daqui.}
+{321}{}{Você e o seu amigo mutante estão querendo levar tiro? Some.}
+{322}{}{É melhor esse mutante sumir daqui agora mesmo, senão a gente vai pendurar a cabeça dele na parede.}
+
+# 22. FLOAT DIALOGUE: MALE/FEMALE, NO REP
+{325}{}{Viu a luta ontem à noite?}
+{326}{}{Vou pro Cat's Paw depois do serviço.}
+
+# 23. CLICK DIALOGUE: ENCLAVE DESTROYED IS TRUE
+{330}{}{Eu achava que o Presidente era um mito, um bicho-papão pra assustar criança.}
+{331}{}{Parece que você foi ao inferno e voltou. Relaxe um pouco. Você merece.}
+{332}{}{Iam jogar um vírus novo no ar? Desgraçados. Espero que tenha atirado em alguns por mim.}
+{333}{}{Talvez você queira jogar o jogo de novo com outro personagem.}
+{334}{}{Você tem que ter muito músculo pra estourar o Enclave como estourou.}
+{335}{}{Só passeando por aí depois de terminar, catando uns XP, é? Bom, por favor, não me mate, tá?}
+{336}{}{New Reno foi desenhada por Chris Avellone e roteirizada por Tom French. Dizem que os dois vão se casar em breve.}
+{337}{}{Espero ser um personagem importante em Fallout 3, como a Tandi ou o Ian. Ser capanga é um saco.}
+{338}{}{É, já peguei a Tandi uma vez. Quando ela era nova, quero dizer.}
+{339}{}{Aquela mina Lynette está precisando muito de um carinho, sabe?}
+{340}{}{Ouvi dizer que você arrebentou aquele Enclave lá no sul. Muita coragem.}
+
+# 24. CLICK DIALOGUE: MALE/FEMALE, MADE MAN, SAME FAMILY
+{350}{}{Ei, }
+{351}{}{E aí, }
+{352}{}{Ei, }
+{353}{}{Ouvi dizer que o Tommy the Balls voltou à cidade pra conferir como estão as coisas. Cuidado com ele.}
+{354}{}{Se você vir o Tommy the Balls, saia do caminho dele.}
+{355}{}{Fala bem de mim pro Bishop?}
+{356}{}{Belos panos. Queria eu estar de bem com o chefe também.}
+{357}{}{Alguma dica pra um cara como eu?}
+{358}{}{A família Bishop tem sido boa comigo.}
+{359}{}{John Bishop vai mandar nesta cidade.}
+{360}{}{Hoje está tudo bem sossegado.}
+{361}{}{Vem tempestade.}
+{362}{}{O fedor de Golgotha estava terrível ontem à noite.}
+{363}{}{Quando a gente vai apagar uma das outras famílias?}
+{364}{}{Com você do nosso lado, as outras famílias não têm chance, chefe.}
+{365}{}{Posso buscar alguma coisa, chefe?}
+{366}{}{Alguma notícia das outras famílias?}
+{367}{}{Ahn, tem Jet?}
+{368}{}{Eu bem que queria um drinque...}
+{369}{}{A Sra. Bishop estava me secando de novo. Fico sem jeito.}
+{370}{}{A Sra. Bishop fica me olhando como se eu fosse um naco de carne. Queria que ela entendesse que só quero um abraço.}
+{371}{}{Aquela menina do Bishop é um pedaço de mau caminho.}
+{372}{}{Aquela menina do Bishop é encrenca.}
+{373}{}{Ouvi dizer que um dos rapazes embebedou a filha do Bishop, e o Sr. Bishop esfolou o cara.}
+{374}{}{Se for falar com o Bishop, fique longe da mulher e da filha... só dá encrenca.}
+
+# 25. CLICK DIALOGUE: PRIZEFIGHTER
+{380}{}{Ouvi dizer que a Sra. Bishop estava procurando você. Se cuida, parceiro.}
+{381}{}{Ouvi dizer que a filha do Bishop estava procurando você. Ela é encrenca.}
+{382}{}{Você não parece tão durão, Sr. Pugilista.}
+{383}{}{Sabe, a família Bishop bem que precisava de alguém como você. Casca-grossa. Sem concessões.}
+{384}{}{Você devia falar com o Bishop sobre um trabalho.}
+{385}{}{Talvez você queira se juntar a nós. A gente vai mandar em New Reno.}
+{386}{}{Apostei $20 em você!}
+{387}{}{Ei, campeão! A última luta foi demais!}
+{388}{}{Vi você lutar no ringue. Que belo cruzado de direita você dá.}
+{389}{}{Vai entregar a luta? Apostei $30 em você.}
+{390}{}{Quanto você levanta no supino?}
+{391}{}{Onde você malha?}
+{392}{}{Cuidado com o Masticator. Ele tem gosto por orelha.}
+{393}{}{Eu pagava uma bebida pra você se não tivesse torrado todo o meu dinheiro apostando no seu adversário.}
+{394}{}{Quer lutá?}
+{395}{}{Você não parece tão durona, Dona Gancho de Esquerda.}
+{396}{}{Posso ver você flexionando o abdômen?}
+
+# 27. CLICK DIALOGUE: PORN STAR
+{400}{}{Ouvi dizer que a Sra. Bishop estava procurando você. Se cuida, parceiro.}
+{401}{}{Me arruma um serviço, parceiro? Vai. Sou o rei dos garanhões.}
+{402}{}{Adoro os filmes, }
+{403}{}{Adorei você em Great Balls for Hire.}
+{404}{}{Adorei você em Good Will Humping.}
+{405}{}{Sou muito fã do seu trabalho em Pokeahotass.}
+{406}{}{Adorei "Vault Sex-Teen". Foi inspirado. Uma proeza cinematográfica.}
+{407}{}{Ouvi dizer que a filha do Bishop estava procurando você. Ela é encrenca.}
+{408}{}{Tem vaga no estúdio?}
+{409}{}{Adorei "Vault Sex-Teen". Foi inspirado. Uma proeza cinematográfica.}
+{410}{}{Ouvi dizer que o Tommy the Balls quer lhe fazer uma exibição particular.}
+{411}{}{Amei seu último filme. Posso ajudar você a ensaiar o próximo?}
+{412}{}{Me arruma um serviço que eu mostro uns dos meus movimentos.}
+{413}{}{Quando é que você vai passar pra me ver?}
+{414}{}{Ei, você vai dançar aqui hoje à noite?}
+{415}{}{Está de matar, amorzinho.}
+{416}{}{A Dona Sorte vai ficar com ciúme se você continuar aparecendo por aqui.}
+
+# 29. CLICK DIALOGUE: [SLAVER]
+{420}{}{Como andam as coisas lá no Den?}
+{421}{}{Essa marca de escravagista doeu quando você a levou?}
+{422}{}{Pensei em virar escravagista, mas detesto toda aquela viagem.}
+{423}{}{Está procurando os Stables? É lá que fica a maioria dos escravos.}
+{424}{}{Estar na família Bishop é um bom esquema.}
+{425}{}{Vai trazer uma leva nova de escravos ou está levando uns em caravana?}
+{426}{}{Vocês precisam arrumar mercadoria nova... a última leva de escravos era muito ruim.}
+{427}{}{Vocês pegaram mais escravos de tribo?}
+{428}{}{Quanto está o preço de escravo hoje em dia?}
+{429}{}{Escravo, brahmin, dá no mesmo.}
+
+# 30. CLICK DIALOGUE: MALE/FEMALE, NO REP (Good Reaction)
+{440}{}{Se está procurando trabalho, a gente podia aproveitar alguém como você. Fale com o Sr. Bishop.}
+{441}{}{Está procurando trabalho? Talvez queira falar com o Sr. Bishop.}
+
+# 31. CLICK DIALOGUE: MALE, NO REP (Bad Reaction)
+{445}{}{Cai fora, tribal.}
+{446}{}{Não tenho narco nenhum pra você, tribal.}
+{447}{}{Vai fumar o seu cachimbo da paz, tribal.}
+{448}{}{NÃO estou a fim de papo. Some.}
+{449}{}{Se manda, tribal.}
+{450}{}{Sabe quem eu sou? Sou um dos homens do Bishop. Agora vaza.}
+{451}{}{Quer me deixar puto? Você não vai gostar de mim quando eu estiver puto.}
+{452}{}{Vaza antes que eu use você de alvo.}
+{453}{}{Procurando encrenca? Continue falando comigo e veja o que acontece.}
+
+# 32. CLICK DIALOGUE: FEMALE, NO REP (Bad Reaction)
+{460}{}{Não estou atrás de rabo de tribo agora. Volta depois.}
+{461}{}{Não tenho tempo de te comer agora, tribal. Por que não volta depois?}
+{462}{}{Não, não sei onde isso fica, agora vaza! ::Tribais idiotas.::}
+{463}{}{Cai fora, tribal.}
+{464}{}{Os Bishop não falam com lixo de tribo, temos coisa melhor pra fazer.}
+{465}{}{Não tenho narco nenhum pra você, tribal.}
+{466}{}{Vai fumar o seu cachimbo da paz, tribal.}
+{467}{}{NÃO estou a fim de papo. Some.}
+{468}{}{Se manda, tribal.}
+{469}{}{Sabe quem eu sou? Sou um dos homens do Bishop. Agora vaza.}
+{470}{}{Quer me deixar puto? Você não vai gostar de mim quando eu estiver puto.}
+{471}{}{Vaza antes que eu use você de alvo.}
+{472}{}{Procurando encrenca? Continue falando comigo e veja o que acontece.}
+{473}{}{Não bebi cerveja suficiente pra achar você bonito. Some.}
+{474}{}{Você deve ser o bicho de tribo mais feio que já vi.}
+{475}{}{Some daqui antes que eu deixe você ainda mais feio na porrada.}
+{476}{}{Vá latir pra alguém mais bêbado que eu, vadia.}
+
+# 34. FLOAT DIALOGUE: COMPANION: LENNY
+{490}{}{Bem que eu *achei* que senti cheiro de coisa podre. Tira esse seu moleque necrótico daqui.}
+{491}{}{Tira esse necrótico fedido daqui. Agora.}
+{492}{}{Se esse necrótico não sumir daqui em um minuto, vai ficar mais morto do que já está.}
+
+# END OF LINES
+{1200}{}{! Mandou bem chutando a bunda do Enclave!}
+{1210}{}{.}
+{1215}{}{?}
+{1216}{}{... pra que tanto segredo?}
+{1220}{}{, o que manda?}
+{1221}{}{, o que anda fazendo?}
+{1222}{}{! Tem se mantido longe de encrenca?}
+{1228}{}{ é um bando de frouxos. O que acha disso?}
+{1229}{}{. Agora.}
+{1230}{}{. A sua família não vai sentir sua falta?}
+{1231}{}{ tivessem tempo pra fazer muito mais que puxar o saco dos chefes.}
+{1236}{}{ é um bando de frouxos. Agora vejo que é verdade.}
+{1252}{}{! Não pode ficar mostrando arma aqui, falou?}
+{1260}{}{. Está se cuidando?}
+{1261}{}{. E aí?}
+{1266}{}{! Não pode ficar mostrando arma aqui, falou?}
+{1267}{}{! Guarda essa arma.}
+{1269}{}{! Pode mostrar os peitos, mas não pode mostrar arma aqui, falou?}
+{1280}{}{!}
+{1350}{}{. O que está rolando?}
+{1351}{}{. O que manda?}
+{1352}{}{. Tem se mantido longe de encrenca?}
+{1402}{}{!}

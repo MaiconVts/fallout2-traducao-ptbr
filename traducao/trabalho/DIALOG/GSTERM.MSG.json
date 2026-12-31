@@ -1,0 +1,1524 @@
+{
+ "arquivo": "DIALOG/GSTERM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a functional terminal.",
+   "pt": "Você vê um terminal em funcionamento."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the Reactor Maintenance and Repair Robot control terminal",
+   "pt": "Você vê o terminal de controle do Robô de Manutenção e Reparo do Reator"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a terminal. It appears to be functional.",
+   "pt": "Você vê um terminal. Parece estar funcionando."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "Hello. Welcome to RMR&RCT station 3.",
+   "pt": "Olá. Boas-vindas à estação 3 do RMR&RCT."
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "RMRRCT?",
+   "pt": "RMRRCT?"
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "Function?",
+   "pt": "Função?"
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "Action:",
+   "pt": "Ação:"
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "Initialize:",
+   "pt": "Inicializar:"
+  },
+  {
+   "i": 8,
+   "n": 115,
+   "som": "",
+   "en": "Logoff. ",
+   "pt": "Desconectar. "
+  },
+  {
+   "i": 9,
+   "n": 120,
+   "som": "",
+   "en": "Station #3 Reactor Maintenance & Repair Robot Control Terminal.",
+   "pt": "Estação #3, Terminal de Controle do Robô de Manutenção & Reparo do Reator."
+  },
+  {
+   "i": 10,
+   "n": 121,
+   "som": "",
+   "en": "Function?",
+   "pt": "Função?"
+  },
+  {
+   "i": 11,
+   "n": 122,
+   "som": "",
+   "en": "A robot, huh? Let me see what I can find out about that.",
+   "pt": "Um robô, é? Deixa eu ver o que consigo descobrir sobre isso."
+  },
+  {
+   "i": 12,
+   "n": 123,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 13,
+   "n": 130,
+   "som": "",
+   "en": "This terminal is designed to coordinate and command a Reactor Maintenance and Repair Robot.",
+   "pt": "Este terminal foi projetado para coordenar e comandar um Robô de Manutenção e Reparo do Reator."
+  },
+  {
+   "i": 14,
+   "n": 131,
+   "som": "",
+   "en": "RMRRCT?",
+   "pt": "RMRRCT?"
+  },
+  {
+   "i": 15,
+   "n": 132,
+   "som": "",
+   "en": "A robot, huh? Let me see what I can find out about that.",
+   "pt": "Um robô, é? Deixa eu ver o que consigo descobrir sobre isso."
+  },
+  {
+   "i": 16,
+   "n": 133,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 17,
+   "n": 140,
+   "som": "",
+   "en": "This terminal is used to input command data for the robotic maintenance and repair unit assignedto Poseidon Oil—Reactor #5. This terminal also allows access to PoseidoNet.",
+   "pt": "Este terminal é usado para inserir dados de comando para a unidade robótica de manutenção e reparo designada à Poseidon Oil, Reator #5. Este terminal também permite acesso à PoseidoNet."
+  },
+  {
+   "i": 18,
+   "n": 141,
+   "som": "",
+   "en": "A Robot? Let me see what I can find out about that.",
+   "pt": "Um robô? Deixa eu ver o que consigo descobrir sobre isso."
+  },
+  {
+   "i": 19,
+   "n": 142,
+   "som": "",
+   "en": "Some kind of network, huh? I wonder if I can access that.",
+   "pt": "Alguma espécie de rede, é? Será que consigo acessar?"
+  },
+  {
+   "i": 20,
+   "n": 143,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 21,
+   "n": 150,
+   "som": "",
+   "en": "Fl>)$#_~)u-*+$#\\)_+@#$%-0? %#$ (dkhdsdsklfjsd? Now Starting Win21, Please Wait…. Pear OS Command Not recognized. Now initiating DOD HDD Erase.",
+   "pt": "Fl>)$#_~)u-*+$#\\)_+@#$%-0? %#$ (dkhdsdsklfjsd? Iniciando Win21, aguarde... Comando do Pear OS não reconhecido. Iniciando apagamento de HD do Depto. de Defesa."
+  },
+  {
+   "i": 22,
+   "n": 151,
+   "som": "",
+   "en": "Hmmm. Ook?",
+   "pt": "Hmmm. Uk?"
+  },
+  {
+   "i": 23,
+   "n": 152,
+   "som": "",
+   "en": "Afjasdfaa kljkljl;jljljj?",
+   "pt": "Afjasdfaa kljkljl;jljljj?"
+  },
+  {
+   "i": 24,
+   "n": 160,
+   "som": "",
+   "en": "Reactor Maintenance Robot ready for initialization/startup sequence. Functional Access Code?:",
+   "pt": "Robô de Manutenção do Reator pronto para a sequência de inicialização. Código de Acesso Funcional?:"
+  },
+  {
+   "i": 25,
+   "n": 161,
+   "som": "",
+   "en": "Function?",
+   "pt": "Função?"
+  },
+  {
+   "i": 26,
+   "n": 162,
+   "som": "",
+   "en": "Action?",
+   "pt": "Ação?"
+  },
+  {
+   "i": 27,
+   "n": 163,
+   "som": "",
+   "en": "35C76863",
+   "pt": "35C76863"
+  },
+  {
+   "i": 28,
+   "n": 164,
+   "som": "",
+   "en": "A1546761",
+   "pt": "A1546761"
+  },
+  {
+   "i": 29,
+   "n": 165,
+   "som": "",
+   "en": "5B576005",
+   "pt": "5B576005"
+  },
+  {
+   "i": 30,
+   "n": 166,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 31,
+   "n": 170,
+   "som": "",
+   "en": "Initial Functional Access Code accepted. Enter Secondary Functional Access Code.",
+   "pt": "Código de Acesso Funcional Inicial aceito. Insira o Código de Acesso Funcional Secundário."
+  },
+  {
+   "i": 32,
+   "n": 171,
+   "som": "",
+   "en": "Reset.",
+   "pt": "Reiniciar."
+  },
+  {
+   "i": 33,
+   "n": 172,
+   "som": "",
+   "en": "Function?",
+   "pt": "Função?"
+  },
+  {
+   "i": 34,
+   "n": 173,
+   "som": "",
+   "en": "Action?",
+   "pt": "Ação?"
+  },
+  {
+   "i": 35,
+   "n": 174,
+   "som": "",
+   "en": "35C76863",
+   "pt": "35C76863"
+  },
+  {
+   "i": 36,
+   "n": 175,
+   "som": "",
+   "en": "A1546761",
+   "pt": "A1546761"
+  },
+  {
+   "i": 37,
+   "n": 176,
+   "som": "",
+   "en": "5B576005",
+   "pt": "5B576005"
+  },
+  {
+   "i": 38,
+   "n": 177,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 39,
+   "n": 180,
+   "som": "",
+   "en": "Secondary Functional Access Code accepted. Enter Tertiary Functional Access Code.",
+   "pt": "Código de Acesso Funcional Secundário aceito. Insira o Código de Acesso Funcional Terciário."
+  },
+  {
+   "i": 40,
+   "n": 181,
+   "som": "",
+   "en": "Reset.",
+   "pt": "Reiniciar."
+  },
+  {
+   "i": 41,
+   "n": 182,
+   "som": "",
+   "en": "Function?",
+   "pt": "Função?"
+  },
+  {
+   "i": 42,
+   "n": 183,
+   "som": "",
+   "en": "Action?",
+   "pt": "Ação?"
+  },
+  {
+   "i": 43,
+   "n": 184,
+   "som": "",
+   "en": "35C76863",
+   "pt": "35C76863"
+  },
+  {
+   "i": 44,
+   "n": 185,
+   "som": "",
+   "en": "A1546761",
+   "pt": "A1546761"
+  },
+  {
+   "i": 45,
+   "n": 186,
+   "som": "",
+   "en": "5B576005",
+   "pt": "5B576005"
+  },
+  {
+   "i": 46,
+   "n": 187,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 47,
+   "n": 190,
+   "som": "",
+   "en": "Tertiary Functional Access Code Accepted. RM&RR Unit warming up… Unit ready for service. Service Procedure?:",
+   "pt": "Código de Acesso Funcional Terciário Aceito. Unidade RM&RR aquecendo... Unidade pronta para serviço. Procedimento de Serviço?:"
+  },
+  {
+   "i": 48,
+   "n": 191,
+   "som": "",
+   "en": "RM&RR unit ready for service. Service Procedure?:",
+   "pt": "Unidade RM&RR pronta para serviço. Procedimento de Serviço?:"
+  },
+  {
+   "i": 49,
+   "n": 192,
+   "som": "",
+   "en": "Initiate General Maintenance Sequence.",
+   "pt": "Iniciar Sequência de Manutenção Geral."
+  },
+  {
+   "i": 50,
+   "n": 193,
+   "som": "",
+   "en": "Initiate Coolant Maintenance Sequence.",
+   "pt": "Iniciar Sequência de Manutenção do Refrigerante."
+  },
+  {
+   "i": 51,
+   "n": 194,
+   "som": "",
+   "en": "Initiate Cleaning Sequence.",
+   "pt": "Iniciar Sequência de Limpeza."
+  },
+  {
+   "i": 52,
+   "n": 195,
+   "som": "",
+   "en": "Initiate Repair Sequence.",
+   "pt": "Iniciar Sequência de Reparo."
+  },
+  {
+   "i": 53,
+   "n": 196,
+   "som": "",
+   "en": "Remain at Ready Status and Logoff.",
+   "pt": "Permanecer em Prontidão e Desconectar."
+  },
+  {
+   "i": 54,
+   "n": 200,
+   "som": "",
+   "en": "This Service Procedure no longer in memory. Load current service procedure?",
+   "pt": "Este Procedimento de Serviço não está mais na memória. Carregar o procedimento de serviço atual?"
+  },
+  {
+   "i": 55,
+   "n": 201,
+   "som": "",
+   "en": "Load current service procedure.",
+   "pt": "Carregar procedimento de serviço atual."
+  },
+  {
+   "i": 56,
+   "n": 202,
+   "som": "",
+   "en": "Back.",
+   "pt": "Voltar."
+  },
+  {
+   "i": 57,
+   "n": 203,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 58,
+   "n": 210,
+   "som": "",
+   "en": "Searching…Service Procedure update not available locally.",
+   "pt": "Procurando... Atualização do Procedimento de Serviço indisponível localmente."
+  },
+  {
+   "i": 59,
+   "n": 211,
+   "som": "",
+   "en": "Back.",
+   "pt": "Voltar."
+  },
+  {
+   "i": 60,
+   "n": 212,
+   "som": "",
+   "en": "Download.",
+   "pt": "Baixar."
+  },
+  {
+   "i": 61,
+   "n": 213,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 62,
+   "n": 220,
+   "som": "",
+   "en": "Uplink with central PosiedoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123.",
+   "pt": "Conexão com a PoseidoNet central iniciada. Insira a Sequência do Código de Acesso de Segurança Primário: 70Y644, 008Z21, 9X7299, A46123."
+  },
+  {
+   "i": 63,
+   "n": 221,
+   "som": "",
+   "en": "70Y644",
+   "pt": "70Y644"
+  },
+  {
+   "i": 64,
+   "n": 222,
+   "som": "",
+   "en": "008Z21",
+   "pt": "008Z21"
+  },
+  {
+   "i": 65,
+   "n": 223,
+   "som": "",
+   "en": "9X7299",
+   "pt": "9X7299"
+  },
+  {
+   "i": 66,
+   "n": 224,
+   "som": "",
+   "en": "A46123",
+   "pt": "A46123"
+  },
+  {
+   "i": 67,
+   "n": 225,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 68,
+   "n": 230,
+   "som": "",
+   "en": "Coolant Maintenance Sequence Initiated. Preparing to move to Main Coolant Valve.",
+   "pt": "Sequência de Manutenção do Refrigerante Iniciada. Preparando deslocamento até a Válvula Principal de Refrigeração."
+  },
+  {
+   "i": 69,
+   "n": 231,
+   "som": "",
+   "en": "This was a lot easier than I thought it would be.",
+   "pt": "Isso foi bem mais fácil do que eu pensava."
+  },
+  {
+   "i": 70,
+   "n": 232,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 71,
+   "n": 240,
+   "som": "",
+   "en": "Repair Service Initiated. Searching… Hydroelectric Magnetosphere Regulator required. Preparing to move to Main Coolant Valve for part replacement. Place part in transfer tray beneath terminal.",
+   "pt": "Serviço de Reparo Iniciado. Procurando... Regulador Hidrelétrico de Magnetosfera necessário. Preparando deslocamento até a Válvula Principal de Refrigeração para troca de peça. Coloque a peça na bandeja de transferência sob o terminal."
+  },
+  {
+   "i": 72,
+   "n": 241,
+   "som": "",
+   "en": "Oh, I guess it means this thing.",
+   "pt": "Ah, acho que se refere a este negócio."
+  },
+  {
+   "i": 73,
+   "n": 242,
+   "som": "",
+   "en": "I guess I don’t have the part that it needs.",
+   "pt": "Acho que não tenho a peça de que ele precisa."
+  },
+  {
+   "i": 74,
+   "n": 243,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 75,
+   "n": 250,
+   "som": "",
+   "en": "This Terminal Closed For Security Reasons. Please inform PoseidoNet Supervisor.",
+   "pt": "Terminal Fechado por Motivos de Segurança. Favor informar o Supervisor da PoseidoNet."
+  },
+  {
+   "i": 76,
+   "n": 251,
+   "som": "",
+   "en": "Hmm, looks as though I won’t be getting anything out of this.",
+   "pt": "Hmm, parece que não vou conseguir nada com isto."
+  },
+  {
+   "i": 77,
+   "n": 252,
+   "som": "",
+   "en": "Hmm, I wonder if this has a local reset. There’s one. Let me try it.",
+   "pt": "Hmm, será que isto tem um reset local? Tem um. Deixa eu tentar."
+  },
+  {
+   "i": 78,
+   "n": 300,
+   "som": "",
+   "en": "Incorrect Security Access Code Entered.",
+   "pt": "Código de Acesso de Segurança Incorreto."
+  },
+  {
+   "i": 79,
+   "n": 301,
+   "som": "",
+   "en": "Incorrect Security Access Code Entered. Access Denied. Please enter correct code. Two more attempts permitted.",
+   "pt": "Código de Acesso de Segurança Incorreto. Acesso Negado. Insira o código correto. Mais duas tentativas permitidas."
+  },
+  {
+   "i": 80,
+   "n": 302,
+   "som": "",
+   "en": "Incorrect Security Access Code Entered. Access Denied. One more attempt permitted.",
+   "pt": "Código de Acesso de Segurança Incorreto. Acesso Negado. Mais uma tentativa permitida."
+  },
+  {
+   "i": 81,
+   "n": 303,
+   "som": "",
+   "en": "Incorrect Security Access Code Entered. Access Denied. Internal Security Procedures Activated.",
+   "pt": "Código de Acesso de Segurança Incorreto. Acesso Negado. Procedimentos de Segurança Interna Ativados."
+  },
+  {
+   "i": 82,
+   "n": 304,
+   "som": "",
+   "en": "Oops.",
+   "pt": "Ops."
+  },
+  {
+   "i": 83,
+   "n": 305,
+   "som": "",
+   "en": "I better be more careful.",
+   "pt": "É melhor eu tomar mais cuidado."
+  },
+  {
+   "i": 84,
+   "n": 306,
+   "som": "",
+   "en": "I better not make a mistake this time.",
+   "pt": "É melhor eu não errar desta vez."
+  },
+  {
+   "i": 85,
+   "n": 307,
+   "som": "",
+   "en": "That doesn’t sound good.",
+   "pt": "Isso não soa bem."
+  },
+  {
+   "i": 86,
+   "n": 308,
+   "som": "",
+   "en": "Logoff. ",
+   "pt": "Desconectar. "
+  },
+  {
+   "i": 87,
+   "n": 310,
+   "som": "",
+   "en": "Enter Secondary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123.",
+   "pt": "Insira a Sequência do Código de Acesso de Segurança Secundário: 70Y644, 008Z21, 9X7299, A46123."
+  },
+  {
+   "i": 88,
+   "n": 311,
+   "som": "",
+   "en": "70Y644",
+   "pt": "70Y644"
+  },
+  {
+   "i": 89,
+   "n": 312,
+   "som": "",
+   "en": "008Z21",
+   "pt": "008Z21"
+  },
+  {
+   "i": 90,
+   "n": 313,
+   "som": "",
+   "en": "9X7299",
+   "pt": "9X7299"
+  },
+  {
+   "i": 91,
+   "n": 314,
+   "som": "",
+   "en": "A46123",
+   "pt": "A46123"
+  },
+  {
+   "i": 92,
+   "n": 315,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 93,
+   "n": 320,
+   "som": "",
+   "en": "Enter Tertiary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123.",
+   "pt": "Insira a Sequência do Código de Acesso de Segurança Terciário: 70Y644, 008Z21, 9X7299, A46123."
+  },
+  {
+   "i": 94,
+   "n": 321,
+   "som": "",
+   "en": "70Y644",
+   "pt": "70Y644"
+  },
+  {
+   "i": 95,
+   "n": 322,
+   "som": "",
+   "en": "008Z21",
+   "pt": "008Z21"
+  },
+  {
+   "i": 96,
+   "n": 323,
+   "som": "",
+   "en": "9X7299",
+   "pt": "9X7299"
+  },
+  {
+   "i": 97,
+   "n": 324,
+   "som": "",
+   "en": "A46123",
+   "pt": "A46123"
+  },
+  {
+   "i": 98,
+   "n": 325,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 99,
+   "n": 330,
+   "som": "",
+   "en": "Security Access Code Sequence Accepted. Welcome to PoseidoNet: ",
+   "pt": "Sequência do Código de Acesso de Segurança Aceita. Boas-vindas à PoseidoNet: "
+  },
+  {
+   "i": 100,
+   "n": 331,
+   "som": "",
+   "en": "Download Maintenance Robot Routines",
+   "pt": "Baixar Rotinas do Robô de Manutenção"
+  },
+  {
+   "i": 101,
+   "n": 332,
+   "som": "",
+   "en": "List other stations",
+   "pt": "Listar outras estações"
+  },
+  {
+   "i": 102,
+   "n": 333,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 103,
+   "n": 340,
+   "som": "",
+   "en": "Searching…. Maintenance Robot Routines not found.",
+   "pt": "Procurando... Rotinas do Robô de Manutenção não encontradas."
+  },
+  {
+   "i": 104,
+   "n": 341,
+   "som": "",
+   "en": "Hmm, I guess they’re not here.",
+   "pt": "Hmm, acho que não estão aqui."
+  },
+  {
+   "i": 105,
+   "n": 342,
+   "som": "",
+   "en": "Station list.",
+   "pt": "Lista de estações."
+  },
+  {
+   "i": 106,
+   "n": 343,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 107,
+   "n": 350,
+   "som": "",
+   "en": "Searching Comlinks…Searching… Iron Mountain…Offline, NORAD…Offline, SAC…Offline. Searching PoseidoNet… --More?--",
+   "pt": "Procurando Links de Comunicação... Procurando... Iron Mountain... Offline, NORAD... Offline, SAC... Offline. Procurando na PoseidoNet... --Mais?--"
+  },
+  {
+   "i": 108,
+   "n": 351,
+   "som": "",
+   "en": "Download Maintenance Robot Routines.",
+   "pt": "Baixar Rotinas do Robô de Manutenção."
+  },
+  {
+   "i": 109,
+   "n": 352,
+   "som": "",
+   "en": "More",
+   "pt": "Mais"
+  },
+  {
+   "i": 110,
+   "n": 353,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 111,
+   "n": 360,
+   "som": "",
+   "en": "Active PoseidoNet Stations: Atomic Powerplant #5, Navarro Refinery, Control Station ENCLAVE, ENCLAVE Vault-Research Control…AccessDenied",
+   "pt": "Estações Ativas da PoseidoNet: Usina Atômica #5, Refinaria de Navarro, Estação de Controle ENCLAVE, Controle de Pesquisa de Refúgios do ENCLAVE... Acesso Negado"
+  },
+  {
+   "i": 112,
+   "n": 361,
+   "som": "",
+   "en": "Lights are on, but nobody’s home. ",
+   "pt": "As luzes estão acesas, mas não tem ninguém em casa. "
+  },
+  {
+   "i": 113,
+   "n": 362,
+   "som": "",
+   "en": "Everything’s shut down except for the ENCLAVE Vault-Research Control. I wonder what that is?",
+   "pt": "Está tudo desligado, menos o Controle de Pesquisa de Refúgios do ENCLAVE. O que será que é isso?"
+  },
+  {
+   "i": 114,
+   "n": 363,
+   "som": "",
+   "en": "Hmm, seems as though stuff is either offline or closed. Oh, well. ",
+   "pt": "Hmm, parece que as coisas estão offline ou fechadas. Paciência. "
+  },
+  {
+   "i": 115,
+   "n": 370,
+   "som": "",
+   "en": "Accessing…Enclave Station Access denied.",
+   "pt": "Acessando... Acesso à Estação do Enclave negado."
+  },
+  {
+   "i": 116,
+   "n": 371,
+   "som": "",
+   "en": "Accessing…again… Enclave Station Access denied.",
+   "pt": "Acessando... de novo... Acesso à Estação do Enclave negado."
+  },
+  {
+   "i": 117,
+   "n": 372,
+   "som": "",
+   "en": "Accessing…yet again…persistent little cuss aren’t you? … Enclave Station Access denied.",
+   "pt": "Acessando... mais uma vez... mas que criaturinha teimosa você, hein? ... Acesso à Estação do Enclave negado."
+  },
+  {
+   "i": 118,
+   "n": 373,
+   "som": "",
+   "en": "Accessing…yet again…aren’t you getting tired of this yet?… Enclave Station Access denied.",
+   "pt": "Acessando... mais uma vez... não cansou disso ainda?... Acesso à Estação do Enclave negado."
+  },
+  {
+   "i": 119,
+   "n": 374,
+   "som": "",
+   "en": "Accessing…yet again…don’t you have anything better to do with your time?…Enclave Station Access denied.",
+   "pt": "Acessando... mais uma vez... não tem nada melhor pra fazer com o seu tempo?... Acesso à Estação do Enclave negado."
+  },
+  {
+   "i": 120,
+   "n": 375,
+   "som": "",
+   "en": "That’s it. I’ve had enough of this constant prodding. If you try just one more time, you’re going to regret it.",
+   "pt": "Chega. Já aguentei demais essa cutucação sem parar. Se tentar só mais uma vez, você vai se arrepender."
+  },
+  {
+   "i": 121,
+   "n": 376,
+   "som": "",
+   "en": "Don’t say I didn’t warn you. (Just as you read this you feel a surge of electricity arcing through your fingers from the keyboard.)",
+   "pt": "Depois não diga que não avisei. (Bem na hora em que você lê isso, sente uma descarga elétrica saltando do teclado pelos seus dedos.)"
+  },
+  {
+   "i": 122,
+   "n": 377,
+   "som": "",
+   "en": "Maybe I should try again?",
+   "pt": "Será que eu tento de novo?"
+  },
+  {
+   "i": 123,
+   "n": 378,
+   "som": "",
+   "en": "So much for that. I better get that RM&RR unit working though. ",
+   "pt": "Lá se foi essa ideia. Mas é melhor eu botar essa unidade RM&RR pra funcionar. "
+  },
+  {
+   "i": 124,
+   "n": 379,
+   "som": "",
+   "en": "Damn, I must have been cut off.",
+   "pt": "Droga, a conexão deve ter caído."
+  },
+  {
+   "i": 125,
+   "n": 380,
+   "som": "",
+   "en": "Hydroelectric Magnetosphere Regulator required before Repair sequence can commence.",
+   "pt": "Regulador Hidrelétrico de Magnetosfera necessário antes que a sequência de Reparo possa começar."
+  },
+  {
+   "i": 126,
+   "n": 381,
+   "som": "",
+   "en": "Initiate Coolant Maintenance",
+   "pt": "Iniciar Manutenção do Refrigerante"
+  },
+  {
+   "i": 127,
+   "n": 382,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 128,
+   "n": 390,
+   "som": "",
+   "en": "Hydroelectric Magnetoshpere Regulator accepted. Scanning…Part within nominal QA constraints… Transfer to repair unit completed…Proceed?",
+   "pt": "Regulador Hidrelétrico de Magnetosfera aceito. Escaneando... Peça dentro das tolerâncias nominais de qualidade... Transferência para a unidade de reparo concluída... Prosseguir?"
+  },
+  {
+   "i": 129,
+   "n": 391,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 130,
+   "n": 392,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 131,
+   "n": 400,
+   "som": "",
+   "en": "Logic Circuits damaged. In emergency, RM&RR unit may be directed manually.",
+   "pt": "Circuitos Lógicos danificados. Em caso de emergência, a unidade RM&RR pode ser dirigida manualmente."
+  },
+  {
+   "i": 132,
+   "n": 401,
+   "som": "",
+   "en": "Well, that explains that. I guess I’ll give it a try.",
+   "pt": "Bom, isso explica. Acho que vou tentar."
+  },
+  {
+   "i": 133,
+   "n": 402,
+   "som": "",
+   "en": "Hmm, that doesn’t sound too promising. I’m going to Logoff.",
+   "pt": "Hmm, isso não parece muito promissor. Vou me Desconectar."
+  },
+  {
+   "i": 134,
+   "n": 410,
+   "som": "",
+   "en": "RM&RR unit roll-out initiated. Checking Drive Systems…OK, Checking-Manipulator Arm…OK, Checking Internal Stabilizer…OK, Logic Circuits…FAIL.",
+   "pt": "Saída da unidade RM&RR iniciada. Verificando Sistemas de Tração... OK. Verificando Braço Manipulador... OK. Verificando Estabilizador Interno... OK. Circuitos Lógicos... FALHA."
+  },
+  {
+   "i": 135,
+   "n": 411,
+   "som": "",
+   "en": "The Logic Circuits failed. I wonder what that means.",
+   "pt": "Os Circuitos Lógicos falharam. O que será que isso significa?"
+  },
+  {
+   "i": 136,
+   "n": 412,
+   "som": "",
+   "en": "Looks like more of it works than doesn’t. Let’s get going here.",
+   "pt": "Parece que mais coisa funciona do que não funciona. Vamos nessa."
+  },
+  {
+   "i": 137,
+   "n": 420,
+   "som": "",
+   "en": "Job-task location recognition inoperative. Unit not capable of recognizing movement locations at extended distances. Recommend: Move unit to intermediary locations as waypoints to final job-task location.",
+   "pt": "Reconhecimento de local de tarefa inoperante. Unidade incapaz de reconhecer locais de deslocamento a grandes distâncias. Recomendação: mover a unidade por locais intermediários, como pontos de passagem, até o local final da tarefa."
+  },
+  {
+   "i": 138,
+   "n": 421,
+   "som": "",
+   "en": "I wonder what happens if I don't enter the jobs in the right order?",
+   "pt": "O que será que acontece se eu não inserir as tarefas na ordem certa?"
+  },
+  {
+   "i": 139,
+   "n": 422,
+   "som": "",
+   "en": "I think I’ve read enough warnings. I’m ready to use the thing now.",
+   "pt": "Agora já dá pra usar o negócio."
+  },
+  {
+   "i": 140,
+   "n": 430,
+   "som": "",
+   "en": "Unit returns to bay if command program contains terminal errors.",
+   "pt": "A unidade volta ao compartimento se o programa de comandos tiver erros fatais."
+  },
+  {
+   "i": 141,
+   "n": 431,
+   "som": "",
+   "en": "Oh, well; that explains that. I wonder about the Logic Circuit failure, though?",
+   "pt": "Bom, isso explica. Mas e a falha do Circuito Lógico?"
+  },
+  {
+   "i": 142,
+   "n": 432,
+   "som": "",
+   "en": "I’m ready to get this thing going.",
+   "pt": "Bora botar este negócio pra andar."
+  },
+  {
+   "i": 143,
+   "n": 440,
+   "som": "",
+   "en": "Manual Direction: The RM&RR unit must be directed, manually, to its target destination. The unit will follow the movement commands that you give it but if its way is blocked or the unit takes excess damage it will automatically return to its bay.",
+   "pt": "Direção Manual: a unidade RM&RR deve ser dirigida manualmente até o destino. A unidade seguirá os comandos de movimento dados, mas, se o caminho estiver bloqueado ou se sofrer dano excessivo, voltará automaticamente ao compartimento."
+  },
+  {
+   "i": 144,
+   "n": 441,
+   "som": "",
+   "en": "Where do I need to move the robot? Let me look up the procedures.",
+   "pt": "Pra onde eu preciso levar o robô? Deixa eu consultar os procedimentos."
+  },
+  {
+   "i": 145,
+   "n": 442,
+   "som": "",
+   "en": "I guess I’m ready to get started.",
+   "pt": "Acho que já dá pra começar."
+  },
+  {
+   "i": 146,
+   "n": 443,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 147,
+   "n": 450,
+   "som": "",
+   "en": "Information request on procedure:",
+   "pt": "Consulta de informações sobre procedimento:"
+  },
+  {
+   "i": 148,
+   "n": 451,
+   "som": "",
+   "en": "I want to know where I need to go to replace the Hydroelectric Magnetosphere Regulator.",
+   "pt": "Quero saber aonde preciso ir pra trocar o Regulador Hidrelétrico de Magnetosfera."
+  },
+  {
+   "i": 149,
+   "n": 452,
+   "som": "",
+   "en": "I need to know where the Main Coolant Shutoff Valve is.",
+   "pt": "Preciso saber onde fica a Válvula de Corte do Refrigerante Principal."
+  },
+  {
+   "i": 150,
+   "n": 453,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 151,
+   "n": 460,
+   "som": "",
+   "en": "The Hydroelectric Magnetosphere Regulator is located against the East wall of the Reactor Core. It is located just to the right of the Main Coolant Shutoff Valve.",
+   "pt": "O Regulador Hidrelétrico de Magnetosfera fica junto à parede Leste do Núcleo do Reator, logo à direita da Válvula de Corte do Refrigerante Principal."
+  },
+  {
+   "i": 152,
+   "n": 461,
+   "som": "",
+   "en": "Where’s the Main Coolant Shutoff Valve?",
+   "pt": "Onde fica a Válvula de Corte do Refrigerante Principal?"
+  },
+  {
+   "i": 153,
+   "n": 462,
+   "som": "",
+   "en": "I guess I’m ready to get started.",
+   "pt": "Acho que já dá pra começar."
+  },
+  {
+   "i": 154,
+   "n": 463,
+   "som": "",
+   "en": "Logoff. ",
+   "pt": "Desconectar. "
+  },
+  {
+   "i": 155,
+   "n": 470,
+   "som": "",
+   "en": "The Main Coolant Shutoff Valve is located near the East wall of the Reactor Core. The valve is controlled by a large red wheel.",
+   "pt": "A Válvula de Corte do Refrigerante Principal fica perto da parede Leste do Núcleo do Reator. A válvula é controlada por um grande volante vermelho."
+  },
+  {
+   "i": 156,
+   "n": 471,
+   "som": "",
+   "en": "That shouldn’t be too hard to find --as long as the red paint hasn’t peeled off.",
+   "pt": "Não deve ser muito difícil de achar... desde que a tinta vermelha não tenha descascado."
+  },
+  {
+   "i": 157,
+   "n": 472,
+   "som": "",
+   "en": "I guess I’m ready to get started.",
+   "pt": "Acho que já dá pra começar."
+  },
+  {
+   "i": 158,
+   "n": 473,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 159,
+   "n": 480,
+   "som": "",
+   "en": "Emergency Manual RM&RR Unit Control: In order to move the unit it must be given commands to Turn Left, Turn Right, Move Forward, and then the last command given in any sequence is the Perform Procedure command.",
+   "pt": "Controle Manual de Emergência da Unidade RM&RR: para mover a unidade, devem ser dados comandos de Virar à Esquerda, Virar à Direita, Avançar, e o último comando de qualquer sequência é o comando Executar Procedimento."
+  },
+  {
+   "i": 160,
+   "n": 482,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Commands?: MoveVar1",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Comandos?: MoveVar1"
+  },
+  {
+   "i": 161,
+   "n": 484,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 5% of unit tolerance. Commands?: MoveVar1, MoveVar2",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 5% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2"
+  },
+  {
+   "i": 162,
+   "n": 486,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 10% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 10% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3"
+  },
+  {
+   "i": 163,
+   "n": 488,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 15% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 15% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4"
+  },
+  {
+   "i": 164,
+   "n": 490,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 20% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 20% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5"
+  },
+  {
+   "i": 165,
+   "n": 492,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 25% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 25% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6"
+  },
+  {
+   "i": 166,
+   "n": 494,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 30% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 30% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7"
+  },
+  {
+   "i": 167,
+   "n": 496,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 35% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 35% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8"
+  },
+  {
+   "i": 168,
+   "n": 498,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 40% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 40% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9"
+  },
+  {
+   "i": 169,
+   "n": 500,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 45% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 45% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10"
+  },
+  {
+   "i": 170,
+   "n": 502,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 50% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 50% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11"
+  },
+  {
+   "i": 171,
+   "n": 504,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 55% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 55% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11, MoveVar12"
+  },
+  {
+   "i": 172,
+   "n": 506,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 60% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 60% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11, MoveVar12, MoveVar13"
+  },
+  {
+   "i": 173,
+   "n": 508,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 65% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 65% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11, MoveVar12, MoveVar13, MoveVar14"
+  },
+  {
+   "i": 174,
+   "n": 510,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 70% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 70% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11, MoveVar12, MoveVar13, MoveVar14, MoveVar15"
+  },
+  {
+   "i": 175,
+   "n": 512,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 75% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 75% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11, MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16"
+  },
+  {
+   "i": 176,
+   "n": 514,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 80% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 80% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11, MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17"
+  },
+  {
+   "i": 177,
+   "n": 516,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 85% of unit tolerance. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17, MoveVar18",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 85% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11, MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17, MoveVar18"
+  },
+  {
+   "i": 178,
+   "n": 518,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 90% of unit tolerance. . Shutdown imminent. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17, MoveVar18, MoveVar19",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 90% da tolerância da unidade. Desligamento iminente. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11, MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17, MoveVar18, MoveVar19"
+  },
+  {
+   "i": 179,
+   "n": 520,
+   "som": "",
+   "en": "If this has been attempted before, show the previous set of movement commands here. Heat at 95% of unit tolerance. Shutdown imminent. Commands?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17, MoveVar18, MoveVar19, MoveVar20",
+   "pt": "Se isto já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor em 95% da tolerância da unidade. Desligamento iminente. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11, MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17, MoveVar18, MoveVar19, MoveVar20"
+  },
+  {
+   "i": 180,
+   "n": 522,
+   "som": "",
+   "en": "Turn Left.",
+   "pt": "Virar à Esquerda."
+  },
+  {
+   "i": 181,
+   "n": 524,
+   "som": "",
+   "en": "Turn Right.",
+   "pt": "Virar à Direita."
+  },
+  {
+   "i": 182,
+   "n": 526,
+   "som": "",
+   "en": "Move Forward.",
+   "pt": "Avançar."
+  },
+  {
+   "i": 183,
+   "n": 530,
+   "som": "",
+   "en": "Perform Procedure: Install Hydroelectric Magnetosphere Regulator",
+   "pt": "Executar Procedimento: Instalar Regulador Hidrelétrico de Magnetosfera"
+  },
+  {
+   "i": 184,
+   "n": 531,
+   "som": "",
+   "en": "Perform Procedure: Turn Main Coolant Valve—Off",
+   "pt": "Executar Procedimento: Válvula Principal de Refrigeração em Desligado"
+  },
+  {
+   "i": 185,
+   "n": 535,
+   "som": "",
+   "en": "Emergency Manual RM&RR Unit Control:",
+   "pt": "Controle Manual de Emergência da Unidade RM&RR:"
+  },
+  {
+   "i": 186,
+   "n": 540,
+   "som": "",
+   "en": "Add a command.",
+   "pt": "Adicionar um comando."
+  },
+  {
+   "i": 187,
+   "n": 541,
+   "som": "",
+   "en": "List program.",
+   "pt": "Listar programa."
+  },
+  {
+   "i": 188,
+   "n": 542,
+   "som": "",
+   "en": "Environmental sensors report.",
+   "pt": "Relatório dos sensores ambientais."
+  },
+  {
+   "i": 189,
+   "n": 543,
+   "som": "",
+   "en": "Damage report.",
+   "pt": "Relatório de danos."
+  },
+  {
+   "i": 190,
+   "n": 544,
+   "som": "",
+   "en": "Delete all commands.",
+   "pt": "Apagar todos os comandos."
+  },
+  {
+   "i": 191,
+   "n": 545,
+   "som": "",
+   "en": "Execute program.",
+   "pt": "Executar programa."
+  },
+  {
+   "i": 192,
+   "n": 546,
+   "som": "",
+   "en": "Back.",
+   "pt": "Voltar."
+  },
+  {
+   "i": 193,
+   "n": 547,
+   "som": "",
+   "en": "Logoff.",
+   "pt": "Desconectar."
+  },
+  {
+   "i": 194,
+   "n": 550,
+   "som": "",
+   "en": "Back to Main Menu.",
+   "pt": "Voltar ao Menu Principal."
+  },
+  {
+   "i": 195,
+   "n": 600,
+   "som": "",
+   "en": "Select a command:",
+   "pt": "Selecione um comando:"
+  },
+  {
+   "i": 196,
+   "n": 601,
+   "som": "",
+   "en": "Calibrate Uranium-Rod Driver.",
+   "pt": "Calibrar Impulsor de Barras de Urânio."
+  },
+  {
+   "i": 197,
+   "n": 602,
+   "som": "",
+   "en": "Amplify Plutonium-Gamma Shield.",
+   "pt": "Amplificar Escudo de Raios Gama de Plutônio."
+  },
+  {
+   "i": 198,
+   "n": 603,
+   "som": "",
+   "en": "Set Voltage on Saturn-Class Capacitor.",
+   "pt": "Ajustar Tensão do Capacitor Classe Saturno."
+  },
+  {
+   "i": 199,
+   "n": 604,
+   "som": "",
+   "en": "Deharmonize Neptunium Impeller.",
+   "pt": "Desarmonizar Rotor de Netúnio."
+  },
+  {
+   "i": 200,
+   "n": 605,
+   "som": "",
+   "en": "Test Jupiter Wave Compiler.",
+   "pt": "Testar Compilador de Ondas Júpiter."
+  },
+  {
+   "i": 201,
+   "n": 606,
+   "som": "",
+   "en": "Install Hydroelectric Magnetosphere Regulator.",
+   "pt": "Instalar Regulador Hidrelétrico de Magnetosfera."
+  },
+  {
+   "i": 202,
+   "n": 607,
+   "som": "",
+   "en": "Turn Main Coolant Valve-Off.",
+   "pt": "Desligar Válvula Principal de Refrigeração."
+  },
+  {
+   "i": 203,
+   "n": 608,
+   "som": "",
+   "en": "Turn Main Coolant Valve-On.",
+   "pt": "Ligar Válvula Principal de Refrigeração."
+  },
+  {
+   "i": 204,
+   "n": 620,
+   "som": "",
+   "en": "Program Listing:",
+   "pt": "Listagem do Programa:"
+  },
+  {
+   "i": 205,
+   "n": 630,
+   "som": "",
+   "en": "Environmental Report:",
+   "pt": "Relatório Ambiental:"
+  },
+  {
+   "i": 206,
+   "n": 640,
+   "som": "",
+   "en": "Damage Report:",
+   "pt": "Relatório de Danos:"
+  },
+  {
+   "i": 207,
+   "n": 650,
+   "som": "",
+   "en": "Commands Deleted.",
+   "pt": "Comandos Apagados."
+  },
+  {
+   "i": 208,
+   "n": 660,
+   "som": "",
+   "en": "--END PROGRAM--",
+   "pt": "--FIM DO PROGRAMA--"
+  },
+  {
+   "i": 209,
+   "n": 700,
+   "som": "",
+   "en": "Please wait. Program running.",
+   "pt": "Aguarde. Programa em execução."
+  },
+  {
+   "i": 210,
+   "n": 710,
+   "som": "",
+   "en": "Unit not responding.",
+   "pt": "Unidade não responde."
+  },
+  {
+   "i": 211,
+   "n": 720,
+   "som": "",
+   "en": "Error invalid command. Core Dumped. Unit returned to control dock.",
+   "pt": "Erro: comando inválido. Memória despejada. Unidade devolvida à doca de controle."
+  },
+  {
+   "i": 212,
+   "n": 730,
+   "som": "",
+   "en": "Error command overflow.",
+   "pt": "Erro: estouro de comandos."
+  },
+  {
+   "i": 213,
+   "n": 740,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Ok."
+  },
+  {
+   "i": 214,
+   "n": 800,
+   "som": "",
+   "en": "The optimization procedure was successful.",
+   "pt": "O procedimento de otimização foi bem-sucedido."
+  },
+  {
+   "i": 215,
+   "n": 900,
+   "som": "",
+   "en": "Processing Batch Files. Please Wait.",
+   "pt": "Processando Arquivos em Lote. Aguarde."
+  },
+  {
+   "i": 216,
+   "n": 910,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Concluído]"
+  }
+ ]
+}

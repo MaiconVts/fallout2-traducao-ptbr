@@ -1,0 +1,401 @@
+{100}{}{Você vê um escravo.}
+{101}{}{Você vê Vic.}
+
+{150}{}{Este escravo parece estar sob vigilância cerrada.}
+{151}{}{Este é Vic.}
+{152}{}{[FALAR]}
+
+# Node 1
+{153}{}{Diz pra ele que eu não consigo... espera. Quem é você? Você não é escravagista. O que está fazendo aqui?}
+{154}{}{Meu nome é }
+{155}{}{. Vim te tirar daqui.}
+{156}{}{Eu sou }
+{157}{}{, mas por que trancaram você nesta sala?}
+{158}{}{Pode me dizer onde fica o Refúgio 13?}
+{159}{}{Eu sou }
+{160}{}{. Já volto.}
+{161}{}{Dubba iba }
+{162}{}{.}
+
+# Node 2
+{163}{}{O Metzger ainda está muito bravo comigo, mesmo a gente tendo consertado a porcaria do rádio dele. Ele está ameaçando me vender! Faço o que você pedir se me tirar desta enrascada.}
+{164}{}{Certo, vou tirar.}
+{165}{}{Desculpa, não posso. Tchau.}
+{166}{}{Uau.}
+
+# Node 3
+{167}{}{Ah, oi de novo. Essa porcaria de rádio não vai se consertar sozinha. Como ele quer que eu conserte?}
+{168}{}{Onde consigo as peças?}
+{169}{}{Talvez eu consiga consertar.}
+{170}{}{Dá pra usar este rádio que eu achei?}
+{171}{}{Vou ver o que posso fazer.}
+{172}{}{Spa pa?}
+
+# Node 4
+{173}{}{Eu sei que consigo, só preciso das peças de reposição. Tem um rádio velho no meu barraco lá em Klamath que tem exatamente o que eu preciso. Já esteve na casa dos Dunton? Meu barraco fica... bem, ficava logo a leste da casa deles.}
+{174}{}{É este rádio aqui?}
+{175}{}{Vou lá procurar.}
+{176}{}{Hmmm... Já volto.}
+
+# Node 4b
+{206}{}{É bem aqui. [apontando para um mapa]}
+
+# Node 5
+{177}{}{Que ótimo! Conserto o rádio num instante.}
+{178}{}{Certo, vou falar com o Metzger.}
+
+# Node 6
+{179}{}{Valeu.}
+{180}{}{Tchau.}
+
+# Node 7
+{181}{}{Como é? Desculpa, mas não entendi.}
+{182}{}{hurm.}
+
+# Node 8
+{183}{}{Valeu mesmo! Vou te dever essa pra sempre. O que posso fazer pra retribuir?}
+{184}{}{Me diz onde fica o Refúgio 13.}
+{186}{}{Vem comigo, uma ajuda cairia bem.}
+{187}{}{Não foi nada. Tchau.}
+{188}{}{Doce?}
+
+# Node 9
+{189}{}{Refúgio 13? Tem uma Vault City a leste daqui. Às vezes faço negócio lá.}
+{190}{}{Quer ir lá comigo?}
+{191}{}{Valeu. Tchau.}
+
+# Node 10
+{192}{}{Claro, eu vou com você! Este velho peidorreiro ainda tem uma grande aventura pela frente. Tenho certeza! E também sou muito bom em consertar coisas, apesar do que o Metzger diz.}
+{193}{}{Ótimo, vamos.}
+{194}{}{Que bom ter você na turma.}
+{195}{}{Tanto faz.}
+{196}{}{Vic meu mió amigu.}
+
+# Node 11
+{197}{}{Quer se juntar a mim na minha busca?}
+{198}{}{Ótimo! Valeu.}
+
+# Node 12 OLD IF IN PARTY. REMOVED NODE. Lines 199, 200, 202 (Don't know where 201 is)
+
+# Node 13
+{203}{}{Vault City fica a leste daqui. Vou marcar nesse seu mapa.}
+{204}{}{Valeu.}
+
+# Node 14
+{220}{}{Droga. Quase, mas preciso do rádio do meu barraco em Klamath. Sei que aquele tem as peças que eu preciso.}
+
+# used in node 12 REMOVED 230 that was here. Node 12, removed. was What else do you need to know?
+
+# Node 15
+{300}{}{É, acho que posso te ajudar, mas primeiro você tem que me tirar daqui.}
+{301}{}{Eu já disse. Se me tirar daqui, eu te ajudo com o que você quiser.}
+{302}{}{E como a gente faz isso?}
+{303}{}{Então se vira sem mim.}
+{304}{}{Certo, vou ver o que posso fazer.}
+
+# Node 2b
+{350}{}{Acha que consegue me ajudar?}
+{351}{}{O Metzger ainda não me deixa sair.}
+{352}{}{Não aguento muito mais disso.}
+{353}{}{Faço qualquer coisa por você se me ajudar.}
+{354}{}{Eu pago de volta qualquer despesa que você tiver!}
+
+# 3b
+{400}{}{Você ainda não passou lá em casa, né? Eu preciso mesmo daquele rádio, o Metzger está cada dia mais bravo comigo.}
+
+# water flask question, Question used in Node 9 and Node 1010
+{450}{}{Onde você arranjou este cantil?}
+{451}{}{Eu tinha um cantil com um 13 amarelo bem grande. Lembra onde você arranjou?}
+
+# Additions to Node 11
+{500}{}{Ah, é. Lembro, sim. Comprei do Ed. Ele é um negociante de brahmin lá em Vault City.}
+{501}{}{Cantil? Ah, peraí. É, eu tive umas dezenas deles. Vendiam bem. Comprei do Ed. Um negociante de brahmin lá em Vault City.}
+{502}{}{Vault City?}
+
+# Node 1000, if said Boss many times.
+{550}{}{Dá pra parar de me chamar de Chefe?}
+
+# Node 16
+{600}{}{Pode deixar, Comandante!}
+{601}{}{Tô falando sério, PARA COM ISSO!}
+{602}{}{Acho que vai ter que servir.}
+
+# Node 17
+{650}{}{Pode deixar, Craque!}
+{651}{}{Uggg!}
+
+{700}{}{Sê meu amigu.}
+
+# Node 1b - Added a line to node 1 for Vic
+{710}{}{Diz pra ele que não dá pra consertar sem as peças. Sei lá... espera. Quem é você? Algum recruta novo? Ele não mandou você aqui pra me dar outra surra, né? Não vai adiantar nada. Aqui eu não tenho como consertar.}
+
+# 20. Here to get you out. (From 1)
+{750}{}{Uau! Você faria isso por mim? Eu faria qualquer coisa se você me tirasse desta enrascada. O problema é que o Metzger me deixou trancado aqui até eu consertar o rádio, e não tenho as peças de que preciso.}
+{753}{}{Onde consigo as peças de que você precisa?}
+{754}{}{Vou ver o que posso fazer.}
+
+# 21. Why in this room? (From 1)
+{760}{}{É uma longa história. Dá pra dizer que o Metzger vai me manter aqui até eu consertar essa porcaria de rádio. O cristal pifou e não tenho peça de reposição. Como ele quer que eu conserte?}
+{761}{}{Bom, eu vim te tirar daqui.}
+{764}{}{Sei lá. Até mais.}
+
+# 22. How do we do that?
+{800}{}{Tenho que consertar este rádio. Se você me ajudar nisso, talvez a gente consiga conversar com ele.}
+{801}{}{Onde consigo as peças?}
+{803}{}{Duvido. Boa sorte.}
+
+# 23. In Mom's, never joined party. (From WTG)
+{810}{}{Por que você matou a coitada da Mom... Acho que você teve seus motivos... Desculpa, Chefe. Não é meu papel questionar você. Esta é uma cidade bem barra-pesada. Com certeza ela fez alguma coisa bem ruim.}
+{811}{}{Ei, Chefe. Valeu por me tirar daquela enrascada com o Metzger. Precisa de alguma coisa? A Mom teve a bondade de me dar comida enquanto você estava fora. Eu ajudo ela aqui no lugar...}
+{812}{}{Tchau.}
+{813}{}{Oooh.}
+{814}{}{Xau}
+
+# Additions to Node 9
+{823}{}{Onde mesmo está o seu amigo Ed?}
+
+# Additions to Node 10
+{830}{}{Eu iria se pudesse, mas você não está com uma cara boa. Eu só ia ser um peso. Agora que a Mom se foi, acho que vou seguir meu rumo. Não sei pra onde... quem sabe a gente se vê de novo. Valeu por tudo que você fez por mim.}
+{831}{}{Eu iria se pudesse, mas você não está com uma cara boa. Parece que mal consegue cuidar de si. Eu só ia ser um peso. Vou esperar aqui mesmo, a comida da Mom me lembra a minha ex-mulher...}
+{832}{}{Eu iria, de verdade. Faria quase tudo por você. É que você não parece em condições de liderar ninguém. Eu só ia ser um peso. Daqui a pouco vou lá pra Mom... até você se ajeitar. Faz tempo que não como a comida caseira dela.}
+{833}{}{Foi mal, Chefe. Parece que já está bem cheio aí. Agora que a Mom se foi, acho que vou seguir meu rumo. Não sei pra onde... quem sabe a gente se vê de novo. Valeu por tudo que você fez por mim.}
+{834}{}{Você está com a turma meio cheia, Chefe. Vou ficar aqui esperando até você se ajeitar. A comida da Mom me lembra a minha ex-mulher... não sei se isso é bom ou ruim...}
+{835}{}{Eu adoraria, Chefe. É que não parece ter mais vaga aí. Vou lá pra Mom. Faz um tempo que não vou lá. É só ir me buscar se arranjar uma vaga pra mim.}
+
+# Additions to Node 11
+{840}{}{O Ed está lá em Vault City. Ele é um negociante de brahmin. Era só um dos meus muitos fornecedores. Vault City não fica muito longe daqui.}
+
+# Additions to Node 13
+{845}{}{Eu já disse, é bem aqui. [Vic aponta um local no seu Pip-Boy 2000.]}
+
+{900}{}{Você descobriu que Vic era comerciante.}
+
+# 1000 in party dialog
+{1000}{}{Preciso te perguntar uma coisa.}
+
+# 1001 After healing
+{1100}{}{Cem por cento curado, Chefe. Mais alguma coisa?}
+{1200}{}{Quase em perfeitas condições, Chefe.}
+{1300}{}{Tô quase todo curado, Chefe, mas já estive melhor.}
+{1400}{}{Eu tentei, Chefe, mas não tô lá essas coisas. Mas vou fazer o que der.}
+
+# 1002 I need you to wait here until I come back
+{1500}{}{Você é quem manda, Chefe.}
+{1501}{}{Aqui? Bem aqui? Tá, você é que manda, Chefe.}
+{1502}{}{Certo. Fico aqui até você voltar, Chefe. Você vai voltar, né?}
+{1503}{}{Pelo tempo que quiser. Não vou a lugar nenhum.}
+{1504}{}{Claro, Chefe.}
+
+# 1003 Put your weapon away.
+{1600}{}{Se você diz.}
+{1601}{}{Boa, Chefe.}
+{1602}{}{Ótima ideia, Chefe.}
+{1603}{}{Claro, Chefe. Mais alguma coisa?}
+{1604}{}{Vou guardar, Chefe.}
+{1605}{}{Sem problema, Chefe.}
+{1606}{}{Pronto, Chefe.}
+
+# 1004 Stay close to me
+{1700}{}{Claro, Chefe.}
+{1701}{}{De perto, então, Chefe.}
+{1702}{}{Você sabe o que faz, Chefe.}
+{1703}{}{Tô bem atrás de você, Chefe.}
+{1704}{}{Feito cola, Chefe.}
+{1705}{}{Se você diz, Chefe.}
+{1706}{}{Ah. Tá bom, Chefe.}
+
+# 1005 Don't get too far away.
+{1800}{}{Tá, vou manter distância, mas não muito longe, Chefe.}
+{1801}{}{Tá, não vou, Chefe.}
+{1802}{}{Então vou ficar um pouquinho mais pra trás, Chefe.}
+{1803}{}{Claro, Chefe.}
+
+# 1006 We should spread out a bit
+{1900}{}{Certo, Chefe. Vou ficar bem lá atrás.}
+{1901}{}{Você é quem manda, Chefe.}
+{1902}{}{Prontinho, Chefe.}
+{1903}{}{Ficando pra trás, Chefe.}
+{1904}{}{Recuando, Chefe.}
+{1905}{}{Espalhando, Chefe.}
+{1906}{}{Certo, Chefe.}
+
+# 1100a Rejoin: Crowded
+{2000}{}{Ahn, Chefe? A turma parece meio cheia. Vou continuar aqui esperando você.}
+
+# 1100b Rejoin: Additional NPC response, PC Charisma 1
+{2100}{}{Você está me assustando, Chefe. O que aconteceu com você? Você está com uma cara... bom, de dar medo. Acho que vou ficar por aqui um tempo...}
+
+# 1100c Rejoin:
+{2200}{}{Pode apostar, Chefe!}
+{2201}{}{Vou mesmo, Chefe, pode crer.}
+{2202}{}{Pode deixar, Chefe.}
+{2203}{}{É só falar que a gente vai, Chefe.}
+{2204}{}{Ótimo! Vamos.}
+{2205}{}{Ótimo!}
+{2206}{}{Você é demais, Chefe!}
+{2207}{}{Você não vai se decepcionar. Chega de erros!}
+{2208}{}{Desta vez vou tomar cuidado, não se preocupe!}
+{2209}{}{Eu sabia que você ia me perdoar por aquilo... hum. Então, ahn, Chefe. Qual é o plano?}
+{2210}{}{Não vou te deixar na mão, Chefe!}
+{2211}{}{Você é o máximo, Chefe!}
+{2212}{}{Eu sabia que não estava velho demais pra isso. Aquilo foi só azar! Né, Chefe?}
+
+# 1007 Vault 13 Flask?
+{2300}{}{Do Ed. Ele é um negociante de brahmin lá em Vault City. Já esteve lá? Deixa eu mostrar nesse seu negócio de mapa.}
+
+# 1008 Where's Ed again? Not Marked
+{2305}{}{Vault City. Aqui. Deixa eu mostrar nesse seu mapa chique.}
+
+# 1009 Where's Ed again?
+{2310}{}{Ele deve estar por aqui em algum lugar.}
+{2311}{}{Vault City. Dá uma olhada nesse seu mapa chique.}
+
+# 1010 Other Questions
+{2403}{}{Onde você arranjou o cantil do Refúgio 13?}
+{2404}{}{Deixa pra lá.}
+
+# 1011 Other questions greeting (From 1000)
+{2500}{}{Claro, Chefe.}
+{2501}{}{Pergunte o que quiser, Chefe.}
+{2502}{}{Ajudo se puder, Chefe.}
+{2503}{}{Não arrumei encrenca, né, Chefe?}
+{2504}{}{Fiz alguma coisa errada, Chefe?}
+{2505}{}{Claro.}
+
+# 1012 Standard Greeting, (WTG) Moved From Node 1000
+{2600}{}{O que a gente faz agora, Chefe?}
+{2601}{}{Qual é o plano, Chefe?}
+{2602}{}{Fazendo o meu melhor, Chefe.}
+{2603}{}{O que posso fazer por você, Chefe?}
+{2604}{}{Mudança de planos, Chefe?}
+{2605}{}{Estratégia nova, Chefe?}
+
+# 1013 Crippled
+{2700}{}{Chefe, me pegaram de jeito. Você tem que me levar num médico. Não sei se consigo continuar te dando cobertura.}
+{2701}{}{Preciso de um médico, Chefe. Tô muito mal. Não sei se consigo continuar lutando do seu lado.}
+{2702}{}{Chefe, tô muito mal. Você tem que levar o Lenny pra dar uma olhada em mim.}
+
+# 1014 Waiting
+{2800}{}{Ei, Chefe. Quer que eu vá com você agora?}
+{2801}{}{Ei, Chefe. Não ligo de esperar você. Sou um homem muito paciente.}
+{2802}{}{A gente vai andar junto de novo, Chefe? Vou me esforçar mais.}
+{2803}{}{Tive medo de que você não voltasse. É muito bom te ver de novo, Chefe.}
+{2804}{}{Procurando companhia de novo?}
+{2805}{}{Tô pronto pra ir, Chefe.}
+{2806}{}{Eu sabia que você não ia me abandonar.}
+{2807}{}{Precisa de cobertura?}
+{2808}{}{Precisa consertar alguma coisa, né? Tô aqui pra isso, Chefe!}
+{2809}{}{Fica sossegado, Chefe. Eu e o Sulik vamos nos dar bem, juro.}
+{2810}{}{Vamos.}
+{2811}{}{Fica aqui. Já volto.}
+{2812}{}{Mim ir.}
+
+# 1017 Remove armor: Yes
+{3100}{}{O quê? Ahn... tá bom, Chefe. Se você diz.}
+{3101}{}{Posso vestir outra coisa, Chefe? Isso tá me preocupando um pouco.}
+{3102}{}{Tá... você não vai me largar aqui... Vai, Chefe?}
+{3103}{}{Mas... quer dizer... Claro, Chefe. Tirando já.}
+
+# 1018 Best Weapon
+{3200}{}{Bom, Chefe... Sou bem bom com armas leves. Sei usar quase qualquer rifle, escopeta e a maioria das pistolas pequenas e médias. Eu "sei" usar faca. Também tenho um braço bom de arremesso, mas minha pontaria não é das melhores do mundo... na verdade é bem horrível. Foi mal, Chefe. Tô tentando melhorar de verdade.}
+{3201}{}{Como eu falei, Chefe, prefiro armas leves. Sei usar quase qualquer rifle, escopeta e a maioria daquelas pistolas pequenas e médias. Se a coisa apertar mesmo, posso tentar usar faca ou até arma de arremesso.}
+
+# 1019 Other weapons he can use.
+{3300}{}{Eu "sei" usar faca e tenho um braço bom de arremesso, mas... minha pontaria não é das melhores do mundo. Na verdade é bem horrível. Foi mal, Chefe. Tô tentando melhorar de verdade.}
+{3301}{}{Como eu falei, Chefe. Faca, e tenho um braço bom de arremesso... só erro muito.}
+
+# 1020 Hostile
+{3400}{}{Pra mim já deu!}
+{3401}{}{Vou arrancar a droga da sua cabeça! Ninguém machuca a minha família!}
+
+# 1101 Vic's being Pushed
+{4000}{}{Aqui?}
+{4001}{}{Melhor assim, Chefe?}
+{4002}{}{Que tal aqui?}
+{4003}{}{Sim, Chefe.}
+{4004}{}{O quê?}
+{4005}{}{Pra onde a gente vai?}
+{4006}{}{Vamos embora, Chefe?}
+{4007}{}{Tô saindo.}
+{4008}{}{Foi mal, Chefe.}
+{4009}{}{Melhorou?}
+{4010}{}{Uuuf.}
+{4011}{}{Assim tá bom, Chefe?}
+{4012}{}{Vou ficar ali.}
+{4013}{}{Vou chegar pra cá, então.}
+
+# 1102 BGF: Crippled
+{4100}{}{Chefe! Não tô nada bem.}
+{4101}{}{Preciso de um médico.}
+{4102}{}{Ai, caramba. Isso dói pra valer.}
+{4103}{}{Ai!}
+{4104}{}{Ui.}
+{4105}{}{Que droga.}
+{4106}{}{Médico?}
+{4107}{}{Tô aguentando... por pouco.}
+
+# 1103 Removed
+
+# 1104 BGF: Random on Specific Map
+{4200}{}{Nunca gostei deste lugar.}
+{4201}{}{Por que este lugar é tão limpo?}
+{4202}{}{Sentiu algum cheiro, Chefe?}
+{4203}{}{Sabe, Chefe. Acho que não vou voltar pra cá quando a gente terminar. Não dá mais pra chamar isto de lar.}
+{4204}{}{Tá bem mais sujo do que eu lembrava.}
+{4205}{}{A gente não vai ficar muito aqui, vai, Chefe?}
+{4206}{}{Este lugar não muda nunca.}
+{4207}{}{Chefe, não vou sentir falta deste lugar.}
+{4208}{}{Valeu de novo por me tirar deste lugar, Chefe.}
+{4209}{}{Te devo uma de verdade, Chefe.}
+{4210}{}{Uau, este lugar mudou pra caramba.}
+{4211}{}{Faz séculos que não venho aqui.}
+{4212}{}{Vou me aposentar aqui.}
+{4213}{}{Eu podia abrir uma oficina por aqui.}
+
+# 1105 BGF: for specific area on a map
+{4300}{}{Ah, um colírio pros olhos. Esta é... era a minha casa, mas acho que você já sabia. Né, Chefe?}
+
+# 1106 Removed
+
+# 1107 BGF: with Specific NPC
+{4400}{}{Sulik, não fica me olhando desse jeito.}
+{4401}{}{Chefe, o Sulik tá me encarando de novo.}
+{4402}{}{Belo cachorrinho.}
+
+# 1108. BGF: Level Up, Not to be Placed in MSG file
+
+# 1109. BGF: Waiting
+{4500}{}{Lá-ri-lá...}
+{4501}{}{Ai, ai.}
+{4502}{}{Esperando o Chefe...}
+{4503}{}{Tô esperando o Chefe.}
+{4504}{}{Só esperando.}
+{4505}{}{O Chefe não ia me largar pra trás, ia...}
+{4506}{}{Toc toc... quem é... peraí. Como era mesmo...}
+{4507}{}{Ainda esperando.}
+{4508}{}{Que cheiro é esse?}
+{4509}{}{Alguma coisa pra consertar por aqui?}
+{4510}{}{Aqui estou... esperando o Chefe.}
+{4511}{}{Um velho como eu, desperdiçando os talentos, parado aqui.}
+{4512}{}{Queria um chiclete... faz décadas.}
+{4513}{}{Preciso sair do ramo das relíquias... só dá problema.}
+{4514}{}{Por que esperar cansa tanto...}
+
+# 1110. PC used Healing on PC
+{4600}{}{Ahn, valeu, Chefe.}
+{4601}{}{Valeu.}
+{4602}{}{Tem certeza de que sabe o que está fazendo?}
+{4603}{}{Não dá pra gente descansar, em vez disso?}
+{4604}{}{Vamos montar acampamento?}
+{4605}{}{Tô tão mal assim?}
+
+# 1111. PC used Drugs on NPC
+{4700}{}{Não muito, Chefe.}
+{4701}{}{Se você insiste, Chefe.}
+{4702}{}{Chefe, minha cabeça não vai explodir, vai?}
+{4703}{}{Chefe, acho que tô começando a gostar desse troço.}
+{4704}{}{Tô me sentindo meio esquisito, Chefe.}
+{4705}{}{Tem certeza de que está sobrando o bastante pra me dar?}
+{4706}{}{Claro, Chefe. Aceito um pouco.}
+{4707}{}{Valeu, Chefe.}
+{4708}{}{Nada mau.}

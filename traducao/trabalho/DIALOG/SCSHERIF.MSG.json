@@ -1,0 +1,565 @@
+{
+ "arquivo": "DIALOG/SCSHERIF.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a gray haired man in the uniform of the NCR police.",
+   "pt": "Você vê um homem grisalho com o uniforme da polícia da NRC."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's the sheriff of NCR.",
+   "pt": "É o xerife da NRC."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This guy's about as regulation as they come - crew cut and square-jawed, a real no-nonsense kind of guy.",
+   "pt": "O sujeito é o mais dentro do regulamento possível: corte militar e queixo quadrado, do tipo que não está pra brincadeira."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Welcome to NCR, stranger. Name's Dumont - Sheriff Dumont. Hope you're having a nice peaceful time here.",
+   "pt": "Boas-vindas à NRC, visitante. Meu nome é Dumont, xerife Dumont. Espero que esteja passando um tempo bem tranquilo por aqui."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Take a word of advice from Sheriff Dumont, stranger - this town don't care for your kind. Any trouble and I come down hard. Now, is there anything I can do for you?",
+   "pt": "Aceite um conselho do xerife Dumont, visitante: esta cidade não gosta da sua laia. Qualquer encrenca e eu caio matando. Agora, posso fazer alguma coisa por você?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hello again. Anything I can do for you?",
+   "pt": "Olá de novo. Posso fazer alguma coisa por você?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Well, spit it out.",
+   "pt": "Bom, desembucha."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Urrrgh.",
+   "pt": "Urrrgh."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm looking for Vault 13. Do you know where it is?",
+   "pt": "Estou procurando o Refúgio 13. Você sabe onde fica?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Do you have a GECK?",
+   "pt": "Você tem um G.E.C.K.?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm looking for some honest work. Can you help me?",
+   "pt": "Estou procurando um trabalho honesto. Pode me ajudar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Oh, fine. Everything's been just peachy.",
+   "pt": "Ah, ótimo. Tudo tem sido uma maravilha."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Primitive, eh? You. Questions? Ask me. Okay?",
+   "pt": "Primitivo, é? Você. Perguntas? Perguntar mim. Tá?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Vault 13?",
+   "pt": "Refúgio 13?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "GECK?",
+   "pt": "G.E.C.K.?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "No, I don't. That's something even President Tandi would like to know. Solve a lot of problems.",
+   "pt": "Não, não sei. É uma coisa que até a presidenta Tandi gostaria de saber. Resolveria um monte de problemas."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Problems?",
+   "pt": "Problemas?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "President Tandi?",
+   "pt": "Presidenta Tandi?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Great. Just my luck. Thanks.",
+   "pt": "Ótimo. Que sorte a minha. Valeu."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Listen, I lead a clean and wholesome life! I don't have GECK or anything else.",
+   "pt": "Escuta, levo uma vida limpa e saudável! Não tenho G.E.C.K. nem coisa nenhuma."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "So-rry! What do you know about Vault 13?",
+   "pt": "Des-cul-pa! O que você sabe sobre o Refúgio 13?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "We'll just forget I asked. I'll leave you alone now.",
+   "pt": "Vamos fingir que não perguntei. Vou te deixar em paz agora."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I can think of a couple of things, if you're really interested.",
+   "pt": "Consigo pensar em uma coisa ou outra, se você tiver mesmo interesse."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You're joking right? After what you did with Jack? I suppose you could find some steady work.",
+   "pt": "Está brincando, né? Depois do que você fez com o Jack? Imagino que dê pra te arrumar um serviço firme."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Like what?",
+   "pt": "Tipo o quê?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "No, let's just change the subject.",
+   "pt": "Não, vamos só mudar de assunto."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Forget it, I've changed my mind. Goodbye.",
+   "pt": "Esquece, mudei de ideia. Tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "No Vault 13. Vault 15, yes.",
+   "pt": "Refúgio 13 não. Refúgio 15, sim."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Fif-teen?",
+   "pt": "Quin-ze?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "No. Thir-teen!",
+   "pt": "Não. Tre-ze!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Yes, 15! You talk Tandi. Big chief NCR. Tandi know Vault. Want help. You go Tandi.",
+   "pt": "Sim, 15! Você falar Tandi. Grande chefe NRC. Tandi saber Refúgio. Querer ajuda. Você ir Tandi."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Tandi?",
+   "pt": "Tandi?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "No go. Want 13!",
+   "pt": "Não ir. Querer 13!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Lis-ten. No Vault 13. No find. No see. No 13. Vault 15 - people find. People live Vault 15. You understand?",
+   "pt": "Es-cu-ta. Refúgio 13 não. Não achar. Não ver. Não 13. Refúgio 15: gente achar. Gente morar Refúgio 15. Você entender?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "No thir-teen? Fif-teen?",
+   "pt": "Não tre-ze? Quin-ze?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "NO. WANT THIRTEEN!",
+   "pt": "NÃO. QUERER TREZE!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Arrgh! THERE IS NO 13, YOU DUMB BOX OF ROCKS! No 13. No find. Never! Ever!",
+   "pt": "Arrgh! NÃO EXISTE 13, SUA CAIXA DE PEDRAS BURRA! Não 13. Não achar. Nunca! Jamais!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Tandi big chief. Tandi want help. You talk to Tandi. Go Con-gress house. Okay?",
+   "pt": "Tandi grande chefe. Tandi querer ajuda. Você falar com Tandi. Ir casa Con-gresso. Tá?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "GECK?",
+   "pt": "G.E.C.K.?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "No GECK. Me healthy. Not sick.",
+   "pt": "Não G.E.C.K. Mim saudável. Não doente."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Vault 13?",
+   "pt": "Refúgio 13?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Look around you. NCR's a growing place. We need parts, computers, whatnot. Been a problem ever since those squatters moved into Vault 15.",
+   "pt": "Olhe à sua volta. A NRC é um lugar em crescimento. Precisamos de peças, computadores e sei lá o quê. Virou um problema desde que aqueles posseiros se mudaram para o Refúgio 15."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Vault 15? Squatters? What's going on?",
+   "pt": "Refúgio 15? Posseiros? O que está acontecendo?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "What's this about President Tandi?",
+   "pt": "Que história é essa da presidenta Tandi?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Thanks for the info.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "President of NCR, who else? Things have got her so worried she even asked to borrow one of my deputies for a special mission. Hated to turn her down, but I can't spare the manpower.",
+   "pt": "A presidenta da NRC, quem mais? As coisas deixaram ela tão preocupada que até pediu um dos meus agentes emprestado pra uma missão especial. Detestei negar, mas não posso abrir mão de efetivo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "How about me? Maybe you could recommend me.",
+   "pt": "E eu? Talvez você possa me indicar."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Hmm. Tough life, I guess.",
+   "pt": "Hmm. Vida dura, imagino."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You? Hmmm....I couldn't. Don't even know you - but she's looking to hire somebody so you can go talk to her yourself. Her office is in the Hall of Congress.",
+   "pt": "Você? Hmmm... Eu não poderia. Nem te conheço. Mas ela está querendo contratar alguém, então você pode ir falar com ela pessoalmente. O gabinete fica no Salão do Congresso."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Thanks. I'll do that.",
+   "pt": "Valeu. Vou fazer isso."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Know anything about a GECK?",
+   "pt": "Sabe alguma coisa sobre um G.E.C.K.?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Well, that's damn fine of you, stranger - and damn presumptuous, too. I don't know you from Adam and Eve and I don't like the way you look!  I'm not recommending you to anybody. Now, I got work to do.",
+   "pt": "Ora, é muita gentileza sua, visitante, e muito atrevimento também. Não te conheço nem de longe e não gosto da sua cara! Não vou te indicar pra ninguém. Agora, tenho trabalho a fazer."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Well, there's Duppo at the Stockmen's. He does the hiring for the brahmin drives. Then there's Mr. Westin. If you talk to him, tell him I sent you. Even President Tandi's been asking around for some help.",
+   "pt": "Bom, tem o Duppo na Associação dos Criadores. É ele quem contrata pras tocadas de brahmin. E tem o Sr. Westin. Se falar com ele, diga que fui eu que mandei. Até a presidenta Tandi anda pedindo ajuda por aí."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Duppo up at the Stockmen's Association wrangles hands for the brahmin drives. Go try him.",
+   "pt": "O Duppo, lá na Associação dos Criadores, arregimenta gente pras tocadas de brahmin. Tente com ele."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Westin?",
+   "pt": "Westin?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "President Tandi?",
+   "pt": "Presidenta Tandi?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Got to go.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Roger Westin. His spread's just out the west gate. He's been having some problem with varmits. He'd take care of it himself, but his health ain't what it used to be. Bad ticker, Doc Jubilee says.",
+   "pt": "Roger Westin. A propriedade dele é logo depois do portão oeste. Anda tendo problema com bicho daninho. Ele mesmo daria conta, mas a saúde já não é a de antes. Coração ruim, diz o Doutor Jubilee."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Yeah?",
+   "pt": "É?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Any work to be had in this town?",
+   "pt": "Tem algum serviço nesta cidade?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Never mind. I'm going.",
+   "pt": "Deixa pra lá. Vou indo."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Just make sure things stay that way. Goodbye.",
+   "pt": "Só trate de manter as coisas assim. Até logo."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "That's a damn fine piece of work you did with old Jack, stranger. As the sheriff, I'll take if from here.",
+   "pt": "Que belo trabalho você fez com o velho Jack, visitante. Como xerife, assumo daqui em diante."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "He's all yours.",
+   "pt": "É todo seu."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "What about a reward?",
+   "pt": "E uma recompensa?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Well, I can't say that I've got any reward money to give. Best I can do is my thanks.",
+   "pt": "Bom, não posso dizer que tenho dinheiro de recompensa pra dar. O máximo que posso é agradecer."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Wait. I've got some questions.",
+   "pt": "Espera. Tenho umas perguntas."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Oh, I understand all right.",
+   "pt": "Ah, entendo muito bem."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Sorry, can't talk right now. I'm already late for the coroner's inquest. Seems pretty clear cut to me.",
+   "pt": "Lamento, não posso conversar agora. Já estou atrasado pro inquérito do legista. Pra mim parece bem claro."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Sorry, no crime, no time.",
+   "pt": "Lamento, sem crime, sem tempo."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Desert rats. You got to understand – this town traces its roots back to 15. Seems there was some trouble there a long time ago and the survivors founded Shady Sands. So by right, Vault 15 is our property. Few years back some squatters moved in and there’s been trouble ever since. You should talk to Tandi about it.",
+   "pt": "Ratos do deserto. Você precisa entender: esta cidade tem raízes no 15. Parece que houve algum problema lá há muito tempo, e os sobreviventes fundaram Shady Sands. Então, por direito, o Refúgio 15 é propriedade nossa. Uns anos atrás, uns posseiros se mudaram pra lá e desde então é só confusão. Você devia falar com a Tandi sobre isso."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Tandi?",
+   "pt": "Tandi?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "I’ll take that under advisement.",
+   "pt": "Vou levar isso em consideração."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "There is no more work that I am aware of.",
+   "pt": "Não há mais nenhum serviço de que eu saiba."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Duppo up at the Stockmen's Association wrangles hands for the brahmin drives. President Tandi's been asking around for some help.",
+   "pt": "O Duppo, lá na Associação dos Criadores, arregimenta gente pras tocadas de brahmin. A presidenta Tandi anda pedindo ajuda por aí."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Anyone else of your stature would be leaving town, much less look for work.",
+   "pt": "Qualquer outra pessoa da sua estatura estaria indo embora da cidade, e não procurando serviço."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Duppo up at the Stockmen's Association wrangles hands for the brahmin drives. Go try him. Then there's Mr. Westin. If you talk to him, tell him I sent you.",
+   "pt": "O Duppo, lá na Associação dos Criadores, arregimenta gente pras tocadas de brahmin. Tente com ele. E tem o Sr. Westin. Se falar com ele, diga que fui eu que mandei."
+  }
+ ]
+}

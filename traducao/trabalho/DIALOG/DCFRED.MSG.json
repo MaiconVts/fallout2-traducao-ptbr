@@ -1,0 +1,1118 @@
+{
+ "arquivo": "DIALOG/DCFRED.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a citizen of the Den.",
+   "pt": "Você vê um morador do Den."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Fred.",
+   "pt": "Você vê Fred."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Fred, wearing very fine clothes.",
+   "pt": "Você vê Fred, com roupas muito finas."
+  },
+  {
+   "i": 3,
+   "n": 150,
+   "som": "",
+   "en": "He seems to be busy thinking about something.",
+   "pt": "Ele parece estar ocupado pensando em alguma coisa."
+  },
+  {
+   "i": 4,
+   "n": 151,
+   "som": "",
+   "en": "He seems pretty happy with his fine new threads.",
+   "pt": "Ele parece bem feliz com o traje novo e chique."
+  },
+  {
+   "i": 5,
+   "n": 200,
+   "som": "",
+   "en": "I'm going to make it big some day.",
+   "pt": "Um dia eu vou me dar bem."
+  },
+  {
+   "i": 6,
+   "n": 201,
+   "som": "",
+   "en": "Oh, leave me alone. I'm busy.",
+   "pt": "Ah, me deixa em paz. Estou ocupado."
+  },
+  {
+   "i": 7,
+   "n": 202,
+   "som": "",
+   "en": "The master plan…",
+   "pt": "O plano genial..."
+  },
+  {
+   "i": 8,
+   "n": 203,
+   "som": "",
+   "en": "Going to figure it out some day…",
+   "pt": "Um dia eu ainda descubro..."
+  },
+  {
+   "i": 9,
+   "n": 204,
+   "som": "",
+   "en": "Why do I always lose?",
+   "pt": "Por que eu sempre perco?"
+  },
+  {
+   "i": 10,
+   "n": 205,
+   "som": "",
+   "en": "Tables must be rigged.",
+   "pt": "As mesas devem ser viciadas."
+  },
+  {
+   "i": 11,
+   "n": 206,
+   "som": "",
+   "en": "...I'll own my own place some day.",
+   "pt": "...Um dia vou ter meu próprio negócio."
+  },
+  {
+   "i": 12,
+   "n": 207,
+   "som": "",
+   "en": "Going to get nice clothes.",
+   "pt": "Vou arrumar umas roupas boas."
+  },
+  {
+   "i": 13,
+   "n": 220,
+   "som": "",
+   "en": "Hey, man! It's late. Leave me alone.",
+   "pt": "Ei, cara! Está tarde. Me deixa em paz."
+  },
+  {
+   "i": 14,
+   "n": 221,
+   "som": "",
+   "en": "No, I don't need any company.",
+   "pt": "Não, não preciso de companhia."
+  },
+  {
+   "i": 15,
+   "n": 222,
+   "som": "",
+   "en": "Do you know what time it is?",
+   "pt": "Você sabe que horas são?"
+  },
+  {
+   "i": 16,
+   "n": 223,
+   "som": "",
+   "en": "I don't have anything.",
+   "pt": "Não tenho nada."
+  },
+  {
+   "i": 17,
+   "n": 224,
+   "som": "",
+   "en": "Bug me in the morning. I'm tired.",
+   "pt": "Vem me encher de manhã. Estou com sono."
+  },
+  {
+   "i": 18,
+   "n": 225,
+   "som": "",
+   "en": "Beat it.",
+   "pt": "Cai fora."
+  },
+  {
+   "i": 19,
+   "n": 226,
+   "som": "",
+   "en": "No one's home.",
+   "pt": "Não tem ninguém em casa."
+  },
+  {
+   "i": 20,
+   "n": 227,
+   "som": "",
+   "en": "Can't talk. I'm getting ready for bed.",
+   "pt": "Não posso conversar. Vou dormir."
+  },
+  {
+   "i": 21,
+   "n": 228,
+   "som": "",
+   "en": "Hey, lady! It's late. Leave me alone.",
+   "pt": "Ei, dona! Está tarde. Me deixa em paz."
+  },
+  {
+   "i": 22,
+   "n": 240,
+   "som": "",
+   "en": "No more money! Leave me alone.",
+   "pt": "Acabou o dinheiro! Me deixa em paz."
+  },
+  {
+   "i": 23,
+   "n": 241,
+   "som": "",
+   "en": "There's no work. What am I going to do?",
+   "pt": "Não tem serviço. O que eu vou fazer?"
+  },
+  {
+   "i": 24,
+   "n": 242,
+   "som": "",
+   "en": "Don't tell me I owe someone else! Ahh!",
+   "pt": "Não me diga que devo pra mais alguém! Ahh!"
+  },
+  {
+   "i": 25,
+   "n": 243,
+   "som": "",
+   "en": "I'm never going to make it big now.",
+   "pt": "Agora é que nunca vou me dar bem."
+  },
+  {
+   "i": 26,
+   "n": 244,
+   "som": "",
+   "en": "I'm so broke.",
+   "pt": "Estou tão duro."
+  },
+  {
+   "i": 27,
+   "n": 245,
+   "som": "",
+   "en": "Oh man, I need some cash.",
+   "pt": "Ah, cara, preciso de uma grana."
+  },
+  {
+   "i": 28,
+   "n": 246,
+   "som": "",
+   "en": "I'll never get to buy new clothes now.",
+   "pt": "Agora nunca vou conseguir comprar roupa nova."
+  },
+  {
+   "i": 29,
+   "n": 247,
+   "som": "",
+   "en": "Got to get a new master plan…",
+   "pt": "Preciso de um novo plano genial..."
+  },
+  {
+   "i": 30,
+   "n": 260,
+   "som": "",
+   "en": "Thanks for covering for me!",
+   "pt": "Valeu por segurar as pontas pra mim!"
+  },
+  {
+   "i": 31,
+   "n": 261,
+   "som": "",
+   "en": "You're a real life saver.",
+   "pt": "Você salva mesmo a vida."
+  },
+  {
+   "i": 32,
+   "n": 262,
+   "som": "",
+   "en": "I'll have the money for you soon.",
+   "pt": "Logo, logo eu arrumo o seu dinheiro."
+  },
+  {
+   "i": 33,
+   "n": 263,
+   "som": "",
+   "en": "I'll win it big anytime soon!",
+   "pt": "A qualquer hora dessas eu ganho uma bolada!"
+  },
+  {
+   "i": 34,
+   "n": 264,
+   "som": "",
+   "en": "You're the first person I'll see when I win big.",
+   "pt": "Você vai ser a primeira pessoa que vou procurar quando eu ganhar a bolada."
+  },
+  {
+   "i": 35,
+   "n": 275,
+   "som": "",
+   "en": "Master plan is in action!",
+   "pt": "O plano genial está em ação!"
+  },
+  {
+   "i": 36,
+   "n": 276,
+   "som": "",
+   "en": "Thanks for the loan! You're money's in good hands!",
+   "pt": "Valeu pelo empréstimo! Seu dinheiro está em boas mãos!"
+  },
+  {
+   "i": 37,
+   "n": 277,
+   "som": "",
+   "en": "Those tables sure are rough, but don't worry.",
+   "pt": "Essas mesas são duras, mas não esquenta."
+  },
+  {
+   "i": 38,
+   "n": 278,
+   "som": "",
+   "en": "I'll win big some day, thanks to you.",
+   "pt": "Um dia eu ganho uma bolada, graças a você."
+  },
+  {
+   "i": 39,
+   "n": 279,
+   "som": "",
+   "en": "I'm due any day! I can feel it.",
+   "pt": "Está pra chegar minha vez! Eu sinto."
+  },
+  {
+   "i": 40,
+   "n": 280,
+   "som": "",
+   "en": "I'm going to pay you back, I swear!",
+   "pt": "Eu vou te pagar, juro!"
+  },
+  {
+   "i": 41,
+   "n": 281,
+   "som": "",
+   "en": "I'm going to win it big soon. I can smell it.",
+   "pt": "Logo vou ganhar uma bolada. Já sinto o cheiro."
+  },
+  {
+   "i": 42,
+   "n": 295,
+   "som": "",
+   "en": "Huh? Do I know you? What do you want?",
+   "pt": "Hã? Eu te conheço? O que você quer?"
+  },
+  {
+   "i": 43,
+   "n": 296,
+   "som": "",
+   "en": "Why do you keep bothering me? I don't even know you. Go bug someone else.",
+   "pt": "Por que você não para de me encher? Nem te conheço. Vai incomodar outro."
+  },
+  {
+   "i": 44,
+   "n": 297,
+   "som": "",
+   "en": "I'm here to collect some money you owe someone.",
+   "pt": "Vim cobrar um dinheiro que você deve a alguém."
+  },
+  {
+   "i": 45,
+   "n": 298,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 46,
+   "n": 299,
+   "som": "",
+   "en": "Uk!",
+   "pt": "Uk!"
+  },
+  {
+   "i": 47,
+   "n": 300,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 48,
+   "n": 310,
+   "som": "",
+   "en": "HEY! There you are! I've been looking all over for you! Check out these threads!",
+   "pt": "EI! Olha você aí! Procurei você por todo lado! Saca só o meu traje!"
+  },
+  {
+   "i": 49,
+   "n": 311,
+   "som": "",
+   "en": "Thanks again.",
+   "pt": "Valeu de novo."
+  },
+  {
+   "i": 50,
+   "n": 312,
+   "som": "",
+   "en": "Looking very nice.",
+   "pt": "Está muito elegante."
+  },
+  {
+   "i": 51,
+   "n": 313,
+   "som": "",
+   "en": "You look like crap!",
+   "pt": "Você está um lixo!"
+  },
+  {
+   "i": 52,
+   "n": 314,
+   "som": "",
+   "en": "Yuk!",
+   "pt": "Eca!"
+  },
+  {
+   "i": 53,
+   "n": 315,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ugh."
+  },
+  {
+   "i": 54,
+   "n": 320,
+   "som": "",
+   "en": "Thank you. Thank you very much! Thanks to you, I have four sets just like these!",
+   "pt": "Obrigado. Muito obrigado! Graças a você, tenho quatro conjuntos iguaizinhos a este!"
+  },
+  {
+   "i": 55,
+   "n": 321,
+   "som": "",
+   "en": "So you won it big after all?",
+   "pt": "Então você ganhou a bolada, afinal?"
+  },
+  {
+   "i": 56,
+   "n": 322,
+   "som": "",
+   "en": "So, where's my money?",
+   "pt": "E aí, cadê o meu dinheiro?"
+  },
+  {
+   "i": 57,
+   "n": 330,
+   "som": "",
+   "en": "You don't like my threads? You know, I think your right. I don't like them either. Time for some new ones - I can afford it!",
+   "pt": "Não gostou do meu traje? Sabe, acho que você tem razão. Também não gosto. Hora de um novo - posso pagar!"
+  },
+  {
+   "i": 58,
+   "n": 331,
+   "som": "",
+   "en": "So, you won it big after all?",
+   "pt": "E aí, ganhou a bolada, afinal?"
+  },
+  {
+   "i": 59,
+   "n": 332,
+   "som": "",
+   "en": "Where's my money?",
+   "pt": "Cadê o meu dinheiro?"
+  },
+  {
+   "i": 60,
+   "n": 333,
+   "som": "",
+   "en": "Hmph.",
+   "pt": "Humpf."
+  },
+  {
+   "i": 61,
+   "n": 340,
+   "som": "",
+   "en": "I was getting there! Won't even let me bask in my glory? I worked hard for this you know.",
+   "pt": "Eu já ia chegar lá! Não me deixa nem curtir a minha glória? Ralei pra isso, sabia?"
+  },
+  {
+   "i": 62,
+   "n": 341,
+   "som": "",
+   "en": "I know, I'm sorry.",
+   "pt": "Eu sei, desculpa."
+  },
+  {
+   "i": 63,
+   "n": 342,
+   "som": "",
+   "en": "Screw that. Where's the money I covered you for?",
+   "pt": "Dane-se isso. Cadê o dinheiro que eu cobri pra você?"
+  },
+  {
+   "i": 64,
+   "n": 343,
+   "som": "",
+   "en": "I don't give a crap. Where's my money?",
+   "pt": "Estou pouco me lixando. Cadê o meu dinheiro?"
+  },
+  {
+   "i": 65,
+   "n": 350,
+   "som": "",
+   "en": "Fine. Here. [Fred gives you $500] There's a little extra for trusting me. Well, see you later. Thanks again.",
+   "pt": "Tá. Toma. [Fred lhe dá $500] Tem um pouco a mais, por ter confiado em mim. Bom, até mais. Obrigado de novo."
+  },
+  {
+   "i": 66,
+   "n": 351,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 67,
+   "n": 352,
+   "som": "",
+   "en": "What ever.",
+   "pt": "Que seja."
+  },
+  {
+   "i": 68,
+   "n": 360,
+   "som": "",
+   "en": "Thanks a lot for covering for me. It really meant a lot to me, to be trusted by a complete stranger. Let me give you this.",
+   "pt": "Muito obrigado por segurar as pontas pra mim. Significou muito, ter a confiança de alguém que nem me conhecia. Toma isto aqui."
+  },
+  {
+   "i": 69,
+   "n": 361,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 70,
+   "n": 362,
+   "som": "",
+   "en": "You shouldn't have.",
+   "pt": "Não precisava."
+  },
+  {
+   "i": 71,
+   "n": 363,
+   "som": "",
+   "en": "Uh.",
+   "pt": "Hã."
+  },
+  {
+   "i": 72,
+   "n": 370,
+   "som": "",
+   "en": "I owe you a lot. You trusted me when I was down on my luck. As a small gesture of gratitude I have something for you.",
+   "pt": "Devo muito a você. Você confiou em mim quando eu estava na pior. Como um pequeno gesto de gratidão, tenho uma coisa pra você."
+  },
+  {
+   "i": 73,
+   "n": 371,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 74,
+   "n": 372,
+   "som": "",
+   "en": "You shouldn't have.",
+   "pt": "Não precisava."
+  },
+  {
+   "i": 75,
+   "n": 373,
+   "som": "",
+   "en": "Uh.",
+   "pt": "Hã."
+  },
+  {
+   "i": 76,
+   "n": 380,
+   "som": "",
+   "en": "Here. [Fred give you $1000.] I hope this helps. I'm sure you'll find someplace to spend it.",
+   "pt": "Toma. [Fred lhe dá $1000.] Espero que ajude. Com certeza você acha onde gastar."
+  },
+  {
+   "i": 77,
+   "n": 381,
+   "som": "",
+   "en": "Sorry, I can't accept this.",
+   "pt": "Desculpa, não posso aceitar isso."
+  },
+  {
+   "i": 78,
+   "n": 382,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 79,
+   "n": 383,
+   "som": "",
+   "en": "Not really, but I'll take it.",
+   "pt": "Nem tanto, mas eu aceito."
+  },
+  {
+   "i": 80,
+   "n": 384,
+   "som": "",
+   "en": "Yum.",
+   "pt": "Nham."
+  },
+  {
+   "i": 81,
+   "n": 390,
+   "som": "",
+   "en": "Here. [Fred gives you $2000, 5 Fusion Cells, 5 Energy Cells, and a Plasma Grenade.] I hope this helps, at least a little.",
+   "pt": "Toma. [Fred lhe dá $2000, 5 Células de Fusão, 5 Células de Energia e uma Granada de Plasma.] Espero que ajude, pelo menos um pouco."
+  },
+  {
+   "i": 82,
+   "n": 391,
+   "som": "",
+   "en": "Sorry, I can't accept this.",
+   "pt": "Desculpa, não posso aceitar isso."
+  },
+  {
+   "i": 83,
+   "n": 392,
+   "som": "",
+   "en": "Thank you very much.",
+   "pt": "Valeu mesmo."
+  },
+  {
+   "i": 84,
+   "n": 393,
+   "som": "",
+   "en": "Not really, but I'll take it.",
+   "pt": "Nem tanto, mas eu aceito."
+  },
+  {
+   "i": 85,
+   "n": 394,
+   "som": "",
+   "en": "Yum.",
+   "pt": "Nham."
+  },
+  {
+   "i": 86,
+   "n": 400,
+   "som": "",
+   "en": "What? Well, okay, if you insist. Thank you so very much. Take good care of yourself.",
+   "pt": "O quê? Bom, tá, se você insiste. Muitíssimo obrigado. Se cuida bem."
+  },
+  {
+   "i": 87,
+   "n": 401,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 88,
+   "n": 410,
+   "som": "",
+   "en": "What? You doing some strange chem? You don't look like a jethead. Get away from me you freak.",
+   "pt": "O quê? Você anda usando algum narco estranho? Não tem cara de quem usa Jet. Sai de perto de mim, coisa esquisita."
+  },
+  {
+   "i": 89,
+   "n": 411,
+   "som": "",
+   "en": "Beat it!",
+   "pt": "Cai fora!"
+  },
+  {
+   "i": 90,
+   "n": 412,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ugh."
+  },
+  {
+   "i": 91,
+   "n": 420,
+   "som": "",
+   "en": "What are you talking about? I don't owe anyone anything. Who the hell are you talking about?",
+   "pt": "Do que você está falando? Não devo nada a ninguém. De quem diabos você está falando?"
+  },
+  {
+   "i": 92,
+   "n": 421,
+   "som": "",
+   "en": "Yea, you said that last time. I don't know what you're talking about? Who's this imaginary person again?",
+   "pt": "É, você disse isso da última vez. Não sei do que você está falando. Quem é essa pessoa imaginária mesmo?"
+  },
+  {
+   "i": 93,
+   "n": 422,
+   "som": "",
+   "en": "Becky says you owe her $500",
+   "pt": "A Becky disse que você deve $500 pra ela"
+  },
+  {
+   "i": 94,
+   "n": 423,
+   "som": "",
+   "en": "Becky sent me.",
+   "pt": "A Becky me mandou."
+  },
+  {
+   "i": 95,
+   "n": 424,
+   "som": "",
+   "en": "Rebecca says she lent you $200.",
+   "pt": "A Rebecca disse que te emprestou $200."
+  },
+  {
+   "i": 96,
+   "n": 430,
+   "som": "",
+   "en": "Oh yeah, right. Rebecca lent me $200… Oh, wait. Maybe- ummm…",
+   "pt": "Ah, é, claro. A Rebecca me emprestou $200... Ah, espera. Talvez- hummm..."
+  },
+  {
+   "i": 97,
+   "n": 431,
+   "som": "",
+   "en": "She's told me to break your neck if you don't pay.",
+   "pt": "Ela me mandou quebrar o seu pescoço se você não pagar."
+  },
+  {
+   "i": 98,
+   "n": 432,
+   "som": "",
+   "en": "Hand it over.",
+   "pt": "Passa pra cá."
+  },
+  {
+   "i": 99,
+   "n": 440,
+   "som": "",
+   "en": "Yeah, right. I've never seen that much money before in my life.",
+   "pt": "É, claro. Nunca vi tanto dinheiro na vida."
+  },
+  {
+   "i": 100,
+   "n": 441,
+   "som": "",
+   "en": "Hmmm.",
+   "pt": "Hummm."
+  },
+  {
+   "i": 101,
+   "n": 442,
+   "som": "",
+   "en": "Oh.",
+   "pt": "Ah."
+  },
+  {
+   "i": 102,
+   "n": 450,
+   "som": "",
+   "en": "Right! That'll be the day. Becky wouldn't hurt a fly. She sure is pretty though.",
+   "pt": "Tá! Só vendo. A Becky não faria mal a uma mosca. Mas que é bonita, é."
+  },
+  {
+   "i": 103,
+   "n": 451,
+   "som": "",
+   "en": "Well, you're wrong, asshole.",
+   "pt": "Pois você se engana, babaca."
+  },
+  {
+   "i": 104,
+   "n": 452,
+   "som": "",
+   "en": "Maybe it was someone else.",
+   "pt": "Talvez tenha sido outra pessoa."
+  },
+  {
+   "i": 105,
+   "n": 460,
+   "som": "",
+   "en": "Damn. I think your right, but - I'm almost broke. I can't afford that kind of money! I've got to eat you know.",
+   "pt": "Droga. Acho que você tem razão, mas - estou quase duro. Não posso gastar tanto! Preciso comer, sabe."
+  },
+  {
+   "i": 106,
+   "n": 461,
+   "som": "",
+   "en": "Sorry.",
+   "pt": "Desculpa."
+  },
+  {
+   "i": 107,
+   "n": 462,
+   "som": "",
+   "en": "Tough luck.",
+   "pt": "Azar o seu."
+  },
+  {
+   "i": 108,
+   "n": 470,
+   "som": "",
+   "en": "Oh, damn it. I can barely afford $100. Could you spot me half? I promise I'll pay you back!",
+   "pt": "Ah, droga. Mal consigo pagar $100. Você pode cobrir a metade? Prometo que te pago!"
+  },
+  {
+   "i": 109,
+   "n": 471,
+   "som": "",
+   "en": "No sorry.",
+   "pt": "Não, foi mal."
+  },
+  {
+   "i": 110,
+   "n": 472,
+   "som": "",
+   "en": "Come on. Pay up the full amount!",
+   "pt": "Qual é. Paga o valor cheio!"
+  },
+  {
+   "i": 111,
+   "n": 473,
+   "som": "",
+   "en": "Okay, fine.",
+   "pt": "Tá, beleza."
+  },
+  {
+   "i": 112,
+   "n": 480,
+   "som": "",
+   "en": "Damn it. You're going to ruin me! Well, okay, here. Now I'm completely broke.",
+   "pt": "Droga. Você vai me arruinar! Bom, tá, toma. Agora estou completamente duro."
+  },
+  {
+   "i": 113,
+   "n": 481,
+   "som": "",
+   "en": "Oh, fine. I'll cover you.",
+   "pt": "Ah, tá bom. Eu cubro pra você."
+  },
+  {
+   "i": 114,
+   "n": 482,
+   "som": "",
+   "en": "Thanks. Manage your money better next time.",
+   "pt": "Valeu. Da próxima vez, cuide melhor do seu dinheiro."
+  },
+  {
+   "i": 115,
+   "n": 483,
+   "som": "",
+   "en": "Thank you for your business.",
+   "pt": "Obrigado pela preferência."
+  },
+  {
+   "i": 116,
+   "n": 490,
+   "som": "",
+   "en": "I told you! I can't! I'll starve if I do. Oh, come on, can't you help me out?",
+   "pt": "Já falei! Não dá! Vou passar fome se pagar. Ah, qual é, não pode me dar uma força?"
+  },
+  {
+   "i": 117,
+   "n": 491,
+   "som": "",
+   "en": "All right. I'll cover half of it.",
+   "pt": "Está bem. Eu cubro metade."
+  },
+  {
+   "i": 118,
+   "n": 492,
+   "som": "",
+   "en": "No sorry. I don't have the cash either.",
+   "pt": "Não, foi mal. Também não tenho a grana."
+  },
+  {
+   "i": 119,
+   "n": 493,
+   "som": "",
+   "en": "I'll be back.",
+   "pt": "Eu volto."
+  },
+  {
+   "i": 120,
+   "n": 500,
+   "som": "",
+   "en": "What? Really? Wow! Thanks a lot, man! Here's a $100. I'll get the other $100 to you as soon as possible!",
+   "pt": "O quê? Sério? Uau! Muito obrigado, cara! Toma $100. Arrumo os outros $100 pra você assim que puder!"
+  },
+  {
+   "i": 121,
+   "n": 501,
+   "som": "",
+   "en": "What? Really? Wow! Thanks a lot, lady! Here's a $100. I'll get the other $100 to you as soon as possible!",
+   "pt": "O quê? Sério? Uau! Muito obrigado, moça! Toma $100. Arrumo os outros $100 pra você assim que puder!"
+  },
+  {
+   "i": 122,
+   "n": 502,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 123,
+   "n": 503,
+   "som": "",
+   "en": "You better pay me back.",
+   "pt": "Acho bom você me pagar."
+  },
+  {
+   "i": 124,
+   "n": 510,
+   "som": "",
+   "en": "Oh, don't worry. I will! You have my word and I won't forget about it this time!",
+   "pt": "Ah, pode deixar. Vou pagar! Você tem a minha palavra e desta vez não vou esquecer!"
+  },
+  {
+   "i": 125,
+   "n": 511,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 126,
+   "n": 520,
+   "som": "",
+   "en": "Say, you know what? That hundred's really going to uh… delay things. Do you think I could borrow a little bit back?",
+   "pt": "Olha, sabe de uma coisa? Essa nota de cem vai, hã... atrasar as coisas. Será que dava pra eu pegar um pouquinho de volta emprestado?"
+  },
+  {
+   "i": 127,
+   "n": 521,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto?"
+  },
+  {
+   "i": 128,
+   "n": 522,
+   "som": "",
+   "en": "No way.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 129,
+   "n": 530,
+   "som": "",
+   "en": "Wait! I know. Tell you what, I'll give you $100 and you spot me for the other $100 I owe Becky. I'll pay you back real soon.",
+   "pt": "Espera! Já sei. Faz assim, eu te dou $100 e você cobre os outros $100 que devo à Becky. Te pago rapidinho."
+  },
+  {
+   "i": 130,
+   "n": 531,
+   "som": "",
+   "en": "Okay fine.",
+   "pt": "Tá, beleza."
+  },
+  {
+   "i": 131,
+   "n": 532,
+   "som": "",
+   "en": "No deal.",
+   "pt": "Nada feito."
+  },
+  {
+   "i": 132,
+   "n": 540,
+   "som": "",
+   "en": "Just $50. Please! It's all part of the master plan!",
+   "pt": "Só $50. Por favor! Faz parte do plano genial!"
+  },
+  {
+   "i": 133,
+   "n": 541,
+   "som": "",
+   "en": "All right.",
+   "pt": "Está bem."
+  },
+  {
+   "i": 134,
+   "n": 542,
+   "som": "",
+   "en": "But that'll only leave me with $50 to pay your $200 loan.",
+   "pt": "Mas aí vou ficar só com $50 pra pagar o seu empréstimo de $200."
+  },
+  {
+   "i": 135,
+   "n": 543,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 136,
+   "n": 550,
+   "som": "",
+   "en": "Wha- uh… Damn! You won't regret this! I'm good for it!",
+   "pt": "O qu- hã... Droga! Você não vai se arrepender! Sou de pagar!"
+  },
+  {
+   "i": 137,
+   "n": 551,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 138,
+   "n": 560,
+   "som": "",
+   "en": "Uh, yeah. I see your math skills- I mean, please! It's not much to you I'm sure, but it's a hell of a lot for me.",
+   "pt": "Hã, é. Já vi que sua matemática- quer dizer, por favor! Pra você não é muito, com certeza, mas pra mim é um bocado."
+  },
+  {
+   "i": 139,
+   "n": 561,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 140,
+   "n": 562,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 141,
+   "n": 570,
+   "som": "",
+   "en": "Yeah, sure she did. Everyone knows she hates that name. You're not fooling me!",
+   "pt": "É, claro que mandou. Todo mundo sabe que ela detesta esse nome. Você não me engana!"
+  },
+  {
+   "i": 142,
+   "n": 571,
+   "som": "",
+   "en": "I don't owe her anything.",
+   "pt": "Não devo nada pra ela."
+  },
+  {
+   "i": 143,
+   "n": 572,
+   "som": "",
+   "en": "She said you were forgetful.",
+   "pt": "Ela disse que você esquecia as coisas."
+  },
+  {
+   "i": 144,
+   "n": 573,
+   "som": "",
+   "en": "Look, I don't have time for this. Pay up damn it!",
+   "pt": "Olha, não tenho tempo pra isso. Paga logo, porra!"
+  },
+  {
+   "i": 145,
+   "n": 574,
+   "som": "",
+   "en": "Rebecca said she lent it to you a while ago.",
+   "pt": "A Rebecca disse que te emprestou faz um tempo."
+  },
+  {
+   "i": 146,
+   "n": 580,
+   "som": "",
+   "en": "I am not! I… wait. There was that one time. Didn't I pay her back? I thought I did…",
+   "pt": "Não esqueço! Eu... espera. Teve aquela vez. Eu não paguei de volta? Achei que tinha pago..."
+  },
+  {
+   "i": 147,
+   "n": 581,
+   "som": "",
+   "en": "No, you didn't. That's why she sent me.",
+   "pt": "Não, não pagou. Por isso ela me mandou."
+  },
+  {
+   "i": 148,
+   "n": 582,
+   "som": "",
+   "en": "Just pay up so I can get out of here.",
+   "pt": "Paga logo pra eu poder sair daqui."
+  },
+  {
+   "i": 149,
+   "n": 590,
+   "som": "",
+   "en": "I don't remember… but Becky sure has helped me and my friends out in the past.",
+   "pt": "Não lembro... mas a Becky com certeza já ajudou a mim e aos meus amigos."
+  },
+  {
+   "i": 150,
+   "n": 591,
+   "som": "",
+   "en": "Hand over the $200.",
+   "pt": "Passa os $200."
+  },
+  {
+   "i": 151,
+   "n": 592,
+   "som": "",
+   "en": "Just give me the money.",
+   "pt": "Só me dá o dinheiro."
+  },
+  {
+   "i": 152,
+   "n": 600,
+   "som": "",
+   "en": "Leave me alone.",
+   "pt": "Me deixa em paz."
+  },
+  {
+   "i": 153,
+   "n": 601,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Que seja."
+  },
+  {
+   "i": 154,
+   "n": 602,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 155,
+   "n": 610,
+   "som": "",
+   "en": "Uh. Hi again. So, uh, I suppose you want the money. Do you think you could cover me for half?",
+   "pt": "Hã. Oi de novo. Então, hã, imagino que você queira o dinheiro. Será que podia cobrir metade pra mim?"
+  },
+  {
+   "i": 156,
+   "n": 611,
+   "som": "",
+   "en": "No, sorry.",
+   "pt": "Não, foi mal."
+  },
+  {
+   "i": 157,
+   "n": 612,
+   "som": "",
+   "en": "If she lent you $200, you'll pay it.",
+   "pt": "Se ela te emprestou $200, você vai pagar."
+  },
+  {
+   "i": 158,
+   "n": 613,
+   "som": "",
+   "en": "Okay fine.",
+   "pt": "Tá, beleza."
+  }
+ ]
+}

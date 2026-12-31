@@ -1,0 +1,213 @@
+# QUICK LOOK
+{100}{}{Você vê um dos guarda-costas do Bishop.}
+
+# EXAMINE
+{150}{}{Você vê um homem de aparência dura vestido com armadura de couro. Inúmeras cicatrizes e ferimentos de bala cobrem o corpo dele.}
+{151}{}{Você vê um dos guarda-costas do Bishop. Ele varre a área com os olhos e alisa a arma.}
+
+# 1. FLOAT DIALOGUE: ENCLAVE DESTROYED IS TRUE (WTG)
+{200}{}{Ei! }
+{201}{}{! Mandou bem chutando a bunda do Enclave!}
+
+# 2. FLOAT DIALOGUE: POWER ARMOR (WTG)
+{205}{}{Como diabos você vai ao banheiro com essa coisa no corpo?}
+
+# 3. FLOAT DIALOGUE: PLAYER = FEMALE/MALE, MADE MAN, FA=BISHOP [ARMED] (WTG)
+{210}{}{O Bishop está esperando você, }
+{211}{}{? Sobe lá. Só não fica sacudindo essa arma perto dele.}
+
+# 4. FLOAT DIALOGUE: PLAYER = FEMALE/MALE, MADE MAN, FA=BISHOP [SNEAK] (WTG)
+{215}{}{Ahn, olha... o Bishop está esperando você, né, }
+{216}{}{? Sobe lá. Mas desliga o modo furtivo.}
+
+# 5. FLOAT DIALOGUE: PLAYER = FEMALE/MALE, MADE MAN, FA=BISHOP [NORMAL] (WTG)
+{221}{}{? Sobe lá.}
+
+# 6. FLOAT/CLICK DIALOGUE: MADE MAN, FA=NOT BISHOP (WTG)
+{225}{}{Você acabou de entrar no lugar ERRADO, seu merda.}
+{226}{}{Olha só a cara de pau desse filho da puta... vaza, moleque, antes que a gente encha você de bala.}
+{227}{}{Esse cara está pedindo encrenca...}
+{228}{}{É melhor você ir embora, }
+{229}{}{Ora, se não é }
+{230}{}{Ouvi dizer que a família }
+{231}{}{Não achei que os membros da família }
+{232}{}{Você acabou de entrar no lugar ERRADO, vadia.}
+{233}{}{Olha só a marra dessa vadia...}
+{234}{}{Vaza, garota. Antes que a gente encha você de bala.}
+{235}{}{Essa vadia está pedindo encrenca...}
+{236}{}{Ouvi dizer que a família }
+
+# 8. FLOAT DIALOGUE: MALE, PRIZEFIGHTER [ARMED] (WTG)
+{245}{}{E aí, campeão. Arma aqui não, falou?}
+{246}{}{E aí, campeão! Guarda essa arma.}
+{247}{}{Ei, }
+
+# 9. FLOAT DIALOGUE: MALE, PRIZEFIGHTER AND MALE PORN STAR [SNEAK] (WTG)
+{255}{}{Pra que está se esgueirando por aí?}
+{256}{}{Está tentando fugir dos fãs?}
+{257}{}{Ahn, pra que tanto segredo?}
+
+# 10. FLOAT DIALOGUE: MALE/FEMALE, PRIZEFIGHTER (WTG)
+{265}{}{E aí, }
+{266}{}{E aí, }
+
+# 11. FLOAT DIALOGUE: MALE/FEMALE, PORN STAR [ARMED] (WTG)
+{275}{}{E aí, garanhão. Arma aqui não, falou?}
+{276}{}{Ei, }
+{277}{}{E aí, }
+{278}{}{Amor, você não pode andar armada aqui. He-he... Você já é perigosa demais do jeito que está.}
+{279}{}{Ei, }
+
+# 13. FLOAT DIALOGUE: [PORN STAR, FEMALE] [SNEAK] (WTG)
+{285}{}{Amor, com um corpo desses, você não vai conseguir se esgueirar em lugar nenhum.}
+
+# 14. FLOAT DIALOGUE: [PORN STAR] (WTG)
+{290}{}{Adoro os filmes, }
+{291}{}{Adorei você em Great Balls for Hire.}
+{292}{}{Adorei você em Good Will Humping.}
+{293}{}{Sou muito fã do seu trabalho em Pokeahotass.}
+{294}{}{::assobia::}
+
+# 16. FLOAT DIALOGUE: SLAVER [ARMED] (WTG)
+{300}{}{Está querendo encher uma cova em Golgotha, escravagista? Guarda essa coisa.}
+{301}{}{Guarda essa arma, escravagista, senão uso você de alvo.}
+{302}{}{Escravagista, é melhor você guardar essa arma AGORA.}
+
+# 17. FLOAT DIALOGUE: SLAVER [SNEAK] (WTG)
+{305}{}{Está querendo encher uma cova em Golgotha, escravagista? Para de se esgueirar.}
+{306}{}{Para de se esgueirar, escravagista, senão uso você de alvo.}
+{307}{}{Talvez seja melhor voltar pra escola de ninja, escravagista. Agora para de se esgueirar.}
+{308}{}{Escravagista, é melhor parar com essa merda de se esgueirar AGORA.}
+
+# 18. FLOAT DIALOGUE: MALE/FEMALE, NO REP [ARMED] (WTG)
+{315}{}{Está querendo encher uma cova em Golgotha, tribal? Guarda essa coisa.}
+{316}{}{Guarda essa arma, tribal, senão uso você de alvo.}
+{317}{}{Tribal, é melhor você guardar essa arma AGORA.}
+
+# 19. FLOAT DIALOGUE: MALE/FEMALE, NO REP [SNEAK] (WTG)
+{325}{}{Está querendo encher uma cova em Golgotha, tribal? Para de se esgueirar.}
+{326}{}{Para de se esgueirar, tribal, senão uso você de alvo.}
+{327}{}{Talvez seja melhor voltar pra escola de ninja, tribal. Agora para de se esgueirar.}
+{328}{}{Tribal, é melhor parar com essa merda de se esgueirar AGORA.}
+
+# 20. FLOAT DIALOGUE: COMPANION: ROBOBRAIN (WTG)
+{335}{}{Tira esse robô daqui. Agora.}
+{336}{}{Tira esse robô daqui antes que a gente transforme ele em fogueira de lata de lixo.}
+{337}{}{Se esse robô ficar, vai virar sucata de peça.}
+
+# 21. FLOAT DIALOGUE: COMPANION: MARCUS (WTG)
+{345}{}{Bem que eu *achei* que senti cheiro de mutante. Tira essa bunda amarela daqui. Agora.}
+{346}{}{Você e o seu amigo mutante estão querendo levar tiro? Some.}
+{347}{}{É melhor esse mutante sumir daqui agora mesmo, senão a gente vai pendurar a cabeça dele na parede.}
+
+# 22. FLOAT DIALOGUE: COMPANION: LENNY (WTG)
+{355}{}{Bem que eu *achei* que senti cheiro de coisa podre. Tira esse necrótico daqui.}
+{356}{}{Tira esse necrótico fedido daqui. Agora.}
+{357}{}{Se esse necrótico não sumir daqui em um minuto, vai ficar mais morto do que já está.}
+
+# 23. FLOAT DIALOGUE: MALE/FEMALE, NO REP (WTG)
+{365}{}{Viu a luta ontem à noite?}
+{366}{}{Vou pro bar depois do serviço.}
+
+# 24. CLICK DIALOGUE: MALE/FEMALE, MADE MAN: BISHOP, BISHOP = DEAD (WTG)
+{370}{}{Pode subir se quiser. O Bishop foi apagado, então dá pra usar a piscina também.}
+
+# 25. INTRO (WTG)
+{375}{}{O que você quer, parceiro? Fala rápido.}
+{376}{}{O que você quer, amor? Fala rápido.}
+{377}{}{Você de novo. Que diabos quer agora?}
+{378}{}{Eu querê paz mundial}
+{379}{}{Eu quer subí a escada}
+{380}{}{Ô Ocê}
+{381}{}{Sair andando}
+{382}{}{O que tem lá em cima?}
+{383}{}{Vim falar com o Sr. Bishop.}
+{384}{}{Vim falar com o Sr. Bishop. Tenho uma maleta pra ele, do Sr. Moore.}
+{385}{}{Desculpa, acho que virei no lugar errado. Já vou indo.}
+
+# 26. TRY TO GO UPSTAIRS (WTG)
+{390}{}{Você tem algum assunto lá em cima, parceiro?}
+{391}{}{Você tem algum assunto lá em cima, amor?}
+
+# 27.  RETARD (25, 26, 29, 30, 32, 33)
+{405}{}{Cara, você é um filho da puta burro mesmo, né? }
+{406}{}{Menina, você é uma puta burra mesmo, né? }
+{407}{}{Olha, some daqui antes que a gente arranque de porrada o resto do seu cérebro.}
+{408}{}{EU QUERÊ PAZ MUNDIAL EU QUERÊ PAZ MUNDIAL}
+{409}{}{EU DIZÊ EU QUERÊ SUBÍ ESCADA}
+{410}{}{Ô OCÊ}
+{411}{}{Sair se arrastando}
+{412}{}{Me deixem passar.}
+{414}{}{Tá bom. Estou indo.}
+
+# 28. LOUD RETARD (27)
+{420}{}{Seu merda, você acabou de ganhar uma passagem pro mundo da dor.}
+{421}{}{Vadia, você acabou de ganhar uma passagem pro mundo da dor.}
+{422}{}{OCÊ É QUEM VAI MACHUCÁ}
+{423}{}{ só quer ficá EM PAZ mas MUNDO machuca }
+{424}{}{ então }
+{425}{}{ ESMAGÁ HUMANOS FRACOTES}
+{426}{}{Gritar e mergulhar atrás de cobertura}
+{427}{}{Ficar em silêncio, se preparar e se aprontar pra causar um estrago.}
+{428}{}{Querem um pouco DISTO, rapazes?! VOCÊS QUEREM?! Então venham PEGAR, seus patéticos FILHOS DA P--}
+
+# 29. WHAT'S UP THOSE STAIRS? (25, 26)
+{435}{}{Se não sabe, não PRECISA saber. Agora se manda.}
+
+# 30.  BISHOP DEAD (25, 26, 27, 29)
+{445}{}{Bom, que pena, porque o Bishop pegou a estrada pro céu não faz muito tempo. Agora some.}
+{446}{}{Você é surdo? O maldito John Bishop MORREU, tá? Agora cai fora daqui antes que vá fazer companhia pra ele.}
+{447}{}{Olha, preciso subir, só um segundinho.}
+{448}{}{Tá, estou indo.}
+
+# 31. I'M HERE TO SEE BISHOP (25, 26, 27)
+{455}{}{Não, eu conheço a agenda do Sr. Bishop, e você não está nela.}
+{456}{}{Ele está me esperando. Diga que cheguei.}
+{458}{}{Tá bom então. Adeus.}
+
+# 32. HE'S EXPECTING ME. (31)
+{465}{}{Tá, parceiro. Qual é o seu nome? Vou conferir com o chefe.}
+{466}{}{Tá, amor. Qual é o seu nome? Vou conferir com o chefe.}
+{467}{}{Eu sou }
+{468}{}{.}
+{469}{}{Não precisa do meu nome. Só me deixe ver o homem.}
+{471}{}{Esquece. Não precisa conferir... vou indo.}
+
+# 33. HE'S EXPECTING ME (REFUSE) (32)
+{475}{}{(O guarda se afasta um instante, abre um painel numa das paredes e sussurra algo. Espera um minuto, escuta e volta para você.) }
+{476}{}{Ele não conhece você. Vaza, parceiro. Está gastando nosso tempo.}
+{477}{}{Ele não conhece você. Vaza, amor. Está gastando nosso tempo.}
+{478}{}{Me deixe vê-lo. Agora.}
+{479}{}{Diga que tenho uma maleta pra ele... do Sr. Moore.}
+{480}{}{Então esquece.}
+
+# 34. HE'S EXPECTING ME (AGREE) (25, 26, 27, 28, 29, 33)
+{490}{}{(O guarda se afasta um instante, abre um painel numa das paredes e sussurra algo. Espera um minuto, escuta, volta para você e dá de ombros.) Ele disse que pode subir.}
+{491}{}{Certo.}
+
+# 35. MADE MAN: BISHOP (WTG)
+{495}{}{E aí, }
+{496}{}{! }
+{497}{}{O Sr. Bishop está te esperando?}
+{498}{}{Sim. Posso subir? Temos negócios a tratar.}
+{499}{}{Não, agora não. Se cuidem, pessoal.}
+
+# 36. MADE MAN (35)
+{505}{}{Claro, pode subir, }
+{506}{}{. }
+{507}{}{Da próxima, nem precisa perguntar... é só subir.}
+{508}{}{Valeu.}
+
+# END LINES
+{1228}{}{. Agora.}
+{1229}{}{. A sua família não vai sentir sua falta?}
+{1230}{}{ é um bando de frouxos. O que acha disso?}
+{1231}{}{ tivessem tempo pra fazer muito mais que puxar o saco dos chefes.}
+{1236}{}{ é um bando de frouxos. Agora vejo que é verdade.}
+{1247}{}{! Não pode ficar mostrando arma aqui, falou?}
+{1265}{}{. Está se cuidando?}
+{1266}{}{. E aí?}
+{1276}{}{! Não pode ficar mostrando arma aqui, falou?}
+{1277}{}{! Guarda essa arma.}
+{1279}{}{! Pode mostrar os peitos, mas não pode mostrar arma aqui, falou?}
+{1290}{}{!}

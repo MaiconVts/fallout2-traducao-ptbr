@@ -1,0 +1,481 @@
+{
+ "arquivo": "DIALOG/DCPETEY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a chem reliant.",
+   "pt": "Você vê um viciado em narcos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Petey.",
+   "pt": "Você vê Petey."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "This here is a poor chem reliant.",
+   "pt": "Este aqui é um pobre viciado em narcos."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "Petey here looks like he could use some help.",
+   "pt": "O Petey aqui parece que precisa de ajuda."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "[talk]",
+   "pt": "[falar]"
+  },
+  {
+   "i": 5,
+   "n": 155,
+   "som": "",
+   "en": "[cough, cough] Any spare change for Petey?",
+   "pt": "[cof, cof] Tem um trocado pro Petey?"
+  },
+  {
+   "i": 6,
+   "n": 156,
+   "som": "",
+   "en": "Sure, here ya go.",
+   "pt": "Claro, toma."
+  },
+  {
+   "i": 7,
+   "n": 157,
+   "som": "",
+   "en": "No, get away from me.",
+   "pt": "Não, sai de perto de mim."
+  },
+  {
+   "i": 8,
+   "n": 158,
+   "som": "",
+   "en": "Peewee?",
+   "pt": "Pivete?"
+  },
+  {
+   "i": 9,
+   "n": 159,
+   "som": "",
+   "en": "You're worse off than me. [cough] Thanks anyway.",
+   "pt": "Você tá pior que eu. [cof] Valeu mesmo assim."
+  },
+  {
+   "i": 10,
+   "n": 160,
+   "som": "",
+   "en": "Sorry; bye.",
+   "pt": "Desculpa; tchau."
+  },
+  {
+   "i": 11,
+   "n": 161,
+   "som": "",
+   "en": "Duh, you are welcome, uh-huh, yeah.",
+   "pt": "Dã, de nada, ahã, é."
+  },
+  {
+   "i": 12,
+   "n": 162,
+   "som": "",
+   "en": "Maybe next time. Thank you anyway. [cough]",
+   "pt": "Quem sabe da próxima. Valeu mesmo assim. [cof]"
+  },
+  {
+   "i": 13,
+   "n": 163,
+   "som": "",
+   "en": "[done]",
+   "pt": "[Fim]"
+  },
+  {
+   "i": 14,
+   "n": 164,
+   "som": "",
+   "en": "Thank you so much. [cough] So, so, so very much.",
+   "pt": "Muito obrigado. [cof] Muito, muito, muito mesmo."
+  },
+  {
+   "i": 15,
+   "n": 165,
+   "som": "",
+   "en": "You’re welcome.",
+   "pt": "De nada."
+  },
+  {
+   "i": 16,
+   "n": 166,
+   "som": "",
+   "en": "Yeah, yeah.",
+   "pt": "Tá, tá."
+  },
+  {
+   "i": 17,
+   "n": 167,
+   "som": "",
+   "en": "Sir, [cough] can you help a poor man down on his luck?",
+   "pt": "Senhor, [cof] pode ajudar um pobre homem sem sorte?"
+  },
+  {
+   "i": 18,
+   "n": 168,
+   "som": "",
+   "en": "Here’s $5.",
+   "pt": "Toma $5."
+  },
+  {
+   "i": 19,
+   "n": 169,
+   "som": "",
+   "en": "Not today.",
+   "pt": "Hoje não."
+  },
+  {
+   "i": 20,
+   "n": 170,
+   "som": "",
+   "en": "Get a job.",
+   "pt": "Vai trabalhar."
+  },
+  {
+   "i": 21,
+   "n": 171,
+   "som": "",
+   "en": "Kind lady, please help [cough] a poor, starving man who is [cough] too sick to work.",
+   "pt": "Gentil senhora, por favor, ajude [cof] um pobre homem faminto que está [cof] doente demais pra trabalhar."
+  },
+  {
+   "i": 22,
+   "n": 172,
+   "som": "",
+   "en": "You poor thing, here’s $5.",
+   "pt": "Coitado, toma $5."
+  },
+  {
+   "i": 23,
+   "n": 173,
+   "som": "",
+   "en": "I make a point of not giving money to panhandlers.",
+   "pt": "Faço questão de não dar dinheiro a pedinte."
+  },
+  {
+   "i": 24,
+   "n": 174,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 25,
+   "n": 200,
+   "som": "",
+   "en": "Hey, man; give me some money?",
+   "pt": "Ei, cara; me dá um dinheiro?"
+  },
+  {
+   "i": 26,
+   "n": 201,
+   "som": "",
+   "en": "Spare some change, kind sir?",
+   "pt": "Tem um trocado, bondoso senhor?"
+  },
+  {
+   "i": 27,
+   "n": 202,
+   "som": "",
+   "en": "Hey, can you help me with a few bucks?",
+   "pt": "Ei, pode me dar uma força com uns trocados?"
+  },
+  {
+   "i": 28,
+   "n": 203,
+   "som": "",
+   "en": "Do you think you can help me out with a coupla dollars?",
+   "pt": "Será que dá pra me ajudar com uns dois dólares?"
+  },
+  {
+   "i": 29,
+   "n": 204,
+   "som": "",
+   "en": "Do you think you could lend me a few bucks?",
+   "pt": "Será que dá pra me emprestar uns trocados?"
+  },
+  {
+   "i": 30,
+   "n": 205,
+   "som": "",
+   "en": "Spare some change, kind lady?",
+   "pt": "Tem um trocado, bondosa senhora?"
+  },
+  {
+   "i": 31,
+   "n": 206,
+   "som": "",
+   "en": "Hey, lady; spare some money?",
+   "pt": "Ei, moça; sobra um dinheiro?"
+  },
+  {
+   "i": 32,
+   "n": 220,
+   "som": "",
+   "en": "Please help me, sir.",
+   "pt": "Por favor, me ajude, senhor."
+  },
+  {
+   "i": 33,
+   "n": 221,
+   "som": "",
+   "en": "Ahhh, it hurts.",
+   "pt": "Ahhh, dói."
+  },
+  {
+   "i": 34,
+   "n": 222,
+   "som": "",
+   "en": "I need help. It hurts bad.",
+   "pt": "Preciso de ajuda. Dói muito."
+  },
+  {
+   "i": 35,
+   "n": 223,
+   "som": "",
+   "en": "Lady, can you get me some help?",
+   "pt": "Moça, pode me arranjar ajuda?"
+  },
+  {
+   "i": 36,
+   "n": 225,
+   "som": "",
+   "en": "I greatly appreciate that.",
+   "pt": "Agradeço muito."
+  },
+  {
+   "i": 37,
+   "n": 226,
+   "som": "",
+   "en": "Hey, what do you think you're doing?",
+   "pt": "Ei, o que você pensa que está fazendo?"
+  },
+  {
+   "i": 38,
+   "n": 230,
+   "som": "",
+   "en": "Feels so good.",
+   "pt": "Que sensação boa."
+  },
+  {
+   "i": 39,
+   "n": 231,
+   "som": "",
+   "en": "Uhhh...",
+   "pt": "Ahhh..."
+  },
+  {
+   "i": 40,
+   "n": 232,
+   "som": "",
+   "en": "[giggle]",
+   "pt": "[risadinha]"
+  },
+  {
+   "i": 41,
+   "n": 233,
+   "som": "",
+   "en": "Hey...",
+   "pt": "Ei..."
+  },
+  {
+   "i": 42,
+   "n": 300,
+   "som": "",
+   "en": "Ahhh, someone fucking killed Tubby?",
+   "pt": "Ahhh, alguém matou a porra do Tubby?"
+  },
+  {
+   "i": 43,
+   "n": 301,
+   "som": "",
+   "en": "What the fuck happened to Tubby?",
+   "pt": "Que porra aconteceu com o Tubby?"
+  },
+  {
+   "i": 44,
+   "n": 302,
+   "som": "",
+   "en": "Oh shit, Tubby's...",
+   "pt": "Ah, merda, o Tubby..."
+  },
+  {
+   "i": 45,
+   "n": 303,
+   "som": "",
+   "en": "Ahhh...",
+   "pt": "Ahhh..."
+  },
+  {
+   "i": 46,
+   "n": 304,
+   "som": "",
+   "en": "Didn't like that asshole anyway.",
+   "pt": "Eu nem gostava daquele babaca."
+  },
+  {
+   "i": 47,
+   "n": 305,
+   "som": "",
+   "en": "Flick's dead? Crap.",
+   "pt": "O Flick morreu? Droga."
+  },
+  {
+   "i": 48,
+   "n": 306,
+   "som": "",
+   "en": "What happened to Flick?",
+   "pt": "O que aconteceu com o Flick?"
+  },
+  {
+   "i": 49,
+   "n": 307,
+   "som": "",
+   "en": "Flick...",
+   "pt": "Flick..."
+  },
+  {
+   "i": 50,
+   "n": 310,
+   "som": "",
+   "en": "Hey Tubby, I, Uhhh, need some help here.",
+   "pt": "Ei, Tubby, eu, hã, preciso de uma ajuda aqui."
+  },
+  {
+   "i": 51,
+   "n": 311,
+   "som": "",
+   "en": "HEY TUBBY!",
+   "pt": "EI, TUBBY!"
+  },
+  {
+   "i": 52,
+   "n": 312,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 53,
+   "n": 313,
+   "som": "",
+   "en": "HEY!",
+   "pt": "EI!"
+  },
+  {
+   "i": 54,
+   "n": 314,
+   "som": "",
+   "en": "Hey Flick, I, Uhhh, need some help here.",
+   "pt": "Ei, Flick, eu, hã, preciso de uma ajuda aqui."
+  },
+  {
+   "i": 55,
+   "n": 315,
+   "som": "",
+   "en": "HEY FLICK!",
+   "pt": "EI, FLICK!"
+  },
+  {
+   "i": 56,
+   "n": 320,
+   "som": "",
+   "en": "Hey Tubby, can you hook me up? I've got cash.",
+   "pt": "Ei, Tubby, pode me arranjar uma? Tenho dinheiro."
+  },
+  {
+   "i": 57,
+   "n": 321,
+   "som": "",
+   "en": "Ummm, Tubby, I've got some money.",
+   "pt": "Hum, Tubby, tenho um dinheiro."
+  },
+  {
+   "i": 58,
+   "n": 322,
+   "som": "",
+   "en": "Uhhh...",
+   "pt": "Ahhh..."
+  },
+  {
+   "i": 59,
+   "n": 323,
+   "som": "",
+   "en": "I need a fix man.",
+   "pt": "Preciso de uma dose, cara."
+  },
+  {
+   "i": 60,
+   "n": 324,
+   "som": "",
+   "en": "Hey, Flick; can you hook me up? I've got cash.",
+   "pt": "Ei, Flick; pode me arranjar uma? Tenho dinheiro."
+  },
+  {
+   "i": 61,
+   "n": 325,
+   "som": "",
+   "en": "Ummm, Flick, I've got some money.",
+   "pt": "Hum, Flick, tenho um dinheiro."
+  },
+  {
+   "i": 62,
+   "n": 330,
+   "som": "",
+   "en": "Uhhh... Thanks again, Tubby.",
+   "pt": "Ahhh... Valeu de novo, Tubby."
+  },
+  {
+   "i": 63,
+   "n": 331,
+   "som": "",
+   "en": "You're a pal, Tubby.",
+   "pt": "Você é parceiro, Tubby."
+  },
+  {
+   "i": 64,
+   "n": 332,
+   "som": "",
+   "en": "I promise. I'm gonna kick tomorrow.",
+   "pt": "Prometo. Amanhã eu largo."
+  },
+  {
+   "i": 65,
+   "n": 333,
+   "som": "",
+   "en": "You're a pal.",
+   "pt": "Você é parceiro."
+  },
+  {
+   "i": 66,
+   "n": 334,
+   "som": "",
+   "en": "Uhhh... Thanks again, Flick.",
+   "pt": "Ahhh... Valeu de novo, Flick."
+  },
+  {
+   "i": 67,
+   "n": 335,
+   "som": "",
+   "en": "You're a pal, Flick.",
+   "pt": "Você é parceiro, Flick."
+  }
+ ]
+}

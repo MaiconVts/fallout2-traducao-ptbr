@@ -1,0 +1,1804 @@
+{
+ "arquivo": "DIALOG/NCBISHOP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Mr. Bishop.",
+   "pt": "Você vê o Sr. Bishop."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a powerful-looking middle-aged man.",
+   "pt": "Você vê um homem de meia-idade com ar imponente."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see Mr. Bishop. He looks grim.",
+   "pt": "Você vê o Sr. Bishop. Ele parece sombrio."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "You got some balls coming in here. ",
+   "pt": "Você tem muita coragem de entrar aqui. "
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "You got some balls. ",
+   "pt": "Você tem coragem. "
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "Why didn't you just tack a sign on your chest that says, 'dumb mother fucker?' ",
+   "pt": "Por que não pendurou logo uma placa no peito escrito \"filho da puta burro\"? "
+  },
+  {
+   "i": 6,
+   "n": 203,
+   "som": "",
+   "en": "Eat lead, you ",
+   "pt": "Come chumbo, seu "
+  },
+  {
+   "i": 7,
+   "n": 204,
+   "som": "",
+   "en": " bastard.",
+   "pt": " desgraçado."
+  },
+  {
+   "i": 8,
+   "n": 205,
+   "som": "",
+   "en": "Eat lead, you stupid son of a bitch.",
+   "pt": "Come chumbo, seu filho da puta burro."
+  },
+  {
+   "i": 9,
+   "n": 206,
+   "som": "",
+   "en": "Eat lead, bitch.",
+   "pt": "Come chumbo, vadia."
+  },
+  {
+   "i": 10,
+   "n": 207,
+   "som": "",
+   "en": "Me not LIKE lead taste gross",
+   "pt": "Eu não GOSTÁ de chumbo ter gosto ruim"
+  },
+  {
+   "i": 11,
+   "n": 208,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sair se arrastando"
+  },
+  {
+   "i": 12,
+   "n": 209,
+   "som": "",
+   "en": "If that's what you want carved on your tombstone, so be it...",
+   "pt": "Se é isso que quer gravado na lápide, que seja..."
+  },
+  {
+   "i": 13,
+   "n": 210,
+   "som": "",
+   "en": "Poor choice of last words.",
+   "pt": "Péssima escolha de últimas palavras."
+  },
+  {
+   "i": 14,
+   "n": 211,
+   "som": "",
+   "en": "(Run for it.)",
+   "pt": "(Fugir.)"
+  },
+  {
+   "i": 15,
+   "n": 220,
+   "som": "",
+   "en": "What th --? Who are you and what the HELL do you want?",
+   "pt": "Mas que p--? Quem é você e que DIABOS quer?"
+  },
+  {
+   "i": 16,
+   "n": 221,
+   "som": "",
+   "en": "Me ",
+   "pt": "Eu "
+  },
+  {
+   "i": 17,
+   "n": 222,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 18,
+   "n": 223,
+   "som": "",
+   "en": "Me Whoo?",
+   "pt": "Eu Quem?"
+  },
+  {
+   "i": 19,
+   "n": 224,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 20,
+   "n": 225,
+   "som": "",
+   "en": "I am a warrior on a holy quest to retrieve the Garden of Eden Creation Kit. Do you know where I might find it?",
+   "pt": "Luto numa missão sagrada para recuperar o Kit de Criação do Jardim do Éden. Sabe onde posso encontrá-lo?"
+  },
+  {
+   "i": 21,
+   "n": 226,
+   "som": "",
+   "en": "I'm looking for a Garden of Eden Creation Kit. Can you help me?",
+   "pt": "Estou procurando um Kit de Criação do Jardim do Éden. Pode me ajudar?"
+  },
+  {
+   "i": 22,
+   "n": 227,
+   "som": "",
+   "en": "I'm looking for a place called Vault 13. Have you heard of it?",
+   "pt": "Estou procurando um lugar chamado Refúgio 13. Já ouviu falar?"
+  },
+  {
+   "i": 23,
+   "n": 228,
+   "som": "",
+   "en": "I thought you might have some more work for me.",
+   "pt": "Pensei que talvez tivesse mais algum trabalho pra mim."
+  },
+  {
+   "i": 24,
+   "n": 229,
+   "som": "",
+   "en": "Sorry -- wrong room.",
+   "pt": "Desculpa, sala errada."
+  },
+  {
+   "i": 25,
+   "n": 240,
+   "som": "",
+   "en": "(Studies you.) Even under all that get-up, you still look like one of them tribals… (Snorts.) The boys said you got a\r\n briefcase for me. From a mutual \"acquaintance.\" Let's see it.",
+   "pt": "(Estuda você.) Mesmo debaixo dessa fantasia toda, você ainda tem cara de tribal... (Bufa.) Os rapazes disseram que você trouxe uma maleta pra mim. De um \"conhecido\" em comum. Vamos ver."
+  },
+  {
+   "i": 26,
+   "n": 241,
+   "som": "",
+   "en": "Here you go.",
+   "pt": "Aqui está."
+  },
+  {
+   "i": 27,
+   "n": 242,
+   "som": "",
+   "en": "Uh…funny thing, that…seems like somewhere from the door to here I misplaced it.",
+   "pt": "Ahn... coisa engraçada... parece que em algum lugar entre a porta e aqui eu a perdi."
+  },
+  {
+   "i": 28,
+   "n": 243,
+   "som": "",
+   "en": "Actually, I'd like to hold onto it. I'll bring it back in a while.",
+   "pt": "Na verdade, prefiro ficar com ela. Trago de volta daqui a pouco."
+  },
+  {
+   "i": 29,
+   "n": 250,
+   "som": "",
+   "en": "(Opens briefcase, checks contents, snaps case shut.) It's from Moore, all right. 'Cept this note in here says\r\n you can't be trusted farther than a snake can shit. You done walked into the WRONG room, tribal.",
+   "pt": "(Abre a maleta, confere o conteúdo e fecha com um estalo.) É do Moore, sim. Só que este bilhete aqui dentro diz que você não merece confiança nem até onde uma cobra consegue cagar. Você entrou na sala ERRADA, tribal."
+  },
+  {
+   "i": 30,
+   "n": 251,
+   "som": "",
+   "en": "(Opens briefcase, checks contents, snaps case shut.) It's from Moore, all right. Says you check out, tribal. Lucky\r\n for you…(Smiles.)…you come in here with a bad rep, and you're asking for a quick trip to the sky.",
+   "pt": "(Abre a maleta, confere o conteúdo e fecha com um estalo.) É do Moore, sim. Diz que você passou no teste, tribal. Sorte a sua... (Sorri.) ...se chegasse aqui com má fama, ia estar pedindo uma viagem rápida pro céu."
+  },
+  {
+   "i": 31,
+   "n": 252,
+   "som": "",
+   "en": "Maybe so, but I'm going to be the only walking out.",
+   "pt": "Pode ser, mas sou eu quem vai sair andando daqui."
+  },
+  {
+   "i": 32,
+   "n": 253,
+   "som": "",
+   "en": "Well, I delivered the case like Moore asked… now about the payment…?",
+   "pt": "Bom, entreguei a maleta como o Moore pediu... e agora, quanto ao pagamento...?"
+  },
+  {
+   "i": 33,
+   "n": 254,
+   "som": "",
+   "en": "I'm curious. What's in the briefcase?",
+   "pt": "Bateu uma curiosidade. O que tem na maleta?"
+  },
+  {
+   "i": 34,
+   "n": 255,
+   "som": "",
+   "en": "Glad everything's in order… look, I've got to be going.",
+   "pt": "Que bom que está tudo em ordem... olha, preciso ir."
+  },
+  {
+   "i": 35,
+   "n": 265,
+   "som": "",
+   "en": "Hold your horses, tribal… we ain't even discussed payment yet. ",
+   "pt": "Segura a onda, tribal... a gente nem falou de pagamento ainda. "
+  },
+  {
+   "i": 36,
+   "n": 266,
+   "som": "",
+   "en": "Hold your horses, tribal… I have some questions for you first. ",
+   "pt": "Segura a onda, tribal... tenho umas perguntas pra você primeiro. "
+  },
+  {
+   "i": 37,
+   "n": 267,
+   "som": "",
+   "en": "(Studies you.) So…where do YOU know Moore from? He trying to play politics amongst the tribes now? Ha! That boy missed\r\n his calling.",
+   "pt": "(Estuda você.) Então... de onde VOCÊ conhece o Moore? Ele agora quer fazer política no meio das tribos? Há! Aquele rapaz errou de profissão."
+  },
+  {
+   "i": 38,
+   "n": 268,
+   "som": "",
+   "en": "I met him in Vault City, spreading the word. I offered to help him out by delivering this briefcase to you.",
+   "pt": "Conheci ele em Vault City, pregando a palavra. Me ofereci pra ajudá-lo entregando essa maleta pra você."
+  },
+  {
+   "i": 39,
+   "n": 269,
+   "som": "",
+   "en": "I just happened to run across him during my travels. I offered to help him out by delivering this briefcase to you.",
+   "pt": "Só topei com ele nas minhas viagens. Me ofereci pra ajudá-lo entregando essa maleta pra você."
+  },
+  {
+   "i": 40,
+   "n": 275,
+   "som": "",
+   "en": "Heh… damn human of you… for all his preaching, ol' Tomcat Moore can't seem to step off his soapbox long enough to actually\r\n to do any legwork. Heh… still, that don't make him any different than any other NCR boy.",
+   "pt": "He... muita humanidade a sua... apesar de tanta pregação, o velho Tomcat Moore não consegue descer do palanque por tempo suficiente pra pegar no batente. He... mesmo assim, isso não faz dele diferente de qualquer outro garoto da NRC."
+  },
+  {
+   "i": 41,
+   "n": 276,
+   "som": "",
+   "en": "He does preach a lot. Still, he seems to make a lot of sense.",
+   "pt": "Ele prega muito mesmo. Mas parece fazer bastante sentido."
+  },
+  {
+   "i": 42,
+   "n": 277,
+   "som": "",
+   "en": "He does have a certain…way with words.",
+   "pt": "Ele tem um certo... jeito com as palavras."
+  },
+  {
+   "i": 43,
+   "n": 278,
+   "som": "",
+   "en": "Yeah, well, at some point the work's gotta be done, and they call me to make sure things get delivered…like\r\n that briefcase.",
+   "pt": "É, bom, uma hora o serviço tem que ser feito, e me chamam pra garantir que as coisas sejam entregues... como essa maleta."
+  },
+  {
+   "i": 44,
+   "n": 285,
+   "som": "",
+   "en": "(To himself.) 'Course, being able to whip a crowd into a frenzy ain't too bad if you're going into politics…\r\n (Studies you suspiciously.) You ain't NCR, too, are you? Tomcat's about the only one of them I can stand for the moment.",
+   "pt": "(Para si mesmo.) Claro que saber incendiar uma multidão não é nada mau pra quem vai entrar na política... (Estuda você, desconfiado.) Você não é da NRC também, é? O Tomcat é o único deles que eu consigo aturar no momento."
+  },
+  {
+   "i": 45,
+   "n": 286,
+   "som": "",
+   "en": "Yeah, I'm from the NCR, too. It's not the best, but it's a living. I'm pretty much a free agent.",
+   "pt": "Sim, também sou da NRC. Não é a melhor coisa, mas dá pra viver. Sou praticamente independente."
+  },
+  {
+   "i": 46,
+   "n": 287,
+   "som": "",
+   "en": "No, I'm just a traveler. I agreed to help Moore out because I needed work.",
+   "pt": "Não, só estou viajando. Topei ajudar o Moore porque precisava de trabalho."
+  },
+  {
+   "i": 47,
+   "n": 295,
+   "som": "",
+   "en": "(Nods at case.) Well, this briefcase was worth it. A little slice of Vault City inside, some of that precious\r\n tech that frigid bitch Lynette doesn't want to part with…but hey, tribal, I ain't paid you yet. Here's your cut.",
+   "pt": "(Indica a maleta com a cabeça.) Bom, essa maleta valeu a pena. Um pedacinho de Vault City aí dentro, um pouco daquela tecnologia preciosa que aquela vadia frígida da Lynette não quer largar... mas, ei, tribal, ainda não paguei você. Aqui está a sua parte."
+  },
+  {
+   "i": 48,
+   "n": 296,
+   "som": "",
+   "en": "Say…I don't have any other jobs lined up at the moment. Do you have any work for me?",
+   "pt": "Escuta... não tenho nenhum outro serviço na fila no momento. Tem algum trabalho pra mim?"
+  },
+  {
+   "i": 49,
+   "n": 297,
+   "som": "",
+   "en": "Yeah…thanks. Look, I've got to be going.",
+   "pt": "É... valeu. Olha, preciso ir."
+  },
+  {
+   "i": 50,
+   "n": 305,
+   "som": "",
+   "en": "No…I ain't got no more work for you…but hey, thanks for all you've done. ",
+   "pt": "Não... não tenho mais trabalho pra você... mas, ei, valeu por tudo que fez. "
+  },
+  {
+   "i": 51,
+   "n": 306,
+   "som": "",
+   "en": "No…I ain't got nothing for you. Lotta deaths down in NCR recently have made my life a little easier…but hey, thanks\r\n for the delivery. ",
+   "pt": "Não... não tenho nada pra você. Um monte de mortes na NRC ultimamente facilitaram um pouco a minha vida... mas, ei, valeu pela entrega. "
+  },
+  {
+   "i": 52,
+   "n": 307,
+   "som": "",
+   "en": "(Nods at the exit.) Now you go on and get outta here. I got other business to attend to.",
+   "pt": "(Indica a saída com a cabeça.) Agora vai andando. Tenho outros assuntos pra resolver."
+  },
+  {
+   "i": 53,
+   "n": 308,
+   "som": "",
+   "en": "I deliver that stupid case to you all the way from Vault City, then you give me the brush off? I\r\n think I'll just take the REST of my payment out of your safe.",
+   "pt": "Entrego essa maleta idiota pra você lá de Vault City e você me dá um fora? Acho que vou pegar o RESTO do pagamento no seu cofre."
+  },
+  {
+   "i": 54,
+   "n": 309,
+   "som": "",
+   "en": "No, I don't think I'll be leaving just yet. You still got BUSINESS with me...dead man.",
+   "pt": "Não, acho que não vou embora ainda. Você ainda tem um ASSUNTO comigo... defunto."
+  },
+  {
+   "i": 55,
+   "n": 310,
+   "som": "",
+   "en": "All right, then. I'm leaving.",
+   "pt": "Tá bom, então. Vou indo."
+  },
+  {
+   "i": 56,
+   "n": 315,
+   "som": "",
+   "en": "Hold on a minute there, tribal…(Smiles, taps briefcase.) Ol' Tomcat says you're a team player. I need people like that.\r\n I got a job for you, if you're interested.",
+   "pt": "Espera aí um instante, tribal... (Sorri e bate na maleta.) O velho Tomcat diz que você joga em equipe. Preciso de gente assim. Tenho um serviço pra você, se tiver interesse."
+  },
+  {
+   "i": 57,
+   "n": 316,
+   "som": "",
+   "en": "I'm listening.",
+   "pt": "Estou ouvindo."
+  },
+  {
+   "i": 58,
+   "n": 317,
+   "som": "",
+   "en": "No, I've really got to be heading on.",
+   "pt": "Não, preciso mesmo seguir caminho."
+  },
+  {
+   "i": 59,
+   "n": 325,
+   "som": "",
+   "en": "(Checks you out for a moment, then nods.) Yeah…I got a job for you. ",
+   "pt": "(Avalia você por um instante e assente.) É... tenho um serviço pra você. "
+  },
+  {
+   "i": 60,
+   "n": 326,
+   "som": "",
+   "en": "I have this…\"problem\" down South in NCR. This fella, Westin, has a big mouth that needs to be shut…permanently.\r\n Half a grand, easy money.",
+   "pt": "Tenho um... \"problema\" lá no sul, na NRC. Um sujeito chamado Westin tem uma boca grande que precisa ser calada... para sempre. Quinhentas fichas, dinheiro fácil."
+  },
+  {
+   "i": 61,
+   "n": 327,
+   "som": "",
+   "en": "No problem. This Westin is as good as dead.",
+   "pt": "Sem problema. Esse Westin é um homem morto."
+  },
+  {
+   "i": 62,
+   "n": 328,
+   "som": "",
+   "en": "Not interested. Find somebody else.",
+   "pt": "Não tenho interesse. Arrume outra pessoa."
+  },
+  {
+   "i": 63,
+   "n": 335,
+   "som": "",
+   "en": "Hold on. I ain't FINISHED telling you everything yet. I want this guy dead, but it can't LOOK like he was aced. Don't put a bullet in his skull, don't stab him to death, don't do ANYTHING that smells of a hit.",
+   "pt": "Espera aí. Ainda não TERMINEI de contar tudo. Quero esse cara morto, mas não pode PARECER que foi apagado. Nada de bala no crânio, nada de facada, nada que tenha CHEIRO de encomenda."
+  },
+  {
+   "i": 64,
+   "n": 336,
+   "som": "",
+   "en": "What? How  --",
+   "pt": "Quê? Como é que --"
+  },
+  {
+   "i": 65,
+   "n": 337,
+   "som": "",
+   "en": "That's gonna cost ex --",
+   "pt": "Isso vai custar mais --"
+  },
+  {
+   "i": 66,
+   "n": 338,
+   "som": "",
+   "en": "Because...?",
+   "pt": "Porque...?"
+  },
+  {
+   "i": 67,
+   "n": 345,
+   "som": "",
+   "en": "Because that's the way it HAS to be done. You piss off anyone down there, make them think that I had ANYTHING to\r\n do with that son of a bitch kicking the bucket, and I'll make sure no one can identify your corpse.",
+   "pt": "Porque é assim que TEM que ser feito. Se você irritar alguém lá, ou fizer alguém pensar que tive QUALQUER coisa a ver com aquele filho da puta bater as botas, eu garanto que ninguém vai conseguir identificar o seu cadáver."
+  },
+  {
+   "i": 68,
+   "n": 346,
+   "som": "",
+   "en": "How the hell am I supposed to whack somebody and NOT make it look like murder?",
+   "pt": "Como diabos vou apagar alguém e NÃO deixar parecer assassinato?"
+  },
+  {
+   "i": 69,
+   "n": 347,
+   "som": "",
+   "en": "Forget it… not my style. Find somebody else. I'm outta here.",
+   "pt": "Esquece... não é o meu estilo. Arrume outra pessoa. Tô fora."
+  },
+  {
+   "i": 70,
+   "n": 355,
+   "som": "",
+   "en": "That's YOUR problem, tribal, not mine. Do some mumbo-jumbo, mix up some poisonous plants and slip it into his drink,\r\n choke him in his sleep, push him off a building, I don't care. Just so it doesn't look like a hit.",
+   "pt": "Isso é problema SEU, tribal, não meu. Faz uma mandinga, mistura umas plantas venenosas e põe na bebida dele, sufoca ele dormindo, empurra ele de um prédio, tanto faz. Desde que não pareça encomenda."
+  },
+  {
+   "i": 71,
+   "n": 356,
+   "som": "",
+   "en": "All right… and one more time in case I ain't made myself CRYSTAL clear: it's got to look like an accident, or\r\n it's no good.",
+   "pt": "Tá bom... e mais uma vez, caso eu não tenha sido CLARO como cristal: tem que parecer acidente, senão não vale."
+  },
+  {
+   "i": 72,
+   "n": 357,
+   "som": "",
+   "en": "Done. I'll be back after Westin has had his… \"accident.\"",
+   "pt": "Feito. Volto depois que o Westin tiver sofrido o... \"acidente\"."
+  },
+  {
+   "i": 73,
+   "n": 358,
+   "som": "",
+   "en": "I HEARD you the first time. I'll be back after Westin has had his… \"accident.\"",
+   "pt": "Eu OUVI da primeira vez. Volto depois que o Westin tiver sofrido o... \"acidente\"."
+  },
+  {
+   "i": 74,
+   "n": 359,
+   "som": "",
+   "en": "If you don't want me to put a bullet in his skull, that's gonna raise the price a little.",
+   "pt": "Se você não quer que eu meta uma bala no crânio dele, o preço vai subir um pouco."
+  },
+  {
+   "i": 75,
+   "n": 360,
+   "som": "",
+   "en": "You want me to make it look like an accident, eh? Then I need to know more about this 'Westin.'",
+   "pt": "Quer que pareça um acidente, é? Então preciso saber mais sobre esse \"Westin\"."
+  },
+  {
+   "i": 76,
+   "n": 361,
+   "som": "",
+   "en": "I'm not the person for this job. Forget it.",
+   "pt": "Não sou a pessoa certa pra esse serviço. Esquece."
+  },
+  {
+   "i": 77,
+   "n": 370,
+   "som": "",
+   "en": "All right then. I expect to hear from you soon. And remember, tribal, you don't know me, and we never had this\r\n conversation. Word gets out, and I'll put you down.",
+   "pt": "Tá bom então. Espero ter notícias suas em breve. E lembre-se, tribal: você não me conhece e essa conversa nunca existiu. Se a história vazar, acabo com você."
+  },
+  {
+   "i": 78,
+   "n": 371,
+   "som": "",
+   "en": "Don't you worry about ME, Bishop. You just make sure you got that cash waiting for me when I get back.",
+   "pt": "Não se preocupe COMIGO, Bishop. Só garanta que o dinheiro esteja esperando quando eu voltar."
+  },
+  {
+   "i": 79,
+   "n": 372,
+   "som": "",
+   "en": "No problem. I'll be back.",
+   "pt": "Sem problema. Já volto."
+  },
+  {
+   "i": 80,
+   "n": 380,
+   "som": "",
+   "en": "I'm already paying you more than YOUR life's worth, tribal. Don't push me.",
+   "pt": "Já estou pagando mais do que a SUA vida vale, tribal. Não force a barra."
+  },
+  {
+   "i": 81,
+   "n": 381,
+   "som": "",
+   "en": "A thousand or nothing. This is a special job, and I got expenses. I got to get to NCR, arrange the 'accident,'\r\n and most likely have to shell out some MORE cash for some special 'accident-prone' items to get things done. So\r\n don't push ME, all right?",
+   "pt": "Mil ou nada. É um serviço especial e tenho despesas. Preciso chegar à NRC, armar o \"acidente\" e, muito provavelmente, soltar MAIS grana em uns itens especiais \"propensos a acidentes\" pra dar conta. Então não ME force, tá?"
+  },
+  {
+   "i": 82,
+   "n": 382,
+   "som": "",
+   "en": "Make it an even thousand, and you got yourself a hitman.",
+   "pt": "Arredonde pra mil e o serviço é meu."
+  },
+  {
+   "i": 83,
+   "n": 383,
+   "som": "",
+   "en": "750 chips oughta cover it.",
+   "pt": "750 fichas devem bastar."
+  },
+  {
+   "i": 84,
+   "n": 384,
+   "som": "",
+   "en": "500 chips, then. Westin's a dead man.",
+   "pt": "500 fichas, então. Westin é um homem morto."
+  },
+  {
+   "i": 85,
+   "n": 385,
+   "som": "",
+   "en": "Then forget it. Get somebody else. I'm outta here.",
+   "pt": "Então esquece. Arrume outra pessoa. Tô fora."
+  },
+  {
+   "i": 86,
+   "n": 390,
+   "som": "",
+   "en": "You want WHAT? Tribal, you're lucky to get as much as you're getting.",
+   "pt": "Você quer O QUÊ? Tribal, você tem sorte de ganhar tanto quanto está ganhando."
+  },
+  {
+   "i": 87,
+   "n": 391,
+   "som": "",
+   "en": "Look, last time: It's going to cost you more than 500 chips.",
+   "pt": "Olha, pela última vez: vai custar mais de 500 fichas."
+  },
+  {
+   "i": 88,
+   "n": 393,
+   "som": "",
+   "en": "Then forget it. Find somebody else. I'm outta here.",
+   "pt": "Então esquece. Arrume outra pessoa. Tô fora."
+  },
+  {
+   "i": 89,
+   "n": 400,
+   "som": "",
+   "en": "All right then! You BETTER deliver, tribal. You don't, if you mess this up or if ANYONE hears about this deal, and\r\n I'm gonna put a knife wound on your body for every chip you asked for.",
+   "pt": "Tá bom então! É MELHOR você entregar, tribal. Se não entregar, se estragar tudo ou se QUALQUER um ficar sabendo deste acordo, eu vou abrir um corte de faca no seu corpo pra cada ficha que pediu."
+  },
+  {
+   "i": 90,
+   "n": 401,
+   "som": "",
+   "en": "No problem. Westin's a dead man.",
+   "pt": "Sem problema. Westin é um homem morto."
+  },
+  {
+   "i": 91,
+   "n": 402,
+   "som": "",
+   "en": "That so? Well, then find somebody else to solve your problem. I'm outta here.",
+   "pt": "Ah, é? Então arrume outra pessoa pra resolver o seu problema. Tô fora."
+  },
+  {
+   "i": 92,
+   "n": 410,
+   "som": "",
+   "en": "Hmmmm. All right, fair enough…what do you need to know?",
+   "pt": "Hmmmm. Tá bom, justo... o que precisa saber?"
+  },
+  {
+   "i": 93,
+   "n": 411,
+   "som": "",
+   "en": "Like…?",
+   "pt": "Tipo...?"
+  },
+  {
+   "i": 94,
+   "n": 412,
+   "som": "",
+   "en": "Where can I FIND this guy? I don't want to have to hunt his ass down when I get to NCR.",
+   "pt": "Onde posso ENCONTRAR esse cara? Não quero ter que caçar a bunda dele quando chegar à NRC."
+  },
+  {
+   "i": 95,
+   "n": 413,
+   "som": "",
+   "en": "This guy got any kin, any family? Any witnesses I got to worry about?",
+   "pt": "Esse cara tem parentes, família? Alguma testemunha com que eu deva me preocupar?"
+  },
+  {
+   "i": 96,
+   "n": 414,
+   "som": "",
+   "en": "What's this guy's health like? Any illnesses?",
+   "pt": "Como é a saúde dele? Alguma doença?"
+  },
+  {
+   "i": 97,
+   "n": 416,
+   "som": "",
+   "en": "What does this Westin DO? What's his job schedule like?",
+   "pt": "O que esse Westin FAZ? Como é a rotina de trabalho dele?"
+  },
+  {
+   "i": 98,
+   "n": 417,
+   "som": "",
+   "en": "I don't want this job. Find somebody else.",
+   "pt": "Não quero esse serviço. Arrume outra pessoa."
+  },
+  {
+   "i": 99,
+   "n": 425,
+   "som": "",
+   "en": "He's got a ranch in NCR. Follow the brahmin stink, and you should find it without too much trouble.",
+   "pt": "Ele tem um rancho na NRC. Siga o fedor de brahmin que você encontra sem muita dificuldade."
+  },
+  {
+   "i": 100,
+   "n": 426,
+   "som": "",
+   "en": "I had some other questions about Westin…",
+   "pt": "Eu tinha outras perguntas sobre o Westin..."
+  },
+  {
+   "i": 101,
+   "n": 428,
+   "som": "",
+   "en": "The more I hear about this, the less I like it. Forget this.",
+   "pt": "Quanto mais ouço, menos gosto. Esquece."
+  },
+  {
+   "i": 102,
+   "n": 435,
+   "som": "",
+   "en": "No kids, no wife, no family to speak of. There might be some ranch hands, but they shouldn't be too much trouble.",
+   "pt": "Sem filhos, sem mulher, sem família digna de nota. Pode ter uns peões no rancho, mas não devem dar muito trabalho."
+  },
+  {
+   "i": 103,
+   "n": 437,
+   "som": "",
+   "en": "Wait a minute… \"ranch hands?\" Are they ARMED? And how many is SOME?",
+   "pt": "Peraí um minuto... \"peões no rancho\"? Estão ARMADOS? E quantos são \"uns\"?"
+  },
+  {
+   "i": 104,
+   "n": 438,
+   "som": "",
+   "en": "All right, that's good enough to go on. Westin's a dead man.",
+   "pt": "Certo, isso já dá pra começar. Westin é um homem morto."
+  },
+  {
+   "i": 105,
+   "n": 445,
+   "som": "",
+   "en": "Probably armed… and as for a headcount, I haven't GOT one. I know he's got workers, and there's most likely more\r\n than one. Dealing with them's YOUR problem, tribal.",
+   "pt": "Provavelmente armados... e quanto a contagem, não TENHO. Sei que ele tem empregados, e é bem provável que seja mais de um. Lidar com eles é problema SEU, tribal."
+  },
+  {
+   "i": 106,
+   "n": 446,
+   "som": "",
+   "en": "Great, that's really helpful. Look, I had some other questions about Westin…",
+   "pt": "Ótimo, ajudou muito. Olha, eu tinha outras perguntas sobre o Westin..."
+  },
+  {
+   "i": 107,
+   "n": 447,
+   "som": "",
+   "en": "Well, that's enough to go on. Westin's a dead man.",
+   "pt": "Bom, isso basta pra começar. Westin é um homem morto."
+  },
+  {
+   "i": 108,
+   "n": 455,
+   "som": "",
+   "en": "Well… rumor has it he doesn't go out much. I thought I heard something 'bout him having a bad heart, so he doesn't\r\n exert himself much. (Snorts.) Either that, or he doesn't like the sun.",
+   "pt": "Bom... corre o boato de que ele não sai muito. Acho que ouvi algo sobre ele ter um coração fraco, por isso não se esforça. (Bufa.) Ou isso, ou não gosta de sol."
+  },
+  {
+   "i": 109,
+   "n": 456,
+   "som": "",
+   "en": "Hmmmm. I had some other questions about Westin…",
+   "pt": "Hmmmm. Eu tinha outras perguntas sobre o Westin..."
+  },
+  {
+   "i": 110,
+   "n": 457,
+   "som": "",
+   "en": "Heart trouble, huh? Does he have a doctor? Does he take any medication for it?",
+   "pt": "Problema de coração, é? Ele tem médico? Toma algum remédio pra isso?"
+  },
+  {
+   "i": 111,
+   "n": 465,
+   "som": "",
+   "en": "(Smiles.) I like the way you think, tribal… well, I don't know if he takes any chems for his heart, but I know he'd have\r\n to be pretty damn careful about which ones he DID take with that heart o' his.",
+   "pt": "(Sorri.) Gosto do seu jeito de pensar, tribal... bom, não sei se ele toma algum narco pro coração, mas sei que com o coração que tem, ele teria que tomar muito cuidado com os que TOMA."
+  },
+  {
+   "i": 112,
+   "n": 475,
+   "som": "",
+   "en": "(Frowns.) He's a brahmin rancher. An animal herder. So?",
+   "pt": "(Franze a testa.) Ele é criador de brahmin. Cuida de bicho. E daí?"
+  },
+  {
+   "i": 113,
+   "n": 476,
+   "som": "",
+   "en": "All right then. I had some other questions about Westin…",
+   "pt": "Tá bom então. Eu tinha outras perguntas sobre o Westin..."
+  },
+  {
+   "i": 114,
+   "n": 477,
+   "som": "",
+   "en": "No, he's something MORE. Or else we wouldn't be having this conversation.",
+   "pt": "Não, ele é algo MAIS. Senão a gente não estaria tendo esta conversa."
+  },
+  {
+   "i": 115,
+   "n": 485,
+   "som": "",
+   "en": "(Glares at you.) He's also a councilor in the NCR congress. That SCARE you, tribal? It shouldn't. Do your job, and\r\n you got nothing to worry about. Fuck it up, and Westin'll be the least of your worries.",
+   "pt": "(Fuzila você com o olhar.) Ele também é conselheiro no congresso da NRC. Isso ASSUSTA você, tribal? Não devia. Faça o seu serviço e não terá com que se preocupar. Se fizer merda, Westin vai ser o menor dos seus problemas."
+  },
+  {
+   "i": 116,
+   "n": 488,
+   "som": "",
+   "en": "A \"councilor in the NCR Congress?\" Screw this. Find somebody else…somebody with a death wish.",
+   "pt": "\"Conselheiro no Congresso da NRC\"? Que se dane. Arrume outra pessoa... alguém com vontade de morrer."
+  },
+  {
+   "i": 117,
+   "n": 495,
+   "som": "",
+   "en": "All right then. Don't be a stranger now…I always got work for somebody who gets results.",
+   "pt": "Tá bom então. Não suma, hein... sempre tenho trabalho pra quem dá resultado."
+  },
+  {
+   "i": 118,
+   "n": 496,
+   "som": "",
+   "en": "I'll keep that in mind. Goodbye.",
+   "pt": "Vou lembrar disso. Adeus."
+  },
+  {
+   "i": 119,
+   "n": 500,
+   "som": "",
+   "en": "You done Westin yet?",
+   "pt": "Já deu cabo do Westin?"
+  },
+  {
+   "i": 120,
+   "n": 501,
+   "som": "",
+   "en": "You DAMN well better have some good news for me. Is Westin dead or not?",
+   "pt": "É BOM você ter alguma boa notícia pra mim. Westin está morto ou não?"
+  },
+  {
+   "i": 121,
+   "n": 502,
+   "som": "",
+   "en": "Tribal, my patience is wearing thin. Did you DO the goddamn job or not?",
+   "pt": "Tribal, minha paciência está acabando. Você FEZ o maldito serviço ou não?"
+  },
+  {
+   "i": 122,
+   "n": 503,
+   "som": "",
+   "en": "Actually…funny thing, you might appreciate the irony…I had a counter offer. Let me show you what it is.",
+   "pt": "Na verdade... coisa engraçada, você talvez aprecie a ironia... recebi uma contraproposta. Deixa eu lhe mostrar qual é."
+  },
+  {
+   "i": 123,
+   "n": 504,
+   "som": "",
+   "en": "Westin has had an…accident, yes. Terrible shame, a man like that dying so suddenly. Now about the money you owe me…",
+   "pt": "Westin sofreu um... acidente, sim. Uma pena terrível, um homem desses morrer assim de repente. Agora, sobre o dinheiro que você me deve..."
+  },
+  {
+   "i": 124,
+   "n": 505,
+   "som": "",
+   "en": "Not yet. I've got a few things to take care of first.",
+   "pt": "Ainda não. Tenho umas coisas pra resolver antes."
+  },
+  {
+   "i": 125,
+   "n": 507,
+   "som": "",
+   "en": "I came back to tell you I won't be doing the job. Forget it.",
+   "pt": "Voltei pra dizer que não vou fazer o serviço. Esquece."
+  },
+  {
+   "i": 126,
+   "n": 515,
+   "som": "",
+   "en": "You stupid bastard…",
+   "pt": "Seu desgraçado burro..."
+  },
+  {
+   "i": 127,
+   "n": 516,
+   "som": "",
+   "en": "You dumb bitch…",
+   "pt": "Sua vadia burra..."
+  },
+  {
+   "i": 128,
+   "n": 517,
+   "som": "",
+   "en": "you got some balls coming back here after fucking up the way you did in NCR. Why didn't you just tack a sign on Westin\r\n saying, 'contract hit?' Yer gonna be a long time dying.",
+   "pt": "você tem muita coragem de voltar aqui depois de fazer a merda que fez na NRC. Por que não pendurou no Westin uma placa escrito \"serviço encomendado\"? Vai demorar muito pra morrer."
+  },
+  {
+   "i": 129,
+   "n": 519,
+   "som": "",
+   "en": "Poor choice of last words, Bishop…",
+   "pt": "Péssima escolha de últimas palavras, Bishop..."
+  },
+  {
+   "i": 130,
+   "n": 525,
+   "som": "",
+   "en": "Hey, tribal. That job's still open…if you want it. Pay's good. You interested?",
+   "pt": "Ei, tribal. Aquele serviço ainda está de pé... se você quiser. Paga bem. Interessa?"
+  },
+  {
+   "i": 131,
+   "n": 536,
+   "som": "",
+   "en": "Here's your payment.",
+   "pt": "Aqui está o seu pagamento."
+  },
+  {
+   "i": 132,
+   "n": 537,
+   "som": "",
+   "en": "Got any more work for me?",
+   "pt": "Tem mais trabalho pra mim?"
+  },
+  {
+   "i": 133,
+   "n": 538,
+   "som": "",
+   "en": "This settle things between you and me now? If so, I'll be going.",
+   "pt": "Isso resolve as coisas entre nós? Se resolver, vou indo."
+  },
+  {
+   "i": 134,
+   "n": 539,
+   "som": "",
+   "en": "All right then. Pleasure doing business with you.",
+   "pt": "Tá bom então. Foi um prazer fazer negócio."
+  },
+  {
+   "i": 135,
+   "n": 545,
+   "som": "",
+   "en": "Hold on a minute there, tribal… you did good. I got another job for you, IF you're interested.",
+   "pt": "Espera aí um instante, tribal... você se saiu bem. Tenho outro serviço pra você, SE tiver interesse."
+  },
+  {
+   "i": 136,
+   "n": 547,
+   "som": "",
+   "en": "No, thanks. I'm not interested.",
+   "pt": "Não, valeu. Não tenho interesse."
+  },
+  {
+   "i": 137,
+   "n": 550,
+   "som": "",
+   "en": "(Checks you out for a moment, then nods.) ",
+   "pt": "(Avalia você por um instante e assente.) "
+  },
+  {
+   "i": 138,
+   "n": 551,
+   "som": "",
+   "en": "Yeah…I got a job for you. ",
+   "pt": "É... tenho um serviço pra você. "
+  },
+  {
+   "i": 139,
+   "n": 552,
+   "som": "",
+   "en": "I have another…\"problem\" down in NCR. Nail one, another pops up. This dead man's name is Carlson. He don't know he's\r\n dead yet. ",
+   "pt": "Tenho outro... \"problema\" lá na NRC. Você derruba um, aparece outro. O nome desse defunto é Carlson. Ele ainda não sabe que está morto. "
+  },
+  {
+   "i": 140,
+   "n": 553,
+   "som": "",
+   "en": "I have a…\"problem\" down south in NCR. The dead man's name is Carlson. He don't know he's dead yet. ",
+   "pt": "Tenho um... \"problema\" no sul, na NRC. O nome do defunto é Carlson. Ele ainda não sabe que está morto. "
+  },
+  {
+   "i": 141,
+   "n": 554,
+   "som": "",
+   "en": "Make it happen, and it's worth 500 to you.",
+   "pt": "Faça acontecer e ganha 500 por isso."
+  },
+  {
+   "i": 142,
+   "n": 555,
+   "som": "",
+   "en": "No problem. This Carlson is as good as dead.",
+   "pt": "Sem problema. Esse Carlson é um homem morto."
+  },
+  {
+   "i": 143,
+   "n": 556,
+   "som": "",
+   "en": "ANOTHER murder?",
+   "pt": "MAIS um assassinato?"
+  },
+  {
+   "i": 144,
+   "n": 565,
+   "som": "",
+   "en": "Ain't murder. Murder's an ugly word. This is business. Politics, if you will. Both two respectable institutions.\r\n You want the job or what?",
+   "pt": "Não é assassinato. Assassinato é uma palavra feia. Isso é negócio. Política, se preferir. Duas instituições respeitáveis. Quer o serviço ou não?"
+  },
+  {
+   "i": 145,
+   "n": 575,
+   "som": "",
+   "en": "One more thing: I don't care if you go in there guns blazing with ol' Carlson. He's bound to be holed up there pretty\r\n tight after Westin bought it, so it doesn't need to be pretty, it just needs to be DONE, capiche?",
+   "pt": "Mais uma coisa: não me importa se você entrar atirando no velho Carlson. Ele com certeza está muito bem entocado depois que o Westin se foi, então não precisa ser bonito, só precisa ser FEITO, capiche?"
+  },
+  {
+   "i": 146,
+   "n": 576,
+   "som": "",
+   "en": "I don't care if you go in there guns blazing with ol' Carlson. He's holed up in his mansion tight, so it doesn't need\r\n to be pretty, it just needs to be DONE, capiche?",
+   "pt": "Não me importa se você entrar atirando no velho Carlson. Ele está muito bem entocado na mansão dele, então não precisa ser bonito, só precisa ser FEITO, capiche?"
+  },
+  {
+   "i": 147,
+   "n": 577,
+   "som": "",
+   "en": "And one more time in case I haven't made myself clear: I don't care HOW you whack this son of a bitch as long as he's\r\n dead and stays that way.",
+   "pt": "E mais uma vez, caso eu não tenha sido claro: não me importa COMO você apaga esse filho da puta, desde que ele morra e continue morto."
+  },
+  {
+   "i": 148,
+   "n": 578,
+   "som": "",
+   "en": "Understood. I'm on it.",
+   "pt": "Entendido. Deixa comigo."
+  },
+  {
+   "i": 149,
+   "n": 579,
+   "som": "",
+   "en": "All RIGHT…I heard you the first time. I'm on it.",
+   "pt": "TÁ BOM... ouvi da primeira vez. Deixa comigo."
+  },
+  {
+   "i": 150,
+   "n": 580,
+   "som": "",
+   "en": "If that's the way it's gotta be…now let's talk about that price.",
+   "pt": "Se tem que ser assim... agora vamos falar do preço."
+  },
+  {
+   "i": 151,
+   "n": 581,
+   "som": "",
+   "en": "I'm gonna need some info on this Carlson guy before I do anything.",
+   "pt": "Vou precisar de informação sobre esse tal de Carlson antes de fazer qualquer coisa."
+  },
+  {
+   "i": 152,
+   "n": 582,
+   "som": "",
+   "en": "Oh, so NOW it's okay to go in with guns blazing? THAT would have been helpful with Westin. Forget this.",
+   "pt": "Ah, então AGORA pode entrar atirando? ISSO teria ajudado com o Westin. Esquece."
+  },
+  {
+   "i": 153,
+   "n": 583,
+   "som": "",
+   "en": "Not interested. Find someone else.",
+   "pt": "Não tenho interesse. Arrume outra pessoa."
+  },
+  {
+   "i": 154,
+   "n": 590,
+   "som": "",
+   "en": "What the hell is this shit with you? I TOLD you the price. We AIN'T gonna negotiate. End of story…capiche?",
+   "pt": "Que merda é essa com você? Eu já DISSE o preço. NÃO vamos negociar. Fim de papo... capiche?"
+  },
+  {
+   "i": 155,
+   "n": 591,
+   "som": "",
+   "en": "Look, Bishop. I iced Westin. He was no cakewalk, but I DID it. None of your boys could've done it, or you would've\r\n sent one of them. You want results? Then you talk to ME, and you better talk a price I want to hear.",
+   "pt": "Olha, Bishop. Eu apaguei o Westin. Não foi moleza, mas FIZ. Nenhum dos seus rapazes teria dado conta, ou você teria mandado um deles. Quer resultado? Então fale COMIGO, e é bom me oferecer um preço que eu queira ouvir."
+  },
+  {
+   "i": 156,
+   "n": 592,
+   "som": "",
+   "en": "1000 chips. That's all it'll take to put Carlson in early retirement.",
+   "pt": "1000 fichas. É o que custa pra mandar o Carlson pra aposentadoria antecipada."
+  },
+  {
+   "i": 157,
+   "n": 593,
+   "som": "",
+   "en": "500 chips then. Carlson's a dead man.",
+   "pt": "500 fichas, então. Carlson é um homem morto."
+  },
+  {
+   "i": 158,
+   "n": 594,
+   "som": "",
+   "en": "Then forget it. Find somebody else.",
+   "pt": "Então esquece. Arrume outra pessoa."
+  },
+  {
+   "i": 159,
+   "n": 600,
+   "som": "",
+   "en": "All right…a thousand chips. And that's it. I don't want to hear any more bullshit. Next words that cross your lips\r\n better be 'yes, Mr. Bishop. I'll do it.'",
+   "pt": "Tá bom... mil fichas. E acabou. Não quero ouvir mais lorota. É melhor que as próximas palavras da sua boca sejam \"sim, Sr. Bishop. Eu faço.\""
+  },
+  {
+   "i": 160,
+   "n": 601,
+   "som": "",
+   "en": "Yes, Mr. Bishop. I'll do it.",
+   "pt": "Sim, Sr. Bishop. Eu faço."
+  },
+  {
+   "i": 161,
+   "n": 602,
+   "som": "",
+   "en": "I'll SETTLE for 1000 chips. This time.",
+   "pt": "Vou ME CONTENTAR com 1000 fichas. Desta vez."
+  },
+  {
+   "i": 162,
+   "n": 603,
+   "som": "",
+   "en": "1000 chips? Are you joking? Make it 1500 and you got a deal.",
+   "pt": "1000 fichas? Está brincando? Faça 1500 e fechamos."
+  },
+  {
+   "i": 163,
+   "n": 604,
+   "som": "",
+   "en": "Forget it. I don't need this shit.",
+   "pt": "Esquece. Não preciso dessa merda."
+  },
+  {
+   "i": 164,
+   "n": 605,
+   "som": "",
+   "en": "Forget it. I don't need this.",
+   "pt": "Esquece. Não preciso disso."
+  },
+  {
+   "i": 165,
+   "n": 615,
+   "som": "",
+   "en": "(Chews it over, then nods slightly.) Fair enough…what do you need to know?",
+   "pt": "(Rumina a proposta e assente de leve.) Justo... o que precisa saber?"
+  },
+  {
+   "i": 166,
+   "n": 616,
+   "som": "",
+   "en": "Like…?",
+   "pt": "Tipo...?"
+  },
+  {
+   "i": 167,
+   "n": 622,
+   "som": "",
+   "en": "What does this Carlson DO? What's his job schedule like?",
+   "pt": "O que esse Carlson FAZ? Como é a rotina de trabalho dele?"
+  },
+  {
+   "i": 168,
+   "n": 630,
+   "som": "",
+   "en": "He's holed up in the presidential mansion in NCR. Can't miss it. Finding a way in and whacking the geezer is your job.",
+   "pt": "Ele está entocado na mansão presidencial da NRC. Não tem como errar. Achar um jeito de entrar e apagar o velhote é serviço seu."
+  },
+  {
+   "i": 169,
+   "n": 631,
+   "som": "",
+   "en": "I had some other questions about Carlson…",
+   "pt": "Eu tinha outras perguntas sobre o Carlson..."
+  },
+  {
+   "i": 170,
+   "n": 632,
+   "som": "",
+   "en": "All right, that's good enough to go on. Carlson's a dead man.",
+   "pt": "Certo, isso já dá pra começar. Carlson é um homem morto."
+  },
+  {
+   "i": 171,
+   "n": 640,
+   "som": "",
+   "en": "His wife's dead, but he's got a son, only seven or eight years old, that lives in the mansion with him...(Thinks.)...the\r\n place is bound to be guarded, though, so keep an eye out for security.",
+   "pt": "A mulher dele morreu, mas tem um filho, de uns sete ou oito anos, que mora com ele na mansão... (Pensa.) ...o lugar deve estar vigiado, então fique de olho na segurança."
+  },
+  {
+   "i": 172,
+   "n": 642,
+   "som": "",
+   "en": "Wait a minute…how MANY guards?",
+   "pt": "Peraí um minuto... QUANTOS guardas?"
+  },
+  {
+   "i": 173,
+   "n": 650,
+   "som": "",
+   "en": "Don't know exactly how many. I'd scope out the place, get a feel for the numbers. Of course, dealing with them's\r\n YOUR problem, tribal.",
+   "pt": "Não sei exatamente quantos. Eu daria uma sondada no lugar pra ter noção. Claro que lidar com eles é problema SEU, tribal."
+  },
+  {
+   "i": 174,
+   "n": 651,
+   "som": "",
+   "en": "Great, that's really helpful. Look, I had some other questions about Carlson…",
+   "pt": "Ótimo, ajudou muito. Olha, eu tinha outras perguntas sobre o Carlson..."
+  },
+  {
+   "i": 175,
+   "n": 652,
+   "som": "",
+   "en": "Well, that's enough to go on. Carlson's a dead man.",
+   "pt": "Bom, isso basta pra começar. Carlson é um homem morto."
+  },
+  {
+   "i": 176,
+   "n": 660,
+   "som": "",
+   "en": "No, nothing like that…that I KNOW of. He's a paranoid bastard, sure, but I don't think he's sick or nothing. (Frowns.) Then\r\n again, he's a pretty OLD guy, so his health can't be that great.",
+   "pt": "Não, nada disso... que eu SAIBA. É um desgraçado paranoico, com certeza, mas não acho que esteja doente nem nada. (Franze a testa.) Mas também é um cara bem VELHO, então a saúde não deve ser grande coisa."
+  },
+  {
+   "i": 177,
+   "n": 670,
+   "som": "",
+   "en": "(Glares at you.) He's the NCR Vice President. Don't let it bother you…get in one good shot, and they'll be fitting him\r\n for a coffin. Just make sure you're ABLE to get in at least one good shot.",
+   "pt": "(Fuzila você com o olhar.) Ele é o vice-presidente da NRC. Não deixe isso incomodar... acerte um bom tiro e já vão estar tirando as medidas do caixão. Só garanta que você CONSIGA acertar pelo menos um bom tiro."
+  },
+  {
+   "i": 178,
+   "n": 671,
+   "som": "",
+   "en": "All right then. I had some other questions about Carlson…",
+   "pt": "Tá bom então. Eu tinha outras perguntas sobre o Carlson..."
+  },
+  {
+   "i": 179,
+   "n": 673,
+   "som": "",
+   "en": "The \"Vice President of NCR?\" Screw this. Find somebody else…somebody with a death wish.",
+   "pt": "O \"vice-presidente da NRC\"? Que se dane. Arrume outra pessoa... alguém com vontade de morrer."
+  },
+  {
+   "i": 180,
+   "n": 680,
+   "som": "",
+   "en": "You done Carlson yet?",
+   "pt": "Já deu cabo do Carlson?"
+  },
+  {
+   "i": 181,
+   "n": 681,
+   "som": "",
+   "en": "You DAMN well better have some good news for me. Is Carlson dead or not?",
+   "pt": "É BOM você ter alguma boa notícia pra mim. Carlson está morto ou não?"
+  },
+  {
+   "i": 182,
+   "n": 682,
+   "som": "",
+   "en": "Tribal, my patience is wearing thin. Did you kill Carlson or not?",
+   "pt": "Tribal, minha paciência está acabando. Você matou o Carlson ou não?"
+  },
+  {
+   "i": 183,
+   "n": 683,
+   "som": "",
+   "en": "They're fitting Carlson for a coffin right now. Well, what's left of him, anyway.",
+   "pt": "Estão tirando as medidas do caixão do Carlson neste momento. Bom, do que sobrou dele, pelo menos."
+  },
+  {
+   "i": 184,
+   "n": 695,
+   "som": "",
+   "en": "(Smiles.) Good job, tribal. I'm impressed…and I'm not an easy man to impress. ",
+   "pt": "(Sorri.) Bom trabalho, tribal. Estou impressionado... e não é fácil me impressionar. "
+  },
+  {
+   "i": 185,
+   "n": 705,
+   "som": "",
+   "en": "Not exactly... (Smiles.) What I got is an OFFER: How about becoming part of the Family? I got big plans, and I could\r\n use you: you're resourceful, tough, and you get things DONE. That's the kind of soldier I need.",
+   "pt": "Não exatamente... (Sorri.) O que tenho é uma PROPOSTA: que tal entrar para a Família? Tenho grandes planos, e você me seria útil: tem recursos, é casca-grossa e RESOLVE as coisas. É o tipo de soldado de que preciso."
+  },
+  {
+   "i": 186,
+   "n": 706,
+   "som": "",
+   "en": "I'm interested. What's in it for me?",
+   "pt": "Tenho interesse. O que ganho com isso?"
+  },
+  {
+   "i": 187,
+   "n": 707,
+   "som": "",
+   "en": "Thanks, but I can't be tied down...my village and my people are counting on me.",
+   "pt": "Valeu, mas não posso me prender... minha aldeia e meu povo contam comigo."
+  },
+  {
+   "i": 188,
+   "n": 715,
+   "som": "",
+   "en": "Hold on…you didn't think I'd let you just WALK with what you know, did you? Heh. C'mon now…there's skeletons that\r\n need to be buried before this matter's closed. Letting you walk around…that's just bad policy.",
+   "pt": "Espera aí... você não achou que eu ia simplesmente deixar você SAIR daqui sabendo o que sabe, achou? He. Ora, vamos... tem esqueletos que precisam ser enterrados antes de encerrar esse assunto. Deixar você andando por aí... é má política."
+  },
+  {
+   "i": 189,
+   "n": 716,
+   "som": "",
+   "en": "Hold on…you didn't think things were settled between us, did you? Heh. C'mon now…by my accounts, you still got a LOT\r\n you have to pay for. Plus, I can't let you leave with what you know…bad policy.",
+   "pt": "Espera aí... você não achou que estava tudo acertado entre nós, achou? He. Ora, vamos... pelas minhas contas, você ainda tem MUITA coisa pra pagar. Além disso, não posso deixar você ir embora sabendo o que sabe... má política."
+  },
+  {
+   "i": 190,
+   "n": 717,
+   "som": "",
+   "en": "Don't talk stupid, Bishop. Let me go, or I'll turn your backwater casino into an inferno. \"Capiche?\"",
+   "pt": "Não fale bobagem, Bishop. Me deixe ir, senão transformo esse seu cassino de fim de mundo num inferno. \"Capiche?\""
+  },
+  {
+   "i": 191,
+   "n": 718,
+   "som": "",
+   "en": "Makes sense. Let me introduce you to my 9mm policy.",
+   "pt": "Faz sentido. Deixe eu lhe apresentar a minha política 9mm."
+  },
+  {
+   "i": 192,
+   "n": 719,
+   "som": "",
+   "en": "\"Bad policy?\" I'll SHOW you BAD POLICY, YOU SON OF A B --",
+   "pt": "\"Má política?\" Vou lhe MOSTRAR O QUE É MÁ POLÍTICA, SEU FILHO DA P --"
+  },
+  {
+   "i": 193,
+   "n": 725,
+   "som": "",
+   "en": "All right then, bottom line: ",
+   "pt": "Tá bom, resumindo: "
+  },
+  {
+   "i": 194,
+   "n": 726,
+   "som": "",
+   "en": "You got a taste for women? I can make sure you're NEVER lonely again. Maybe you don't like the bitches,\r\n that's fine, I'll get you some glitterboys you can park your meat in.",
+   "pt": "Você gosta de mulher? Eu garanto que nunca mais vai faltar companhia. Talvez não goste das vadias, tudo bem, arranjo uns garotões pra você estacionar o seu material."
+  },
+  {
+   "i": 195,
+   "n": 727,
+   "som": "",
+   "en": "You got any young stud you fancy? I'll set you up with all the pretty boys you want. Or maybe you swing the other way,\r\n eh? I'll make sure you have a partner for every day of the week.",
+   "pt": "Tem algum garanhão jovem que você curte? Arranjo todos os bonitões que quiser. Ou talvez jogue pro outro lado, hein? Garanto uma companhia pra cada dia da semana."
+  },
+  {
+   "i": 196,
+   "n": 728,
+   "som": "",
+   "en": "Keep talking.",
+   "pt": "Continue falando."
+  },
+  {
+   "i": 197,
+   "n": 735,
+   "som": "",
+   "en": "You like to fly, get high, wire up? I can get you all of that. You want weapons, new hardware, a better piece of iron\r\n to plug some schlep with? All that bullshit…yours. IF… (Raises a finger.) IF you join the family.",
+   "pt": "Curte voar, ficar doidão, se ligar? Arranjo tudo isso. Quer armas, equipamento novo, um trabuco melhor pra meter bala em algum otário? Essa porra toda... é sua. SE... (Levanta um dedo.) SE entrar para a família."
+  },
+  {
+   "i": 198,
+   "n": 736,
+   "som": "",
+   "en": "Sounds good. Sign me up... boss.",
+   "pt": "Parece bom. Pode me alistar... chefe."
+  },
+  {
+   "i": 199,
+   "n": 740,
+   "som": "",
+   "en": "All right then…! You got a name you want to be called?",
+   "pt": "Tá bom então...! Tem um nome pelo qual quer ser chamado?"
+  },
+  {
+   "i": 200,
+   "n": 741,
+   "som": "",
+   "en": "…",
+   "pt": "..."
+  },
+  {
+   "i": 201,
+   "n": 745,
+   "som": "",
+   "en": "…I like it, I like it. Now, if you wanna cash in on your reputation, hit the bar downstairs, or head down Virgin\r\n Street to the Cat's Paw. If you want to get some weapons, head on over to New Reno Arms.",
+   "pt": "...Gostei, gostei. Agora, se quiser faturar com a sua reputação, vá ao bar lá embaixo, ou desça a Virgin Street até o Cat's Paw. Se quiser arrumar armas, vá até a New Reno Arms."
+  },
+  {
+   "i": 202,
+   "n": 746,
+   "som": "",
+   "en": "Will do…boss.",
+   "pt": "Pode deixar... chefe."
+  },
+  {
+   "i": 203,
+   "n": 750,
+   "som": "",
+   "en": "Hey… ",
+   "pt": "Ei... "
+  },
+  {
+   "i": 204,
+   "n": 751,
+   "som": "",
+   "en": ". Everybody treating you all right?",
+   "pt": ". Todo mundo está tratando você bem?"
+  },
+  {
+   "i": 205,
+   "n": 752,
+   "som": "",
+   "en": "Everything's going good, Mr. Bishop. Just thought I'd check in, make sure everything's going well for you.\r\n See you later.",
+   "pt": "Está tudo ótimo, Sr. Bishop. Só passei pra conferir se vai tudo bem com o senhor. Até mais."
+  },
+  {
+   "i": 206,
+   "n": 753,
+   "som": "",
+   "en": "Everything's going great. YOUR family in particular is showing me…EVERY courtesy. (Smile knowingly, then leave.)",
+   "pt": "Está tudo ótimo. A SUA família em especial tem me tratado... com TODA a cortesia. (Sorrir com ar de cumplicidade e sair.)"
+  },
+  {
+   "i": 207,
+   "n": 755,
+   "som": "",
+   "en": "Hey, before you go…you going to be stopping by and seeing my wife again, tribal? ",
+   "pt": "Ei, antes de ir... vai passar pra ver a minha mulher de novo, tribal? "
+  },
+  {
+   "i": 208,
+   "n": 756,
+   "som": "",
+   "en": "Hey, before you go…you going to be stopping by and getting high with my daughter again, tribal? ",
+   "pt": "Ei, antes de ir... vai passar pra ficar doidão com a minha filha de novo, tribal? "
+  },
+  {
+   "i": 209,
+   "n": 757,
+   "som": "",
+   "en": "Do a little pow-wow? Eh? (Bishop's smiling, but there's not a trace of humor in it.)",
+   "pt": "Fazer um \"pow-wow\", é? (Bishop sorri, mas sem um pingo de graça.)"
+  },
+  {
+   "i": 210,
+   "n": 758,
+   "som": "",
+   "en": "What happened between me and Leslie…er, Mrs. Bishop…didn't mean anything. We might as well have been…shaking hands.",
+   "pt": "O que aconteceu entre mim e a Leslie... digo, a Sra. Bishop... não significou nada. Dava no mesmo que ter dado um... aperto de mão."
+  },
+  {
+   "i": 211,
+   "n": 759,
+   "som": "",
+   "en": "Hey…look, nothing happened, all right?",
+   "pt": "Ei... olha, não aconteceu nada, tá?"
+  },
+  {
+   "i": 212,
+   "n": 760,
+   "som": "",
+   "en": "What about it, Bishop?",
+   "pt": "E daí, Bishop?"
+  },
+  {
+   "i": 213,
+   "n": 761,
+   "som": "",
+   "en": "Maybe if you paid ATTENTION to Angela ever once in a while, she wouldn't look for attention...elsewhere.",
+   "pt": "Talvez, se você prestasse ATENÇÃO na Angela de vez em quando, ela não fosse procurar atenção... em outro lugar."
+  },
+  {
+   "i": 214,
+   "n": 762,
+   "som": "",
+   "en": "You'd be surprised how much those 'pow-wows' please your wife. It's as if she's NEVER had good sex.",
+   "pt": "Você ficaria surpreso com o quanto esses \"pow-wows\" agradam à sua mulher. É como se ela NUNCA tivesse feito um bom sexo."
+  },
+  {
+   "i": 215,
+   "n": 763,
+   "som": "",
+   "en": "That's the LAST tribal crack you're ever going to make. Prepare to die.",
+   "pt": "Essa foi a ÚLTIMA piadinha de tribo que você vai fazer. Prepare-se pra morrer."
+  },
+  {
+   "i": 216,
+   "n": 770,
+   "som": "",
+   "en": "What, you think a little SHIT like you can fuck MY wife in MY penthouse and say 'NO' when I ask you for a simple favor?",
+   "pt": "Como é, você acha que uma BOSTINHA como você pode comer a MINHA mulher na MINHA cobertura e dizer \"NÃO\" quando peço um simples favor?"
+  },
+  {
+   "i": 217,
+   "n": 771,
+   "som": "",
+   "en": "You think a little SHIT like you can fuck MY daughter in MY penthouse and then say 'NO' when I ask you for a simple favor?",
+   "pt": "Você acha que uma BOSTINHA como você pode comer a MINHA filha na MINHA cobertura e depois dizer \"NÃO\" quando peço um simples favor?"
+  },
+  {
+   "i": 218,
+   "n": 772,
+   "som": "",
+   "en": "Nothing happened! I swear! I don't care what she said! I was drunk! And high! It was some other hero model, not me!",
+   "pt": "Não aconteceu nada! Juro! Não me importa o que ela disse! Eu tinha bebido! E usado umas paradas! Foi outra pessoa com pose de heroísmo, não eu!"
+  },
+  {
+   "i": 219,
+   "n": 773,
+   "som": "",
+   "en": "Get to the POINT, Bishop.",
+   "pt": "Vá direto ao PONTO, Bishop."
+  },
+  {
+   "i": 220,
+   "n": 774,
+   "som": "",
+   "en": "Get to the POINT, Bishop. I don't have time for your faux jealousy, all right?",
+   "pt": "Vá direto ao PONTO, Bishop. Não tenho tempo pra esse seu ciúme falso, tá?"
+  },
+  {
+   "i": 221,
+   "n": 775,
+   "som": "",
+   "en": "How about I do your entire family a favor and kill you right now?",
+   "pt": "Que tal eu fazer um favor pra sua família inteira e matar você agora mesmo?"
+  },
+  {
+   "i": 222,
+   "n": 785,
+   "som": "",
+   "en": "My wife belongs to ME. Anything that TOUCHES my wife belongs to ME. You got a choice, tribal: either give me a pound\r\n of flesh, or you take the job, and we're even.",
+   "pt": "Minha mulher é MINHA. Tudo que TOCA na minha mulher é MEU. Você tem uma escolha, tribal: ou me dá uma libra de carne, ou aceita o serviço e ficamos quites."
+  },
+  {
+   "i": 223,
+   "n": 786,
+   "som": "",
+   "en": "My wife belongs to ME. Anything that gets put IN my wife belongs to ME. You got a choice, tribal: either give me a pound\r\n of flesh, or you take the job, and we're even.",
+   "pt": "Minha mulher é MINHA. Tudo que entra NA minha mulher é MEU. Você tem uma escolha, tribal: ou me dá uma libra de carne, ou aceita o serviço e ficamos quites."
+  },
+  {
+   "i": 224,
+   "n": 787,
+   "som": "",
+   "en": "My daughter is MINE. Anything that gets put IN my daughter belongs to ME. You got a choice, tribal: either give me\r\n a pound of flesh, or you take the job, and we're even.",
+   "pt": "Minha filha é MINHA. Tudo que entra NA minha filha é MEU. Você tem uma escolha, tribal: ou me dá uma libra de carne, ou aceita o serviço e ficamos quites."
+  },
+  {
+   "i": 225,
+   "n": 788,
+   "som": "",
+   "en": "You can have the pound of flesh…just come get it.",
+   "pt": "Pode ficar com a libra de carne... é só vir buscar."
+  },
+  {
+   "i": 226,
+   "n": 789,
+   "som": "",
+   "en": "All right then. I'll do it…",
+   "pt": "Tá bom então. Eu faço..."
+  },
+  {
+   "i": 227,
+   "n": 790,
+   "som": "",
+   "en": "Your wife ain't WORTH that much.",
+   "pt": "Sua mulher não VALE tanto assim."
+  },
+  {
+   "i": 228,
+   "n": 791,
+   "som": "",
+   "en": "Your daughter ain't WORTH that much.",
+   "pt": "Sua filha não VALE tanto assim."
+  },
+  {
+   "i": 229,
+   "n": 800,
+   "som": "",
+   "en": "Hey, but before you go…I like the look of your weapons there, tribal…kind of reminds me of this rumor I heard not too\r\n long ago.",
+   "pt": "Ei, mas antes de ir... gostei dessas suas armas, tribal... me lembram um boato que ouvi não faz muito tempo."
+  },
+  {
+   "i": 230,
+   "n": 801,
+   "som": "",
+   "en": "Rumor?",
+   "pt": "Boato?"
+  },
+  {
+   "i": 231,
+   "n": 805,
+   "som": "",
+   "en": "Yeah…rumor in the wastes is somebody that matches your description wiped out those raiders south of Vault City. ",
+   "pt": "É... corre o boato nos Ermos de que alguém com a sua descrição acabou com aqueles invasores ao sul de Vault City. "
+  },
+  {
+   "i": 232,
+   "n": 806,
+   "som": "",
+   "en": "Had a big-ass mutant with a vise connected to his shoulder with him. ",
+   "pt": "Tinha um baita mutante com um torno preso no ombro junto. "
+  },
+  {
+   "i": 233,
+   "n": 807,
+   "som": "",
+   "en": "Had some tribal with a bone through his nose with him. ",
+   "pt": "Tinha um tribal com um osso atravessado no nariz junto. "
+  },
+  {
+   "i": 234,
+   "n": 808,
+   "som": "",
+   "en": "Had some robot with a brain in a dome with him. ",
+   "pt": "Tinha um robô com um cérebro numa cúpula junto. "
+  },
+  {
+   "i": 235,
+   "n": 809,
+   "som": "",
+   "en": "What you got to say to that?",
+   "pt": "O que me diz disso?"
+  },
+  {
+   "i": 236,
+   "n": 810,
+   "som": "",
+   "en": "Say to wut?",
+   "pt": "Diz o quê?"
+  },
+  {
+   "i": 237,
+   "n": 811,
+   "som": "",
+   "en": "Oh that was ME! ME! I did it!",
+   "pt": "Ah, fui EU! EU! Eu fez!"
+  },
+  {
+   "i": 238,
+   "n": 812,
+   "som": "",
+   "en": "Yeah, that was me.",
+   "pt": "Sim, fui eu."
+  },
+  {
+   "i": 239,
+   "n": 813,
+   "som": "",
+   "en": "What have I got to say to that? Nothing. Why?",
+   "pt": "O que tenho a dizer? Nada. Por quê?"
+  },
+  {
+   "i": 240,
+   "n": 814,
+   "som": "",
+   "en": "Big desert, lots of raiders. Could be you're mistaken.",
+   "pt": "Deserto grande, muitos invasores. Pode ser engano seu."
+  },
+  {
+   "i": 241,
+   "n": 815,
+   "som": "",
+   "en": "Big desert, lots of character models look like me. Could be you're mistaken.",
+   "pt": "Deserto grande, muito modelo de personagem parecido comigo. Pode ser engano seu."
+  },
+  {
+   "i": 242,
+   "n": 820,
+   "som": "",
+   "en": "Well, you must be some kind of ballsy mother fucker to waste all those boys by your lonesome. ",
+   "pt": "Bom, você deve ser um filho da puta muito corajoso pra acabar com aqueles rapazes por conta própria. "
+  },
+  {
+   "i": 243,
+   "n": 821,
+   "som": "",
+   "en": "Well, you must be some kind of badass bitch to waste all those boys by your lonesome. ",
+   "pt": "Bom, você deve ser uma vadia muito casca-grossa pra acabar com aqueles rapazes por conta própria. "
+  },
+  {
+   "i": 244,
+   "n": 822,
+   "som": "",
+   "en": "Could be I don't LIKE what you did down there. COULD be I had some of my best people in that camp.",
+   "pt": "Pode ser que eu não GOSTE do que você fez lá. PODE ser que eu tivesse alguns dos meus melhores naquele acampamento."
+  },
+  {
+   "i": 245,
+   "n": 823,
+   "som": "",
+   "en": "Could be that if any guns get drawn in here, you'll FIND out what happened to those raiders personally.",
+   "pt": "Pode ser que, se alguma arma for sacada aqui, você vá DESCOBRIR pessoalmente o que aconteceu com aqueles invasores."
+  },
+  {
+   "i": 246,
+   "n": 824,
+   "som": "",
+   "en": "Maybe you should have trained them better. It was like shooting a bunch of geckos. DRUNK geckos.",
+   "pt": "Talvez devesse ter treinado eles melhor. Foi como atirar num bando de lagartixas. Lagartixas BÊBADAS."
+  },
+  {
+   "i": 247,
+   "n": 825,
+   "som": "",
+   "en": "I didn't know they were working for you. They didn't exactly want to talk.",
+   "pt": "Não sabia que trabalhavam pra você. Eles não quiseram exatamente conversar."
+  },
+  {
+   "i": 248,
+   "n": 835,
+   "som": "",
+   "en": "That so? I think you were there. I think you're responsible. ",
+   "pt": "Ah, é? Acho que você esteve lá. Acho que a responsabilidade é sua. "
+  },
+  {
+   "i": 249,
+   "n": 836,
+   "som": "",
+   "en": "Way I see it, you OWE me big, tribal. You gotta do the work of twenty men to pay off that debt. ",
+   "pt": "Do jeito que vejo, você me DEVE muito, tribal. Vai ter que fazer o trabalho de vinte homens pra pagar essa dívida. "
+  },
+  {
+   "i": 250,
+   "n": 837,
+   "som": "",
+   "en": "You take the job, then…maybe…we can call it even.",
+   "pt": "Se aceitar o serviço, então... quem sabe... a gente fica quite."
+  },
+  {
+   "i": 251,
+   "n": 838,
+   "som": "",
+   "en": "Not from where I'm standing. I figure one gunshot to your head oughta clear the debt.",
+   "pt": "Não é o que penso. Acho que um tiro na sua cabeça quita a dívida."
+  },
+  {
+   "i": 252,
+   "n": 840,
+   "som": "",
+   "en": "They attacked ME, Bishop. I don't owe you anything, and I'm not going to do your dirty work. Understand?",
+   "pt": "Eles atacaram a MIM, Bishop. Não lhe devo nada e não vou fazer o seu trabalho sujo. Entendeu?"
+  },
+  {
+   "i": 253,
+   "n": 900,
+   "som": "",
+   "en": "You have delivered Thomas Moore's briefcase.",
+   "pt": "Você entregou a maleta de Thomas Moore."
+  },
+  {
+   "i": 254,
+   "n": 925,
+   "som": "",
+   "en": "You have assassinated Westin.",
+   "pt": "Você assassinou Westin."
+  },
+  {
+   "i": 255,
+   "n": 950,
+   "som": "",
+   "en": "You whacked Carlson.",
+   "pt": "Você apagou Carlson."
+  },
+  {
+   "i": 256,
+   "n": 975,
+   "som": "",
+   "en": "You have become a made man of the Bishop family.",
+   "pt": "Você se tornou um membro jurado da família Bishop."
+  }
+ ]
+}

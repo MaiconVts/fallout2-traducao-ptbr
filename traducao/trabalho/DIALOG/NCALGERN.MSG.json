@@ -1,0 +1,460 @@
+{
+ "arquivo": "DIALOG/NCALGERN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see ol' slack-jawed Algernon.",
+   "pt": "Você vê o bom e velho Algernon, de queixo caído."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Algernon.",
+   "pt": "Você vê o Algernon."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "You see a dirty, slack-jawed man. He is rocking on his feet and making little\r\n whistling noises to himself.",
+   "pt": "Você vê um homem sujo, de queixo caído. Ele se balança nos pés e faz uns assobios baixinhos para si mesmo."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "You see Algernon. He looks like he is playing Missile Command in his head.",
+   "pt": "Você vê o Algernon. Parece estar jogando Missile Command dentro da cabeça."
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "Pew Pew",
+   "pt": "Piu piu"
+  },
+  {
+   "i": 5,
+   "n": 201,
+   "som": "",
+   "en": "Thoom!",
+   "pt": "Tum!"
+  },
+  {
+   "i": 6,
+   "n": 202,
+   "som": "",
+   "en": "Zark! Zark!",
+   "pt": "Zarc! Zarc!"
+  },
+  {
+   "i": 7,
+   "n": 203,
+   "som": "",
+   "en": "Sssssshhhhhhuuuu... *BOOM!*",
+   "pt": "Sssssschhhhhhhuuuu... *BUM!*"
+  },
+  {
+   "i": 8,
+   "n": 204,
+   "som": "",
+   "en": "Zap!",
+   "pt": "Zap!"
+  },
+  {
+   "i": 9,
+   "n": 205,
+   "som": "",
+   "en": "Boooom! Budda-budda-boom!",
+   "pt": "Bummm! Rá-tá-bum!"
+  },
+  {
+   "i": 10,
+   "n": 206,
+   "som": "",
+   "en": "Budda-budda-budda",
+   "pt": "Rá-tá-tá"
+  },
+  {
+   "i": 11,
+   "n": 207,
+   "som": "",
+   "en": "Budda-budda-budda",
+   "pt": "Rá-tá-tá"
+  },
+  {
+   "i": 12,
+   "n": 208,
+   "som": "",
+   "en": "Blammo! Blam blam blam!",
+   "pt": "Pou! Bam bam bam!"
+  },
+  {
+   "i": 13,
+   "n": 209,
+   "som": "",
+   "en": "Blam!",
+   "pt": "Bam!"
+  },
+  {
+   "i": 14,
+   "n": 210,
+   "som": "",
+   "en": "Ptow! Ptow!",
+   "pt": "Pow! Pow!"
+  },
+  {
+   "i": 15,
+   "n": 211,
+   "som": "",
+   "en": "Phooom!",
+   "pt": "Fuuum!"
+  },
+  {
+   "i": 16,
+   "n": 212,
+   "som": "",
+   "en": "Kablooie!",
+   "pt": "Cabrum!"
+  },
+  {
+   "i": 17,
+   "n": 213,
+   "som": "",
+   "en": "Ratta-tatta-tatta",
+   "pt": "Rá-tá-tá-tá"
+  },
+  {
+   "i": 18,
+   "n": 214,
+   "som": "",
+   "en": "Kaa-booom",
+   "pt": "Ca-bummm"
+  },
+  {
+   "i": 19,
+   "n": 220,
+   "som": "",
+   "en": "(Algernon looks at you and gives a toothless smile.) Boom! ",
+   "pt": "(Algernon olha para você e dá um sorriso banguela.) Bum! "
+  },
+  {
+   "i": 20,
+   "n": 221,
+   "som": "",
+   "en": "(The slack-jawed young man looks at you with a toothless smile. Stitched on his shirt is a small tag that says \"Algernon\"\r\n in cursive letters.) Boom! ",
+   "pt": "(O rapaz de queixo caído olha para você com um sorriso banguela. Costurada na camisa há uma etiqueta que diz \"Algernon\" em letra cursiva.) Bum! "
+  },
+  {
+   "i": 21,
+   "n": 222,
+   "som": "",
+   "en": "(When he sees your weapons, he starts pointing at them excitedly.) Boom!",
+   "pt": "(Ao ver suas armas, ele começa a apontar para elas, empolgado.) Bum!"
+  },
+  {
+   "i": 22,
+   "n": 223,
+   "som": "",
+   "en": "Boom!",
+   "pt": "Bum!"
+  },
+  {
+   "i": 23,
+   "n": 224,
+   "som": "",
+   "en": "Wander away.",
+   "pt": "Sair andando."
+  },
+  {
+   "i": 24,
+   "n": 225,
+   "som": "",
+   "en": "Uh... do you want to see one of these weapons?",
+   "pt": "Ahn... quer ver uma destas armas?"
+  },
+  {
+   "i": 25,
+   "n": 226,
+   "som": "",
+   "en": "Yeah, \"boom\" to you, too. Algernon, can you upgrade any of these things I have here?",
+   "pt": "É, \"bum\" pra você também. Algernon, consegue melhorar alguma destas coisas que tenho aqui?"
+  },
+  {
+   "i": 26,
+   "n": 227,
+   "som": "",
+   "en": "Uh, no \"boom\" right now, thanks. Bye.",
+   "pt": "Ahn, nada de \"bum\" agora, valeu. Tchau."
+  },
+  {
+   "i": 27,
+   "n": 230,
+   "som": "",
+   "en": "Hunh! Huh-huh! (Algernon gives a gurgling laugh, then points his finger at you like a gun.) Blam Blam!",
+   "pt": "Hunh! Rã-rã! (Algernon solta uma risada gorgolejante e aponta o dedo para você como se fosse uma arma.) Bam bam!"
+  },
+  {
+   "i": 28,
+   "n": 231,
+   "som": "",
+   "en": "Miss me, miss me! Take thiz! (Point finger at him like a pistol.) POW! POW!",
+   "pt": "Errô, errô! Toma essa! (Apontar o dedo para ele como uma pistola.) POU! POU!"
+  },
+  {
+   "i": 29,
+   "n": 232,
+   "som": "",
+   "en": "Ugh. Me dead. Me go to better place now",
+   "pt": "Ugh. Eu morri. Eu i pra lugar melhor agora"
+  },
+  {
+   "i": 30,
+   "n": 235,
+   "som": "",
+   "en": "(Algernon gets a shocked expression on his face, then looks slowly at the place where you 'shot' him. He suddenly\r\n staggers, then his eyes roll up into his head and he falls over, dead.)",
+   "pt": "(Algernon faz uma cara de choque e olha devagar para o ponto onde você \"atirou\" nele. De repente cambaleia, revira os olhos e desaba, morto.)"
+  },
+  {
+   "i": 31,
+   "n": 236,
+   "som": "",
+   "en": "Uh, Al? U okay?",
+   "pt": "Ahn, Al? Ocê bem?"
+  },
+  {
+   "i": 32,
+   "n": 237,
+   "som": "",
+   "en": "Uh-oh.",
+   "pt": "Ih-oh."
+  },
+  {
+   "i": 33,
+   "n": 240,
+   "som": "",
+   "en": "(He doesn't move.)",
+   "pt": "(Ele não se mexe.)"
+  },
+  {
+   "i": 34,
+   "n": 241,
+   "som": "",
+   "en": "(Start clapping.)",
+   "pt": "(Começar a aplaudir.)"
+  },
+  {
+   "i": 35,
+   "n": 245,
+   "som": "",
+   "en": "(He doesn't get up. He isn't breathing, either.)",
+   "pt": "(Ele não se levanta. Também não está respirando.)"
+  },
+  {
+   "i": 36,
+   "n": 250,
+   "som": "",
+   "en": "(What do you want to give him?)",
+   "pt": "(O que você quer dar a ele?)"
+  },
+  {
+   "i": 37,
+   "n": 251,
+   "som": "",
+   "en": "Give him one of your pistols.",
+   "pt": "Dar a ele uma das suas pistolas."
+  },
+  {
+   "i": 38,
+   "n": 252,
+   "som": "",
+   "en": "Give him one of your rifles.",
+   "pt": "Dar a ele um dos seus fuzis."
+  },
+  {
+   "i": 39,
+   "n": 253,
+   "som": "",
+   "en": "Give him your flamethrower fuel.",
+   "pt": "Dar a ele seu combustível de lança-chamas."
+  },
+  {
+   "i": 40,
+   "n": 254,
+   "som": "",
+   "en": "Give him one of your melee weapons.",
+   "pt": "Dar a ele uma das suas armas brancas."
+  },
+  {
+   "i": 41,
+   "n": 255,
+   "som": "",
+   "en": "Sorry, I don't think I have anything to give you, Al. Maybe next time.",
+   "pt": "Foi mal, acho que não tenho nada pra lhe dar, Al. Quem sabe da próxima."
+  },
+  {
+   "i": 42,
+   "n": 256,
+   "som": "",
+   "en": "Actually, I don't think giving an obvious retard any sort of weapon is a smart idea. Fun, maybe, smart, no. Later.",
+   "pt": "Pensando bem, não acho boa ideia dar qualquer tipo de arma a um retardado evidente. Divertido, talvez; inteligente, não. Até mais."
+  },
+  {
+   "i": 43,
+   "n": 260,
+   "som": "",
+   "en": "(Al takes the item, and his eyes light up. He tinkers with it for a few minutes, then a few minutes more,\r\n then a few more… an hour later, Al hands it back to you with a nod and an evil smile.) *Booooooom.*",
+   "pt": "(Al pega o item, e os olhos dele brilham. Mexe nele por alguns minutos, depois mais alguns, e mais alguns... uma hora depois, Al devolve o item com um aceno de cabeça e um sorriso maligno.) *Buuuuuuum.*"
+  },
+  {
+   "i": 44,
+   "n": 261,
+   "som": "",
+   "en": "Say... can you upgrade THIS?",
+   "pt": "Escuta... consegue melhorar ISTO?"
+  },
+  {
+   "i": 45,
+   "n": 262,
+   "som": "",
+   "en": "Thanks, Al.",
+   "pt": "Valeu, Al."
+  },
+  {
+   "i": 46,
+   "n": 265,
+   "som": "",
+   "en": "[Which one?]",
+   "pt": "[Qual deles?]"
+  },
+  {
+   "i": 47,
+   "n": 266,
+   "som": "",
+   "en": "Your .44 Magnum?",
+   "pt": "Seu .44 Magnum?"
+  },
+  {
+   "i": 48,
+   "n": 267,
+   "som": "",
+   "en": "Your Desert Eagle.",
+   "pt": "Sua Desert Eagle."
+  },
+  {
+   "i": 49,
+   "n": 268,
+   "som": "",
+   "en": "Your Wattz 1000 laser pistol.",
+   "pt": "Sua pistola laser Wattz 1000."
+  },
+  {
+   "i": 50,
+   "n": 269,
+   "som": "",
+   "en": "Your Glock 86 Plasma Pistol.",
+   "pt": "Sua Pistola de Plasma Glock 86."
+  },
+  {
+   "i": 51,
+   "n": 270,
+   "som": "",
+   "en": "Dig in your pack and give him something else...",
+   "pt": "Remexer na mochila e dar a ele outra coisa..."
+  },
+  {
+   "i": 52,
+   "n": 271,
+   "som": "",
+   "en": "Nevermind, Al. See you later.",
+   "pt": "Deixa pra lá, Al. Até mais."
+  },
+  {
+   "i": 53,
+   "n": 272,
+   "som": "",
+   "en": "Nevermind, kid... no toys for you today. Bye.",
+   "pt": "Deixa pra lá, garoto... hoje não tem brinquedo pra você. Tchau."
+  },
+  {
+   "i": 54,
+   "n": 276,
+   "som": "",
+   "en": "Your Colt hunting rifle.",
+   "pt": "Seu fuzil de caça Colt."
+  },
+  {
+   "i": 55,
+   "n": 277,
+   "som": "",
+   "en": "Your AK-112 assault rifle.",
+   "pt": "Seu fuzil de assalto AK-112."
+  },
+  {
+   "i": 56,
+   "n": 278,
+   "som": "",
+   "en": "Your FN FAL.",
+   "pt": "Seu FN FAL."
+  },
+  {
+   "i": 57,
+   "n": 279,
+   "som": "",
+   "en": "Your Wattz 2000 Laser Rifle.",
+   "pt": "Seu Fuzil Laser Wattz 2000."
+  },
+  {
+   "i": 58,
+   "n": 280,
+   "som": "",
+   "en": "Your Flambe 450 Flamethrower.",
+   "pt": "Seu Lança-Chamas Flambe 450."
+  },
+  {
+   "i": 59,
+   "n": 281,
+   "som": "",
+   "en": "Your Plasma Rifle.",
+   "pt": "Seu Fuzil de Plasma."
+  },
+  {
+   "i": 60,
+   "n": 291,
+   "som": "",
+   "en": "Want to take a swig of this flamethrower fuel?",
+   "pt": "Quer tomar um gole deste combustível de lança-chamas?"
+  },
+  {
+   "i": 61,
+   "n": 292,
+   "som": "",
+   "en": "Here's some flamethrower fuel. Can you do anything with this?",
+   "pt": "Aqui tem um combustível de lança-chamas. Dá pra fazer alguma coisa com isto?"
+  },
+  {
+   "i": 62,
+   "n": 301,
+   "som": "",
+   "en": "Give him your cattle prod. Uh... after making sure that he grabs it hilt first.",
+   "pt": "Dar a ele seu bastão elétrico para gado. Ahn... depois de garantir que ele pegue pelo cabo."
+  },
+  {
+   "i": 63,
+   "n": 302,
+   "som": "",
+   "en": "Your Beat Co. \"Bigger Frigger\" Power Fist.",
+   "pt": "Seu Punho Potente \"Bigger Frigger\" da Beat Co."
+  },
+  {
+   "i": 64,
+   "n": 400,
+   "som": "",
+   "en": "Me kill Al. Me better get outta here",
+   "pt": "Eu matá o Al. Eu melhó saí daqui"
+  }
+ ]
+}

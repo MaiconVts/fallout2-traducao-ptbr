@@ -1,0 +1,486 @@
+# 0. QUICK LOOK
+{100}{}{Você vê Renesco, o Rocketman.}
+
+# 0. LOOK (GLASSES = DISCOUNT, FREEBIE, DONE)
+{150}{}{Você vê um velho com um par de óculos enormes e espalhafatosos. Ele suspira irritado enquanto você olha.}
+
+# 0. LOOK (GLASSES = NOTHING)
+{200}{}{Você vê Renesco, o Rocketman. Enquanto você olha, ele tira os óculos rachados e limpa a única lente boa.}
+{201}{}{Você vê Renesco, o Rocketman. Enquanto você olha, ele tira os óculos rachados e limpa a única lente boa.}
+
+# 1. FLOAT DIALOGUES (WTG)
+{210}{}{Mais uma lente, é só o que eu peço.}
+{211}{}{Malditos óculos!}
+{212}{}{Malditos olhos!}
+{213}{}{Vai COMPRAR alguma coisa?}
+{214}{}{Isto aqui não é sopa dos pobres. Vai COMPRAR alguma coisa?}
+{215}{}{Vou ficar cego se continuar nesse ramo.}
+{216}{}{Vou precisar de mais base de chemtex nove...}
+{217}{}{A procura está aumentando...}
+
+# 2. FLOAT DIALOGUES (WTG)
+{225}{}{Vá pro inferno.}
+{226}{}{Some daqui, ou mando te encherem de tiro até morrer. Duas vezes.}
+{227}{}{SUMA daqui.}
+{228}{}{Fora! Fora! Fora! Fora! Fora!}
+
+# 3. INTRO SPIEL (WTG)
+{235}{}{(O velho empurra os óculos quebrados no nariz e suspira, exasperado.) SIM? O que é que você quer? }
+{236}{}{Anda, homem, desembucha!}
+{237}{}{Anda, mulher, desembucha!}
+{238}{}{Beleleza, já tá saindo... melhor chegar pra trás (Zip.)}
+{239}{}{Beleleza. Precisa abrir sutiã primeiro. Espera (Zip.)}
+{240}{}{Que que eu QUERO? Que que cê TEM?}
+{241}{}{Ficar olhando pra ele um segundo, só pra ter certeza de que é real, e sair andando}
+{242}{}{Quem é você?}
+{243}{}{Olha, tenho um par de óculos, se você quiser.}
+{244}{}{Que tal os óculos?}
+{245}{}{Sabe, tem marcas descafeinadas tão gostosas quanto as de verdade.}
+{246}{}{Cara, estou no lugar errado. Tchau.}
+
+# 4.  RETARD (3, 5)
+{255}{}{(Fica olhando em choque.)}
+{256}{}{...mais um aborto pós-parto num mundo pós-holocausto repleto de crianções idiotas. (Ergue os punhos.) Fora da minha loja! Saia já! E não volte, ouviu?!}
+{257}{}{Mim pede desculpa, pequeno }
+{258}{}{Mim não sabe botar sutiã de volta}
+{259}{}{Não grita com }
+{260}{}{ odeia você! }
+{261}{}{Estou indo, estou indo. Por enquanto.}
+
+# 5.  WHO ARE YOU? (3)
+{270}{}{Eu? Ah, sou só o alegre São Nicolau, seu pateta de crânio deficiente.}
+{271}{}{Eu? Sou o alegre São Nicolau. E VOCÊ deve ser o tal capanga de aluguel imbecil que anda rondando a cidade que nem um cachorro faminto atrás do próprio excremento.}
+{272}{}{Eu? Sou o bom e velho São Nicolau. E VOCÊ deve ser o tal lixo pornô imbecil que só corre atrás de rabo, dotado que nem um cavalo e burro igual.}
+{273}{}{Eu? Sou o bom e velho São Nicolau. E VOCÊ deve ser a tal lasquinha de lixo pornô imbecil que velhos de sobretudo usam pra realizar fantasias masturbatórias.}
+{274}{}{Bom, ainda bem que não preciso me apresentar, então. O que você faz aqui, "Nicolau"?}
+{275}{}{São Nicolau? Quem diabos é esse?}
+{276}{}{Olha, vovô, mais um comentário desses e eu vou usar seus dentes de colar.}
+{277}{}{Olha, vou deixar essa passar... desta vez. Agora, quem é você?}
+{278}{}{Vocabulário impressionante... "Nicolau". Você é daqui?}
+{279}{}{Esquece. Vou embora.}
+
+# 6. WHO ARE YOU? (3, 5)
+{290}{}{(Encara você e bufa.) Meu nome é Renesco. Só me diga o que quer, seu... bom, seja lá o que você for. (Aperta os olhos.) Você tem cara de um daqueles primatas adoradores do sol debaixo dessa tralha toda.}
+{291}{}{Venho de uma aldeia a noroeste. Arroyo.}
+{292}{}{O que você vende aqui?}
+{293}{}{O que eu QUERO? Sei lá. Na maior parte do tempo eu ignoro a minha missão e entro na casa dos outros, fuçando as prateleiras das pessoas... uuuh, que nem aquelas ali!}
+{294}{}{Você tem um vocabulário interessante... Renesco. Você é daqui?}
+{295}{}{Fui.}
+
+# 7. WHAT DO YOU SELL? (6, 36, 42)
+{305}{}{Vendo narcos recreativos, principalmente. É por isso que me deram essa alcunha idiota, "Rocketman". Humpf. Também vendo suprimentos de caravana. PRECISA de alguma coisa ou posso voltar ao que importa?}
+{306}{}{Rocketman, é? Conhece aquele verso da música do Elton John, "Rocket man, burning off the mmmncfnfm there at home"? O que ele está dizendo ali, de verdade?}
+{307}{}{Posso ver o que você tem em estoque?}
+{308}{}{Você vende narcos aqui na LOJA?}
+{309}{}{Quer dizer tipo vender narco pro filho do Wright?}
+{310}{}{Pode voltar ao que estava fazendo.}
+
+# 8. ROCKETMAN/IGNORE QUEST (6, 7, 32, 36)
+{320}{}{(Renesco encara você. Parece estar despindo você mentalmente e depois arrancando seus membros um a um.)}
+{321}{}{Deixa pra lá, então. Eu tinha outras perguntas...}
+{322}{}{Deixa pra lá, então.}
+
+# 9. YOU SELL DRUGS IN THE STORE? (7)
+{330}{}{(Renesco olha para você com nojo.) Sim. Na LOJA. Isto não é o século vinte, em que narco era vendido por baratas de esquina que viviam com medo das autoridades.}
+{331}{}{Bom, então -}
+{332}{}{Mas -}
+{333}{}{Ahn, acho melhor eu -}
+
+# 10. YOU SELL DRUGS IN THE STORE? (9)
+{350}{}{Isto aqui é NEW RENO. Não tem polícia, não tem lei, e tem freguês de sobra que não se importa de comprar veneno na farmácia da esquina. Isso RESPONDE sua pergunta, primata?}
+{351}{}{Todas menos uma: Richard Wright era seu freguês?}
+{352}{}{Tá, tá bom... o que você tem em estoque?}
+{353}{}{Na verdade, eu tinha mais umas perguntas...}
+{354}{}{Mas, como você disse, os narcos são... veneno. Eles matam o espírito. Não lhe incomoda vender isso?}
+{355}{}{Claro que sim. Vou indo.}
+
+# 11. DOES IT BOTHER YOU TO SELL DRUGS IN THE STORE? (10)
+{365}{}{Se me INCOMODA vender pra idiotas, escravagistas, chefões do crime e gente de tribo sem os quais o mundo estaria melhor? Primata, três palavras: saia mais de casa.}
+{366}{}{Certo... posso ver o que você tem em estoque?}
+{367}{}{Tá, tá bom. Olha, eu tinha outras perguntas...}
+{368}{}{Os narcos daqui de New Reno estão indo parar em outros lugares e machucando gente por lá. Isso não lhe preocupa?}
+{369}{}{Vou começar indo embora agora mesmo.}
+
+# 12. YOU SELL DRUGS IN THE STORE 2? (11)
+{375}{}{E daí? O que me importa essa gente?}
+{377}{}{A raça humana sofreu uma tragédia terrível. Agora estamos tentando reconstruir. Vender Jet parece... contraproducente pra essa reconstrução.}
+{378}{}{Bom, tanto faz. Preciso ir agora.}
+
+# 13. SOME OF THE PEOPLE BEING HARMED ARE . . . (12)
+{385}{}{E. Daí. Ninguém está OBRIGANDO esses idiotas a inalar Jet. Ninguém anda por aí socando isso goela abaixo deles!}
+{386}{}{Posso ver -}
+{387}{}{Mas não -}
+{388}{}{Esse é o seu -}
+
+# 14. SOME OF THE PEOPLE BEING HARMED ARE . . . 2 (13)
+{395}{}{Aqueles fuça-pedra cabeça de lampião de Redding SABEM o que estão tomando, então não sinto um milímetro de pena! Por mim, o Jet elimina o lixo humano que devia ter morrido quando as bombas caíram!}
+{396}{}{Ahn, tá. Posso ver seu estoque?}
+{397}{}{Onde fica essa Redding de que você fala? Por que mencionou o lugar?}
+{398}{}{Você falou de Redding especificamente. Por que o Jet é tão comum em Redding?}
+{400}{}{É seu direito pensar assim. Preciso ir agora.}
+
+# 15. REDDING 1 (14)
+{410}{}{Bom, Redding é um... caso especial. Sabe, tem gente em Reno que faz questão de Redding estar bem abastecida. Afinal, provou Jet uma vez, está fisgado. É como eu ganho MINHA vida.}
+{411}{}{Falando nisso, posso ver seu estoque?}
+{412}{}{Quem faz questão de Redding estar bem abastecida? E por quê?}
+{413}{}{Deu pra notar. Olha, eu tinha outras perguntas...}
+{414}{}{Entendi... Preciso ir agora.}
+
+# 16. WHO'S SUPPLYING REDDING? (15)
+{420}{}{Bom, tribal, duvido que você tenha juízo pra notar isso, mas New Reno não produz nada de útil. É que nem um carrapato de pradaria grande e todo iluminado, pousado no meio do deserto. Já Redding, por outro lado...}
+{421}{}{Continue.}
+{422}{}{...PRODUZ uma coisa útil.}
+{423}{}{Já ouvi o bastante.}
+
+# 17. . . . DOES PRODUCE SOMETHING USEFUL (16)
+{430}{}{É a primeira e última vez que vou avisar, tribal: não complete as porcarias das minhas frases. Não gosto de primata espertinho que fala quando devia escutar. Não me admira que vocês ainda usem lança...}
+{431}{}{Nem todos nós. Por exemplo, eu uso uma variedade de armas pra matar gente... deixa eu mostrar.}
+{432}{}{Me perdoe. Por favor, continue.}
+{433}{}{Queime no inferno. Fui. }
+
+# 18. GO ON ABOUT REDDING (16, 17)
+{440}{}{Redding tem uma mão de obra estável que extrai matéria-prima, principalmente ouro. New Reno bem que queria esse ouro. Alguém conclui que é só viciar esses mineiros, e eles são nossos pra vida toda. Entendeu agora?}
+{441}{}{Sim... menos uma coisa: de onde veio o Jet?}
+{442}{}{Quem está tentando viciar todos os mineiros?}
+{443}{}{É, entendi. Olha, eu tinha outras perguntas...}
+{444}{}{Não quero ouvir mais. Preciso ir agora.}
+
+# 19. WHERE DID JET COME FROM? (20)
+{450}{}{(Aponta para Myron.) Por que não pergunta pro seu amiguinho sapo tarado aí? Com certeza ele adoraria contar. (Encara Myron.) Não é, garoto?}
+{451}{}{Temos uma pessoa a agradecer pelo Jet. Já ouviu falar do menino de ouro da Família Mordino, o Myron? Pois o desgraçadinho CRIOU o Jet. O Big Jesus Mordino só avisou todo mundo onde conseguir.}
+{452}{}{Me conta mais sobre o Myron.}
+{453}{}{Existe alguma cura pro Jet?}
+{454}{}{Eu tinha outras perguntas...}
+
+# 20. WHERE DID JET COME FROM? (18)
+{460}{}{O Big Jesus Mordino está canalizando Jet pra Redding. Jogada de poder clássica. Quando o encanamento engrenar de vez, aqueles mineiros já eram.}
+{461}{}{De onde veio o Jet?}
+{463}{}{Entendi. Olha, eu tinha outras perguntas...}
+
+# 21. TALK ABOUT MYRON (19, 24)
+{470}{}{Tarado que nem um sapo, e com a moral de um. Mas é um garoto esperto. QI alto. Desperdiçando o cérebro fabricando narco, isso é certeza absoluta.}
+{471}{}{Onde posso encontrar ele?}
+{472}{}{Entendi. Eu tinha outras perguntas...}
+
+# 22. WHERE CAN I FIND MYRON? (21)
+{480}{}{Os Mordino deixam ele trancado em algum canto. Com guarda pesada, provavelmente. Não sei onde exatamente.}
+{481}{}{Valeu pela informação. Posso ver o que você tem em estoque?}
+
+# 23. ANY CURE FOR JET? (19, 20)
+{490}{}{CURA pra dependência de metanfetamina?! Rá! Só conheço duas: uma é a morte. A outra é se trancar numa jaula por um ano sem Jet e suar até sair do corpo. Humpf. "Cura" uma ova! Que disparate!}
+{492}{}{Deve haver uma cura. Qual é a composição química do Jet?}
+
+# 24. JET COMPOSITON? (23)
+{505}{}{Por que não pergunta pro seu amigo aí? Foi ele que projetou o narco.}
+{506}{}{Eu só vendo o negócio. Perguntaria a um cientista. Ou ao Myron. Foi ele que projetou o narco.}
+
+# 25. TALK ABOUT VILLAGE (6, 42)
+{515}{}{(Renesco encara você em silêncio.)}
+{516}{}{(Renesco encara você de novo, desta vez em silêncio.)}
+{517}{}{Acho que você ia gostar de Arroyo. É uma aldeia tranquila. Tirando as plantas possuídas por maus espíritos... e claro, o Templo das Provações cheio daquelas armadilhas de lança mortais e das formigas gigantes comedoras de gente.}
+{518}{}{Ei, você já ouviu falar de um Gerador do Éden Contido em Kit? Ou do Refúgio 13?}
+{519}{}{Tá, então... vou embora.}
+
+# 26. TALK ABOUT VILLAGE 2 (25)
+{525}{}{(Renesco continua encarando você.)}
+{526}{}{E às vezes a Anciã fica chateada com coisinhas, tipo... he-he... aquela noite em que ignorei meu voto de celibato e saí escondido com Reyna - Cujas - Pernas - Esmagam - Com - a - Força - de - Mil - Cobras pro desfiladeiro de Arroyo...}
+{1526}{}{E às vezes a Anciã fica chateada com coisinhas, tipo... he-he... aquela noite em que ignorei meu voto de castidade e saí escondida com Kor - Que - Troveja - Como - Mil - Garanhões pro desfiladeiro de Arroyo...}
+
+# 27. TALK ABOUT VILLAGE 2 (26)
+{535}{}{(Renesco lança um olhar fulminante.)}
+{536}{}{Parece que foi ontem. O corpo de Reyna brilhava como prata ao luar quando ela se ajoelhou e... ei, quer saber? Você ia gostar da Anciã. Ela tem mais ou menos a sua idade.}
+{1536}{}{Parece que foi ontem. O corpo de Kor ondulava como bronze ao luar quando eu me ajoelhei e... ei, quer saber? Você ia gostar da Anciã. Ela tem mais ou menos a sua idade.}
+
+# 28. WHO ARE YOU? (27)
+{545}{}{(Renesco continua encarando você como se pudesse fazer você sumir só de imaginar com bastante força.)}
+{546}{}{Já falei que Arroyo foi fundada pelo meu antepassado, o sagrado Habitante do Refúgio? Ele fez uma jornada lendária vinda do sul depois de derrotar um grande mal. (Estufa o peito e olha com orgulho pro horizonte.) Agora, *EU* sou quem vai salvar a tribo, a Alma Escolhida pra buscar o sagrado G.E.C.K.!}
+{547}{}{Tá, então, chega de histórias... melhor eu seguir meu caminho. Louvado seja o Refúgio!}
+
+# 29. GECK? (25, 26, 27, 28, 36)
+{555}{}{(A carranca de Renesco desmorona.) }
+{556}{}{G.E.C.K.? De "Gerador do Éden Contido em Kit"? Vem com uma unidade replicadora básica, um leitor de holodisco com títulos selecionados da biblioteca do congresso e uma lanterninha de caneta?}
+{557}{}{Sim, mas isso não importa agora. Ainda não acabei de contar sobre Arroyo.}
+{558}{}{Sim! Minha aldeia está com problemas na lavoura, e o G.E.C.K. é necessário pra recuperá-la. Sabe onde posso achar um?}
+{559}{}{Dizem que ele está selado dentro do Refúgio 13, ou é o que contam as lendas. Conhece esse lugar?}
+{560}{}{Se você não vai ESCUTAR enquanto eu recito as sagradas escrituras, vou embora.}
+{561}{}{Pode ser. Olha, tenho que ir.}
+
+# 30. I HAVEN'T FINISHED TELLING YOU ABOUT ARROYO (29)
+{570}{}{Que se dane sua aldeia atrasada de fumadores de erva, e você junto. Por que um primata como você está atrás de um G.E.C.K.?}
+{571}{}{Arroyo... minha aldeia atrasada de fumadores de erva, como você diz... está com problemas na lavoura. O G.E.C.K. é necessário pra recuperá-la.}
+{572}{}{Dizem que ele está selado dentro do Refúgio 13. Conhece esse lugar?}
+{573}{}{Não estou a fim de contar isso agora. Tchau.}
+
+# 31. GECK NEEDED TO RESTORE VILLAGE (29, 30)
+{580}{}{Hummmmm. Isso ele com certeza faz... fácil. SE você achar um. Nem sei por onde se começaria a procurar. NRC ou Vault City, talvez, mas duvido que tenham um... ainda assim...}
+{581}{}{Ainda assim...?}
+
+# 32. GECK NEEDED TO RESTORE VILLAGE (31)
+{590}{}{Ainda assim, aqueles desgraçados metidos a santos talvez possam apontar uma direção. Se falarem devagar e usarem palavras curtas...}
+{591}{}{NRC ou Vault City, você diz? Vou em busca desses lugares e perguntar aos aldeões sobre o G.E.C.K. Valeu.}
+{592}{}{Por que o G.E.C.K. não estaria no sagrado Refúgio 13? As escrituras DIZEM que o G.E.C.K. está selado dentro do sagrado Refúgio 13.}
+{593}{}{Muito engraçado. Eu tinha outras perguntas...}
+{594}{}{Tá, então... vou lá conferir. Valeu.}
+
+# 33. GECK NEEDED TO RESTORE VILLAGE (X)
+{600}{}{Claro que não, primata. Já ouvi falar de refúgios, é verdade, mas não do Refúgio 13. O mais perto disso é Vault City, a nordeste... e se esses janotas aristocráticos já moraram num Refúgio, com certeza não moram mais lá.}
+{601}{}{Vault City, você diz? Vou em busca dessa Vault City e perguntar aos aldeões sobre o G.E.C.K. Valeu, Renesco. Louvado seja o Refúgio! }
+{602}{}{"Refúgios"? Existe mais de um Refúgio?}
+{603}{}{Hmmm. Eu tinha outras perguntas...}
+
+# 34. THANKS (32, 33, 35)
+{610}{}{Se vai pra Vault City, não me agradeça, primata. Você está melhor em New Reno. Pelo menos quem tira suas medidas pro caixão é honesto quanto a isso.}
+{611}{}{Tá, então... estou a caminho de Vault City. Louvado seja o Refúgio! }
+{612}{}{Entendi. Valeu pelo aviso. }
+
+# 35. MORE THAN ONE VAULT? (33)
+{620}{}{Por que você acha que se chama Refúgio TREZE, arremessador de lança? O quê, sua tribo tinha cérebro de menos ou vocês fazem lobotomia ritual pra expurgar a vozinha da razão que fala na cabeça?}
+{623}{}{É, lá vem você me adoçando de novo. Valeu... pela informação, pelo menos. }
+
+# 36. YOUR VOCABULARY IS IMPRESSIVE (6, 42)
+{630}{}{O passado dos outros não é um assunto inteligente aqui em New Reno. Agora, o que é que você quer?}
+{632}{}{Você parece um homem instruído. Já ouviu falar de um G.E.C.K. ou de um lugar chamado Refúgio 13?}
+{634}{}{Nada, deixa pra lá. }
+
+# 37. GLASSES (3, 42)
+{640}{}{(Renesco arranca os óculos da sua mão e os põe. Os olhos dele se arregalam.) Santa Reno! Então é ESSA a cara da porcaria da loja. (Franze a testa.) Que bagunça... e o que é aquilo nas prateleiras? Parece bosta de brahmin.}
+{641}{}{De nada...}
+{642}{}{Aproveite. }
+
+# 38. YOU'RE WELCOME (37)
+{650}{}{Humpf! Eu... hmmm... ahn... onde você arranjou isso?}
+{651}{}{Bom, tinha um escorpiãozinho radioativo, sabe, e tinha um cientista que estava treinando ele, e... quer saber? Nem eu acredito. Só fica com eles, tá?}
+{652}{}{Digamos que eu achei. Por aí.}
+
+# 39. YOU'RE WELCOME 2 (37)
+{660}{}{Ei! Peraí um minutinho! Onde você arranjou isso?}
+{661}{}{Bom, tinha um escorpiãozinho radioativo, sabe, e tinha um cientista que estava treinando ele, e... quer saber? Nem eu acredito. Só fica com eles, tá?}
+
+# 40. I GOT THEM (38, 39)
+{670}{}{Bom, eu... hmnnn... estou... eh, agradecido. Achei que ia ter que aguentar aquela armação quebrada pelo resto da vida. Se eu puder fazer algo por você, me avise... e, ahn, vou PENSAR no caso.}
+{671}{}{Que tal um desconto?}
+{672}{}{Deixa pra lá... olha, só use com saúde, tá? Eu tinha outras perguntas...}
+{673}{}{Um dia - e esse dia pode nunca chegar - eu vou pedir que você me faça um serviço. Mas até lá, aceite esses óculos como presente no dia do casamento da minha filha. }
+
+# 41. DISCOUNT (40)
+{680}{}{Ehhh...}
+{681}{}{Errr...}
+{682}{}{Bom...}
+{683}{}{Tá bom! Tá bom! Dou um desconto! Humpff.}
+{684}{}{Vai. Só um descontinho. Vai...}
+{687}{}{Ótimo! Vamos ver o que você tem, "parceiro".}
+{688}{}{Excelente! Olha, eu tinha outras perguntas...}
+{689}{}{Volto mais tarde pra comprar. }
+
+# 42. QUESTIONS? (8, 10, 11, 14, 15, 18, 19, 20, 21, 22, 23, 24, 32, 33, 41, 49, 50, 51, 54, 55, 57, 65, 66, 67, 68, 71, 72, 73, 74, 75)
+{700}{}{Seja rápido.}
+{701}{}{Olhe, sou um homem ocupado...}
+{702}{}{E então? Desembucha de uma vez!}
+{703}{}{Sim?}
+{704}{}{Já lhe falei da minha aldeia, Arroyo?}
+{706}{}{Você vendeu Jet pro Richard Wright?}
+{707}{}{Vim recolher o tributo do Sr. Salvatore.}
+{710}{}{Estou procurando umas peças de mina pra Broken Hills...}
+{711}{}{Você tem um vocabulário interessante... você é daqui?}
+{712}{}{Deixa pra lá. }
+
+# 43.  TOOLS: SO? (3, 42)
+{725}{}{(Aperta os olhos.) E daí?}
+{726}{}{Bom, preciso das peças pra consertar o purificador de ar da mina deles. Me disseram que você podia me ajudar.}
+{727}{}{Bom, preciso das peças pra consertar o purificador de ar da mina deles. O Zaius me mandou. Ele disse, ahn... disse... ahn... merda.}
+{728}{}{Bom, preciso das peças pra consertar o purificador de ar da mina deles. O Zaius me mandou. Ele disse: "O canário bateu as botas."}
+
+# 44.  TOOLS: SURE. HERE'S SOME MONEY (43)
+{735}{}{Sim, por acaso tenho umas peças que podem consertar o purificador de ar. 100 dólares.}
+{736}{}{Fico com elas. Aqui está.}
+{737}{}{Que tal cinquenta dólares?}
+{738}{}{Ahn, não tenho cem aqui... volto depois com o dinheiro. }
+
+# 45.  200 OR NOTHING (3, 42, 44)
+{745}{}{Inflação devido à irritação gerencial com pechincheiros. 200 ou nada.}
+{746}{}{(Franze a testa.) 200 ou nada.}
+{747}{}{Duzentos?! Você falou CEM um segundo atrás!}
+{748}{}{Ahn, fico com elas. Aqui está.}
+{749}{}{Ahn, não tenho duzentos aqui... volto depois com o dinheiro. }
+
+# 46.  HE SAID: SHIT (43)
+{755}{}{Duvido MUITO que ele tenha dito isso. Não foi "O canário bateu as botas", foi?}
+{756}{}{Bom, foi.}
+
+# 47.  HE SAID: AND . . . (43, 46)
+{760}{}{E...?}
+{761}{}{"E?"}
+
+# 48.  SECOND PART? (47)
+{765}{}{E a SEGUNDA parte era...?}
+{766}{}{"Segunda parte"? Ele não falou nada de SEGUNDA parte. Aquele filho da mãe desgraç -!}
+
+# 49.  HE DIDN'T?! THAT BASTARD! (44, 45)
+{769}{}{Só estava testando. Não existe segunda parte. Bom, se o Zaius mandou você, SUPONHO que tenho umas peças sobrando. }
+{770}{}{Aqui está. Não derrube.}
+{771}{}{Valeu. Eu tinha outras perguntas...}
+{772}{}{Ahn, valeu. }
+
+# 50. YOU SELL DRUGS TO WRIGHT'S SON? (7, 10, 42)
+{780}{}{Nem TENTE jogar essa acusação em cima de mim. Quer saber quem foi, pergunte pro Tweedledum e pro Tweedledumber se eles continuam vendendo Jet batizado com arsênico.}
+{781}{}{"Tweedledum" e "Tweedledumber"? Quem são esses?}
+{782}{}{O Jules mandou perguntar a você. Diz que você vende porcaria.}
+{783}{}{O Jagged Jimmy mandou perguntar a você. Diz que você vende porcaria.}
+{784}{}{Os dois mandaram perguntar a VOCÊ sobre isso. Dizem que você vende porcaria.}
+{785}{}{Não acho que foi arsênico... mas acho, SIM, que ele foi envenenado.}
+{786}{}{Pode me dizer alguma coisa sobre este cartucho de Jet vazio?}
+{788}{}{Então vou perguntar pra eles. }
+
+# 51. WHO ARE THEY? (50)
+{795}{}{Aquele abutre do Jules e aquele patife mentiroso do "Jagged Jimmy". O Jules vive empoleirado perto da entrada da cidade procurando visitante desinformado pra depenar, e o Jimmy vende na 2nd Street pro resto do gado de Reno.}
+{798}{}{Disseram pra perguntar a você. Dizem que você vende porcaria. Porcaria que mata gente.}
+{800}{}{Então vou falar com eles. }
+
+# 52. THEY SAID ASK YOU. (51)
+{805}{}{Olha, primata... você nem SABE do que está tagarelando.}
+{806}{}{Ah, acho que eu -}
+{807}{}{Ah, é? Então por que não -}
+{808}{}{Deixa pra lá. Eu tinha outras pergun -}
+{809}{}{Olha, melhor eu ir ind -}
+
+# 53. THEY SAID ASK YOU 2. (52)
+{815}{}{ABRA a boca de novo, e que um SUSSURRO, que uma INSINUAÇÃO chegue no Sr. Wright de que eu... ou você... possamos ter tido alguma coisa a ver com a overdose do menino, e nossa vida não vale bosta de brahmin. Se ISSO acontecer --}
+{816}{}{Ah? Então você -}
+{817}{}{Eu?! Agora espere só um -}
+
+# 54. THEY SAID ASK YOU 3. (53)
+{825}{}{Se ISSO acontecer, seu MERDA de tribo, eu JURO que você morre antes de mim. Agora... pela ÚLTIMA vez, aquele garoto nunca comprou MERDA nenhuma de mim, entendeu? Nunca mais DIGA o nome dele aqui dentro, ou Deus me ajude...}
+{826}{}{O JULES diz que não vendeu pro garoto. O JIMMY diz que não vendeu pro garoto. VOCÊ diz que não vendeu pra ele. Um de vocês está mentindo.}
+{827}{}{O JULES diz que não vendeu pro garoto. O JIMMY diz que não vendeu pro garoto. VOCÊ diz que não vendeu pra ele. Ou vocês todos estão mentindo, ou... outra pessoa é responsável.}
+{828}{}{Pode me contar mais alguma coisa sobre o Richard Wright? Com quem ele andava que possa ter usado narco?}
+{829}{}{Tá bom... olha, eu tinha outras perguntas...}
+{830}{}{Tá, tá... estou indo. }
+
+# 55. THEY SAID THEY DON'T KNOW. (54)
+{835}{}{Essa é fácil. Um daqueles dois vira-latas está mentindo pra salvar o próprio rabo. Os dois juntos vendem 90% do Jet de Reno, e é o único lugar de onde o "garoto" de quem falamos podia ter arranjado.}
+{836}{}{Ou alguém que comprou de um de vocês três. Quem foram seus fregueses no mês passado que podem ter tido contato com... a vítima?}
+{837}{}{Pode me contar mais alguma coisa sobre o Richard Wright? Ele andava com mais alguém que possa ter usado narco?}
+{838}{}{Entendi... Eu tinha outras perguntas...}
+{839}{}{Estou indo. }
+
+# 56. THEY SAID ASK YOU. (55)
+{845}{}{Seu desgraçado BURRO. }
+{846}{}{Sua vadia BURRA. }
+{847}{}{Eu MANDEI não falar o nome dele aqui dentro. Fora! Se eu vir você de novo, ATIRO PRA MATAR. Se o Sr. Wright vier atrás de mim, achando que matei o menino dele, VOCÊ morre primeiro.}
+{848}{}{Não me ameace, velho...}
+{849}{}{Opa. Estou indo. }
+
+# 57. KILLER REVEALED! . . . (55)
+{855}{}{Não faço IDEIA. Eu não conhecia o menino, então não conheço os amigos NEM os hábitos dele. O único que podia dizer com certeza está ocupado demais sendo defunto em Golgotha pra contar.}
+{856}{}{Golgotha?}
+{858}{}{Talvez eu faça isso. Tchau. }
+
+# 58. TRIBUTE (3, 42)
+{865}{}{Então perdeu a viagem. Eu PAGUEI o "tributo" do Sr. Salvatore *duas semanas atrás,* conforme o cronograma. Não sei quem você é, nem o que acha que está fazendo, mas não vai tirar uma ficha furada de mim. Suma.}
+{866}{}{Olha, vovô. Para de me dar trabalho. Solta as fichas, ou vai soltar sangue pela boca.}
+{867}{}{Sou quem representa o Sr. Salvatore. Você vai me dar o tributo que pedi, e vai ser agora.}
+{868}{}{Vou conferir o cronograma com o Sr. Salvatore e volto. }
+
+# 59. TRIBUTE 2 (58)
+{875}{}{Ficou surdo, moleque? }
+{876}{}{Ficou surda, menina? }
+{877}{}{EU DISSE QUE EU. JÁ. PAGUEI. O. TRIBUTO. *Duas semanas atrás.* Se você viesse mesmo da parte do Salvatore, saberia disso. Agora some!}
+{878}{}{Olha. Última vez: passa as fichas.}
+{879}{}{Quem perdeu a audição foi você. Represento o Sr. Salvatore, e você vai pagar o tributo.}
+{880}{}{Eu avisei, vovô. Pelo jeito vai ser do jeito difícil. Hora de morrer.}
+{881}{}{Vou confirmar o tributo com o Sr. Salvatore e volto. }
+
+# 60. SPEECH SUCCESS (59)
+{890}{}{Prove que vem do Salvatore que eu PENSO em dar as fichas. Senão, não leva porra nenhuma.}
+{891}{}{Não preciso provar nada. Represento o homem, e é tudo o que você precisa saber.}
+{892}{}{O quê, acha que essa pistola laser é só de enfeite?}
+{893}{}{Se não me der o tributo em cinco segundos, eu VOU matar você.}
+
+# 61. SPEECH FAILURE (59, 60)
+{900}{}{Saia já daqui, capanga de meia-tigela! Apareça aqui de novo que eu mesmo atiro em você!}
+{901}{}{Eu avisei. Hora de morrer.}
+
+# 62. SHOW OFFICIAL, CAN'T PAY (3, 42, 60)
+{910}{}{Humpf. Não importa, não posso pagar. A última coleta quase me quebrou.}
+{911}{}{Isso não é problema meu. Você vai me arranjar o dinheiro agora. O Sr. Salvatore não quer ouvir desculpas.}
+
+# 63. GIVE ME MONEY EVEN THOUGH YOU CAN'T PAY (62)
+{920}{}{Me ameaçar não vai adiantar. O Sr. Salvatore quer o dinheiro dele. Eu não tenho. Ele vai ficar bravo comigo, mas vai ficar bravo com você também. O Salvatore não GOSTA de quem deixa ele na mão... é melhor pensar em algo rápido.}
+{921}{}{Já pensei. Eu pago sua parte deste período. Em troca, você me dá um desconto na sua loja.}
+{924}{}{Vou tentar pensar em algo... Volto depois.}
+
+# 64. IN EXCHANGE FOR FREE ACCESS TO YOUR STORE (63)
+{930}{}{Agora espere aí, seu neandertal...}
+{931}{}{Não vou mais discutir com você. Minha paciência acabou. São essas as minhas condições.}
+
+# 65. THOSE ARE MY TERMS (64)
+{940}{}{Eu... olhe, veja... hmmmm... está bem, então. Você ganha um... "desconto".}
+{941}{}{Deixa eu ver seu estoque. Vou fazer minhas "compras" agora.}
+{943}{}{Não quero nada agora, mas não se preocupe, eu volto. }
+
+# 66. HOW'S THE GLASSES (64)
+{950}{}{(Cruza os braços.) Satisfatório. Se está esperando uma esmola por bancar o bom samaritano, está REDONDAMENTE enganado. Agora... o que você quer?}
+{951}{}{Maldito seja o Destroçador ou o diretor de marketing que pariu você! Você QUER alguma coisa?! Tome! TOME! Pegue ISTO! Pegue TUDO o que eu tenho! Qualquer coisa pra você ME DEIXAR EM PAZ!}
+{952}{}{Deixa eu ver seu estoque.}
+{953}{}{Eu tinha umas perguntas...}
+{955}{}{Que diabos É isso...? }
+
+# 67. POISONED (50)
+{960}{}{Envenenado? Do que você está tagarelando?}
+{961}{}{O estado do corpo batia com envenenamento por Escorpião Radioativo. Acho que ele morreu porque o Jet estava envenenado, NÃO por overdose.}
+{962}{}{Achei um cartucho de Jet vazio no quarto dele. Tinha traços de veneno de Escorpião Radioativo.}
+{963}{}{Deixa pra lá. Eu tinha outras perguntas...}
+{964}{}{Esquece. Preciso ir agora. }
+
+# 68. POISONED 2 (67, 73, 74)
+{970}{}{Escorpião Radioativo...? (Renesco congela de repente, como se lembrasse de alguma coisa.)}
+{971}{}{Seu filho da puta. Você *envenenou* o garoto, não foi?}
+{972}{}{Você sabe alguma coisa sobre isso, não sabe?}
+
+# 69. POISONED 3 (68)
+{980}{}{Opa! Agora espere só um minuto...!}
+{981}{}{Não brinca comigo, Renesco! Tente escorregar dessa que você vai fazer companhia ao Richard. Entendeu?}
+{982}{}{Chega. Eu e o Sr. Wright vamos ter uma conversinha. Passar bem, Renesco... ou devo dizer "adeus"?}
+
+# 70. POISONED 4 (69)
+{990}{}{Espere um minuto! Olhe... eu não VENDI aquilo pro garoto! Ele nunca comprou NADA de mim! Me... PEDIRAM pra fazer um Jet batizado com veneno de Escorpião Radioativo, mas... mas eu NÃO vendi pro garoto!}
+{991}{}{PEDIRAM pra você fazer Jet envenenado? Pra quem?}
+{992}{}{Pra quem você VENDEU?}
+
+# 71. POISONED 5 (70)
+{995}{}{Os Salvatore encomendaram -- disseram que era um... "pedido especial". Eu não sabia que iam dar pro menino Wright. Você TEM que acreditar em mim... eu não enveneno criança!}
+{996}{}{Só adulto, é, Renesco? Seu filho da puta desgraçado...}
+{997}{}{POR QUE você envenenou o Jet? Devia saber que iam matar alguém com aquilo.}
+{998}{}{Tá, tá bom, acredito em você. Eu tinha outras perguntas...}
+{999}{}{Cala a boca. Olha, eu tinha outras perguntas...}
+{1000}{}{Os Salvatore, é? Acho que o Sr. Wright vai querer saber disso. }
+
+# 72. RESPONSE (71)
+{1005}{}{Os Salvatore são DONOS de mim, são DONOS deste lugar, e quando querem alguma coisa, eu dou, ou me matam e botam outro no lugar. Nunca quis fazer mal àquele menino.}
+{1007}{}{Cala a boca. Olha, eu tinha outras perguntas pra você...}
+{1008}{}{É, com certeza você tinha as melhores intenções enquanto batizava aquele Jet com veneno. Adeus, Renesco.}
+{1009}{}{Até mais, Renesco. }
+
+# 73. JET CANISTER (50)
+{1020}{}{Está vazio. É um cartucho de Jet igual às centenas de outros espalhados por New Reno. Posso ajudar em mais alguma coisa?}
+{1021}{}{Isto aqui é seu?}
+{1022}{}{Sabe alguma coisa sobre os traços de veneno de Escorpião Radioativo neste cartucho?}
+{1023}{}{É, eu tinha outras perguntas...}
+
+# 74. JET CANISTER (73)
+{1030}{}{Não. Posso ajudar em MAIS alguma coisa?}
+{1033}{}{Não. Tchau. }
+
+# 75. GOLGOTHA? (57)
+{1040}{}{Golgotha? Vala comum ao sul, fora da cidade. Siga o fedor... o OUTRO, não o seu.}
+{1041}{}{Ah. Eu tinha outras perguntas...}
+{1042}{}{Continue com esse papinho doce, Renesco, e vai morrer bem devagar. }
+{1043}{}{VALEU, Renesco. }
+
+{2000}{}{Você expôs o envolvimento de Renesco na morte de Richard Wright.}
+
+# END LINES
+{5257}{}{ é tão grande. Mim vai agora }
+{5259}{}{ não grita POR QUE VOCÊ FICA GRITANDO TÁ PARANDO DE GRITAR }
+{6259}{}{ MATAR VOCÊ}
+{5260}{}{...*snif*... vai chamar irmão grande pra te bater, velho! Depois a gente toma sorvete e... *snif*... BOLO e uma festona com palhaços e...}

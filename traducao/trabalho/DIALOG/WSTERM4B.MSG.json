@@ -1,0 +1,488 @@
+{
+ "arquivo": "DIALOG/WSTERM4B.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A computer terminal",
+   "pt": "Um terminal de computador"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Controls the Vault-Tec organ extraction unit",
+   "pt": "Controla a unidade de extração de órgãos da Vault-Tec"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You are unable to read what's on the monitor.",
+   "pt": "Você não consegue ler o que está no monitor."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Welcome to Vault-Tec's state-of-the-art organ extraction apparatus. To operate, please place donor in operating room, turn dial to appropriate species, and select organ to be extracted.",
+   "pt": "Boas-vindas ao aparelho de extração de órgãos de última geração da Vault-Tec. Para operar, coloque o doador na sala de cirurgia, gire o seletor para a espécie adequada e escolha o órgão a ser extraído."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Select Species",
+   "pt": "Selecionar Espécie"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Select Organ",
+   "pt": "Selecionar Órgão"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Arg!",
+   "pt": "Argh!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The dial has the following animals listed:\r\n                         Canine\r\n                                                                   Feline\r\n                                                               Road Runner\r\n                                                        Rodent\r\n                                                                 Human (scratched onto console)",
+   "pt": "O seletor lista os seguintes animais:\r\n                         Canino\r\n                                                                   Felino\r\n                                                               Papa-Léguas\r\n                                                        Roedor\r\n                                                                 Humano (riscado no console)"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Select Canine",
+   "pt": "Selecionar Canino"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Select Feline",
+   "pt": "Selecionar Felino"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Select Road Runner",
+   "pt": "Selecionar Papa-Léguas"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Select Rodent",
+   "pt": "Selecionar Roedor"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Select Human",
+   "pt": "Selecionar Humano"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Scratch a new name onto console.",
+   "pt": "Riscar um nome novo no console."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "[You pick up a scrap piece of metal and ponder on what to scratch onto the console.]",
+   "pt": "[Você pega um pedaço de sucata de metal e pensa no que riscar no console.]"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Carve the word Mutant onto console.",
+   "pt": "Riscar a palavra Mutante no console."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Carve the word Deathclaw onto console.",
+   "pt": "Riscar a palavra Destroçador no console."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Current Selection:",
+   "pt": "Seleção Atual:"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Species: ",
+   "pt": "Espécie: "
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Organ: ",
+   "pt": "Órgão: "
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Select Species",
+   "pt": "Selecionar Espécie"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Select Organ",
+   "pt": "Selecionar Órgão"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Proceed with extraction.",
+   "pt": "Prosseguir com a extração."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "The dial has the following organs listed:\r\n                          Heart\r\n                                                                  Brain\r\n                                                                    Kidney\r\n                                                                  Liver\r\n                                                                 Lung\r\n                                                                 Appendix\r\n                                                              Colon (Scratched in)",
+   "pt": "O seletor lista os seguintes órgãos:\r\n                          Coração\r\n                                                                  Cérebro\r\n                                                                    Rim\r\n                                                                  Fígado\r\n                                                                 Pulmão\r\n                                                                 Apêndice\r\n                                                              Cólon (riscado)"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Select Heart",
+   "pt": "Selecionar Coração"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Select Brain",
+   "pt": "Selecionar Cérebro"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Select Kidney",
+   "pt": "Selecionar Rim"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Select Liver",
+   "pt": "Selecionar Fígado"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Select Lung",
+   "pt": "Selecionar Pulmão"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Select Appendix",
+   "pt": "Selecionar Apêndice"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Select Colon",
+   "pt": "Selecionar Cólon"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Donor subject is not present in extraction room.",
+   "pt": "O indivíduo doador não está na sala de extração."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Extraction failed",
+   "pt": "Extração falhou"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Extraction completed",
+   "pt": "Extração concluída"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Extraction completed\r\n                                           Thank you for using Vault-Tec. Please see our catalog for our complete line of Vault-Tec products.",
+   "pt": "Extração concluída\r\n                                           Agradecemos por usar a Vault-Tec. Consulte o nosso catálogo com a linha completa de produtos Vault-Tec."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 54,
+   "n": 170,
+   "som": "",
+   "en": "Human",
+   "pt": "Humano"
+  },
+  {
+   "i": 55,
+   "n": 171,
+   "som": "",
+   "en": "Canine",
+   "pt": "Canino"
+  },
+  {
+   "i": 56,
+   "n": 172,
+   "som": "",
+   "en": "Feline",
+   "pt": "Felino"
+  },
+  {
+   "i": 57,
+   "n": 173,
+   "som": "",
+   "en": "Road Runner",
+   "pt": "Papa-Léguas"
+  },
+  {
+   "i": 58,
+   "n": 174,
+   "som": "",
+   "en": "Rodent",
+   "pt": "Roedor"
+  },
+  {
+   "i": 59,
+   "n": 175,
+   "som": "",
+   "en": "Mutant",
+   "pt": "Mutante"
+  },
+  {
+   "i": 60,
+   "n": 176,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 61,
+   "n": 180,
+   "som": "",
+   "en": "Brain",
+   "pt": "Cérebro"
+  },
+  {
+   "i": 62,
+   "n": 181,
+   "som": "",
+   "en": "Heart",
+   "pt": "Coração"
+  },
+  {
+   "i": 63,
+   "n": 182,
+   "som": "",
+   "en": "Kidney",
+   "pt": "Rim"
+  },
+  {
+   "i": 64,
+   "n": 183,
+   "som": "",
+   "en": "Liver",
+   "pt": "Fígado"
+  },
+  {
+   "i": 65,
+   "n": 184,
+   "som": "",
+   "en": "Lung",
+   "pt": "Pulmão"
+  },
+  {
+   "i": 66,
+   "n": 185,
+   "som": "",
+   "en": "Appendix",
+   "pt": "Apêndice"
+  },
+  {
+   "i": 67,
+   "n": 186,
+   "som": "",
+   "en": "Colon",
+   "pt": "Cólon"
+  },
+  {
+   "i": 68,
+   "n": 200,
+   "som": "",
+   "en": " is unable to read what's on the monitor.",
+   "pt": " não consegue ler o que está no monitor."
+  }
+ ]
+}

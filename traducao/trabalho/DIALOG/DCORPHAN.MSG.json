@@ -1,0 +1,383 @@
+{
+ "arquivo": "DIALOG/DCORPHAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a child.",
+   "pt": "Você vê uma criança."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a small orphan child.",
+   "pt": "Você vê uma criancinha órfã."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "Spare change?",
+   "pt": "Tem um trocado?"
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 4,
+   "n": 202,
+   "som": "",
+   "en": "I'm not doin' anythin'!",
+   "pt": "Não tô fazendo nada!"
+  },
+  {
+   "i": 5,
+   "n": 210,
+   "som": "",
+   "en": "This is Tubby's place.",
+   "pt": "Aqui é a loja do Tubby."
+  },
+  {
+   "i": 6,
+   "n": 211,
+   "som": "",
+   "en": "Tubby sells bad things.",
+   "pt": "O Tubby vende coisa ruim."
+  },
+  {
+   "i": 7,
+   "n": 212,
+   "som": "",
+   "en": "Tubby's not very nice.",
+   "pt": "O Tubby não é muito legal."
+  },
+  {
+   "i": 8,
+   "n": 213,
+   "som": "",
+   "en": "Tubby smells funny.",
+   "pt": "O Tubby tem um cheiro esquisito."
+  },
+  {
+   "i": 9,
+   "n": 220,
+   "som": "",
+   "en": "This is Flick's shop.",
+   "pt": "Aqui é a loja do Flick."
+  },
+  {
+   "i": 10,
+   "n": 221,
+   "som": "",
+   "en": "Flick is nice.",
+   "pt": "O Flick é legal."
+  },
+  {
+   "i": 11,
+   "n": 222,
+   "som": "",
+   "en": "Flick sells a lot of different stuff.",
+   "pt": "O Flick vende um monte de coisa diferente."
+  },
+  {
+   "i": 12,
+   "n": 223,
+   "som": "",
+   "en": "Don't forget to say hi to Flick.",
+   "pt": "Não esquece de dar um oi pro Flick."
+  },
+  {
+   "i": 13,
+   "n": 230,
+   "som": "",
+   "en": "This is Frankie's place.",
+   "pt": "Aqui é o bar do Frankie."
+  },
+  {
+   "i": 14,
+   "n": 231,
+   "som": "",
+   "en": "You a friend of Frankie?",
+   "pt": "Você é amizade do Frankie?"
+  },
+  {
+   "i": 15,
+   "n": 232,
+   "som": "",
+   "en": "This place smells yucky.",
+   "pt": "Esse lugar tem um cheiro nojento."
+  },
+  {
+   "i": 16,
+   "n": 233,
+   "som": "",
+   "en": "Frankie's drinks are expensive… so I hear.",
+   "pt": "As bebidas do Frankie são caras... pelo que ouvi."
+  },
+  {
+   "i": 17,
+   "n": 240,
+   "som": "",
+   "en": "Becky's so nice.",
+   "pt": "A Becky é tão boazinha."
+  },
+  {
+   "i": 18,
+   "n": 241,
+   "som": "",
+   "en": "This is Rebecca's place.",
+   "pt": "Aqui é o bar da Rebecca."
+  },
+  {
+   "i": 19,
+   "n": 242,
+   "som": "",
+   "en": "Becky has the best prices on drinks… so I've heard.",
+   "pt": "A Becky tem o melhor preço de bebida... pelo que ouvi."
+  },
+  {
+   "i": 20,
+   "n": 243,
+   "som": "",
+   "en": "Rebecca won't let me play her games.",
+   "pt": "A Rebecca não deixa eu brincar nos jogos dela."
+  },
+  {
+   "i": 21,
+   "n": 244,
+   "som": "",
+   "en": "Becky's so pretty.",
+   "pt": "A Becky é tão bonita."
+  },
+  {
+   "i": 22,
+   "n": 245,
+   "som": "",
+   "en": "Have you met Rebecca? I wish she was my mom.",
+   "pt": "Você já conheceu a Rebecca? Queria que ela fosse minha mãe."
+  },
+  {
+   "i": 23,
+   "n": 250,
+   "som": "",
+   "en": "Hey, lady, got any spare change?",
+   "pt": "Ei, moça, tem um trocado sobrando?"
+  },
+  {
+   "i": 24,
+   "n": 251,
+   "som": "",
+   "en": "Hey, mister, got any spare change?",
+   "pt": "Ei, moço, tem um trocado sobrando?"
+  },
+  {
+   "i": 25,
+   "n": 270,
+   "som": "",
+   "en": "You just gonna stand there or go in?",
+   "pt": "Vai ficar aí fora ou vai entrar?"
+  },
+  {
+   "i": 26,
+   "n": 271,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 27,
+   "n": 272,
+   "som": "",
+   "en": "I'm hungry.",
+   "pt": "Tô com fome."
+  },
+  {
+   "i": 28,
+   "n": 273,
+   "som": "",
+   "en": "Hey, you! Tubby's is always open. Come on over.",
+   "pt": "Ei! A loja do Tubby tá sempre aberta. Chega mais."
+  },
+  {
+   "i": 29,
+   "n": 280,
+   "som": "",
+   "en": "You goin' in or what??",
+   "pt": "Vai entrar ou o quê??"
+  },
+  {
+   "i": 30,
+   "n": 281,
+   "som": "",
+   "en": "Come check Flicks' place out.",
+   "pt": "Vem ver a loja do Flick."
+  },
+  {
+   "i": 31,
+   "n": 282,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 32,
+   "n": 283,
+   "som": "",
+   "en": "Hey, you over there! Check out Flick's shop.",
+   "pt": "Ei, você aí! Dá uma olhada na loja do Flick."
+  },
+  {
+   "i": 33,
+   "n": 290,
+   "som": "",
+   "en": "Well, you goin' in?",
+   "pt": "Então, vai entrar?"
+  },
+  {
+   "i": 34,
+   "n": 291,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 35,
+   "n": 292,
+   "som": "",
+   "en": "Don't do that.",
+   "pt": "Não faz isso."
+  },
+  {
+   "i": 36,
+   "n": 293,
+   "som": "",
+   "en": "Hey! Frankie's got great stuff.",
+   "pt": "Ei! O Frankie tem coisa ótima."
+  },
+  {
+   "i": 37,
+   "n": 300,
+   "som": "",
+   "en": "You should go in, Beck's very nice.",
+   "pt": "Você devia entrar, a Beck é muito legal."
+  },
+  {
+   "i": 38,
+   "n": 301,
+   "som": "",
+   "en": "I'm keepin' watch.",
+   "pt": "Tô de vigia."
+  },
+  {
+   "i": 39,
+   "n": 302,
+   "som": "",
+   "en": "Wow, you're pretty.",
+   "pt": "Nossa, que lindeza."
+  },
+  {
+   "i": 40,
+   "n": 303,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 41,
+   "n": 304,
+   "som": "",
+   "en": "What's your name?",
+   "pt": "Qual é o seu nome?"
+  },
+  {
+   "i": 42,
+   "n": 305,
+   "som": "",
+   "en": "Becky would like you.",
+   "pt": "A Becky ia gostar de você."
+  },
+  {
+   "i": 43,
+   "n": 306,
+   "som": "",
+   "en": "Hey! Come check out Becky's.",
+   "pt": "Ei! Vem conhecer o bar da Becky."
+  },
+  {
+   "i": 44,
+   "n": 310,
+   "som": "",
+   "en": "Ahhhh! Leave me alone.",
+   "pt": "Ahhhh! Me deixa em paz."
+  },
+  {
+   "i": 45,
+   "n": 311,
+   "som": "",
+   "en": "Help, I'm being repressed!",
+   "pt": "Socorro, tão me reprimindo!"
+  },
+  {
+   "i": 46,
+   "n": 312,
+   "som": "",
+   "en": "Now we see the violence inherent in the system.",
+   "pt": "Agora vemos a violência inerente ao sistema."
+  },
+  {
+   "i": 47,
+   "n": 313,
+   "som": "",
+   "en": "I didn't do nuthin'",
+   "pt": "Não fiz nada"
+  },
+  {
+   "i": 48,
+   "n": 314,
+   "som": "",
+   "en": "Ahhhh!",
+   "pt": "Ahhhh!"
+  },
+  {
+   "i": 49,
+   "n": 315,
+   "som": "",
+   "en": "Missed me.",
+   "pt": "Errou."
+  },
+  {
+   "i": 50,
+   "n": 316,
+   "som": "",
+   "en": "You're it.",
+   "pt": "Tá com você."
+  },
+  {
+   "i": 51,
+   "n": 317,
+   "som": "",
+   "en": "Don't!",
+   "pt": "Não!"
+  },
+  {
+   "i": 52,
+   "n": 318,
+   "som": "",
+   "en": "Stop it.",
+   "pt": "Para com isso."
+  },
+  {
+   "i": 53,
+   "n": 319,
+   "som": "",
+   "en": "I didn't do anythin' to you!",
+   "pt": "Não fiz nada contra você!"
+  }
+ ]
+}

@@ -1,0 +1,2287 @@
+{
+ "arquivo": "DIALOG/NEWR1.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Welcome to New Reno, the biggest little town in the world. Trashcan fires\r\n and neon signs bathe the city in a hellish glow.",
+   "pt": "Boas-vindas a New Reno, a maior cidadezinha do mundo. Fogueiras em latões e letreiros de neon banham a cidade num brilho infernal."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Before you is a dreary plain spotted with graves. Bloodied poles jut from the\r\n earth with the remains of dead bodies tied to them.",
+   "pt": "Diante de você há uma planície lúgubre salpicada de covas. Estacas ensanguentadas saem da terra, com restos de cadáveres amarrados a elas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This looks like an old electrical pre-war charging station. A graveyard of\r\n stripped cars surrounds the buildings.",
+   "pt": "Isto parece uma antiga estação elétrica de recarga de antes da guerra. Um cemitério de carros depenados cerca os prédios."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You have come to the Stables. A new chainlink fence surrounds the two farm\r\n section entrances.",
+   "pt": "Você chegou aos Stables. Um alambrado novo cerca as duas entradas da área da fazenda."
+  },
+  {
+   "i": 4,
+   "n": 150,
+   "som": "",
+   "en": "[PREVIOUS]",
+   "pt": "[ANTERIOR]"
+  },
+  {
+   "i": 5,
+   "n": 151,
+   "som": "",
+   "en": "[MORE]",
+   "pt": "[MAIS]"
+  },
+  {
+   "i": 6,
+   "n": 201,
+   "som": "",
+   "en": "Salvatore",
+   "pt": "Salvatore"
+  },
+  {
+   "i": 7,
+   "n": 202,
+   "som": "",
+   "en": "Bishop",
+   "pt": "Bishop"
+  },
+  {
+   "i": 8,
+   "n": 203,
+   "som": "",
+   "en": "Mordino",
+   "pt": "Mordino"
+  },
+  {
+   "i": 9,
+   "n": 204,
+   "som": "",
+   "en": "Wright",
+   "pt": "Wright"
+  },
+  {
+   "i": 10,
+   "n": 221,
+   "som": "",
+   "en": "Salvatore's",
+   "pt": "Salvatore's"
+  },
+  {
+   "i": 11,
+   "n": 222,
+   "som": "",
+   "en": "the Shark Club",
+   "pt": "o Shark Club"
+  },
+  {
+   "i": 12,
+   "n": 223,
+   "som": "",
+   "en": "the Desperado",
+   "pt": "o Desperado"
+  },
+  {
+   "i": 13,
+   "n": 224,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 14,
+   "n": 300,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 15,
+   "n": 301,
+   "som": "",
+   "en": "Whisper",
+   "pt": "Whisper"
+  },
+  {
+   "i": 16,
+   "n": 302,
+   "som": "",
+   "en": "Spider",
+   "pt": "Spider"
+  },
+  {
+   "i": 17,
+   "n": 303,
+   "som": "",
+   "en": "Measle",
+   "pt": "Measle"
+  },
+  {
+   "i": 18,
+   "n": 304,
+   "som": "",
+   "en": "Teacher",
+   "pt": "Teacher"
+  },
+  {
+   "i": 19,
+   "n": 305,
+   "som": "",
+   "en": "Mover",
+   "pt": "Mover"
+  },
+  {
+   "i": 20,
+   "n": 306,
+   "som": "",
+   "en": "Bull",
+   "pt": "Bull"
+  },
+  {
+   "i": 21,
+   "n": 307,
+   "som": "",
+   "en": "Skipper",
+   "pt": "Skipper"
+  },
+  {
+   "i": 22,
+   "n": 308,
+   "som": "",
+   "en": "Shush",
+   "pt": "Shush"
+  },
+  {
+   "i": 23,
+   "n": 309,
+   "som": "",
+   "en": "Lefty",
+   "pt": "Lefty"
+  },
+  {
+   "i": 24,
+   "n": 310,
+   "som": "",
+   "en": "Righty",
+   "pt": "Righty"
+  },
+  {
+   "i": 25,
+   "n": 311,
+   "som": "",
+   "en": "Eyebrows",
+   "pt": "Eyebrows"
+  },
+  {
+   "i": 26,
+   "n": 312,
+   "som": "",
+   "en": "Tornado",
+   "pt": "Tornado"
+  },
+  {
+   "i": 27,
+   "n": 313,
+   "som": "",
+   "en": "Moulty",
+   "pt": "Moulty"
+  },
+  {
+   "i": 28,
+   "n": 314,
+   "som": "",
+   "en": "Monkey Boy",
+   "pt": "Monkey Boy"
+  },
+  {
+   "i": 29,
+   "n": 315,
+   "som": "",
+   "en": "Lumpy",
+   "pt": "Lumpy"
+  },
+  {
+   "i": 30,
+   "n": 316,
+   "som": "",
+   "en": "Mitts",
+   "pt": "Mitts"
+  },
+  {
+   "i": 31,
+   "n": 317,
+   "som": "",
+   "en": "Gooch",
+   "pt": "Gooch"
+  },
+  {
+   "i": 32,
+   "n": 318,
+   "som": "",
+   "en": "Meat Cleaver",
+   "pt": "Meat Cleaver"
+  },
+  {
+   "i": 33,
+   "n": 319,
+   "som": "",
+   "en": "Brocco",
+   "pt": "Brocco"
+  },
+  {
+   "i": 34,
+   "n": 320,
+   "som": "",
+   "en": "Two-Times",
+   "pt": "Two-Times"
+  },
+  {
+   "i": 35,
+   "n": 321,
+   "som": "",
+   "en": "Romeo",
+   "pt": "Romeo"
+  },
+  {
+   "i": 36,
+   "n": 322,
+   "som": "",
+   "en": "Vinnie",
+   "pt": "Vinnie"
+  },
+  {
+   "i": 37,
+   "n": 323,
+   "som": "",
+   "en": "Rook",
+   "pt": "Rook"
+  },
+  {
+   "i": 38,
+   "n": 324,
+   "som": "",
+   "en": "Silencer",
+   "pt": "Silencer"
+  },
+  {
+   "i": 39,
+   "n": 325,
+   "som": "",
+   "en": "Hammer",
+   "pt": "Hammer"
+  },
+  {
+   "i": 40,
+   "n": 326,
+   "som": "",
+   "en": "Knuckles",
+   "pt": "Knuckles"
+  },
+  {
+   "i": 41,
+   "n": 327,
+   "som": "",
+   "en": "Bender",
+   "pt": "Bender"
+  },
+  {
+   "i": 42,
+   "n": 328,
+   "som": "",
+   "en": "Grocer",
+   "pt": "Grocer"
+  },
+  {
+   "i": 43,
+   "n": 329,
+   "som": "",
+   "en": "Snake Eyes",
+   "pt": "Snake Eyes"
+  },
+  {
+   "i": 44,
+   "n": 330,
+   "som": "",
+   "en": "Wolf",
+   "pt": "Wolf"
+  },
+  {
+   "i": 45,
+   "n": 331,
+   "som": "",
+   "en": "Hatchetman",
+   "pt": "Hatchetman"
+  },
+  {
+   "i": 46,
+   "n": 332,
+   "som": "",
+   "en": "Smiley",
+   "pt": "Smiley"
+  },
+  {
+   "i": 47,
+   "n": 333,
+   "som": "",
+   "en": "Fats",
+   "pt": "Fats"
+  },
+  {
+   "i": 48,
+   "n": 334,
+   "som": "",
+   "en": "Pearl",
+   "pt": "Pearl"
+  },
+  {
+   "i": 49,
+   "n": 335,
+   "som": "",
+   "en": "Reno Jimmy",
+   "pt": "Reno Jimmy"
+  },
+  {
+   "i": 50,
+   "n": 336,
+   "som": "",
+   "en": "Jade",
+   "pt": "Jade"
+  },
+  {
+   "i": 51,
+   "n": 337,
+   "som": "",
+   "en": "Scarface",
+   "pt": "Scarface"
+  },
+  {
+   "i": 52,
+   "n": 338,
+   "som": "",
+   "en": "Diamond",
+   "pt": "Diamond"
+  },
+  {
+   "i": 53,
+   "n": 339,
+   "som": "",
+   "en": "Ace",
+   "pt": "Ace"
+  },
+  {
+   "i": 54,
+   "n": 340,
+   "som": "",
+   "en": "One-Eyed Jack",
+   "pt": "One-Eyed Jack"
+  },
+  {
+   "i": 55,
+   "n": 341,
+   "som": "",
+   "en": "Nikki",
+   "pt": "Nikki"
+  },
+  {
+   "i": 56,
+   "n": 342,
+   "som": "",
+   "en": "Iceman",
+   "pt": "Iceman"
+  },
+  {
+   "i": 57,
+   "n": 343,
+   "som": "",
+   "en": "Sly",
+   "pt": "Sly"
+  },
+  {
+   "i": 58,
+   "n": 344,
+   "som": "",
+   "en": "Slick",
+   "pt": "Slick"
+  },
+  {
+   "i": 59,
+   "n": 345,
+   "som": "",
+   "en": "Charlie",
+   "pt": "Charlie"
+  },
+  {
+   "i": 60,
+   "n": 346,
+   "som": "",
+   "en": "Opium",
+   "pt": "Opium"
+  },
+  {
+   "i": 61,
+   "n": 347,
+   "som": "",
+   "en": "Dagger",
+   "pt": "Dagger"
+  },
+  {
+   "i": 62,
+   "n": 348,
+   "som": "",
+   "en": "Angel-Eyes",
+   "pt": "Angel-Eyes"
+  },
+  {
+   "i": 63,
+   "n": 349,
+   "som": "",
+   "en": "Fixer",
+   "pt": "Fixer"
+  },
+  {
+   "i": 64,
+   "n": 350,
+   "som": "",
+   "en": "Shark",
+   "pt": "Shark"
+  },
+  {
+   "i": 65,
+   "n": 351,
+   "som": "",
+   "en": "Hound",
+   "pt": "Hound"
+  },
+  {
+   "i": 66,
+   "n": 352,
+   "som": "",
+   "en": "Reverend",
+   "pt": "Reverend"
+  },
+  {
+   "i": 67,
+   "n": 353,
+   "som": "",
+   "en": "Magnum",
+   "pt": "Magnum"
+  },
+  {
+   "i": 68,
+   "n": 354,
+   "som": "",
+   "en": "Iceberg",
+   "pt": "Iceberg"
+  },
+  {
+   "i": 69,
+   "n": 355,
+   "som": "",
+   "en": "Gina",
+   "pt": "Gina"
+  },
+  {
+   "i": 70,
+   "n": 356,
+   "som": "",
+   "en": "Vicki",
+   "pt": "Vicki"
+  },
+  {
+   "i": 71,
+   "n": 357,
+   "som": "",
+   "en": "Chase",
+   "pt": "Chase"
+  },
+  {
+   "i": 72,
+   "n": 358,
+   "som": "",
+   "en": "Guillotine",
+   "pt": "Guillotine"
+  },
+  {
+   "i": 73,
+   "n": 359,
+   "som": "",
+   "en": "Frost",
+   "pt": "Frost"
+  },
+  {
+   "i": 74,
+   "n": 360,
+   "som": "",
+   "en": "Valentino",
+   "pt": "Valentino"
+  },
+  {
+   "i": 75,
+   "n": 361,
+   "som": "",
+   "en": "Coffinmaker",
+   "pt": "Coffinmaker"
+  },
+  {
+   "i": 76,
+   "n": 362,
+   "som": "",
+   "en": "Little Joe",
+   "pt": "Little Joe"
+  },
+  {
+   "i": 77,
+   "n": 363,
+   "som": "",
+   "en": "Ice Queen",
+   "pt": "Ice Queen"
+  },
+  {
+   "i": 78,
+   "n": 364,
+   "som": "",
+   "en": "Switch",
+   "pt": "Switch"
+  },
+  {
+   "i": 79,
+   "n": 365,
+   "som": "",
+   "en": "Bucks",
+   "pt": "Bucks"
+  },
+  {
+   "i": 80,
+   "n": 366,
+   "som": "",
+   "en": "Chips",
+   "pt": "Chips"
+  },
+  {
+   "i": 81,
+   "n": 367,
+   "som": "",
+   "en": "Lucky",
+   "pt": "Lucky"
+  },
+  {
+   "i": 82,
+   "n": 368,
+   "som": "",
+   "en": "Saint",
+   "pt": "Saint"
+  },
+  {
+   "i": 83,
+   "n": 369,
+   "som": "",
+   "en": "Numbers",
+   "pt": "Numbers"
+  },
+  {
+   "i": 84,
+   "n": 370,
+   "som": "",
+   "en": "Mantis",
+   "pt": "Mantis"
+  },
+  {
+   "i": 85,
+   "n": 371,
+   "som": "",
+   "en": "Scorpio",
+   "pt": "Scorpio"
+  },
+  {
+   "i": 86,
+   "n": 372,
+   "som": "",
+   "en": "Fat Man",
+   "pt": "Fat Man"
+  },
+  {
+   "i": 87,
+   "n": 373,
+   "som": "",
+   "en": "Sam",
+   "pt": "Sam"
+  },
+  {
+   "i": 88,
+   "n": 374,
+   "som": "",
+   "en": "Blue Lou",
+   "pt": "Blue Lou"
+  },
+  {
+   "i": 89,
+   "n": 375,
+   "som": "",
+   "en": "Tommy the Gun",
+   "pt": "Tommy the Gun"
+  },
+  {
+   "i": 90,
+   "n": 376,
+   "som": "",
+   "en": "Crazy Jane",
+   "pt": "Crazy Jane"
+  },
+  {
+   "i": 91,
+   "n": 377,
+   "som": "",
+   "en": "Widow",
+   "pt": "Widow"
+  },
+  {
+   "i": 92,
+   "n": 378,
+   "som": "",
+   "en": "Trashman",
+   "pt": "Trashman"
+  },
+  {
+   "i": 93,
+   "n": 379,
+   "som": "",
+   "en": "Nine Inch Nick",
+   "pt": "Nine Inch Nick"
+  },
+  {
+   "i": 94,
+   "n": 380,
+   "som": "",
+   "en": "Rainmaker",
+   "pt": "Rainmaker"
+  },
+  {
+   "i": 95,
+   "n": 381,
+   "som": "",
+   "en": "King",
+   "pt": "King"
+  },
+  {
+   "i": 96,
+   "n": 382,
+   "som": "",
+   "en": "Killer",
+   "pt": "Killer"
+  },
+  {
+   "i": 97,
+   "n": 383,
+   "som": "",
+   "en": "Santana",
+   "pt": "Santana"
+  },
+  {
+   "i": 98,
+   "n": 384,
+   "som": "",
+   "en": "Joey",
+   "pt": "Joey"
+  },
+  {
+   "i": 99,
+   "n": 385,
+   "som": "",
+   "en": "Caesar",
+   "pt": "Caesar"
+  },
+  {
+   "i": 100,
+   "n": 386,
+   "som": "",
+   "en": "Mickey",
+   "pt": "Mickey"
+  },
+  {
+   "i": 101,
+   "n": 387,
+   "som": "",
+   "en": "Drifter",
+   "pt": "Drifter"
+  },
+  {
+   "i": 102,
+   "n": 388,
+   "som": "",
+   "en": "Killer",
+   "pt": "Killer"
+  },
+  {
+   "i": 103,
+   "n": 389,
+   "som": "",
+   "en": "Butcher",
+   "pt": "Butcher"
+  },
+  {
+   "i": 104,
+   "n": 390,
+   "som": "",
+   "en": "Red",
+   "pt": "Red"
+  },
+  {
+   "i": 105,
+   "n": 391,
+   "som": "",
+   "en": "Ruby",
+   "pt": "Ruby"
+  },
+  {
+   "i": 106,
+   "n": 392,
+   "som": "",
+   "en": "X",
+   "pt": "X"
+  },
+  {
+   "i": 107,
+   "n": 393,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 108,
+   "n": 400,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 109,
+   "n": 401,
+   "som": "",
+   "en": "Jabby",
+   "pt": "Jabby"
+  },
+  {
+   "i": 110,
+   "n": 402,
+   "som": "",
+   "en": "Spinning Jenny",
+   "pt": "Spinning Jenny"
+  },
+  {
+   "i": 111,
+   "n": 403,
+   "som": "",
+   "en": "Piston",
+   "pt": "Piston"
+  },
+  {
+   "i": 112,
+   "n": 404,
+   "som": "",
+   "en": "Hurricane",
+   "pt": "Hurricane"
+  },
+  {
+   "i": 113,
+   "n": 405,
+   "som": "",
+   "en": "Big Bad Muthuh",
+   "pt": "Big Bad Muthuh"
+  },
+  {
+   "i": 114,
+   "n": 406,
+   "som": "",
+   "en": "Chosen One",
+   "pt": "Alma Escolhida"
+  },
+  {
+   "i": 115,
+   "n": 407,
+   "som": "",
+   "en": "Raging Bull",
+   "pt": "Raging Bull"
+  },
+  {
+   "i": 116,
+   "n": 408,
+   "som": "",
+   "en": "LaMotta",
+   "pt": "LaMotta"
+  },
+  {
+   "i": 117,
+   "n": 409,
+   "som": "",
+   "en": "Sledge",
+   "pt": "Sledge"
+  },
+  {
+   "i": 118,
+   "n": 410,
+   "som": "",
+   "en": "Glass Joe",
+   "pt": "Glass Joe"
+  },
+  {
+   "i": 119,
+   "n": 411,
+   "som": "",
+   "en": "New Reno Nancy",
+   "pt": "New Reno Nancy"
+  },
+  {
+   "i": 120,
+   "n": 412,
+   "som": "",
+   "en": "Bald Bull",
+   "pt": "Bald Bull"
+  },
+  {
+   "i": 121,
+   "n": 413,
+   "som": "",
+   "en": "Princess",
+   "pt": "Princess"
+  },
+  {
+   "i": 122,
+   "n": 414,
+   "som": "",
+   "en": "Duke",
+   "pt": "Duke"
+  },
+  {
+   "i": 123,
+   "n": 415,
+   "som": "",
+   "en": "Machoman",
+   "pt": "Machoman"
+  },
+  {
+   "i": 124,
+   "n": 416,
+   "som": "",
+   "en": "Iron Maiden",
+   "pt": "Iron Maiden"
+  },
+  {
+   "i": 125,
+   "n": 417,
+   "som": "",
+   "en": "Ripper",
+   "pt": "Ripper"
+  },
+  {
+   "i": 126,
+   "n": 418,
+   "som": "",
+   "en": "Valkyrie",
+   "pt": "Valkyrie"
+  },
+  {
+   "i": 127,
+   "n": 419,
+   "som": "",
+   "en": "Hook",
+   "pt": "Hook"
+  },
+  {
+   "i": 128,
+   "n": 420,
+   "som": "",
+   "en": "Sidewinder",
+   "pt": "Sidewinder"
+  },
+  {
+   "i": 129,
+   "n": 421,
+   "som": "",
+   "en": "Bad Grrrl",
+   "pt": "Bad Grrrl"
+  },
+  {
+   "i": 130,
+   "n": 422,
+   "som": "",
+   "en": "Rockjaw",
+   "pt": "Rockjaw"
+  },
+  {
+   "i": 131,
+   "n": 423,
+   "som": "",
+   "en": "Stonewall",
+   "pt": "Stonewall"
+  },
+  {
+   "i": 132,
+   "n": 424,
+   "som": "",
+   "en": "Chainsaw",
+   "pt": "Chainsaw"
+  },
+  {
+   "i": 133,
+   "n": 425,
+   "som": "",
+   "en": "Helen Wheels",
+   "pt": "Helen Wheels"
+  },
+  {
+   "i": 134,
+   "n": 426,
+   "som": "",
+   "en": "Tommy Gunn",
+   "pt": "Tommy Gunn"
+  },
+  {
+   "i": 135,
+   "n": 427,
+   "som": "",
+   "en": "Black Widow",
+   "pt": "Black Widow"
+  },
+  {
+   "i": 136,
+   "n": 428,
+   "som": "",
+   "en": "Smash",
+   "pt": "Smash"
+  },
+  {
+   "i": 137,
+   "n": 429,
+   "som": "",
+   "en": "Delilah",
+   "pt": "Delilah"
+  },
+  {
+   "i": 138,
+   "n": 430,
+   "som": "",
+   "en": "Lightning ",
+   "pt": "Lightning "
+  },
+  {
+   "i": 139,
+   "n": 431,
+   "som": "",
+   "en": "Jocco",
+   "pt": "Jocco"
+  },
+  {
+   "i": 140,
+   "n": 432,
+   "som": "",
+   "en": "Sister Steel",
+   "pt": "Sister Steel"
+  },
+  {
+   "i": 141,
+   "n": 433,
+   "som": "",
+   "en": "Super Sledge",
+   "pt": "Super Sledge"
+  },
+  {
+   "i": 142,
+   "n": 434,
+   "som": "",
+   "en": "Apollo",
+   "pt": "Apollo"
+  },
+  {
+   "i": 143,
+   "n": 435,
+   "som": "",
+   "en": "Scrapiron",
+   "pt": "Scrapiron"
+  },
+  {
+   "i": 144,
+   "n": 436,
+   "som": "",
+   "en": "Tigress",
+   "pt": "Tigress"
+  },
+  {
+   "i": 145,
+   "n": 437,
+   "som": "",
+   "en": "Tyson",
+   "pt": "Tyson"
+  },
+  {
+   "i": 146,
+   "n": 438,
+   "som": "",
+   "en": "Lady J",
+   "pt": "Lady J"
+  },
+  {
+   "i": 147,
+   "n": 439,
+   "som": "",
+   "en": "Drago",
+   "pt": "Drago"
+  },
+  {
+   "i": 148,
+   "n": 440,
+   "som": "",
+   "en": "Clubber Lang",
+   "pt": "Clubber Lang"
+  },
+  {
+   "i": 149,
+   "n": 441,
+   "som": "",
+   "en": "Duchess",
+   "pt": "Duchess"
+  },
+  {
+   "i": 150,
+   "n": 442,
+   "som": "",
+   "en": "Bulldozer",
+   "pt": "Bulldozer"
+  },
+  {
+   "i": 151,
+   "n": 443,
+   "som": "",
+   "en": "Grace",
+   "pt": "Grace"
+  },
+  {
+   "i": 152,
+   "n": 444,
+   "som": "",
+   "en": "Ironhand Luke",
+   "pt": "Ironhand Luke"
+  },
+  {
+   "i": 153,
+   "n": 445,
+   "som": "",
+   "en": "Faith",
+   "pt": "Faith"
+  },
+  {
+   "i": 154,
+   "n": 446,
+   "som": "",
+   "en": "Doctor Fist",
+   "pt": "Doctor Fist"
+  },
+  {
+   "i": 155,
+   "n": 447,
+   "som": "",
+   "en": "Flying Nun",
+   "pt": "Flying Nun"
+  },
+  {
+   "i": 156,
+   "n": 448,
+   "som": "",
+   "en": "Balboa",
+   "pt": "Balboa"
+  },
+  {
+   "i": 157,
+   "n": 449,
+   "som": "",
+   "en": "Floyd Ray Willis",
+   "pt": "Floyd Ray Willis"
+  },
+  {
+   "i": 158,
+   "n": 450,
+   "som": "",
+   "en": "Calamity Jane",
+   "pt": "Calamity Jane"
+  },
+  {
+   "i": 159,
+   "n": 451,
+   "som": "",
+   "en": "Cobra",
+   "pt": "Cobra"
+  },
+  {
+   "i": 160,
+   "n": 452,
+   "som": "",
+   "en": "Bloody Murder",
+   "pt": "Bloody Murder"
+  },
+  {
+   "i": 161,
+   "n": 453,
+   "som": "",
+   "en": "Executioner",
+   "pt": "Executioner"
+  },
+  {
+   "i": 162,
+   "n": 454,
+   "som": "",
+   "en": "Freight Train",
+   "pt": "Freight Train"
+  },
+  {
+   "i": 163,
+   "n": 455,
+   "som": "",
+   "en": "Super Vixen",
+   "pt": "Super Vixen"
+  },
+  {
+   "i": 164,
+   "n": 456,
+   "som": "",
+   "en": "New Reno Jim",
+   "pt": "New Reno Jim"
+  },
+  {
+   "i": 165,
+   "n": 457,
+   "som": "",
+   "en": "Crusher",
+   "pt": "Crusher"
+  },
+  {
+   "i": 166,
+   "n": 458,
+   "som": "",
+   "en": "Rico",
+   "pt": "Rico"
+  },
+  {
+   "i": 167,
+   "n": 459,
+   "som": "",
+   "en": "Hammerhand",
+   "pt": "Hammerhand"
+  },
+  {
+   "i": 168,
+   "n": 460,
+   "som": "",
+   "en": "Widowmaker",
+   "pt": "Widowmaker"
+  },
+  {
+   "i": 169,
+   "n": 461,
+   "som": "",
+   "en": "Baliff",
+   "pt": "Baliff"
+  },
+  {
+   "i": 170,
+   "n": 462,
+   "som": "",
+   "en": "Butch Coolidge",
+   "pt": "Butch Coolidge"
+  },
+  {
+   "i": 171,
+   "n": 463,
+   "som": "",
+   "en": "Alley Cat",
+   "pt": "Alley Cat"
+  },
+  {
+   "i": 172,
+   "n": 464,
+   "som": "",
+   "en": "Bad Mojo",
+   "pt": "Bad Mojo"
+  },
+  {
+   "i": 173,
+   "n": 465,
+   "som": "",
+   "en": "Tank",
+   "pt": "Tank"
+  },
+  {
+   "i": 174,
+   "n": 466,
+   "som": "",
+   "en": "Bruiser",
+   "pt": "Bruiser"
+  },
+  {
+   "i": 175,
+   "n": 467,
+   "som": "",
+   "en": "Mynx",
+   "pt": "Mynx"
+  },
+  {
+   "i": 176,
+   "n": 468,
+   "som": "",
+   "en": "Scorpion",
+   "pt": "Scorpion"
+  },
+  {
+   "i": 177,
+   "n": 469,
+   "som": "",
+   "en": "Punchy",
+   "pt": "Punchy"
+  },
+  {
+   "i": 178,
+   "n": 470,
+   "som": "",
+   "en": "Cheetah",
+   "pt": "Cheetah"
+  },
+  {
+   "i": 179,
+   "n": 471,
+   "som": "",
+   "en": "Verdict",
+   "pt": "Verdict"
+  },
+  {
+   "i": 180,
+   "n": 472,
+   "som": "",
+   "en": "Judge Jury",
+   "pt": "Judge Jury"
+  },
+  {
+   "i": 181,
+   "n": 473,
+   "som": "",
+   "en": "Piledriver",
+   "pt": "Piledriver"
+  },
+  {
+   "i": 182,
+   "n": 474,
+   "som": "",
+   "en": "Athena",
+   "pt": "Athena"
+  },
+  {
+   "i": 183,
+   "n": 475,
+   "som": "",
+   "en": "Mad Dog",
+   "pt": "Mad Dog"
+  },
+  {
+   "i": 184,
+   "n": 476,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 185,
+   "n": 496,
+   "som": "",
+   "en": "Big Stu",
+   "pt": "Big Stu"
+  },
+  {
+   "i": 186,
+   "n": 497,
+   "som": "",
+   "en": "Miami",
+   "pt": "Miami"
+  },
+  {
+   "i": 187,
+   "n": 498,
+   "som": "",
+   "en": "X",
+   "pt": "X"
+  },
+  {
+   "i": 188,
+   "n": 499,
+   "som": "",
+   "en": "Your Name",
+   "pt": "Seu Nome"
+  },
+  {
+   "i": 189,
+   "n": 500,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 190,
+   "n": 501,
+   "som": "",
+   "en": "Rodd Rokks",
+   "pt": "Rodd Rokks"
+  },
+  {
+   "i": 191,
+   "n": 502,
+   "som": "",
+   "en": "Randy Mercury",
+   "pt": "Randy Mercury"
+  },
+  {
+   "i": 192,
+   "n": 503,
+   "som": "",
+   "en": "Freddy Barkwood",
+   "pt": "Freddy Barkwood"
+  },
+  {
+   "i": 193,
+   "n": 504,
+   "som": "",
+   "en": "Dick Mountenjoy",
+   "pt": "Dick Mountenjoy"
+  },
+  {
+   "i": 194,
+   "n": 505,
+   "som": "",
+   "en": "Ronny Rection",
+   "pt": "Ronny Rection"
+  },
+  {
+   "i": 195,
+   "n": 506,
+   "som": "",
+   "en": "Phil Chambers",
+   "pt": "Phil Chambers"
+  },
+  {
+   "i": 196,
+   "n": 507,
+   "som": "",
+   "en": "Rod Sweat",
+   "pt": "Rod Sweat"
+  },
+  {
+   "i": 197,
+   "n": 508,
+   "som": "",
+   "en": "Jack Shooter",
+   "pt": "Jack Shooter"
+  },
+  {
+   "i": 198,
+   "n": 509,
+   "som": "",
+   "en": "Kurt Loader",
+   "pt": "Kurt Loader"
+  },
+  {
+   "i": 199,
+   "n": 510,
+   "som": "",
+   "en": "Rick Dripps",
+   "pt": "Rick Dripps"
+  },
+  {
+   "i": 200,
+   "n": 511,
+   "som": "",
+   "en": "Dick Seamen",
+   "pt": "Dick Seamen"
+  },
+  {
+   "i": 201,
+   "n": 512,
+   "som": "",
+   "en": "\"The Polish Hammer\"",
+   "pt": "\"The Polish Hammer\""
+  },
+  {
+   "i": 202,
+   "n": 513,
+   "som": "",
+   "en": "Doug Holes",
+   "pt": "Doug Holes"
+  },
+  {
+   "i": 203,
+   "n": 514,
+   "som": "",
+   "en": "Cock of the Walk",
+   "pt": "Cock of the Walk"
+  },
+  {
+   "i": 204,
+   "n": 515,
+   "som": "",
+   "en": "Vinnie LaJoya",
+   "pt": "Vinnie LaJoya"
+  },
+  {
+   "i": 205,
+   "n": 516,
+   "som": "",
+   "en": "Sir Lance-a-lot",
+   "pt": "Sir Lance-a-lot"
+  },
+  {
+   "i": 206,
+   "n": 517,
+   "som": "",
+   "en": "Dick Smothers",
+   "pt": "Dick Smothers"
+  },
+  {
+   "i": 207,
+   "n": 518,
+   "som": "",
+   "en": "Jeremy Bolt",
+   "pt": "Jeremy Bolt"
+  },
+  {
+   "i": 208,
+   "n": 519,
+   "som": "",
+   "en": "Mr. Pink",
+   "pt": "Mr. Pink"
+  },
+  {
+   "i": 209,
+   "n": 520,
+   "som": "",
+   "en": "Ricky Rachtman",
+   "pt": "Ricky Rachtman"
+  },
+  {
+   "i": 210,
+   "n": 521,
+   "som": "",
+   "en": "Cuthbert",
+   "pt": "Cuthbert"
+  },
+  {
+   "i": 211,
+   "n": 522,
+   "som": "",
+   "en": "Dave Handy",
+   "pt": "Dave Handy"
+  },
+  {
+   "i": 212,
+   "n": 523,
+   "som": "",
+   "en": "Harry Canyon",
+   "pt": "Harry Canyon"
+  },
+  {
+   "i": 213,
+   "n": 524,
+   "som": "",
+   "en": "Richie Cunning Linguist",
+   "pt": "Richie Cunning Linguist"
+  },
+  {
+   "i": 214,
+   "n": 525,
+   "som": "",
+   "en": "Bret Bulge",
+   "pt": "Bret Bulge"
+  },
+  {
+   "i": 215,
+   "n": 526,
+   "som": "",
+   "en": "El Douche",
+   "pt": "El Douche"
+  },
+  {
+   "i": 216,
+   "n": 527,
+   "som": "",
+   "en": "Johnson Long",
+   "pt": "Johnson Long"
+  },
+  {
+   "i": 217,
+   "n": 528,
+   "som": "",
+   "en": "Ebineezer Screws",
+   "pt": "Ebineezer Screws"
+  },
+  {
+   "i": 218,
+   "n": 529,
+   "som": "",
+   "en": "Buck Fitch",
+   "pt": "Buck Fitch"
+  },
+  {
+   "i": 219,
+   "n": 530,
+   "som": "",
+   "en": "Arnold Swollenmember",
+   "pt": "Arnold Swollenmember"
+  },
+  {
+   "i": 220,
+   "n": 531,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 221,
+   "n": 532,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 222,
+   "n": 533,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 223,
+   "n": 534,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 224,
+   "n": 535,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 225,
+   "n": 536,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 226,
+   "n": 537,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 227,
+   "n": 538,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 228,
+   "n": 539,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 229,
+   "n": 540,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 230,
+   "n": 541,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 231,
+   "n": 542,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 232,
+   "n": 543,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 233,
+   "n": 544,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 234,
+   "n": 545,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 235,
+   "n": 546,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 236,
+   "n": 547,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 237,
+   "n": 548,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 238,
+   "n": 549,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 239,
+   "n": 550,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 240,
+   "n": 551,
+   "som": "",
+   "en": "Vixxxen",
+   "pt": "Vixxxen"
+  },
+  {
+   "i": 241,
+   "n": 552,
+   "som": "",
+   "en": "Mable Syrup",
+   "pt": "Mable Syrup"
+  },
+  {
+   "i": 242,
+   "n": 553,
+   "som": "",
+   "en": "Amber Waves",
+   "pt": "Amber Waves"
+  },
+  {
+   "i": 243,
+   "n": 554,
+   "som": "",
+   "en": "Lucy Loose",
+   "pt": "Lucy Loose"
+  },
+  {
+   "i": 244,
+   "n": 555,
+   "som": "",
+   "en": "Amy Ample",
+   "pt": "Amy Ample"
+  },
+  {
+   "i": 245,
+   "n": 556,
+   "som": "",
+   "en": "Molly Mounds",
+   "pt": "Molly Mounds"
+  },
+  {
+   "i": 246,
+   "n": 557,
+   "som": "",
+   "en": "Honey Tits",
+   "pt": "Honey Tits"
+  },
+  {
+   "i": 247,
+   "n": 558,
+   "som": "",
+   "en": "Patty Pitt",
+   "pt": "Patty Pitt"
+  },
+  {
+   "i": 248,
+   "n": 559,
+   "som": "",
+   "en": "Ophelia Balls",
+   "pt": "Ophelia Balls"
+  },
+  {
+   "i": 249,
+   "n": 560,
+   "som": "",
+   "en": "Thelma Schoonmaker",
+   "pt": "Thelma Schoonmaker"
+  },
+  {
+   "i": 250,
+   "n": 561,
+   "som": "",
+   "en": "Alotta Fagina",
+   "pt": "Alotta Fagina"
+  },
+  {
+   "i": 251,
+   "n": 562,
+   "som": "",
+   "en": "Carrie C",
+   "pt": "Carrie C"
+  },
+  {
+   "i": 252,
+   "n": 563,
+   "som": "",
+   "en": "Georgia O'Queef",
+   "pt": "Georgia O'Queef"
+  },
+  {
+   "i": 253,
+   "n": 564,
+   "som": "",
+   "en": "Jill Jacks",
+   "pt": "Jill Jacks"
+  },
+  {
+   "i": 254,
+   "n": 565,
+   "som": "",
+   "en": "Courtney Coxsleeve",
+   "pt": "Courtney Coxsleeve"
+  },
+  {
+   "i": 255,
+   "n": 566,
+   "som": "",
+   "en": "Maria Swallo",
+   "pt": "Maria Swallo"
+  },
+  {
+   "i": 256,
+   "n": 567,
+   "som": "",
+   "en": "Lady J",
+   "pt": "Lady J"
+  },
+  {
+   "i": 257,
+   "n": 568,
+   "som": "",
+   "en": "Glenda Glenn",
+   "pt": "Glenda Glenn"
+  },
+  {
+   "i": 258,
+   "n": 569,
+   "som": "",
+   "en": "Queen Elizabeth",
+   "pt": "Queen Elizabeth"
+  },
+  {
+   "i": 259,
+   "n": 570,
+   "som": "",
+   "en": "Jenna Jammison",
+   "pt": "Jenna Jammison"
+  },
+  {
+   "i": 260,
+   "n": 571,
+   "som": "",
+   "en": "Bunny LaJoya",
+   "pt": "Bunny LaJoya"
+  },
+  {
+   "i": 261,
+   "n": 572,
+   "som": "",
+   "en": "Madame Butterfly",
+   "pt": "Madame Butterfly"
+  },
+  {
+   "i": 262,
+   "n": 573,
+   "som": "",
+   "en": "Jenny X",
+   "pt": "Jenny X"
+  },
+  {
+   "i": 263,
+   "n": 574,
+   "som": "",
+   "en": "Sweet Jane",
+   "pt": "Sweet Jane"
+  },
+  {
+   "i": 264,
+   "n": 575,
+   "som": "",
+   "en": "Darlin' Nikki",
+   "pt": "Darlin' Nikki"
+  },
+  {
+   "i": 265,
+   "n": 576,
+   "som": "",
+   "en": "Sharonna",
+   "pt": "Sharonna"
+  },
+  {
+   "i": 266,
+   "n": 577,
+   "som": "",
+   "en": "Suzy Q",
+   "pt": "Suzy Q"
+  },
+  {
+   "i": 267,
+   "n": 578,
+   "som": "",
+   "en": "Corvega Sally",
+   "pt": "Corvega Sally"
+  },
+  {
+   "i": 268,
+   "n": 579,
+   "som": "",
+   "en": "Pokeahotass",
+   "pt": "Pokeahotass"
+  },
+  {
+   "i": 269,
+   "n": 580,
+   "som": "",
+   "en": "Dominatrish",
+   "pt": "Dominatrish"
+  },
+  {
+   "i": 270,
+   "n": 581,
+   "som": "",
+   "en": "Princess X",
+   "pt": "Princess X"
+  },
+  {
+   "i": 271,
+   "n": 582,
+   "som": "",
+   "en": "Carlotta",
+   "pt": "Carlotta"
+  },
+  {
+   "i": 272,
+   "n": 583,
+   "som": "",
+   "en": "Kissing Mary",
+   "pt": "Kissing Mary"
+  },
+  {
+   "i": 273,
+   "n": 584,
+   "som": "",
+   "en": "April Wine",
+   "pt": "April Wine"
+  },
+  {
+   "i": 274,
+   "n": 585,
+   "som": "",
+   "en": "Ruby Red",
+   "pt": "Ruby Red"
+  },
+  {
+   "i": 275,
+   "n": 586,
+   "som": "",
+   "en": "Christie Chipps",
+   "pt": "Christie Chipps"
+  },
+  {
+   "i": 276,
+   "n": 587,
+   "som": "",
+   "en": "Lisa Lix",
+   "pt": "Lisa Lix"
+  },
+  {
+   "i": 277,
+   "n": 588,
+   "som": "",
+   "en": "Opium",
+   "pt": "Opium"
+  },
+  {
+   "i": 278,
+   "n": 589,
+   "som": "",
+   "en": "Alley Cat",
+   "pt": "Alley Cat"
+  },
+  {
+   "i": 279,
+   "n": 590,
+   "som": "",
+   "en": "Lady Chatterfly",
+   "pt": "Lady Chatterfly"
+  },
+  {
+   "i": 280,
+   "n": 591,
+   "som": "",
+   "en": "The Postwoman",
+   "pt": "The Postwoman"
+  },
+  {
+   "i": 281,
+   "n": 592,
+   "som": "",
+   "en": "Missus Holmes",
+   "pt": "Missus Holmes"
+  },
+  {
+   "i": 282,
+   "n": 593,
+   "som": "",
+   "en": "Debbie Dare",
+   "pt": "Debbie Dare"
+  },
+  {
+   "i": 283,
+   "n": 594,
+   "som": "",
+   "en": "Jessica Long",
+   "pt": "Jessica Long"
+  },
+  {
+   "i": 284,
+   "n": 595,
+   "som": "",
+   "en": "Mynx",
+   "pt": "Mynx"
+  },
+  {
+   "i": 285,
+   "n": 596,
+   "som": "",
+   "en": "Sascha",
+   "pt": "Sascha"
+  },
+  {
+   "i": 286,
+   "n": 597,
+   "som": "",
+   "en": "Valerie Vixen",
+   "pt": "Valerie Vixen"
+  },
+  {
+   "i": 287,
+   "n": 598,
+   "som": "",
+   "en": "Ruth Less",
+   "pt": "Ruth Less"
+  },
+  {
+   "i": 288,
+   "n": 599,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 289,
+   "n": 700,
+   "som": "",
+   "en": "Mal Fisto",
+   "pt": "Mal Fisto"
+  },
+  {
+   "i": 290,
+   "n": 701,
+   "som": "",
+   "en": "Tony Gunn",
+   "pt": "Tony Gunn"
+  },
+  {
+   "i": 291,
+   "n": 702,
+   "som": "",
+   "en": "\"Steel\" Mark Torrance",
+   "pt": "\"Steel\" Mark Torrance"
+  },
+  {
+   "i": 292,
+   "n": 703,
+   "som": "",
+   "en": "Xander \"the Sure Thing\" Holyland",
+   "pt": "Xander \"the Sure Thing\" Holyland"
+  },
+  {
+   "i": 293,
+   "n": 704,
+   "som": "",
+   "en": "Spider",
+   "pt": "Spider"
+  },
+  {
+   "i": 294,
+   "n": 705,
+   "som": "",
+   "en": "Slim",
+   "pt": "Slim"
+  },
+  {
+   "i": 295,
+   "n": 706,
+   "som": "",
+   "en": "Sweet Jones",
+   "pt": "Sweet Jones"
+  },
+  {
+   "i": 296,
+   "n": 707,
+   "som": "",
+   "en": "Il Roche",
+   "pt": "Il Roche"
+  },
+  {
+   "i": 297,
+   "n": 708,
+   "som": "",
+   "en": "Tito",
+   "pt": "Tito"
+  },
+  {
+   "i": 298,
+   "n": 709,
+   "som": "",
+   "en": "Rudy",
+   "pt": "Rudy"
+  },
+  {
+   "i": 299,
+   "n": 710,
+   "som": "",
+   "en": "Big George",
+   "pt": "Big George"
+  },
+  {
+   "i": 300,
+   "n": 711,
+   "som": "",
+   "en": "Gooch",
+   "pt": "Gooch"
+  },
+  {
+   "i": 301,
+   "n": 712,
+   "som": "",
+   "en": "Fat Johnny",
+   "pt": "Fat Johnny"
+  },
+  {
+   "i": 302,
+   "n": 713,
+   "som": "",
+   "en": "Nicki",
+   "pt": "Nicki"
+  },
+  {
+   "i": 303,
+   "n": 714,
+   "som": "",
+   "en": "LaMotta",
+   "pt": "LaMotta"
+  },
+  {
+   "i": 304,
+   "n": 715,
+   "som": "",
+   "en": "Ivan",
+   "pt": "Ivan"
+  },
+  {
+   "i": 305,
+   "n": 716,
+   "som": "",
+   "en": "Glass Joe",
+   "pt": "Glass Joe"
+  },
+  {
+   "i": 306,
+   "n": 717,
+   "som": "",
+   "en": "Drago",
+   "pt": "Drago"
+  },
+  {
+   "i": 307,
+   "n": 718,
+   "som": "",
+   "en": "Tommy Gunn",
+   "pt": "Tommy Gunn"
+  },
+  {
+   "i": 308,
+   "n": 719,
+   "som": "",
+   "en": "Apollo",
+   "pt": "Apollo"
+  },
+  {
+   "i": 309,
+   "n": 750,
+   "som": "",
+   "en": "Joqq",
+   "pt": "Joqq"
+  },
+  {
+   "i": 310,
+   "n": 751,
+   "som": "",
+   "en": "Pete McKneely",
+   "pt": "Pete McKneely"
+  },
+  {
+   "i": 311,
+   "n": 752,
+   "som": "",
+   "en": "Evan Holyfeld",
+   "pt": "Evan Holyfeld"
+  },
+  {
+   "i": 312,
+   "n": 753,
+   "som": "",
+   "en": "The Masticator",
+   "pt": "The Masticator"
+  },
+  {
+   "i": 313,
+   "n": 1000,
+   "som": "",
+   "en": "Jules leads you into the wrecked city blocks surrounding New Reno. You don't think you could have found\r\n this place on your own. Soon after you arrive, Jules vanishes.",
+   "pt": "Jules te leva até os quarteirões em ruínas que cercam New Reno. Você acha que não teria encontrado este lugar por conta própria. Logo depois que vocês chegam, Jules some."
+  },
+  {
+   "i": 314,
+   "n": 1100,
+   "som": "",
+   "en": "The trail leads you into the wrecked city blocks surrounding New Reno.",
+   "pt": "A trilha te leva até os quarteirões em ruínas que cercam New Reno."
+  },
+  {
+   "i": 315,
+   "n": 1200,
+   "som": "",
+   "en": "You uncover a small metal cashbox. You wouldn't have found it if you weren't looking for it.",
+   "pt": "Você desenterra um pequeno cofre de metal. Não o teria achado se não estivesse procurando."
+  },
+  {
+   "i": 316,
+   "n": 1300,
+   "som": "",
+   "en": "Cody leads you into the wrecked city blocks surrounding New Reno, then runs back the way he came. You\r\n don't think you could have found this place on your own.",
+   "pt": "Cody te leva até os quarteirões em ruínas que cercam New Reno e depois volta correndo por onde veio. Você acha que não teria encontrado este lugar por conta própria."
+  },
+  {
+   "i": 317,
+   "n": 1400,
+   "som": "",
+   "en": "You have defeated your first challenger.",
+   "pt": "Você derrotou o primeiro desafiante."
+  },
+  {
+   "i": 318,
+   "n": 1401,
+   "som": "",
+   "en": "You have defeated your second challenger.",
+   "pt": "Você derrotou o segundo desafiante."
+  },
+  {
+   "i": 319,
+   "n": 1402,
+   "som": "",
+   "en": "You have defeated your third challenger.",
+   "pt": "Você derrotou o terceiro desafiante."
+  },
+  {
+   "i": 320,
+   "n": 1403,
+   "som": "",
+   "en": "You have defeated the Masticator!",
+   "pt": "Você derrotou o Masticator!"
+  },
+  {
+   "i": 321,
+   "n": 1404,
+   "som": "",
+   "en": "You have become the Heavyweight Champion of New Reno.",
+   "pt": "Você se tornou o campeão peso-pesado de New Reno."
+  },
+  {
+   "i": 322,
+   "n": 1500,
+   "som": "",
+   "en": "You have convinced Mrs. Wright to destroy the stills.",
+   "pt": "Você convenceu a Sra. Wright a destruir os alambiques."
+  },
+  {
+   "i": 323,
+   "n": 1550,
+   "som": "",
+   "en": "You have witnessed the secret transaction.",
+   "pt": "Você presenciou a transação secreta."
+  },
+  {
+   "i": 324,
+   "n": 1600,
+   "som": "",
+   "en": "In the heat of the fight, the Masticator tears your ear off.",
+   "pt": "No calor da luta, o Masticator arranca a sua orelha."
+  },
+  {
+   "i": 325,
+   "n": 1700,
+   "som": "",
+   "en": "Enraged, you tear the Masticators' ear off.",
+   "pt": "Em fúria, você arranca a orelha do Masticator."
+  }
+ ]
+}

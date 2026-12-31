@@ -1,0 +1,446 @@
+{
+ "arquivo": "DIALOG/SCOFJACK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man wearing a badge of the NCR police.",
+   "pt": "Você vê um homem com um distintivo da polícia da NRC."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's Jack, assistant deputy of the NCR law.",
+   "pt": "É Jack, o auxiliar do agente da lei da NRC."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This guy's wound tighter than a watch spring. His jaw is permanently clenched, the veins stand out on his forehead, and there's not a spot of joy or happiness anywhere on him.",
+   "pt": "O sujeito está mais tenso que mola de relógio. O maxilar vive travado, as veias saltam na testa e não há nele um pingo de alegria ou felicidade."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I don't want to hear your troubles right now. Take it to somebody else.",
+   "pt": "Não quero ouvir os seus problemas agora. Leva pra outro."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You know, I don't have to put up with this - from you or anybody.",
+   "pt": "Sabe, eu não preciso aturar isso, nem de você nem de ninguém."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Damn ex-wife took me for everything I had.",
+   "pt": "A maldita da minha ex-mulher me tirou tudo que eu tinha."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "She made a fool out of me, you know. Nobody makes a fool out of Jack.",
+   "pt": "Ela me fez de palhaço, sabe. Ninguém faz o Jack de palhaço."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "One of these days I'll show her. I'll show everybody...",
+   "pt": "Um dia desses eu mostro pra ela. Vou mostrar pra todo mundo..."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What you looking at? Scram!",
+   "pt": "Tá olhando o quê? Some!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Bite me! This is Jack! People better listen to me now!",
+   "pt": "Vai se ferrar! Aqui é o Jack! Agora é bom me escutarem!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I got a bomb in here so don't try anything!",
+   "pt": "Tenho uma bomba aqui, então nada de gracinha!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "People always laughing at Jack, calling him Whack Jack - well who's laughing now?",
+   "pt": "O povo sempre rindo do Jack, chamando ele de Whack Jack. Quem tá rindo agora?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm counting to three and if Mira ain't here by then, I'll blow the place. One...",
+   "pt": "Vou contar até três e, se a Mira não estiver aqui até lá, explodo o lugar. Um..."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Two...",
+   "pt": "Dois..."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Three....",
+   "pt": "Três...."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What do you want? What are you staring at me for?",
+   "pt": "O que você quer? Tá me encarando por quê?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Leave me alone, understand?",
+   "pt": "Me deixa em paz, entendeu?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Damn ex-wife - it's all her fault.",
+   "pt": "Maldita ex-mulher, é tudo culpa dela."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Stay back! I've got a bomb!",
+   "pt": "Pra trás! Tenho uma bomba!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Don't do this, Jack. There's always a better solution.",
+   "pt": "Não faz isso, Jack. Sempre tem uma saída melhor."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Uhh - stop.",
+   "pt": "Hãã... para."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Yeah, sure. What would you know about this?",
+   "pt": "Tá, claro. O que você ia saber disso?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I know things sometimes look bad, but blowing things up doesn't solve anything.",
+   "pt": "Sei que às vezes a coisa parece feia, mas explodir tudo não resolve nada."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Nothing. I don't know crap about your problems. Maybe you better tell me.",
+   "pt": "Nada. Não sei porra nenhuma dos seus problemas. Talvez seja melhor me contar."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "What is this - some kind of trick? Stall Jack until his buddies come to kill him?",
+   "pt": "O que é isso, algum truque? Enrolar o Jack até os comparsas chegarem pra matar ele?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Who wants to kill you?",
+   "pt": "Quem quer te matar?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Don't worry, nobody's going to hurt you.",
+   "pt": "Não se preocupe, ninguém vai te machucar."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "That damn bitch of my ex-wife, Mira, for one. She wants me dead.",
+   "pt": "A cadela maldita da minha ex-mulher, a Mira, pra começar. Ela quer me ver morto."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "So let the law deal with her. Not this way, Jack.",
+   "pt": "Então deixa a lei cuidar dela. Assim não, Jack."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You're right. She hired me to kill you. So what do you say? How about it, Jack?",
+   "pt": "Tem razão. Ela me contratou pra te matar. E aí, o que me diz? Que tal, Jack?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Who the hell's Mira?",
+   "pt": "Quem diabos é Mira?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "All right, you bastard. Let's do it!",
+   "pt": "Tá certo, seu desgraçado. Vamos nessa!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "What a joke! I am the law. Look what good it's done.",
+   "pt": "Que piada! Eu sou a lei. Olha no que deu."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Jack, think about this.",
+   "pt": "Jack, pensa bem."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "So blowing up the powerplant is going to fix Mira?",
+   "pt": "E explodir a usina vai dar um jeito na Mira?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Like I said. My ex. I catch her sleeping around and now she's saying I'm the bad guy. Got the court to give her everything and she's still trying to screw me.",
+   "pt": "Como eu disse. Minha ex. Pego ela pulando a cerca e agora ela diz que o vilão sou eu. Fez o tribunal dar tudo pra ela e ainda tá tentando me ferrar."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Whoa - that's hard. Completely unfair.",
+   "pt": "Nossa, isso é pesado. Totalmente injusto."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You can recover. Everything passes with time. She'll forget about you.",
+   "pt": "Você pode se recuperar. Tudo passa com o tempo. Ela vai te esquecer."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Sure...No. Crap, I don't know. I gotta do something. Let people know they can't go walking all over Jack.",
+   "pt": "Claro... Não. Merda, não sei. Tenho que fazer alguma coisa. Mostrar pro povo que não pode sair pisando no Jack."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "They know, Jack. Look at them. You blow yourself up now and they won't respect you at all.",
+   "pt": "Eles sabem, Jack. Olha pra eles. Se você se explodir agora, não vão te respeitar nem um pouco."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Look, think this through. Blow this place up and it'll just prove everything she says about you.",
+   "pt": "Olha, pensa direito. Se explodir este lugar, só vai provar tudo que ela diz de você."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "No kidding, Sherlock. Now folks are going to listen to me.",
+   "pt": "Não diga, gênio. Agora o povo vai me escutar."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Nobody's going to listen to you with a bomb in your hands. Put it down, come on out, and we can get this settled.",
+   "pt": "Ninguém vai te escutar com uma bomba na mão. Larga isso, sai daí, e a gente resolve."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Look, think this through. Blow this place up and and folks will say, \"Jack took the weak way. Let himself get pushed around by his ex-wife.\" She wins, you lose.",
+   "pt": "Olha, pensa direito. Se explodir este lugar, o povo vai dizer: \"O Jack escolheu a saída dos fracos. Deixou a ex-mulher mandar nele.\" Ela ganha, você perde."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You really think so?",
+   "pt": "Você acha mesmo?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yes, Jack. It's true.",
+   "pt": "Sim, Jack. É verdade."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Of course. What do you think - I'm lying?",
+   "pt": "Claro. O que você acha, que estou mentindo?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I don't know.",
+   "pt": "Sei lá."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Don't let her win, Jack.",
+   "pt": "Não deixa ela ganhar, Jack."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Now's your chance. Be the big man. Really stand her down.",
+   "pt": "É a sua chance. Seja o maioral. Encara ela de verdade."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Screw it. You're just full of it. You don't care about me!",
+   "pt": "Que se dane. Você só fala bosta. Não liga pra mim!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Ah hell, maybe you're right. This wasn't the greatest idea anyway.",
+   "pt": "Ah, inferno, talvez você tenha razão. Essa não foi a melhor das ideias mesmo."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I would've done it, you know.",
+   "pt": "Eu teria feito, sabe."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Damn Mira, now she'll get hers.",
+   "pt": "Maldita Mira, agora ela vai ver."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Now people know who Jack is, that's for sure.",
+   "pt": "Agora o povo sabe quem é o Jack, isso com certeza."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Just back off! I don't want to hurt you!",
+   "pt": "Só se afasta! Não quero te machucar!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "This don't concern you!",
+   "pt": "Isso não é da sua conta!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Go ahead, kill me. What do I care anymore?",
+   "pt": "Vai, me mata. Que me importa agora?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "This isn't your fight. Leave me alone.",
+   "pt": "Essa briga não é sua. Me deixa em paz."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I either blow up or you kill me. What's it matter?",
+   "pt": "Ou eu explodo, ou você me mata. Que diferença faz?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I'm not trying to hurt you! Just want them to remember...",
+   "pt": "Não tô tentando te machucar! Só quero que eles se lembrem..."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": " experience for taking care of Jack for Mira.",
+   "pt": " de experiência por cuidar do Jack para a Mira."
+  }
+ ]
+}

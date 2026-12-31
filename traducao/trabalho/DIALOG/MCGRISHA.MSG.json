@@ -1,0 +1,929 @@
+{
+ "arquivo": "DIALOG/MCGRISHA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A very active old man.",
+   "pt": "Um velho muito ativo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Grisham.",
+   "pt": "Grisham."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You can’t quite place him, but he looks familiar.",
+   "pt": "Você não sabe bem de onde, mas ele parece familiar."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "I told you you’d get yours!",
+   "pt": "Eu falei que você ia ter o troco!"
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "Bwahahaha!",
+   "pt": "Bwahahaha!"
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "Go away!",
+   "pt": "Vá embora!"
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "I'm busy!",
+   "pt": "Estou ocupado!"
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": "I knew my daughter was odd.",
+   "pt": "Eu sabia que minha filha era esquisita."
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "Different people, different tastes, I suppose.",
+   "pt": "Cada um com seu gosto, imagino."
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "I think I’m going to be sick.",
+   "pt": "Acho que vou vomitar."
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "I knew my son was odd.",
+   "pt": "Eu sabia que meu filho era esquisito."
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "I guess you’re family, now.",
+   "pt": "Acho que agora você é da família."
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "You take good care of my daughter.",
+   "pt": "Cuide bem da minha filha."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "You take good care of my son.",
+   "pt": "Cuide bem do meu filho."
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": "The name’s Grisham. Welcome to my slaughterhouse. You dropping off or picking up?",
+   "pt": "O nome é Grisham. Boas-vindas ao meu abatedouro. Veio deixar ou buscar?"
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "I guess picking up? I’m interested in buying some traveling provisions.",
+   "pt": "Buscar, acho. Quero comprar umas provisões de viagem."
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "You wouldn’t have happened to have seen a gold watch lying around here somewhere?",
+   "pt": "Por acaso você viu um relógio de ouro jogado por aqui?"
+  },
+  {
+   "i": 17,
+   "n": 350,
+   "som": "",
+   "en": "[Looking at Bessy] Dropping off.",
+   "pt": "[Olhando para a Bessy] Vim deixar."
+  },
+  {
+   "i": 18,
+   "n": 165,
+   "som": "",
+   "en": "What can I do for you now?",
+   "pt": "O que posso fazer por você agora?"
+  },
+  {
+   "i": 19,
+   "n": 166,
+   "som": "",
+   "en": "I would like to buy some of your famous jerky.",
+   "pt": "Gostaria de comprar um pouco da sua famosa carne seca."
+  },
+  {
+   "i": 20,
+   "n": 168,
+   "som": "",
+   "en": "Can you tell me a little bit about the slaughterhouse?",
+   "pt": "Pode me contar um pouco sobre o abatedouro?"
+  },
+  {
+   "i": 21,
+   "n": 169,
+   "som": "",
+   "en": "I see the drought hasn’t affected your business yet.",
+   "pt": "Vejo que a seca ainda não afetou seu negócio."
+  },
+  {
+   "i": 22,
+   "n": 360,
+   "som": "",
+   "en": "I'd like you to make some jerky for me.",
+   "pt": "Queria que você fizesse carne seca pra mim."
+  },
+  {
+   "i": 23,
+   "n": 170,
+   "som": "",
+   "en": "I knew you’d be able to handle it. Let’s see now, I owe you $1000 for completing the job. Of course, ",
+   "pt": "Eu sabia que você ia dar conta. Vejamos, devo $1000 a você por terminar o serviço. Claro, "
+  },
+  {
+   "i": 24,
+   "n": 171,
+   "som": "",
+   "en": " brahmin got killed due to your carelessness. At $100 per brahmin your reward is ",
+   "pt": " Brahmin morreram por descuido seu. A $100 por brahmin, sua recompensa é "
+  },
+  {
+   "i": 25,
+   "n": 172,
+   "som": "",
+   "en": ". Don’t even bother to lie about the number of brahmin killed -- I had one of my boys follow you\r\n out and watch from a distance.",
+   "pt": ". Nem tente mentir sobre quantas brahmin morreram: mandei um dos meus rapazes seguir você e observar de longe."
+  },
+  {
+   "i": 26,
+   "n": 173,
+   "som": "",
+   "en": "You never said anything about charging me if any brahmin died!",
+   "pt": "Você nunca disse que ia me cobrar se alguma brahmin morresse!"
+  },
+  {
+   "i": 27,
+   "n": 174,
+   "som": "",
+   "en": "Why, you conniving, dried up old coot. Arg! Mark my words - this is the last time you get the best\r\n of me!",
+   "pt": "Ora, seu velho ressecado e trapaceiro. Argh! Anote o que digo: esta é a última vez que você leva a melhor comigo!"
+  },
+  {
+   "i": 28,
+   "n": 175,
+   "som": "",
+   "en": "Thanks, pops; pleasure doing business with ya.",
+   "pt": "Valeu, vovô; foi um prazer fazer negócio com você."
+  },
+  {
+   "i": 29,
+   "n": 176,
+   "som": "",
+   "en": "How dare you show your face around here. I lost ten brahmin due to your cowardice. However, if\r\n you wish to make amends, $1500 would do a lot to cover my losses.",
+   "pt": "Como você ousa mostrar a cara por aqui? Perdi dez brahmin por causa da sua covardia. Mas, se quiser consertar as coisas, $1500 ajudariam muito a cobrir meu prejuízo."
+  },
+  {
+   "i": 30,
+   "n": 177,
+   "som": "",
+   "en": "Those brahmin weren’t worth more than a $1000.",
+   "pt": "Aquelas brahmin não valiam mais de $1000."
+  },
+  {
+   "i": 31,
+   "n": 178,
+   "som": "",
+   "en": "I don’t have that kind of money, and if I did, I wouldn’t give it to a little trickster like\r\n you.",
+   "pt": "Não tenho esse dinheiro todo, e se tivesse, não daria pra gente trapaceira feito você."
+  },
+  {
+   "i": 32,
+   "n": 179,
+   "som": "",
+   "en": "I’ve left my money in my room; let me go get it for you.",
+   "pt": "Deixei meu dinheiro no quarto; vou buscar pra você."
+  },
+  {
+   "i": 33,
+   "n": 180,
+   "som": "",
+   "en": "Ah! Of course, of course. Let’s see, for traveling, I recommend our world famous dried brahmin\r\n strips. Won’t spoil on the road and it’s tasty, too. Only $10 a package. You interested?",
+   "pt": "Ah! Claro, claro. Vejamos, para viagem, recomendo nossas tiras de brahmin seca, famosas no mundo todo. Não estragam na estrada e ainda são gostosas. Só $10 o pacote. Interessa?"
+  },
+  {
+   "i": 34,
+   "n": 181,
+   "som": "",
+   "en": "Sounds good; give me one package.",
+   "pt": "Parece bom; me dê um pacote."
+  },
+  {
+   "i": 35,
+   "n": 182,
+   "som": "",
+   "en": "No thanks, maybe later. I would like to ask you some questions, though.",
+   "pt": "Não, valeu, talvez depois. Mas gostaria de fazer umas perguntas."
+  },
+  {
+   "i": 36,
+   "n": 183,
+   "som": "",
+   "en": "A pleasure doing business with you. Is there anything else I can do for you?",
+   "pt": "Foi um prazer fazer negócio com você. Posso fazer mais alguma coisa por você?"
+  },
+  {
+   "i": 37,
+   "n": 185,
+   "som": "",
+   "en": "Wait! You look to be a capable traveler. I don’t suppose you’d be interested in making some\r\n money?",
+   "pt": "Espere! Você tem cara de quem sabe viajar. Será que teria interesse em ganhar um dinheiro?"
+  },
+  {
+   "i": 38,
+   "n": 186,
+   "som": "",
+   "en": "Are you sure you’re not interested in making some money? I’m quite sure you’d be able to solve\r\n my problem quite easily.",
+   "pt": "Tem certeza de que não quer ganhar um dinheiro? Tenho certeza de que você resolveria meu problema facilmente."
+  },
+  {
+   "i": 39,
+   "n": 187,
+   "som": "",
+   "en": "That depends. How much, what do I have to do, and most importantly, HOW MUCH?",
+   "pt": "Depende. Quanto, o que tenho que fazer e, o mais importante, QUANTO?"
+  },
+  {
+   "i": 40,
+   "n": 188,
+   "som": "",
+   "en": "Smart as whip! You remind me of myself when I was young. Simple... some wild dogs have been\r\n coming down out of the hills lately looking for food. I think they find brahmin easy prey and have been\r\n attacking my herds nightly. Wipe out their pack, and I’ll give you $1000.",
+   "pt": "Que cabeça afiada! Você me lembra eu mesmo quando jovem. É simples... uns cães selvagens andam descendo das colinas atrás de comida. Acho que as brahmin são presa fácil pra eles e têm atacado meus rebanhos toda noite. Acabe com a matilha e eu dou $1000 a você."
+  },
+  {
+   "i": 41,
+   "n": 189,
+   "som": "",
+   "en": "You’re holding something back, you old coot. What’s the catch?",
+   "pt": "Você está escondendo alguma coisa, seu velho. Qual é a pegadinha?"
+  },
+  {
+   "i": 42,
+   "n": 190,
+   "som": "",
+   "en": "Perceptive as well as smart. I knew I wouldn’t be able to pull anything on you. The catch is\r\n that for every brahmin you let get killed, I charge you $100. I pay well for success and I also charge\r\n for failure. That’s the risk you take working for me.",
+   "pt": "Observa bem e ainda pensa rápido. Eu sabia que não ia conseguir passar a perna em você. A pegadinha é que, para cada brahmin que você deixar morrer, eu cobro $100. Pago bem pelo sucesso e também cobro pelo fracasso. É o risco que se corre trabalhando pra mim."
+  },
+  {
+   "i": 43,
+   "n": 191,
+   "som": "",
+   "en": "Great! Head out to the pastures at night and kill the pack of wild dogs that are attacking my\r\n brahmin. Come back here when you finish the job.",
+   "pt": "Ótimo! Vá até os pastos à noite e mate a matilha de cães selvagens que está atacando minhas brahmin. Volte aqui quando terminar."
+  },
+  {
+   "i": 44,
+   "n": 192,
+   "som": "",
+   "en": "Great jumping horny jacko-snatchers! Is Cornelius still looking for his lost watch? Why can’t he\r\n accept that it’s gone? That dang watch never worked anyways, and I’ll be a brahmin’s uncle if it was\r\n actually made of gold. Give it up; you’ll never find it.",
+   "pt": "Pelos sacripantas saltitantes! O Cornelius ainda está atrás do relógio perdido dele? Por que ele não aceita que sumiu? Aquele maldito relógio nunca funcionou mesmo, e eu viro tio de brahmin se ele fosse mesmo de ouro. Desista; você nunca vai achar."
+  },
+  {
+   "i": 45,
+   "n": 193,
+   "som": "",
+   "en": "Actually, Farrel asked me to look for it.",
+   "pt": "Na verdade, o Farrel me pediu para procurar."
+  },
+  {
+   "i": 46,
+   "n": 194,
+   "som": "",
+   "en": "Can I ask you a few more questions?",
+   "pt": "Posso fazer mais umas perguntas?"
+  },
+  {
+   "i": 47,
+   "n": 195,
+   "som": "",
+   "en": "Thanks all the same, but I’ll keep looking.",
+   "pt": "Valeu mesmo assim, mas vou continuar procurando."
+  },
+  {
+   "i": 48,
+   "n": 196,
+   "som": "",
+   "en": "I didn’t? Are you sure? I could have sworn I told ya... maybe next time you won’t go accepting\r\n jobs until you know all the details. Now if you don’t mind, I have other work to attend to.",
+   "pt": "Não falei? Tem certeza? Eu podia jurar que tinha contado... talvez da próxima vez você não saia aceitando serviço sem saber todos os detalhes. Agora, se não se importa, tenho outro trabalho pra fazer."
+  },
+  {
+   "i": 49,
+   "n": 197,
+   "som": "",
+   "en": "Hehehe. Now that all depends. Are you planning to stay in town much longer? Bwahahahaha!",
+   "pt": "Hehehe. Isso agora depende. Você está pensando em ficar muito mais tempo na cidade? Bwahahahaha!"
+  },
+  {
+   "i": 50,
+   "n": 198,
+   "som": "",
+   "en": "I see you’re no fool. OK - $1000 then, and we call it even. Shake on it.",
+   "pt": "Vejo que ninguém passa você para trás. OK: $1000 então, e ficamos quites. Aperte aqui."
+  },
+  {
+   "i": 51,
+   "n": 199,
+   "som": "",
+   "en": "[SHAKE HANDS WITH GRISHAM]",
+   "pt": "[APERTAR A MÃO DE GRISHAM]"
+  },
+  {
+   "i": 52,
+   "n": 200,
+   "som": "",
+   "en": "Now hold on a minute. Now that I think of it, those brahmin looked a bit thin. How about $750,\r\n instead?",
+   "pt": "Espera um momento. Pensando bem, aquelas brahmin pareciam meio magras. Que tal $750, em vez disso?"
+  },
+  {
+   "i": 53,
+   "n": 201,
+   "som": "",
+   "en": "I changed my mind, I don’t want to pay you.",
+   "pt": "Mudei de ideia, não quero pagar."
+  },
+  {
+   "i": 54,
+   "n": 202,
+   "som": "",
+   "en": "[Gives you a big toothy smile] Good to see you’re a person of character.",
+   "pt": "[Dá um sorrisão cheio de dentes] Bom ver que você tem caráter."
+  },
+  {
+   "i": 55,
+   "n": 203,
+   "som": "",
+   "en": "[Grisham turns beet red and talks to you with teeth clenched.] OK, $750 then. Give me the money!",
+   "pt": "[Grisham fica vermelho como beterraba e fala com os dentes cerrados.] OK, $750 então. Me dá o dinheiro!"
+  },
+  {
+   "i": 56,
+   "n": 204,
+   "som": "",
+   "en": "You know, $750 still seems kind of expensive. Those brahmin would have died anyway if the dogs\r\n didn’t get them first. But I’m not totally selfish; I’ll give you $50.",
+   "pt": "Sabe, $750 ainda parece meio caro. Aquelas brahmin iam morrer de qualquer jeito se os cães não as pegassem antes. Mas não sou totalmente egoísta; dou $50."
+  },
+  {
+   "i": 57,
+   "n": 206,
+   "som": "",
+   "en": "FINE! GIVE ME THE MONEY AND GET OUT!",
+   "pt": "TÁ BOM! ME DÁ O DINHEIRO E CAI FORA!"
+  },
+  {
+   "i": 58,
+   "n": 207,
+   "som": "",
+   "en": "[LEAVE WITHOUT PAYING]",
+   "pt": "[SAIR SEM PAGAR]"
+  },
+  {
+   "i": 59,
+   "n": 208,
+   "som": "",
+   "en": "Mark my words, you’ll get yours. If not by me, then by someone else.",
+   "pt": "Anote o que digo, você vai ter o troco. Se não for por mim, vai ser por outro."
+  },
+  {
+   "i": 60,
+   "n": 209,
+   "som": "",
+   "en": "[Grisham smiles at you in such a way that you involuntarily take a step back.] Why don’t you\r\n just keep your money? I have feeling you might have need of it later.",
+   "pt": "[Grisham sorri para você de um jeito que você dá um passo para trás sem querer.] Por que você não fica com o seu dinheiro? Tenho a sensação de que vai precisar dele mais tarde."
+  },
+  {
+   "i": 61,
+   "n": 210,
+   "som": "",
+   "en": "Not much to tell. I run the slaughterhouse in Modoc; you want something slaughtered, you bring\r\n it to me. I’ll kill it for ya and make it into some of the best jerky you’ve ever tasted.",
+   "pt": "Não tem muito o que contar. Eu toco o abatedouro de Modoc; se quiser abater alguma coisa, é só trazer pra mim. Mato pra você e transformo numa das melhores carnes secas que você já provou."
+  },
+  {
+   "i": 62,
+   "n": 211,
+   "som": "",
+   "en": "What about the hides and other parts of the animal?",
+   "pt": "E o couro e as outras partes do animal?"
+  },
+  {
+   "i": 63,
+   "n": 213,
+   "som": "",
+   "en": "Actually, it has kind of helped my business. Nobody has been able to grow sufficient\r\n food for their brahmin, so they are severely culling their herds. But that’s just a temporary thing;\r\n you have to look at the big picture. With the decline in the brahmin population, my business can only\r\n suffer.",
+   "pt": "Na verdade, até ajudou um pouco o meu negócio. Ninguém conseguiu plantar comida suficiente para as brahmin, então estão abatendo pesado os rebanhos. Mas isso é coisa passageira; tem que olhar o quadro geral. Com a queda da população de brahmin, meu negócio só pode sofrer."
+  },
+  {
+   "i": 64,
+   "n": 215,
+   "som": "",
+   "en": "[Grisham walks around you, pokes you a couple of times and then opens you mouth and checks your\r\n teeth.] Ah! A fine, healthy specimen. You’ll do fine. Ahem… Bad doggies, killing good brahmin. Go kill\r\n the bad doggies for your friend Grisham. Grisham will give big reward. OK?",
+   "pt": "[Grisham anda ao seu redor, cutuca você umas vezes, depois abre a sua boca e examina os dentes.] Ah! Um belo exemplar, bem saudável. Você serve. Hum-hum... Au-aus maus, matando brahmin boas. Vá matar os au-aus maus para o seu amigo Grisham. Grisham vai dar recompensa grande. OK?"
+  },
+  {
+   "i": 65,
+   "n": 216,
+   "som": "",
+   "en": "No, me like doggies. Only bad man no like doggies. Me go away from bad man.",
+   "pt": "Não, eu gostá de au-au. Só homem mau não gostá de au-au. Eu ir embora longe de homem mau."
+  },
+  {
+   "i": 66,
+   "n": 217,
+   "som": "",
+   "en": "I do it. Go there now!",
+   "pt": "Eu fazê. Ir lá agora!"
+  },
+  {
+   "i": 67,
+   "n": 218,
+   "som": "",
+   "en": "Good! Remember, bad things go ‘Woof! Woof!’ Good things go ‘Moo.’ Try not to kill the good things.",
+   "pt": "Bom! Lembre: coisa ruim faz \"Au! Au!\" Coisa boa faz \"Muu.\" Tente não matar as coisas boas."
+  },
+  {
+   "i": 68,
+   "n": 219,
+   "som": "",
+   "en": "You seem to be a little short of money. I don’t take credit and I certainly don’t believe in\r\n giving something for nothing.",
+   "pt": "Parece que está faltando um dinheirinho. Não faço fiado e certamente não acredito em dar alguma coisa a troco de nada."
+  },
+  {
+   "i": 69,
+   "n": 221,
+   "som": "",
+   "en": "That’s what I get for sending a Neanderthal. Just go!",
+   "pt": "Bem feito pra mim, mandar um neandertal. Vá embora!"
+  },
+  {
+   "i": 70,
+   "n": 222,
+   "som": "",
+   "en": "Uh… snarf ick unga bunga. Now take your money and be a good little Neanderthal and leave.",
+   "pt": "Ahn... snarf ick unga bunga. Agora pegue seu dinheiro, seja um bom neandertal e vá embora."
+  },
+  {
+   "i": 71,
+   "n": 223,
+   "som": "",
+   "en": "You are quick, aren’t you? Well, if you ask you can retrieve any part of the animal you want.\r\n Balthus will usually buy the hides, and Rose will buy whatever scraps you don’t want. She uses it to\r\n make soup and feed her dogs.",
+   "pt": "Você pega as coisas rápido, hein? Bom, se quiser, é só pedir que você leva qualquer parte do animal. O Balthas geralmente compra o couro, e a Rose compra os restos que você não quiser. Ela usa pra fazer sopa e alimentar os cachorros."
+  },
+  {
+   "i": 72,
+   "n": 225,
+   "som": "",
+   "en": "You’ve got to be kidding. Everyone knows Farrel took the watch. Why would he ask you to search\r\n for it… unless Farrel didn’t steal the watch after all! Or maybe this is a trick to convince everyone\r\n he didn’t take it. I need to think this out.",
+   "pt": "Só pode ser brincadeira. Todo mundo sabe que o Farrel pegou o relógio. Por que ele pediria pra você procurar... a não ser que o Farrel não tenha roubado relógio nenhum! Ou talvez seja um truque pra convencer todo mundo de que não foi ele. Preciso pensar nisso."
+  },
+  {
+   "i": 73,
+   "n": 228,
+   "som": "",
+   "en": "Boy, don’t even try to explain this. I don’t want to hear it. I’m gonna get the preacher, make\r\n this all lawful like, and you will leave and take my son with you when you go.",
+   "pt": "Olha, nem tente explicar isso. Não quero ouvir. Vou chamar o pregador, deixar tudo dentro da lei, e você vai embora levando meu filho junto."
+  },
+  {
+   "i": 74,
+   "n": 229,
+   "som": "",
+   "en": "I can’t say I’m not just a little turned on by this, but I can’t have her living in this house\r\n now that I’ve seen it. You two are going to have to get hitched and leave.",
+   "pt": "Não vou dizer que isso não me deixa um pouco animado, mas não dá pra ela morar nesta casa depois do que eu vi. Vocês dois vão ter que se amarrar e ir embora."
+  },
+  {
+   "i": 75,
+   "n": 230,
+   "som": "",
+   "en": "You mind explaining what yer doing with my daughter?",
+   "pt": "Pode explicar o que está fazendo com a minha filha?"
+  },
+  {
+   "i": 76,
+   "n": 231,
+   "som": "",
+   "en": "You mind explaining what yer doing with my son?",
+   "pt": "Pode explicar o que está fazendo com o meu filho?"
+  },
+  {
+   "i": 77,
+   "n": 232,
+   "som": "",
+   "en": "Let me explain it to you gently, pops. There are these birds and bees, you see… ",
+   "pt": "Deixa eu explicar com calma, vovô. Existem as abelhinhas e as florzinhas, sabe... "
+  },
+  {
+   "i": 78,
+   "n": 233,
+   "som": "",
+   "en": "I’m a doctor, and I was just giving her a complete physical.",
+   "pt": "Sou da medicina, e só estava fazendo um exame completo nela."
+  },
+  {
+   "i": 79,
+   "n": 234,
+   "som": "",
+   "en": "I’m a doctor, and I was just giving him a complete physical.",
+   "pt": "Sou da medicina, e só estava fazendo um exame completo nele."
+  },
+  {
+   "i": 80,
+   "n": 235,
+   "som": "",
+   "en": "This isn’t what it appears to be.",
+   "pt": "Não é o que parece."
+  },
+  {
+   "i": 81,
+   "n": 236,
+   "som": "",
+   "en": "That’s just great. I’m going to have a smart-ass as son-in-law. Well,, come on… son. Let’s get\r\n this over with.",
+   "pt": "Que maravilha. Vou ter um engraçadinho de genro. Bom, vamos lá... filho. Vamos acabar logo com isso."
+  },
+  {
+   "i": 82,
+   "n": 237,
+   "som": "",
+   "en": "That’s just great. I’m going to have a smart-ass as a daughter-in-law. Well come on… daughter. Let’s get\r\n this over with.",
+   "pt": "Que maravilha. Vou ter uma engraçadinha de nora. Bom, vamos lá... filha. Vamos acabar logo com isso."
+  },
+  {
+   "i": 83,
+   "n": 238,
+   "som": "",
+   "en": "Let me see. It looked to me that you and my daughter were imitating the brahmin during mating\r\n season.",
+   "pt": "Deixa eu ver. Me pareceu que você e minha filha estavam imitando as brahmin na época do cio."
+  },
+  {
+   "i": 84,
+   "n": 239,
+   "som": "",
+   "en": "Let me see - it looked to me that you and my son were doing the horizontal tango between the\r\n sheets.",
+   "pt": "Deixa eu ver: me pareceu que você e meu filho estavam dançando o tango deitado entre os lençóis."
+  },
+  {
+   "i": 85,
+   "n": 240,
+   "som": "",
+   "en": "OK, maybe it is what it appears to be. But it’s only sex, it’s not like there’s love involved or\r\n anything.",
+   "pt": "OK, talvez seja o que parece. Mas é só sexo, não é como se tivesse amor no meio nem nada."
+  },
+  {
+   "i": 86,
+   "n": 241,
+   "som": "",
+   "en": "I understand perfectly. Hormones, and it being that special time of the year.",
+   "pt": "Entendo perfeitamente. Hormônios, e é aquela época especial do ano."
+  },
+  {
+   "i": 87,
+   "n": 242,
+   "som": "",
+   "en": "I’m glad you understand.",
+   "pt": "Fico feliz que você entenda."
+  },
+  {
+   "i": 88,
+   "n": 243,
+   "som": "",
+   "en": "I understand. I hope you understand that you both are gonna hafta get hitched. Can’t have rumors\r\n flying about town, you know. Come along and let’s go get the preacher. Don’t make me fill ya full of\r\n buckshot.",
+   "pt": "Entendo. Espero que você entenda que vocês dois vão ter que se amarrar. Não dá pra ter boato rolando pela cidade, sabe. Venha, vamos chamar o pregador. Não me obrigue a encher você de chumbo."
+  },
+  {
+   "i": 89,
+   "n": 244,
+   "som": "",
+   "en": "Really? Then why were you both naked?",
+   "pt": "É mesmo? Então por que vocês estavam sem roupa?"
+  },
+  {
+   "i": 90,
+   "n": 245,
+   "som": "",
+   "en": "Germs? I mean GERMS! Very important to be clean when doing these examinations.",
+   "pt": "Germes? Quer dizer, GERMES! É muito importante a higiene nesses exames."
+  },
+  {
+   "i": 91,
+   "n": 246,
+   "som": "",
+   "en": "Well as long as yer a doctor, I guess it’s OK. You best get dressed; rumors tend to start\r\n because of misunderstandings like this. While you’re here, I’ve been having these pains down in my\r\n anus and was wondering if you could take a look at it.",
+   "pt": "Bom, contanto que você seja da medicina, acho que tudo bem. É melhor se vestir; boatos costumam começar por causa de mal-entendidos assim. Já que você está aqui, ando sentindo umas dores no ânus e queria saber se você podia dar uma olhada."
+  },
+  {
+   "i": 92,
+   "n": 247,
+   "som": "",
+   "en": "Err… I’ll take a look at that later. I have another patient waiting for me. Bye.",
+   "pt": "Ahn... Vejo isso depois. Tem outro paciente me esperando. Tchau."
+  },
+  {
+   "i": 93,
+   "n": 248,
+   "som": "",
+   "en": "Yeah. Why don’t you just come with me to get the preacher? Don’t try anything funny, or you will\r\n need a doctor.",
+   "pt": "Pois é. Por que você não vem comigo buscar o pregador? Não tente nenhuma gracinha, ou vai precisar mesmo de médico."
+  },
+  {
+   "i": 94,
+   "n": 260,
+   "som": "",
+   "en": "I knew you’d be able to handle it. Let’s see now, I owe you $1000 for completing the job. Here\r\n you go.",
+   "pt": "Eu sabia que você ia dar conta. Vejamos, devo $1000 a você por terminar o serviço. Aqui está."
+  },
+  {
+   "i": 95,
+   "n": 300,
+   "som": "",
+   "en": "What the hell is going on here?",
+   "pt": "Que diabos está acontecendo aqui?"
+  },
+  {
+   "i": 96,
+   "n": 301,
+   "som": "",
+   "en": "Uhhh... Sir, I was just...",
+   "pt": "Ahhh... Senhor, eu só estava..."
+  },
+  {
+   "i": 97,
+   "n": 302,
+   "som": "",
+   "en": "You keep your damn hands off of her...",
+   "pt": "Tire essas malditas mãos dela..."
+  },
+  {
+   "i": 98,
+   "n": 400,
+   "som": "",
+   "en": "What's going on in here?",
+   "pt": "O que está acontecendo aí dentro?"
+  },
+  {
+   "i": 99,
+   "n": 402,
+   "som": "",
+   "en": "Holy shit! I knew ",
+   "pt": "Puta merda! Eu sabia que "
+  },
+  {
+   "i": 100,
+   "n": 452,
+   "som": "",
+   "en": " was different, but there's only one way to make this right!",
+   "pt": " era diferente, mas só há um jeito de consertar isso!"
+  },
+  {
+   "i": 101,
+   "n": 403,
+   "som": "",
+   "en": "How dare you sully the honor of my ",
+   "pt": "Como você ousa manchar a honra de "
+  },
+  {
+   "i": 102,
+   "n": 453,
+   "som": "",
+   "en": ". There's only one way to make this right!",
+   "pt": "? Só há um jeito de consertar isso!"
+  },
+  {
+   "i": 103,
+   "n": 404,
+   "som": "",
+   "en": "Uh, Jo, can we just skip to the vow tying parts?",
+   "pt": "Ahn, Jo, dá pra pular direto pra parte dos votos?"
+  },
+  {
+   "i": 104,
+   "n": 406,
+   "som": "",
+   "en": "Boy...",
+   "pt": "Rapaz..."
+  },
+  {
+   "i": 105,
+   "n": 407,
+   "som": "",
+   "en": "Missy...",
+   "pt": "Mocinha..."
+  },
+  {
+   "i": 106,
+   "n": 410,
+   "som": "",
+   "en": "Don't make me make ",
+   "pt": "Não me obrigue a deixar "
+  },
+  {
+   "i": 107,
+   "n": 460,
+   "som": "",
+   "en": " a widow.",
+   "pt": " viúva."
+  },
+  {
+   "i": 108,
+   "n": 461,
+   "som": "",
+   "en": " a widower.",
+   "pt": " viúvo."
+  },
+  {
+   "i": 109,
+   "n": 412,
+   "som": "",
+   "en": "Miria",
+   "pt": "Miria"
+  },
+  {
+   "i": 110,
+   "n": 413,
+   "som": "",
+   "en": "Davin",
+   "pt": "Davin"
+  },
+  {
+   "i": 111,
+   "n": 220,
+   "som": "",
+   "en": "You're not going anywhere, boy!",
+   "pt": "Você não vai a lugar nenhum, rapaz!"
+  },
+  {
+   "i": 112,
+   "n": 221,
+   "som": "",
+   "en": "You're not going anywhere, missy!",
+   "pt": "Você não vai a lugar nenhum, mocinha!"
+  },
+  {
+   "i": 113,
+   "n": 500,
+   "som": "",
+   "en": "Why, that's a fine looking animal you have there. Should make some fine jerky. Tell you what,\r\n I'll just keep some of the jerky as payment. What do you say?",
+   "pt": "Ora, que belo animal você tem aí. Deve dar uma bela carne seca. Façamos assim: fico só com um pouco da carne como pagamento. Que tal?"
+  },
+  {
+   "i": 114,
+   "n": 501,
+   "som": "",
+   "en": "No way! I love Bess. Nobody is going make jerky out of her.",
+   "pt": "De jeito nenhum! Eu amo a Bess. Ninguém vai fazer carne seca dela."
+  },
+  {
+   "i": 115,
+   "n": 502,
+   "som": "",
+   "en": "Sounds good to me. When can I come back to pick up my jerky?",
+   "pt": "Parece bom. Quando posso voltar para buscar minha carne seca?"
+  },
+  {
+   "i": 116,
+   "n": 503,
+   "som": "",
+   "en": "Forget it, gramps. I'm outta here.",
+   "pt": "Esquece, vovô. Tô fora."
+  },
+  {
+   "i": 117,
+   "n": 510,
+   "som": "",
+   "en": "Oh… you're one of those. Wouldn't want to take your 'friend' away from you. Nights out in the\r\n desert would probably be awfully lonely without her. I don't have time for this; I have work to do.",
+   "pt": "Ah... é desse tipo de gente que você é. Eu não ia querer separar você da sua \"amiga\". As noites no deserto provavelmente seriam bem solitárias sem ela. Não tenho tempo pra isso; tenho trabalho a fazer."
+  },
+  {
+   "i": 118,
+   "n": 515,
+   "som": "",
+   "en": "Great! Come back in about a week. You can pick up your jerky in the smokehouse located just\r\n outside of the slaughterhouse. I'll leave it in a sack for you. Good doing business with you.",
+   "pt": "Ótimo! Volte em mais ou menos uma semana. Você pode pegar sua carne seca no defumadouro, logo do lado de fora do abatedouro. Vou deixar num saco pra você. Foi bom fazer negócio."
+  },
+  {
+   "i": 119,
+   "n": 600,
+   "som": "",
+   "en": "Howdy ",
+   "pt": "Opa, "
+  },
+  {
+   "i": 120,
+   "n": 1600,
+   "som": "",
+   "en": ". I hope you're taking good care of my daughter, Miria. She is the light of my life and it\r\n would break my heart if anything were to happen to her. Where is she by the way? I was sure hoping\r\n to see her again.",
+   "pt": ". Espero que você esteja cuidando bem da minha filha, a Miria. Ela é a luz da minha vida, e meu coração se partiria se alguma coisa acontecesse com ela. Onde ela está, aliás? Eu queria tanto vê-la de novo."
+  },
+  {
+   "i": 121,
+   "n": 601,
+   "som": "",
+   "en": "Well, if it isn't ",
+   "pt": "Ora, se não é "
+  },
+  {
+   "i": 122,
+   "n": 1601,
+   "som": "",
+   "en": ". How's the married life treating you? I see my son Davin isn't traveling with you. I sure\r\n do miss him. Maybe the next time you visit you can bring him along. It sure would make an old man\r\n happy if he could see his only son again.",
+   "pt": ". Como anda o casamento? Vejo que meu filho Davin não está viajando com você. Sinto muita falta dele. Quem sabe na próxima visita você o traz. Ia deixar um velho muito feliz ver o único filho de novo."
+  },
+  {
+   "i": 123,
+   "n": 602,
+   "som": "",
+   "en": "Uhhh, he's dead.",
+   "pt": "Ahn, ele morreu."
+  },
+  {
+   "i": 124,
+   "n": 603,
+   "som": "",
+   "en": "Uhhh, she's dead.",
+   "pt": "Ahn, ela morreu."
+  },
+  {
+   "i": 125,
+   "n": 604,
+   "som": "",
+   "en": "Miria was alive when I left her, but I'm pretty sure she's dead by now.",
+   "pt": "A Miria estava viva quando a deixei, mas tenho quase certeza de que já morreu."
+  },
+  {
+   "i": 126,
+   "n": 605,
+   "som": "",
+   "en": "Davin was alive when I left her, but I'm pretty sure she's dead by now.",
+   "pt": "O Davin estava vivo quando o deixei, mas tenho quase certeza de que já morreu."
+  },
+  {
+   "i": 127,
+   "n": 606,
+   "som": "",
+   "en": "Davin , uhhh, couldn't make the trip, but I'll let him know you said, \"Hi,\" when I see him again.",
+   "pt": "O Davin, ahn, não pôde vir, mas digo que você mandou um oi quando o vir de novo."
+  },
+  {
+   "i": 128,
+   "n": 607,
+   "som": "",
+   "en": "Miria , uhhh, couldn't make the trip but I'll send her your love when I see her again.",
+   "pt": "A Miria, ahn, não pôde vir, mas mando seu carinho quando a vir de novo."
+  },
+  {
+   "i": 129,
+   "n": 700,
+   "som": "",
+   "en": "Aggg... [A shocked look comes over Grisham's face as he suddenly grasps his chest and collapses to the floor.]",
+   "pt": "Aggg... [Uma expressão de choque toma o rosto de Grisham quando ele de repente agarra o peito e desaba no chão.]"
+  },
+  {
+   "i": 130,
+   "n": 750,
+   "som": "",
+   "en": "Well, I have to get back to work now. I'll see you around.",
+   "pt": "Bom, tenho que voltar ao trabalho agora. A gente se vê."
+  },
+  {
+   "i": 131,
+   "n": 800,
+   "som": "",
+   "en": "You have saved Grisham's brahmin.",
+   "pt": "Você salvou as brahmin do Grisham."
+  }
+ ]
+}

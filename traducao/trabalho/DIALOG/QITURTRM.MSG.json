@@ -1,0 +1,1139 @@
+{
+ "arquivo": "DIALOG/QITURTRM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a terminal.",
+   "pt": "Você vê um terminal."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a terminal. It appears to be operational.",
+   "pt": "Você vê um terminal. Parece estar funcionando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a DataPlex 2000 SmarTerminal, with a full 64k of RAM, it's the very latest in computer technology - too bad it's not working right now.",
+   "pt": "Você vê um SmarTerminal DataPlex 2000, com 64k completos de RAM, o que há de mais moderno em tecnologia de computadores - pena que não está funcionando no momento."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a DataPlex 2000 SmarTerminal, with a full 64k of RAM, it's the very latest in computer technology.",
+   "pt": "Você vê um SmarTerminal DataPlex 2000, com 64k completos de RAM, o que há de mais moderno em tecnologia de computadores."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Welcome to PoseidoNet. Enter Menu Selection:",
+   "pt": "Boas-vindas à PoseidoNet. Escolha uma Opção do Menu:"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Log On.",
+   "pt": "Entrar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Help.",
+   "pt": "Ajuda."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "End Session.",
+   "pt": "Encerrar Sessão."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "This terminal is playing an Indian movie, but it's really boring.",
+   "pt": "Este terminal está passando um filme indiano, mas é muito chato."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "This terminal is playing a program about target shooting. All you can see is a bull's-eye.",
+   "pt": "Este terminal está passando um programa sobre tiro ao alvo. Só dá para ver a mosca de um alvo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This terminal is showing some kind of modern art - some work with many different colors of stripes.",
+   "pt": "Este terminal está mostrando algum tipo de arte moderna - uma obra com listras de muitas cores diferentes."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You see a terminal. It shows little green bombs moving diagonally across the screen.",
+   "pt": "Você vê um terminal. Ele mostra pequenas bombas verdes se movendo na diagonal pela tela."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "This terminal has a message on it, \"It is now safe to turn off your computer.\" You wonder what it means.",
+   "pt": "Há uma mensagem neste terminal: \"Agora é seguro desligar o seu computador.\" Você se pergunta o que isso quer dizer."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You see an image of red, green, and blue, pinpoints of light combined to make a picture of something….",
+   "pt": "Você vê uma imagem de pontinhos de luz vermelhos, verdes e azuis combinados para formar a figura de alguma coisa...."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "There's a hideous visage peering back at you. Oh, wait, this terminal is off.",
+   "pt": "Há um semblante medonho olhando de volta para você. Ah, espere, este terminal está desligado."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "This window peers into a dark dimension beyond space and time.",
+   "pt": "Esta janela dá para uma dimensão sombria além do espaço e do tempo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "This terminal has a message on it; \"Loading Fenestra '98.\" The terminal is covered with a thick layer of dust. ",
+   "pt": "Há uma mensagem neste terminal: \"Carregando Fenestra '98.\" O terminal está coberto por uma grossa camada de poeira. "
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "This terminal seems to be an Apricot-brand terminal. It's running something called Fallout 2. Wow, it looks like it's multiplayer and 3D.",
+   "pt": "Este terminal parece ser da marca Apricot. Está rodando uma coisa chamada Fallout 2. Uau, parece que é multijogador e em 3D."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Enter User ID:",
+   "pt": "Digite a ID de Usuário:"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "(Let me try this) List users.",
+   "pt": "(Vou tentar isto) Listar usuários."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "(I wonder if this'll work?) Smith, J.",
+   "pt": "(Será que isto funciona?) Smith, J."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Back.",
+   "pt": "Voltar."
+  },
+  {
+   "i": 22,
+   "n": 123,
+   "som": "",
+   "en": "I think I better do this somewhere else.",
+   "pt": "Acho melhor fazer isso em outro lugar."
+  },
+  {
+   "i": 23,
+   "n": 124,
+   "som": "",
+   "en": "Listing (the terminal displays a list of about 500 names)",
+   "pt": "Listando (o terminal exibe uma lista com uns 500 nomes)"
+  },
+  {
+   "i": 24,
+   "n": 125,
+   "som": "",
+   "en": "Listing (the computer displays a list of names)",
+   "pt": "Listando (o computador exibe uma lista de nomes)"
+  },
+  {
+   "i": 25,
+   "n": 126,
+   "som": "",
+   "en": "Select User ID or Log Off:",
+   "pt": "Selecione a ID de Usuário ou Saia:"
+  },
+  {
+   "i": 26,
+   "n": 127,
+   "som": "",
+   "en": "(This one has okay access.) Smith, J.",
+   "pt": "(Este tem um acesso razoável.) Smith, J."
+  },
+  {
+   "i": 27,
+   "n": 128,
+   "som": "",
+   "en": "(This one looks kind of special.) Presidential Passkey-Security Override",
+   "pt": "(Este parece meio especial.) Senha Presidencial-Substituição de Segurança"
+  },
+  {
+   "i": 28,
+   "n": 129,
+   "som": "",
+   "en": "(This has better than average access.) Murray, T.",
+   "pt": "(Este tem um acesso acima da média.) Murray, T."
+  },
+  {
+   "i": 29,
+   "n": 130,
+   "som": "",
+   "en": " (This one has good access.) Curling, Dr. C.",
+   "pt": " (Este tem um bom acesso.) Curling, Dr. C."
+  },
+  {
+   "i": 30,
+   "n": 131,
+   "som": "",
+   "en": "(This one looks as though it has really good access.) Bird, D.",
+   "pt": "(Este parece ter um acesso muito bom.) Bird, D."
+  },
+  {
+   "i": 31,
+   "n": 132,
+   "som": "",
+   "en": "(Maybe I'll try this later.) Log off.",
+   "pt": "(Talvez eu tente isto depois.) Sair."
+  },
+  {
+   "i": 32,
+   "n": 133,
+   "som": "",
+   "en": "Select: ",
+   "pt": "Selecione: "
+  },
+  {
+   "i": 33,
+   "n": 134,
+   "som": "",
+   "en": "                A. E. C.: Atomic Powerplant Operations,",
+   "pt": "                C. E. A.: Operações da Usina Atômica,"
+  },
+  {
+   "i": 34,
+   "n": 135,
+   "som": "",
+   "en": "                Security Status?",
+   "pt": "                Situação da Segurança?"
+  },
+  {
+   "i": 35,
+   "n": 136,
+   "som": "",
+   "en": "Download A. E. C.: Atomic Powerplant Operations",
+   "pt": "Baixar C. E. A.: Operações da Usina Atômica"
+  },
+  {
+   "i": 36,
+   "n": 137,
+   "som": "",
+   "en": "Security Status",
+   "pt": "Situação da Segurança"
+  },
+  {
+   "i": 37,
+   "n": 138,
+   "som": "",
+   "en": "Return to User ID:",
+   "pt": "Voltar à ID de Usuário:"
+  },
+  {
+   "i": 38,
+   "n": 139,
+   "som": "",
+   "en": "Select: ",
+   "pt": "Selecione: "
+  },
+  {
+   "i": 39,
+   "n": 140,
+   "som": "",
+   "en": "                Security Level: Current Status",
+   "pt": "                Nível de Segurança: Situação Atual"
+  },
+  {
+   "i": 40,
+   "n": 141,
+   "som": "",
+   "en": "                Chemical Corps: Project Status Report",
+   "pt": "                Corpo Químico: Relatório do Projeto"
+  },
+  {
+   "i": 41,
+   "n": 142,
+   "som": "",
+   "en": "                A. E. C.: Atomic Powerplant Operations",
+   "pt": "                C. E. A.: Operações da Usina Atômica"
+  },
+  {
+   "i": 42,
+   "n": 143,
+   "som": "",
+   "en": "                Security Status?",
+   "pt": "                Situação da Segurança?"
+  },
+  {
+   "i": 43,
+   "n": 144,
+   "som": "",
+   "en": "Security/Level: Current Status",
+   "pt": "Segurança/Nível: Situação Atual"
+  },
+  {
+   "i": 44,
+   "n": 145,
+   "som": "",
+   "en": "Download Chemical Corps: Project Status Report",
+   "pt": "Baixar Corpo Químico: Relatório do Projeto"
+  },
+  {
+   "i": 45,
+   "n": 146,
+   "som": "",
+   "en": "Download A. E. C.: Atomic Powerplant Operations",
+   "pt": "Baixar C. E. A.: Operações da Usina Atômica"
+  },
+  {
+   "i": 46,
+   "n": 147,
+   "som": "",
+   "en": "Security Status",
+   "pt": "Situação da Segurança"
+  },
+  {
+   "i": 47,
+   "n": 148,
+   "som": "",
+   "en": "Return to User ID:",
+   "pt": "Voltar à ID de Usuário:"
+  },
+  {
+   "i": 48,
+   "n": 149,
+   "som": "",
+   "en": "Select: ",
+   "pt": "Selecione: "
+  },
+  {
+   "i": 49,
+   "n": 150,
+   "som": "",
+   "en": "                State of the Nation: Current Status, ",
+   "pt": "                Estado da Nação: Situação Atual, "
+  },
+  {
+   "i": 50,
+   "n": 151,
+   "som": "",
+   "en": "                (WORD LIST), ",
+   "pt": "                (LISTA DE PALAVRAS), "
+  },
+  {
+   "i": 51,
+   "n": 152,
+   "som": "",
+   "en": "                Security Level: Current Status,",
+   "pt": "                Nível de Segurança: Situação Atual,"
+  },
+  {
+   "i": 52,
+   "n": 153,
+   "som": "",
+   "en": "                Chemical Corps: Project Status Report,",
+   "pt": "                Corpo Químico: Relatório do Projeto,"
+  },
+  {
+   "i": 53,
+   "n": 154,
+   "som": "",
+   "en": "                A. E. C.: Atomic Powerplant Operations,",
+   "pt": "                C. E. A.: Operações da Usina Atômica,"
+  },
+  {
+   "i": 54,
+   "n": 155,
+   "som": "",
+   "en": "                Security Status?",
+   "pt": "                Situação da Segurança?"
+  },
+  {
+   "i": 55,
+   "n": 156,
+   "som": "",
+   "en": "State of the Nation: Current Status",
+   "pt": "Estado da Nação: Situação Atual"
+  },
+  {
+   "i": 56,
+   "n": 157,
+   "som": "",
+   "en": "Download Word List",
+   "pt": "Baixar Lista de Palavras"
+  },
+  {
+   "i": 57,
+   "n": 158,
+   "som": "",
+   "en": "Security/Level: Current Status",
+   "pt": "Segurança/Nível: Situação Atual"
+  },
+  {
+   "i": 58,
+   "n": 159,
+   "som": "",
+   "en": "Download Chemical Corps: Project Status Report",
+   "pt": "Baixar Corpo Químico: Relatório do Projeto"
+  },
+  {
+   "i": 59,
+   "n": 160,
+   "som": "",
+   "en": "Download A. E. C.: Atomic Powerplant Operations",
+   "pt": "Baixar C. E. A.: Operações da Usina Atômica"
+  },
+  {
+   "i": 60,
+   "n": 161,
+   "som": "",
+   "en": "Security Status",
+   "pt": "Situação da Segurança"
+  },
+  {
+   "i": 61,
+   "n": 162,
+   "som": "",
+   "en": "Return to User ID:",
+   "pt": "Voltar à ID de Usuário:"
+  },
+  {
+   "i": 62,
+   "n": 163,
+   "som": "",
+   "en": "Select: Security Status?",
+   "pt": "Selecione: Situação da Segurança?"
+  },
+  {
+   "i": 63,
+   "n": 164,
+   "som": "",
+   "en": "Security Status",
+   "pt": "Situação da Segurança"
+  },
+  {
+   "i": 64,
+   "n": 165,
+   "som": "",
+   "en": "End Access",
+   "pt": "Encerrar Acesso"
+  },
+  {
+   "i": 65,
+   "n": 166,
+   "som": "",
+   "en": "Download Complete.",
+   "pt": "Download Concluído."
+  },
+  {
+   "i": 66,
+   "n": 167,
+   "som": "",
+   "en": "State of the Nation: Current Status",
+   "pt": "Estado da Nação: Situação Atual"
+  },
+  {
+   "i": 67,
+   "n": 168,
+   "som": "",
+   "en": "Download Word List",
+   "pt": "Baixar Lista de Palavras"
+  },
+  {
+   "i": 68,
+   "n": 169,
+   "som": "",
+   "en": "Security/Level: Current Status",
+   "pt": "Segurança/Nível: Situação Atual"
+  },
+  {
+   "i": 69,
+   "n": 170,
+   "som": "",
+   "en": "Download Chemical Corps: Project Status Report",
+   "pt": "Baixar Corpo Químico: Relatório do Projeto"
+  },
+  {
+   "i": 70,
+   "n": 171,
+   "som": "",
+   "en": "Download A. E. C.: Atomic Powerplant Operations",
+   "pt": "Baixar C. E. A.: Operações da Usina Atômica"
+  },
+  {
+   "i": 71,
+   "n": 172,
+   "som": "",
+   "en": "Return to User ID:",
+   "pt": "Voltar à ID de Usuário:"
+  },
+  {
+   "i": 72,
+   "n": 173,
+   "som": "",
+   "en": "Download Complete.",
+   "pt": "Download Concluído."
+  },
+  {
+   "i": 73,
+   "n": 174,
+   "som": "",
+   "en": "Download Word List",
+   "pt": "Baixar Lista de Palavras"
+  },
+  {
+   "i": 74,
+   "n": 175,
+   "som": "",
+   "en": "Security/Level: Current Status",
+   "pt": "Segurança/Nível: Situação Atual"
+  },
+  {
+   "i": 75,
+   "n": 176,
+   "som": "",
+   "en": "Download Chemical Corps: Project Status Report",
+   "pt": "Baixar Corpo Químico: Relatório do Projeto"
+  },
+  {
+   "i": 76,
+   "n": 177,
+   "som": "",
+   "en": "Download A. E. C.: Atomic Powerplant Operations",
+   "pt": "Baixar C. E. A.: Operações da Usina Atômica"
+  },
+  {
+   "i": 77,
+   "n": 178,
+   "som": "",
+   "en": "Security Status",
+   "pt": "Situação da Segurança"
+  },
+  {
+   "i": 78,
+   "n": 179,
+   "som": "",
+   "en": "Return to User ID:",
+   "pt": "Voltar à ID de Usuário:"
+  },
+  {
+   "i": 79,
+   "n": 180,
+   "som": "",
+   "en": "Download Complete.",
+   "pt": "Download Concluído."
+  },
+  {
+   "i": 80,
+   "n": 181,
+   "som": "",
+   "en": "State of the Nation: Current Status",
+   "pt": "Estado da Nação: Situação Atual"
+  },
+  {
+   "i": 81,
+   "n": 182,
+   "som": "",
+   "en": "Security/Level: Current Status",
+   "pt": "Segurança/Nível: Situação Atual"
+  },
+  {
+   "i": 82,
+   "n": 183,
+   "som": "",
+   "en": "Download Chemical Corps: Project Status Report",
+   "pt": "Baixar Corpo Químico: Relatório do Projeto"
+  },
+  {
+   "i": 83,
+   "n": 184,
+   "som": "",
+   "en": "Download A. E. C.: Atomic Powerplant Operations",
+   "pt": "Baixar C. E. A.: Operações da Usina Atômica"
+  },
+  {
+   "i": 84,
+   "n": 185,
+   "som": "",
+   "en": "Security Status",
+   "pt": "Situação da Segurança"
+  },
+  {
+   "i": 85,
+   "n": 186,
+   "som": "",
+   "en": "Return to User ID:",
+   "pt": "Voltar à ID de Usuário:"
+  },
+  {
+   "i": 86,
+   "n": 187,
+   "som": "",
+   "en": "Guard Barracks Level: Security turrets currently at Armed Alert status.",
+   "pt": "Nível do Alojamento dos Guardas: Torretas de segurança no momento em estado Alerta Armado."
+  },
+  {
+   "i": 87,
+   "n": 188,
+   "som": "",
+   "en": "Guard Barracks Level: Security turrets currently at Normal status.",
+   "pt": "Nível do Alojamento dos Guardas: Torretas de segurança no momento em estado Normal."
+  },
+  {
+   "i": 88,
+   "n": 189,
+   "som": "",
+   "en": "Guard Barracks Level: Security turrets currently at Deactivated Maintenance status.",
+   "pt": "Nível do Alojamento dos Guardas: Torretas de segurança no momento em estado Desativadas para Manutenção."
+  },
+  {
+   "i": 89,
+   "n": 190,
+   "som": "",
+   "en": "Test Subject Holding Level: Security turrets currently at Armed Alert status.",
+   "pt": "Nível de Detenção de Cobaias: Torretas de segurança no momento em estado Alerta Armado."
+  },
+  {
+   "i": 90,
+   "n": 191,
+   "som": "",
+   "en": "Test Subject Holding Level: Security turrets currently at Normal status.",
+   "pt": "Nível de Detenção de Cobaias: Torretas de segurança no momento em estado Normal."
+  },
+  {
+   "i": 91,
+   "n": 192,
+   "som": "",
+   "en": "Test Subject Holding Level: Security turrets currently at Deactivated Maintenance status.",
+   "pt": "Nível de Detenção de Cobaias: Torretas de segurança no momento em estado Desativadas para Manutenção."
+  },
+  {
+   "i": 92,
+   "n": 193,
+   "som": "",
+   "en": "Research and Development Project Area: Security turrets currently at Armed Alert status.",
+   "pt": "Área de Projetos de Pesquisa e Desenvolvimento: Torretas de segurança no momento em estado Alerta Armado."
+  },
+  {
+   "i": 93,
+   "n": 194,
+   "som": "",
+   "en": "Research and Development Project Area: Security turrets currently at Normal status.",
+   "pt": "Área de Projetos de Pesquisa e Desenvolvimento: Torretas de segurança no momento em estado Normal."
+  },
+  {
+   "i": 94,
+   "n": 195,
+   "som": "",
+   "en": "Research and Development Project Area: Security turrets currently at Deactivated Maintenance status.",
+   "pt": "Área de Projetos de Pesquisa e Desenvolvimento: Torretas de segurança no momento em estado Desativadas para Manutenção."
+  },
+  {
+   "i": 95,
+   "n": 196,
+   "som": "",
+   "en": "Executive Office Area: Security turrets currently at Armed Alert status.",
+   "pt": "Área do Gabinete Executivo: Torretas de segurança no momento em estado Alerta Armado."
+  },
+  {
+   "i": 96,
+   "n": 197,
+   "som": "",
+   "en": "Executive Office Area: Security turrets currently at Normal status.",
+   "pt": "Área do Gabinete Executivo: Torretas de segurança no momento em estado Normal."
+  },
+  {
+   "i": 97,
+   "n": 198,
+   "som": "",
+   "en": "Executive Office Area: Security turrets currently at Deactivated Maintenance status.",
+   "pt": "Área do Gabinete Executivo: Torretas de segurança no momento em estado Desativadas para Manutenção."
+  },
+  {
+   "i": 98,
+   "n": 199,
+   "som": "",
+   "en": "Information and Powerplant Level: Security turrets currently at Armed Alert status.",
+   "pt": "Nível de Informações e Usina: Torretas de segurança no momento em estado Alerta Armado."
+  },
+  {
+   "i": 99,
+   "n": 200,
+   "som": "",
+   "en": "Information and Powerplant Level: Security turrets currently at Normal status.",
+   "pt": "Nível de Informações e Usina: Torretas de segurança no momento em estado Normal."
+  },
+  {
+   "i": 100,
+   "n": 201,
+   "som": "",
+   "en": "Information and Powerplant Level: Security turrets currently at Deactivated Maintenance status.",
+   "pt": "Nível de Informações e Usina: Torretas de segurança no momento em estado Desativadas para Manutenção."
+  },
+  {
+   "i": 101,
+   "n": 202,
+   "som": "",
+   "en": "Adjust security level",
+   "pt": "Ajustar nível de segurança"
+  },
+  {
+   "i": 102,
+   "n": 203,
+   "som": "",
+   "en": "State of the Nation: Current status",
+   "pt": "Estado da Nação: Situação atual"
+  },
+  {
+   "i": 103,
+   "n": 204,
+   "som": "",
+   "en": "Download Word List.",
+   "pt": "Baixar Lista de Palavras."
+  },
+  {
+   "i": 104,
+   "n": 205,
+   "som": "",
+   "en": "Download Chemical Corps: Project Status Report",
+   "pt": "Baixar Corpo Químico: Relatório do Projeto"
+  },
+  {
+   "i": 105,
+   "n": 206,
+   "som": "",
+   "en": "Download A. E. C.: Atomic Powerplant Operations",
+   "pt": "Baixar C. E. A.: Operações da Usina Atômica"
+  },
+  {
+   "i": 106,
+   "n": 207,
+   "som": "",
+   "en": "Security status",
+   "pt": "Situação da segurança"
+  },
+  {
+   "i": 107,
+   "n": 208,
+   "som": "",
+   "en": "Return to User ID:",
+   "pt": "Voltar à ID de Usuário:"
+  },
+  {
+   "i": 108,
+   "n": 209,
+   "som": "",
+   "en": "Download complete.",
+   "pt": "Download concluído."
+  },
+  {
+   "i": 109,
+   "n": 210,
+   "som": "",
+   "en": "Download State of the Nation: Current status",
+   "pt": "Baixar Estado da Nação: Situação atual"
+  },
+  {
+   "i": 110,
+   "n": 211,
+   "som": "",
+   "en": "Download Word List",
+   "pt": "Baixar Lista de Palavras"
+  },
+  {
+   "i": 111,
+   "n": 212,
+   "som": "",
+   "en": "Security/Level: Current Status",
+   "pt": "Segurança/Nível: Situação Atual"
+  },
+  {
+   "i": 112,
+   "n": 213,
+   "som": "",
+   "en": "Download A. E. C.: Atomic Powerplant Operations",
+   "pt": "Baixar C. E. A.: Operações da Usina Atômica"
+  },
+  {
+   "i": 113,
+   "n": 215,
+   "som": "",
+   "en": "Security Status",
+   "pt": "Situação da Segurança"
+  },
+  {
+   "i": 114,
+   "n": 216,
+   "som": "",
+   "en": "Return to User ID:",
+   "pt": "Voltar à ID de Usuário:"
+  },
+  {
+   "i": 115,
+   "n": 217,
+   "som": "",
+   "en": "Download complete.",
+   "pt": "Download concluído."
+  },
+  {
+   "i": 116,
+   "n": 218,
+   "som": "",
+   "en": "Download State of the Nation: Current status",
+   "pt": "Baixar Estado da Nação: Situação atual"
+  },
+  {
+   "i": 117,
+   "n": 219,
+   "som": "",
+   "en": "Download Word List",
+   "pt": "Baixar Lista de Palavras"
+  },
+  {
+   "i": 118,
+   "n": 220,
+   "som": "",
+   "en": "Security/Level: Current status",
+   "pt": "Segurança/Nível: Situação atual"
+  },
+  {
+   "i": 119,
+   "n": 221,
+   "som": "",
+   "en": "Download Chemical Corps: Project Status Report",
+   "pt": "Baixar Corpo Químico: Relatório do Projeto"
+  },
+  {
+   "i": 120,
+   "n": 222,
+   "som": "",
+   "en": "Security status",
+   "pt": "Situação da segurança"
+  },
+  {
+   "i": 121,
+   "n": 223,
+   "som": "",
+   "en": "Return to User ID:",
+   "pt": "Voltar à ID de Usuário:"
+  },
+  {
+   "i": 122,
+   "n": 224,
+   "som": "",
+   "en": "This terminal currently running deep diagnostic. Please try another terminal. Thank-you.",
+   "pt": "Este terminal está executando um diagnóstico profundo. Por favor, tente outro terminal. Obrigado."
+  },
+  {
+   "i": 123,
+   "n": 225,
+   "som": "",
+   "en": "Welcome to PoseidoNet Help system. We regret that your Help files are currently out of date, and unavailable. Seek Help file update? (Y/N)",
+   "pt": "Boas-vindas ao sistema de Ajuda da PoseidoNet. Lamentamos informar que os seus arquivos de Ajuda estão desatualizados e indisponíveis. Buscar atualização do arquivo de Ajuda? (S/N)"
+  },
+  {
+   "i": 124,
+   "n": 226,
+   "som": "",
+   "en": "Yes",
+   "pt": "Sim"
+  },
+  {
+   "i": 125,
+   "n": 227,
+   "som": "",
+   "en": "No, Back",
+   "pt": "Não, Voltar"
+  },
+  {
+   "i": 126,
+   "n": 228,
+   "som": "",
+   "en": "User Help file update not available with trial PoseidoNet software. Please purchase full version for full access to all further updates. Your trial period for PoseidoNet access is 59, 439 days overdue.",
+   "pt": "Atualização do arquivo de Ajuda do usuário indisponível na versão de avaliação do software PoseidoNet. Adquira a versão completa para ter acesso total a todas as atualizações futuras. O seu período de avaliação do acesso à PoseidoNet está vencido há 59.439 dias."
+  },
+  {
+   "i": 127,
+   "n": 229,
+   "som": "",
+   "en": "Back to Log On.",
+   "pt": "Voltar à tela de Entrada."
+  },
+  {
+   "i": 128,
+   "n": 230,
+   "som": "",
+   "en": "End session",
+   "pt": "Encerrar sessão"
+  },
+  {
+   "i": 129,
+   "n": 231,
+   "som": "",
+   "en": "Security override requires Presidential-only passkey. Options allowed: Counter Insurgency, Emergency Defensive Systems Shutdown.",
+   "pt": "A substituição de segurança exige senha exclusiva Presidencial. Opções permitidas: Contrainsurgência, Desligamento de Emergência dos Sistemas Defensivos."
+  },
+  {
+   "i": 130,
+   "n": 232,
+   "som": "",
+   "en": "(I'll take a look at this one.) Counter Insurgency.",
+   "pt": "(Vou dar uma olhada nesta.) Contrainsurgência."
+  },
+  {
+   "i": 131,
+   "n": 233,
+   "som": "",
+   "en": "(I'll take a look at this one.) Emergency Defensive Systems Shutdown.",
+   "pt": "(Vou dar uma olhada nesta.) Desligamento de Emergência dos Sistemas Defensivos."
+  },
+  {
+   "i": 132,
+   "n": 234,
+   "som": "",
+   "en": "(Maybe I should try something less conspicuous) Return to User ID.",
+   "pt": "(Talvez eu deva tentar algo que chame menos atenção) Voltar à ID de Usuário."
+  },
+  {
+   "i": 133,
+   "n": 235,
+   "som": "",
+   "en": "(I don't think I want to mess with this right now.) Log Off",
+   "pt": "(Acho que não quero mexer com isto agora.) Sair"
+  },
+  {
+   "i": 134,
+   "n": 236,
+   "som": "",
+   "en": "Counter Insurgency. In the event of an armed rebellion, Presidential Security Keycard allows defensive systems to be turned on all, previously loyal, but now threatening units within an area. Defensive systems are programmed to attack most dangerous foe first. Warning! Current operational level - Entry levels only!",
+   "pt": "Contrainsurgência. Em caso de rebelião armada, o Cartão de Segurança Presidencial permite que os sistemas defensivos sejam ativados contra todas as unidades de uma área antes leais, mas agora ameaçadoras. Os sistemas defensivos são programados para atacar primeiro o inimigo mais perigoso. Atenção! Nível operacional atual - Somente níveis de entrada!"
+  },
+  {
+   "i": 135,
+   "n": 237,
+   "som": "",
+   "en": "(That sounds useful.) Activate Counter Insurgency Protocol.",
+   "pt": "(Isso parece útil.) Ativar Protocolo de Contrainsurgência."
+  },
+  {
+   "i": 136,
+   "n": 238,
+   "som": "",
+   "en": "(Maybe I'll give that a shot some other time.) Back",
+   "pt": "(Talvez eu tente isso outra hora.) Voltar"
+  },
+  {
+   "i": 137,
+   "n": 239,
+   "som": "",
+   "en": "(I don't want to play with the computer any more right now.) Log off.",
+   "pt": "(Não quero mais brincar com o computador agora.) Sair."
+  },
+  {
+   "i": 138,
+   "n": 240,
+   "som": "",
+   "en": "Presidential Security Passkey recognized, Good day, Mr. President…. Emergency Counter Insurgency Protocol initiated… Target acquired",
+   "pt": "Senha de Segurança Presidencial reconhecida. Bom dia, senhor Presidente.... Protocolo de Contrainsurgência de Emergência iniciado... Alvo adquirido"
+  },
+  {
+   "i": 139,
+   "n": 241,
+   "som": "",
+   "en": "(I think I'll stand back and see what happens.)",
+   "pt": "(Acho que vou ficar de longe e ver o que acontece.)"
+  },
+  {
+   "i": 140,
+   "n": 242,
+   "som": "",
+   "en": "Presidential Security Passkey recognized, Good day, Mr. President…. Emergency Counter Insurgency Protocol initiated…**Malfunction**… Security link offline on this level. Please submit form FG-I-106-32-0635 to authorize repair services. Thanks for using another fine Vault-Tek product. Good day.",
+   "pt": "Senha de Segurança Presidencial reconhecida. Bom dia, senhor Presidente.... Protocolo de Contrainsurgência de Emergência iniciado...**Falha**... Conexão de segurança fora do ar neste nível. Envie o formulário FG-I-106-32-0635 para autorizar os serviços de reparo. Obrigado por usar mais um excelente produto Vault-Tec. Tenha um bom dia."
+  },
+  {
+   "i": 141,
+   "n": 243,
+   "som": "",
+   "en": "(Maybe it'll work on the entry levels. Hmm,  that must mean the area just before the dock. I'll have to give it a try there.) Return to User ID.",
+   "pt": "(Talvez funcione nos níveis de entrada. Hmm, deve ser a área logo antes do cais. Vou ter que tentar lá.) Voltar à ID de Usuário."
+  },
+  {
+   "i": 142,
+   "n": 244,
+   "som": "",
+   "en": "(I wonder what else I can try?) Back",
+   "pt": "(O que mais será que posso tentar?) Voltar"
+  },
+  {
+   "i": 143,
+   "n": 245,
+   "som": "",
+   "en": "Presidential Security Keycard required to access this function. Keycard not found.",
+   "pt": "Cartão de Segurança Presidencial necessário para acessar esta função. Cartão não encontrado."
+  },
+  {
+   "i": 144,
+   "n": 246,
+   "som": "",
+   "en": "(I wonder what else I can try?) Back",
+   "pt": "(O que mais será que posso tentar?) Voltar"
+  },
+  {
+   "i": 145,
+   "n": 247,
+   "som": "",
+   "en": "Emergency Defensive Systems Shutdown temporarily shuts down active security systems on a level by level basis. Shutdown starts deep diagnostic procedure before initiating auto-reboot of security systems.",
+   "pt": "O Desligamento de Emergência dos Sistemas Defensivos desativa temporariamente os sistemas de segurança ativos, nível por nível. O desligamento inicia um procedimento de diagnóstico profundo antes da reinicialização automática dos sistemas de segurança."
+  },
+  {
+   "i": 146,
+   "n": 248,
+   "som": "",
+   "en": "(That sounds like something good to try.) Activate Emergency Defensive Systems Shutdown.",
+   "pt": "(Isso parece uma boa coisa pra tentar.) Ativar Desligamento de Emergência dos Sistemas Defensivos."
+  },
+  {
+   "i": 147,
+   "n": 249,
+   "som": "",
+   "en": "(Hmm, maybe I'll try this some other time.) Back.",
+   "pt": "(Hmm, talvez eu tente isto outra hora.) Voltar."
+  },
+  {
+   "i": 148,
+   "n": 250,
+   "som": "",
+   "en": "(I don't want to play with the computer any more right now.) Log off.",
+   "pt": "(Não quero mais brincar com o computador agora.) Sair."
+  },
+  {
+   "i": 149,
+   "n": 251,
+   "som": "",
+   "en": "Presidential Security Passkey recognized, Good day, Mr. President…. Emergency Defensive Systems Shutdown initiated…Performing deep diagnostic. Alpha….Bravo….Charlie….",
+   "pt": "Senha de Segurança Presidencial reconhecida. Bom dia, senhor Presidente.... Desligamento de Emergência dos Sistemas Defensivos iniciado...Executando diagnóstico profundo. Alfa....Bravo....Charlie...."
+  },
+  {
+   "i": 150,
+   "n": 252,
+   "som": "",
+   "en": "(For some strange reason, I don't think I want to do this right now.) Back.",
+   "pt": "(Por algum estranho motivo, acho que não quero fazer isto agora.) Voltar."
+  },
+  {
+   "i": 151,
+   "n": 253,
+   "som": "",
+   "en": "(I better get moving, while this thing is still running that diagnostic). Log off.",
+   "pt": "(É melhor eu me mexer enquanto este negócio ainda está no diagnóstico). Sair."
+  },
+  {
+   "i": 152,
+   "n": 254,
+   "som": "",
+   "en": "Presidential Security Passkey not recognized.  Access denied.",
+   "pt": "Senha de Segurança Presidencial não reconhecida. Acesso negado."
+  },
+  {
+   "i": 153,
+   "n": 255,
+   "som": "",
+   "en": "(Hmm, I wonder if I can fool the scanner into thinking I have the key by hacking into the access file. I think I'll try.)",
+   "pt": "(Hmm, será que consigo enganar o leitor, fazendo ele achar que tenho a chave, se eu invadir o arquivo de acesso? Acho que vou tentar.)"
+  },
+  {
+   "i": 154,
+   "n": 256,
+   "som": "",
+   "en": "(Oh well, it was worth a shot.) Back.",
+   "pt": "(Paciência, valeu a tentativa.) Voltar."
+  },
+  {
+   "i": 155,
+   "n": 257,
+   "som": "",
+   "en": "Security Passkey Scanner malfunction noted…Reinitializing scanner….",
+   "pt": "Falha detectada no Leitor de Senha de Segurança....Reinicializando leitor...."
+  },
+  {
+   "i": 156,
+   "n": 258,
+   "som": "",
+   "en": "(That's my chance, now if I can only get it to think it's recognized the Presidential Passkey….)",
+   "pt": "(É a minha chance, agora é só fazer ele achar que reconheceu a Senha Presidencial....)"
+  },
+  {
+   "i": 157,
+   "n": 259,
+   "som": "",
+   "en": "(Damn, well nothing ventured…..) Back.",
+   "pt": "(Droga, bom, quem não arrisca.....) Voltar."
+  },
+  {
+   "i": 158,
+   "n": 260,
+   "som": "",
+   "en": "Scanner reinitialized. Rescanning….",
+   "pt": "Leitor reinicializado. Refazendo a leitura...."
+  },
+  {
+   "i": 159,
+   "n": 261,
+   "som": "",
+   "en": "(Here's the big moment.)-You type feverishly.",
+   "pt": "(Chegou o grande momento.)-Você digita freneticamente."
+  },
+  {
+   "i": 160,
+   "n": 262,
+   "som": "",
+   "en": "Illegal procedure detected. Further access to this terminal is denied…Maintenance alert sent.",
+   "pt": "Procedimento ilegal detectado. Novo acesso a este terminal negado...Alerta de manutenção enviado."
+  },
+  {
+   "i": 161,
+   "n": 263,
+   "som": "",
+   "en": "Damn. That's not what I wanted at all.",
+   "pt": "Droga. Não era nada disso que eu queria."
+  }
+ ]
+}

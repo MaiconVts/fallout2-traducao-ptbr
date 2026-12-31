@@ -1,0 +1,334 @@
+{
+ "arquivo": "DIALOG/GCHANK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a glowing ghoul with a concerned look on his face.",
+   "pt": "Você vê um necrótico brilhante com cara de preocupação."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Hank the glowing ghoul, a worker here in the powerplant.",
+   "pt": "Você vê Hank, o necrótico brilhante, um funcionário aqui da usina."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a glowing ghoul monitoring some power plant gauges.",
+   "pt": "Você vê um necrótico brilhante monitorando alguns medidores da usina."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "Hello, I’m Hank. I take care of the inside of the reactor core. Not that much ever needs to be\r\n done there.",
+   "pt": "Olá, eu sou o Hank. Cuido da parte de dentro do núcleo do reator. Não que precise fazer muita coisa lá."
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "Hello, nice of you to visit me again. Feels nice and toasty this close to the core. Most\r\n smoothies don't care for that.",
+   "pt": "Olá, que bom você me visitar de novo. Aqui perto do núcleo é bem quentinho. A maioria dos lisinhos não curte isso, não."
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "Hi, Hank. I need to get inside the Core.",
+   "pt": "Oi, Hank. Preciso entrar no Núcleo."
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "Hank, I have a coolant report from Harold that you need to see. Here you go.",
+   "pt": "Hank, tenho um relatório de refrigeração do Harold que você precisa ver. Aqui."
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "Hi there, Hank. I’m just taking the tour. Goodbye.",
+   "pt": "Oi, Hank. Só estou fazendo um passeio. Tchau."
+  },
+  {
+   "i": 8,
+   "n": 120,
+   "som": "",
+   "en": "Heh, heh. I wouldn’t advise that, smoothy. You’d fry into a crisp. Me, I like the warmth, but I\r\n wouldn’t recommend it for you. Quite a bit of heat and radiation in there. That’s why the smoothies\r\n that built this place included a maintenance bot.",
+   "pt": "He, he. Não recomendo, lisinho. Você ia virar torresmo. Eu gosto do calorzinho, mas pra você eu não aconselho. Tem um bocado de calor e radiação lá dentro. Por isso os lisinhos que construíram este lugar incluíram um robô de manutenção."
+  },
+  {
+   "i": 9,
+   "n": 121,
+   "som": "",
+   "en": "Maintenance bot?",
+   "pt": "Robô de manutenção?"
+  },
+  {
+   "i": 10,
+   "n": 122,
+   "som": "",
+   "en": "Oh, thanks. Goodbye.",
+   "pt": "Ah, valeu. Tchau."
+  },
+  {
+   "i": 11,
+   "n": 130,
+   "som": "",
+   "en": "Let me look this over. According to this, our coolant level is way too high. I would’ve thought\r\n that turning off the coolant would lead to immediate meltdown but I guess not. I’d better go turn off\r\n the coolant right now.",
+   "pt": "Deixa eu dar uma olhada. Segundo isto, o nosso nível de refrigerante está alto demais. Eu achava que desligar o refrigerante ia dar fusão na hora, mas pelo visto não. É melhor eu ir desligar o refrigerante agora mesmo."
+  },
+  {
+   "i": 12,
+   "n": 131,
+   "som": "",
+   "en": "That report said our coolant level was too high. I should turn off the coolant now, don’t you\r\n think?",
+   "pt": "Esse relatório disse que o nosso nível de refrigerante estava alto demais. Devo desligar o refrigerante agora, não acha?"
+  },
+  {
+   "i": 13,
+   "n": 132,
+   "som": "",
+   "en": "Good thinking, Hank. I better be going. Goodbye.",
+   "pt": "Bem pensado, Hank. É melhor eu ir. Tchau."
+  },
+  {
+   "i": 14,
+   "n": 133,
+   "som": "",
+   "en": "On second thought, maybe you should wait a moment on that. Let me check with Harold before you\r\n turn off the coolant. Goodbye.",
+   "pt": "Pensando bem, talvez você devesse esperar um momento. Deixa eu conferir com o Harold antes de você desligar o refrigerante. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 140,
+   "som": "",
+   "en": "Yeah, the smoothies that built this place didn’t want to fry either, so they included a robot.\r\n It was designed to perform maintenance tasks by remote control from a terminal in a room to the west.",
+   "pt": "É, os lisinhos que construíram este lugar também não queriam fritar, então botaram um robô. Ele foi projetado pra fazer serviços de manutenção por controle remoto, de um terminal numa sala a oeste."
+  },
+  {
+   "i": 16,
+   "n": 141,
+   "som": "",
+   "en": "That’s perfect. I can use that.",
+   "pt": "Perfeito. Isso eu posso usar."
+  },
+  {
+   "i": 17,
+   "n": 142,
+   "som": "",
+   "en": "I’ll have to check that out. Goodbye.",
+   "pt": "Vou ter que dar uma olhada nisso. Tchau."
+  },
+  {
+   "i": 18,
+   "n": 150,
+   "som": "",
+   "en": "Nice part you got there. Just what we need.",
+   "pt": "Bela peça essa que você tem aí. Bem o que a gente precisa."
+  },
+  {
+   "i": 19,
+   "n": 151,
+   "som": "",
+   "en": "Glad you like it. Want to install it?",
+   "pt": "Que bom que gostou. Quer instalar?"
+  },
+  {
+   "i": 20,
+   "n": 152,
+   "som": "",
+   "en": "Thanks, I really like it too. Goodbye.",
+   "pt": "Valeu, eu também gosto muito dela. Tchau."
+  },
+  {
+   "i": 21,
+   "n": 160,
+   "som": "",
+   "en": "I’d like to help you out, but I wouldn’t know how to install something like that. I mostly just\r\n watch the gauges here. Try Festus. He’s the resident parts genius -— just ask him.",
+   "pt": "Eu queria te ajudar, mas não ia saber instalar um troço desses. Eu fico mais é olhando os medidores aqui. Tenta o Festus. Ele é o gênio das peças da casa -- é só perguntar pra ele."
+  },
+  {
+   "i": 22,
+   "n": 161,
+   "som": "",
+   "en": "Where is Festus?",
+   "pt": "Onde está o Festus?"
+  },
+  {
+   "i": 23,
+   "n": 162,
+   "som": "",
+   "en": "Is there any other way?",
+   "pt": "Tem algum outro jeito?"
+  },
+  {
+   "i": 24,
+   "n": 163,
+   "som": "",
+   "en": "Okay. Goodbye.",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 25,
+   "n": 170,
+   "som": "",
+   "en": "You talk to Festus about installing that part yet?",
+   "pt": "Você já falou com o Festus sobre instalar essa peça?"
+  },
+  {
+   "i": 26,
+   "n": 171,
+   "som": "",
+   "en": "Where is he?",
+   "pt": "Onde ele está?"
+  },
+  {
+   "i": 27,
+   "n": 172,
+   "som": "",
+   "en": "Is there any other way?",
+   "pt": "Tem algum outro jeito?"
+  },
+  {
+   "i": 28,
+   "n": 173,
+   "som": "",
+   "en": "Not yet. Maybe I’ll go do that now. Goodbye.",
+   "pt": "Ainda não. Talvez eu vá fazer isso agora. Tchau."
+  },
+  {
+   "i": 29,
+   "n": 180,
+   "som": "",
+   "en": "Festus is out the way you came in. He’s in the control room. Can’t miss him... he’s the smelly,\r\n whiny one tottering about underneath that huge ego. He should be able to help you.",
+   "pt": "O Festus fica por onde você entrou. Ele está na sala de controle. Não tem como errar... é o fedorento chorão que anda cambaleando debaixo daquele ego enorme. Ele deve conseguir te ajudar."
+  },
+  {
+   "i": 30,
+   "n": 181,
+   "som": "",
+   "en": "Thanks. Goodbye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 31,
+   "n": 190,
+   "som": "",
+   "en": "Well, if you could control the maintenance robot, it might be able to install it. Or, you could\r\n just walk in there and install it yourself.",
+   "pt": "Bom, se você conseguisse controlar o robô de manutenção, talvez ele conseguisse instalar. Ou você podia simplesmente entrar lá e instalar por conta própria."
+  },
+  {
+   "i": 32,
+   "n": 191,
+   "som": "",
+   "en": "Maintenance robot?",
+   "pt": "Robô de manutenção?"
+  },
+  {
+   "i": 33,
+   "n": 192,
+   "som": "",
+   "en": "Install it myself?",
+   "pt": "Instalar por conta própria?"
+  },
+  {
+   "i": 34,
+   "n": 200,
+   "som": "",
+   "en": "Well, it hasn’t worked too well, lately. It kept overheating. We don’t need to use it anyway, so\r\n we didn’t bother to fix the heat shielding on it. If you can figure out the control codes and don’t run\r\n it for too long, you may be able to get it to do what you want.",
+   "pt": "Bom, ele não anda funcionando muito bem. Vivia superaquecendo. A gente não precisa usar mesmo, então nem se deu ao trabalho de consertar a blindagem térmica dele. Se você descobrir os códigos de controle e não deixar ele ligado muito tempo, talvez consiga fazer ele obedecer."
+  },
+  {
+   "i": 35,
+   "n": 201,
+   "som": "",
+   "en": "Thanks. Goodbye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 36,
+   "n": 210,
+   "som": "",
+   "en": "Thanks for fixing the reactor.",
+   "pt": "Obrigado por consertar o reator."
+  },
+  {
+   "i": 37,
+   "n": 211,
+   "som": "",
+   "en": "Is it cooler in here lately?",
+   "pt": "Anda mais fresco aqui ultimamente?"
+  },
+  {
+   "i": 38,
+   "n": 212,
+   "som": "",
+   "en": "Thanks for helping us out.",
+   "pt": "Obrigado por ajudar a gente."
+  },
+  {
+   "i": 39,
+   "n": 220,
+   "som": "",
+   "en": "I’ve never heard her hum like that.",
+   "pt": "Nunca ouvi a usina zunir desse jeito."
+  },
+  {
+   "i": 40,
+   "n": 221,
+   "som": "",
+   "en": "Purring like a kitten.",
+   "pt": "Ronronando que nem um gatinho."
+  },
+  {
+   "i": 41,
+   "n": 222,
+   "som": "",
+   "en": "Runs better than ever.",
+   "pt": "Funcionando melhor do que nunca."
+  },
+  {
+   "i": 42,
+   "n": 230,
+   "som": "",
+   "en": "Just stay out of the way and don’t touch anything.",
+   "pt": "Só não atrapalha e não encosta em nada."
+  },
+  {
+   "i": 43,
+   "n": 231,
+   "som": "",
+   "en": "How’d you get in here?",
+   "pt": "Como foi que você entrou aqui?"
+  },
+  {
+   "i": 44,
+   "n": 232,
+   "som": "",
+   "en": "Why don’t you take a little walk through those doors. Glowing pit, pretty-pretty. Heh, heh,\r\n heh.",
+   "pt": "Por que não dá um passeiozinho por aquelas portas. Poço brilhante, que lindeza. He, he, he."
+  },
+  {
+   "i": 45,
+   "n": 300,
+   "som": "",
+   "en": "You tricked Hank into starting a meltdown.",
+   "pt": "Você enganou o Hank e fez ele começar uma fusão do núcleo."
+  },
+  {
+   "i": 46,
+   "n": 900,
+   "som": "",
+   "en": "Can't you see that I am busy?",
+   "pt": "Não está vendo que eu estou ocupado?"
+  }
+ ]
+}

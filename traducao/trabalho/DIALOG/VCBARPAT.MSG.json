@@ -1,0 +1,376 @@
+{
+ "arquivo": "DIALOG/VCBARPAT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a dusty-looking traveler.",
+   "pt": "Você vê alguém de viagem, coberto de poeira."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a bar patron.",
+   "pt": "Você vê alguém que frequenta o bar."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a dusty-looking traveler.",
+   "pt": "Você vê alguém de viagem, coberto de poeira."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hey! Everybody! It's the one who kicked the Enclave's ass!",
+   "pt": "Ei! Pessoal! É quem deu uma surra no Enclave!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Congratulations, hero!",
+   "pt": "Parabéns pelo heroísmo!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hey, hero! Lemme buy you a drink, all right?",
+   "pt": "Ei, é a lenda! Deixa eu te pagar uma bebida, tá?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Looks like the Captain's slumming...",
+   "pt": "Pelo jeito, Comandante veio se misturar com a ralé..."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Well, if it ain't the First Citizen's favorite toadie...",
+   "pt": "Ora, se não é a criatura puxa-saco preferida da Primeira Cidadã..."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Well, if it ain't th' \"Captain...\"",
+   "pt": "Ora, ora... \"Comandante\" em pessoa..."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Everybody watch out. The law just walked in.",
+   "pt": "Todo mundo de olho. A lei acabou de entrar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You slumming, Citizen?",
+   "pt": "Veio se misturar com a ralé?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Don't you belong inside the city, \"Citizen?\"",
+   "pt": "Seu lugar não é dentro da cidade, com essa \"cidadania\" toda?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Damn Citizens just stroll on in whenever they feel like it...",
+   "pt": "Esses malditos Cidadãos vão entrando quando dá na telha..."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Whoa... that a mutant?!",
+   "pt": "Uau... isso é um mutante?!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Clear out, boys. There's a mutant in the house.",
+   "pt": "Caiam fora, rapazes. Tem mutante na área."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "There's gonna be trouble if them guards see that mutant...",
+   "pt": "Vai dar encrenca se os guardas virem esse mutante..."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "They're letting *mutants* in here now?",
+   "pt": "Agora estão deixando *mutante* entrar aqui?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "That mutant's gonna find himself in the Detention Center...",
+   "pt": "Esse mutante vai acabar no Centro de Detenção..."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Tell me that's not a ghoul.",
+   "pt": "Me diz que aquilo não é um necrótico."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What's that *stink?!* Get that ghoul outta here!",
+   "pt": "Que *fedor* é esse?! Tirem esse necrótico daqui!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Get that filthy ghoul outta the bar!",
+   "pt": "Tirem esse necrótico imundo do bar!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "If that ghoul sheds any body parts in here, I'll gut him.",
+   "pt": "Se esse necrótico largar algum pedaço do corpo aqui, eu estripo ele."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "That ghoul's gonna be target practice if the guards see him. ",
+   "pt": "Esse necrótico vai virar alvo de treino se os guardas virem ele. "
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Can barely afford a Day Pass nowadays...",
+   "pt": "Hoje em dia mal dá pra pagar um Passe Diário..."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Brahmin prices keep going up...",
+   "pt": "O preço dos brahmin não para de subir..."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Gonna be a bad season if the drought continues...",
+   "pt": "Vai ser uma temporada ruim se a seca continuar..."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Slumming, Captain?",
+   "pt": "Se misturando com a ralé, Comandante?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Look, I ain't done nothing, Captain. I'm just minding my own business.",
+   "pt": "Olha, não fiz nada, Comandante. Só estou cuidando da minha vida."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I don't know nothing, Captain. Now leave me alone.",
+   "pt": "Não sei de nada, Comandante. Agora me deixa em paz."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Take a hike, \"Captain.\"",
+   "pt": "Vai dar uma volta, \"Comandante\"."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Looks like Lynette'll make anyone a Citizen nowadays.",
+   "pt": "Pelo jeito a Lynette dá cidadania pra qualquer um hoje em dia."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I already paid the guards their protection money. Now leave me alone.",
+   "pt": "Já paguei a taxa de proteção aos guardas. Agora me deixa em paz."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Slumming, Citizen?",
+   "pt": "Se misturando com a ralé?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Maybe you better get inside the walls, Citizen.",
+   "pt": "Melhor você voltar pra dentro dos muros."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Beat it, Citizen.",
+   "pt": "Cai fora."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Take a hike, Citizen.",
+   "pt": "Vai dar uma volta."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Looks like Lynette'll make anyone a Citizen nowadays.",
+   "pt": "Pelo jeito a Lynette dá cidadania pra qualquer um hoje em dia."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "That Smith's a nice fella.",
+   "pt": "Esse Smith é um sujeito bacana."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I don't think I'll ever be able to get a Day Pass.",
+   "pt": "Acho que nunca vou conseguir um Passe Diário."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Don't drink the water around here. It makes geiger counters tick.",
+   "pt": "Não bebe a água daqui. Faz contador Geiger estalar."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Whenever those Citizens walk by, they don't make eye contact or say hello.",
+   "pt": "Quando esses Cidadãos passam, não olham nos olhos nem dão bom dia."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Vault City may not love us, but at least they protect us.",
+   "pt": "Vault City pode não gostar da gente, mas pelo menos protege."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Watch out for that Autodoc. It cures you...most of the time. Just don't press your luck.",
+   "pt": "Cuidado com aquele Autodoc. Ele te cura... na maioria das vezes. Só não abuse da sorte."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Ed, the brahmin dealer, had to raise his prices again to meet the monthly guard payment.",
+   "pt": "O Ed, que negocia brahmin, teve que subir o preço de novo pra dar conta do pagamento mensal aos guardas."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "That Skeev let me slip some hootch into town for a percentage. ",
+   "pt": "Aquele Skeev me deixou passar uma pinga pra cidade em troca de uma porcentagem. "
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Been on the road for the past week. Came from NCR, way down south.",
+   "pt": "Passei a última semana na estrada. Vim da NRC, lá do sul."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Some friends of mine went to Reno...ain't seen 'em since.",
+   "pt": "Uns amigos meus foram pra Reno... nunca mais vi."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I hear Reno's getting tense again. Them families hate each other.",
+   "pt": "Ouvi dizer que Reno está ficando tensa de novo. Aquelas famílias se odeiam."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I hear those ghouls up at Gecko are planning to attack the city.",
+   "pt": "Ouvi dizer que aqueles necróticos lá em Gecko estão planejando atacar a cidade."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Don't cross any of the Citizens or they'll slap you in the Detention Center.",
+   "pt": "Não arrume treta com nenhum Cidadão, senão te jogam no Centro de Detenção."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "That Lynette is a cold one.",
+   "pt": "Aquela Lynette é uma pedra de gelo."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Vault City ain't exactly a \"free\" city. It ain't bad, though.",
+   "pt": "Vault City não é bem uma cidade \"livre\". Mas não é ruim."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Vault City's better than the Den. Ain't as much fun, though.",
+   "pt": "Vault City é melhor que o Den. Mas não é tão divertido."
+  }
+ ]
+}

@@ -1,0 +1,5507 @@
+{
+ "arquivo": "DIALOG/VCLYNETT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a stern-looking woman with thick glasses, wearing a Vault City jumpsuit. Judging from her bearing, she seems important.",
+   "pt": "Você vê uma mulher de aparência severa, com óculos grossos e um macacão de Vault City. Pela postura, parece ser alguém importante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see First Citizen Lynette. She looks preoccupied.",
+   "pt": "Você vê a Primeira Cidadã Lynette. Ela parece preocupada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see First Citizen Lynette. She looks preoccupied.",
+   "pt": "Você vê a Primeira Cidadã Lynette. Ela parece preocupada."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It is late. Schedule an appointment for tomorrow morning, and I will receive you then.",
+   "pt": "É tarde. Marque uma audiência para amanhã de manhã, e eu atenderei você então."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "As I SAID, I don't receive visitors this late. MOST Citizens have retired to bed by this time.",
+   "pt": "Como eu DISSE, não recebo visitas a esta hora. A MAIORIA dos Cidadãos já se recolheu."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Schedule an appointment for tomorrow morning. I will receive you then.",
+   "pt": "Marque uma audiência para amanhã de manhã. Eu atenderei você então."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I will speak with you TOMORROW.",
+   "pt": "Falarei com você AMANHÃ."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I don't know how you got past the guards and into my private chambers, but you had best leave.",
+   "pt": "Não sei como você passou pelos guardas e entrou nos meus aposentos particulares, mas é melhor se retirar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I don't know what you intend to gain by clicking on me, but I won't tolerate it much longer.",
+   "pt": "Não sei o que você pretende ganhar clicando em mim, mas não vou tolerar isso por muito mais tempo."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Perhaps you find clicking on me... amusing. Perhaps you will find the Corrections Center just as humorous.",
+   "pt": "Talvez você ache divertido... clicar em mim. Talvez ache o Centro de Correção igualmente engraçado."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I appreciate your attention, but I really am quite dangerous when riled.",
+   "pt": "Agradeço a atenção, mas sou realmente muito perigosa quando me irritam."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I am the First Citizen! I must have my sleep!",
+   "pt": "Eu sou a Primeira Cidadã! Eu preciso dormir!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Leave!",
+   "pt": "Retire-se!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Get out!",
+   "pt": "Saia daqui!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Out! Out! Out!",
+   "pt": "Fora! Fora! Fora!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I admire your persistence. I would like to admire it from a distance.",
+   "pt": "Admiro a sua persistência. Gostaria de admirá-la de longe."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Is this some sort of clumsy attempt to let me know that you are attracted to me?",
+   "pt": "Isso é alguma tentativa desajeitada de me informar que sente atração por mim?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Do you like my little dreadlocks? I think Scott Rodenhizer has a strange sense of humor.",
+   "pt": "Você gosta dos meus dreadlockzinhos? Acho que Scott Rodenhizer tem um senso de humor estranho."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "lyn002",
+   "en": "Word of your brave deed has traveled quickly. Is it true? Was the government still waging the war?",
+   "pt": "A notícia do seu ato de bravura se espalhou depressa. É verdade? O governo ainda estava travando a guerra?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Wahr? Wahr whar?",
+   "pt": "Guera? Gueia quê?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Yes. They were going to use a virus to exterminate all life. They planned to start over... at\r\n the cost of all that you've built here.",
+   "pt": "Sim. Eles iam usar um vírus para exterminar toda a vida. Planejavam começar de novo... à custa de tudo o que vocês construíram aqui."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You heard incorrectly. I am just a traveler, nothing more... and certainly no hero. Now I only\r\n wish to be left in peace, allowed to wander the wastes in search of my place in this new world. Goodbye, First Citizen...forever.",
+   "pt": "Ouviu errado. Só estou de passagem, nada mais... e não há heroísmo nenhum em mim. Agora só quero que me deixem em paz, para vagar pelos Ermos em busca do meu lugar neste mundo novo. Adeus, Primeira Cidadã... para sempre."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "lyn003",
+   "en": "From the simplest things - and that certainly is you - even greatness may grow.\r\n Take care, my sweet imbecile... all Vault City thanks you.",
+   "pt": "Das coisas mais simples, e você certamente é uma delas, até a grandeza pode brotar. Cuide-se, minha doce criatura imbecil... toda Vault City agradece."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Hug her.",
+   "pt": "Abraçar a Lynette."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Oo. Bye-bye.",
+   "pt": "Uu. Tchau-tchau."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "lyn004",
+   "en": "Awwwww... there, there. Anytime you need a hug, you come see Aunt Lynette, all right?",
+   "pt": "Ooooh... pronto, pronto. Sempre que precisar de um abraço, venha ver a tia Lynette, está bem?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Okeee-dokeee.",
+   "pt": "Tá bãããão."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Bye-bye.",
+   "pt": "Tchau-tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "lyn005",
+   "en": "How callous! How cruel! Were they not aware of the community we had built here?",
+   "pt": "Que insensibilidade! Que crueldade! Será que eles não sabiam da comunidade que tínhamos construído aqui?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Perhaps an important lesson can be learned here, Lynette. Isolated from the world, the\r\n government was prepared to destroy you without even recognizing the value of your community. Perhaps\r\n Vault City should take another look at the outside world... and its place in it.",
+   "pt": "Talvez haja aqui uma lição importante, Lynette. Isolado do mundo, o governo estava pronto para destruir vocês sem sequer reconhecer o valor da sua comunidade. Talvez Vault City deva olhar de novo para o mundo lá fora... e para o lugar dela nele."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Callous, cruel... maybe. All I know is that I had superior firepower. Goodbye, First Citizen.",
+   "pt": "Insensível, cruel... talvez. Só sei que o meu poder de fogo era superior. Adeus, Primeira Cidadã."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "lyn006",
+   "en": "That may be a valid point. Next time, we should make a stronger effort to find these remnants\r\n of the government and ally ourselves with them. I hear they have great power armor.",
+   "pt": "Esse pode ser um argumento válido. Da próxima vez, devemos nos esforçar mais para encontrar esses remanescentes do governo e nos aliar a eles. Ouvi dizer que eles têm ótimas Armaduras Potentes."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "But... oh, forget it. Good luck, First Citizen.",
+   "pt": "Mas... ah, deixa pra lá. Boa sorte, Primeira Cidadã."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You don't know the half of it, First Citizen! Power steering, body fluid recycling, menacing\r\n exterior... pretty damn cool.",
+   "pt": "Você não sabe da missa a metade, Primeira Cidadã! Direção hidráulica, reciclagem de fluidos corporais, visual ameaçador... legal pra caramba."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Goodbye, First Citizen. I must return to the outside world...and find my place in it.",
+   "pt": "Adeus, Primeira Cidadã. Preciso voltar ao mundo lá fora... e encontrar o meu lugar nele."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "lyn007",
+   "en": "Please, call me Lynette. Travel carefully... my friend. We shall never forget you.\r\n You shall always have a home here within the walls of Vault City.",
+   "pt": "Por favor, me chame de Lynette. Viaje com cuidado... e leve a minha amizade. Jamais nos esqueceremos de você. Você sempre terá um lar aqui, entre os muros de Vault City."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Thanks... Lynette.",
+   "pt": "Valeu... Lynette."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Yeah, well, I BETTER have a home here. With these new duds and my superior firepower, it would\r\n take five seconds for me to slaughter everyone in this backwater dystopia. Sleep easy, Lynette. Ha Ha Ha Ha Ha.",
+   "pt": "É, bom, é MELHOR eu ter um lar aqui. Com esses panos novos e o meu poder de fogo superior, eu levaria cinco segundos pra massacrar todo mundo nesta distopia de fim de mundo. Durma tranquila, Lynette. Ha Ha Ha Ha Ha."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "lyn008",
+   "en": "You're wearing a vault suit! I never imagined I would meet an inhabitant of another vault.\r\n This Vault 13... where is it located?",
+   "pt": "Você está usando um Traje de Refúgio! Nunca imaginei que conheceria alguém que habita outro Refúgio. Esse Refúgio Treze... onde ele fica?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Hunh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Valt! Valt!",
+   "pt": "Refujo! Refujo!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Hed funneee.",
+   "pt": "Cabeça gaçada."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Bye-bye",
+   "pt": "Tchau-tchau"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Isn't this the Vault my ancestor originally came from?",
+   "pt": "Não é este o Refúgio de onde o meu ancestral veio originalmente?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I don't know. I come from a village in the west.",
+   "pt": "Não sei. Eu venho de uma aldeia no oeste."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I don't know. I'm trying to find the Vault my ancestor came from... can you help me?",
+   "pt": "Não sei. Estou tentando achar o Refúgio de onde veio o meu ancestral... pode me ajudar?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I don't have time to explain the whole story right now. Good day.",
+   "pt": "Não tenho tempo de explicar a história toda agora. Tenha um bom dia."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "lyn009",
+   "en": "That must be your IQ on your jumpsuit, not a Vault number.",
+   "pt": "Isso no seu traje deve ser o seu QI, não o número de um Refúgio."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Hrnnnn?",
+   "pt": "Hrnnnn?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Nooom-ber",
+   "pt": "Núúú-mero"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Har funeee!",
+   "pt": "Cabelo gaçado!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sair arrastando os pés"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "lyn010",
+   "en": "I don't know how you mustered the brain power to get inside the city, but I'll make sure\r\n you don't wander in here again...guards! Escort this imbecile outside the walls!",
+   "pt": "Não sei como você juntou capacidade cerebral para entrar na cidade, mas vou garantir que não volte a perambular por aqui... Guardas! Escoltem esta criatura imbecil para fora dos muros!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "NO!",
+   "pt": "NÃO!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": " go with metal people",
+   "pt": " ir com gente de metal"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "lyn011",
+   "en": "Good day to you, stranger. I am First Citizen Lynette. May I inquire as to your business here?",
+   "pt": "Tenha um bom dia, visitante. Sou a Primeira Cidadã Lynette. Posso saber o que traz você aqui?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Bizzzness? Bzzzzz-neff?",
+   "pt": "Tazzz? Tzzzz-az?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Eer!",
+   "pt": "Aquiii!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Bye-bye.",
+   "pt": "Tchau-tchau."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I am looking for a Garden of Eden Creation Kit. Do you have one?",
+   "pt": "Estou procurando um Gerador do Éden Contido em Kit. Vocês têm um?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I am in search of a Garden of Eden Creation Kit, First Citizen. Does your city have one I might purchase?",
+   "pt": "Estou em busca de um Gerador do Éden Contido em Kit, Primeira Cidadã. A sua cidade tem um que eu possa comprar?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Are you the... Overseer of this vault?",
+   "pt": "Você é... quem supervisiona este Refúgio?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Excuse my ignorance, First Citizen... does the title \"First Citizen\" mean you are the Overseer of this vault?",
+   "pt": "Perdoe a minha ignorância, Primeira Cidadã... o título \"Primeira Cidadã\" quer dizer que é você quem supervisiona este Refúgio?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "This is Vault City? Why don't you live in a vault?",
+   "pt": "Aqui é Vault City? Por que vocês não moram num Refúgio?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "No business today. Maybe another time.",
+   "pt": "Hoje não. Quem sabe outra hora."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Nothing today. My apologies for disturbing you, First Citizen. Good day.",
+   "pt": "Nada por hoje. Peço desculpas por incomodar, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "lyn012a",
+   "en": "Where did one such as YOU hear of a Garden of Eden Creation Kit?",
+   "pt": "Onde alguém como VOCÊ ouviu falar de um Gerador do Éden Contido em Kit?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "lyn012b",
+   "en": "Such technology is not meant for Outsiders.",
+   "pt": "Essa tecnologia não se destina a Forasteiros."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "You got a PROBLEM with Outsiders, woman?",
+   "pt": "Você tem algum PROBLEMA com Forasteiros, mulher?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You got a PROBLEM with Outsiders?",
+   "pt": "Você tem algum PROBLEMA com Forasteiros?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "My apologies... is there a problem in being an Outsider, First Citizen?",
+   "pt": "Peço desculpas... há algum problema em ser de fora, Primeira Cidadã?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I am the descendant of the Vault Dweller. The GECK is needed to help my village.",
+   "pt": "Eu descendo do Habitante do Refúgio. O G.E.C.K. é necessário para ajudar a minha aldeia."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I am the descendant of the Vault Dweller, First Citizen. The GECK is required to help my village.",
+   "pt": "Eu descendo do Habitante do Refúgio, Primeira Cidadã. O G.E.C.K. é indispensável para ajudar a minha aldeia."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Woman, give me the GECK now, or I shall take it by force.",
+   "pt": "Mulher, me dê o G.E.C.K. agora, ou vou tomar à força."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Give me the GECK now, or I shall take it by force.",
+   "pt": "Me dê o G.E.C.K. agora, ou vou tomar à força."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Then we have nothing more to discuss. Good day.",
+   "pt": "Então não temos mais nada a discutir. Tenha um bom dia."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "lyn013",
+   "en": "The problem IS that all Outsiders wish to join our society, which is simply not feasible.\r\n We would undoubtedly sink into the same anarchy which plagues the outside.",
+   "pt": "O problema É que todos os Forasteiros desejam entrar para a nossa sociedade, o que simplesmente não é viável. Sem dúvida afundaríamos na mesma anarquia que assola o lado de fora."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I see. I wish to speak to the Overseer of the Vault. Can you take me to him?",
+   "pt": "Entendo. Quero falar com o Supervisor do Refúgio. Pode me levar até ele?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "How does one go about becoming one of you Vault Dwellers?",
+   "pt": "O que é preciso fazer para ser um de vocês, Habitantes do Refúgio?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "If you hate the outside world so much, why do you live outside, and not in the vault?",
+   "pt": "Se vocês odeiam tanto o mundo lá fora, por que moram do lado de fora, e não no Refúgio?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I've heard enough. Goodbye.",
+   "pt": "Já ouvi o bastante. Adeus."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "I... understand. Thank you for your time, First Citizen.",
+   "pt": "Eu... entendo. Agradeço o seu tempo, Primeira Cidadã."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "lyn014",
+   "en": "I find ALL of you Outsiders offensive. You are uncultured and primitive, no better than\r\n animals! Now leave. Or I shall have you forcibly removed.",
+   "pt": "Considero TODOS vocês, Forasteiros, ofensivos. São incultos e primitivos, não passam de animais! Agora retire-se. Ou mandarei que removam você à força."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "No! I'm not leaving until I get some answers!",
+   "pt": "Não! Não saio daqui sem algumas respostas!"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "\"Forcibly removed?\" TRY it. I'll like it.",
+   "pt": "\"Remover à força?\" TENTE. Eu vou adorar."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I'll go quietly...this time.",
+   "pt": "Vou sair sem fazer barulho... desta vez."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "I'm leaving, I'm leaving.",
+   "pt": "Estou indo, estou indo."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "lyn015a",
+   "en": "\"Overseer?\" Why, no. There has been no Overseer in a hundred years. How do you know of\r\n the Vault Overseers?",
+   "pt": "\"Supervisor?\" Ora, não. Não há Supervisor algum há cem anos. Como você sabe dos Supervisores de Refúgio?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "lyn015b",
+   "en": "I have told you already. Overseers are from the distant past.",
+   "pt": "Eu já lhe disse. Os Supervisores pertencem a um passado distante."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "I am a descendant of the first Vault Dweller. I have heard... many stories of the Overseer.",
+   "pt": "Eu descendo do primeiro Habitante do Refúgio. Ouvi... muitas histórias sobre o Supervisor."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "What happened to the Overseer? I must speak with him.",
+   "pt": "O que aconteceu com o Supervisor? Preciso falar com ele."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "You are OBVIOUSLY not the one I need to be speaking to. Fetch the Overseer at once, woman.",
+   "pt": "É ÓBVIO que não é com você que eu preciso falar. Vá chamar o Supervisor imediatamente, mulher."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "You are OBVIOUSLY not the one I need to be speaking to. Fetch the Overseer at once.",
+   "pt": "É ÓBVIO que não é com você que eu preciso falar. Vá chamar o Supervisor imediatamente."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Never mind. I must be going. Good day.",
+   "pt": "Deixa pra lá. Preciso ir. Tenha um bom dia."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "lyn016",
+   "en": "\"Descendant of the Vault Dweller?\" What do you mean?",
+   "pt": "\"Descende do Habitante do Refúgio?\" O que quer dizer com isso?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "I am the great grandchild of the first Vault Dweller.",
+   "pt": "O primeiro Habitante do Refúgio está três gerações acima de mim."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Woman, I'm wasting precious time talking with you. Fetch the Overseer at once.",
+   "pt": "Mulher, estou perdendo um tempo precioso falando com você. Vá chamar o Supervisor imediatamente."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I'm wasting precious time talking with you. Fetch the Overseer at once.",
+   "pt": "Estou perdendo um tempo precioso falando com você. Vá chamar o Supervisor imediatamente."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Nothing, never mind. We'll continue this conversation later.",
+   "pt": "Nada, deixa pra lá. Continuamos essa conversa depois."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "lyn017a",
+   "en": "You barge into my chambers and then have the audacity to insult me, Lynette, First Citizen of Vault City?!",
+   "pt": "Você invade os meus aposentos e ainda tem a audácia de me insultar, a mim, Lynette, Primeira Cidadã de Vault City?!"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "lyn017b",
+   "en": "You barge into my chambers and then have the audacity to make demands of me, Lynette, First Citizen of Vault City?!",
+   "pt": "Você invade os meus aposentos e ainda tem a audácia de fazer exigências a mim, Lynette, Primeira Cidadã de Vault City?!"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "lyn017c",
+   "en": "Leave. You are no longer welcome in this city.",
+   "pt": "Retire-se. A sua presença não é mais aceita nesta cidade."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I'm NOT leaving until I get some answers.",
+   "pt": "NÃO vou sair sem algumas respostas."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "I'll go... for now.",
+   "pt": "Eu vou... por enquanto."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "lyn018",
+   "en": "No, no, we do not live in the vault. They were a temporary measure to protect a chosen\r\n few from the war and aid them in the subsequent construction of a new world.",
+   "pt": "Não, não, nós não moramos no Refúgio. Os Refúgios foram uma medida temporária para proteger uns poucos escolhidos da guerra e ajudá-los na posterior construção de um novo mundo."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "How did you know when to leave the vault? I heard the vaults were isolated from the outside world.",
+   "pt": "Como vocês souberam quando sair do Refúgio? Ouvi dizer que os Refúgios ficavam isolados do mundo lá fora."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "It is important that I speak with the Overseer. Can you take me to him?",
+   "pt": "É importante que eu fale com o Supervisor. Pode me levar até ele?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "I'm wasting precious time talking with you. Fetch the Overseer at once, woman.",
+   "pt": "Estou perdendo um tempo precioso falando com você. Vá chamar o Supervisor imediatamente, mulher."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "I'm wasting precious time talking with you. Fetch the Overseer at once.",
+   "pt": "Estou perdendo um tempo precioso falando com você. Vá chamar o Supervisor imediatamente."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "I've heard enough. Goodbye.",
+   "pt": "Já ouvi o bastante. Adeus."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Thank you for your time, First Citizen. Good day.",
+   "pt": "Agradeço o seu tempo, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "lyn019",
+   "en": "There is no \"Overseer.\" When we came to the surface, we formed a new government. The Overseer position was superfluous.",
+   "pt": "Não existe \"Supervisor\". Quando viemos para a superfície, formamos um novo governo. O cargo de Supervisor tornou-se supérfluo."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "New government? Tell me about it.",
+   "pt": "Novo governo? Fale sobre isso."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "So you're the leader of the former vault dwellers?",
+   "pt": "Então você lidera os antigos habitantes do Refúgio?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Smart. Get rid of the corrupt Overseer.",
+   "pt": "Bem pensado. Se livrar do Supervisor corrupto."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "I see. Thanks for the information. Good day.",
+   "pt": "Entendo. Valeu pela informação. Tenha um bom dia."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "lyn020",
+   "en": "What you heard was incorrect. Our archives are quite clear: our vault received the all-clear signal two years after being sealed.",
+   "pt": "O que você ouviu está incorreto. Nossos arquivos são bastante claros: nosso Refúgio recebeu o sinal de área segura dois anos depois de ser selado."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "The \"all-clear\" signal? From where?",
+   "pt": "O sinal de \"área segura\"? Vindo de onde?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Where are these archives?",
+   "pt": "Onde ficam esses arquivos?"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Where is the Overseer? I must speak with him.",
+   "pt": "Onde está o Supervisor? Preciso falar com ele."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Well, OUR tribal legend states the Vault was closed for years... and no \"all-clear\" signal ever came.",
+   "pt": "Pois a lenda da NOSSA tribo diz que o Refúgio ficou fechado por anos... e que nunca veio sinal de \"área segura\" nenhum."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "You lie! The all-clear never came!",
+   "pt": "É mentira! O sinal de área segura nunca veio!"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "I see. Thanks for the information. Good day.",
+   "pt": "Entendo. Valeu pela informação. Tenha um bom dia."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "lyn021",
+   "en": "Why... from surface monitors, I suppose. I am certain there were sensors monitoring\r\n the environment. How else would the Overseer have known when it was safe to leave?",
+   "pt": "Ora... dos monitores de superfície, suponho. Tenho certeza de que havia sensores monitorando o ambiente. De que outra forma o Supervisor saberia quando era seguro sair?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Do these monitors still exist? Can I see them?",
+   "pt": "Esses monitores ainda existem? Posso ver?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "So... the order to leave the vault came from the Overseer?",
+   "pt": "Então... a ordem para sair do Refúgio partiu do Supervisor?"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Speaking of the Overseer, where is he? I'd like to speak to him.",
+   "pt": "Por falar no Supervisor, onde ele está? Gostaria de falar com ele."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "You lie! The all-clear signal never came!",
+   "pt": "É mentira! O sinal de área segura nunca veio!"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "I'm not certain... yet. Good day.",
+   "pt": "Não tenho certeza... ainda. Tenha um bom dia."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "lyn022",
+   "en": "Quite likely they were disassembled and used as upgrades for other systems.",
+   "pt": "Muito provavelmente foram desmontados e usados para aprimorar outros sistemas."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Hmmm. But the Overseer was the one who gave the order to leave the vault?",
+   "pt": "Hmmm. Mas foi o Supervisor quem deu a ordem de sair do Refúgio?"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Where is the Overseer? I must speak with him about this.",
+   "pt": "Onde está o Supervisor? Preciso falar com ele sobre isso."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "I don't believe you. I'm telling you, the all-clear signal never came!",
+   "pt": "Não acredito em você. Estou dizendo, o sinal de área segura nunca veio!"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "I see. Thanks for the information. Good day.",
+   "pt": "Entendo. Valeu pela informação. Tenha um bom dia."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "lyn023",
+   "en": "Yes... at least, that's what I remember from the archives. However, I am certain many\r\n Citizens were responsible for monitoring the surface sensors.",
+   "pt": "Sim... pelo menos é o que lembro dos arquivos. No entanto, tenho certeza de que muitos Cidadãos eram responsáveis por monitorar os sensores de superfície."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Any idea where these surface sensors are now?",
+   "pt": "Faz ideia de onde estão esses sensores de superfície agora?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Where are these archives?",
+   "pt": "Onde ficam esses arquivos?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Where is the Overseer? I must speak with him.",
+   "pt": "Onde está o Supervisor? Preciso falar com ele."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "You lie! The all-clear signal never came!",
+   "pt": "É mentira! O sinal de área segura nunca veio!"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "I see. Thanks for the information. Good day.",
+   "pt": "Entendo. Valeu pela informação. Tenha um bom dia."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "lyn024",
+   "en": "If you were capable of examining your argument, the flaw would quickly become apparent.\r\n The archives do not allow for the same form of corruption your... \"tribal legends\" do.",
+   "pt": "Se você fosse capaz de examinar o próprio argumento, a falha logo ficaria evidente. Os arquivos não permitem o mesmo tipo de deturpação que as suas... \"lendas tribais\" permitem."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Where are these archives?",
+   "pt": "Onde ficam esses arquivos?"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "Where is the Overseer? I must speak with him.",
+   "pt": "Onde está o Supervisor? Preciso falar com ele."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Look, I'm telling you... the all-clear signal never came!",
+   "pt": "Olha, estou dizendo... o sinal de área segura nunca veio!"
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "I've heard enough. Good day.",
+   "pt": "Já ouvi o bastante. Tenha um bom dia."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "lyn025",
+   "en": "You have the audacity to accuse me, Lynette, the First Citizen of Vault City, of LYING?!\r\n Leave! You are no longer welcome in this city.",
+   "pt": "Você tem a audácia de acusar a mim, Lynette, a Primeira Cidadã de Vault City, de MENTIR?! Retire-se! A sua presença não é mais aceita nesta cidade."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "I'm not leaving until I get some answers!",
+   "pt": "Não saio sem algumas respostas!"
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "I shall leave... for now.",
+   "pt": "Eu vou sair... por enquanto."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "lyn026",
+   "en": "The archives is stored within our vault. Only Citizens have access to them... they are\r\n NOT for Outsiders.",
+   "pt": "Os arquivos estão guardados dentro do nosso Refúgio. Somente Cidadãos têm acesso a eles... NÃO são para Forasteiros."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Fine. Where is the Overseer? I will ask him about these archives.",
+   "pt": "Tudo bem. Onde está o Supervisor? Vou perguntar a ele sobre esses arquivos."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "But I am a Citizen.",
+   "pt": "Mas eu tenho Cidadania."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "How does one become one of you Vault Dwellers?",
+   "pt": "Como é que alguém vira um de vocês, Habitantes do Refúgio?"
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "How can I become a Citizen?",
+   "pt": "Como consigo a Cidadania?"
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "I've heard enough. Good day.",
+   "pt": "Já ouvi o bastante. Tenha um bom dia."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "lyn027",
+   "en": "We no longer consider ourselves to be \"Vault Dwellers\"... we refer to ourselves as\r\n \"Citizens.\" If you wish to become part of our community, you must first prove your worth.",
+   "pt": "Não nos consideramos mais \"Habitantes do Refúgio\"... referimo-nos a nós mesmos como \"Cidadãos\". Se você deseja fazer parte da nossa comunidade, primeiro precisa provar o seu valor."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "Prove my worth? How?",
+   "pt": "Provar o meu valor? Como?"
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "I am the descendant of the first Vault Dweller -- that should be enough.",
+   "pt": "Eu descendo do primeiro Habitante do Refúgio... isso deveria bastar."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "I'll think about it. Good day.",
+   "pt": "Vou pensar no assunto. Tenha um bom dia."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "lyn028",
+   "en": "You misunderstand... it is not the world we object to, it is the people in it. Look\r\n around -- within these walls is all that remains of pre-war civilization.",
+   "pt": "Você entendeu mal... não é ao mundo que nos opomos, é às pessoas que estão nele. Olhe ao redor: dentro destes muros está tudo o que resta da civilização de antes da guerra."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "Where is the Overseer? I need to speak with him.",
+   "pt": "Onde está o Supervisor? Preciso falar com ele."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "It isn't right you don't share. It's your responsibility to help everyone... not just those\r\n that live in these walls.",
+   "pt": "Não é certo vocês não compartilharem. É responsabilidade de vocês ajudar todo mundo... não só quem mora dentro destes muros."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "I...see. Thanks for your time. Good day.",
+   "pt": "Eu... entendo. Valeu pelo seu tempo. Tenha um bom dia."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "lyn029",
+   "en": "You Outsiders are fine ones to lecture about \"responsibility.\" You beg incessantly for\r\n help, yet do nothing to better yourselves. Our talk is over... leave now, before I summon the guards.",
+   "pt": "Logo vocês, Forasteiros, querendo dar lição sobre \"responsabilidade\". Mendigam ajuda sem parar, mas nada fazem para se aprimorar. Nossa conversa acabou... retire-se agora, antes que eu chame os guardas."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "You better summon the guards now, because you're not going to have another chance.",
+   "pt": "É melhor chamar os guardas agora, porque você não vai ter outra chance."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "I'm not leaving until I see the Overseer!",
+   "pt": "Não saio sem ver o Supervisor!"
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "I'm leaving... for now.",
+   "pt": "Estou indo... por enquanto."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "Very well. Thank you for speaking with me. Good day.",
+   "pt": "Muito bem. Agradeço por conversar comigo. Tenha um bom dia."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "lyn030",
+   "en": "\"The first Vault Dweller?\" What? You must mean another Vault! We have never been in\r\n contact with another Vault! Where is it located?",
+   "pt": "\"O primeiro Habitante do Refúgio?\" O quê? Você deve estar falando de outro Refúgio! Nunca tivemos contato com outro Refúgio! Onde ele fica?"
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "I think THIS was the vault my ancestor originally came from.",
+   "pt": "Acho que ESTE era o Refúgio de onde o meu ancestral veio."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "",
+   "en": "I don't live in a Vault. I come from a tribal village from the west.",
+   "pt": "Eu não moro num Refúgio. Venho de uma aldeia tribal do oeste."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "I don't know... you see, I'm trying to find the Vault my ancestor came from.",
+   "pt": "Não sei... é que estou tentando achar o Refúgio de onde veio o meu ancestral."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "When I find it, I'll be sure to let you know. Good day.",
+   "pt": "Quando eu achar, pode deixar que aviso. Tenha um bom dia."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "lyn031",
+   "en": "We exited the Vault 120 years ago and, with the help of our Eden kit, began construction\r\n of Vault City. Ten years later, the Overseer retired and a Council of Citizens was established. The\r\n Council appointed the initial First Citizen.",
+   "pt": "Saímos do Refúgio há cento e vinte anos e, com a ajuda do nosso kit do Éden, começamos a construção de Vault City. Dez anos depois, o Supervisor se aposentou e foi estabelecido um Conselho de Cidadãos. Foi o Conselho que fez a primeira nomeação ao cargo de Primeiro Cidadão."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "Speaking of the GECK, do you have another one that I could have?",
+   "pt": "Por falar no G.E.C.K., vocês têm outro que possam me dar?"
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "So you are the leader of this city, then?",
+   "pt": "Então você lidera esta cidade?"
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "120 years ago? That was 70 years before the Vault Dweller stopped the Master. This can't be the\r\n vault I'm looking for.",
+   "pt": "Há 120 anos? Isso foi 70 anos antes de o Habitante do Refúgio deter o Mestre. Este não pode ser o Refúgio que estou procurando."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "I see. Good day.",
+   "pt": "Entendo. Tenha um bom dia."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "lyn032",
+   "en": "Correct... I am First Citizen of Vault City.",
+   "pt": "Correto... eu sou a Primeira Cidadã de Vault City."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "First Citizen, I have an urgent request: My village is in dire need of a Garden of Eden Creation\r\n Kit. Do you possess one that I may have?",
+   "pt": "Primeira Cidadã, tenho um pedido urgente: minha aldeia precisa desesperadamente de um Gerador do Éden Contido em Kit. Vocês possuem um que eu possa levar?"
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "Then you are who I seek. I have come on behalf of the people of Arroyo to claim what is\r\n rightfully ours: the holy GECK.",
+   "pt": "Então é você quem eu procuro. Vim em nome do povo de Arroyo reivindicar o que é nosso por direito: o sagrado G.E.C.K."
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "I see. Thanks for speaking with me. Good day.",
+   "pt": "Entendo. Agradeço por falar comigo. Tenha um bom dia."
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "lyn033",
+   "en": "Corrupt?! The Overseer was a great man and a flawless leader. His teachings and wisdom\r\n still comprise much of our schooling.",
+   "pt": "Corrupto?! O Supervisor foi um grande homem e um líder impecável. Seus ensinamentos e sua sabedoria ainda compõem boa parte da nossa educação."
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "This doesn't sound like Overseer the Vault Dweller knew.",
+   "pt": "Isso não parece o Supervisor que o Habitante do Refúgio conheceu."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "After saving the Vault, the Vault Dweller was banished by the Overseer. What kind of lesson is that?",
+   "pt": "Depois de salvar o Refúgio, o Habitante do Refúgio foi banido pelo Supervisor. Que tipo de lição é essa?"
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "Then you have been raised a fool. Waste no more of my time, woman. Fetch someone who can help me.",
+   "pt": "Então criaram você como uma tola. Não desperdice mais o meu tempo, mulher. Vá chamar alguém que possa me ajudar."
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "Then you have been raised a fool. Waste no more of my time. Fetch someone who can help me.",
+   "pt": "Então criaram você como uma tola. Não desperdice mais o meu tempo. Vá chamar alguém que possa me ajudar."
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "That is unfortunate. Good day.",
+   "pt": "Que pena. Tenha um bom dia."
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "lyn034a",
+   "en": "You may speak with Proconsul Gregory. He has authority to administer the Citizenship\r\n test. He can be found in the meeting room down the corridor.",
+   "pt": "Você pode falar com o Procônsul Gregory. Ele tem autoridade para aplicar o teste de Cidadania. Pode ser encontrado na sala de reuniões, no fim do corredor."
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "lyn034b",
+   "en": "Or... there IS another way to become a Citizen...",
+   "pt": "Ou... EXISTE outro caminho para a Cidadania..."
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": "Another way? What is it?",
+   "pt": "Outro caminho? Qual é?"
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "",
+   "en": "I think I'll just go speak to the Proconsul. Goodbye.",
+   "pt": "Acho que vou só falar com o Procônsul. Adeus."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "I'll go talk to the Proconsul, then.",
+   "pt": "Vou falar com o Procônsul, então."
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "",
+   "en": "I will go speak with Gregory. Thanks for your time, First Citizen.",
+   "pt": "Vou falar com o Gregory. Valeu pelo seu tempo, Primeira Cidadã."
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "lyn035",
+   "en": "Quite impossible. In the century we have lived outside the Vault, no one has ever chosen\r\n to leave. Although there were two Citizens exiled from our city long ago... as punishment for their crimes.",
+   "pt": "Absolutamente impossível. No século em que vivemos fora do Refúgio, ninguém jamais escolheu partir. Embora dois Cidadãos tenham sido exilados da nossa cidade há muito tempo... como punição por seus crimes."
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "",
+   "en": "You are the ones who KICKED OUT the Vault Dweller! I've come for what is rightfully mine!",
+   "pt": "Foram vocês que EXPULSARAM o Habitante do Refúgio! Vim buscar o que é meu por direito!"
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "",
+   "en": "What did these Citizens do?",
+   "pt": "O que esses Cidadãos fizeram?"
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "",
+   "en": "If this is not the right Vault, then I must find the one my ancestor came from.",
+   "pt": "Se este não é o Refúgio certo, preciso achar aquele de onde veio o meu ancestral."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "",
+   "en": "I have to be going. Good day.",
+   "pt": "Preciso ir. Tenha um bom dia."
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "lyn036a",
+   "en": "Village? But you are wearing a Vault suit... wh-what is this village you speak of? Speak\r\n plainly: my patience is wearing thin.",
+   "pt": "Aldeia? Mas você está usando um Traje de Refúgio... qu-que aldeia é essa de que está falando? Fale com clareza: minha paciência está se esgotando."
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "lyn036b",
+   "en": "Village? First you tell me you are from a vault, now from a village. Which is it?! My\r\n patience for your double-talk is wearing thin.",
+   "pt": "Aldeia? Primeiro você me diz que vem de um Refúgio, agora de uma aldeia. Qual dos dois?! Minha paciência com a sua enrolação está se esgotando."
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "",
+   "en": "Wait, you misunderstand me. The Vault Dweller was the founder of my village.",
+   "pt": "Espere, você me entendeu mal. O Habitante do Refúgio fundou a minha aldeia."
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "",
+   "en": "My patience for YOU is wearing thin, woman. Fetch someone else... someone who can help me.",
+   "pt": "A minha paciência com VOCÊ está se esgotando, mulher. Vá chamar outra pessoa... alguém que possa me ajudar."
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "",
+   "en": "My patience for YOU is wearing thin. Fetch someone else... someone who can help me.",
+   "pt": "A minha paciência com VOCÊ está se esgotando. Vá chamar outra pessoa... alguém que possa me ajudar."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "",
+   "en": "I think I'll just come back later. Good day.",
+   "pt": "Acho que volto mais tarde. Tenha um bom dia."
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "lyn037",
+   "en": "Oh... now I understand. But what proof do you have that your Ancestor was from a Vault?",
+   "pt": "Ah... agora entendo. Mas que prova você tem de que o seu ancestral veio de um Refúgio?"
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "",
+   "en": "Stories, passed down by the Elder of my Village.",
+   "pt": "Histórias, transmitidas pela Anciã da minha aldeia."
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "",
+   "en": "I have the sacred artifacts of the Vault Dweller... this Vault suit, and this holy flask.",
+   "pt": "Tenho os artefatos sagrados do Habitante do Refúgio... este Traje de Refúgio e este cantil santo."
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "",
+   "en": "I have this Vault jumpsuit, and this canteen. They belonged to my ancestor.",
+   "pt": "Tenho este Traje de Refúgio e este cantil. Pertenceram ao meu ancestral."
+  },
+  {
+   "i": 208,
+   "n": 308,
+   "som": "",
+   "en": "I grow tired of your questions. I'm going to go find someone else who can help me.",
+   "pt": "Estou perdendo a paciência com as suas perguntas. Vou procurar outra pessoa que possa me ajudar."
+  },
+  {
+   "i": 209,
+   "n": 309,
+   "som": "",
+   "en": "I have to be going. Good day.",
+   "pt": "Preciso ir. Tenha um bom dia."
+  },
+  {
+   "i": 210,
+   "n": 310,
+   "som": "lyn038",
+   "en": "Hmm… perhaps some mention of your Vault is in our computer archives.",
+   "pt": "Hmm... talvez haja alguma menção ao seu Refúgio nos arquivos do nosso computador."
+  },
+  {
+   "i": 211,
+   "n": 311,
+   "som": "",
+   "en": "Well, can we check?",
+   "pt": "Bom, podemos verificar?"
+  },
+  {
+   "i": 212,
+   "n": 312,
+   "som": "",
+   "en": "First Citizen, it's very important to me that I find out the location of my ancestor's Vault.\r\n If I could check the archives, I would be grateful.",
+   "pt": "Primeira Cidadã, é muito importante para mim descobrir onde fica o Refúgio do meu ancestral. Se eu pudesse consultar os arquivos, teria uma enorme dívida de gratidão."
+  },
+  {
+   "i": 213,
+   "n": 313,
+   "som": "",
+   "en": "Hmmmm. Thanks for the information. Good day.",
+   "pt": "Hmmmm. Valeu pela informação. Tenha um bom dia."
+  },
+  {
+   "i": 214,
+   "n": 314,
+   "som": "lyn039",
+   "en": "I'm sorry, but we used ours to start Vault City. I do not believe there were any spares,\r\n but you could check the Acquisitions Office. It is located by the entrance to our vault.",
+   "pt": "Lamento, mas usamos o nosso para fundar Vault City. Não creio que houvesse sobressalentes, mas você pode verificar no Escritório de Aquisições. Fica junto à entrada do nosso Refúgio."
+  },
+  {
+   "i": 215,
+   "n": 315,
+   "som": "",
+   "en": "Thanks. I had some other questions...",
+   "pt": "Valeu. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 216,
+   "n": 316,
+   "som": "",
+   "en": "Would you know where Vault 13 is located?",
+   "pt": "Você saberia onde fica o Refúgio 13?"
+  },
+  {
+   "i": 217,
+   "n": 317,
+   "som": "",
+   "en": "Great! I'll go there then. Good day.",
+   "pt": "Ótimo! Então vou lá. Tenha um bom dia."
+  },
+  {
+   "i": 218,
+   "n": 318,
+   "som": "lyn040",
+   "en": "A dirty vault suit and a battered canteen? That is your proof? Who knows where you\r\n scavenged those \"relics\" from... or who you killed to steal them.",
+   "pt": "Um Traje de Refúgio imundo e um cantil amassado? Essa é a sua prova? Quem sabe onde você catou essas \"relíquias\"... ou quem você matou para roubá-las."
+  },
+  {
+   "i": 219,
+   "n": 319,
+   "som": "",
+   "en": "Please... look at them again. They're genuine.",
+   "pt": "Por favor... olhe de novo. São autênticos."
+  },
+  {
+   "i": 220,
+   "n": 320,
+   "som": "",
+   "en": "I've traveled all this way. At least LOOK at them, woman!",
+   "pt": "Viajei até aqui. Pelo menos OLHE pra eles, mulher!"
+  },
+  {
+   "i": 221,
+   "n": 321,
+   "som": "",
+   "en": "I've traveled all this way. At least LOOK at them!",
+   "pt": "Viajei até aqui. Pelo menos OLHE pra eles!"
+  },
+  {
+   "i": 222,
+   "n": 322,
+   "som": "",
+   "en": "If they aren't enough to convince you, then there's nothing more to be said. Good day.",
+   "pt": "Se não bastam para convencer você, então não há mais nada a dizer. Tenha um bom dia."
+  },
+  {
+   "i": 223,
+   "n": 323,
+   "som": "lyn041a",
+   "en": "Do you have any conception of how busy I am? I run this city, and I have precious little\r\n time to waste with you and your wild claims.",
+   "pt": "Você tem alguma noção do quanto sou ocupada? Eu administro esta cidade, e me sobra pouquíssimo tempo para desperdiçar com você e as suas alegações mirabolantes."
+  },
+  {
+   "i": 224,
+   "n": 324,
+   "som": "lyn041b",
+   "en": "Do you have any conception of how busy I am? I run this city, and I have precious little\r\n time to waste with you.",
+   "pt": "Você tem alguma noção do quanto sou ocupada? Eu administro esta cidade, e me sobra pouquíssimo tempo para desperdiçar com você."
+  },
+  {
+   "i": 225,
+   "n": 325,
+   "som": "lyn041c",
+   "en": "Now leave at once, or I shall call the guards.",
+   "pt": "Agora retire-se imediatamente, ou chamarei os guardas."
+  },
+  {
+   "i": 226,
+   "n": 326,
+   "som": "",
+   "en": "Go ahead and call them. They won't get here in time to save your life.",
+   "pt": "Pode chamar. Eles não vão chegar a tempo de salvar a sua vida."
+  },
+  {
+   "i": 227,
+   "n": 327,
+   "som": "",
+   "en": "Fine. I'm leaving.",
+   "pt": "Tá. Estou indo."
+  },
+  {
+   "i": 228,
+   "n": 328,
+   "som": "",
+   "en": "Very well, First Citizen. Good day.",
+   "pt": "Muito bem, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 229,
+   "n": 329,
+   "som": "lyn042",
+   "en": "A tribal legend? You'll need something more substantial than some... tribal MYTH if you\r\n want anyone to believe your claim.",
+   "pt": "Uma lenda tribal? Vai precisar de algo mais substancial do que um... MITO tribal se quiser que alguém acredite na sua alegação."
+  },
+  {
+   "i": 230,
+   "n": 330,
+   "som": "",
+   "en": "But I have the sacred artifacts of the Vault Dweller... this Vault suit, and this holy flask.",
+   "pt": "Mas eu tenho os artefatos sagrados do Habitante do Refúgio... este Traje de Refúgio e este cantil santo."
+  },
+  {
+   "i": 231,
+   "n": 331,
+   "som": "",
+   "en": "I have this Vault jumpsuit, and this canteen. They belonged to my ancestor.",
+   "pt": "Tenho este Traje de Refúgio e este cantil. Pertenceram ao meu ancestral."
+  },
+  {
+   "i": 232,
+   "n": 332,
+   "som": "",
+   "en": "What do I have to do to prove my heritage, if you will not believe my word?!",
+   "pt": "O que eu tenho que fazer pra provar a minha origem, se a minha palavra não basta pra você?!"
+  },
+  {
+   "i": 233,
+   "n": 333,
+   "som": "",
+   "en": "Fine. I'm leaving.",
+   "pt": "Tá. Estou indo."
+  },
+  {
+   "i": 234,
+   "n": 334,
+   "som": "",
+   "en": "Very well, then we have nothing more to discuss. Good day, First Citizen.",
+   "pt": "Muito bem, então não temos mais nada a discutir. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 235,
+   "n": 335,
+   "som": "lyn043",
+   "en": "We could check the Vault computers. They would probably have the information you seek.\r\n But only Citizens are allowed to access the archives.",
+   "pt": "Poderíamos consultar os computadores do Refúgio. Provavelmente teriam a informação que você procura. Mas somente Cidadãos têm permissão para acessar os arquivos."
+  },
+  {
+   "i": 236,
+   "n": 336,
+   "som": "",
+   "en": "But I am a Citizen.",
+   "pt": "Mas eu tenho Cidadania."
+  },
+  {
+   "i": 237,
+   "n": 337,
+   "som": "",
+   "en": "Is there some way I could become a Citizen?",
+   "pt": "Existe algum jeito de eu conseguir a Cidadania?"
+  },
+  {
+   "i": 238,
+   "n": 338,
+   "som": "",
+   "en": "Guess I'm out of luck, then. Good day.",
+   "pt": "Então acho que dei azar. Tenha um bom dia."
+  },
+  {
+   "i": 239,
+   "n": 339,
+   "som": "lyn044",
+   "en": "Rather than taking the test, you could prove your commitment to the Vaults in a more...\r\nsubstantial way. As an Outsider, you are in a unique position to resolve a difficult...situation for us.",
+   "pt": "Em vez de fazer o teste, você poderia provar o seu compromisso com os Refúgios de uma forma mais... substancial. Sendo de fora, você está numa posição única para resolver uma... situação difícil para nós."
+  },
+  {
+   "i": 240,
+   "n": 340,
+   "som": "",
+   "en": "What kind of situation?",
+   "pt": "Que tipo de situação?"
+  },
+  {
+   "i": 241,
+   "n": 341,
+   "som": "",
+   "en": "Of course. Whatever the vaults need, it is my duty to deliver.",
+   "pt": "Claro. O que os Refúgios precisarem, é meu dever entregar."
+  },
+  {
+   "i": 242,
+   "n": 342,
+   "som": "",
+   "en": "I don't know... isn't the Citizenship test standard procedure?",
+   "pt": "Não sei... o teste de Cidadania não é o procedimento padrão?"
+  },
+  {
+   "i": 243,
+   "n": 343,
+   "som": "",
+   "en": "I don't think I'm the one for the job... goodbye.",
+   "pt": "Acho que não sou a pessoa certa pro serviço... adeus."
+  },
+  {
+   "i": 244,
+   "n": 344,
+   "som": "",
+   "en": "No thanks, I really should be going. Good day, First Citizen.",
+   "pt": "Não, valeu, preciso mesmo ir. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 245,
+   "n": 345,
+   "som": "lyn045",
+   "en": "Murderers, both of them. Boyarsky was exiled ten years ago, and Richard Moreau was exiled\r\n shortly after we left the Vault. Citizenship is a sacred trust -- crime is not tolerated within our walls.",
+   "pt": "Assassinos, os dois. Boyarsky foi exilado há dez anos, e Richard Moreau foi exilado pouco depois de deixarmos o Refúgio. A Cidadania é um compromisso sagrado: o crime não é tolerado dentro dos nossos muros."
+  },
+  {
+   "i": 246,
+   "n": 346,
+   "som": "",
+   "en": "If this is not the right Vault, then I must find the one my ancestor came from.",
+   "pt": "Se este não é o Refúgio certo, preciso achar aquele de onde veio o meu ancestral."
+  },
+  {
+   "i": 247,
+   "n": 347,
+   "som": "",
+   "en": "How does a person become a Citizen?",
+   "pt": "Como uma pessoa consegue a Cidadania?"
+  },
+  {
+   "i": 248,
+   "n": 348,
+   "som": "",
+   "en": "I've heard enough. I have to be going.",
+   "pt": "Já ouvi o bastante. Preciso ir."
+  },
+  {
+   "i": 249,
+   "n": 349,
+   "som": "",
+   "en": "I see. Well, thanks for your time, First Citizen. Good day.",
+   "pt": "Entendo. Bom, valeu pelo seu tempo, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 250,
+   "n": 350,
+   "som": "lyn046",
+   "en": "What are you talking about? You must be mistaken. Whatever... \"Vault Dweller\" YOU'RE\r\n speaking of must be from some other Vault.",
+   "pt": "Do que você está falando? Deve haver um engano. Seja lá que... \"Habitante do Refúgio\" VOCÊ menciona, deve ser de algum outro Refúgio."
+  },
+  {
+   "i": 251,
+   "n": 351,
+   "som": "",
+   "en": "If that is true, then I need to find this other Vault.",
+   "pt": "Se isso é verdade, preciso achar esse outro Refúgio."
+  },
+  {
+   "i": 252,
+   "n": 352,
+   "som": "",
+   "en": "You lie! THIS is the Vault my ancestor is from!",
+   "pt": "É mentira! É DESTE Refúgio que veio o meu ancestral!"
+  },
+  {
+   "i": 253,
+   "n": 353,
+   "som": "",
+   "en": "Perhaps so. Thanks for speaking with me. Goodbye.",
+   "pt": "Talvez. Agradeço por falar comigo. Adeus."
+  },
+  {
+   "i": 254,
+   "n": 354,
+   "som": "lyn047",
+   "en": "There's a town... if you could call it that... to the northeast of our city. It is filled\r\n with... creatures that are polluting the groundwater with dangerous radiation.",
+   "pt": "Há uma cidade... se é que se pode chamar assim... a nordeste da nossa. Está cheia de... criaturas que estão poluindo o lençol freático com radiação perigosa."
+  },
+  {
+   "i": 255,
+   "n": 355,
+   "som": "",
+   "en": "How are they poisoning the groundwater?",
+   "pt": "Como elas estão envenenando o lençol freático?"
+  },
+  {
+   "i": 256,
+   "n": 356,
+   "som": "",
+   "en": "What do you want me to do about it?",
+   "pt": "O que você quer que eu faça a respeito?"
+  },
+  {
+   "i": 257,
+   "n": 357,
+   "som": "",
+   "en": "On second thought, this doesn't sound like something I'd be interested in. Goodbye.",
+   "pt": "Pensando bem, isso não parece algo que me interesse. Adeus."
+  },
+  {
+   "i": 258,
+   "n": 358,
+   "som": "lyn048",
+   "en": "Disable their plant, permanently, so that they cannot cause any more damage.",
+   "pt": "Desative a usina deles, permanentemente, para que não possam causar mais danos."
+  },
+  {
+   "i": 259,
+   "n": 359,
+   "som": "",
+   "en": "Sounds easy enough. I'll be back when the situation's... \"resolved.\"",
+   "pt": "Parece fácil. Volto quando a situação estiver... \"resolvida\"."
+  },
+  {
+   "i": 260,
+   "n": 360,
+   "som": "",
+   "en": "How exactly is this plant releasing radiation?",
+   "pt": "Como exatamente essa usina está liberando radiação?"
+  },
+  {
+   "i": 261,
+   "n": 361,
+   "som": "",
+   "en": "Let me think about it. I'll get back to you.",
+   "pt": "Vou pensar no assunto. Depois dou uma resposta."
+  },
+  {
+   "i": 262,
+   "n": 362,
+   "som": "lyn049",
+   "en": "Those... things... are operating a damaged atomic power plant. You see, THEY are\r\n immune to radiation...they don't care that they are slowly killing us with their poisons.",
+   "pt": "Aquelas... coisas... estão operando uma usina atômica danificada. Veja bem, ELAS são imunes à radiação... não se importam de estar nos matando lentamente com os seus venenos."
+  },
+  {
+   "i": 263,
+   "n": 363,
+   "som": "",
+   "en": "I'll take care of the problem. I'll be back when the situation's... \"resolved.\"",
+   "pt": "Vou cuidar do problema. Volto quando a situação estiver... \"resolvida\"."
+  },
+  {
+   "i": 264,
+   "n": 364,
+   "som": "",
+   "en": "Sounds like they're doing the world a service. Find some other \"Outsider\" to do your dirty work.",
+   "pt": "Pelo jeito eles estão fazendo um favor ao mundo. Ache outra pessoa de fora pra fazer o seu serviço sujo."
+  },
+  {
+   "i": 265,
+   "n": 365,
+   "som": "",
+   "en": "I'll have to think about it. I'll get back to you.",
+   "pt": "Vou ter que pensar. Depois dou uma resposta."
+  },
+  {
+   "i": 266,
+   "n": 366,
+   "som": "lyn050",
+   "en": "Very well, let me see... These... these are authentic! Unbelievable... you ARE a\r\n survivor from another vault! Welcome to our City... you must have suffered much in the outside world.",
+   "pt": "Muito bem, deixe-me ver... Estes... estes são autênticos! Inacreditável... você É sobrevivente de outro Refúgio! Boas-vindas à nossa Cidade... você deve ter sofrido muito no mundo lá fora."
+  },
+  {
+   "i": 267,
+   "n": 367,
+   "som": "",
+   "en": "I need to find the Vault my people came from.",
+   "pt": "Preciso achar o Refúgio de onde veio o meu povo."
+  },
+  {
+   "i": 268,
+   "n": 368,
+   "som": "",
+   "en": "I need a Garden of Eden Kit. Do you have one?",
+   "pt": "Preciso de um kit do Éden. Vocês têm um?"
+  },
+  {
+   "i": 269,
+   "n": 369,
+   "som": "",
+   "en": "Oh, so now I'm welcome in your city? Forget this... I'm outta here.",
+   "pt": "Ah, então agora me querem na sua cidade? Esquece... estou fora."
+  },
+  {
+   "i": 270,
+   "n": 370,
+   "som": "",
+   "en": "You have no idea... but I'll tell you about the temple of trials some other time. Goodbye.",
+   "pt": "Você não faz ideia... mas conto do Templo das Provações outra hora. Adeus."
+  },
+  {
+   "i": 271,
+   "n": 371,
+   "som": "lyn051",
+   "en": "I'm giving you an opportunity few Outsiders ever receive. You may take the test, if you\r\n wish. But resolving this situation for us may prove more rewarding. Do you understand me?",
+   "pt": "Estou lhe dando uma oportunidade que poucos Forasteiros chegam a receber. Pode fazer o teste, se quiser. Mas resolver esta situação para nós pode ser mais recompensador. Você me compreende?"
+  },
+  {
+   "i": 272,
+   "n": 372,
+   "som": "",
+   "en": "All right then. What kind of situation?",
+   "pt": "Tudo bem, então. Que tipo de situação?"
+  },
+  {
+   "i": 273,
+   "n": 373,
+   "som": "",
+   "en": "I understand. Whatever the vaults need, it is my duty to deliver.",
+   "pt": "Compreendo. O que os Refúgios precisarem, é meu dever entregar."
+  },
+  {
+   "i": 274,
+   "n": 374,
+   "som": "",
+   "en": "I don't think I'm the one for the job... goodbye.",
+   "pt": "Acho que não sou a pessoa certa pro serviço... adeus."
+  },
+  {
+   "i": 275,
+   "n": 375,
+   "som": "",
+   "en": "I think I really should be going. Good day, First Citizen.",
+   "pt": "Acho que preciso mesmo ir. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 276,
+   "n": 376,
+   "som": "lyn052",
+   "en": "Oh... that's right. The Proconsul mentioned we had gained a new Citizen. Welcome,\r\n Citizen. As for the archives, yes...they are located inside our Vault. Peruse them at your leisure.",
+   "pt": "Ah... é verdade. O Procônsul mencionou que a Cidadania ganhou mais um nome. Boas-vindas. Quanto aos arquivos, sim... ficam dentro do nosso Refúgio. Consulte-os à vontade."
+  },
+  {
+   "i": 277,
+   "n": 377,
+   "som": "",
+   "en": "Before I go examine the archives, I wanted to ask you some other questions...",
+   "pt": "Antes de ir examinar os arquivos, eu queria fazer outras perguntas..."
+  },
+  {
+   "i": 278,
+   "n": 378,
+   "som": "",
+   "en": "Do you happen to have a GECK as well?",
+   "pt": "Por acaso vocês também têm um G.E.C.K.?"
+  },
+  {
+   "i": 279,
+   "n": 379,
+   "som": "",
+   "en": "Great! Thanks.",
+   "pt": "Ótimo! Valeu."
+  },
+  {
+   "i": 280,
+   "n": 380,
+   "som": "",
+   "en": "Thank you, First Citizen.",
+   "pt": "Agradeço, Primeira Cidadã."
+  },
+  {
+   "i": 281,
+   "n": 381,
+   "som": "lyn053a",
+   "en": "Yes? What is it I can help you with?",
+   "pt": "Sim? Em que posso ajudar?"
+  },
+  {
+   "i": 282,
+   "n": 382,
+   "som": "lyn053b",
+   "en": "Yes? What is it?",
+   "pt": "Sim? O que é?"
+  },
+  {
+   "i": 283,
+   "n": 383,
+   "som": "",
+   "en": "Hunh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 284,
+   "n": 384,
+   "som": "",
+   "en": "Valt! Valt!",
+   "pt": "Refujo! Refujo!"
+  },
+  {
+   "i": 285,
+   "n": 385,
+   "som": "",
+   "en": "Funnneee eyes!",
+   "pt": "Olhos gaçaaados!"
+  },
+  {
+   "i": 286,
+   "n": 386,
+   "som": "",
+   "en": "Bye-bye",
+   "pt": "Tchau-tchau"
+  },
+  {
+   "i": 287,
+   "n": 387,
+   "som": "",
+   "en": "I had some questions I wanted to ask you.",
+   "pt": "Eu tinha umas perguntas pra fazer."
+  },
+  {
+   "i": 288,
+   "n": 388,
+   "som": "",
+   "en": "I had some questions I wanted to ask you.",
+   "pt": "Eu tinha umas perguntas pra fazer."
+  },
+  {
+   "i": 289,
+   "n": 389,
+   "som": "",
+   "en": "How does one become a Citizen of Vault City?",
+   "pt": "Como alguém consegue a Cidadania de Vault City?"
+  },
+  {
+   "i": 290,
+   "n": 390,
+   "som": "",
+   "en": "I have reconsidered your offer for Citizenship.",
+   "pt": "Reconsiderei a sua oferta de Cidadania."
+  },
+  {
+   "i": 291,
+   "n": 391,
+   "som": "",
+   "en": "About the Gecko power plant...",
+   "pt": "Sobre a usina de Gecko..."
+  },
+  {
+   "i": 292,
+   "n": 392,
+   "som": "",
+   "en": "I have some information on those raiders who've been attacking the city.",
+   "pt": "Tenho informações sobre aqueles invasores que andam atacando a cidade."
+  },
+  {
+   "i": 293,
+   "n": 393,
+   "som": "",
+   "en": "I found out some more information on those raiders who were attacking the city.",
+   "pt": "Descobri mais informações sobre aqueles invasores que estavam atacando a cidade."
+  },
+  {
+   "i": 294,
+   "n": 394,
+   "som": "",
+   "en": "I found something in Bishop's safe you might be interested in.",
+   "pt": "Achei uma coisa no cofre do Bishop que talvez interesse a você."
+  },
+  {
+   "i": 295,
+   "n": 395,
+   "som": "",
+   "en": "I believe Dr. Troy is involved in something illegal.",
+   "pt": "Acredito que o Dr. Troy está envolvido em algo ilegal."
+  },
+  {
+   "i": 296,
+   "n": 396,
+   "som": "",
+   "en": "I must speak with you on the delivery of that holo disk.",
+   "pt": "Preciso falar com você sobre a entrega daquele holodisco."
+  },
+  {
+   "i": 297,
+   "n": 397,
+   "som": "",
+   "en": "I've changed my mind. I will deliver that holo disk to the Counselor in the NCR.",
+   "pt": "Mudei de ideia. Vou entregar aquele holodisco ao Conselheiro na NRC."
+  },
+  {
+   "i": 298,
+   "n": 398,
+   "som": "",
+   "en": "Nothing. Sorry to disturb you.",
+   "pt": "Nada. Desculpe o incômodo."
+  },
+  {
+   "i": 299,
+   "n": 399,
+   "som": "lyn054a",
+   "en": "Of course. What can I help you with, Citizen?",
+   "pt": "Claro. Em que posso ajudar um membro da nossa comunidade?"
+  },
+  {
+   "i": 300,
+   "n": 400,
+   "som": "lyn054b",
+   "en": "Of course. What can I help you with, Captain?",
+   "pt": "Claro. Em que posso ajudar quem agora comanda a nossa Guarda?"
+  },
+  {
+   "i": 301,
+   "n": 401,
+   "som": "",
+   "en": "What can you tell me about these Raider attacks on our city?",
+   "pt": "O que você pode me dizer sobre esses ataques de invasores à nossa cidade?"
+  },
+  {
+   "i": 302,
+   "n": 402,
+   "som": "",
+   "en": "I ran into this Citizen downtown, Thomas Moore. Who is he?",
+   "pt": "Encontrei um Cidadão no centro, Thomas Moore. Quem é ele?"
+  },
+  {
+   "i": 303,
+   "n": 403,
+   "som": "",
+   "en": "Do you have a GECK?",
+   "pt": "Vocês têm um G.E.C.K.?"
+  },
+  {
+   "i": 304,
+   "n": 404,
+   "som": "",
+   "en": "I'm looking for Vault 13.",
+   "pt": "Estou procurando o Refúgio 13."
+  },
+  {
+   "i": 305,
+   "n": 405,
+   "som": "",
+   "en": "This is Vault City? Why don't you live in a vault?",
+   "pt": "Aqui é Vault City? Por que vocês não moram num Refúgio?"
+  },
+  {
+   "i": 306,
+   "n": 406,
+   "som": "",
+   "en": "Why is it you condone slavery?",
+   "pt": "Por que vocês toleram a escravidão?"
+  },
+  {
+   "i": 307,
+   "n": 407,
+   "som": "",
+   "en": "Nothing today, thanks.",
+   "pt": "Nada por hoje, valeu."
+  },
+  {
+   "i": 308,
+   "n": 408,
+   "som": "lyn055",
+   "en": "For a non-Citizen, you certainly demand a great deal of my time.",
+   "pt": "Para quem não tem Cidadania, você certamente exige muito do meu tempo."
+  },
+  {
+   "i": 309,
+   "n": 409,
+   "som": "",
+   "en": "But I AM a Citizen.",
+   "pt": "Mas eu TENHO Cidadania."
+  },
+  {
+   "i": 310,
+   "n": 410,
+   "som": "",
+   "en": "Do you have a GECK?",
+   "pt": "Vocês têm um G.E.C.K.?"
+  },
+  {
+   "i": 311,
+   "n": 411,
+   "som": "",
+   "en": "I'm looking for Vault 13.",
+   "pt": "Estou procurando o Refúgio 13."
+  },
+  {
+   "i": 312,
+   "n": 412,
+   "som": "",
+   "en": "What do I need to do to become a Citizen?",
+   "pt": "O que preciso fazer pra conseguir a Cidadania?"
+  },
+  {
+   "i": 313,
+   "n": 413,
+   "som": "",
+   "en": "This is Vault City? Why don't you live in a vault?",
+   "pt": "Aqui é Vault City? Por que vocês não moram num Refúgio?"
+  },
+  {
+   "i": 314,
+   "n": 414,
+   "som": "",
+   "en": "Why is it you condone slavery?",
+   "pt": "Por que vocês toleram a escravidão?"
+  },
+  {
+   "i": 315,
+   "n": 415,
+   "som": "",
+   "en": "Nevermind then. Good day.",
+   "pt": "Então deixa pra lá. Tenha um bom dia."
+  },
+  {
+   "i": 316,
+   "n": 416,
+   "som": "lyn056",
+   "en": "What is it?! I don't have time for your nonsense!",
+   "pt": "O que é?! Não tenho tempo para as suas tolices!"
+  },
+  {
+   "i": 317,
+   "n": 417,
+   "som": "",
+   "en": "I was hoping I could ask you another question.",
+   "pt": "Eu queria poder fazer mais uma pergunta."
+  },
+  {
+   "i": 318,
+   "n": 418,
+   "som": "",
+   "en": "I apologize for my earlier comments, First Citizen. I was\r\n hoping I could ask you some questions about Vault City.",
+   "pt": "Peço desculpas pelos meus comentários de antes, Primeira Cidadã. Eu queria poder fazer algumas perguntas sobre Vault City."
+  },
+  {
+   "i": 319,
+   "n": 419,
+   "som": "",
+   "en": "You know, there are decaffeinated brands that taste just as good as the real thing.",
+   "pt": "Sabe, existem marcas descafeinadas tão gostosas quanto o café de verdade."
+  },
+  {
+   "i": 320,
+   "n": 420,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 321,
+   "n": 421,
+   "som": "",
+   "en": "My apologies, First Citizen. Sorry to disturb you.",
+   "pt": "Minhas desculpas, Primeira Cidadã. Perdão pelo incômodo."
+  },
+  {
+   "i": 322,
+   "n": 422,
+   "som": "lyn057",
+   "en": "What is it? Didn't you already take care of them?",
+   "pt": "O que é? Você já não cuidou deles?"
+  },
+  {
+   "i": 323,
+   "n": 423,
+   "som": "",
+   "en": "It's a little more complicated than that. You see these guys weren't a roving band of raiders...\r\n they were mercenaries.",
+   "pt": "É um pouco mais complicado. Veja, esses caras não eram um bando errante de invasores... eram mercenários."
+  },
+  {
+   "i": 324,
+   "n": 424,
+   "som": "",
+   "en": "Nevermind. Goodbye.",
+   "pt": "Deixa pra lá. Adeus."
+  },
+  {
+   "i": 325,
+   "n": 425,
+   "som": "lyn058",
+   "en": "I do not remember your induction. Let me see your papers.",
+   "pt": "Não me lembro da sua admissão. Deixe-me ver os seus documentos."
+  },
+  {
+   "i": 326,
+   "n": 426,
+   "som": "",
+   "en": "Here you go. Everything should be in order.",
+   "pt": "Aqui está. Deve estar tudo em ordem."
+  },
+  {
+   "i": 327,
+   "n": 427,
+   "som": "",
+   "en": "Umm... I don't have my papers with me.",
+   "pt": "Hã... não estou com os meus documentos."
+  },
+  {
+   "i": 328,
+   "n": 428,
+   "som": "",
+   "en": "My papers? They haven't been processed yet. They should be coming across your desk any day now.",
+   "pt": "Meus documentos? Ainda não foram processados. Devem chegar à sua mesa a qualquer dia."
+  },
+  {
+   "i": 329,
+   "n": 429,
+   "som": "",
+   "en": "My papers? They haven't been processed yet. They should be coming across your desk any day now.",
+   "pt": "Meus documentos? Ainda não foram processados. Devem chegar à sua mesa a qualquer dia."
+  },
+  {
+   "i": 330,
+   "n": 430,
+   "som": "lyn059",
+   "en": "Do not toy with me, \"Citizen,\" or I will make sure you never walk Vault City's streets again. Now leave.",
+   "pt": "Não brinque comigo com essa sua \"Cidadania\", ou cuidarei para que você nunca mais ande pelas ruas de Vault City. Agora retire-se."
+  },
+  {
+   "i": 331,
+   "n": 431,
+   "som": "",
+   "en": "No problem...I'll just be going now. Goodbye.",
+   "pt": "Sem problema... já estou indo. Adeus."
+  },
+  {
+   "i": 332,
+   "n": 432,
+   "som": "",
+   "en": "Good day, First Citizen.",
+   "pt": "Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 333,
+   "n": 433,
+   "som": "lyn060",
+   "en": "Do you take me for a FOOL? If anyone would know these were fakes, it would be me! Who\r\n gave you these papers?! If you tell me, I will allow you to keep your Day Pass.",
+   "pt": "Você me toma por TOLA? Se há alguém capaz de saber que são falsificações, sou eu! Quem lhe deu estes documentos?! Se me contar, permitirei que fique com o seu Passe Diário."
+  },
+  {
+   "i": 334,
+   "n": 434,
+   "som": "",
+   "en": "It was a Citizen named Skeev at the front gate.",
+   "pt": "Foi um Cidadão chamado Skeev, no portão da frente."
+  },
+  {
+   "i": 335,
+   "n": 435,
+   "som": "",
+   "en": "I, uh, don't remember.",
+   "pt": "Eu, hã, não me lembro."
+  },
+  {
+   "i": 336,
+   "n": 436,
+   "som": "",
+   "en": "You'll have to catch me first.",
+   "pt": "Vai ter que me pegar primeiro."
+  },
+  {
+   "i": 337,
+   "n": 437,
+   "som": "lyn061",
+   "en": "Hmmmm... very well. But do not appear again until you have your Citizenship papers. Good day.",
+   "pt": "Hmmmm... muito bem. Mas não torne a aparecer até ter os seus documentos de Cidadania. Tenha um bom dia."
+  },
+  {
+   "i": 338,
+   "n": 438,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 339,
+   "n": 439,
+   "som": "",
+   "en": "Good day, First Citizen.",
+   "pt": "Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 340,
+   "n": 440,
+   "som": "lyn062",
+   "en": "Oh, really? That confirms my suspicions. Your Vault City access is now revoked. Hand\r\n over your Day Pass and go with my guards to the front gate.",
+   "pt": "Ah, é mesmo? Isso confirma as minhas suspeitas. O seu acesso a Vault City está revogado. Entregue o seu Passe Diário e acompanhe os meus guardas até o portão da frente."
+  },
+  {
+   "i": 341,
+   "n": 441,
+   "som": "",
+   "en": "What? You said you'd let me keep my Day Pass!",
+   "pt": "O quê? Você disse que me deixaria ficar com o Passe Diário!"
+  },
+  {
+   "i": 342,
+   "n": 442,
+   "som": "",
+   "en": "I'm not going anywhere. You want this Day Pass, you come GET it.",
+   "pt": "Não vou a lugar nenhum. Quer este Passe Diário? Vem BUSCAR."
+  },
+  {
+   "i": 343,
+   "n": 443,
+   "som": "",
+   "en": "All right, I'm going. I don't want any trouble.",
+   "pt": "Tá bom, estou indo. Não quero confusão."
+  },
+  {
+   "i": 344,
+   "n": 444,
+   "som": "lyn063",
+   "en": "You have? So you will stop Gecko from contaminating our water? By ANY means necessary?",
+   "pt": "Reconsiderou? Então você vai impedir que Gecko contamine a nossa água? Por QUALQUER meio que for necessário?"
+  },
+  {
+   "i": 345,
+   "n": 445,
+   "som": "",
+   "en": "Yes, I will -- in exchange for Citizenship and access to your Vault computers.",
+   "pt": "Sim, vou... em troca da Cidadania e do acesso aos computadores do Refúgio."
+  },
+  {
+   "i": 346,
+   "n": 446,
+   "som": "",
+   "en": "No, not really. I was just checking if the offer was still open.",
+   "pt": "Não, na verdade não. Só estava vendo se a oferta ainda valia."
+  },
+  {
+   "i": 347,
+   "n": 447,
+   "som": "lyn064",
+   "en": "Very well then. Report back to me when the job is finished, and I will grant you Citizenship.",
+   "pt": "Muito bem, então. Apresente-se a mim quando o serviço estiver concluído, e eu lhe concederei a Cidadania."
+  },
+  {
+   "i": 348,
+   "n": 448,
+   "som": "",
+   "en": "Can I ask you another question before I go?",
+   "pt": "Posso fazer outra pergunta antes de ir?"
+  },
+  {
+   "i": 349,
+   "n": 449,
+   "som": "",
+   "en": "All right. I'll return when the situation's been taken care of.",
+   "pt": "Tudo bem. Volto quando a situação estiver resolvida."
+  },
+  {
+   "i": 350,
+   "n": 450,
+   "som": "lyn065",
+   "en": "Have you resolved the situation?",
+   "pt": "Você resolveu a situação?"
+  },
+  {
+   "i": 351,
+   "n": 451,
+   "som": "",
+   "en": "I found out all they need to get their plant running clean is a hydroelectric magnetosphere regulator.",
+   "pt": "Descobri que pra usina deles funcionar sem vazar só falta um Regulador Hidrelétrico de Magnetosfera."
+  },
+  {
+   "i": 352,
+   "n": 452,
+   "som": "",
+   "en": "The power plant's been destroyed. If I were you, I'd make sure your brahmin graze to the southwest from now on.",
+   "pt": "A usina foi destruída. No seu lugar, de agora em diante eu botava os brahmin pra pastar a sudoeste."
+  },
+  {
+   "i": 353,
+   "n": 453,
+   "som": "",
+   "en": "I took care of Gecko's power plant. You shouldn't have any more trouble with it leaking radiation.",
+   "pt": "Cuidei da usina de Gecko. Vocês não devem mais ter problema com vazamento de radiação."
+  },
+  {
+   "i": 354,
+   "n": 454,
+   "som": "",
+   "en": "No, not yet. I'm still working on it.",
+   "pt": "Não, ainda não. Estou trabalhando nisso."
+  },
+  {
+   "i": 355,
+   "n": 455,
+   "som": "lyn066",
+   "en": "Then do not waste my time. Return when you have something to report.",
+   "pt": "Então não desperdice o meu tempo. Volte quando tiver algo a relatar."
+  },
+  {
+   "i": 356,
+   "n": 456,
+   "som": "",
+   "en": "All right. I'll be back later.",
+   "pt": "Tá bom. Volto depois."
+  },
+  {
+   "i": 357,
+   "n": 457,
+   "som": "",
+   "en": "Very well. Good day, First Citizen.",
+   "pt": "Muito bem. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 358,
+   "n": 458,
+   "som": "lyn067a",
+   "en": "So you HAVEN'T taken care of the problem?",
+   "pt": "Então você NÃO cuidou do problema?"
+  },
+  {
+   "i": 359,
+   "n": 459,
+   "som": "lyn067b",
+   "en": "If you still want Citizenship, you had better handle it.",
+   "pt": "Se ainda quer a Cidadania, é melhor resolver isso."
+  },
+  {
+   "i": 360,
+   "n": 460,
+   "som": "",
+   "en": "As I understand it, you have the part here in Vault City to fix their plant.",
+   "pt": "Pelo que entendi, vocês têm aqui em Vault City a peça que conserta a usina deles."
+  },
+  {
+   "i": 361,
+   "n": 461,
+   "som": "",
+   "en": "All right. I'll be back later.",
+   "pt": "Tá bom. Volto depois."
+  },
+  {
+   "i": 362,
+   "n": 462,
+   "som": "",
+   "en": "Very well. Good day, First Citizen.",
+   "pt": "Muito bem. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 363,
+   "n": 463,
+   "som": "lyn068",
+   "en": "What if we do? That is only a temporary solution. Please FIX the problem, NOT their power\r\n plant. Am I making myself clear?",
+   "pt": "E se tivermos? Isso é apenas uma solução temporária. Por favor, CONSERTE o problema, NÃO a usina deles. Estou me fazendo entender?"
+  },
+  {
+   "i": 364,
+   "n": 464,
+   "som": "",
+   "en": "First Citizen, I mean no disrespect, but there's a way to solve your problem without killing the ghouls\r\n or shutting down their reactor. Now, if I could just get the part...?",
+   "pt": "Primeira Cidadã, sem querer faltar ao respeito, existe um jeito de resolver o seu problema sem matar os necróticos nem desligar o reator deles. Agora, se eu pudesse pegar a peça...?"
+  },
+  {
+   "i": 365,
+   "n": 465,
+   "som": "",
+   "en": "You said you wanted me to fix the plant, not massacre Gecko.",
+   "pt": "Você disse que queria que eu consertasse a usina, não que massacrasse Gecko."
+  },
+  {
+   "i": 366,
+   "n": 466,
+   "som": "",
+   "en": "Crystal. I'll be back later.",
+   "pt": "Claro como cristal. Volto depois."
+  },
+  {
+   "i": 367,
+   "n": 467,
+   "som": "",
+   "en": "Yes. Good day, First Citizen.",
+   "pt": "Sim. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 368,
+   "n": 468,
+   "som": "lyn069a",
+   "en": "What is this... creature... you have with you?! Such... things are not permitted inside\r\n Vault City! Guards! Escort these intruders to the front gate at once!",
+   "pt": "O que é essa... criatura... que você traz consigo?! Essas... coisas não são permitidas dentro de Vault City! Guardas! Escoltem esses invasores até o portão da frente, imediatamente!"
+  },
+  {
+   "i": 369,
+   "n": 469,
+   "som": "lyn069b",
+   "en": "Oh, did I? I seem to recall you claiming that you were a Citizen. You are no longer\r\n permitted inside Vault City. My guards will escort you to the front gate.",
+   "pt": "Ah, eu disse? Se bem me lembro, foi você quem alegou ter Cidadania. Você não tem mais permissão para entrar em Vault City. Meus guardas vão escoltar você até o portão da frente."
+  },
+  {
+   "i": 370,
+   "n": 470,
+   "som": "lyn069c",
+   "en": "I've had enough of your foolishness! You are no longer permitted inside Vault City. My\r\n guards will escort you to the front gate.",
+   "pt": "Chega das suas tolices! Você não tem mais permissão para entrar em Vault City. Meus guardas vão escoltar você até o portão da frente."
+  },
+  {
+   "i": 371,
+   "n": 471,
+   "som": "",
+   "en": "Die glazzeeeye!",
+   "pt": "Morre, zóio de vido!"
+  },
+  {
+   "i": 372,
+   "n": 472,
+   "som": "",
+   "en": "Uh-huh",
+   "pt": "Aham"
+  },
+  {
+   "i": 373,
+   "n": 473,
+   "som": "",
+   "en": "You don't like my friend, huh? That's too bad. Cause he likes you... for DINNER.",
+   "pt": "Não gostou do meu amigo, é? Que pena. Porque ele gostou de você... pro JANTAR."
+  },
+  {
+   "i": 374,
+   "n": 474,
+   "som": "",
+   "en": "Your guards won't get here in time to save your life... \"First Citizen.\"",
+   "pt": "Os seus guardas não vão chegar a tempo de salvar a sua vida... \"Primeira Cidadã\"."
+  },
+  {
+   "i": 375,
+   "n": 475,
+   "som": "",
+   "en": "No need for the guards -- I'll leave peacefully.",
+   "pt": "Não precisa de guardas, eu saio em paz."
+  },
+  {
+   "i": 376,
+   "n": 476,
+   "som": "lyn070",
+   "en": "What? You destroyed the plant?! The contamination! You IDIOT. At least those ghouls are\r\n gone... Get out of my sight.",
+   "pt": "O quê? Você destruiu a usina?! A contaminação! Mas que IDIOTA. Pelo menos aqueles necróticos se foram... Suma da minha frente."
+  },
+  {
+   "i": 377,
+   "n": 477,
+   "som": "",
+   "en": "Whoa! What about that Citizenship you promised?",
+   "pt": "Opa! E a Cidadania que você prometeu?"
+  },
+  {
+   "i": 378,
+   "n": 478,
+   "som": "",
+   "en": "Look, causing that much destruction wasn't easy! I expect SOME compensation...",
+   "pt": "Olha, causar tanta destruição não foi fácil! Espero ALGUMA compensação..."
+  },
+  {
+   "i": 379,
+   "n": 479,
+   "som": "",
+   "en": "All right, all right. I'm leaving.",
+   "pt": "Tá bom, tá bom. Estou indo."
+  },
+  {
+   "i": 380,
+   "n": 480,
+   "som": "",
+   "en": "Good-day, First Citizen.",
+   "pt": "Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 381,
+   "n": 481,
+   "som": "lyn071",
+   "en": "Do not toy with me, or I will make certain you never walk Vault City's streets again.",
+   "pt": "Não brinque comigo, ou cuidarei para que você nunca mais ande pelas ruas de Vault City."
+  },
+  {
+   "i": 382,
+   "n": 482,
+   "som": "",
+   "en": "You watch yourself, \"First Citizen.\" Goodbye.",
+   "pt": "Se cuida você, \"Primeira Cidadã\". Adeus."
+  },
+  {
+   "i": 383,
+   "n": 483,
+   "som": "",
+   "en": "Good day, First Citizen.",
+   "pt": "Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 384,
+   "n": 484,
+   "som": "lyn072a",
+   "en": "You did it! Excellent! You have performed a valuable service for Vault City. Please\r\n accept this as a token of our appreciation.  To think a band of RAIDERS was causing so much trouble...",
+   "pt": "Você conseguiu! Excelente! Você prestou um serviço valioso a Vault City. Por favor, aceite isto como sinal do nosso apreço.  E pensar que um bando de INVASORES estava causando tanto transtorno..."
+  },
+  {
+   "i": 385,
+   "n": 485,
+   "som": "lyn072b",
+   "en": "Excellent. No more than they deserved. To think a band of RAIDERS was causing so much trouble...",
+   "pt": "Excelente. Não foi mais do que mereciam. E pensar que um bando de INVASORES estava causando tanto transtorno..."
+  },
+  {
+   "i": 386,
+   "n": 486,
+   "som": "",
+   "en": "Well, they weren't really a roving band of raiders... turns out they were mercenaries.",
+   "pt": "Bom, não eram bem um bando errante de invasores... no fim, eram mercenários."
+  },
+  {
+   "i": 387,
+   "n": 487,
+   "som": "lyn073",
+   "en": "So you disabled their plant?",
+   "pt": "Então você desativou a usina deles?"
+  },
+  {
+   "i": 388,
+   "n": 488,
+   "som": "",
+   "en": "No, I repaired it. Councilor McClure gave me the part I needed and that was enough to get the plant running properly.",
+   "pt": "Não, consertei. O Conselheiro McClure me deu a peça de que eu precisava, e isso bastou pra usina funcionar direito."
+  },
+  {
+   "i": 389,
+   "n": 489,
+   "som": "",
+   "en": "It's all taken care of.",
+   "pt": "Está tudo resolvido."
+  },
+  {
+   "i": 390,
+   "n": 490,
+   "som": "lyn074",
+   "en": "What?! He did?! I suppose he granted you Citizenship, also! Fixing Gecko's plant won't\r\n solve anything. Those... creatures! They cannot be trusted! What happens when their plant starts leaking again?!",
+   "pt": "O quê?! Ele fez isso?! Imagino que também lhe tenha concedido a Cidadania! Consertar a usina de Gecko não resolve nada. Aquelas... criaturas! Não se pode confiar nelas! E o que acontece quando a usina voltar a vazar?!"
+  },
+  {
+   "i": 391,
+   "n": 491,
+   "som": "",
+   "en": "I don't know... maybe HELP them fix it?",
+   "pt": "Não sei... talvez AJUDAR a consertar?"
+  },
+  {
+   "i": 392,
+   "n": 492,
+   "som": "",
+   "en": "Look, the groundwater isn't being contaminated anymore, and no one got hurt. The problem's solved.",
+   "pt": "Olha, o lençol freático não está mais sendo contaminado, e ninguém se feriu. Problema resolvido."
+  },
+  {
+   "i": 393,
+   "n": 493,
+   "som": "",
+   "en": "I'll come back later when you've calmed down.",
+   "pt": "Volto depois, quando você se acalmar."
+  },
+  {
+   "i": 394,
+   "n": 494,
+   "som": "",
+   "en": "I have to leave, First Citizen. Good day.",
+   "pt": "Preciso ir, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 395,
+   "n": 495,
+   "som": "lyn075",
+   "en": "You had better watch your step in this city, \"Citizen.\" I'll be watching you. One misstep, and you'll be exiled.",
+   "pt": "É melhor tomar cuidado onde pisa nesta cidade, com essa sua \"Cidadania\". Estarei de olho. Um passo em falso, e o exílio é o seu destino."
+  },
+  {
+   "i": 396,
+   "n": 496,
+   "som": "",
+   "en": "That does it. Nobody threatens me, especially some bigoted bitch with a stick up her butt. Time to die.",
+   "pt": "Agora chega. Ninguém me ameaça, muito menos uma vaca preconceituosa com um pau enfiado no rabo. Hora de morrer."
+  },
+  {
+   "i": 397,
+   "n": 497,
+   "som": "",
+   "en": "Mess with me, Lynette, and Vault City will need a new First Citizen. Understand?",
+   "pt": "Mexe comigo, Lynette, e Vault City vai precisar de outra Primeira Cidadã. Entendeu?"
+  },
+  {
+   "i": 398,
+   "n": 498,
+   "som": "",
+   "en": "So? I'll just get McClure to get my Citizenship back. He seems like real First Citizen material.",
+   "pt": "E daí? É só pedir pro McClure devolver a minha Cidadania. Ele leva jeito pra Primeiro Cidadão."
+  },
+  {
+   "i": 399,
+   "n": 499,
+   "som": "",
+   "en": "I'll come back later when you've calmed down.",
+   "pt": "Volto depois, quando você se acalmar."
+  },
+  {
+   "i": 400,
+   "n": 500,
+   "som": "",
+   "en": "Good day, First Citizen.",
+   "pt": "Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 401,
+   "n": 501,
+   "som": "lyn076a",
+   "en": "Excellent. You have conducted yourself as a true Vault Citizen.",
+   "pt": "Excelente. Você agiu como se espera de quem tem a Cidadania de Vault City."
+  },
+  {
+   "i": 402,
+   "n": 502,
+   "som": "lyn076b",
+   "en": "It is my pleasure to grant you Citizenship, complete with privileges and access to our facilities.",
+   "pt": "Tenho o prazer de lhe conceder a Cidadania, com todos os privilégios e o acesso às nossas instalações."
+  },
+  {
+   "i": 403,
+   "n": 503,
+   "som": "",
+   "en": "Hey, I was hoping to get some monetary compensation.",
+   "pt": "Ei, eu esperava alguma compensação em dinheiro."
+  },
+  {
+   "i": 404,
+   "n": 504,
+   "som": "",
+   "en": "No problem. Just doing my job. Goodbye.",
+   "pt": "Sem problema. Só fiz o meu trabalho. Adeus."
+  },
+  {
+   "i": 405,
+   "n": 505,
+   "som": "",
+   "en": "It was my pleasure, First Citizen. Good day.",
+   "pt": "O prazer foi meu, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 406,
+   "n": 506,
+   "som": "",
+   "en": "Great, thanks. I'll go check them out now.",
+   "pt": "Ótimo, valeu. Vou lá conferir agora."
+  },
+  {
+   "i": 407,
+   "n": 507,
+   "som": "",
+   "en": "I appreciate all you've done for me, First Citizen. Good day.",
+   "pt": "Agradeço tudo o que fez por mim, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 408,
+   "n": 508,
+   "som": "lyn077ab",
+   "en": "You have already received much, Outsider. Citizenship is its own reward.",
+   "pt": "Para alguém de fora, você já recebeu muito. A Cidadania é a própria recompensa."
+  },
+  {
+   "i": 409,
+   "n": 509,
+   "som": "lyn077b",
+   "en": "Citizenship is its own reward.",
+   "pt": "A Cidadania é a própria recompensa."
+  },
+  {
+   "i": 410,
+   "n": 510,
+   "som": "",
+   "en": "Like hell! Some money better change hands right now, or Vault City's going to need a new First Citizen.",
+   "pt": "Uma ova! É melhor passar uma grana agora mesmo, ou Vault City vai precisar de outra Primeira Cidadã."
+  },
+  {
+   "i": 411,
+   "n": 511,
+   "som": "",
+   "en": "No problem... I was just curious. Goodbye.",
+   "pt": "Sem problema... era só curiosidade. Adeus."
+  },
+  {
+   "i": 412,
+   "n": 512,
+   "som": "",
+   "en": "Very well, First Citizen. Good day.",
+   "pt": "Muito bem, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 413,
+   "n": 513,
+   "som": "lyn077_a",
+   "en": "Absolutely not.",
+   "pt": "De maneira nenhuma."
+  },
+  {
+   "i": 414,
+   "n": 514,
+   "som": "",
+   "en": "I wonder who'll take over after you're dead... in about a minute from now.",
+   "pt": "Fico imaginando quem vai assumir depois que você morrer... daqui a um minuto, mais ou menos."
+  },
+  {
+   "i": 415,
+   "n": 515,
+   "som": "",
+   "en": "No problem... Thought I'd give it a try. Goodbye.",
+   "pt": "Sem problema... resolvi tentar. Adeus."
+  },
+  {
+   "i": 416,
+   "n": 516,
+   "som": "lyn078",
+   "en": "Dr. Troy?! What makes you say that?",
+   "pt": "O Dr. Troy?! O que leva você a dizer isso?"
+  },
+  {
+   "i": 417,
+   "n": 517,
+   "som": "",
+   "en": "He asked me to smuggle in some illegal chems into the city.",
+   "pt": "Ele me pediu pra contrabandear uns narcos ilegais pra dentro da cidade."
+  },
+  {
+   "i": 418,
+   "n": 518,
+   "som": "",
+   "en": "He only administers healing to Citizens.",
+   "pt": "Ele só trata de quem tem Cidadania."
+  },
+  {
+   "i": 419,
+   "n": 519,
+   "som": "",
+   "en": "Nothing... I misspoke. Good day.",
+   "pt": "Nada... eu me expressei mal. Tenha um bom dia."
+  },
+  {
+   "i": 420,
+   "n": 520,
+   "som": "lyn079",
+   "en": "Who are you to be accusing a Citizen of such crimes? Guards! Escort this Outsider to the gates!",
+   "pt": "Quem é você para acusar um Cidadão de tais crimes? Guardas! Escoltem essa criatura de fora até os portões!"
+  },
+  {
+   "i": 421,
+   "n": 521,
+   "som": "",
+   "en": "Your guards won't get here in time to save your life... \"First Citizen.\"",
+   "pt": "Os seus guardas não vão chegar a tempo de salvar a sua vida... \"Primeira Cidadã\"."
+  },
+  {
+   "i": 422,
+   "n": 522,
+   "som": "",
+   "en": "No need for the guards -- I'll leave peacefully.",
+   "pt": "Não precisa de guardas, eu saio em paz."
+  },
+  {
+   "i": 423,
+   "n": 523,
+   "som": "",
+   "en": "But it's the truth! You have to believe me! I have pr --!",
+   "pt": "Mas é verdade! Você tem que acreditar em mim! Eu tenho pro--!"
+  },
+  {
+   "i": 424,
+   "n": 524,
+   "som": "lyn080",
+   "en": "That is a very serious accusation. Since you are a Citizen, I must take you at your word...\r\n but are you absolutely certain? If true, his Citizenship would be revoked, and he would be exiled.",
+   "pt": "Essa é uma acusação muito séria. Como você tem Cidadania, devo aceitar a sua palavra... mas você tem certeza absoluta? Se for verdade, a Cidadania dele será revogada, e ele será exilado."
+  },
+  {
+   "i": 425,
+   "n": 525,
+   "som": "",
+   "en": "Look, I know it's hard for you to believe, but he asked me to smuggle Jet into Vault City for him.",
+   "pt": "Olha, sei que é difícil acreditar, mas ele me pediu pra contrabandear Jet pra dentro de Vault City."
+  },
+  {
+   "i": 426,
+   "n": 526,
+   "som": "",
+   "en": "Isn't that a little harsh? Couldn't you just rehabilitate him and keep him on as a doctor?",
+   "pt": "Não é um pouco severo demais? Vocês não podiam só reabilitar o sujeito e mantê-lo como médico?"
+  },
+  {
+   "i": 427,
+   "n": 527,
+   "som": "",
+   "en": "Oh. Uh...I misspoke. I meant to say Dr. Troy is involved in PARALEGAL activities, not illegal ones.",
+   "pt": "Ah. Hã... me expressei mal. Quis dizer que o Dr. Troy está envolvido em atividades PARALEGAIS, não ilegais."
+  },
+  {
+   "i": 428,
+   "n": 528,
+   "som": "",
+   "en": "Hmmmm. I'll go see if I can find anything else out.",
+   "pt": "Hmmmm. Vou ver se descubro mais alguma coisa."
+  },
+  {
+   "i": 429,
+   "n": 529,
+   "som": "lyn081",
+   "en": "I can't believe a Citizen of such stature would become addicted to drugs. Thank you for your\r\n honesty, Citizen. I will take care of this immediately.",
+   "pt": "Não posso acreditar que um Cidadão de tal estatura tenha se viciado em drogas. Agradeço a sua honestidade. Cuidarei disso imediatamente."
+  },
+  {
+   "i": 430,
+   "n": 530,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 431,
+   "n": 531,
+   "som": "",
+   "en": "Great. The entire situation had me concerned. Goodbye.",
+   "pt": "Ótimo. Essa situação toda estava me preocupando. Adeus."
+  },
+  {
+   "i": 432,
+   "n": 532,
+   "som": "",
+   "en": "Thank you, First Citizen. I only wanted to see justice carried out.",
+   "pt": "Agradeço, Primeira Cidadã. Eu só queria ver a justiça ser feita."
+  },
+  {
+   "i": 433,
+   "n": 533,
+   "som": "lyn082a",
+   "en": "Inform me at once if you discover anything more.",
+   "pt": "Informe-me imediatamente se descobrir mais alguma coisa."
+  },
+  {
+   "i": 434,
+   "n": 534,
+   "som": "lyn082b",
+   "en": "Vault City prevails, Citizen.",
+   "pt": "Vault City prevalece."
+  },
+  {
+   "i": 435,
+   "n": 535,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 436,
+   "n": 536,
+   "som": "",
+   "en": "Sure. Goodbye.",
+   "pt": "Claro. Adeus."
+  },
+  {
+   "i": 437,
+   "n": 537,
+   "som": "",
+   "en": "I will. Thank you, First Citizen.",
+   "pt": "Pode deixar. Agradeço, Primeira Cidadã."
+  },
+  {
+   "i": 438,
+   "n": 538,
+   "som": "lyn083",
+   "en": "The law is the law. Exceptions make us no better than the Outsiders. Again, are you\r\n absolutely certain of your accusations?",
+   "pt": "Lei é lei. Abrir exceções nos tornaria iguais aos Forasteiros. Repito: você tem certeza absoluta das suas acusações?"
+  },
+  {
+   "i": 439,
+   "n": 539,
+   "som": "",
+   "en": "So bribing me to solve your Gecko situation with Citizenship papers... that's legal?",
+   "pt": "Então me subornar com documentos de Cidadania pra resolver o seu problema com Gecko... isso é legal?"
+  },
+  {
+   "i": 440,
+   "n": 540,
+   "som": "",
+   "en": "Yes. He asked me to smuggle Jet into Vault City for him.",
+   "pt": "Sim. Ele me pediu pra contrabandear Jet pra dentro de Vault City."
+  },
+  {
+   "i": 441,
+   "n": 541,
+   "som": "",
+   "en": "Oh. Uh... I misspoke. I meant to say Dr. Troy is involved in PARALEGAL activities, not illegal ones.",
+   "pt": "Ah. Hã... me expressei mal. Quis dizer que o Dr. Troy está envolvido em atividades PARALEGAIS, não ilegais."
+  },
+  {
+   "i": 442,
+   "n": 542,
+   "som": "",
+   "en": "Hmmmm. I'll go see if I can find anything else out.",
+   "pt": "Hmmmm. Vou ver se descubro mais alguma coisa."
+  },
+  {
+   "i": 443,
+   "n": 543,
+   "som": "lyn084a",
+   "en": "You had best watch what you say.",
+   "pt": "É melhor medir as suas palavras."
+  },
+  {
+   "i": 444,
+   "n": 544,
+   "som": "lyn084b",
+   "en": "You had best watch what you say, Outsider.",
+   "pt": "É melhor medir as suas palavras, já que você é de fora."
+  },
+  {
+   "i": 445,
+   "n": 545,
+   "som": "lyn084c",
+   "en": "If I hear of you making trouble for Dr. Troy, or any other Citizen, you will never walk\r\n the streets of Vault City again. Understood?",
+   "pt": "Se eu souber que você está criando problemas para o Dr. Troy, ou para qualquer outro Cidadão, você nunca mais andará pelas ruas de Vault City. Entendido?"
+  },
+  {
+   "i": 446,
+   "n": 546,
+   "som": "",
+   "en": "Uh...s ure. Sorry. I had some other questions...",
+   "pt": "Hã... c-claro. Desculpa. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 447,
+   "n": 547,
+   "som": "",
+   "en": "Crystal clear. I'll just be going now.",
+   "pt": "Claro como cristal. Já estou indo."
+  },
+  {
+   "i": 448,
+   "n": 548,
+   "som": "",
+   "en": "My apologies, First Citizen. Good day.",
+   "pt": "Minhas desculpas, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 449,
+   "n": 549,
+   "som": "lyn085",
+   "en": "Of COURSE he only treats Citizens. He has no time to treat Outsiders... we have an Auto Doc\r\n in the courtyard for that.",
+   "pt": "É CLARO que ele só trata de Cidadãos. Ele não tem tempo para tratar Forasteiros... temos um Auto Doc no pátio para isso."
+  },
+  {
+   "i": 450,
+   "n": 550,
+   "som": "",
+   "en": "Well, you might want to know that the Doctor asked me to smuggle some illegal chems into the city.",
+   "pt": "Bom, talvez você queira saber que o Doutor me pediu pra contrabandear uns narcos ilegais pra dentro da cidade."
+  },
+  {
+   "i": 451,
+   "n": 551,
+   "som": "",
+   "en": "Oh. Look, I had some other questions...",
+   "pt": "Ah. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 452,
+   "n": 552,
+   "som": "",
+   "en": "Yeah, for those that can pay... and that's assuming they come out of the Autodoc in one piece.",
+   "pt": "É, pra quem pode pagar... e isso supondo que a pessoa saia inteira do Auto Doc."
+  },
+  {
+   "i": 453,
+   "n": 553,
+   "som": "",
+   "en": "All right, never mind then. Goodbye.",
+   "pt": "Tá bom, então deixa pra lá. Adeus."
+  },
+  {
+   "i": 454,
+   "n": 554,
+   "som": "",
+   "en": "My apologies, First Citizen. Good day.",
+   "pt": "Minhas desculpas, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 455,
+   "n": 555,
+   "som": "lyn086",
+   "en": "I believe it is time you left. I suggest you make your stay in Vault City a short one.",
+   "pt": "Creio que está na hora de você se retirar. Sugiro que a sua estadia em Vault City seja breve."
+  },
+  {
+   "i": 456,
+   "n": 556,
+   "som": "",
+   "en": "Before I go, I had some more questions...",
+   "pt": "Antes de ir, eu tinha mais umas perguntas..."
+  },
+  {
+   "i": 457,
+   "n": 557,
+   "som": "",
+   "en": "All right. I'm leaving.",
+   "pt": "Tá bom. Estou indo."
+  },
+  {
+   "i": 458,
+   "n": 558,
+   "som": "lyn087",
+   "en": "Moore? He's a troublemaker. THAT'S what he is.",
+   "pt": "Moore? É um encrenqueiro. É ISSO que ele é."
+  },
+  {
+   "i": 459,
+   "n": 559,
+   "som": "",
+   "en": "You're right. He's got... outside interests.",
+   "pt": "Você tem razão. Ele tem... interesses lá fora."
+  },
+  {
+   "i": 460,
+   "n": 560,
+   "som": "",
+   "en": "Why do you say he's a troublemaker?",
+   "pt": "Por que você diz que ele é um encrenqueiro?"
+  },
+  {
+   "i": 461,
+   "n": 561,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 462,
+   "n": 562,
+   "som": "",
+   "en": "I spoke with him... and a lot of what he says makes sense.",
+   "pt": "Falei com ele... e muito do que ele diz faz sentido."
+  },
+  {
+   "i": 463,
+   "n": 563,
+   "som": "",
+   "en": "I agree. Do you want me to...take care of him?",
+   "pt": "Concordo. Quer que eu... cuide dele?"
+  },
+  {
+   "i": 464,
+   "n": 564,
+   "som": "",
+   "en": "You should revoke his Citizenship, then.",
+   "pt": "Então você deveria revogar a Cidadania dele."
+  },
+  {
+   "i": 465,
+   "n": 565,
+   "som": "",
+   "en": "I see. I'll be sure to stay clear of him then. Good day.",
+   "pt": "Entendo. Então vou passar longe dele. Tenha um bom dia."
+  },
+  {
+   "i": 466,
+   "n": 566,
+   "som": "lyn088",
+   "en": "He constantly seeks to convince the Citizens to turn Vault City into a...\"democracy,\"\r\n as he calls it, with everyone having a say in laws and decision-making. *I* call it mob rule.",
+   "pt": "Ele vive tentando convencer os Cidadãos a transformar Vault City numa... \"democracia\", como ele chama, com todos opinando sobre leis e decisões. *Eu* chamo isso de governo da turba."
+  },
+  {
+   "i": 467,
+   "n": 567,
+   "som": "",
+   "en": "\"Democracy?\"",
+   "pt": "\"Democracia?\""
+  },
+  {
+   "i": 468,
+   "n": 568,
+   "som": "",
+   "en": "How does he try and convince the Citizens?",
+   "pt": "Como é que ele tenta convencer os Cidadãos?"
+  },
+  {
+   "i": 469,
+   "n": 569,
+   "som": "",
+   "en": "He sounds like a problem. How about I... take care of him?",
+   "pt": "Ele parece ser um problema. Que tal se eu... cuidasse dele?"
+  },
+  {
+   "i": 470,
+   "n": 570,
+   "som": "",
+   "en": "Can't you just kick him out?",
+   "pt": "Vocês não podem simplesmente expulsar o sujeito?"
+  },
+  {
+   "i": 471,
+   "n": 571,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 472,
+   "n": 572,
+   "som": "",
+   "en": "Oh. Well, thanks for the information. Good day.",
+   "pt": "Ah. Bom, valeu pela informação. Tenha um bom dia."
+  },
+  {
+   "i": 473,
+   "n": 573,
+   "som": "lyn089",
+   "en": "The archives state that many old world nations had such a government. We know where THAT\r\n got them. Can you imagine how long it would take to get anything done in such a society? It's inconceivable.",
+   "pt": "Os arquivos relatam que muitas nações do velho mundo tinham um governo assim. Sabemos aonde ISSO as levou. Consegue imaginar quanto tempo levaria para se fazer qualquer coisa numa sociedade dessas? É inconcebível."
+  },
+  {
+   "i": 474,
+   "n": 574,
+   "som": "",
+   "en": "Inconceivable? Why?",
+   "pt": "Inconcebível? Por quê?"
+  },
+  {
+   "i": 475,
+   "n": 575,
+   "som": "",
+   "en": "How does Moore try and convince the Citizens?",
+   "pt": "Como é que o Moore tenta convencer os Cidadãos?"
+  },
+  {
+   "i": 476,
+   "n": 576,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 477,
+   "n": 577,
+   "som": "",
+   "en": "I suppose so. I have to be going.",
+   "pt": "Acho que sim. Preciso ir."
+  },
+  {
+   "i": 478,
+   "n": 578,
+   "som": "",
+   "en": "Thanks for your time, First Citizen. Good day.",
+   "pt": "Valeu pelo seu tempo, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 479,
+   "n": 579,
+   "som": "lyn090",
+   "en": "A government needs a strong, capable leader who can make decisions quickly and has the\r\n power to enforce them. Government by committee is no kind of government at all.",
+   "pt": "Um governo precisa de uma liderança forte e capaz, que tome decisões depressa e tenha poder para fazê-las cumprir. Governo por comitê não é governo de espécie alguma."
+  },
+  {
+   "i": 480,
+   "n": 580,
+   "som": "",
+   "en": "How does Moore try and convince the Citizens that Vault City should be a democracy?",
+   "pt": "Como é que o Moore tenta convencer os Cidadãos de que Vault City deveria ser uma democracia?"
+  },
+  {
+   "i": 481,
+   "n": 581,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 482,
+   "n": 582,
+   "som": "",
+   "en": "I suppose so. I have to be going.",
+   "pt": "Acho que sim. Preciso ir."
+  },
+  {
+   "i": 483,
+   "n": 583,
+   "som": "",
+   "en": "Thanks for your time, First Citizen. Good day.",
+   "pt": "Valeu pelo seu tempo, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 484,
+   "n": 584,
+   "som": "lyn091",
+   "en": "Mostly by ranting in public and making a fool of himself. He plays on our sympathies with\r\n tales of a plague in the NCR, as if WE could take care of the whole world.",
+   "pt": "Principalmente vociferando em público e fazendo papel de tolo. Ele apela para a nossa compaixão com histórias de uma peste na NRC, como se NÓS pudéssemos cuidar do mundo inteiro."
+  },
+  {
+   "i": 485,
+   "n": 585,
+   "som": "",
+   "en": "Sounds like a real problem. Do you want me to... take care of him?",
+   "pt": "Parece um problema sério. Quer que eu... cuide dele?"
+  },
+  {
+   "i": 486,
+   "n": 586,
+   "som": "",
+   "en": "You know he's right: you probably could. Your medical technology IS pretty impressive.",
+   "pt": "Sabe que ele tem razão: vocês provavelmente poderiam. A tecnologia médica de vocês É bem impressionante."
+  },
+  {
+   "i": 487,
+   "n": 587,
+   "som": "",
+   "en": "Can't you just kick him out?",
+   "pt": "Vocês não podem simplesmente expulsar o sujeito?"
+  },
+  {
+   "i": 488,
+   "n": 588,
+   "som": "",
+   "en": "Oh. Well, I was just curious about him. Good day.",
+   "pt": "Ah. Bom, era só curiosidade sobre ele. Tenha um bom dia."
+  },
+  {
+   "i": 489,
+   "n": 589,
+   "som": "lyn092",
+   "en": "You, too? A Citizen is free to his own beliefs, but this...THIS! Perhaps you are incapable\r\n of handling the responsibility of Citizenship!",
+   "pt": "Até você? Um Cidadão é livre para ter as próprias crenças, mas isto... ISTO! Talvez você não tenha capacidade para arcar com a responsabilidade da Cidadania!"
+  },
+  {
+   "i": 490,
+   "n": 590,
+   "som": "",
+   "en": "Whoa... sorry! Look, never mind... I had some other questions I wanted to ask you...",
+   "pt": "Opa... desculpa! Olha, deixa pra lá... eu tinha outras perguntas que queria fazer..."
+  },
+  {
+   "i": 491,
+   "n": 591,
+   "som": "",
+   "en": "If it means agreeing blindly with you, then maybe YOU'RE the one incapable of handling the responsibility of Citizenship.",
+   "pt": "Se isso significa concordar cegamente com você, então talvez seja VOCÊ quem não tem capacidade pra arcar com a responsabilidade da Cidadania."
+  },
+  {
+   "i": 492,
+   "n": 592,
+   "som": "",
+   "en": "Thomas Moore is a Citizen, and he is the leader of this movement.",
+   "pt": "Thomas Moore tem Cidadania, e é ele quem lidera esse movimento."
+  },
+  {
+   "i": 493,
+   "n": 593,
+   "som": "",
+   "en": "This is a new era, it is time for change.",
+   "pt": "É uma nova era, está na hora de mudar."
+  },
+  {
+   "i": 494,
+   "n": 594,
+   "som": "",
+   "en": "I'm sorry you feel this way. Bye.",
+   "pt": "Lamento que você pense assim. Tchau."
+  },
+  {
+   "i": 495,
+   "n": 595,
+   "som": "lyn093",
+   "en": "No. He is not a TRUE Citizen... not anymore. When he came to us two years ago, he seemed\r\n everything we would want in a Citizen. But just a year later he... changed. He turned against us.",
+   "pt": "Não. Ele não é um VERDADEIRO Cidadão... não mais. Quando veio para nós, há dois anos, parecia ser tudo o que desejaríamos num Cidadão. Mas apenas um ano depois ele... mudou. Voltou-se contra nós."
+  },
+  {
+   "i": 496,
+   "n": 596,
+   "som": "",
+   "en": "You know, that would explain a few things. Moore was probably just playing a role for a while.",
+   "pt": "Sabe, isso explicaria algumas coisas. O Moore provavelmente só ficou representando um papel por um tempo."
+  },
+  {
+   "i": 497,
+   "n": 597,
+   "som": "",
+   "en": "Maybe it's time for a change.",
+   "pt": "Talvez esteja na hora de mudar."
+  },
+  {
+   "i": 498,
+   "n": 598,
+   "som": "",
+   "en": "I'm sorry you don't consider Moore a \"true\" Citizen. Maybe you should examine what it means to\r\n be a Citizen.",
+   "pt": "Lamento que você não considere o Moore um Cidadão \"verdadeiro\". Talvez devesse examinar o que significa ter Cidadania."
+  },
+  {
+   "i": 499,
+   "n": 599,
+   "som": "",
+   "en": "Maybe he just saw the light. Good day.",
+   "pt": "Talvez ele só tenha enxergado a luz. Tenha um bom dia."
+  },
+  {
+   "i": 500,
+   "n": 600,
+   "som": "lyn094",
+   "en": "We have prospered in this world where so many others have failed, and you tell me we need\r\n to change? Look at the outside world! Anarchy, depravity, sickness...Vault City is a paradise!",
+   "pt": "Prosperamos neste mundo onde tantos outros fracassaram, e você me diz que precisamos mudar? Olhe o mundo lá fora! Anarquia, depravação, doença... Vault City é um paraíso!"
+  },
+  {
+   "i": 501,
+   "n": 601,
+   "som": "",
+   "en": "That's exactly WHY a change is necessary. You should share your accomplishments with others.",
+   "pt": "É exatamente POR ISSO que uma mudança é necessária. Vocês deveriam compartilhar as suas conquistas com os outros."
+  },
+  {
+   "i": 502,
+   "n": 602,
+   "som": "",
+   "en": "It's a paradise for some people, maybe. I think your slaves would disagree.",
+   "pt": "Um paraíso pra algumas pessoas, talvez. Acho que os seus escravos discordariam."
+  },
+  {
+   "i": 503,
+   "n": 603,
+   "som": "",
+   "en": "I'm not going to argue this with you anymore. Goodbye.",
+   "pt": "Não vou mais discutir isso com você. Adeus."
+  },
+  {
+   "i": 504,
+   "n": 604,
+   "som": "lyn095",
+   "en": "Vault City was built through the hard work and suffering of many Citizens. The outside\r\n world should look to our example and follow it, not sit outside our walls and beg for handouts.",
+   "pt": "Vault City foi erguida com o trabalho árduo e o sofrimento de muitos Cidadãos. O mundo lá fora deveria mirar-se no nosso exemplo e segui-lo, não ficar sentado diante dos nossos muros pedindo esmolas."
+  },
+  {
+   "i": 505,
+   "n": 605,
+   "som": "",
+   "en": "The hard work of Citizens? Everywhere I go in your city, I see the real work being done by slaves.",
+   "pt": "Trabalho árduo dos Cidadãos? Em todo canto desta cidade, quem eu vejo fazendo o trabalho de verdade são os escravos."
+  },
+  {
+   "i": 506,
+   "n": 606,
+   "som": "",
+   "en": "I'm not going to argue this with you anymore. Goodbye.",
+   "pt": "Não vou mais discutir isso com você. Adeus."
+  },
+  {
+   "i": 507,
+   "n": 607,
+   "som": "lyn096",
+   "en": "Why do we condone slavery? The system has been in place for many years, and it works\r\n quite well. Both parties benefit from the institution.",
+   "pt": "Por que toleramos a escravidão? O sistema está em vigor há muitos anos e funciona muito bem. Ambas as partes se beneficiam da instituição."
+  },
+  {
+   "i": 508,
+   "n": 608,
+   "som": "",
+   "en": "I see. Can I ask you another question?",
+   "pt": "Entendo. Posso fazer outra pergunta?"
+  },
+  {
+   "i": 509,
+   "n": 609,
+   "som": "",
+   "en": "I'm sure your slaves would disagree.",
+   "pt": "Tenho certeza de que os seus escravos discordariam."
+  },
+  {
+   "i": 510,
+   "n": 610,
+   "som": "",
+   "en": "But... you buy and sell human beings like brahmin. Doesn't keeping slaves bother you?",
+   "pt": "Mas... vocês compram e vendem seres humanos como brahmin. Ter escravos não incomoda vocês?"
+  },
+  {
+   "i": 511,
+   "n": 611,
+   "som": "",
+   "en": "I've heard enough. Goodbye.",
+   "pt": "Já ouvi o bastante. Adeus."
+  },
+  {
+   "i": 512,
+   "n": 612,
+   "som": "",
+   "en": "Thanks for your time, First Citizen. Good day.",
+   "pt": "Valeu pelo seu tempo, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 513,
+   "n": 613,
+   "som": "lyn097",
+   "en": "They are not slaves, they are our \"servants.\" We have given them homes, food, clothing,\r\n and a purpose. We have given them a life.",
+   "pt": "Eles não são escravos, são os nossos \"serviçais\". Demos a eles lares, comida, roupas e um propósito. Demos a eles uma vida."
+  },
+  {
+   "i": 514,
+   "n": 614,
+   "som": "",
+   "en": "Sure. Why be free when they could be laboring for you?",
+   "pt": "Claro. Pra que ser livre, se podem se matar de trabalhar pra vocês?"
+  },
+  {
+   "i": 515,
+   "n": 615,
+   "som": "",
+   "en": "Look, no matter what sweet-sounding words you use to cover the stink, it's still slavery.",
+   "pt": "Olha, não importa que palavras bonitas você use pra disfarçar o fedor, continua sendo escravidão."
+  },
+  {
+   "i": 516,
+   "n": 616,
+   "som": "",
+   "en": "Uh... sure. Look, I had some other questions...",
+   "pt": "Hã... claro. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 517,
+   "n": 617,
+   "som": "",
+   "en": "I'm not going to argue this with you anymore. Goodbye.",
+   "pt": "Não vou mais discutir isso com você. Adeus."
+  },
+  {
+   "i": 518,
+   "n": 618,
+   "som": "",
+   "en": "Hmmmm. I hadn't considered it that way before. I'll have to go think about this.",
+   "pt": "Hmmmm. Nunca tinha pensado por esse lado. Vou ter que refletir sobre isso."
+  },
+  {
+   "i": 519,
+   "n": 619,
+   "som": "lyn098",
+   "en": "Your hypocrisy is quite remarkable. You have the mark of the Slaver's Guild, yet you disagree with slavery.",
+   "pt": "A sua hipocrisia é notável. Você carrega a marca da Guilda dos Escravagistas e, no entanto, discorda da escravidão."
+  },
+  {
+   "i": 520,
+   "n": 620,
+   "som": "",
+   "en": "I don't disagree with slavery, I'm just pointing out they do all the real work around here.",
+   "pt": "Não discordo da escravidão, só estou apontando que são eles que fazem todo o trabalho de verdade por aqui."
+  },
+  {
+   "i": 521,
+   "n": 621,
+   "som": "",
+   "en": "Look, I got the mark only to get some information... I'm no slaver.",
+   "pt": "Olha, só peguei a marca pra conseguir umas informações... não trafico escravos."
+  },
+  {
+   "i": 522,
+   "n": 622,
+   "som": "",
+   "en": "I was young... I needed the money...",
+   "pt": "Eu era jovem... precisava do dinheiro..."
+  },
+  {
+   "i": 523,
+   "n": 623,
+   "som": "",
+   "en": "I'm not going to argue this with you anymore. Goodbye.",
+   "pt": "Não vou mais discutir isso com você. Adeus."
+  },
+  {
+   "i": 524,
+   "n": 624,
+   "som": "lyn099",
+   "en": "What do you mean?",
+   "pt": "O que quer dizer?"
+  },
+  {
+   "i": 525,
+   "n": 625,
+   "som": "",
+   "en": "Moore's actually working for the New California Republic.",
+   "pt": "Na verdade, o Moore trabalha para a Nova República da Califórnia."
+  },
+  {
+   "i": 526,
+   "n": 626,
+   "som": "",
+   "en": "Never mind. I had some other questions...",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 527,
+   "n": 627,
+   "som": "",
+   "en": "Nothing.  I have to be going. Goodbye.",
+   "pt": "Nada. Preciso ir. Adeus."
+  },
+  {
+   "i": 528,
+   "n": 628,
+   "som": "",
+   "en": "Nothing. I misspoke. Good day, First Citizen.",
+   "pt": "Nada. Me expressei mal. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 529,
+   "n": 629,
+   "som": "lyn100",
+   "en": "Kill him?! Murder is not in any way, shape, or form permitted in Vault City -- even if for the best. Never speak of this again.",
+   "pt": "Matá-lo?! Assassinato não é permitido em Vault City de forma, modo ou maneira alguma, mesmo que seja para o bem. Nunca mais fale nisso."
+  },
+  {
+   "i": 530,
+   "n": 630,
+   "som": "",
+   "en": "Understood. Can I ask you some other questions?",
+   "pt": "Entendido. Posso fazer outras perguntas?"
+  },
+  {
+   "i": 531,
+   "n": 631,
+   "som": "",
+   "en": "Look, 'murder' is such an ugly word. I could arrange some sort of accident. . . a chem overdose,\r\n mauled by a brahmin...any of a number of things can happen in this dangerous world.",
+   "pt": "Olha, \"assassinato\" é uma palavra tão feia. Eu posso arranjar algum tipo de acidente... uma overdose de narcos, um ataque de brahmin... muita coisa pode acontecer neste mundo perigoso."
+  },
+  {
+   "i": 532,
+   "n": 632,
+   "som": "",
+   "en": "All right. I'm leaving.",
+   "pt": "Tá bom. Estou indo."
+  },
+  {
+   "i": 533,
+   "n": 633,
+   "som": "",
+   "en": "Very well, First Citizen. Good day.",
+   "pt": "Muito bem, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 534,
+   "n": 634,
+   "som": "lyn101",
+   "en": "This is not conduct of a Citizen! I am revoking your Citizenship. My guards will show you to the front gate.",
+   "pt": "Isso não é conduta de um Cidadão! Estou revogando a sua Cidadania. Meus guardas vão lhe mostrar o portão da frente."
+  },
+  {
+   "i": 535,
+   "n": 635,
+   "som": "",
+   "en": "Your guards won't get here in time to save your life... \"First Citizen.\"",
+   "pt": "Os seus guardas não vão chegar a tempo de salvar a sua vida... \"Primeira Cidadã\"."
+  },
+  {
+   "i": 536,
+   "n": 636,
+   "som": "",
+   "en": "No need for the guards. I'll leave peacefully.",
+   "pt": "Não precisa de guardas. Eu saio em paz."
+  },
+  {
+   "i": 537,
+   "n": 637,
+   "som": "lyn102",
+   "en": "Although it would serve Vault City's interests, I can't... as long as he breaks no laws,\r\n Moore is permitted to say anything he wants.",
+   "pt": "Embora isso servisse aos interesses de Vault City, não posso... enquanto não violar lei alguma, Moore tem permissão para dizer o que quiser."
+  },
+  {
+   "i": 538,
+   "n": 638,
+   "som": "",
+   "en": "Do you want me to... take care of him?",
+   "pt": "Quer que eu... cuide dele?"
+  },
+  {
+   "i": 539,
+   "n": 639,
+   "som": "",
+   "en": "Oh, but he has. You see, Moore isn't just a Citizen...he's been looking out for someone else's interests.",
+   "pt": "Ah, mas violou. Veja, o Moore não é só um Cidadão... ele anda zelando pelos interesses de outra gente."
+  },
+  {
+   "i": 540,
+   "n": 640,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 541,
+   "n": 641,
+   "som": "",
+   "en": "Well, he'll probably bury himself at the rate he's going. Talk to you later.",
+   "pt": "Bom, do jeito que vai, ele acaba se enterrando sem ajuda. Depois a gente se fala."
+  },
+  {
+   "i": 542,
+   "n": 642,
+   "som": "",
+   "en": "I understand. Well, thanks for your time, First Citizen.",
+   "pt": "Compreendo. Bom, valeu pelo seu tempo, Primeira Cidadã."
+  },
+  {
+   "i": 543,
+   "n": 643,
+   "som": "lyn103",
+   "en": "A spy for NCR? That... that... would explain a great many things. Thank you, Citizen. I\r\n will deal with this immediately.",
+   "pt": "Um espião da NRC? Isso... isso... explicaria muitas coisas. Agradeço. Tratarei disso imediatamente."
+  },
+  {
+   "i": 544,
+   "n": 644,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 545,
+   "n": 645,
+   "som": "",
+   "en": "Great, thanks. Goodbye.",
+   "pt": "Ótimo, valeu. Adeus."
+  },
+  {
+   "i": 546,
+   "n": 646,
+   "som": "",
+   "en": "Thank you, First Citizen.",
+   "pt": "Agradeço, Primeira Cidadã."
+  },
+  {
+   "i": 547,
+   "n": 647,
+   "som": "lyn104",
+   "en": "They started several months ago. The laser turrets have been able to hold them off, but I\r\n don't know how much longer we can stop them.",
+   "pt": "Começaram há vários meses. As torretas laser têm conseguido contê-los, mas não sei por quanto tempo mais poderemos detê-los."
+  },
+  {
+   "i": 548,
+   "n": 648,
+   "som": "",
+   "en": "Who are these raiders?",
+   "pt": "Quem são esses invasores?"
+  },
+  {
+   "i": 549,
+   "n": 649,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 550,
+   "n": 650,
+   "som": "",
+   "en": "I have to be going. Goodbye.",
+   "pt": "Preciso ir. Adeus."
+  },
+  {
+   "i": 551,
+   "n": 651,
+   "som": "",
+   "en": "I'm sorry to hear that; perhaps they will go elsewhere in search of easier targets. Good day, First Citizen.",
+   "pt": "Lamento ouvir isso; talvez eles procurem alvos mais fáceis em outro lugar. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 552,
+   "n": 652,
+   "som": "lyn105",
+   "en": "Outsider trash. For over a century, Outsiders have tried to loot our city... and have\r\n always failed. Eventually, we will defeat this group.",
+   "pt": "Escória de fora. Há mais de um século os Forasteiros tentam saquear a nossa cidade... e sempre fracassaram. No devido tempo, derrotaremos este grupo."
+  },
+  {
+   "i": 553,
+   "n": 653,
+   "som": "",
+   "en": "Uh... \"eventually?\" Why haven't you wiped them out already?",
+   "pt": "Hã... \"no devido tempo\"? Por que vocês ainda não acabaram com eles?"
+  },
+  {
+   "i": 554,
+   "n": 654,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 555,
+   "n": 655,
+   "som": "",
+   "en": "I have to be going. Goodbye.",
+   "pt": "Preciso ir. Adeus."
+  },
+  {
+   "i": 556,
+   "n": 656,
+   "som": "",
+   "en": "I have to go. Good day, First Citizen.",
+   "pt": "Tenho que ir. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 557,
+   "n": 657,
+   "som": "lyn106",
+   "en": "Finding their base has proven difficult. In addition, they also have a great deal of\r\n firepower. Nevertheless, we have repelled every attack... with minimal casualties.",
+   "pt": "Localizar a base deles tem se mostrado difícil. Além disso, eles dispõem de grande poder de fogo. Ainda assim, repelimos todos os ataques... com um mínimo de baixas."
+  },
+  {
+   "i": 558,
+   "n": 658,
+   "som": "",
+   "en": "Can I ask you another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 559,
+   "n": 659,
+   "som": "",
+   "en": "I have to be going. Goodbye.",
+   "pt": "Preciso ir. Adeus."
+  },
+  {
+   "i": 560,
+   "n": 660,
+   "som": "",
+   "en": "Thanks for your time. Good day, First Citizen.",
+   "pt": "Valeu pelo seu tempo. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 561,
+   "n": 661,
+   "som": "lyn107",
+   "en": "What is it? ",
+   "pt": "O que é? "
+  },
+  {
+   "i": 562,
+   "n": 662,
+   "som": "",
+   "en": "I found their base. They're holed up in a series of caves in the foothills to the South.",
+   "pt": "Achei a base deles. Estão entocados numa série de cavernas no sopé das montanhas, ao sul."
+  },
+  {
+   "i": 563,
+   "n": 663,
+   "som": "",
+   "en": "I wiped them out. They were holed up in a series of caves in the foothills to the South.",
+   "pt": "Acabei com eles. Estavam entocados numa série de cavernas no sopé das montanhas, ao sul."
+  },
+  {
+   "i": 564,
+   "n": 664,
+   "som": "",
+   "en": "Information has its price.",
+   "pt": "Informação tem preço."
+  },
+  {
+   "i": 565,
+   "n": 665,
+   "som": "",
+   "en": "Nevermind. I have to be going.",
+   "pt": "Deixa pra lá. Preciso ir."
+  },
+  {
+   "i": 566,
+   "n": 666,
+   "som": "lyn108",
+   "en": "You have? Excellent! But the city guards are already stretched thin... What about you?\r\n Could you end the attacks? I'll pay you.",
+   "pt": "Achou? Excelente! Mas a guarda da cidade já está sobrecarregada... E quanto a você? Poderia acabar com os ataques? Eu pagarei."
+  },
+  {
+   "i": 567,
+   "n": 667,
+   "som": "",
+   "en": "No, I'm too busy at the moment.",
+   "pt": "Não, estou sem tempo no momento."
+  },
+  {
+   "i": 568,
+   "n": 668,
+   "som": "",
+   "en": "I'll see what I can do.",
+   "pt": "Vou ver o que posso fazer."
+  },
+  {
+   "i": 569,
+   "n": 669,
+   "som": "lyn109",
+   "en": "Very well. If you'll excuse me, I am also very busy. You can find your own way out.",
+   "pt": "Muito bem. Se me dá licença, também tenho muito a fazer. Você sabe onde fica a saída."
+  },
+  {
+   "i": 570,
+   "n": 670,
+   "som": "",
+   "en": "I had some other questions I wanted to ask you first...",
+   "pt": "Antes, eu queria fazer outras perguntas..."
+  },
+  {
+   "i": 571,
+   "n": 671,
+   "som": "",
+   "en": "All right, I'm leaving.",
+   "pt": "Tá bom, estou indo."
+  },
+  {
+   "i": 572,
+   "n": 672,
+   "som": "",
+   "en": "Very well. Good day, First Citizen.",
+   "pt": "Muito bem. Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 573,
+   "n": 673,
+   "som": "lyn110a",
+   "en": "Mercenaries? Who hired them?",
+   "pt": "Mercenários? Quem os contratou?"
+  },
+  {
+   "i": 574,
+   "n": 674,
+   "som": "lyn110b",
+   "en": "Yes, I believe you mentioned that before. Do you know who hired them?",
+   "pt": "Sim, creio que você já mencionou isso. Sabe quem os contratou?"
+  },
+  {
+   "i": 575,
+   "n": 675,
+   "som": "",
+   "en": "I'm betting it was the Bishop Family in New Reno. ",
+   "pt": "Aposto que foi a família Bishop, de New Reno. "
+  },
+  {
+   "i": 576,
+   "n": 676,
+   "som": "",
+   "en": "The Bishop Family in New Reno.",
+   "pt": "A família Bishop, de New Reno."
+  },
+  {
+   "i": 577,
+   "n": 677,
+   "som": "",
+   "en": "I'm not sure yet. I'm still looking into it.",
+   "pt": "Ainda não sei. Estou investigando."
+  },
+  {
+   "i": 578,
+   "n": 678,
+   "som": "lyn111a",
+   "en": "What?! How do you know this? What evidence do you have?",
+   "pt": "O quê?! Como você sabe disso? Que provas tem?"
+  },
+  {
+   "i": 579,
+   "n": 679,
+   "som": "lyn111b",
+   "en": "Do you have any evidence?",
+   "pt": "Você tem alguma prova?"
+  },
+  {
+   "i": 580,
+   "n": 680,
+   "som": "",
+   "en": "I don't have any actual proof, but word in New Reno is that the Bishops are behind it.",
+   "pt": "Não tenho prova de verdade, mas o que se diz em New Reno é que os Bishop estão por trás disso."
+  },
+  {
+   "i": 581,
+   "n": 681,
+   "som": "",
+   "en": "I found this account book in the raiders' safe listing payments from Bishop for a three-month\r\n campaign of terror against your city... uh, with options for one-month extensions if you were stubborn.",
+   "pt": "Achei este livro-caixa no cofre dos invasores, com pagamentos do Bishop por uma campanha de terror de três meses contra a sua cidade... hã, com opção de prorrogar mês a mês, se vocês fossem teimosos."
+  },
+  {
+   "i": 582,
+   "n": 682,
+   "som": "",
+   "en": "I don't really have any hard evidence. I'm still working on it. ",
+   "pt": "Na verdade não tenho nenhuma prova concreta. Ainda estou atrás. "
+  },
+  {
+   "i": 583,
+   "n": 683,
+   "som": "lyn112",
+   "en": "I would not be surprised. Bishop visited Vault City not long ago, and suggested an\r\n alliance. I refused, of course. We don't associate with criminals.",
+   "pt": "Eu não ficaria surpresa. Bishop visitou Vault City não faz muito tempo e sugeriu uma aliança. Recusei, naturalmente. Não nos associamos a criminosos."
+  },
+  {
+   "i": 584,
+   "n": 684,
+   "som": "",
+   "en": "Maybe this was his way of forcing you into an alliance.",
+   "pt": "Talvez esse tenha sido o jeito dele de forçar vocês a uma aliança."
+  },
+  {
+   "i": 585,
+   "n": 685,
+   "som": "lyn113",
+   "en": "I would sooner ask NCR for help. If you come across any hard evidence of Bishop's\r\n involvement, please bring it to me at once.",
+   "pt": "Eu antes pediria ajuda à NRC. Se você encontrar qualquer prova concreta do envolvimento de Bishop, por favor, traga-a a mim imediatamente."
+  },
+  {
+   "i": 586,
+   "n": 686,
+   "som": "",
+   "en": "Fair enough. I had some other questions...",
+   "pt": "Justo. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 587,
+   "n": 687,
+   "som": "",
+   "en": "If I find out anything, I'll let you know.",
+   "pt": "Se eu descobrir alguma coisa, aviso."
+  },
+  {
+   "i": 588,
+   "n": 688,
+   "som": "",
+   "en": "I will, First Citizen. Good day.",
+   "pt": "Pode deixar, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 589,
+   "n": 689,
+   "som": "lyn114",
+   "en": "I'm not surprised. Bishop visited not long ago and suggested an alliance. I refused, of\r\n course. We don't associate with criminals.",
+   "pt": "Não me surpreende. Bishop esteve aqui não faz muito tempo e sugeriu uma aliança. Recusei, naturalmente. Não nos associamos a criminosos."
+  },
+  {
+   "i": 590,
+   "n": 690,
+   "som": "",
+   "en": "I think he expected that. I found this holodisc in Bishop's safe. HE was hired by NCR to get\r\n Vault City to join the Republic. When you refused his offer, he hired the mercenaries to attack you\r\n so you would ask NCR for help.",
+   "pt": "Acho que ele contava com isso. Achei este holodisco no cofre do Bishop. ELE foi contratado pela NRC pra fazer Vault City entrar para a República. Quando você recusou a oferta, ele contratou os mercenários pra atacar vocês, pra que pedissem ajuda à NRC."
+  },
+  {
+   "i": 591,
+   "n": 691,
+   "som": "",
+   "en": "Maybe this was his way of forcing you into an alliance.",
+   "pt": "Talvez esse tenha sido o jeito dele de forçar vocês a uma aliança."
+  },
+  {
+   "i": 592,
+   "n": 692,
+   "som": "lyn115",
+   "en": "Possibly... but it would never work. I would sooner ask NCR for help. You have done Vault\r\n City a great service. Please take this as a token of our appreciation.",
+   "pt": "Possivelmente... mas jamais funcionaria. Eu antes pediria ajuda à NRC. Você prestou um grande serviço a Vault City. Por favor, aceite isto como sinal do nosso apreço."
+  },
+  {
+   "i": 593,
+   "n": 693,
+   "som": "",
+   "en": "Thanks. I had some other questions...",
+   "pt": "Valeu. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 594,
+   "n": 694,
+   "som": "",
+   "en": "If I hear anything more, I'll let you know.",
+   "pt": "Se eu souber de mais alguma coisa, aviso."
+  },
+  {
+   "i": 595,
+   "n": 695,
+   "som": "",
+   "en": "My pleasure, First Citizen. Good day.",
+   "pt": "O prazer foi meu, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 596,
+   "n": 696,
+   "som": "lyn116",
+   "en": "Of course. They sent mercenaries to murder my people because I wouldn't join their\r\n government? I... I can barely believe it.",
+   "pt": "Claro. Enviaram mercenários para assassinar o meu povo porque eu não quis aderir ao governo deles? Eu... eu mal posso acreditar."
+  },
+  {
+   "i": 597,
+   "n": 697,
+   "som": "",
+   "en": "It gets even more complicated. Thomas Moore is also involved.",
+   "pt": "A coisa é ainda mais complicada. Thomas Moore também está envolvido."
+  },
+  {
+   "i": 598,
+   "n": 698,
+   "som": "",
+   "en": "Is there anything I could do to help?",
+   "pt": "Tem alguma coisa que eu possa fazer pra ajudar?"
+  },
+  {
+   "i": 599,
+   "n": 699,
+   "som": "",
+   "en": "It's a rough world. Anyway, about compens -- ",
+   "pt": "O mundo é duro. Enfim, sobre a compens-- "
+  },
+  {
+   "i": 600,
+   "n": 700,
+   "som": "lyn117",
+   "en": "This is not the conduct of a Citizen. But I need this information. What is your price?",
+   "pt": "Isso não é conduta de um Cidadão. Mas preciso dessa informação. Qual é o seu preço?"
+  },
+  {
+   "i": 601,
+   "n": 701,
+   "som": "",
+   "en": "$100",
+   "pt": "$100"
+  },
+  {
+   "i": 602,
+   "n": 702,
+   "som": "",
+   "en": "$200",
+   "pt": "$200"
+  },
+  {
+   "i": 603,
+   "n": 703,
+   "som": "",
+   "en": "$400",
+   "pt": "$400"
+  },
+  {
+   "i": 604,
+   "n": 704,
+   "som": "",
+   "en": "$500",
+   "pt": "$500"
+  },
+  {
+   "i": 605,
+   "n": 705,
+   "som": "",
+   "en": "Never mind. I'll tell you the information I have for free.",
+   "pt": "Deixa pra lá. Conto de graça o que eu sei."
+  },
+  {
+   "i": 606,
+   "n": 706,
+   "som": "lyn118",
+   "en": "Very well, here is your money. Now tell me what you know.",
+   "pt": "Muito bem, aqui está o seu dinheiro. Agora diga-me o que sabe."
+  },
+  {
+   "i": 607,
+   "n": 707,
+   "som": "",
+   "en": "I found their base. They're holed up in a series of caves in the foothills to the South.",
+   "pt": "Achei a base deles. Estão entocados numa série de cavernas no sopé das montanhas, ao sul."
+  },
+  {
+   "i": 608,
+   "n": 708,
+   "som": "",
+   "en": "I wiped them out. They were holed up in a series of caves in the foothills to the South.",
+   "pt": "Acabei com eles. Estavam entocados numa série de cavernas no sopé das montanhas, ao sul."
+  },
+  {
+   "i": 609,
+   "n": 709,
+   "som": "",
+   "en": "Actually, I don't really know much of anything.",
+   "pt": "Na verdade, não sei quase nada."
+  },
+  {
+   "i": 610,
+   "n": 710,
+   "som": "",
+   "en": "Thanks for the cash. I have to be going now.",
+   "pt": "Valeu pela grana. Agora preciso ir."
+  },
+  {
+   "i": 611,
+   "n": 711,
+   "som": "lyn119",
+   "en": "I need you to go immediately to New California Republic and find Counselor Westin,\r\n Roger Westin. Give him the holo disk. That should insure that no more \"raiders\" get hired.",
+   "pt": "Preciso que você vá imediatamente à Nova República da Califórnia e encontre o Conselheiro Westin, Roger Westin. Entregue-lhe o holodisco. Isso deve garantir que não contratem mais \"invasores\"."
+  },
+  {
+   "i": 612,
+   "n": 712,
+   "som": "",
+   "en": "Uh... didn't you hear? Westin's dead. I mean, he had an accident. A deadly one. It's a long story.",
+   "pt": "Hã... você não soube? O Westin morreu. Quer dizer, sofreu um acidente. Fatal. É uma longa história."
+  },
+  {
+   "i": 613,
+   "n": 713,
+   "som": "",
+   "en": "Wait a minute. Go to NCR? Weren't they responsible for all this?",
+   "pt": "Peraí. Ir à NRC? Não foram eles os responsáveis por tudo isso?"
+  },
+  {
+   "i": 614,
+   "n": 714,
+   "som": "",
+   "en": "All right, I'll do it. ",
+   "pt": "Tá bom, eu faço. "
+  },
+  {
+   "i": 615,
+   "n": 715,
+   "som": "",
+   "en": "No thanks. I'm too busy as it is.",
+   "pt": "Não, valeu. Já tenho coisa demais pra fazer."
+  },
+  {
+   "i": 616,
+   "n": 716,
+   "som": "lyn120",
+   "en": "Roger Westin was probably the only honest man in the New Republic and a sympathetic\r\n to our cause... his death is a terrible loss.",
+   "pt": "Roger Westin era provavelmente o único homem honesto da Nova República, e simpático à nossa causa... a morte dele é uma perda terrível."
+  },
+  {
+   "i": 617,
+   "n": 717,
+   "som": "",
+   "en": "Yeah, he was a tough old fella. Good guy. Lot of hit points. So... do I still get a reward for\r\n finding all this information out for you, or...?",
+   "pt": "É, era um velho duro na queda. Gente boa. Um monte de pontos de vida. Então... ainda ganho uma recompensa por descobrir tudo isso pra você, ou...?"
+  },
+  {
+   "i": 618,
+   "n": 718,
+   "som": "",
+   "en": "Yeah, I was sorry to hear about it, too. It was like I just saw him yesterday.",
+   "pt": "É, também fiquei triste quando soube. Parece que vi o homem ontem mesmo."
+  },
+  {
+   "i": 619,
+   "n": 719,
+   "som": "lyn121a",
+   "en": "I recall already paying you for information regarding these \"raiders.\" You have been compensated. Now leave.",
+   "pt": "Recordo-me de já lhe ter pagado por informações a respeito desses \"invasores\". Você teve a sua compensação. Agora retire-se."
+  },
+  {
+   "i": 620,
+   "n": 720,
+   "som": "lyn121b",
+   "en": "Yes, yes... you have done very well. Please... take this as a reward.",
+   "pt": "Sim, sim... você se saiu muito bem. Por favor... aceite isto como recompensa."
+  },
+  {
+   "i": 621,
+   "n": 721,
+   "som": "",
+   "en": "No reward?! Finding out all this political bullshit was no easy task. I think I deserve something extra, don't you?!",
+   "pt": "Sem recompensa?! Descobrir toda essa merda política não foi tarefa fácil. Acho que mereço um extra, não acha?!"
+  },
+  {
+   "i": 622,
+   "n": 722,
+   "som": "",
+   "en": "Hold on, I'm not done yet. I had some other questions...",
+   "pt": "Espera, ainda não terminei. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 623,
+   "n": 723,
+   "som": "",
+   "en": "All right, I'm leaving.",
+   "pt": "Tá bom, estou indo."
+  },
+  {
+   "i": 624,
+   "n": 724,
+   "som": "",
+   "en": "Thanks. I had some other questions...",
+   "pt": "Valeu. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 625,
+   "n": 725,
+   "som": "",
+   "en": "Great! Thanks...I better be going now.",
+   "pt": "Ótimo! Valeu... é melhor eu ir agora."
+  },
+  {
+   "i": 626,
+   "n": 726,
+   "som": "",
+   "en": "Thank you, First Citizen.",
+   "pt": "Agradeço, Primeira Cidadã."
+  },
+  {
+   "i": 627,
+   "n": 727,
+   "som": "lyn122",
+   "en": "Roger Westin is probably the only honest man in the New Republic and sympathetic to our cause. ",
+   "pt": "Roger Westin é provavelmente o único homem honesto da Nova República, e simpático à nossa causa. "
+  },
+  {
+   "i": 628,
+   "n": 728,
+   "som": "",
+   "en": "All right, I'll deliver the disk to him.",
+   "pt": "Tá bom, eu entrego o holodisco a ele."
+  },
+  {
+   "i": 629,
+   "n": 729,
+   "som": "",
+   "en": "No thanks. I'm too busy right now.",
+   "pt": "Não, valeu. Estou sem tempo agora."
+  },
+  {
+   "i": 630,
+   "n": 730,
+   "som": "lyn123",
+   "en": "Your patriotism will not go unrewarded. Now make haste. Time is of the essence.",
+   "pt": "O seu patriotismo não ficará sem recompensa. Agora apresse-se. O tempo é essencial."
+  },
+  {
+   "i": 631,
+   "n": 731,
+   "som": "",
+   "en": "Before I go, I had some other questions...",
+   "pt": "Antes de ir, eu tinha outras perguntas..."
+  },
+  {
+   "i": 632,
+   "n": 732,
+   "som": "",
+   "en": "I'm on it.",
+   "pt": "Já estou cuidando disso."
+  },
+  {
+   "i": 633,
+   "n": 733,
+   "som": "",
+   "en": "You can count on me, First Citizen. I'll return after I have delivered the disk to Westin.",
+   "pt": "Pode contar comigo, Primeira Cidadã. Volto depois de entregar o holodisco ao Westin."
+  },
+  {
+   "i": 634,
+   "n": 734,
+   "som": "lyn124",
+   "en": "Nevertheless, Vault City will prevail. You have performed a valuable service...\r\n please accept this token of our appreciation.",
+   "pt": "Ainda assim, Vault City prevalecerá. Você prestou um serviço valioso... por favor, aceite este sinal do nosso apreço."
+  },
+  {
+   "i": 635,
+   "n": 735,
+   "som": "",
+   "en": "Thanks. I had some other questions...",
+   "pt": "Valeu. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 636,
+   "n": 736,
+   "som": "",
+   "en": "Great! Thanks... I better be going now.",
+   "pt": "Ótimo! Valeu... é melhor eu ir agora."
+  },
+  {
+   "i": 637,
+   "n": 737,
+   "som": "",
+   "en": "Thank you, First Citizen.",
+   "pt": "Agradeço, Primeira Cidadã."
+  },
+  {
+   "i": 638,
+   "n": 738,
+   "som": "lyn125",
+   "en": "Have you delivered it?",
+   "pt": "Você o entregou?"
+  },
+  {
+   "i": 639,
+   "n": 739,
+   "som": "",
+   "en": "No. I was wondering, what is the reward you spoke of?",
+   "pt": "Não. Eu estava pensando, qual é a recompensa que você mencionou?"
+  },
+  {
+   "i": 640,
+   "n": 740,
+   "som": "",
+   "en": "No, I'm too busy to deliver the disk.",
+   "pt": "Não, estou sem tempo pra entregar o holodisco."
+  },
+  {
+   "i": 641,
+   "n": 741,
+   "som": "",
+   "en": "No, not yet. But I had some questions...",
+   "pt": "Não, ainda não. Mas eu tinha umas perguntas..."
+  },
+  {
+   "i": 642,
+   "n": 742,
+   "som": "",
+   "en": "I delivered the disk to Counselor Westin.",
+   "pt": "Entreguei o holodisco ao Conselheiro Westin."
+  },
+  {
+   "i": 643,
+   "n": 743,
+   "som": "",
+   "en": "Not yet. I'll be back when I do.",
+   "pt": "Ainda não. Volto quando tiver entregado."
+  },
+  {
+   "i": 644,
+   "n": 744,
+   "som": "",
+   "en": "Not yet, First Citizen. I'll return when I've delivered it to Westin.",
+   "pt": "Ainda não, Primeira Cidadã. Volto quando tiver entregado ao Westin."
+  },
+  {
+   "i": 645,
+   "n": 745,
+   "som": "lyn126",
+   "en": "You will?! Excellent! Take the disk you got from Bishop and hurry. Time is of the essence.",
+   "pt": "Vai mesmo?! Excelente! Leve o holodisco que você pegou de Bishop e apresse-se. O tempo é essencial."
+  },
+  {
+   "i": 646,
+   "n": 746,
+   "som": "",
+   "en": "Before I go, I had some other questions...",
+   "pt": "Antes de ir, eu tinha outras perguntas..."
+  },
+  {
+   "i": 647,
+   "n": 747,
+   "som": "",
+   "en": "I'm on it.",
+   "pt": "Já estou cuidando disso."
+  },
+  {
+   "i": 648,
+   "n": 748,
+   "som": "",
+   "en": "You can count on me, First Citizen. I'll return after I have delivered the disk to Westin.",
+   "pt": "Pode contar comigo, Primeira Cidadã. Volto depois de entregar o holodisco ao Westin."
+  },
+  {
+   "i": 649,
+   "n": 749,
+   "som": "lyn127",
+   "en": "Believe me, you will not be disappointed. Now please deliver that Holo Disk.",
+   "pt": "Acredite, você não vai se decepcionar. Agora, por favor, entregue aquele holodisco."
+  },
+  {
+   "i": 650,
+   "n": 750,
+   "som": "",
+   "en": "Before I go, I had some other questions...",
+   "pt": "Antes de ir, eu tinha outras perguntas..."
+  },
+  {
+   "i": 651,
+   "n": 751,
+   "som": "",
+   "en": "All right. I'm on it.",
+   "pt": "Tá bom. Já estou cuidando disso."
+  },
+  {
+   "i": 652,
+   "n": 752,
+   "som": "",
+   "en": "You can count on me, First Citizen. I'll return after I have delivered the disk to Westin.",
+   "pt": "Pode contar comigo, Primeira Cidadã. Volto depois de entregar o holodisco ao Westin."
+  },
+  {
+   "i": 653,
+   "n": 753,
+   "som": "lyn128",
+   "en": "I can see that our agreement meant nothing to you. Very well then; your Vault City privileges\r\n are revoked. My guards will escort you to the front gate.",
+   "pt": "Vejo que o nosso acordo nada significou para você. Muito bem; os seus privilégios em Vault City estão revogados. Meus guardas vão escoltar você até o portão da frente."
+  },
+  {
+   "i": 654,
+   "n": 754,
+   "som": "",
+   "en": "I'll kill those guards... after I kill you.",
+   "pt": "Vou matar esses guardas... depois de matar você."
+  },
+  {
+   "i": 655,
+   "n": 755,
+   "som": "",
+   "en": "Okay! Here, take the disk, and I'll go. ",
+   "pt": "Tá! Toma o holodisco, e eu vou embora. "
+  },
+  {
+   "i": 656,
+   "n": 756,
+   "som": "lyn129",
+   "en": "Thank you! You have done a great service! Did Westin send back correspondence?",
+   "pt": "Agradeço! Você prestou um grande serviço! Westin enviou alguma correspondência em resposta?"
+  },
+  {
+   "i": 657,
+   "n": 757,
+   "som": "",
+   "en": "Yes, I'm starting to feel like the Postman. Here, he wanted me to give you this disk.",
+   "pt": "Sim, estou começando a me sentir o próprio Carteiro. Aqui, ele pediu pra eu entregar este holodisco a você."
+  },
+  {
+   "i": 658,
+   "n": 758,
+   "som": "",
+   "en": "No, I lost it.",
+   "pt": "Não, eu perdi."
+  },
+  {
+   "i": 659,
+   "n": 759,
+   "som": "",
+   "en": "No, he never gave me one.",
+   "pt": "Não, ele não me deu nada."
+  },
+  {
+   "i": 660,
+   "n": 760,
+   "som": "lyn130a",
+   "en": "Excellent. Let me scan this.",
+   "pt": "Excelente. Deixe-me fazer a leitura disto."
+  },
+  {
+   "i": 661,
+   "n": 761,
+   "som": "",
+   "en": "Fade out 3 seconds",
+   "pt": "Escurecer a tela por 3 segundos"
+  },
+  {
+   "i": 662,
+   "n": 762,
+   "som": "lyn130b",
+   "en": "We will not have problems with NCR for a very long time. ",
+   "pt": "Não teremos problemas com a NRC por muito, muito tempo. "
+  },
+  {
+   "i": 663,
+   "n": 763,
+   "som": "",
+   "en": "That's good news.",
+   "pt": "Boa notícia."
+  },
+  {
+   "i": 664,
+   "n": 764,
+   "som": "lyn131",
+   "en": "Now... regarding payment: Report to Randal, the Chief Amenities Officer. Tell him I sent\r\n you, and he will present you with your reward. Thank you again. ",
+   "pt": "Agora... quanto ao pagamento: apresente-se a Randal, o Chefe de Comodidades. Diga que fui eu quem mandou, e ele lhe entregará a sua recompensa. Mais uma vez, agradeço. "
+  },
+  {
+   "i": 665,
+   "n": 765,
+   "som": "",
+   "en": "Before I go, I had some other questions...",
+   "pt": "Antes de ir, eu tinha outras perguntas..."
+  },
+  {
+   "i": 666,
+   "n": 766,
+   "som": "",
+   "en": "All right. Reward, here I come.",
+   "pt": "Tá bom. Recompensa, aí vou eu."
+  },
+  {
+   "i": 667,
+   "n": 767,
+   "som": "",
+   "en": "Thank you, First Citizen. Good day.",
+   "pt": "Agradeço, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 668,
+   "n": 768,
+   "som": "lyn132",
+   "en": "Your service has been exemplary. So much so that it is my honor to name you Captain of the\r\n Guard. Congratulations, Captain. You deserve it.",
+   "pt": "O seu serviço foi exemplar. Tanto que tenho a honra de lhe entregar o comando da Guarda. Meus parabéns pela nova patente. É mais do que merecida."
+  },
+  {
+   "i": 669,
+   "n": 769,
+   "som": "",
+   "en": "Uh... thanks.",
+   "pt": "Hã... valeu."
+  },
+  {
+   "i": 670,
+   "n": 770,
+   "som": "",
+   "en": "Thank you, First Citizen.",
+   "pt": "Agradeço, Primeira Cidadã."
+  },
+  {
+   "i": 671,
+   "n": 771,
+   "som": "lyn133",
+   "en": "In addition, report to Randal, the Chief Amenities Officer. Tell him I sent you, and\r\n receive your reward. We are in your debt... Captain.",
+   "pt": "Além disso, apresente-se a Randal, o Chefe de Comodidades. Diga que fui eu quem mandou, e receba a sua recompensa. Estamos em dívida com você... que agora comanda a nossa Guarda."
+  },
+  {
+   "i": 672,
+   "n": 772,
+   "som": "",
+   "en": "Before I go, I had some other questions...",
+   "pt": "Antes de ir, eu tinha outras perguntas..."
+  },
+  {
+   "i": 673,
+   "n": 773,
+   "som": "",
+   "en": "All right. Reward, here I come!",
+   "pt": "Tá bom. Recompensa, aí vou eu!"
+  },
+  {
+   "i": 674,
+   "n": 774,
+   "som": "",
+   "en": "Thank you, First Citizen. Good day.",
+   "pt": "Agradeço, Primeira Cidadã. Tenha um bom dia."
+  },
+  {
+   "i": 675,
+   "n": 775,
+   "som": "lyn134",
+   "en": "You lost it?! That correspondence was extremely important! Very well... here's your\r\n payment for delivery of the disk. Now, if you'll excuse me... ",
+   "pt": "Você perdeu?! Aquela correspondência era de extrema importância! Muito bem... aqui está o seu pagamento pela entrega do holodisco. Agora, se me dá licença... "
+  },
+  {
+   "i": 676,
+   "n": 776,
+   "som": "",
+   "en": "Hold on a minute. Before I go, I had some other questions...",
+   "pt": "Espera um pouco. Antes de ir, eu tinha outras perguntas..."
+  },
+  {
+   "i": 677,
+   "n": 777,
+   "som": "",
+   "en": "See you later.",
+   "pt": "Até mais."
+  },
+  {
+   "i": 678,
+   "n": 778,
+   "som": "",
+   "en": "Good day, First Citizen.",
+   "pt": "Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 679,
+   "n": 779,
+   "som": "lyn135",
+   "en": "He didn't give you anything? Strange... in any event, here's your payment for delivering\r\n the disk. Now, if you'll excuse me...",
+   "pt": "Ele não lhe deu nada? Estranho... de todo modo, aqui está o seu pagamento pela entrega do holodisco. Agora, se me dá licença..."
+  },
+  {
+   "i": 680,
+   "n": 780,
+   "som": "",
+   "en": "Hold on a minute. Before I go, I had some other questions...",
+   "pt": "Espera um pouco. Antes de ir, eu tinha outras perguntas..."
+  },
+  {
+   "i": 681,
+   "n": 781,
+   "som": "",
+   "en": "See you later.",
+   "pt": "Até mais."
+  },
+  {
+   "i": 682,
+   "n": 782,
+   "som": "",
+   "en": "Good day, First Citizen.",
+   "pt": "Tenha um bom dia, Primeira Cidadã."
+  },
+  {
+   "i": 683,
+   "n": 783,
+   "som": "lyn136",
+   "en": "What is it?",
+   "pt": "O que é?"
+  },
+  {
+   "i": 684,
+   "n": 784,
+   "som": "",
+   "en": "I found this holodisc in Bishop's safe. HE was hired by NCR to get Vault City to join the\r\n Republic. When you refused his initial offer, he hired the mercenaries to attack you so you would ask\r\n NCR for help.",
+   "pt": "Achei este holodisco no cofre do Bishop. ELE foi contratado pela NRC pra fazer Vault City entrar para a República. Quando você recusou a oferta inicial dele, ele contratou os mercenários pra atacar vocês, pra que pedissem ajuda à NRC."
+  },
+  {
+   "i": 685,
+   "n": 785,
+   "som": "lyn099",
+   "en": "What do you mean?",
+   "pt": "O que quer dizer?"
+  },
+  {
+   "i": 686,
+   "n": 786,
+   "som": "",
+   "en": "Moore's actually working for the New California Republic.",
+   "pt": "Na verdade, o Moore trabalha para a Nova República da Califórnia."
+  },
+  {
+   "i": 687,
+   "n": 787,
+   "som": "lyn138",
+   "en": "A spy for NCR? That... that... would explain a great many things. Thank you for exposing\r\n this, Citizen. THAT problem I can take care of immediately.",
+   "pt": "Um espião da NRC? Isso... isso... explicaria muitas coisas. Agradeço por expor isso. DESSE problema eu posso cuidar imediatamente."
+  },
+  {
+   "i": 688,
+   "n": 788,
+   "som": "",
+   "en": "About the NCR problem... is there anything I could do to help?",
+   "pt": "Sobre o problema com a NRC... tem alguma coisa que eu possa fazer pra ajudar?"
+  },
+  {
+   "i": 689,
+   "n": 789,
+   "som": "",
+   "en": "That's good to hear. Anyway, for finding out all that stuff about Reno and NCR, I was wondering if there was a rew -- ",
+   "pt": "Bom saber. Enfim, por ter descoberto todo esse rolo de Reno e da NRC, eu queria saber se tem uma recomp-- "
+  },
+  {
+   "i": 690,
+   "n": 790,
+   "som": "",
+   "en": "Guards!",
+   "pt": "Guardas!"
+  },
+  {
+   "i": 691,
+   "n": 791,
+   "som": "",
+   "en": "Please go see the Proconsul. He will have what you need.",
+   "pt": "Por favor, vá ver o Procônsul. Ele terá o que você precisa."
+  },
+  {
+   "i": 692,
+   "n": 792,
+   "som": "",
+   "en": "Please go see Senior Councilman McClure. He will have what you need.",
+   "pt": "Por favor, vá ver o Conselheiro Sênior McClure. Ele terá o que você precisa."
+  },
+  {
+   "i": 693,
+   "n": 793,
+   "som": "",
+   "en": "Please go see my assistant. He will have what you need.",
+   "pt": "Por favor, vá ver o meu assistente. Ele terá o que você precisa."
+  },
+  {
+   "i": 694,
+   "n": 794,
+   "som": "",
+   "en": "North",
+   "pt": "Norte"
+  },
+  {
+   "i": 695,
+   "n": 795,
+   "som": "",
+   "en": "South",
+   "pt": "Sul"
+  },
+  {
+   "i": 696,
+   "n": 796,
+   "som": "",
+   "en": "East",
+   "pt": "Leste"
+  },
+  {
+   "i": 697,
+   "n": 797,
+   "som": "",
+   "en": "West",
+   "pt": "Oeste"
+  },
+  {
+   "i": 698,
+   "n": 798,
+   "som": "",
+   "en": "Northwest",
+   "pt": "Noroeste"
+  },
+  {
+   "i": 699,
+   "n": 799,
+   "som": "",
+   "en": "Northeast",
+   "pt": "Nordeste"
+  },
+  {
+   "i": 700,
+   "n": 800,
+   "som": "",
+   "en": "Southwest",
+   "pt": "Sudoeste"
+  },
+  {
+   "i": 701,
+   "n": 801,
+   "som": "",
+   "en": "Southeast",
+   "pt": "Sudeste"
+  },
+  {
+   "i": 702,
+   "n": 802,
+   "som": "",
+   "en": "To the North",
+   "pt": "Ao norte"
+  },
+  {
+   "i": 703,
+   "n": 803,
+   "som": "",
+   "en": "To the South",
+   "pt": "Ao sul"
+  },
+  {
+   "i": 704,
+   "n": 804,
+   "som": "",
+   "en": "To the East",
+   "pt": "A leste"
+  },
+  {
+   "i": 705,
+   "n": 805,
+   "som": "",
+   "en": "To the West",
+   "pt": "A oeste"
+  },
+  {
+   "i": 706,
+   "n": 806,
+   "som": "",
+   "en": "To the Northwest",
+   "pt": "A noroeste"
+  },
+  {
+   "i": 707,
+   "n": 807,
+   "som": "",
+   "en": "To the Northeast",
+   "pt": "A nordeste"
+  },
+  {
+   "i": 708,
+   "n": 808,
+   "som": "",
+   "en": "To the Southwest",
+   "pt": "A sudoeste"
+  },
+  {
+   "i": 709,
+   "n": 809,
+   "som": "",
+   "en": "To the Southeast",
+   "pt": "A sudeste"
+  },
+  {
+   "i": 710,
+   "n": 810,
+   "som": "",
+   "en": "I don't want that.",
+   "pt": "Não quero isso."
+  },
+  {
+   "i": 711,
+   "n": 811,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 712,
+   "n": 812,
+   "som": "",
+   "en": "Thanks for your time.",
+   "pt": "Agradeço o seu tempo."
+  },
+  {
+   "i": 713,
+   "n": 813,
+   "som": "",
+   "en": "Guards!",
+   "pt": "Guardas!"
+  },
+  {
+   "i": 714,
+   "n": 814,
+   "som": "",
+   "en": "I love Scott Rodenhiser.",
+   "pt": "Eu amo Scott Rodenhiser."
+  },
+  {
+   "i": 715,
+   "n": 815,
+   "som": "",
+   "en": "My little dreadlocks are cute.",
+   "pt": "Os meus dreadlockzinhos são uma graça."
+  },
+  {
+   "i": 716,
+   "n": 816,
+   "som": "",
+   "en": "T-Ray thinks a little toooo highly of himself.",
+   "pt": "T-Ray se acha um pouquinho deeemais."
+  },
+  {
+   "i": 717,
+   "n": 817,
+   "som": "",
+   "en": "This is good news.",
+   "pt": "Esta é uma boa notícia."
+  },
+  {
+   "i": 718,
+   "n": 818,
+   "som": "",
+   "en": "Very well.",
+   "pt": "Muito bem."
+  },
+  {
+   "i": 719,
+   "n": 819,
+   "som": "",
+   "en": "Good day.",
+   "pt": "Tenha um bom dia."
+  },
+  {
+   "i": 720,
+   "n": 820,
+   "som": "",
+   "en": "Good day, Citizen.",
+   "pt": "Tenha um bom dia."
+  },
+  {
+   "i": 721,
+   "n": 821,
+   "som": "",
+   "en": "I'll take that.",
+   "pt": "Vou levar isso."
+  },
+  {
+   "i": 722,
+   "n": 822,
+   "som": "",
+   "en": "Give me that.",
+   "pt": "Me dê isso."
+  },
+  {
+   "i": 723,
+   "n": 823,
+   "som": "",
+   "en": "I don't know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 724,
+   "n": 824,
+   "som": "",
+   "en": "I don't know.",
+   "pt": "Não sei."
+  },
+  {
+   "i": 725,
+   "n": 825,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 726,
+   "n": 826,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 727,
+   "n": 827,
+   "som": "",
+   "en": "Certainly.",
+   "pt": "Certamente."
+  },
+  {
+   "i": 728,
+   "n": 828,
+   "som": "",
+   "en": "Of course.",
+   "pt": "Claro."
+  },
+  {
+   "i": 729,
+   "n": 829,
+   "som": "",
+   "en": "Correct.",
+   "pt": "Correto."
+  },
+  {
+   "i": 730,
+   "n": 830,
+   "som": "",
+   "en": "Exactly.",
+   "pt": "Exatamente."
+  },
+  {
+   "i": 731,
+   "n": 831,
+   "som": "",
+   "en": "Right.",
+   "pt": "Certo."
+  },
+  {
+   "i": 732,
+   "n": 832,
+   "som": "",
+   "en": "Hmpphhh.",
+   "pt": "Hmpphhh."
+  },
+  {
+   "i": 733,
+   "n": 833,
+   "som": "",
+   "en": "Explain to me again why Fallout 2 doesn't have any black hero models?",
+   "pt": "Explique de novo por que o Fallout 2 não tem nenhum modelo de herói negro?"
+  },
+  {
+   "i": 734,
+   "n": 834,
+   "som": "",
+   "en": "Vault City prevails. ",
+   "pt": "Vault City prevalece. "
+  },
+  {
+   "i": 735,
+   "n": 835,
+   "som": "",
+   "en": "Vault City prevails, Citizen.",
+   "pt": "Vault City prevalece."
+  },
+  {
+   "i": 736,
+   "n": 836,
+   "som": "",
+   "en": "Oh, boy! Sleep! That's where I'm a Viking!",
+   "pt": "Oba! Dormir! É aí que eu viro viking!"
+  },
+  {
+   "i": 737,
+   "n": 837,
+   "som": "",
+   "en": "Degenerate!",
+   "pt": "Gente degenerada!"
+  },
+  {
+   "i": 738,
+   "n": 838,
+   "som": "",
+   "en": "Outsider",
+   "pt": "Gente de fora"
+  },
+  {
+   "i": 739,
+   "n": 839,
+   "som": "",
+   "en": "Outsider filth...",
+   "pt": "Imundície de fora..."
+  },
+  {
+   "i": 740,
+   "n": 840,
+   "som": "",
+   "en": "*Snorts*",
+   "pt": "*Bufa*"
+  },
+  {
+   "i": 741,
+   "n": 841,
+   "som": "",
+   "en": "*Zzzzzzzzzzz*",
+   "pt": "*Zzzzzzzzzzz*"
+  },
+  {
+   "i": 742,
+   "n": 842,
+   "som": "",
+   "en": "What is contained on the disk should put a stop to them; the raiders have been exposed, and if\r\n the contents of the disk  were to get out to NCR's outer districts they would never be trusted again.",
+   "pt": "O conteúdo do holodisco deve pôr um fim nisso; os invasores foram desmascarados, e se o conteúdo chegasse aos distritos mais afastados da NRC, nunca mais confiariam neles."
+  },
+  {
+   "i": 743,
+   "n": 843,
+   "som": "",
+   "en": "My sources at Gecko assure me that there are still ghouls within the city. Your Citizenship\r\n depends  on resolving this situation... completely. Am I making myself clear?",
+   "pt": "Minhas fontes em Gecko asseguram que ainda há necróticos na cidade. A sua Cidadania depende de resolver essa situação... por completo. Estou me fazendo entender?"
+  },
+  {
+   "i": 744,
+   "n": 844,
+   "som": "",
+   "en": "Sorry, thought I'd killed them all.",
+   "pt": "Desculpa, achei que tinha matado todos."
+  },
+  {
+   "i": 745,
+   "n": 845,
+   "som": "",
+   "en": "That's a good start, but our ground water is still being contaminated. You need to disable\r\n their plant.",
+   "pt": "É um bom começo, mas a nossa água subterrânea continua sendo contaminada. Você precisa desativar a usina deles."
+  },
+  {
+   "i": 746,
+   "n": 846,
+   "som": "",
+   "en": "That does help, but that doesn't stop our primary problem: the contamination of the groundwater.\r\n You need to stop the plant from leaking radiation.",
+   "pt": "Isso ajuda, mas não acaba com o nosso principal problema: a contaminação do lençol freático. Você precisa fazer a usina parar de vazar radiação."
+  },
+  {
+   "i": 747,
+   "n": 847,
+   "som": "",
+   "en": "The Elder of my village gave me a water flask, but I don't have it with me. Still, the stories\r\n the Elder  told us said that my ancestor was from a Vault.",
+   "pt": "A Anciã da minha aldeia me deu um cantil de água, mas não estou com ele. Ainda assim, as histórias que a Anciã nos contava diziam que o meu ancestral veio de um Refúgio."
+  },
+  {
+   "i": 748,
+   "n": 848,
+   "som": "",
+   "en": "You mean the ghouls? Yeah, I found out what's wrong with their plant.",
+   "pt": "Os necróticos? É, descobri o que há de errado com a usina deles."
+  },
+  {
+   "i": 749,
+   "n": 849,
+   "som": "",
+   "en": "The plant needs a hydro-magnet, uh, thingie to make it work. The ghouls\r\n said you had one here, so I just need that, and they can make the plant clean.",
+   "pt": "A usina precisa de um treco hidro-ímã, hã, pra funcionar. Os necróticos disseram que vocês têm um aqui, então só preciso disso, e eles deixam a usina limpa."
+  },
+  {
+   "i": 750,
+   "n": 850,
+   "som": "",
+   "en": "They need a hydroelectric magnetosphere regulator to fix the plant and\r\n prevent it from polluting the groundwater. They claim you have one here in Vault City. So if I could\r\n get the part...",
+   "pt": "Eles precisam de um Regulador Hidrelétrico de Magnetosfera pra consertar a usina e impedir que polua o lençol freático. Dizem que vocês têm um aqui em Vault City. Então, se eu pudesse pegar a peça..."
+  },
+  {
+   "i": 751,
+   "n": 851,
+   "som": "",
+   "en": "Never mind. We can talk about this some other time.",
+   "pt": "Deixa pra lá. Podemos falar disso outra hora."
+  },
+  {
+   "i": 752,
+   "n": 852,
+   "som": "lyn047b",
+   "en": "What if we do? That is only a temporary solution.",
+   "pt": "E se tivermos? Isso é apenas uma solução temporária."
+  },
+  {
+   "i": 753,
+   "n": 853,
+   "som": "",
+   "en": "Uh, well, I don't know the specifics, but it sounds like the magneto-thingie could help both\r\n Gecko and Vault City. Can I get the part?",
+   "pt": "Hã, bom, não sei os detalhes, mas parece que o treco do magneto pode ajudar Gecko e Vault City. Posso pegar a peça?"
+  },
+  {
+   "i": 754,
+   "n": 854,
+   "som": "",
+   "en": "Actually, the regulator could make the plant run clean for many years. So if I could just get the part...?",
+   "pt": "Na verdade, o regulador pode fazer a usina funcionar limpa por muitos anos. Então, se eu pudesse pegar a peça...?"
+  },
+  {
+   "i": 755,
+   "n": 855,
+   "som": "",
+   "en": "Never mind. Maybe I can find someone else to help me.",
+   "pt": "Deixa pra lá. Talvez eu ache outra pessoa pra me ajudar."
+  },
+  {
+   "i": 756,
+   "n": 856,
+   "som": "",
+   "en": "You are correct, First Citizen. I'll see what I can do to handle this problem on my own.",
+   "pt": "Você tem razão, Primeira Cidadã. Vou ver o que posso fazer pra resolver esse problema por conta própria."
+  },
+  {
+   "i": 757,
+   "n": 857,
+   "som": "",
+   "en": "I don't think I understand. Is there some problem with Gecko... or the ghouls?",
+   "pt": "Acho que não entendi. Há algum problema com Gecko... ou com os necróticos?"
+  },
+  {
+   "i": 758,
+   "n": 858,
+   "som": "",
+   "en": "First Citizen, please hear me out... is there some problem with getting the part? It could\r\n solve your problems with Gecko and help the ghouls, too...",
+   "pt": "Primeira Cidadã, por favor me escute... há algum problema em conseguir a peça? Ela poderia resolver os seus problemas com Gecko e ainda ajudar os necróticos..."
+  },
+  {
+   "i": 759,
+   "n": 859,
+   "som": "",
+   "en": "Nevermind. Maybe I can find someone else to help me.",
+   "pt": "Deixa pra lá. Talvez eu ache outra pessoa pra me ajudar."
+  },
+  {
+   "i": 760,
+   "n": 860,
+   "som": "",
+   "en": "Sorry for disturbing you, First Citizen.",
+   "pt": "Desculpe o incômodo, Primeira Cidadã."
+  },
+  {
+   "i": 761,
+   "n": 861,
+   "som": "",
+   "en": "They aren't trying to hurt anyone. They just don't have the part they need to make\r\n the plant run cleanly. So, if you could please GIVE me the part...",
+   "pt": "Eles não estão tentando machucar ninguém. Só não têm a peça de que precisam pra usina funcionar limpa. Então, se você pudesse, por favor, me DAR a peça..."
+  },
+  {
+   "i": 762,
+   "n": 862,
+   "som": "",
+   "en": "Never mind. Maybe I can find someone else to help me.",
+   "pt": "Deixa pra lá. Talvez eu ache outra pessoa pra me ajudar."
+  },
+  {
+   "i": 763,
+   "n": 863,
+   "som": "",
+   "en": "Very well. Sorry to disturb you, First Citizen.",
+   "pt": "Muito bem. Desculpe o incômodo, Primeira Cidadã."
+  },
+  {
+   "i": 764,
+   "n": 864,
+   "som": "lyn017b",
+   "en": "You barge into my chambers and then have the audacity to make demands of ME, Lynette, First Citizen of Vault City?!",
+   "pt": "Você invade os meus aposentos e ainda tem a audácia de fazer exigências a MIM, Lynette, Primeira Cidadã de Vault City?!"
+  },
+  {
+   "i": 765,
+   "n": 865,
+   "som": "lyn041c",
+   "en": "Now leave at once, or I shall call the guards.",
+   "pt": "Agora retire-se imediatamente, ou chamarei os guardas."
+  },
+  {
+   "i": 766,
+   "n": 866,
+   "som": "",
+   "en": "That does it. You're in bad need of a painful lesson.",
+   "pt": "Agora chega. Você está precisando muito de uma lição dolorosa."
+  },
+  {
+   "i": 767,
+   "n": 867,
+   "som": "",
+   "en": "Never mind. Maybe I can find someone else to help me.",
+   "pt": "Deixa pra lá. Talvez eu ache outra pessoa pra me ajudar."
+  },
+  {
+   "i": 768,
+   "n": 868,
+   "som": "",
+   "en": "Sorry for disturbing you, First Citizen.",
+   "pt": "Desculpe o incômodo, Primeira Cidadã."
+  },
+  {
+   "i": 769,
+   "n": 869,
+   "som": "",
+   "en": "I need a part to fix the Gecko power plant.",
+   "pt": "Preciso de uma peça pra consertar a usina de Gecko."
+  },
+  {
+   "i": 770,
+   "n": 870,
+   "som": "",
+   "en": "You delivered Westin's holodisk to Lynette.",
+   "pt": "Você entregou o holodisco de Westin a Lynette."
+  },
+  {
+   "i": 771,
+   "n": 871,
+   "som": "",
+   "en": "You delivered Westin's holodisk to Lynette and became Captain of the Guard.",
+   "pt": "Você entregou o holodisco de Westin a Lynette e passou a comandar a Guarda."
+  },
+  {
+   "i": 772,
+   "n": 872,
+   "som": "",
+   "en": "You have wiped out the raiders and helped Vault City.",
+   "pt": "Você acabou com os invasores e ajudou Vault City."
+  },
+  {
+   "i": 773,
+   "n": 873,
+   "som": "",
+   "en": "You have exposed Moore as a spy for NCR.",
+   "pt": "Você desmascarou Moore como espião da NRC."
+  },
+  {
+   "i": 774,
+   "n": 874,
+   "som": "",
+   "en": "You have proven that Bishop hired the raiders.",
+   "pt": "Você provou que Bishop contratou os invasores."
+  },
+  {
+   "i": 775,
+   "n": 875,
+   "som": "",
+   "en": "You have proven that Bishop was hired by NCR.",
+   "pt": "Você provou que Bishop foi contratado pela NRC."
+  },
+  {
+   "i": 776,
+   "n": 876,
+   "som": "",
+   "en": "I'm in need of one to save my --",
+   "pt": "Preciso de um pra salvar a minha--"
+  },
+  {
+   "i": 777,
+   "n": 877,
+   "som": "",
+   "en": "Hold on a second --",
+   "pt": "Espera um segundo--"
+  },
+  {
+   "i": 778,
+   "n": 878,
+   "som": "",
+   "en": "Forget this. I'm leaving.",
+   "pt": "Esquece. Estou indo."
+  },
+  {
+   "i": 779,
+   "n": 879,
+   "som": "",
+   "en": "It seems like I'm wasting my time with you as well. Maybe you'd better go fetch someone who CAN help me.",
+   "pt": "Pelo jeito estou perdendo tempo com você também. Talvez seja melhor chamar alguém que POSSA me ajudar."
+  },
+  {
+   "i": 780,
+   "n": 880,
+   "som": "",
+   "en": "Sorry to bother you, then. Goodbye.",
+   "pt": "Então desculpe o incômodo. Adeus."
+  },
+  {
+   "i": 781,
+   "n": 881,
+   "som": "",
+   "en": "That's good to hear. So...?",
+   "pt": "Bom saber. Então...?"
+  },
+  {
+   "i": 782,
+   "n": 882,
+   "som": "",
+   "en": "Thank you, First Citizen.",
+   "pt": "Agradeço, Primeira Cidadã."
+  },
+  {
+   "i": 783,
+   "n": 883,
+   "som": "",
+   "en": "Uh, it was my mistake... I didn't mean to say --",
+   "pt": "Hã, o erro foi meu... eu não quis dizer--"
+  },
+  {
+   "i": 784,
+   "n": 884,
+   "som": "",
+   "en": "My apologizes, First Citizen. I --",
+   "pt": "Minhas desculpas, Primeira Cidadã. Eu--"
+  },
+  {
+   "i": 785,
+   "n": 885,
+   "som": "",
+   "en": "Guards!",
+   "pt": "Guardas!"
+  }
+ ]
+}

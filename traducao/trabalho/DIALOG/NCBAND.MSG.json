@@ -1,0 +1,495 @@
+{
+ "arquivo": "DIALOG/NCBAND.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Frenchy.",
+   "pt": "Você vê o Frenchy."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Paine.",
+   "pt": "Você vê o Paine."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Sims.",
+   "pt": "Você vê o Sims."
+  },
+  {
+   "i": 3,
+   "n": 150,
+   "som": "",
+   "en": "You see a ragged-looking man. He is huddled next to the trashcan fire, singing. He has a pretty good voice.",
+   "pt": "Você vê um homem maltrapilho. Ele está encolhido perto da lixeira em chamas, cantando. Tem uma voz bem bonita."
+  },
+  {
+   "i": 4,
+   "n": 151,
+   "som": "",
+   "en": "You see a singer. He is huddled next to the trashcan fire, singing.",
+   "pt": "Você vê um cantor. Ele está encolhido perto da lixeira em chamas, cantando."
+  },
+  {
+   "i": 5,
+   "n": 200,
+   "som": "",
+   "en": "Hey… ",
+   "pt": "Ei... "
+  },
+  {
+   "i": 6,
+   "n": 1200,
+   "som": "",
+   "en": "! Th' big hero! How can we help you? Maybe sing you something special, eh?",
+   "pt": "! Quanto heroísmo! Em que a gente pode ajudar? Quem sabe cantar alguma coisa especial, hein?"
+  },
+  {
+   "i": 7,
+   "n": 1201,
+   "som": "",
+   "en": ". Can we helpya?",
+   "pt": ". Em que a gente pode ajudar?"
+  },
+  {
+   "i": 8,
+   "n": 1202,
+   "som": "",
+   "en": ". Help you wit somthin', champ?",
+   "pt": ". Em que posso ajudar, fera?"
+  },
+  {
+   "i": 9,
+   "n": 203,
+   "som": "",
+   "en": "Hep you wit somthin', son?",
+   "pt": "Em que posso ajudar, filho?"
+  },
+  {
+   "i": 10,
+   "n": 204,
+   "som": "",
+   "en": "::Tips an imaginary hat.:: Hep you wit somthin', ma'am?",
+   "pt": "::Toca a aba de um chapéu imaginário.:: Em que posso ajudar, senhora?"
+  },
+  {
+   "i": 11,
+   "n": 205,
+   "som": "",
+   "en": "Doo yoo no 'row row boat down stream?'",
+   "pt": "Ocê conhece \"rema, rema o barco\"?"
+  },
+  {
+   "i": 12,
+   "n": 206,
+   "som": "",
+   "en": "Ken… ken you seng Nine BILLYun bottahs uf beer on the wall?",
+   "pt": "Ocê... ocê sabe cantá Nove BILHÃO garrafa de cerveja na parede?"
+  },
+  {
+   "i": 13,
+   "n": 207,
+   "som": "",
+   "en": "Nooo me go now",
+   "pt": "Nããão eu vai agora"
+  },
+  {
+   "i": 14,
+   "n": 208,
+   "som": "",
+   "en": "I'd be honored if you would. Thanks, guys.",
+   "pt": "Seria uma honra. Valeu, pessoal."
+  },
+  {
+   "i": 15,
+   "n": 209,
+   "som": "",
+   "en": "Here's a few bucks. Can you play something else?",
+   "pt": "Toma uns trocados. Podem tocar outra coisa?"
+  },
+  {
+   "i": 16,
+   "n": 210,
+   "som": "",
+   "en": "No, just listening, thanks.",
+   "pt": "Não, só ouvindo, valeu."
+  },
+  {
+   "i": 17,
+   "n": 300,
+   "som": "",
+   "en": "All right then… you heard th' man, boys. Let's try a lil' somethin' else.",
+   "pt": "Tá bom então... vocês ouviram o homem, rapazes. Vamos mandar outra coisa."
+  },
+  {
+   "i": 18,
+   "n": 301,
+   "som": "",
+   "en": "All right then… you heard th' lady, boys. Let's try a lil' somethin' else.",
+   "pt": "Tá bom então... vocês ouviram a moça, rapazes. Vamos mandar outra coisa."
+  },
+  {
+   "i": 19,
+   "n": 302,
+   "som": "",
+   "en": "Thanxxx",
+   "pt": "Valeeeeu"
+  },
+  {
+   "i": 20,
+   "n": 303,
+   "som": "",
+   "en": "Thanks, guys.",
+   "pt": "Valeu, pessoal."
+  },
+  {
+   "i": 21,
+   "n": 400,
+   "som": "",
+   "en": "Oooooh",
+   "pt": "Uuuuuh"
+  },
+  {
+   "i": 22,
+   "n": 402,
+   "som": "",
+   "en": "My baby ain't comin' home...",
+   "pt": "Meu bem não vai voltar pra casa..."
+  },
+  {
+   "i": 23,
+   "n": 405,
+   "som": "",
+   "en": "My baby done me wroooong...",
+   "pt": "Meu bem me fez um maaaal..."
+  },
+  {
+   "i": 24,
+   "n": 408,
+   "som": "",
+   "en": "My baby gone an' left me all aloooone...",
+   "pt": "Meu bem foi embora e me deixou tão sóóóó..."
+  },
+  {
+   "i": 25,
+   "n": 409,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 26,
+   "n": 500,
+   "som": "",
+   "en": "Go on",
+   "pt": "Vai em frente"
+  },
+  {
+   "i": 27,
+   "n": 501,
+   "som": "",
+   "en": "Taste the pain",
+   "pt": "Prove a dor"
+  },
+  {
+   "i": 28,
+   "n": 502,
+   "som": "",
+   "en": "Cum again sum otha day",
+   "pt": "Volta outro dia"
+  },
+  {
+   "i": 29,
+   "n": 503,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 30,
+   "n": 600,
+   "som": "",
+   "en": " Bottles of Beer on the Wall...",
+   "pt": " garrafas de cerveja na parede..."
+  },
+  {
+   "i": 31,
+   "n": 601,
+   "som": "",
+   "en": " Bottles of Beer...",
+   "pt": " garrafas de cerveja..."
+  },
+  {
+   "i": 32,
+   "n": 602,
+   "som": "",
+   "en": "Take one down...",
+   "pt": "Tira uma..."
+  },
+  {
+   "i": 33,
+   "n": 603,
+   "som": "",
+   "en": "Pass it around...",
+   "pt": "Passa pra frente..."
+  },
+  {
+   "i": 34,
+   "n": 605,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 35,
+   "n": 700,
+   "som": "",
+   "en": "Row Row Row",
+   "pt": "Rema, rema, rema"
+  },
+  {
+   "i": 36,
+   "n": 701,
+   "som": "",
+   "en": "Yer Boat",
+   "pt": "O barquinho"
+  },
+  {
+   "i": 37,
+   "n": 702,
+   "som": "",
+   "en": "Gently Down the Stream",
+   "pt": "Devagar pelo rio"
+  },
+  {
+   "i": 38,
+   "n": 703,
+   "som": "",
+   "en": "Merrily",
+   "pt": "Alegremente"
+  },
+  {
+   "i": 39,
+   "n": 706,
+   "som": "",
+   "en": "Life is but a dream...",
+   "pt": "A vida é só um sonho..."
+  },
+  {
+   "i": 40,
+   "n": 707,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 41,
+   "n": 800,
+   "som": "",
+   "en": "We don't need another hero...",
+   "pt": "Não precisamos de outro herói..."
+  },
+  {
+   "i": 42,
+   "n": 801,
+   "som": "",
+   "en": "We don't needta know the way home...",
+   "pt": "Não precisamos saber o caminho de casa..."
+  },
+  {
+   "i": 43,
+   "n": 802,
+   "som": "",
+   "en": "All we need is whaz beyond...",
+   "pt": "Só precisamos do que está além..."
+  },
+  {
+   "i": 44,
+   "n": 803,
+   "som": "",
+   "en": "Methadone",
+   "pt": "Metadona"
+  },
+  {
+   "i": 45,
+   "n": 804,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 46,
+   "n": 900,
+   "som": "",
+   "en": "Give me",
+   "pt": "Me dê"
+  },
+  {
+   "i": 47,
+   "n": 901,
+   "som": "",
+   "en": "A kiss to build a dream on",
+   "pt": "Um beijo pra um sonho construir"
+  },
+  {
+   "i": 48,
+   "n": 902,
+   "som": "",
+   "en": "And my imagination",
+   "pt": "E a minha imaginação"
+  },
+  {
+   "i": 49,
+   "n": 903,
+   "som": "",
+   "en": "Will thrive upon that kiss",
+   "pt": "Vai florescer com esse beijo"
+  },
+  {
+   "i": 50,
+   "n": 904,
+   "som": "",
+   "en": "Mmmmm",
+   "pt": "Mmmmm"
+  },
+  {
+   "i": 51,
+   "n": 905,
+   "som": "",
+   "en": "Sweetheart,",
+   "pt": "Meu amor,"
+  },
+  {
+   "i": 52,
+   "n": 906,
+   "som": "",
+   "en": "I ask no more than this:",
+   "pt": "Não peço mais que isto:"
+  },
+  {
+   "i": 53,
+   "n": 910,
+   "som": "",
+   "en": "A kiss before you leave me",
+   "pt": "Um beijo antes de me deixar"
+  },
+  {
+   "i": 54,
+   "n": 912,
+   "som": "",
+   "en": "Will feed my hungry heart",
+   "pt": "Alimenta o meu coração faminto"
+  },
+  {
+   "i": 55,
+   "n": 913,
+   "som": "",
+   "en": "Leave me one thing before we part…",
+   "pt": "Deixa-me algo antes de partir..."
+  },
+  {
+   "i": 56,
+   "n": 915,
+   "som": "",
+   "en": "When I'm alone",
+   "pt": "Quando eu estiver só"
+  },
+  {
+   "i": 57,
+   "n": 916,
+   "som": "",
+   "en": "With my fancies",
+   "pt": "Com minhas fantasias"
+  },
+  {
+   "i": 58,
+   "n": 917,
+   "som": "",
+   "en": "I'lllll be with yoooou",
+   "pt": "Eu vooooou estar com você"
+  },
+  {
+   "i": 59,
+   "n": 918,
+   "som": "",
+   "en": "Weaving ro-mances",
+   "pt": "Tecendo romances"
+  },
+  {
+   "i": 60,
+   "n": 919,
+   "som": "",
+   "en": "Making believe they're true",
+   "pt": "Fingindo que são reais"
+  },
+  {
+   "i": 61,
+   "n": 920,
+   "som": "",
+   "en": "Oh, give me your lips for just a moment",
+   "pt": "Ah, me dê seus lábios só por um momento"
+  },
+  {
+   "i": 62,
+   "n": 921,
+   "som": "",
+   "en": "And my imagination will make that moment live…",
+   "pt": "E a minha imaginação fará esse momento viver..."
+  },
+  {
+   "i": 63,
+   "n": 923,
+   "som": "",
+   "en": "Give me what you alone can give",
+   "pt": "Me dê o que só você pode me dar"
+  },
+  {
+   "i": 64,
+   "n": 925,
+   "som": "",
+   "en": "::Mouth Trumpet::",
+   "pt": "::Trompete de boca::"
+  },
+  {
+   "i": 65,
+   "n": 930,
+   "som": "",
+   "en": "I'll… be with yoooou",
+   "pt": "Eu... vou estar com vooooocê"
+  },
+  {
+   "i": 66,
+   "n": 933,
+   "som": "",
+   "en": "Ohhhh",
+   "pt": "Ohhhh"
+  },
+  {
+   "i": 67,
+   "n": 935,
+   "som": "",
+   "en": "lips for just a moment",
+   "pt": "lábios só por um momento"
+  },
+  {
+   "i": 68,
+   "n": 937,
+   "som": "",
+   "en": "Will make that moment live",
+   "pt": "Farão esse momento viver"
+  },
+  {
+   "i": 69,
+   "n": 941,
+   "som": "",
+   "en": "",
+   "pt": ""
+  }
+ ]
+}

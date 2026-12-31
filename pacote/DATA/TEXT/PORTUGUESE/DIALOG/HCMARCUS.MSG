@@ -1,0 +1,435 @@
+{100}{}{Você vê um mutante velho e parrudo.}
+{101}{}{Você vê Marcus, o Mutante, xerife de Broken Hills.}
+{102}{}{Você vê um mutante velho e parrudo, com ar cansado no rosto. Ele ainda parece vigoroso e durão.}
+
+# node 1
+{103}{mcs1a}{Ora, mas que diabo. Faz muito, muito tempo que eu não vejo uma roupa dessas. Me traz lembranças.}
+{104}{mcs1b}{O que você quer, humano?}
+{105}{mcs1c}{Mais alguma coisa?}
+{106}{}{Fei.}
+{107}{}{Quem é você?}
+{108}{}{Qual é a história deste lugar?}
+{109}{}{Por que vocês, mutantes, não estão me atacando?}
+{110}{}{Quais são as novidades?}
+{111}{}{Tenho uma coisa para contar.}
+{112}{}{Quer viajar comigo?}
+{113}{}{Tchau.}
+
+{114}{mcs3}{É, eu sou um mutante feio. Também mando neste lugar. Algum problema com isso?}
+{115}{}{Ã-hã!}
+{116}{}{Nã.}
+
+{117}{mcs4}{Quer brigar comigo?}
+{118}{}{Ã-hã!}
+{119}{}{Nã.}
+
+{120}{mcs5}{Manda o seu melhor golpe, humano.}
+
+{121}{mcs6a}{Ótimo.}
+{122}{mcs6b}{Fica na linha que você não arruma encrenca.}
+{123}{}{Hã?}
+
+{124}{mcs7}{Meu nome é Marcus. Ajudei a construir o lugar. Agora sou o xerife.}
+{125}{}{Você ajudou a construir este lugar? Isso deve ter sido há muito tempo...}
+{126}{}{Papo furado. Como você poderia estar vivo há tanto tempo?}
+{127}{}{Tchau.}
+
+{128}{mcs8}{É uma longa história. Quer a versão curta ou a história toda?}
+{129}{}{Quero a versão curta.}
+{130}{}{Ora, não tenho tanta pressa. Quero ouvir tudo.}
+{131}{}{Nenhuma das duas. Tenho outras perguntas.}
+{132}{}{Nenhuma das duas. Até.}
+
+{133}{mcs9}{Certo. Eu e um humano chamado Jacob construímos este lugar em volta daquele banco velho, faz uns sessenta anos. Qualquer um é bem-vindo aqui, desde que não perturbe a paz.}
+{134}{}{Ótimo. Tenho outras perguntas.}
+{135}{}{Muito justo. Tchau.}
+
+{136}{mcs10}{Certo... Depois que o Mestre e os Tanques foram destruídos, eu andei por aí um tempo. Não tinha pra onde ir. Um dia, um idiota de Armadura Potente me atacou.}
+{137}{}{Sério?}
+
+{138}{mcs11}{Era o Jacob, da Irmandade do Aço. Tinha feito um juramento qualquer de acabar com os mutantes. A gente se atracou por um bom tempo, acho que um dia ou dois. Até que a gente simplesmente começou a rir. Qual era o sentido daquilo?}
+{139}{}{E depois?}
+
+{140}{mcs12}{Viramos amigos. Pegamos a estrada juntos. Aí outras pessoas começaram a seguir a gente. Acho que pensaram que, se não ficassem em segurança com um mutante e um Cavaleiro do Aço, não iam ficar seguras nunca. }
+{141}{}{Então vocês se instalaram aqui. Por quê?}
+
+{142}{mcs13}{Mina de urânio. Eu sabia, por uns mapas antigos, que tinha uma por aqui. Hoje qualquer um é bem-vindo, desde que se comporte. Os outros podem não dar muita coisa por nós, mas ninguém é mais livre do que a gente. É isso aí.}
+{143}{}{Espera... você era amigo de um cara da Irmandade?}
+{144}{}{O quê, vocês não matam mais humanos?}
+{145}{}{Valeu. E lá vou eu. Tchau.}
+
+{146}{mcs14}{Ah, de que buraco você saiu? Mutantes e normais fizeram as pazes faz muito tempo.}
+{147}{}{Sou de uma aldeia fundada pelo Habitante do Refúgio original.}
+{148}{}{De uma aldeia a noroeste.}
+{149}{}{Ah. Engano meu. Bom, valeu. Tchau.}
+
+{150}{mcs15a}{Novidades... novidades...}
+{151}{mcs15b}{Bom, ando meio preocupado com um dos nossos caras da caravana. O Chad. Pode ser que ele esteja desviando dinheiro. Topa investigar o sujeito pra mim?}
+{152}{}{O que eu ganho com isso?}
+{153}{}{Claro. Deixa comigo.}
+{154}{}{Estou meio sem tempo.}
+{155}{}{Tem mais alguma coisa?}
+
+{156}{mcs16}{A minha gratidão eterna. Certo?}
+{157}{}{Para mim está ótimo.}
+{158}{}{Nada feito. Quero alguma coisa em troca.}
+{159}{}{Que tal mais umas perguntas enquanto penso no assunto?}
+{160}{}{Vou pensar no assunto. Tchau.}
+
+{161}{mcs17}{Isso não tá bom pra você? Então cai fora.}
+{162}{}{Tchau.}
+
+{163}{mcs18}{Tô com um probleminha na mina. Se quiser ajudar a resolver, vai falar com o Zaius, o capataz da mina.}
+{164}{}{Onde posso encontrar ele?}
+{165}{}{Tem mais alguma coisa?}
+{166}{}{Tenho outras perguntas.}
+{167}{}{Quem sabe mais tarde. Tchau.}
+
+{168}{mcs19}{Geralmente na mina. Às vezes no saloon.}
+{169}{}{Tem mais alguma coisa?}
+{170}{}{Tenho outras perguntas.}
+{171}{}{Tchau.}
+
+{172}{mcs20}{Alguém tirou dois lunáticos da cadeia, lá no Banco. Ache os dois. Me avise que eu soco eles lá dentro de novo.}
+{173}{}{Tem mais alguma coisa?}
+{174}{}{Tenho outras perguntas.}
+{175}{}{Tchau.}
+
+{176}{mcs21}{O que você quer, exatamente? Tá bom. Tem um pessoal nosso desaparecido. Ninguém faz ideia do que aconteceu. Ache essa gente e leve $500.}
+{177}{}{Faço de graça.}
+{178}{}{$500? Está ótimo.}
+{179}{}{Não tenho tempo.}
+{180}{}{Tenho outras perguntas.}
+{181}{}{Tchau.}
+
+{182}{mcs22}{Ótimo. Me avise quando achar alguma coisa, certo?}
+{183}{}{Claro. Tenho outras perguntas.}
+{184}{}{Pode deixar. Tchau.}
+
+{185}{mcs23}{É? O que foi?}
+{186}{}{Você queria que eu achasse os desaparecidos. Descobri uns túneis debaixo da cidade. Talvez eles estejam lá.}
+{187}{}{Achei os desaparecidos. Estão em uns túneis debaixo da cidade.}
+{188}{}{Sabe os dois presos que fugiram? Estão mancomunados com Jacob e Aileen. Estão escondidos perto da Farmácia do Jacob.}
+{189}{}{Jacob e Aileen me pediram para tirar duas pessoas da cadeia. Acho que eles têm um plano para fazer isso.}
+{190}{}{Jacob e Aileen querem que eu exploda a mina. Achei que você gostaria de saber.}
+{191}{}{Um cientista da NRC quer testar um narco experimental que vai exterminar os mutantes. Cuidado com o que você come e bebe.}
+{192}{}{Chad pegou $6000 do representante em Gecko. O representante estava reclamando do preço... disse que não parava de subir.}
+{193}{}{Chad ficou com uns $1000 do último carregamento de urânio. Ele está planejando se mandar da cidade.}
+{194}{}{Nada. Deixa pra lá.}
+
+{195}{mcs24}{Túneis debaixo da cidade? Acho que não é tão surpreendente, com as minas por perto. Você vai continuar procurando aquele pessoal, certo? }
+{196}{}{Certo.}
+
+{197}{mcs25a}{Estão mortos? Droga... Eu mesmo vou contar pras famílias. }
+{198}{mcs25b}{Aqui está a sua recompensa. $500. Obrigado pelo seu tempo.}
+{199}{mcs25c}{Ah, ei, eu sei que você disse que ia fazer isso de graça, mas aceite isto como o nosso agradecimento.}
+{200}{}{Claro.}
+
+{201}{mcs26}{Certo. Eu e os meus ajudantes cuidamos disso daqui pra frente... E obrigado. Eu não esqueço esse tipo de coisa.}
+{202}{}{Sem problema. Tchau.}
+
+{203}{mcs27}{O que é que esse povo tem contra mutantes? Vamos ficar de olho. Obrigado. A cidade te deve essa. E eu nunca esqueço esse tipo de coisa.}
+{204}{}{O prazer foi meu. Tchau.}
+
+{205}{mcs28}{Fique de olho nele, tá bem? Quero pegar ele com a mão na massa.}
+{206}{}{Sem problema.}
+
+{207}{mcs29}{Bom, nesse caso, é melhor a gente dar um jeito de impedir ele. Quer vir junto?}
+{208}{}{Claro.}
+{209}{}{Não, valeu.}
+
+{210}{mcs30}{Você quer que eu vá com você? Ah, que se dane, tô velho demais pra sossegar. A gente vai agora?}
+{211}{}{Sim.}
+{212}{}{Não, agora não.}
+
+{213}{mcs31}{Ah, tem coisa demais acontecendo agora. Quando a poeira baixar, aí pode ser que eu vá.}
+{214}{}{Claro. Tenho outras perguntas.}
+{215}{}{Tchau.}
+
+{216}{mcs32}{Pode apostar. O melhor amigo que eu já tive.}
+{217}{}{Ah, tá, você teria mergulhado ele nos Tanques como fez com todo mundo.}
+{218}{}{Tchau.}
+
+{219}{mcs33}{Ora, se não teria. Que baita mutante ele ia dar.}
+{220}{}{Acho que ele não ia gostar de ouvir você dizer isso.}
+{221}{}{Tchau.}
+
+{222}{mcs34}{[risos] A gente tinha essa discussão o tempo todo. [suspiro] Sinto falta daquele cabeça-dura.}
+{223}{}{E o ódio do Mestre pelos humanos?}
+{224}{}{Ainda acho que é um destino horrível.}
+{225}{}{Tchau.}
+
+{226}{mcs35}{Você tá falando de muito tempo atrás. O mundo seguiu em frente. Quer ouvir história antiga?}
+{227}{}{Com certeza.}
+{228}{}{Agora não. Mas quero fazer outras perguntas.}
+{229}{}{Agora não. Falo com você depois.}
+
+{230}{mcs36}{Certo. Olha, a gente nunca ODIOU de verdade os humanos. Só tinha um caminho melhor. Esses governos novos acham que têm todas as respostas. Blá, blá. Já passei por isso, já vi isso, e ganhei as cicatrizes.}
+{231}{}{E qual era o caminho melhor?}
+
+{232}{mcs37}{O Mestre queria elevar todo mundo ao nível dele, pra gente não brigar mais uns com os outros. Ele tinha certeza de que a gente não ia fazer isso por conta própria. Não ia conseguir. A gente tinha que ser forçado a evoluir.}
+{233}{}{Você concorda?}
+
+{234}{mcs38}{Enquanto o Jacob tava vivo, eu achava que o Mestre tava errado. Mas parece que, enquanto uns conseguem atender ao chamado e se elevar acima de tudo, a maioria só foge.}
+{235}{}{Então você acha que o Mestre estava certo?}
+
+{236}{mcs38a}{O Jacob ouviu o chamado e abraçou ele. O Habitante do Refúgio também. Mas não importa quantos se elevem, a massa sempre vai destruir eles, certo?}
+{237}{}{Talvez.}
+
+{238}{mcs39}{O Mestre só queria que todo mundo enxergasse com clareza. O Habitante do Refúgio acabou com esse sonho.}
+{239}{}{Parece que você admirava e odiava o Habitante do Refúgio ao mesmo tempo.}
+{240}{}{Você era humano. Como pode justificar o que o Mestre fez com você?}
+{241}{}{Então você acha que o plano do Mestre estava certo?}
+{242}{}{Eu descendo do Habitante do Refúgio original, sabia?}
+
+{243}{mcs40}{Você tem razão. Se todos os humanos lutassem desse jeito por aquilo em que acreditam, a gente nem teria precisado do plano do Mestre.}
+{244}{}{O Mestre queria escravizar a humanidade!}
+{245}{}{Jeito interessante de ver as coisas. Preciso ir.}
+
+{246}{mcs41}{Não se esqueça, eu conheci os envolvidos. Eles eram o melhor que a humanidade tinha pra oferecer. O seu povo vai contar a história de outro jeito, certo?}
+{247}{}{Ahn... talvez. Hum, tenho outras perguntas.}
+{248}{}{Errado!}
+
+{249}{mcs42}{O "Habitante do Refúgio original"? Você tá falando de quem matou o Mestre e destruiu os Tanques?}
+{250}{}{Hum... sim.}
+{251}{}{Isso mesmo. Vai fazer alguma coisa a respeito, seu mutante?}
+{252}{}{Nããão... é outra pessoa. Não sei do que você está falando.}
+
+{253}{mcs43}{Sem problema. Como eu disse, isso foi há muito tempo.}
+{254}{}{Não tenho medo de você.}
+{255}{}{Por que vocês odiavam os humanos naquela época?}
+
+{256}{mcs44}{Nem tem motivo pra ter, a não ser que você se meta comigo ou com alguém da minha cidade. Aja como gente civilizada, é só o que eu peço.}
+{257}{}{Vou me lembrar disso. Tenho outras perguntas.}
+{258}{}{Vou me lembrar disso. Tchau.}
+
+{259}{mcs45}{Vou deixar bem claro: nada vai acontecer aqui, a não ser que você comece. É só se comportar como gente civilizada enquanto estiver na minha cidade.}
+{260}{}{Ah, tá. Tenho outras perguntas.}
+{261}{}{Ah, tá. Tchau.}
+
+{262}{mcs46}{Minhas lembranças de quando eu era humano já não são tão claras como antes, mas eu lembro da mesquinharia, do ódio, da inveja... Prefiro ser mutante.}
+{263}{}{Então você acha que o plano do Mestre estava certo?}
+{264}{}{Hã. Assim você é bem mais feio. Tchau.}
+{265}{}{Então para você está tudo certo. Tchau.}
+
+{266}{mcs47}{Tinha falhas. A gente devia ter pegado só os melhores. Olha em volta. A maioria dos mutantes não tinha cabeça nem força de vontade pra aguentar o tranco. [suspiro] Se a gente tivesse escolhido melhor...}
+{267}{}{Então você teria mergulhado o Jacob? Ou o Habitante do Refúgio?}
+{268}{}{É, uma tragédia. Bom, até mais!}
+
+{269}{mcs48}{Se um dia você voltar pra lá, diga a eles que a guerra acabou. Já acabou faz muito tempo.}
+{270}{}{Hum. Está bem. Tenho outras perguntas.}
+{271}{}{Pode deixar. Tchau.}
+
+{272}{mcs49alt}{Obrigado pela ajuda. Podia ter dado encrenca. A gente pegou o estoque de armas deles e desarmou as bombas.}
+{273}{}{Ótimo! Tenho umas perguntas...}
+
+# Not using
+{274}{}{Ei, descobri uma coisa.}
+
+# Not using
+{275}{}{Não descobri nada.}
+
+# I'm leaving you responses
+{276}{mcs103a}{É gente demais. Já viajei o que tinha que viajar no meio de uma horda.}
+{277}{mcs103b}{Achei que você fosse gente boa. Não vou com você.}
+{278}{mcs103c}{Não vou com você agora. Sinto muito. [Ele te olha de cima a baixo com desgosto.]}
+{279}{}{Tudo bem. }
+
+# 104. Fear/Defeat Floats, are we using?
+{280}{}{Isso me deixa cagando de medo.}
+{281}{}{Pouca coisa nos Ermos me assusta... isso assusta.}
+
+# 105. Victory Floats, are we using?
+{282}{}{Se vai brigar comigo, você deve ser tão burro quanto parece.}
+{283}{}{Chutando uns traseiros... de novo.}
+{284}{}{Está quase fácil demais.}
+
+# 106. Combat Taunt Floats, are we using?
+{285}{}{Você não tem uns amigos para ajudar a equilibrar as coisas?}
+{286}{}{Já chega?}
+
+# 107. Skill use Success Confirm Float, are we using?
+{287}{}{Entendi. Só pra você saber.}
+
+# 108. Skill use Failure Confirm Float, are we using?
+{288}{}{Humpf. Tinha alguma coisa errada.}
+
+# 109. Rejoin Party, NEEDED. Waiting for Voc file.
+{289}{mcs109}{Me quer de volta agora?}
+{290}{}{Está bem.}
+{291}{}{Ainda não. Adeus.}
+
+# 110. NPC in party
+{292}{mcs110}{O que você quer?}
+{293}{}{Como você está se sentindo?}
+{294}{}{Trate dos seus ferimentos.}
+{295}{}{Preciso que você espere aqui até eu voltar.}
+{296}{}{Por enquanto é só.}
+
+# 111. Heal Yourself
+{297}{mcs111a}{Tô pronto.}
+{298}{mcs111b}{Não tenho nada que vá atrasar a gente.}
+{299}{mcs111c}{Tem alguma coisa aí que ajude?}
+{300}{mcs111d}{Talvez você deva dar uma olhada nisto.}
+{301}{}{Use suas perícias para se curar.}
+{302}{}{Deixa pra lá.}
+{303}{}{OK}
+
+# 112. Wait here
+{304}{mcs160}{Vou só ficar aqui apertando as presilhas do meu ombro.}
+{305}{}{Deixa pra lá.}
+{306}{}{OK}
+
+# Prases, Not using any but 2 and those are duplicated at the bottom
+# Lines 317 is now 20,000 and 315 is 20,001
+# Lines 307 through 348
+{307}{}{Norte.}
+{308}{}{Noroeste.}
+{309}{}{Oeste.}
+{310}{}{Sudoeste.}
+{311}{}{Sul.}
+{312}{}{Sudeste.}
+{313}{}{Leste.}
+{314}{}{Nordeste.}
+{315}{}{Não pergunte para mim. Não sei. }
+{316}{}{É.}
+{317}{}{Certo.}
+{318}{}{Não.}
+{319}{}{Por que está falando assim comigo?}
+{320}{}{Não é muito legal.}
+{321}{}{Valeu. }
+{322}{}{Isso é bom.}
+{323}{}{Isso não é nada bom.}
+{324}{}{Gostei disso. Muito. }
+{325}{}{Estou com um mau pressentimento.}
+{326}{}{Esse povo é pirado.}
+{327}{}{Não descobri nada.}
+{328}{}{Descobri uma coisa.}
+{329}{}{Tem alguém são por aqui?}
+{330}{}{Tem que haver outro jeito.}
+{331}{}{Venha comigo.}
+{332}{}{Tente isto.}
+{333}{}{Venha cá.}
+{334}{}{Achei uma coisa que você talvez queira ver.}
+{335}{}{Até onde dá para ver, é seguro acampar aqui.}
+{336}{}{Não é seguro acampar aqui.}
+{337}{}{Podemos descansar aqui.}
+{338}{}{Dei sorte.}
+{339}{}{Conserte isto, pode ser?}
+{340}{}{Ligue isto.}
+{341}{}{Este troço precisa ser destrancado.}
+{342}{}{Vai abrir isto?}
+{343}{}{Talvez seja bom voltar aqui mais tarde.}
+{344}{}{Não entendo.}
+{345}{}{Sei lá.}
+{346}{}{Ai.}
+{347}{}{Isso dói pra valer.}
+{348}{}{Isso não deve ter sido nada bom...}
+
+# Player responces leading to pregnancy
+{349}{}{Ahn... quando você disse "tomara que ela não engravide" no Cat's Paw, em New Reno, o que quis dizer?}
+
+# 113. Waiting for Vocs.
+{350}{mcs113}{Os seus pais não te explicaram isso?}
+{351}{}{Não, quer dizer, eu achava que vocês, mutantes, eram todos estéreis.}
+{352}{}{Deixa pra lá.}
+
+# 114. Waiting for Vocs.
+{353}{mcs114}{O quê? Onde diabos você ouviu isso?}
+{354}{}{Então... você NÃO é estéril?}
+{355}{}{Deixa pra lá.}
+
+# 116. Waiting for Vocs.
+{356}{mcs116}{Não. Bom, agora não. Depois do mergulho, leva uns anos pros fluidos voltarem a correr. Por quê?}
+{357}{}{Ah. Hã. Deixa pra lá.}
+
+# Exp description
+{360}{}{Você revelou a conspiração contra os mutantes de Broken Hills.}
+{361}{}{Marcus concordou em se juntar ao seu grupo.}
+
+# Additional Player responses
+{400}{}{Sobre os desaparecidos...}
+{410}{}{Sobre Jacob e Aileen...}
+{420}{}{Sobre Chad...}
+{430}{}{Sobre os presos que fugiram...}
+{440}{}{Sobre um cientista da NRC...}
+
+# Float, Pissed
+{500}{}{Você tem muita cara de pau de aparecer aqui de novo.}
+
+# Player additional responses
+{501}{}{Deixa pra lá. Posso perguntar uma coisa?}
+{502}{}{Deixa pra lá. Tchau.}
+
+# Marcus floats
+{600}{}{Não estou me sentindo muito bem, chefe.}
+{601}{}{Não faça isso.}
+{602}{}{Você não acha este lugar meio sinistro?}
+{603}{}{Espero que você tenha botas de cano bem alto... vamos entrar num mar de merda.}
+{604}{}{Não estou gostando nada da cara deste lugar.}
+{605}{}{Este osso quebrado não aguenta ranger muito mais antes de eu apagar, chefe.}
+{606}{}{Ahh, a humanidade.}
+{607}{}{Taí um belo exemplo de por que o Mestre tinha razão.}
+{608}{}{E vocês achando que os mutantes é que eram doentes.}
+{609}{}{Cuidado aqui, chefe. Esses caras parecem barra-pesada.}
+{610}{}{Cara... vocês, humanos, nunca param de me surpreender.}
+{611}{}{Espero que você saiba para onde estamos indo...}
+{612}{}{Vamos arrebentar esses caras, chefe.}
+{613}{}{São uns cuzões como esses que me tiram do sério.}
+{614}{}{Ahh, de volta ao lar.}
+{615}{}{Não se esqueça... ajudei a construir este lugar. Comporte-se.}
+{616}{}{É bom rever o velho lar.}
+{617}{}{Sempre odiei este lugar.}
+{618}{}{Quando a gente vai embora?}
+{619}{}{Vamos cair fora daqui.}
+{620}{}{Acho que não me querem aqui, chefia.}
+{621}{}{Então foi aqui que tudo começou, hein?}
+{622}{}{Que tal um pouco de cura por aqui, hein?}
+{623}{}{Quer brincar de buscar, cachorro?}
+{624}{}{Rola, cachorro! Finge de morto!}
+{625}{}{Ei, cachorro! Pega!}
+{626}{}{Ei, Lenny! Você já foi a Broken Hills?}
+{627}{}{Lenny! Vamos beber alguma coisa!}
+{628}{}{É bom ter mais um humano evoluído no grupo, Lenny.}
+{629}{}{Ei, Myron! Quer lutar?}
+{630}{}{Não se preocupe, Myronzinho. Eu cuido de você.}
+{631}{}{Olha só o cerebrão do Myron!}
+{632}{}{Fiuuu!!! Alguém acabou de soltar um pum?}
+{633}{}{[assobio] Daisy, daisy... [canta]}
+{634}{}{Cara, minha cueca entrou toda na bunda.}
+{635}{}{Na minha idade, é bom ir mais devagar de vez em quando.}
+{636}{}{Só olhando as nuvens...}
+{637}{}{Zzzzzzzzz.}
+{638}{}{Valeu, chefe.}
+{639}{}{Ahn... valeu, amizade.}
+{640}{}{Hum... valeu. Eu acho.}
+{641}{}{Valeu. Eu estava com sede.}
+{642}{}{Opa... Estou me sentindo meio esquisito.}
+{643}{}{Acho que Francis tinha razão sobre Jacob. Aquele desgraçado assassino não vai mais causar problema nesta cidade.}
+{644}{}{Você recebeu um fuzil de caça com mira telescópica.}
+# End of Floats
+
+# Marcus Dialog, in party response
+{1100}{mcs43alt}{Sem problema.}
+
+# Player responses
+{3000}{}{Vamos nessa.}
+{3100}{}{Então esquece que eu perguntei, babaca.}
+{3200}{}{Então deixa pra lá. Azar o seu.}
+{3300}{}{Que pena. Quem sabe mais tarde.}
+
+# Player responses, that should have been replaced by new party format. Keeping just to be safe
+{9999}{}{Eu queria fazer umas perguntas...}
+{10001}{}{Tome mais uns Stimpaks e se cure.}
+{10002}{}{Marcus, preciso que você espere aqui até eu voltar.}
+{10003}{}{Guarde a sua arma.}
+{10004}{}{Fique perto de mim.}
+{10005}{}{Não se afaste muito.}
+{10006}{}{A gente devia se espalhar um pouco.}
+{10100}{}{Vamos, Marcus. Hora de partir.}
+{10007}{}{Então vamos nessa.}
+
+
+# New Marcus dialog for new party structure, waiting for Vocs, from Phrases 81 and 79
+{20000}{mcs81b}{Certo.}
+{20001}{}{Heh. Sei usar quase qualquer arma pesada, tipo lança-foguetes ou Miniguns, e as armas de energia grandes. Não sou ruim com os punhos, e sou bom pra cacete com granadas. Não uso armadura. Não fazem do meu tamanho.}

@@ -1,0 +1,985 @@
+{
+ "arquivo": "DIALOG/OCGRUTHA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a large deathclaw. The creature is composed of rippling muscle, sharp teeth, and claws.",
+   "pt": "Você vê um Destroçador grande. A criatura é toda músculos ondulantes, dentes afiados e garras."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Gruthar, leader of the deathclaws.",
+   "pt": "Você vê Gruthar, líder dos Destroçadores."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see the most impressive deathclaw you could imagine. The creature must be unique among its\r\n kind.",
+   "pt": "Você vê o Destroçador mais impressionante que se possa imaginar. A criatura deve ser única entre os da sua espécie."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Do not fear me, human. I do not intend to harm you. I am Gruthar, leader of this deathclaw pack.\r\n Why have you come here?",
+   "pt": "Não me tema, ser humano. Não pretendo lhe fazer mal. Eu sou Gruthar, líder desta matilha de Destroçadores. Por que veio até aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Why have you come here?",
+   "pt": "Por que veio até aqui?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uh...",
+   "pt": "Ahn..."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "To kick your ass!",
+   "pt": "Pra chutar o seu traseiro!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "How is it possible that a deathclaw can talk... and so well?",
+   "pt": "Como é possível um Destroçador falar... e tão bem?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I want to know what happened to the people who once lived here.",
+   "pt": "Quero saber o que aconteceu com as pessoas que moravam aqui."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm looking for something called a GECK. I was told I could find one here.",
+   "pt": "Estou procurando uma coisa chamada G.E.C.K. Me disseram que eu podia encontrar um aqui."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I've been asked to eliminate a den of dangerous deathclaws...",
+   "pt": "Me pediram pra eliminar um ninho de Destroçadores perigosos..."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm investigating raids on the local brahmin ranches. Do you know anything about this?",
+   "pt": "Estou investigando os ataques aos ranchos de brahmin da região. Você sabe alguma coisa sobre isso?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I think I'll be leaving now.",
+   "pt": "Acho que vou embora agora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You are no idiot, human. I can see the truth of this in your eyes. Please do not try to deceive\r\n me. I have no patience for such games.",
+   "pt": "Você não é idiota, ser humano. Vejo essa verdade nos seus olhos. Por favor, não tente me enganar. Não tenho paciência para esse tipo de jogo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Very well. If you wish to be thought of as an idiot, then so be it. Return to me if you change\r\n your mind.",
+   "pt": "Muito bem. Se quer que pensem que você é idiota, que seja. Volte a falar comigo se mudar de ideia."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "My apologies. You seem to be intellectually challenged. You are no threat to me or the pack. You\r\n are welcome here, and may consider this place a safe haven from the outside world. Harm no one, stay\r\n out of trouble, and you will always be welcome here.",
+   "pt": "Minhas desculpas. Você parece ter limitações intelectuais. Não representa ameaça para mim nem para a matilha. É uma visita bem recebida aqui e pode considerar este lugar um refúgio seguro contra o mundo lá fora. Não machuque ninguém, não arrume problema, e as portas estarão sempre abertas para você."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Forgive me. I do not mean to be rude, but I do not see that this is relevant to our conversation.\r\n I can speak your tongue, I can read your written word. What more needs be said?",
+   "pt": "Perdoe-me. Não quero ser rude, mas não vejo a relevância disso para a nossa conversa. Sei falar a sua língua, sei ler a sua escrita. O que mais precisa ser dito?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendo."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I don't mean to pry, but surely you can understand my interest in this matter.",
+   "pt": "Não quero me intrometer, mas você certamente entende o meu interesse no assunto."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yeah, well, how about letting me decide what is or is not relevant?",
+   "pt": "Tá, e que tal deixar que eu decida o que é ou não é relevante?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Yes, I certainly can. Very well. If we part as friends, human, you should speak with Goris. He\r\n has more understanding in this matter than I. He can usually be found in the vault library.",
+   "pt": "Sim, certamente entendo. Muito bem. Se nos despedirmos como amigos, ser humano, você deve falar com Goris. Ele compreende esse assunto melhor do que eu. Normalmente pode ser encontrado na biblioteca do Refúgio."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Thank you. I look forward to meeting Goris.",
+   "pt": "Valeu. Quero muito conhecer o Goris."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I have no intention of adding a deathclaw to my list of friends. Bye!",
+   "pt": "Não tenho a menor intenção de botar um Destroçador na minha lista de amizades. Tchau!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "They are gone, human. We did not kill them and take their home. It is not our way to kill. I\r\n understand that you may not believe me, but I hope that you will judge me by my actions toward you and\r\n not out of fear or prejudice.",
+   "pt": "Eles se foram, ser humano. Nós não os matamos para tomar o lar deles. Matar não é o nosso costume. Entendo que talvez não acredite em mim, mas espero que me julgue pelas minhas ações para com você, e não por medo ou preconceito."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Hey, maybe you figure I can kick your ass?",
+   "pt": "Ei, e se você imaginar que eu consigo chutar o seu traseiro?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You seem to be an honorable being, Gruthar.",
+   "pt": "Você parece ser uma criatura honrada, Gruthar."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Yeah, I suppose.",
+   "pt": "É, acho que sim."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "A geck. Is that not a small lizard... no, wait... that is a gecko. I am sorry, but I do not know\r\n what a geck is, nor where it can be found.",
+   "pt": "Um G.E.C.K. Não é um pequeno lagarto... não, espere... isso é um gecko, uma lagartixa. Sinto muito, mas não sei o que é um G.E.C.K. nem onde possa ser encontrado."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Yes, I believe you mentioned this once before. I do not know what a geck is, nor where it can be\r\n found.",
+   "pt": "Sim, creio que já mencionou isso antes. Não sei o que é um G.E.C.K. nem onde possa ser encontrado."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Will you let me in to look for it?",
+   "pt": "Você me deixa entrar pra procurar?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Hey, that small lizard comment was really funny. That a relative of yours?",
+   "pt": "Ei, essa do lagartinho foi muito engraçada. É parente seu?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "It's obvious that talking to you is a waste of time. Good-bye.",
+   "pt": "Está na cara que conversar com você é perda de tempo. Adeus."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "To be honest with you, I'm not exactly sure what it is myself. Would it be all right with you if\r\n I looked for it?",
+   "pt": "Pra falar a verdade, nem eu sei direito o que é. Tudo bem pra você se eu procurar?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I am sorry, but I do not allow just anyone to wander these halls. I am responsible for the\r\n safety of all who live here and I must exercise caution. However, I will look for this geck, and if I\r\n find it, I will let you know.",
+   "pt": "Sinto muito, mas não permito que qualquer um ande por estes corredores. Sou responsável pela segurança de todos os que vivem aqui e devo ter cautela. No entanto, vou procurar esse G.E.C.K. e, se o encontrar, aviso você."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I am sorry, but I do not allow just anyone to wander these halls. I am responsible for the\r\n safety of all who live here and I must exercise caution.",
+   "pt": "Sinto muito, mas não permito que qualquer um ande por estes corredores. Sou responsável pela segurança de todos os que vivem aqui e devo ter cautela."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Look. It's not like you own the place. Maybe I'll look around whether you like it or not!",
+   "pt": "Olha. Até parece que você é dono do lugar. Talvez eu dê uma olhada, quer você goste ou não!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I understand, Gruthar, and I'll respect your wish for privacy.",
+   "pt": "Entendo, Gruthar, e vou respeitar o seu desejo de privacidade."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I can understand your concern. You don't know me well enough to trust me. What if I could help\r\n you out somehow, and in return you allow me to look around?",
+   "pt": "Entendo a sua preocupação. Você não me conhece o bastante pra confiar em mim. E se eu pudesse ajudar de algum jeito, e em troca você me deixasse dar uma olhada?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "(Gruthar stares at you intently for a moment.) You would be interested in helping us? Yes, I\r\n sense little evil in you. Very well, I shall place my trust in you.",
+   "pt": "(Gruthar olha fixamente para você por um momento.) Você teria interesse em nos ajudar? Sim, sinto pouca maldade em você. Muito bem, depositarei a minha confiança em você."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "(Gruthar stares at you intently for a moment.) I think not. I can sense the evil in you, human.\r\n I can not risk the lives of those I protect by taking a chance with you.",
+   "pt": "(Gruthar olha fixamente para você por um momento.) Creio que não. Sinto a maldade em você, ser humano. Não posso arriscar a vida daqueles que protejo dando uma chance a você."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Fine. I think a bullet lobotomy is a viable solution to my problem.",
+   "pt": "Ótimo. Acho que uma lobotomia a bala é uma solução viável pro meu problema."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Sorry you feel that way, Gruthar.",
+   "pt": "Pena que você pense assim, Gruthar."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I'll be leaving, then.",
+   "pt": "Então eu vou embora."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "There are many machines here, machines built by humans. Deathclaw hands can not use these\r\n machines. However, there is one machine that understands questions. I ask it to run the other machines\r\n and it obeys. This machine no longer listens. It will no longer run the other machines. We are running\r\n out of food and water. I have ordered raids on the human lands so that we may survive. I am not proud\r\n of this and I would put an end to it. If you repair this machine, I will be able to feed my people once\r\n again. I will gladly stop the raids. Will you agree to this?",
+   "pt": "Há muitas máquinas aqui, máquinas construídas por humanos. Mãos de Destroçador não conseguem usá-las. No entanto, há uma máquina que entende perguntas. Eu peço que ela opere as outras máquinas e ela obedece. Essa máquina não escuta mais. Não opera mais as outras. Estamos ficando sem comida e sem água. Ordenei ataques às terras humanas para que possamos sobreviver. Não me orgulho disso e quero pôr um fim. Se consertar essa máquina, poderei voltar a alimentar o meu povo. Com prazer interromperei os ataques. Você concorda?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Sorry, I have no idea how to fix such a thing.",
+   "pt": "Foi mal, não faço ideia de como consertar uma coisa dessas."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I'm no tech, but I can give it a try.",
+   "pt": "Não sou especialista em tecnologia, mas posso tentar."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Hmm... sounds like the voice recognition module has gone bad on you. Let's go take a look.",
+   "pt": "Hmm... pelo jeito o módulo de reconhecimento de voz pifou. Vamos dar uma olhada."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I've changed my mind. I'll have to think about this some more.",
+   "pt": "Mudei de ideia. Vou ter que pensar um pouco mais."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I will do what I can for you.",
+   "pt": "Vou fazer o que puder por você."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I refuse to help deathclaws.",
+   "pt": "Eu me recuso a ajudar Destroçadores."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Thank you. The machine is in the vault control center on the third level. If you can repair it,\r\n please do so. I am placing my trust in you. Please do not betray it.  You are welcome here.",
+   "pt": "Obrigado. A máquina está no centro de controle do Refúgio, no terceiro nível. Se puder consertá-la, por favor, faça isso. Estou depositando a minha confiança em você. Por favor, não a traia. Você é uma visita bem recebida aqui."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I won't let you down, Gruthar. You have my word on that.",
+   "pt": "Não vou decepcionar você, Gruthar. Dou a minha palavra."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Thanks. I'll get on it.",
+   "pt": "Valeu. Vou cuidar disso."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "There really is one born every minute...",
+   "pt": "Realmente nasce um a cada minuto..."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I see... Well, deathclaws are dangerous by nature and great care must be taken when encountering\r\n them in the wild. However, I am certain that you have noticed that we are an exception. My pack poses\r\n no threat to you or your human communities. We have evolved beyond our base cousins and wish simply to\r\n be left alone.",
+   "pt": "Entendo... Bem, os Destroçadores são perigosos por natureza, e é preciso muito cuidado ao encontrá-los na natureza. No entanto, tenho certeza de que você percebeu que somos uma exceção. A minha matilha não representa ameaça para você nem para as comunidades humanas. Evoluímos além dos nossos primos inferiores e desejamos apenas ser deixados em paz."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Uh... yeah.",
+   "pt": "Ahn... é."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Your heightened intellect could make you even more of a threat than the average deathclaw,\r\n Gruthar.",
+   "pt": "O seu intelecto elevado pode tornar você uma ameaça ainda maior que um Destroçador comum, Gruthar."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I can see that you are not the savage killers that deathclaws are known to be.",
+   "pt": "Dá pra ver que vocês não são os assassinos selvagens que os Destroçadores têm fama de ser."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I have spent many sleepless nights, deep in thought, pondering just such issues. I have finally\r\n come to the conclusion that the burdens and responsibilities associated with the gift of intelligence\r\n are countless. There are only two choices available to any thinking being. Either accept life as it\r\n comes and make the best of it for yourself and others, or simply cease to be. I have chosen to accept\r\n the challenges of life. If this makes me a threat to humankind, then I pity the small mind that finds\r\n it so...",
+   "pt": "Passei muitas noites em claro, em profunda reflexão, ponderando exatamente essas questões. Cheguei enfim à conclusão de que os fardos e as responsabilidades associados ao dom da inteligência são incontáveis. Só há duas escolhas disponíveis a qualquer ser pensante. Ou aceita a vida como ela vem e tira dela o melhor para si e para os outros, ou simplesmente deixa de existir. Eu escolhi aceitar os desafios da vida. Se isso faz de mim uma ameaça para a humanidade, então tenho pena da mente pequena que pensa assim..."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Yes, well... I may have a small mind but I also have a BIG weapon.",
+   "pt": "É, bem... posso até ter uma mente pequena, mas também tenho uma arma GRANDE."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I couldn't agree with you more. I don't think you're a threat, Gruthar.",
+   "pt": "Concordo plenamente. Não acho que você seja uma ameaça, Gruthar."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Uh... yeah. What you said.",
+   "pt": "Ahn... é. O que você disse."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "(Gruthar pauses and seems to be carefully considering his response to you) I am sorry to say\r\n that I ordered the raids on the human lands. I am responsible for the lives of many here. We are\r\n running out of food, water, and other supplies. Until I can get the situation corrected, I need to take\r\n what I, a deathclaw, can not ask humans for.",
+   "pt": "(Gruthar faz uma pausa e parece considerar cuidadosamente a resposta) Lamento dizer que fui eu quem ordenou os ataques às terras humanas. Sou responsável pela vida de muitos aqui. Estamos ficando sem comida, água e outros suprimentos. Até que eu consiga corrigir a situação, preciso tomar aquilo que eu, um Destroçador, não posso pedir aos humanos."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Well, now that I know the source of the raids, I'll just eliminate it!",
+   "pt": "Bom, agora que sei a origem dos ataques, é só eliminá-la!"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm sorry to hear that. Is there some way that I may be able to help you so that you can stop\r\n the raids?",
+   "pt": "Sinto muito por isso. Tem algum jeito de eu ajudar pra você poder parar os ataques?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I've heard enough for now. I need some time to think.",
+   "pt": "Já ouvi o bastante por ora. Preciso de um tempo pra pensar."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I see...",
+   "pt": "Entendo..."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I am displeased with your decision but I accept it. You may leave, but please return if you\r\n reconsider.",
+   "pt": "A sua decisão me desagrada, mas eu a aceito. Pode ir, mas volte se reconsiderar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Done.",
+   "pt": "Feito."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Hello",
+   "pt": "Olá"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "No. I'll get to it, though.",
+   "pt": "Não. Mas vou cuidar disso."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I'm sorry, Gruthar. The voice module has gone bad. I'll have to go get one.",
+   "pt": "Sinto muito, Gruthar. O módulo de voz pifou. Vou ter que arranjar outro."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "I do not understand the workings of such things but I trust you,",
+   "pt": "Não entendo como essas coisas funcionam, mas confio em você,"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Done.",
+   "pt": "Feito."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I shall return, you have my word.",
+   "pt": "Eu volto, dou a minha palavra."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Hello",
+   "pt": "Olá"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "No, I'm still looking.",
+   "pt": "Não, ainda estou procurando."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Yes, and here it is!",
+   "pt": "Sim, e aqui está!"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "You have restored my faith in humans. I thank you for all that you have done for the pack. Is\r\n there something that I can do for you in return?",
+   "pt": "Você restaurou a minha fé nos humanos. Agradeço por tudo o que fez pela matilha. Há algo que eu possa fazer por você em troca?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "You said you would let me know if you found a geck here. Did you locate one?",
+   "pt": "Você disse que me avisaria se achasse um G.E.C.K. aqui. Achou algum?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Yes, I am looking for a geck. I have been told that I could find it here. Do you know where it\r\n is?",
+   "pt": "Sim, estou procurando um G.E.C.K. Me disseram que eu podia achar um aqui. Sabe onde está?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "No, thank you. I have everything that I need.",
+   "pt": "Não, valeu. Tenho tudo de que preciso."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Yes, there was a geck in the vault storage room. It is yours with many thanks.",
+   "pt": "Sim, havia um G.E.C.K. no depósito do Refúgio. É seu, com os nossos agradecimentos."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Yes, there was a geck in the vault storage room. However, it is missing. I am sorry\r\n that I can not give it to you as a reward for all your generous help.",
+   "pt": "Sim, havia um G.E.C.K. no depósito do Refúgio. No entanto, ele sumiu. Lamento não poder entregá-lo como recompensa por toda a sua generosa ajuda."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Uh... that's okay. I'll try to locate one elsewhere.",
+   "pt": "Ahn... tudo bem. Vou tentar achar um em outro lugar."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Hello again, human. I hope that you do not intend to play the fool with me.",
+   "pt": "Olá de novo, ser humano. Espero que não pretenda se fazer de idiota comigo."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "I want to apologize and start over, Gruthar.",
+   "pt": "Quero pedir desculpas e começar de novo, Gruthar."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Sorry, I gotta go.",
+   "pt": "Foi mal, tenho que ir."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Uh, me sorry.",
+   "pt": "Ahn, mim desculpa."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Greetings, human. Have you reconsidered? Will you help me?",
+   "pt": "Saudações, ser humano. Você reconsiderou? Vai me ajudar?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Hell, no. I just wanted to listen to you butcher the language some more.",
+   "pt": "Nem ferrando. Eu só queria ouvir você assassinar o idioma mais um pouco."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "No, I don't think so.",
+   "pt": "Não, acho que não."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Yes, Gruthar. I will help you.",
+   "pt": "Sim, Gruthar. Vou ajudar você."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Greetings, friend. Have you examined the machine yet?",
+   "pt": "Saudações, visitante. Já examinou a máquina?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Not yet, but I'll get on it.",
+   "pt": "Ainda não, mas vou cuidar disso."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Hello, my friend. You have saved the pack and we thank you.",
+   "pt": "Olá, visitante. Você salvou a matilha e nós agradecemos."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Die, treacherous human!",
+   "pt": "Morra, ser humano traiçoeiro!"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I have no quarrel with you, human, and I do not want one. I am trying to deal with you civilly.\r\n Please return the favor!",
+   "pt": "Não tenho desavença com você, ser humano, nem quero ter. Estou tentando tratar você com civilidade. Por favor, retribua o favor!"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "All right, let's talk then.",
+   "pt": "Tá bom, então vamos conversar."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "You're a deathclaw and that means a death sentence... for you, that is!",
+   "pt": "Você é um Destroçador, e isso significa sentença de morte... pra você, no caso!"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "I'm sorry, Gruthar. Let's talk.",
+   "pt": "Desculpa, Gruthar. Vamos conversar."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Whatever. I'm gone",
+   "pt": "Tanto faz. Fui"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "No. I am leader here, so I decide. If you do not like this, you can return to your human lands!",
+   "pt": "Não. Eu sou o líder aqui, portanto eu decido. Se não gosta disso, pode voltar para as suas terras humanas!"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Blow me!",
+   "pt": "Vai se catar!"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "OK, I'll be going now.",
+   "pt": "OK, já vou indo."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Of course, Gruthar. I forgot myself for a moment.",
+   "pt": "Claro, Gruthar. Por um momento eu me esqueci do meu lugar."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "I assure you that I was not trying to be funny or toy with you. Please excuse me if I gave you\r\n that impression. I would help you if I could.",
+   "pt": "Garanto que não estava tentando fazer graça nem brincar com você. Por favor, me desculpe se dei essa impressão. Eu ajudaria se pudesse."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Well, thanks.",
+   "pt": "Bom, valeu."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "I'm sorry, I didn't mean to smart off like that.",
+   "pt": "Desculpa, não foi pra fazer graça."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Give up the civilized act, bud. It don't work with me.",
+   "pt": "Corta essa de civilizado, parceiro. Comigo não cola."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "(Gruthar emits a guttural series of growls) I may not own this place, human, but it is my home\r\n and the home of others who rely on me for their protection. Do not push me to the point that either of\r\n us will regret it!",
+   "pt": "(Gruthar emite uma série de rosnados guturais) Posso não ser dono deste lugar, ser humano, mas é o meu lar e o lar de outros que contam comigo para protegê-los. Não me leve ao ponto em que um de nós vai se arrepender!"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "I'm sorry; I've been impolite and overstepped my bounds.",
+   "pt": "Desculpa; fui sem educação e passei dos limites."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Screw you and everyone who looks like you!",
+   "pt": "Vai se ferrar, você e todo mundo que se parece com você!"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Whoa! I'm outta here.",
+   "pt": "Opa! Tô caindo fora."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Thank you. Please go to the control room and replace the module.",
+   "pt": "Obrigado. Por favor, vá à sala de controle e substitua o módulo."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Consider it done!",
+   "pt": "Pode considerar feito!"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "You are not welcome here at this time. You may leave.",
+   "pt": "Sua presença não é bem-vinda aqui neste momento. Pode ir embora."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Good-bye",
+   "pt": "Adeus"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Good-bye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Done.",
+   "pt": "Feito."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Apology accepted, human. Have a nice day!",
+   "pt": "Desculpas aceitas, ser humano. Tenha um bom dia!"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Done.",
+   "pt": "Feito."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": ". Have you examined the machine?",
+   "pt": ". Você examinou a máquina?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": ". I will wait for your return.",
+   "pt": ". Vou aguardar o seu retorno."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": ". Have you found the part to fix the machine?",
+   "pt": ". Você encontrou a peça para consertar a máquina?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Uh, okay.",
+   "pt": "Ahn, tá bom."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "I hope you are enjoying your stay.",
+   "pt": "Espero que esteja aproveitando a estadia."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Unfortunately, it had to come to this. I allowed him to stay unharmed as long as he presented no threat to the pack. He chose his path. I hope you understand.",
+   "pt": "Infelizmente, teve que chegar a este ponto. Deixei que ele ficasse, ileso, enquanto não representasse ameaça para a matilha. Ele escolheu o próprio caminho. Espero que entenda."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "You bad.",
+   "pt": "Você mau."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "I understand, Gruthar.",
+   "pt": "Entendo, Gruthar."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "Yes. Matt no good.",
+   "pt": "Sim. Matt não bom."
+  }
+ ]
+}

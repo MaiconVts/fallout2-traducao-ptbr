@@ -1,0 +1,670 @@
+{
+ "arquivo": "DIALOG/HCCHEM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a chemistry set.",
+   "pt": "Você vê um kit de química."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Li’l Chemist.",
+   "pt": "Você vê um Pequeno Químico."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a Li’l Chemist, a chemistry set that allows you create interesting concoctions.",
+   "pt": "Você vê um Pequeno Químico, um kit de química que permite criar misturas interessantes."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Where do you want to start? You have four liquids in vials: Red, blue, yellow, and clear.",
+   "pt": "Por onde quer começar? Há quatro líquidos em frascos: vermelho, azul, amarelo e transparente."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Red.",
+   "pt": "Vermelho."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Blue.",
+   "pt": "Azul."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yellow.",
+   "pt": "Amarelo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Clear.",
+   "pt": "Transparente."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Make nothing.",
+   "pt": "Não fazer nada."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You select the red. What do you want to mix it with?",
+   "pt": "Você escolhe o vermelho. Com o que quer misturar?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Blue. This will make Purple.",
+   "pt": "Azul. Isto vai dar Roxo."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Yellow. This will make Orange.",
+   "pt": "Amarelo. Isto vai dar Laranja."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Clear. This will make Red.",
+   "pt": "Transparente. Isto vai dar Vermelho."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Blue. This, you know, will make jet, an habit-forming amphetamine-like chem… if you get the correct\r\n dosages.",
+   "pt": "Azul. Isto, você sabe, vai dar Jet, um narco viciante parecido com anfetamina... se as doses estiverem certas."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Yellow. Your scientific mind realizes this will, if successfully mixed, make hydrochloric acid.",
+   "pt": "Amarelo. A sua mente científica percebe que isto, se bem misturado, vai dar ácido clorídrico."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Clear. Your trained eye knows that this will make a powerful vitamin… but only if you measure\r\n the correct amounts.",
+   "pt": "Transparente. Seu olho treinado sabe que isto vai dar uma vitamina poderosa... mas só se você medir as quantidades certas."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Stop now.",
+   "pt": "Parar agora."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You select the blue. What do you want to mix it with?",
+   "pt": "Você escolhe o azul. Com o que quer misturar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Red. This will make Purple.",
+   "pt": "Vermelho. Isto vai dar Roxo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Yellow. This will make Green.",
+   "pt": "Amarelo. Isto vai dar Verde."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Clear. This will make Blue.",
+   "pt": "Transparente. Isto vai dar Azul."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Red. This, you know, will make jet, an habit-forming amphetamine-like chem… if you get the correct\r\n dosages.",
+   "pt": "Vermelho. Isto, você sabe, vai dar Jet, um narco viciante parecido com anfetamina... se as doses estiverem certas."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Yellow. Before you mix it, you calculate the solution in your head. You know that it will make\r\n nitroglycerine, an explosive.",
+   "pt": "Amarelo. Antes de misturar, você calcula a solução de cabeça. Sabe que vai dar nitroglicerina, um explosivo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Clear. This will make a toxic chemical that is good for nothing but mimicking the effects of\r\n radiation.",
+   "pt": "Transparente. Isto vai dar um produto tóxico que não serve pra nada além de imitar os efeitos da radiação."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Stop now.",
+   "pt": "Parar agora."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You select the yellow. What do you want to mix it with?",
+   "pt": "Você escolhe o amarelo. Com o que quer misturar?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Blue. This will make Green.",
+   "pt": "Azul. Isto vai dar Verde."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Red. This will make Orange.",
+   "pt": "Vermelho. Isto vai dar Laranja."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Clear. This will make Yellow.",
+   "pt": "Transparente. Isto vai dar Amarelo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Blue. Before you mix it, you calculate the solution in your head. You know that it will make\r\n nitroglycerine, an explosive.",
+   "pt": "Azul. Antes de misturar, você calcula a solução de cabeça. Sabe que vai dar nitroglicerina, um explosivo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yellow. Your scientific eye realizes this will, if successfully mixed, make hydrochloric acid.",
+   "pt": "Amarelo. O seu olho científico percebe que isto, se bem misturado, vai dar ácido clorídrico."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Clear. You know that this will create a weak poison if you continue. ",
+   "pt": "Transparente. Você sabe que isto vai dar um veneno fraco se continuar. "
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Stop now.",
+   "pt": "Parar agora."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You select the clear liquid. What do you want to mix it with?",
+   "pt": "Você escolhe o líquido transparente. Com o que quer misturar?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Blue, to make blue.",
+   "pt": "Azul, para dar azul."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Red, to make red.",
+   "pt": "Vermelho, para dar vermelho."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yellow, to make yellow.",
+   "pt": "Amarelo, para dar amarelo."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Yellow. You know that this will create a weak poison if you continue. ",
+   "pt": "Amarelo. Você sabe que isto vai dar um veneno fraco se continuar. "
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Blue. This will make a toxic chemical that is good for nothing but mimicking the effects of\r\n radiation.",
+   "pt": "Azul. Isto vai dar um produto tóxico que não serve pra nada além de imitar os efeitos da radiação."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Red. Your trained eye knows that this will make a powerful vitamin… but only if you measure\r\n the correct amounts.",
+   "pt": "Vermelho. Seu olho treinado sabe que isto vai dar uma vitamina poderosa... mas só se você medir as quantidades certas."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Stop now.",
+   "pt": "Parar agora."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You’ve managed to create an interesting purple liquid. What do you want to do with it?",
+   "pt": "Você conseguiu criar um líquido roxo interessante. O que quer fazer com ele?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Put it in my inventory.",
+   "pt": "Guardar no inventário."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Hmmm. An interesting orange color. What are you going to do with it?",
+   "pt": "Hmmm. Uma cor laranja interessante. O que vai fazer com isto?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Put it in my inventory.",
+   "pt": "Guardar no inventário."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "A strong red color. What now?",
+   "pt": "Uma cor vermelha forte. E agora?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Put it in my inventory.",
+   "pt": "Guardar no inventário."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "A sickly shade of green results. What now?",
+   "pt": "Saiu um tom doentio de verde. E agora?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Put it away.",
+   "pt": "Guardar."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "This is an interesting shade of blue. What are you going to do?",
+   "pt": "Um tom de azul interessante. O que você vai fazer?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Save it for later.",
+   "pt": "Guardar pra depois."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "This yellow looks like urine and smells worse. What are you gonna do?",
+   "pt": "Este amarelo parece urina e fede ainda mais. O que você vai fazer?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Save it. It might be useful.",
+   "pt": "Guardar. Pode ser útil."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Ahh, sweet success. You’ve manufactured jet. You could be very popular in New Reno with this.\r\n What are you going to do with it?",
+   "pt": "Ah, o doce sabor do sucesso. Você fabricou Jet. Com isto, você poderia fazer muita fama em New Reno. O que vai fazer com ele?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Save it to use on some unsuspecting sap.",
+   "pt": "Guardar pra usar em algum trouxa desavisado."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Uh oh! You’ve created some weird toxic fume! You catch a whiff of it and you’re out flat. You\r\n feel like shit.",
+   "pt": "Ih! Você criou um vapor tóxico esquisito! Uma fungada e você desaba. Você está se sentindo um lixo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "-done-",
+   "pt": "-pronto-"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "This stuff looks potent. What are you going to do with it?",
+   "pt": "Este negócio parece potente. O que vai fazer com ele?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Save it for later.",
+   "pt": "Guardar pra depois."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Oh no! You mixed it too strong! It eats through the bottle and onto your hand! Ouch!",
+   "pt": "Ah, não! Você misturou forte demais! Corroeu o frasco e chegou à sua mão! Ai!"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You’ve successfully created an explosive formula!",
+   "pt": "Você criou com sucesso uma fórmula explosiva!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Put it in my inventory.",
+   "pt": "Guardar no inventário."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "A jiggle here, a joggle there, and… uh-oh…BOOM!",
+   "pt": "Uma sacudida aqui, outra ali, e... ih... BUM!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Oh no! You idiot! You’ve just swallowed an explosive formula!",
+   "pt": "Ah, não! Que idiotice! Você acabou de engolir uma fórmula explosiva!"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "You feel a little funny. No, you feel a lot funny. In fact, you feel like your heart is\r\n speeding up and the world is slowing down and you don’t know what’s happening and can’t someone help\r\n you because you don’t know what this is oh no look out! AAAAAAH! YOU’RE FREAKING OUT!!!",
+   "pt": "Você está se sentindo meio estranho. Não, muito estranho. Na verdade, parece que o seu coração está disparando e o mundo está desacelerando e você não sabe o que está acontecendo e será que alguém pode ajudar porque você não sabe o que é isso ah não cuidado! AAAAAAH! VOCÊ ESTÁ SURTANDO!!!"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You grimace at the taste and then realize that it’s burning you all the way down. Ouch. OUCH.\r\n OUCH!! It’s breaking apart your insides! ",
+   "pt": "Você faz careta com o gosto e então percebe que ele está te queimando até lá embaixo. Ai. AI. AI!! Está destroçando as suas entranhas! "
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "It’s a little chalky, but you manage to choke it down. Oddly, you feel a little better now.",
+   "pt": "É meio arenoso, mas você consegue engolir. Curiosamente, agora se sente um pouco melhor."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Ahh, what the hell. Despite the looks of it, you down the nasty brew. You immediately begin\r\n spitting and gagging.  You’ve been irradiated!",
+   "pt": "Ah, que se dane. Apesar da aparência, você vira a beberagem nojenta. Na mesma hora começa a cuspir e engasgar. Você levou radiação!"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "-end-",
+   "pt": "-fim-"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Well… all right. Reminiscing of the things you drank as a child, you tilt the\r\n bottle back and let it flow. Your stomach knots up as the fluid hits it. You feel like you’ve just\r\n been stung by a radscorpion.",
+   "pt": "Bom... tudo bem. Lembrando das coisas que bebia na infância, você vira o frasco e deixa escorrer. O estômago se contorce quando o líquido chega. Parece que um escorpião radioativo acabou de te picar."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Hey, it looks like water, so it must be as good, huh? As soon as the stuff hits your throat,\r\n you realize you’ve made a mistake. This stuff BURNS. You’re in pain for a long, long time.",
+   "pt": "Ei, parece água, então deve ser tão bom quanto, né? Assim que o negócio bate na garganta, você percebe o erro. Isto QUEIMA. Você sofre por muito, muito tempo."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "A little of this, a little of that… wait a second… why is the bottle smoking… what’s going\r\n wrong? OH NO! The bottle explodes in your face!",
+   "pt": "Um pouco disto, um pouco daquilo... peraí... por que o frasco está soltando fumaça... o que está dando errado? AH, NÃO! O frasco explode na sua cara!"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "You mix the stuff together gleefully, hoping you’ve created the right mix of chemicals. Then\r\n you sit and wait for your payoff. And you wait. And you wait. The liquid turns to a dull, sludgy\r\n brown. It’s wasted.",
+   "pt": "Você mistura tudo com alegria, torcendo pra ter acertado a combinação de produtos. Aí senta e espera a recompensa. E espera. E espera. O líquido vira uma borra marrom sem graça. Desperdício."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "You’ve managed to create a potent vitamin. What do you want to do with it?",
+   "pt": "Você conseguiu criar uma vitamina potente. O que quer fazer com ela?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Save it for later.",
+   "pt": "Guardar pra depois."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "You’ve created a toxin! All right! What now?",
+   "pt": "Você criou uma toxina! Muito bem! E agora?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Save it for later.",
+   "pt": "Guardar pra depois."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "You have successfully created a formula that simulates the effects of radiation poisoning. What\r\n would you like to do with it?",
+   "pt": "Você criou com sucesso uma fórmula que simula os efeitos do envenenamento por radiação. O que gostaria de fazer com ela?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Drink it.",
+   "pt": "Beber."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Put it in my inventory.",
+   "pt": "Guardar no inventário."
+  }
+ ]
+}

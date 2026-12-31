@@ -1,0 +1,593 @@
+{
+ "arquivo": "DIALOG/DCSLVRUN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a big, primitive looking man.",
+   "pt": "Você vê um homem grande, de aparência primitiva."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This man looks fairly strong and alert.",
+   "pt": "Este homem parece bem forte e alerta."
+  },
+  {
+   "i": 2,
+   "n": 110,
+   "som": "",
+   "en": "You see a slender primitive woman.",
+   "pt": "Você vê uma mulher primitiva e esguia."
+  },
+  {
+   "i": 3,
+   "n": 111,
+   "som": "",
+   "en": "She seems strong despite her size.",
+   "pt": "Ela parece forte apesar do tamanho."
+  },
+  {
+   "i": 4,
+   "n": 120,
+   "som": "",
+   "en": "You see a strange looking man.",
+   "pt": "Você vê um homem de aparência estranha."
+  },
+  {
+   "i": 5,
+   "n": 121,
+   "som": "",
+   "en": "He seems to be awfully thin.",
+   "pt": "Ele parece magro demais."
+  },
+  {
+   "i": 6,
+   "n": 130,
+   "som": "",
+   "en": "You see a ragged looking man.",
+   "pt": "Você vê um homem maltrapilho."
+  },
+  {
+   "i": 7,
+   "n": 131,
+   "som": "",
+   "en": "This one looks fairly strong.",
+   "pt": "Este parece bem forte."
+  },
+  {
+   "i": 8,
+   "n": 140,
+   "som": "",
+   "en": "You see a man in tattered clothing.",
+   "pt": "Você vê um homem com a roupa em farrapos."
+  },
+  {
+   "i": 9,
+   "n": 141,
+   "som": "",
+   "en": "He movements suggest on with speed.",
+   "pt": "O jeito dele se mexer sugere que é veloz."
+  },
+  {
+   "i": 10,
+   "n": 150,
+   "som": "",
+   "en": "You see a very grimy woman.",
+   "pt": "Você vê uma mulher muito encardida."
+  },
+  {
+   "i": 11,
+   "n": 151,
+   "som": "",
+   "en": "She doesn't seem to have ever bathed.",
+   "pt": "Parece que ela nunca tomou banho."
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "You see a rather large woman.",
+   "pt": "Você vê uma mulher bem grande."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "She looks like strong fighter.",
+   "pt": "Ela parece boa de briga."
+  },
+  {
+   "i": 14,
+   "n": 170,
+   "som": "",
+   "en": "You see a scrawny looking woman.",
+   "pt": "Você vê uma mulher mirrada."
+  },
+  {
+   "i": 15,
+   "n": 171,
+   "som": "",
+   "en": "This one doesn't seem like much trouble.",
+   "pt": "Esta não parece que vai dar muito trabalho."
+  },
+  {
+   "i": 16,
+   "n": 200,
+   "som": "",
+   "en": "Die!",
+   "pt": "Morre!"
+  },
+  {
+   "i": 17,
+   "n": 201,
+   "som": "",
+   "en": "Where you at?",
+   "pt": "Cadê você?"
+  },
+  {
+   "i": 18,
+   "n": 202,
+   "som": "",
+   "en": "I'm gunna hurt you.",
+   "pt": "Eu vou te machucar!"
+  },
+  {
+   "i": 19,
+   "n": 210,
+   "som": "",
+   "en": "I'm going to get your for this!",
+   "pt": "Você vai pagar por isso!"
+  },
+  {
+   "i": 20,
+   "n": 211,
+   "som": "",
+   "en": "God damn slavers!",
+   "pt": "Malditos escravagistas!"
+  },
+  {
+   "i": 21,
+   "n": 212,
+   "som": "",
+   "en": "You'll pay for this!",
+   "pt": "Vocês vão pagar por isso!"
+  },
+  {
+   "i": 22,
+   "n": 220,
+   "som": "",
+   "en": "Leave alone!",
+   "pt": "Deixar em paz!"
+  },
+  {
+   "i": 23,
+   "n": 221,
+   "som": "",
+   "en": "Don't hurt!",
+   "pt": "Não machucar!"
+  },
+  {
+   "i": 24,
+   "n": 222,
+   "som": "",
+   "en": "No hurt you!",
+   "pt": "Não machucar você!"
+  },
+  {
+   "i": 25,
+   "n": 223,
+   "som": "",
+   "en": "I don't fight!",
+   "pt": "Eu não lutar!"
+  },
+  {
+   "i": 26,
+   "n": 230,
+   "som": "",
+   "en": "I recognize that tattoo!",
+   "pt": "Eu conheço essa tatuagem!"
+  },
+  {
+   "i": 27,
+   "n": 231,
+   "som": "",
+   "en": "No, please!",
+   "pt": "Não, por favor!"
+  },
+  {
+   "i": 28,
+   "n": 232,
+   "som": "",
+   "en": "Please don't kill me!",
+   "pt": "Por favor, não me mate!"
+  },
+  {
+   "i": 29,
+   "n": 233,
+   "som": "",
+   "en": "I won't fight; don't kill me!",
+   "pt": "Não vou lutar; não me mate!"
+  },
+  {
+   "i": 30,
+   "n": 234,
+   "som": "",
+   "en": "Please, I don't want to die!",
+   "pt": "Por favor, eu não quero morrer!"
+  },
+  {
+   "i": 31,
+   "n": 235,
+   "som": "",
+   "en": "You're slavers aren't you? Oh, god.",
+   "pt": "Vocês são escravagistas, não são? Ai, meu Deus."
+  },
+  {
+   "i": 32,
+   "n": 245,
+   "som": "",
+   "en": "Quiet! They near.",
+   "pt": "Quietos! Eles perto."
+  },
+  {
+   "i": 33,
+   "n": 246,
+   "som": "",
+   "en": "Kill bad men.",
+   "pt": "Matar homens maus."
+  },
+  {
+   "i": 34,
+   "n": 247,
+   "som": "",
+   "en": "No take family from me.",
+   "pt": "Não tirar família de mim."
+  },
+  {
+   "i": 35,
+   "n": 248,
+   "som": "",
+   "en": "I protect family.",
+   "pt": "Eu proteger família."
+  },
+  {
+   "i": 36,
+   "n": 249,
+   "som": "",
+   "en": "Must not find us.",
+   "pt": "Não poder achar a gente."
+  },
+  {
+   "i": 37,
+   "n": 250,
+   "som": "",
+   "en": "They bad people.",
+   "pt": "Eles gente ruim."
+  },
+  {
+   "i": 38,
+   "n": 260,
+   "som": "",
+   "en": "Slavers are coming. Everyone quiet.",
+   "pt": "Os escravagistas estão vindo. Silêncio, todo mundo."
+  },
+  {
+   "i": 39,
+   "n": 261,
+   "som": "",
+   "en": "Get ready; I think they're close now.",
+   "pt": "Preparem-se; acho que eles já estão perto."
+  },
+  {
+   "i": 40,
+   "n": 262,
+   "som": "",
+   "en": "I'm not going down without a fight.",
+   "pt": "Não vou cair sem lutar."
+  },
+  {
+   "i": 41,
+   "n": 263,
+   "som": "",
+   "en": "They'll never enslave us.",
+   "pt": "Eles nunca vão escravizar a gente."
+  },
+  {
+   "i": 42,
+   "n": 264,
+   "som": "",
+   "en": "Those slavers will pay for this.",
+   "pt": "Esses escravagistas vão pagar por isso."
+  },
+  {
+   "i": 43,
+   "n": 265,
+   "som": "",
+   "en": "No slaver's going to take my family.",
+   "pt": "Nenhum escravagista vai levar a minha família."
+  },
+  {
+   "i": 44,
+   "n": 270,
+   "som": "",
+   "en": "They no find me.",
+   "pt": "Eles não achar eu."
+  },
+  {
+   "i": 45,
+   "n": 271,
+   "som": "",
+   "en": "Must hide. Must hide.",
+   "pt": "Precisar esconder. Precisar esconder."
+  },
+  {
+   "i": 46,
+   "n": 272,
+   "som": "",
+   "en": "Why they want hurt.",
+   "pt": "Por que eles querer machucar."
+  },
+  {
+   "i": 47,
+   "n": 273,
+   "som": "",
+   "en": "Me scared.",
+   "pt": "Eu medo."
+  },
+  {
+   "i": 48,
+   "n": 274,
+   "som": "",
+   "en": "Me no fight.",
+   "pt": "Eu não lutar."
+  },
+  {
+   "i": 49,
+   "n": 275,
+   "som": "",
+   "en": "Me want live.",
+   "pt": "Eu querer viver."
+  },
+  {
+   "i": 50,
+   "n": 276,
+   "som": "",
+   "en": "No hurt family.",
+   "pt": "Não machucar família."
+  },
+  {
+   "i": 51,
+   "n": 280,
+   "som": "",
+   "en": "Oh, shit!",
+   "pt": "Ah, merda!"
+  },
+  {
+   "i": 52,
+   "n": 281,
+   "som": "",
+   "en": "Why are they doing this?",
+   "pt": "Por que estão fazendo isso?"
+  },
+  {
+   "i": 53,
+   "n": 282,
+   "som": "",
+   "en": "What about my family?",
+   "pt": "E a minha família?"
+  },
+  {
+   "i": 54,
+   "n": 283,
+   "som": "",
+   "en": "I don't want to die.",
+   "pt": "Eu não quero morrer."
+  },
+  {
+   "i": 55,
+   "n": 284,
+   "som": "",
+   "en": "I don't want to be a slave.",
+   "pt": "Eu não quero viver na escravidão."
+  },
+  {
+   "i": 56,
+   "n": 285,
+   "som": "",
+   "en": "I deserve better than this.",
+   "pt": "Eu mereço coisa melhor que isso."
+  },
+  {
+   "i": 57,
+   "n": 290,
+   "som": "",
+   "en": "You die now!",
+   "pt": "Você morrer agora!"
+  },
+  {
+   "i": 58,
+   "n": 291,
+   "som": "",
+   "en": "Me kill!",
+   "pt": "Eu matar!"
+  },
+  {
+   "i": 59,
+   "n": 292,
+   "som": "",
+   "en": "You no hurt family!",
+   "pt": "Você não machucar família!"
+  },
+  {
+   "i": 60,
+   "n": 293,
+   "som": "",
+   "en": "You no take family!",
+   "pt": "Você não levar família!"
+  },
+  {
+   "i": 61,
+   "n": 294,
+   "som": "",
+   "en": "I protect!",
+   "pt": "Eu proteger!"
+  },
+  {
+   "i": 62,
+   "n": 295,
+   "som": "",
+   "en": "I hurt you!",
+   "pt": "Eu machucar você!"
+  },
+  {
+   "i": 63,
+   "n": 296,
+   "som": "",
+   "en": "You pay!",
+   "pt": "Você pagar!"
+  },
+  {
+   "i": 64,
+   "n": 300,
+   "som": "",
+   "en": "You're not going to take my family, slaver!",
+   "pt": "Você não vai levar a minha família, escravagista!"
+  },
+  {
+   "i": 65,
+   "n": 301,
+   "som": "",
+   "en": "Die, slaving scum!",
+   "pt": "Morra, escravagista imundo!"
+  },
+  {
+   "i": 66,
+   "n": 302,
+   "som": "",
+   "en": "You'll pay, you bastard!",
+   "pt": "Você vai pagar, sua peste!"
+  },
+  {
+   "i": 67,
+   "n": 303,
+   "som": "",
+   "en": "I'll fight to the death for my family!",
+   "pt": "Vou lutar até a morte pela minha família!"
+  },
+  {
+   "i": 68,
+   "n": 304,
+   "som": "",
+   "en": "You won't get away with this!",
+   "pt": "Você não vai se safar dessa!"
+  },
+  {
+   "i": 69,
+   "n": 305,
+   "som": "",
+   "en": "You're not leaving here with my friends!",
+   "pt": "Você não vai sair daqui com os meus amigos!"
+  },
+  {
+   "i": 70,
+   "n": 310,
+   "som": "",
+   "en": "Ahhh!",
+   "pt": "Ahhh!"
+  },
+  {
+   "i": 71,
+   "n": 311,
+   "som": "",
+   "en": "No kill! No kill!",
+   "pt": "Não matar! Não matar!"
+  },
+  {
+   "i": 72,
+   "n": 312,
+   "som": "",
+   "en": "Stop!",
+   "pt": "Parem!"
+  },
+  {
+   "i": 73,
+   "n": 313,
+   "som": "",
+   "en": "Heeeelp!",
+   "pt": "Socooorro!"
+  },
+  {
+   "i": 74,
+   "n": 314,
+   "som": "",
+   "en": "Run!",
+   "pt": "Corram!"
+  },
+  {
+   "i": 75,
+   "n": 315,
+   "som": "",
+   "en": "No do that!",
+   "pt": "Não fazer isso!"
+  },
+  {
+   "i": 76,
+   "n": 320,
+   "som": "",
+   "en": "Run for your lives!",
+   "pt": "Corram, salvem-se!"
+  },
+  {
+   "i": 77,
+   "n": 321,
+   "som": "",
+   "en": "Don't let them catch you!",
+   "pt": "Não deixem eles pegarem vocês!"
+  },
+  {
+   "i": 78,
+   "n": 322,
+   "som": "",
+   "en": "Slavers! Run for it!",
+   "pt": "Escravagistas! Corram!"
+  },
+  {
+   "i": 79,
+   "n": 323,
+   "som": "",
+   "en": "Help someone! Please!",
+   "pt": "Socorro, alguém! Por favor!"
+  },
+  {
+   "i": 80,
+   "n": 324,
+   "som": "",
+   "en": "Run for it, Marty!",
+   "pt": "Corre, Marty!"
+  },
+  {
+   "i": 81,
+   "n": 325,
+   "som": "",
+   "en": "Ahhh!",
+   "pt": "Ahhh!"
+  },
+  {
+   "i": 82,
+   "n": 326,
+   "som": "",
+   "en": "Stop the insanity!",
+   "pt": "Parem com essa loucura!"
+  },
+  {
+   "i": 83,
+   "n": 327,
+   "som": "",
+   "en": "We didn't do anything! Leave us alone!",
+   "pt": "A gente não fez nada! Deixem a gente em paz!"
+  }
+ ]
+}

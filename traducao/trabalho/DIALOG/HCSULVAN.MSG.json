@@ -1,0 +1,460 @@
+{
+ "arquivo": "DIALOG/HCSULVAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a tall, graying, man with a tankard of beer.",
+   "pt": "Você vê um homem alto, grisalho, com uma caneca de cerveja."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see John L. Sullivan. The pugilist.",
+   "pt": "Você vê John L. Sullivan. O pugilista."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a tall, older, man with muscular arms and a gray, but neatly groomed, handlebar mustache.",
+   "pt": "Você vê um homem alto e mais velho, de braços musculosos e bigode de guidão grisalho, mas bem aparado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Sure now, you've had a wee bit too much already.",
+   "pt": "Ora essa, você já bebeu um tiquinho além da conta."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Begorah, but aren't you a stupid one.",
+   "pt": "Minha nossa, mas que burrice, hein."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You'd give Torr a good run for his money.",
+   "pt": "Você daria uma boa disputa com o Torr."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "On your way now, ya wee strange one.",
+   "pt": "Siga o seu caminho agora, criaturinha esquisita."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Ach, another tribal tiched in the hayed.",
+   "pt": "Ai, mais um tribal com um parafuso frouxo na cachola."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "(Looks you up and down appraisingly) Well now, what have we here? Looks as though you dinnay know much about the sweet science at all do ye?",
+   "pt": "(Olha você de cima a baixo, avaliando) Ora, ora, o que temos aqui? Parece que você não entende quase nada da doce ciência, não é?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "If you would get off your wee high horse, I could see helpin' ye a bit with your skills.",
+   "pt": "Se descesse do salto, eu até podia te ajudar um pouco com as suas habilidades."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What are you talking about?",
+   "pt": "Do que você está falando?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Uh, yeah, whatever, mister. See you around. Maybe.",
+   "pt": "Hã, é, tanto faz, senhor. A gente se vê. Talvez."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Well, it's just my educated opinion but I can see by the way you move that you could do with a few pointers.",
+   "pt": "Bom, é só a minha opinião de entendido, mas pelo jeito como você se mexe dá pra ver que umas dicas cairiam bem."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Pointers? With what?",
+   "pt": "Dicas? De quê?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I don't think so, old man. I doubt that *you* could teach me anything. Goodbye.",
+   "pt": "Acho que não, velhote. Duvido que *você* possa me ensinar alguma coisa. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "About the sweet science, of course. The sportin' art.",
+   "pt": "Da doce ciência, claro. A arte esportiva."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Uh, the art? Are you talking about magic!?! Can you teach me magic spells?",
+   "pt": "Hã, a arte? Está falando de magia!?! Você pode me ensinar feitiços?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What are you talking about?",
+   "pt": "Do que você está falando?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "(he grins broadly) Sure and begorah, I could teach you about the wee folk, leprechauns, spriggans, Ban'sidhe and the like. Would you like that?",
+   "pt": "(abre um sorrisão) Mas é claro, eu podia te ensinar sobre o povo pequenino, os leprechauns, spriggans, as Ban'sidhe e coisas assim. Ia gostar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "That sounds great. Teach away.",
+   "pt": "Parece ótimo. Pode ensinar."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Pugilism, the manly art of hand-to-hand combat. That's what I mean.",
+   "pt": "Pugilismo, a máscula arte do combate corpo a corpo. É disso que estou falando."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Pugilism, the manly, uh, and womanly art of hand-to-hand combat. That's what I mean.",
+   "pt": "Pugilismo, a máscula, hã, e feminina arte do combate corpo a corpo. É disso que estou falando."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Well, I guess I could use some help with that.",
+   "pt": "Bom, acho que uma ajuda nisso viria a calhar."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I think I already know more about that than you could possibly teach me.",
+   "pt": "Acho que já sei mais sobre isso do que você conseguiria me ensinar."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "(talking to those around you) Did ye hear that? I got myself a live one here. Wants to hear bout the fairies and wee goblins and such. (Hooo, haah, haah-he doubles over in laughter) Here lad, have a drink on me, that's your ticket to the realms of the fay folk.",
+   "pt": "(falando com quem está em volta) Ouviram essa? Peguei um dos bons. Quer ouvir sobre fadas, duendinhos e tal. (Huuu, haah, haah, ele se dobra de tanto rir) Toma, rapaz, bebe uma por minha conta, é a sua passagem pro reino do povo das fadas."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "(talking to those around you) Did ye hear that? I got myself a live one here. Wants to hear bout the fairies and wee goblins and such. (Hooo, haah, haah-he doubles over in laughter) Here lass, have a drink on me, that's your ticket to the realms of the fay folk.",
+   "pt": "(falando com quem está em volta) Ouviram essa? Peguei uma das boas. Quer ouvir sobre fadas, duendinhos e tal. (Huuu, haah, haah, ele se dobra de tanto rir) Toma, moça, bebe uma por minha conta, é a sua passagem pro reino do povo das fadas."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "All I need is a drink? That's great. Thanks for the tip.",
+   "pt": "Só preciso de uma bebida? Ótimo. Valeu pela dica."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Somehow, I feel as though you're pulling my leg a bit.",
+   "pt": "Sei lá, sinto que você está me passando um pouco a perna."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Well, the drink's just a start. You have to find a fairy mound. (winks at the surrounding patrons)",
+   "pt": "Bom, a bebida é só o começo. Você precisa achar um montículo de fadas. (pisca pros fregueses em volta)"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "What then?",
+   "pt": "E depois?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Well, you sit by the mound and wait until you can see the fairy circle in the dew. If you jump into the fairy ring, you'll be made to dance until dawn with the wee folk. If you survive, they'll steal you away to the land of fairie. (heee, hah, hah, hah)",
+   "pt": "Bom, você senta perto do montículo e espera até ver o círculo das fadas no orvalho. Se pular no anel, o povo pequenino vai te fazer dançar até o amanhecer. Se sobreviver, eles te levam pro país das fadas. (hiii, hah, hah, hah)"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Wow, how'd you find this out?",
+   "pt": "Uau, como você descobriu isso?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Somehow, I think you're pulling my leg.",
+   "pt": "Sei lá, acho que você está me passando a perna."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Oh, it's in me blood, of course. Erin go bragh! (he hefts his tankard aloft)",
+   "pt": "Ah, está no meu sangue, é claro. Erin go bragh! (ergue a caneca bem alto)"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Yeah, go brag about Erin. Okay. Thanks for the tips. Hey, let me ask you about something else.",
+   "pt": "É, vai lá se gabar da Erin. Tá. Valeu pelas dicas. Ei, deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Somehow, I think you're pulling my leg about this whole thing.",
+   "pt": "Sei lá, acho que você está me passando a perna nessa história toda."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Uh, well, uh, I can see that you're a busy man. See you later. Goodbye.",
+   "pt": "Hã, bom, hã, dá pra ver que você é um homem ocupado. Até mais. Tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "(He looks you over.) Mebbe' so. Mebbe' so. Well then, suit yourself.",
+   "pt": "(Olha você de cima a baixo.) Pode ser. Pode ser. Então tá, faça como quiser."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I will. Goodbye.",
+   "pt": "Vou fazer. Tchau."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Well, mebbe' I am at that. Ne'er-the-less, you were a bonny good sport about it. Here's a beer, on me, for takin' it so well.",
+   "pt": "Bom, talvez eu esteja mesmo. Seja como for, você levou numa boa. Toma uma cerveja, por minha conta, por aceitar tão bem."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Thanks. Now what were you saying about the sweet science?",
+   "pt": "Valeu. E o que era que você estava dizendo sobre a doce ciência?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I'm not taking a beer from you. I know more than you could teach me, you old drunk. Goodbye.",
+   "pt": "Não vou aceitar cerveja sua. Sei mais do que você poderia me ensinar, seu velho bêbado. Tchau."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Well, let's go outside and see what I can teach you. You see, it's all about getting your whole wee body to snap just like a whip...",
+   "pt": "Bom, vamos lá fora ver o que eu consigo te ensinar. Sabe, o segredo é fazer o corpinho inteiro estalar que nem um chicote..."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Uh, huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I don't have time for this right now. Goodbye.",
+   "pt": "Não tenho tempo pra isso agora. Tchau."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "(Several, sweaty, hours later) So you see what you were doin' wrong then?",
+   "pt": "(Várias horas suadas depois) Então, entendeu o que estava fazendo de errado?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Yes, I do. Thanks for taking the time to help me out, Mr. Sullivan.",
+   "pt": "Sim, entendi. Valeu por tirar um tempo pra me ajudar, Sr. Sullivan."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "That was great. Let me give you $10 for some brew on me. It's the least I can do.",
+   "pt": "Foi ótimo. Deixa eu te dar $10 pra uma bebida por minha conta. É o mínimo que posso fazer."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Yeah, I guess so. Thanks. Goodbye.",
+   "pt": "É, acho que sim. Valeu. Tchau."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "It was me very own pleasure. You take care o' yourself now. And if anyone asks...you just tell 'em that Fightin' John Sullivan taught you how to fight that way.",
+   "pt": "O prazer foi todo meu. Agora se cuida. E se alguém perguntar... é só dizer que o Lutador John Sullivan te ensinou a brigar desse jeito."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Will do, John. Thanks. Goodbye.",
+   "pt": "Pode deixar, John. Valeu. Tchau."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "No, no, no. I could nay take money from ye. It was my very own pleasure to teach what I know. You take darn good care of yourself now. You've got real potential.",
+   "pt": "Não, não, não. Eu não podia aceitar o seu dinheiro. Foi um prazer e tanto ensinar o que sei. Cuide-se muito bem. Você tem potencial de verdade."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "That's great, let me ask you one thing though. Where'd you learn how to fight like that?",
+   "pt": "Que legal, deixa eu perguntar uma coisa. Onde você aprendeu a lutar assim?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Thanks, John. Goodbye.",
+   "pt": "Valeu, John. Tchau."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "That was a long time ago. When I was a wee young lad, an' dinnay have any sense in me thick head. A place called Reno. You keep your nose clean and stay away from the likes o' that place.",
+   "pt": "Isso foi há muito tempo. Quando eu era um rapazote sem juízo nessa cabeça dura. Um lugar chamado Reno. Não se meta em encrenca e fique longe de lugares como aquele."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Where's Reno?",
+   "pt": "Onde fica Reno?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Oh, okay. Thanks, John. Goodbye.",
+   "pt": "Ah, tá. Valeu, John. Tchau."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I dinnay want to tell ye. You get on now. Just keep out o' harm's way. Goodbye now.",
+   "pt": "Não quero te contar. Agora vai. Só fique longe do perigo. Adeus."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "OK, thanks again. Goodbye, John.",
+   "pt": "Tá, valeu de novo. Tchau, John."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Keep yourself outa trouble. I've taught you all I know.",
+   "pt": "Fique longe de encrenca. Já te ensinei tudo o que sei."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Thanks. You mentioned something about the art before?",
+   "pt": "Valeu. Você tinha falado alguma coisa sobre a arte antes?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Thanks, John. I sure appreciate it. Goodbye.",
+   "pt": "Valeu, John. Agradeço mesmo. Tchau."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I mean the art of pugilism. I was just pulling your leg about the other stuff. I'd best be getting' back to me cup now. Good luck to ye.",
+   "pt": "Falo da arte do pugilismo. O resto era só brincadeira. É melhor eu voltar pro meu copo. Boa sorte."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Oh, okay. Thanks, John. Goodbye.",
+   "pt": "Ah, tá. Valeu, John. Tchau."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "John Sullivan has helped you improve your Melee and Unarmed Combat skills.",
+   "pt": "John Sullivan ajudou você a melhorar as habilidades Armas Brancas e Desarmado."
+  }
+ ]
+}

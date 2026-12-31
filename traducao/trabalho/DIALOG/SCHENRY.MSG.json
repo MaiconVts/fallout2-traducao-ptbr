@@ -1,0 +1,488 @@
+{
+ "arquivo": "DIALOG/SCHENRY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a pudgy guy with a shiny bald head and thick-lensed glasses.",
+   "pt": "Você vê um sujeito rechonchudo, de careca reluzente e óculos de lentes grossas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's Dr. Henry",
+   "pt": "É o Dr. Henry"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This guy is so out of place it's painful. He's got that egghead, not living in the real world air about him, that's for sure.",
+   "pt": "O sujeito está tão deslocado que dói. Tem aquele ar de crânio que não vive no mundo real, isso com certeza."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Excuse me, I'm Dr. Henry and I'm very busy. What do you want?",
+   "pt": "Com licença, sou o Dr. Henry e estou muito ocupado. O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You again? What do you want?",
+   "pt": "Você de novo? O que você quer?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hurgh.",
+   "pt": "Hurgh."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I'm",
+   "pt": "Eu sou"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Enough chit-chat. You've got some papers Mr. Merk wants. Hand em over and nobody gets hurt.",
+   "pt": "Chega de conversa fiada. Você tem uns documentos que o Sr. Merk quer. Passa pra cá e ninguém se machuca."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ever heard of a place called the Enclave?",
+   "pt": "Já ouviu falar de um lugar chamado Enclave?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hmm, sub-par cranial development... Stunted intellectual development. No gross physical mutation, though. No, you just simply won't do, I'm afraid. Good day.",
+   "pt": "Hmm, desenvolvimento craniano abaixo do padrão... Desenvolvimento intelectual atrofiado. Nenhuma mutação física grosseira, porém. Não, você simplesmente não serve, receio. Passe bem."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "The Chosen One? Of course, that makes sense.  Interesting... I'm afraid I can't help you. I was assigned to cyber-genetics research, not the Vault Behavioral Project.",
+   "pt": "A Alma Escolhida? Claro, faz sentido. Interessante... Receio não poder ajudar. Fui designado para a pesquisa em cibergenética, não para o Projeto Comportamental dos Refúgios."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What are you talking about?",
+   "pt": "Do que você está falando?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Vault Behavioral project?",
+   "pt": "Projeto Comportamental dos Refúgios?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Cyber-genetics? I don't remember ever studying that one.",
+   "pt": "Cibergenética? Não lembro de ter estudado essa."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Right. You're mad as a hatter. Goodbye.",
+   "pt": "Certo. Você é doido de pedra. Tchau."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Oh my, I've said more than I should already. Never mind, and if anybody asks I didn't say anything.",
+   "pt": "Ai, ai, já falei mais do que devia. Deixa pra lá, e, se alguém perguntar, eu não disse nada."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Something about extreme sociological conditioning. Mind you, I thought it was all so much mumbo-jumbo, no real science in it at all. But I did hear something about 13 having to be improvised during the course of the experiment.  Sloppy work, I'd say.",
+   "pt": "Alguma coisa sobre condicionamento sociológico extremo. Veja bem, sempre achei tudo aquilo uma grande baboseira, sem nenhuma ciência de verdade. Mas ouvi dizer que o 13 teve de ser improvisado no decorrer do experimento. Trabalho porco, na minha opinião."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Experiment? What experiment?",
+   "pt": "Experimento? Que experimento?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What's this about cyber-genetics?",
+   "pt": "Que história é essa de cibergenética?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You expect me to believe any of this? You are a loon.",
+   "pt": "Você espera que eu acredite em alguma coisa disso? Você é maluco."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Oh, it's a whole new field - very exciting. Why I'm working on some projects right now - a radical new concept for the mutant problem.  You see, it's really quite simple - mutancy isn't absolute. It can be cured.",
+   "pt": "Ah, é um campo inteiramente novo, muito empolgante. Estou trabalhando em alguns projetos agora mesmo: um conceito radicalmente novo para o problema mutante. Veja, na verdade é bem simples: a mutação não é absoluta. Pode ser curada."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Of course, my simple-minded colleagues were just trying to solve the whole problem the crudest way possible. Purification, indeed. I'll admit there were some early problems, but I've got them worked out now...I think.",
+   "pt": "É claro que meus colegas simplórios só tentavam resolver o problema todo da maneira mais tosca possível. Purificação, pois sim. Admito que houve alguns problemas no começo, mas já resolvi tudo... acho."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Continue",
+   "pt": "Continuar"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "In fact, you could help me perform the field testing. Interested?",
+   "pt": "Aliás, você poderia me ajudar a fazer o teste de campo. Tem interesse?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Field testing? What do you mean?",
+   "pt": "Teste de campo? Como assim?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Not a chance.",
+   "pt": "Nem a pau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I've prepared a small sample of the serum but it needs to be injected into a host.",
+   "pt": "Preparei uma pequena amostra do soro, mas ela precisa ser injetada num hospedeiro."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'm not letting you stick any needles in me!",
+   "pt": "Não vou deixar você enfiar agulha nenhuma em mim!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "That's it, I'm out of here.",
+   "pt": "Chega, vou nessa."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You? Oh, no - the serum's not refined enough to handle such a low mutagenic quotient. It must be used on a super-mutant. Inject the serum into a super-mutant and then come back and report the results. I understand Broken Hills is full of them.",
+   "pt": "Você? Ah, não: o soro não está refinado o bastante para lidar com um quociente mutagênico tão baixo. Precisa ser usado num supermutante. Injete o soro num supermutante e depois volte para relatar os resultados. Soube que Broken Hills está cheia deles."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "What's it do?",
+   "pt": "O que ele faz?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "What's in it for me?",
+   "pt": "O que eu ganho com isso?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Well, it should cause a regression in the genetic matrix that results in the destabilization and assimilation of abberant DNA, leaving the host free of mutagenic potential. If I knew for sure, I wouldn't need you to test it.",
+   "pt": "Bem, deve provocar uma regressão na matriz genética que resulta na desestabilização e assimilação do DNA aberrante, deixando o hospedeiro livre de potencial mutagênico. Se eu soubesse com certeza, não precisaria que você testasse."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What's in it for me?",
+   "pt": "O que eu ganho com isso?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You'll be participating in an important experiment, in fact, the most important, scientific-oh, you mean money. Well, I do have a Cyber-Hound Mk. II, Personal Security Model, that I brought with me. I suppose I could have it activated and on-line by the time you got back. Would that do?",
+   "pt": "Você estará participando de um experimento importante, aliás, o mais importante e científico... ah, você quis dizer dinheiro. Bem, eu tenho um Cyber-Hound Mk. II, Modelo de Segurança Pessoal, que trouxe comigo. Suponho que eu possa deixá-lo ativado e funcionando até você voltar. Serve?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Cyber-hound? Sure, why not.",
+   "pt": "Cyber-Hound? Claro, por que não."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "You are out of your mind. Just completely loony.",
+   "pt": "Você perdeu o juízo. Completamente pirado."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Excellent. Here's the serum, fitted up in an stim hypo. All you have to do is use it on a super-mutant and then report back to me. Like I said, Broken Hills - that's the place to look. Good luck.",
+   "pt": "Excelente. Aqui está o soro, já montado numa hipodérmica de stim. Tudo o que precisa fazer é usar num supermutante e depois me informar. Como eu disse, Broken Hills é o lugar. Boa sorte."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Tell your Mr. Merk that my answer hasn't changed. I have no interest in any of his \"joint ventures.\" Thank you and good day.",
+   "pt": "Diga ao seu Sr. Merk que a minha resposta não mudou. Não tenho interesse em nenhum dos \"empreendimentos conjuntos\" dele. Obrigado e passe bem."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "It's no use, I'm not going back. None of you appreciated the work I was doing, so don't pretend to be my friend. Thank you very much!",
+   "pt": "Não adianta, não vou voltar. Ninguém do seu pessoal valorizava o trabalho que eu fazia, então não venha fingir amizade. Muito obrigado!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Well then, we've nothing to talk about. Good day.",
+   "pt": "Sendo assim, não temos o que conversar. Passe bem."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "So, how did it go? Is the test done?",
+   "pt": "E então, como foi? O teste foi feito?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Well, if you don't mind, would you please get on with it? I'm not a young man anymore.",
+   "pt": "Bem, se não se importa, pode tratar logo disso? Já não sou nenhum rapaz."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "And... How did it work?",
+   "pt": "E então... Como funcionou?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "It killed him! You said it would cure mutants!",
+   "pt": "Matou ele! Você disse que ia curar os mutantes!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "He's dead, Jim.",
+   "pt": "Ele morreu, Jim."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You misunderstood. I said it would remove their mutagenic potential. The process does seem violent on the system, though.  Oh well, more refining to do.",
+   "pt": "Você entendeu mal. Eu disse que removeria o potencial mutagênico. Mas o processo parece ser bem violento para o organismo. Enfim, mais refinamento pela frente."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "What about my pay?",
+   "pt": "E o meu pagamento?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You're a monster! I want nothing to do with you.",
+   "pt": "Você é um monstro! Não quero nada com você."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Still some bugs, I see. Well, try and try again.",
+   "pt": "Ainda há uns defeitos, pelo visto. Bem, é tentar e tentar de novo."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "What about my pay?",
+   "pt": "E o meu pagamento?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "You're a monster! I want nothing to do with you.",
+   "pt": "Você é um monstro! Não quero nada com você."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Of course. The cyberdog is all yours. Now, I have work to do.",
+   "pt": "Claro. O cibercão é todo seu. Agora, tenho trabalho a fazer."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "...so the mutation rate stablizes over-don't bother me now.",
+   "pt": "...e assim a taxa de mutação se estabiliza ao longo... não me incomode agora."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Primitive adaptation to environmental conditions. Fascinating.",
+   "pt": "Adaptação primitiva às condições ambientais. Fascinante."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "You don't have an oscillating calibrator? No, of course not.",
+   "pt": "Você não tem um calibrador oscilante? Não, claro que não."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": ", the Chosen One. I'm looking for Vault 13.",
+   "pt": ", a Alma Escolhida. Estou procurando o Refúgio 13."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Good day, my ass, bucko, I'm here to be polite. You hand over those papers or I'll start removing fingers. Let's see how good of a doc you are then.",
+   "pt": "Passe bem o caralho, não estou aqui pra bons modos. Você entrega esses documentos, ou eu começo a arrancar dedos. Aí a gente vê se você é um médico bom mesmo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Fine, I'll let him know.",
+   "pt": "Tudo bem, eu aviso a ele."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Uh... Ok, the papers are in my desk over there. Take them; just don't hurt my hands. Ok?",
+   "pt": "Hã... Tá, os documentos estão na minha mesa ali. Leve-os; só não machuque as minhas mãos. Está bem?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Kiss my ass, you cretin! Guards! Guards!",
+   "pt": "Vai se catar, imbecil! Guardas! Guardas!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Now you're being reasonable. I'll let Mr. Merk know.",
+   "pt": "Agora você está sendo razoável. Vou avisar o Sr. Merk."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You'll regret that, Doc.",
+   "pt": "Vai se arrepender disso, doutor."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Hey! You have exactly ten seconds to put those papers back before I call the guards.",
+   "pt": "Ei! Você tem exatamente dez segundos pra devolver esses documentos antes que eu chame os guardas."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Caught you again, huh? Fine, I'll let the law deal with you. Guards! Guards!",
+   "pt": "Te peguei de novo, hein? Muito bem, vou deixar a lei cuidar de você. Guardas! Guardas!"
+  }
+ ]
+}

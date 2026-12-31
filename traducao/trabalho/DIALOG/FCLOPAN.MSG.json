@@ -1,0 +1,824 @@
+{
+ "arquivo": "DIALOG/FCLOPAN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an arrogant Shi gangster.",
+   "pt": "Você vê um gângster dos Shi arrogante."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Lo Pan, a domineering, ruthless man.",
+   "pt": "Você vê Lo Pan, um homem dominador e implacável."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a Shi gangster, dressed in silken clothing. His hands are calloused and hard. He seems dangerous and poisonous.",
+   "pt": "Você vê um gângster dos Shi vestido com roupas de seda. As mãos dele são calejadas e duras. Ele parece perigoso e venenoso."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Daggle aggle aggle!",
+   "pt": "Daggle aggle aggle!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who you?",
+   "pt": "Cê quem?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Who was that you were fighting?",
+   "pt": "Com quem você estava lutando?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I want to learn to fight like you. Teach me.",
+   "pt": "Quero aprender a lutar como você. Me ensine."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I wish to challenge you.",
+   "pt": "Quero desafiar você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Get out of here, idiot. I don't have anything to say to you.",
+   "pt": "Suma daqui, idiota. Não tenho nada a dizer a você."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "GRR!",
+   "pt": "GRR!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I'm Lo Pan. I'm the best fighter in town, except for the Dragon. And one day, he's a dead man. When that happens, I'll teach others my style.",
+   "pt": "Eu sou Lo Pan. Sou o melhor lutador da cidade, fora The Dragon. E um dia ele vai ser um homem morto. Quando isso acontecer, vou ensinar o meu estilo a outros."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Teach me!",
+   "pt": "Me ensine!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Tank yu.",
+   "pt": "Valeuu."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You want to learn? Do you have what it takes? Let's see.",
+   "pt": "Quer aprender? Você tem o que é preciso? Vamos ver."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Teach you? I don't think so. You look far too self-righteous. Get out of here.",
+   "pt": "Ensinar você? Acho que não. Você tem um ar de santidade demais. Suma daqui."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What the... ?",
+   "pt": "Que diabo... ?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Oh, look, the idiot. I don't want to talk to you. Go away.",
+   "pt": "Ah, olha, a anta. Não quero falar com você. Vá embora."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Duhhh...",
+   "pt": "Dããã..."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Him? The Dragon. He's a weakling who fosters weakness.",
+   "pt": "Aquele? The Dragon. É um fracote que alimenta a fraqueza."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "The people are sheep. You should serve yourself.",
+   "pt": "O povo é um rebanho. Você devia cuidar de si mesmo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "What, you're evil?",
+   "pt": "O quê, você é do mal?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I see. I have more questions.",
+   "pt": "Entendi. Tenho mais perguntas."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Evil? Hardly. Just smart. Maybe if you're so concerned about doing the right thing by people, you should see the Dragon. He likes simpering weaklings like you.",
+   "pt": "Do mal? Que nada. Só tenho cabeça. Se você se preocupa tanto em fazer o que é certo pras pessoas, talvez deva procurar The Dragon. Ele gosta de fracotes melosos como você."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Yes, I should. And I do. Unfortunately, the Dragon stands in the way. We're too evenly balanced in our fight against each other. I need just one trained person to help me.",
+   "pt": "Sim, devo. E cuido. Infelizmente, The Dragon está no caminho. Estamos equilibrados demais na nossa luta um contra o outro. Preciso de só uma pessoa treinada pra me ajudar."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I am that person.",
+   "pt": "Eu sou essa pessoa."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I see. Well, I have more questions.",
+   "pt": "Entendi. Bom, tenho mais perguntas."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I see. Well, so long.",
+   "pt": "Entendi. Bom, até mais."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Are you? Can you fight a man hand to hand, foot to face, without relying on armor and weapons?",
+   "pt": "É mesmo? Você consegue lutar com um homem no mano a mano, pé na cara, sem depender de armadura e armas?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I can, but why should I?",
+   "pt": "Consigo, mas por que deveria?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Sounds fair to me. How does this test work?",
+   "pt": "Parece justo. Como funciona essa prova?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Oh. Well, in that case, I gotta go.",
+   "pt": "Ah. Bom, nesse caso, tenho que ir."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Because otherwise the peasants will curse me and it'll make it that much harder to cow them when I've beaten the Dragon.",
+   "pt": "Porque, senão, os camponeses vão me amaldiçoar, e vai ficar muito mais difícil intimidá-los depois que eu derrotar The Dragon."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Got it. Let's start the test.",
+   "pt": "Entendi. Vamos começar a prova."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Got it. I have more questions.",
+   "pt": "Entendi. Tenho mais perguntas."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Riiight. See ya.",
+   "pt": "Ceeerto. Até mais."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You want to fight me to the death, or do you just want to see who's better?",
+   "pt": "Quer lutar comigo até a morte ou só quer ver quem é melhor?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "To the finish. I can take you.",
+   "pt": "Até o fim. Eu dou conta de você."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "A test of skills. I don't want to kill you.",
+   "pt": "Um teste de habilidades. Não quero matar você."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Neither. Forget it.",
+   "pt": "Nenhum dos dois. Esquece."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Great. I hope you have a grave ready. Did the Dragon send you?",
+   "pt": "Ótimo. Espero que você tenha uma cova pronta. Foi The Dragon que mandou você?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yes. I'm doing this for the Shi.",
+   "pt": "Sim. Faço isto pelos Shi."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "No. I'm doing this because I think you're scum.",
+   "pt": "Não. Faço isto porque acho que você é escória."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "A tough one, eh? You'll fight my men first, and then we'll see if you're worthy of fighting me.",
+   "pt": "Temos gente durona, é? Primeiro você vai lutar com os meus homens, e depois a gente vê se merece lutar comigo."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "-begin-",
+   "pt": "-começar-"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I'm Lo Pan. I'm also the \"sworn enemy\" of the Dragon. Why he insists on having a sworn enemy is beyond me. I just fight as well as him, and I think he's weak-hearted and allows others to live under his shadow. We're enemies because we have the same fighting style, and whoever wins will be the one who carries the tradition.",
+   "pt": "Eu sou Lo Pan. Também sou o \"inimigo jurado\" de The Dragon. Por que ele faz questão de ter um inimigo jurado é um mistério pra mim. Eu só luto tão bem quanto ele, e acho que ele tem o coração mole e deixa os outros viverem à sombra dele. Somos inimigos porque temos o mesmo estilo de luta, e quem vencer será quem levará adiante a tradição."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I'm not too bad at hand-to-hand combat myself. Wanna give me a try?",
+   "pt": "Eu também não sou nada mau no mano a mano. Quer me testar?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "That's interesting. Must be rewarding. I have more questions.",
+   "pt": "Interessante. Deve ser gratificante. Tenho mais perguntas."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I may be a scumbag, but never will it be said I don't stand up for my people. I'm going to hurt you before you die.",
+   "pt": "Posso ser um canalha, mas nunca vão dizer que não defendo o meu povo. Vou machucar você antes que morra."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Then you're a fool and a dog doing the bidding of others. I will laugh when you die.",
+   "pt": "Então você não passa de gente tola, de um cão que faz o que os outros mandam. Vou rir quando você morrer."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "- attack now, with armor and weapons -",
+   "pt": "- atacar agora, com armadura e armas -"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "- enter the ring, remove armor and weapons, and fight hand to hand -",
+   "pt": "- entrar no ringue, tirar armadura e armas e lutar no mano a mano -"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Good. At least you're your own master. Are you tough enough to fight without weapons or armor?",
+   "pt": "Ótimo. Pelo menos ninguém manda em você. Você tem estofo pra lutar sem armas nem armadura?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "- attack now, with armor and weapons -",
+   "pt": "- atacar agora, com armadura e armas -"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "- enter the ring, remove armor and weapons, and fight hand to hand -",
+   "pt": "- entrar no ringue, tirar armadura e armas e lutar no mano a mano -"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Baaa, sheep, baaa! Go back to your robed masters. I don't have anything to say to you.",
+   "pt": "Béééé, ovelha, béééé! Volte pros seus mestres de manto. Não tenho nada a dizer a você."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Didn't I tell you to talk to the Dragon about your moral qualms? He'll hold your hand. I won't. Now leave.",
+   "pt": "Eu não disse pra você falar com The Dragon sobre os seus dramas de consciência? Ele segura a sua mão. Eu não. Agora vá."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "You are, I must admit, even better a fighter than I am. You wanna try for the Dragon?",
+   "pt": "Devo admitir que você luta ainda melhor do que eu. Quer tentar pegar The Dragon?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Yes. I'll do it right now.",
+   "pt": "Sim. Vou fazer isso agora mesmo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "It's not really my fight.",
+   "pt": "Essa luta não é bem minha."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Sure, but I have some questions.",
+   "pt": "Claro, mas tenho umas perguntas."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "No, it's not. But the Dragon still beats me. If you have any backbone, you'll take him out. But then, I never expected pride from a lao wai.",
+   "pt": "Não, não é. Mas The Dragon ainda me supera. Se você tiver um mínimo de fibra, vai acabar com ele. Mas também nunca esperei orgulho de um lao wai."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Right. I have questions.",
+   "pt": "Certo. Tenho perguntas."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Yeah, whatever. Bye.",
+   "pt": "Tá, que seja. Tchau."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I just got back from killing a lao wai who tried to steal our secrets. The Dragon and I took him out. We worked well together, I must admit.",
+   "pt": "Acabei de voltar depois de matar um lao wai que tentou roubar os nossos segredos. The Dragon e eu acabamos com ele. Trabalhamos bem juntos, devo admitir."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Great. I have questions.",
+   "pt": "Ótimo. Tenho perguntas."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Great. Bye.",
+   "pt": "Ótimo. Tchau."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "The Dragon is dead. I don't believe it. At least now we won't have those pesky traditions dogging our every step. Thanks.",
+   "pt": "The Dragon morreu. Não acredito. Pelo menos agora não vamos ter aquelas tradições chatas nos perseguindo a cada passo. Valeu."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Great. I have questions.",
+   "pt": "Ótimo. Tenho perguntas."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Great. Bye.",
+   "pt": "Ótimo. Tchau."
+  },
+  {
+   "i": 78,
+   "n": 200,
+   "som": "",
+   "en": "Lo Pan detects your advance and you slip by him.",
+   "pt": "Lo Pan percebe a sua investida, e você escapa por ele."
+  },
+  {
+   "i": 79,
+   "n": 201,
+   "som": "",
+   "en": "Look, I don't appreciate anyone taking my things, so go steal someone else's. Leave now.",
+   "pt": "Olha, não gosto que peguem as minhas coisas, então vá roubar as de outro. Vá embora já."
+  },
+  {
+   "i": 80,
+   "n": 202,
+   "som": "",
+   "en": "I warned you to leave, not to die. Oh well.",
+   "pt": "Avisei pra você ir embora, não pra morrer. Paciência."
+  },
+  {
+   "i": 81,
+   "n": 203,
+   "som": "",
+   "en": "You already took the test of the Dragon!",
+   "pt": "Você já fez a prova de The Dragon!"
+  },
+  {
+   "i": 82,
+   "n": 204,
+   "som": "",
+   "en": "I am done training today. Return tommorow.",
+   "pt": "Acabei o treinamento de hoje. Volte amanhã."
+  },
+  {
+   "i": 83,
+   "n": 205,
+   "som": "",
+   "en": "I am Master Khung, your final test.",
+   "pt": "Eu sou o Mestre Khung, a sua prova final."
+  },
+  {
+   "i": 84,
+   "n": 206,
+   "som": "",
+   "en": "I am Imbot. Be ready.",
+   "pt": "Eu sou Imbot. Prepare-se."
+  },
+  {
+   "i": 85,
+   "n": 207,
+   "som": "",
+   "en": "I am Wejungh. Prepare yourself.",
+   "pt": "Eu sou Wejungh. Prepare-se."
+  },
+  {
+   "i": 86,
+   "n": 208,
+   "som": "",
+   "en": "I am Loopal. You will get no further.",
+   "pt": "Eu sou Loopal. Daqui você não passa."
+  },
+  {
+   "i": 87,
+   "n": 209,
+   "som": "",
+   "en": "I am Smitty. It is your time to be beaten.",
+   "pt": "Eu sou Smitty. Chegou a sua hora de apanhar."
+  },
+  {
+   "i": 88,
+   "n": 210,
+   "som": "",
+   "en": "I am Master Krall. You are finished.",
+   "pt": "Eu sou o Mestre Krall. Você já era."
+  },
+  {
+   "i": 89,
+   "n": 211,
+   "som": "",
+   "en": "FIGHT!",
+   "pt": "LUTEM!"
+  },
+  {
+   "i": 90,
+   "n": 212,
+   "som": "",
+   "en": "You need to train more.",
+   "pt": "Você precisa treinar mais."
+  },
+  {
+   "i": 91,
+   "n": 213,
+   "som": "",
+   "en": "Prepare yourself!",
+   "pt": "Prepare-se!"
+  },
+  {
+   "i": 92,
+   "n": 214,
+   "som": "",
+   "en": "You have beaten Lo Pan in mortal combat. For some reason the sun seems a little brighter today.",
+   "pt": "Você derrotou Lo Pan num combate mortal. Por algum motivo, o sol parece um pouco mais brilhante hoje."
+  },
+  {
+   "i": 93,
+   "n": 215,
+   "som": "",
+   "en": "You have already defeated my men. You have passed my test. You are ready to fight the Dragon.",
+   "pt": "Você já derrotou os meus homens. Passou na minha prova. Já dá pra enfrentar The Dragon."
+  },
+  {
+   "i": 94,
+   "n": 216,
+   "som": "",
+   "en": "You're pretty good already. Go learn to shoot or something.",
+   "pt": "Você já é muito bom. Vá aprender a atirar, ou coisa assim."
+  },
+  {
+   "i": 95,
+   "n": 217,
+   "som": "",
+   "en": "Let us begin. Follow my lead.",
+   "pt": "Vamos começar. Siga os meus movimentos."
+  },
+  {
+   "i": 96,
+   "n": 218,
+   "som": "",
+   "en": "Training is done for the day.",
+   "pt": "O treinamento de hoje acabou."
+  },
+  {
+   "i": 97,
+   "n": 219,
+   "som": "",
+   "en": "You have learned well.",
+   "pt": "Você aprendeu bem."
+  },
+  {
+   "i": 98,
+   "n": 220,
+   "som": "",
+   "en": "You have already defeated my men. No others wish to challenge you.",
+   "pt": "Você já derrotou os meus homens. Ninguém mais quer desafiar você."
+  },
+  {
+   "i": 99,
+   "n": 221,
+   "som": "",
+   "en": "You have helped me and did not even know it. With the Dragon dead I no longer have to follow those outdated moral traditions.",
+   "pt": "Você me ajudou e nem sabia. Com The Dragon morto, não preciso mais seguir aquelas tradições morais ultrapassadas."
+  },
+  {
+   "i": 100,
+   "n": 222,
+   "som": "",
+   "en": "It was my pleasure. Bye.",
+   "pt": "Foi um prazer. Tchau."
+  },
+  {
+   "i": 101,
+   "n": 223,
+   "som": "",
+   "en": "You're welcome. Bye bye.",
+   "pt": "De nada. Tchau tchau."
+  },
+  {
+   "i": 102,
+   "n": 224,
+   "som": "",
+   "en": "You're welcome. Can I ask a question?",
+   "pt": "De nada. Posso fazer uma pergunta?"
+  },
+  {
+   "i": 103,
+   "n": 225,
+   "som": "",
+   "en": "Welcome. Me ask?",
+   "pt": "De nada. Mim perguntar?"
+  },
+  {
+   "i": 104,
+   "n": 226,
+   "som": "",
+   "en": "You WIN!",
+   "pt": "Você VENCEU!"
+  },
+  {
+   "i": 105,
+   "n": 227,
+   "som": "",
+   "en": "You LOSE!",
+   "pt": "Você PERDEU!"
+  },
+  {
+   "i": 106,
+   "n": 228,
+   "som": "",
+   "en": "Next Opponent!",
+   "pt": "Próximo adversário!"
+  },
+  {
+   "i": 107,
+   "n": 229,
+   "som": "",
+   "en": "Hey, look I what I found.",
+   "pt": "Ei, olha só o que achei."
+  },
+  {
+   "i": 108,
+   "n": 230,
+   "som": "",
+   "en": "First, you will need to prove you can do it.  I will have you go up against five of my fighters - one at a time.  If you beat them then you will receive your final test.",
+   "pt": "Primeiro, você terá que provar que é capaz.  Vou colocar você contra cinco dos meus lutadores - um de cada vez.  Se vencer todos, receberá a sua prova final."
+  },
+  {
+   "i": 109,
+   "n": 231,
+   "som": "",
+   "en": "What is that?",
+   "pt": "E qual é?"
+  },
+  {
+   "i": 110,
+   "n": 232,
+   "som": "",
+   "en": "Sounds like too much trouble. Bye.",
+   "pt": "Parece trabalho demais. Tchau."
+  },
+  {
+   "i": 111,
+   "n": 233,
+   "som": "",
+   "en": "You will need to defeat me.  However, none of these battles will to be to the death -  to protect my men, of course. [he sneers]",
+   "pt": "Você terá que me derrotar.  No entanto, nenhuma destas batalhas será até a morte -  para proteger os meus homens, é claro. [ele faz cara de desdém]"
+  },
+  {
+   "i": 112,
+   "n": 234,
+   "som": "",
+   "en": "Let's get it on!",
+   "pt": "Vamos pro pau!"
+  },
+  {
+   "i": 113,
+   "n": 235,
+   "som": "",
+   "en": "You can take care of the Dragon yourself.",
+   "pt": "Você mesmo pode cuidar de The Dragon."
+  },
+  {
+   "i": 114,
+   "n": 236,
+   "som": "",
+   "en": "[Lo Pan studies you and then throws a quick punch which smacks you in the nose before you can even react.] You are not good enough.",
+   "pt": "[Lo Pan estuda você e então desfere um soco rápido que acerta o seu nariz antes que você consiga reagir.] Você não tem nível."
+  },
+  {
+   "i": 115,
+   "n": 237,
+   "som": "",
+   "en": "Ok, but can I ask something else?",
+   "pt": "Certo, mas posso perguntar outra coisa?"
+  },
+  {
+   "i": 116,
+   "n": 238,
+   "som": "",
+   "en": "Fine. Bye.",
+   "pt": "Tá. Tchau."
+  }
+ ]
+}

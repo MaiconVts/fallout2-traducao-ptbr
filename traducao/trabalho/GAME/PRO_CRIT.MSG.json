@@ -1,0 +1,3519 @@
+{
+ "arquivo": "GAME/PRO_CRIT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Hero Male",
+   "pt": "Herói Homem"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "Hero Female",
+   "pt": "Heroína Mulher"
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 4,
+   "n": 300,
+   "som": "",
+   "en": "Villager",
+   "pt": "Aldeão"
+  },
+  {
+   "i": 5,
+   "n": 400,
+   "som": "",
+   "en": "Villager",
+   "pt": "Aldeão"
+  },
+  {
+   "i": 6,
+   "n": 500,
+   "som": "",
+   "en": "Radscorpion",
+   "pt": "Escorpião Radioativo"
+  },
+  {
+   "i": 7,
+   "n": 501,
+   "som": "",
+   "en": "A small mutated scorpion.",
+   "pt": "Um pequeno escorpião mutante."
+  },
+  {
+   "i": 8,
+   "n": 600,
+   "som": "",
+   "en": "Radscorpion",
+   "pt": "Escorpião Radioativo"
+  },
+  {
+   "i": 9,
+   "n": 601,
+   "som": "",
+   "en": "A mutated scorpion.",
+   "pt": "Um escorpião mutante."
+  },
+  {
+   "i": 10,
+   "n": 700,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 11,
+   "n": 701,
+   "som": "",
+   "en": "An immature Deathclaw.",
+   "pt": "Um Destroçador jovem."
+  },
+  {
+   "i": 12,
+   "n": 800,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 13,
+   "n": 801,
+   "som": "",
+   "en": "An immature Deathclaw.",
+   "pt": "Um Destroçador jovem."
+  },
+  {
+   "i": 14,
+   "n": 900,
+   "som": "",
+   "en": "Dog",
+   "pt": "Cão"
+  },
+  {
+   "i": 15,
+   "n": 901,
+   "som": "",
+   "en": "A canine, probably of a mixed breed.",
+   "pt": "Um canino, provavelmente vira-lata."
+  },
+  {
+   "i": 16,
+   "n": 1000,
+   "som": "",
+   "en": "Brahmin",
+   "pt": "Brahmin"
+  },
+  {
+   "i": 17,
+   "n": 1001,
+   "som": "",
+   "en": "A two headed, mutant cow.",
+   "pt": "Uma vaca mutante de duas cabeças."
+  },
+  {
+   "i": 18,
+   "n": 1100,
+   "som": "",
+   "en": "Rat",
+   "pt": "Rato"
+  },
+  {
+   "i": 19,
+   "n": 1101,
+   "som": "",
+   "en": "A typical large rat.",
+   "pt": "Um típico rato grande."
+  },
+  {
+   "i": 20,
+   "n": 1200,
+   "som": "",
+   "en": "Mantis",
+   "pt": "Louva-a-Deus"
+  },
+  {
+   "i": 21,
+   "n": 1201,
+   "som": "",
+   "en": "A mutated Mantis.",
+   "pt": "Um Louva-a-Deus mutante."
+  },
+  {
+   "i": 22,
+   "n": 1300,
+   "som": "",
+   "en": "Elder",
+   "pt": "Anciã"
+  },
+  {
+   "i": 23,
+   "n": 1400,
+   "som": "",
+   "en": "Hakunin",
+   "pt": "Hakunin"
+  },
+  {
+   "i": 24,
+   "n": 1500,
+   "som": "",
+   "en": "Mynoc",
+   "pt": "Mynoc"
+  },
+  {
+   "i": 25,
+   "n": 1600,
+   "som": "",
+   "en": "Spore Plant",
+   "pt": "Planta de Esporos"
+  },
+  {
+   "i": 26,
+   "n": 1601,
+   "som": "",
+   "en": "A carnivorous plant.",
+   "pt": "Uma planta carnívora."
+  },
+  {
+   "i": 27,
+   "n": 1700,
+   "som": "",
+   "en": "Cute Slave",
+   "pt": "Escrava Bonita"
+  },
+  {
+   "i": 28,
+   "n": 1800,
+   "som": "",
+   "en": "Handsome Slave",
+   "pt": "Escravo Bonito"
+  },
+  {
+   "i": 29,
+   "n": 1900,
+   "som": "",
+   "en": "Healthy Slave",
+   "pt": "Escravo Saudável"
+  },
+  {
+   "i": 30,
+   "n": 2000,
+   "som": "",
+   "en": "Healthy Slave",
+   "pt": "Escravo Saudável"
+  },
+  {
+   "i": 31,
+   "n": 2100,
+   "som": "",
+   "en": "Strong Slave",
+   "pt": "Escravo Forte"
+  },
+  {
+   "i": 32,
+   "n": 2200,
+   "som": "",
+   "en": "Strong Slave",
+   "pt": "Escravo Forte"
+  },
+  {
+   "i": 33,
+   "n": 2300,
+   "som": "",
+   "en": "Combat Slave",
+   "pt": "Escravo de Combate"
+  },
+  {
+   "i": 34,
+   "n": 2400,
+   "som": "",
+   "en": "Combat Slave",
+   "pt": "Escravo de Combate"
+  },
+  {
+   "i": 35,
+   "n": 2500,
+   "som": "",
+   "en": "Clever Slave",
+   "pt": "Escravo Esperto"
+  },
+  {
+   "i": 36,
+   "n": 2600,
+   "som": "",
+   "en": "Clever Slave",
+   "pt": "Escravo Esperto"
+  },
+  {
+   "i": 37,
+   "n": 2700,
+   "som": "",
+   "en": "Generic Slave",
+   "pt": "Escravo Comum"
+  },
+  {
+   "i": 38,
+   "n": 2800,
+   "som": "",
+   "en": "Generic Slave",
+   "pt": "Escravo Comum"
+  },
+  {
+   "i": 39,
+   "n": 2900,
+   "som": "",
+   "en": "Anna",
+   "pt": "Anna"
+  },
+  {
+   "i": 40,
+   "n": 3000,
+   "som": "",
+   "en": "Tough Thug",
+   "pt": "Bandido Durão"
+  },
+  {
+   "i": 41,
+   "n": 3100,
+   "som": "",
+   "en": "Tough Thug",
+   "pt": "Bandido Durão"
+  },
+  {
+   "i": 42,
+   "n": 3200,
+   "som": "",
+   "en": "Melee Thug",
+   "pt": "Bandido Corpo a Corpo"
+  },
+  {
+   "i": 43,
+   "n": 3300,
+   "som": "",
+   "en": "Melee Thug",
+   "pt": "Bandido Corpo a Corpo"
+  },
+  {
+   "i": 44,
+   "n": 3400,
+   "som": "",
+   "en": "Agile Thug",
+   "pt": "Bandido Ágil"
+  },
+  {
+   "i": 45,
+   "n": 3500,
+   "som": "",
+   "en": "Agile Thug",
+   "pt": "Bandido Ágil"
+  },
+  {
+   "i": 46,
+   "n": 3600,
+   "som": "",
+   "en": "Gun Thug",
+   "pt": "Bandido Armado"
+  },
+  {
+   "i": 47,
+   "n": 3700,
+   "som": "",
+   "en": "Gun Thug",
+   "pt": "Bandido Armado"
+  },
+  {
+   "i": 48,
+   "n": 3800,
+   "som": "",
+   "en": "Big Gun Thug",
+   "pt": "Bandido de Arma Pesada"
+  },
+  {
+   "i": 49,
+   "n": 3900,
+   "som": "",
+   "en": "Big Gun Thug",
+   "pt": "Bandido de Arma Pesada"
+  },
+  {
+   "i": 50,
+   "n": 4000,
+   "som": "",
+   "en": "Tough Guard",
+   "pt": "Guarda Durão"
+  },
+  {
+   "i": 51,
+   "n": 4100,
+   "som": "",
+   "en": "Tough Guard",
+   "pt": "Guarda Durão"
+  },
+  {
+   "i": 52,
+   "n": 4200,
+   "som": "",
+   "en": "Melee Guard",
+   "pt": "Guarda Corpo a Corpo"
+  },
+  {
+   "i": 53,
+   "n": 4300,
+   "som": "",
+   "en": "Melee Guard",
+   "pt": "Guarda Corpo a Corpo"
+  },
+  {
+   "i": 54,
+   "n": 4400,
+   "som": "",
+   "en": "Agile Guard",
+   "pt": "Guarda Ágil"
+  },
+  {
+   "i": 55,
+   "n": 4500,
+   "som": "",
+   "en": "Agile Guard",
+   "pt": "Guarda Ágil"
+  },
+  {
+   "i": 56,
+   "n": 4600,
+   "som": "",
+   "en": "Gun Guard",
+   "pt": "Guarda Armado"
+  },
+  {
+   "i": 57,
+   "n": 4700,
+   "som": "",
+   "en": "Gun Guard",
+   "pt": "Guarda Armado"
+  },
+  {
+   "i": 58,
+   "n": 4800,
+   "som": "",
+   "en": "Big Gun Guard",
+   "pt": "Guarda de Arma Pesada"
+  },
+  {
+   "i": 59,
+   "n": 4900,
+   "som": "",
+   "en": "Big Gun Guard",
+   "pt": "Guarda de Arma Pesada"
+  },
+  {
+   "i": 60,
+   "n": 5000,
+   "som": "",
+   "en": "Orphan (Male)",
+   "pt": "Órfão (Menino)"
+  },
+  {
+   "i": 61,
+   "n": 5100,
+   "som": "",
+   "en": "Orphan (Female)",
+   "pt": "Órfã (Menina)"
+  },
+  {
+   "i": 62,
+   "n": 5200,
+   "som": "",
+   "en": "Child (Male)",
+   "pt": "Criança (Menino)"
+  },
+  {
+   "i": 63,
+   "n": 5300,
+   "som": "",
+   "en": "Child (Female)",
+   "pt": "Criança (Menina)"
+  },
+  {
+   "i": 64,
+   "n": 5400,
+   "som": "",
+   "en": "Loser",
+   "pt": "Fracassado"
+  },
+  {
+   "i": 65,
+   "n": 5500,
+   "som": "",
+   "en": "Loser",
+   "pt": "Fracassado"
+  },
+  {
+   "i": 66,
+   "n": 5600,
+   "som": "",
+   "en": "Bad Merchant",
+   "pt": "Comerciante Ruim"
+  },
+  {
+   "i": 67,
+   "n": 5700,
+   "som": "",
+   "en": "Bad Merchant",
+   "pt": "Comerciante Ruim"
+  },
+  {
+   "i": 68,
+   "n": 5800,
+   "som": "",
+   "en": "Average Merchant",
+   "pt": "Comerciante Mediano"
+  },
+  {
+   "i": 69,
+   "n": 5900,
+   "som": "",
+   "en": "Average Merchant",
+   "pt": "Comerciante Mediano"
+  },
+  {
+   "i": 70,
+   "n": 6000,
+   "som": "",
+   "en": "Master Trader",
+   "pt": "Mestre Negociador"
+  },
+  {
+   "i": 71,
+   "n": 6100,
+   "som": "",
+   "en": "Master Trader",
+   "pt": "Mestre Negociador"
+  },
+  {
+   "i": 72,
+   "n": 6200,
+   "som": "",
+   "en": "Vic",
+   "pt": "Vic"
+  },
+  {
+   "i": 73,
+   "n": 6300,
+   "som": "",
+   "en": "Weak Peasant",
+   "pt": "Camponês Fraco"
+  },
+  {
+   "i": 74,
+   "n": 6400,
+   "som": "",
+   "en": "Weak Peasant",
+   "pt": "Camponês Fraco"
+  },
+  {
+   "i": 75,
+   "n": 6500,
+   "som": "",
+   "en": "Average Peasant",
+   "pt": "Camponês Mediano"
+  },
+  {
+   "i": 76,
+   "n": 6600,
+   "som": "",
+   "en": "Average Peasant",
+   "pt": "Camponês Mediano"
+  },
+  {
+   "i": 77,
+   "n": 6700,
+   "som": "",
+   "en": "Strong Peasant",
+   "pt": "Camponês Forte"
+  },
+  {
+   "i": 78,
+   "n": 6800,
+   "som": "",
+   "en": "Strong Peasant",
+   "pt": "Camponês Forte"
+  },
+  {
+   "i": 79,
+   "n": 6900,
+   "som": "",
+   "en": "Weak Melee Guard",
+   "pt": "Guarda Corpo a Corpo Fraco"
+  },
+  {
+   "i": 80,
+   "n": 7000,
+   "som": "",
+   "en": "Weak Melee Guard",
+   "pt": "Guarda Corpo a Corpo Fraco"
+  },
+  {
+   "i": 81,
+   "n": 7100,
+   "som": "",
+   "en": "Weak Gun Guard",
+   "pt": "Guarda Armado Fraco"
+  },
+  {
+   "i": 82,
+   "n": 7200,
+   "som": "",
+   "en": "Weak Gun Guard",
+   "pt": "Guarda Armado Fraco"
+  },
+  {
+   "i": 83,
+   "n": 7300,
+   "som": "",
+   "en": "Repair Bot",
+   "pt": "Robô de Reparos"
+  },
+  {
+   "i": 84,
+   "n": 7400,
+   "som": "",
+   "en": "Repair Bot Mark II",
+   "pt": "Robô de Reparos Mark II"
+  },
+  {
+   "i": 85,
+   "n": 7500,
+   "som": "",
+   "en": "Robobrain",
+   "pt": "Robomente"
+  },
+  {
+   "i": 86,
+   "n": 7600,
+   "som": "",
+   "en": "Floating Eye Bot",
+   "pt": "Robô Olho Flutuante"
+  },
+  {
+   "i": 87,
+   "n": 7700,
+   "som": "",
+   "en": "Sentry Bot",
+   "pt": "Robô Sentinela"
+  },
+  {
+   "i": 88,
+   "n": 7800,
+   "som": "",
+   "en": "Sentry Bot Mark II",
+   "pt": "Robô Sentinela Mark II"
+  },
+  {
+   "i": 89,
+   "n": 7900,
+   "som": "",
+   "en": "Robobrain",
+   "pt": "Robomente"
+  },
+  {
+   "i": 90,
+   "n": 8000,
+   "som": "",
+   "en": "Little Gecko",
+   "pt": "Lagartixa Pequena"
+  },
+  {
+   "i": 91,
+   "n": 8100,
+   "som": "",
+   "en": "Tough Lil Gecko",
+   "pt": "Lagartixa Durona"
+  },
+  {
+   "i": 92,
+   "n": 8200,
+   "som": "",
+   "en": "Wild Dog",
+   "pt": "Cão Selvagem"
+  },
+  {
+   "i": 93,
+   "n": 8201,
+   "som": "",
+   "en": "A mixed breed feral dog.",
+   "pt": "Um cão selvagem vira-lata."
+  },
+  {
+   "i": 94,
+   "n": 8300,
+   "som": "",
+   "en": "Golden Gecko",
+   "pt": "Lagartixa Dourada"
+  },
+  {
+   "i": 95,
+   "n": 8400,
+   "som": "",
+   "en": "Deathclaw",
+   "pt": "Destroçador"
+  },
+  {
+   "i": 96,
+   "n": 8500,
+   "som": "",
+   "en": "Deathclaw Spawn",
+   "pt": "Filhote de Destroçador"
+  },
+  {
+   "i": 97,
+   "n": 8600,
+   "som": "",
+   "en": "Tough Golden Gecko",
+   "pt": "Lagartixa Dourada Durona"
+  },
+  {
+   "i": 98,
+   "n": 8700,
+   "som": "",
+   "en": "Lynette",
+   "pt": "Lynette"
+  },
+  {
+   "i": 99,
+   "n": 8800,
+   "som": "",
+   "en": "Dr. Troy",
+   "pt": "Dr. Troy"
+  },
+  {
+   "i": 100,
+   "n": 8900,
+   "som": "",
+   "en": "John Cassidy",
+   "pt": "John Cassidy"
+  },
+  {
+   "i": 101,
+   "n": 9000,
+   "som": "",
+   "en": "Gregory",
+   "pt": "Gregory"
+  },
+  {
+   "i": 102,
+   "n": 9100,
+   "som": "",
+   "en": "Citizen (Female)",
+   "pt": "Cidadã"
+  },
+  {
+   "i": 103,
+   "n": 9200,
+   "som": "",
+   "en": "Citizen (Male)",
+   "pt": "Cidadão"
+  },
+  {
+   "i": 104,
+   "n": 9300,
+   "som": "",
+   "en": "Up Class Citizen (F)",
+   "pt": "Cidadã de Classe Alta"
+  },
+  {
+   "i": 105,
+   "n": 9400,
+   "som": "",
+   "en": "Up Class Citizen (M)",
+   "pt": "Cidadão de Classe Alta"
+  },
+  {
+   "i": 106,
+   "n": 9500,
+   "som": "",
+   "en": "Trapper",
+   "pt": "Armadilheiro"
+  },
+  {
+   "i": 107,
+   "n": 9600,
+   "som": "",
+   "en": "Trapper",
+   "pt": "Armadilheiro"
+  },
+  {
+   "i": 108,
+   "n": 9700,
+   "som": "",
+   "en": "Sulik",
+   "pt": "Sulik"
+  },
+  {
+   "i": 109,
+   "n": 9800,
+   "som": "",
+   "en": "Maida Buckner",
+   "pt": "Maida Buckner"
+  },
+  {
+   "i": 110,
+   "n": 9900,
+   "som": "",
+   "en": "Torr",
+   "pt": "Torr"
+  },
+  {
+   "i": 111,
+   "n": 10000,
+   "som": "",
+   "en": "Lumpy",
+   "pt": "Lumpy"
+  },
+  {
+   "i": 112,
+   "n": 10100,
+   "som": "",
+   "en": "Reactor Glowing One",
+   "pt": "Resplandecente do Reator"
+  },
+  {
+   "i": 113,
+   "n": 10200,
+   "som": "",
+   "en": "Reactor Ghoul",
+   "pt": "Necrótico do Reator"
+  },
+  {
+   "i": 114,
+   "n": 10300,
+   "som": "",
+   "en": "Reactor Guard",
+   "pt": "Guarda do Reator"
+  },
+  {
+   "i": 115,
+   "n": 10400,
+   "som": "",
+   "en": "Zomak",
+   "pt": "Zomak"
+  },
+  {
+   "i": 116,
+   "n": 10500,
+   "som": "",
+   "en": "Skeeter",
+   "pt": "Skeeter"
+  },
+  {
+   "i": 117,
+   "n": 10600,
+   "som": "",
+   "en": "The Brain",
+   "pt": "The Brain"
+  },
+  {
+   "i": 118,
+   "n": 10700,
+   "som": "",
+   "en": "Lenny",
+   "pt": "Lenny"
+  },
+  {
+   "i": 119,
+   "n": 10800,
+   "som": "",
+   "en": "Wooz",
+   "pt": "Wooz"
+  },
+  {
+   "i": 120,
+   "n": 10900,
+   "som": "",
+   "en": "Harold",
+   "pt": "Harold"
+  },
+  {
+   "i": 121,
+   "n": 11000,
+   "som": "",
+   "en": "Mole Rat",
+   "pt": "Rato-Toupeira"
+  },
+  {
+   "i": 122,
+   "n": 11100,
+   "som": "",
+   "en": "Greater Mole Rat",
+   "pt": "Rato-Toupeira Maior"
+  },
+  {
+   "i": 123,
+   "n": 11200,
+   "som": "",
+   "en": "Pig Rat",
+   "pt": "Pig Rat"
+  },
+  {
+   "i": 124,
+   "n": 11300,
+   "som": "",
+   "en": "Tough Pig Rat",
+   "pt": "Pig Rat Durão"
+  },
+  {
+   "i": 125,
+   "n": 11400,
+   "som": "",
+   "en": "Weak Brahmin",
+   "pt": "Brahmin Fraca"
+  },
+  {
+   "i": 126,
+   "n": 11401,
+   "som": "",
+   "en": "A two-headed, mutant cow.",
+   "pt": "Uma vaca mutante de duas cabeças."
+  },
+  {
+   "i": 127,
+   "n": 11500,
+   "som": "",
+   "en": "A.Pwr.Armor (don't use)",
+   "pt": "Arm. Pot. Avanç. (não usar)"
+  },
+  {
+   "i": 128,
+   "n": 11600,
+   "som": "",
+   "en": "Mutated Rat",
+   "pt": "Rato Mutante"
+  },
+  {
+   "i": 129,
+   "n": 11601,
+   "som": "",
+   "en": "A tough mutant rat.",
+   "pt": "Um rato mutante durão."
+  },
+  {
+   "i": 130,
+   "n": 11700,
+   "som": "",
+   "en": "Mutated Mole Rat",
+   "pt": "Rato-Toupeira Mutante"
+  },
+  {
+   "i": 131,
+   "n": 11701,
+   "som": "",
+   "en": "A tough mutant mole rat.",
+   "pt": "Um rato-toupeira mutante durão."
+  },
+  {
+   "i": 132,
+   "n": 11800,
+   "som": "",
+   "en": "Mutated Pig Rat",
+   "pt": "Pig Rat Mutante"
+  },
+  {
+   "i": 133,
+   "n": 11801,
+   "som": "",
+   "en": "A tough mutant pig rat.",
+   "pt": "Um pig rat mutante durão."
+  },
+  {
+   "i": 134,
+   "n": 11900,
+   "som": "",
+   "en": "Super Mutant",
+   "pt": "Supermutante"
+  },
+  {
+   "i": 135,
+   "n": 12000,
+   "som": "",
+   "en": "Powerful Mutant",
+   "pt": "Mutante Poderoso"
+  },
+  {
+   "i": 136,
+   "n": 12100,
+   "som": "",
+   "en": "Melchoir",
+   "pt": "Melchoir"
+  },
+  {
+   "i": 137,
+   "n": 12200,
+   "som": "",
+   "en": "Hero Andro (don't use)",
+   "pt": "Herói Andro (não usar)"
+  },
+  {
+   "i": 138,
+   "n": 12300,
+   "som": "",
+   "en": "Hero Andro (don't use)",
+   "pt": "Herói Andro (não usar)"
+  },
+  {
+   "i": 139,
+   "n": 12400,
+   "som": "",
+   "en": "Hero Male (don't use)",
+   "pt": "Herói (não usar)"
+  },
+  {
+   "i": 140,
+   "n": 12500,
+   "som": "",
+   "en": "Hero Female (don't use)",
+   "pt": "Heroína (não usar)"
+  },
+  {
+   "i": 141,
+   "n": 12600,
+   "som": "",
+   "en": "Hero Male (don't use)",
+   "pt": "Herói (não usar)"
+  },
+  {
+   "i": 142,
+   "n": 12700,
+   "som": "",
+   "en": "Hero Female (don't use)",
+   "pt": "Heroína (não usar)"
+  },
+  {
+   "i": 143,
+   "n": 12800,
+   "som": "",
+   "en": "Hero Male (don't use)",
+   "pt": "Herói (não usar)"
+  },
+  {
+   "i": 144,
+   "n": 12900,
+   "som": "",
+   "en": "Hero Female (don't use)",
+   "pt": "Heroína (não usar)"
+  },
+  {
+   "i": 145,
+   "n": 13000,
+   "som": "",
+   "en": "Hero Male (don't use)",
+   "pt": "Herói (não usar)"
+  },
+  {
+   "i": 146,
+   "n": 13100,
+   "som": "",
+   "en": "Hero Female (don't use)",
+   "pt": "Heroína (não usar)"
+  },
+  {
+   "i": 147,
+   "n": 13200,
+   "som": "",
+   "en": "Hero Male (don't use)",
+   "pt": "Herói (não usar)"
+  },
+  {
+   "i": 148,
+   "n": 13300,
+   "som": "",
+   "en": "Hero Female (don't use)",
+   "pt": "Heroína (não usar)"
+  },
+  {
+   "i": 149,
+   "n": 13400,
+   "som": "",
+   "en": "Vault City Guard",
+   "pt": "Guarda de Vault City"
+  },
+  {
+   "i": 150,
+   "n": 13500,
+   "som": "",
+   "en": "Vault City Guard",
+   "pt": "Guarda de Vault City"
+  },
+  {
+   "i": 151,
+   "n": 13600,
+   "som": "",
+   "en": "Cyberdog",
+   "pt": "Cibercão"
+  },
+  {
+   "i": 152,
+   "n": 13700,
+   "som": "",
+   "en": "NCR Guard",
+   "pt": "Guarda da NRC"
+  },
+  {
+   "i": 153,
+   "n": 13800,
+   "som": "",
+   "en": "NCR Guard",
+   "pt": "Guarda da NRC"
+  },
+  {
+   "i": 154,
+   "n": 13900,
+   "som": "",
+   "en": "NCR Melee Guard",
+   "pt": "Guarda Corpo a Corpo da NRC"
+  },
+  {
+   "i": 155,
+   "n": 14000,
+   "som": "",
+   "en": "Slaver Guard",
+   "pt": "Guarda Escravagista"
+  },
+  {
+   "i": 156,
+   "n": 14100,
+   "som": "",
+   "en": "Slaver Overseer",
+   "pt": "Capataz Escravagista"
+  },
+  {
+   "i": 157,
+   "n": 14200,
+   "som": "",
+   "en": "Grand Master Trader",
+   "pt": "Grande Mestre Negociador"
+  },
+  {
+   "i": 158,
+   "n": 14300,
+   "som": "",
+   "en": "Grand Master Trader",
+   "pt": "Grande Mestre Negociador"
+  },
+  {
+   "i": 159,
+   "n": 14400,
+   "som": "",
+   "en": "Tandi",
+   "pt": "Tandi"
+  },
+  {
+   "i": 160,
+   "n": 14500,
+   "som": "",
+   "en": "Merc",
+   "pt": "Merc"
+  },
+  {
+   "i": 161,
+   "n": 14600,
+   "som": "",
+   "en": "Ratch",
+   "pt": "Ratch"
+  },
+  {
+   "i": 162,
+   "n": 14700,
+   "som": "",
+   "en": "Skeeter",
+   "pt": "Skeeter"
+  },
+  {
+   "i": 163,
+   "n": 14800,
+   "som": "",
+   "en": "Mikey",
+   "pt": "Mikey"
+  },
+  {
+   "i": 164,
+   "n": 14900,
+   "som": "",
+   "en": "NCR Bartender",
+   "pt": "Barman da NRC"
+  },
+  {
+   "i": 165,
+   "n": 15000,
+   "som": "",
+   "en": "Shop Owner",
+   "pt": "Dono de Loja"
+  },
+  {
+   "i": 166,
+   "n": 15100,
+   "som": "",
+   "en": "Gruthar",
+   "pt": "Gruthar"
+  },
+  {
+   "i": 167,
+   "n": 15200,
+   "som": "",
+   "en": "Goris",
+   "pt": "Goris"
+  },
+  {
+   "i": 168,
+   "n": 15300,
+   "som": "",
+   "en": "Molerat Fighter",
+   "pt": "Lutador Rato-Toupeira"
+  },
+  {
+   "i": 169,
+   "n": 15400,
+   "som": "",
+   "en": "Molerat Fighter",
+   "pt": "Lutador Rato-Toupeira"
+  },
+  {
+   "i": 170,
+   "n": 15500,
+   "som": "",
+   "en": "Molerat Fighter",
+   "pt": "Lutador Rato-Toupeira"
+  },
+  {
+   "i": 171,
+   "n": 15600,
+   "som": "",
+   "en": "Molerat Fighter",
+   "pt": "Lutador Rato-Toupeira"
+  },
+  {
+   "i": 172,
+   "n": 15700,
+   "som": "",
+   "en": "Molerat Fighter",
+   "pt": "Lutador Rato-Toupeira"
+  },
+  {
+   "i": 173,
+   "n": 15800,
+   "som": "",
+   "en": "Molerat Fighter",
+   "pt": "Lutador Rato-Toupeira"
+  },
+  {
+   "i": 174,
+   "n": 15900,
+   "som": "",
+   "en": "Generic Ghoul",
+   "pt": "Necrótico Comum"
+  },
+  {
+   "i": 175,
+   "n": 16000,
+   "som": "",
+   "en": "Myron",
+   "pt": "Myron"
+  },
+  {
+   "i": 176,
+   "n": 16100,
+   "som": "",
+   "en": "Marcus",
+   "pt": "Marcus"
+  },
+  {
+   "i": 177,
+   "n": 16200,
+   "som": "",
+   "en": "Doc Jones",
+   "pt": "Doc Jones"
+  },
+  {
+   "i": 178,
+   "n": 16300,
+   "som": "",
+   "en": "Davin",
+   "pt": "Davin"
+  },
+  {
+   "i": 179,
+   "n": 16400,
+   "som": "",
+   "en": "Miria",
+   "pt": "Miria"
+  },
+  {
+   "i": 180,
+   "n": 16500,
+   "som": "",
+   "en": "Laddie",
+   "pt": "Laddie"
+  },
+  {
+   "i": 181,
+   "n": 16600,
+   "som": "",
+   "en": "Rondo",
+   "pt": "Rondo"
+  },
+  {
+   "i": 182,
+   "n": 16700,
+   "som": "",
+   "en": "Ranch Hand",
+   "pt": "Peão de Rancho"
+  },
+  {
+   "i": 183,
+   "n": 16800,
+   "som": "",
+   "en": "Ranch Hand",
+   "pt": "Peão de Rancho"
+  },
+  {
+   "i": 184,
+   "n": 16900,
+   "som": "",
+   "en": "Ranch Hand",
+   "pt": "Peão de Rancho"
+  },
+  {
+   "i": 185,
+   "n": 17000,
+   "som": "",
+   "en": "Bouncer",
+   "pt": "Leão de Chácara"
+  },
+  {
+   "i": 186,
+   "n": 17100,
+   "som": "",
+   "en": "Bouncer",
+   "pt": "Leão de Chácara"
+  },
+  {
+   "i": 187,
+   "n": 17200,
+   "som": "",
+   "en": "Weak Mr. Handy",
+   "pt": "Mr. Handy Fraco"
+  },
+  {
+   "i": 188,
+   "n": 17300,
+   "som": "",
+   "en": "Generic Glowing One",
+   "pt": "Resplandecente Comum"
+  },
+  {
+   "i": 189,
+   "n": 17400,
+   "som": "",
+   "en": "Dar",
+   "pt": "Dar"
+  },
+  {
+   "i": 190,
+   "n": 17500,
+   "som": "",
+   "en": "Dalia",
+   "pt": "Dalia"
+  },
+  {
+   "i": 191,
+   "n": 17600,
+   "som": "",
+   "en": "Gordon",
+   "pt": "Gordon"
+  },
+  {
+   "i": 192,
+   "n": 17700,
+   "som": "",
+   "en": "test (don't use)",
+   "pt": "teste (não usar)"
+  },
+  {
+   "i": 193,
+   "n": 17800,
+   "som": "",
+   "en": "Reactor Ghoul",
+   "pt": "Necrótico do Reator"
+  },
+  {
+   "i": 194,
+   "n": 17900,
+   "som": "",
+   "en": "Generic Ghoul",
+   "pt": "Necrótico Comum"
+  },
+  {
+   "i": 195,
+   "n": 18000,
+   "som": "",
+   "en": "Matt",
+   "pt": "Matt"
+  },
+  {
+   "i": 196,
+   "n": 18100,
+   "som": "",
+   "en": "B. Hunter Lead (1-6)",
+   "pt": "Líder Caça-Recomp. (1-6)"
+  },
+  {
+   "i": 197,
+   "n": 18200,
+   "som": "",
+   "en": "Bounty Hunter (1-6)",
+   "pt": "Caça-Recompensas (1-6)"
+  },
+  {
+   "i": 198,
+   "n": 18300,
+   "som": "",
+   "en": "B. Hunter Lead (7-12)",
+   "pt": "Líder Caça-Recomp. (7-12)"
+  },
+  {
+   "i": 199,
+   "n": 18400,
+   "som": "",
+   "en": "Bounty Hunter (7-12)",
+   "pt": "Caça-Recompensas (7-12)"
+  },
+  {
+   "i": 200,
+   "n": 18500,
+   "som": "",
+   "en": "Bounty Hunter (7-12)",
+   "pt": "Caça-Recompensas (7-12)"
+  },
+  {
+   "i": 201,
+   "n": 18600,
+   "som": "",
+   "en": "B. Hunter Lead (13-18)",
+   "pt": "Líder Caça-Recomp. (13-18)"
+  },
+  {
+   "i": 202,
+   "n": 18700,
+   "som": "",
+   "en": "Bounty Hunter (13-18)",
+   "pt": "Caça-Recompensas (13-18)"
+  },
+  {
+   "i": 203,
+   "n": 18800,
+   "som": "",
+   "en": "Bounty Hunter (13-18)",
+   "pt": "Caça-Recompensas (13-18)"
+  },
+  {
+   "i": 204,
+   "n": 18900,
+   "som": "",
+   "en": "B. Hunter Lead (19-?)",
+   "pt": "Líder Caça-Recomp. (19-?)"
+  },
+  {
+   "i": 205,
+   "n": 19000,
+   "som": "",
+   "en": "Bounty Hunter (19-?)",
+   "pt": "Caça-Recompensas (19-?)"
+  },
+  {
+   "i": 206,
+   "n": 19100,
+   "som": "",
+   "en": "Bess",
+   "pt": "Bess"
+  },
+  {
+   "i": 207,
+   "n": 19101,
+   "som": "",
+   "en": "A two headed, mutant cow.",
+   "pt": "Uma vaca mutante de duas cabeças."
+  },
+  {
+   "i": 208,
+   "n": 19200,
+   "som": "",
+   "en": "Balthas",
+   "pt": "Balthas"
+  },
+  {
+   "i": 209,
+   "n": 19300,
+   "som": "",
+   "en": "Grisham",
+   "pt": "Grisham"
+  },
+  {
+   "i": 210,
+   "n": 19400,
+   "som": "",
+   "en": "Phil",
+   "pt": "Phil"
+  },
+  {
+   "i": 211,
+   "n": 19500,
+   "som": "",
+   "en": "Chicken",
+   "pt": "Galinha"
+  },
+  {
+   "i": 212,
+   "n": 19600,
+   "som": "",
+   "en": "Karl",
+   "pt": "Karl"
+  },
+  {
+   "i": 213,
+   "n": 19700,
+   "som": "",
+   "en": "Jonny",
+   "pt": "Jonny"
+  },
+  {
+   "i": 214,
+   "n": 19800,
+   "som": "",
+   "en": "Jo",
+   "pt": "Jo"
+  },
+  {
+   "i": 215,
+   "n": 19900,
+   "som": "",
+   "en": "Zeke",
+   "pt": "Zeke"
+  },
+  {
+   "i": 216,
+   "n": 20000,
+   "som": "",
+   "en": "Butcher",
+   "pt": "Açougueiro"
+  },
+  {
+   "i": 217,
+   "n": 20100,
+   "som": "",
+   "en": "Petey",
+   "pt": "Petey"
+  },
+  {
+   "i": 218,
+   "n": 20200,
+   "som": "",
+   "en": "Primitive Hunter",
+   "pt": "Caçador Primitivo"
+  },
+  {
+   "i": 219,
+   "n": 20300,
+   "som": "",
+   "en": "Primitive Hunter",
+   "pt": "Caçador Primitivo"
+  },
+  {
+   "i": 220,
+   "n": 20400,
+   "som": "",
+   "en": "Cannibal",
+   "pt": "Canibal"
+  },
+  {
+   "i": 221,
+   "n": 20500,
+   "som": "",
+   "en": "Cannibal",
+   "pt": "Canibal"
+  },
+  {
+   "i": 222,
+   "n": 20600,
+   "som": "",
+   "en": "Holy Man",
+   "pt": "Homem Santo"
+  },
+  {
+   "i": 223,
+   "n": 20700,
+   "som": "",
+   "en": "Holy Woman",
+   "pt": "Mulher Santa"
+  },
+  {
+   "i": 224,
+   "n": 20800,
+   "som": "",
+   "en": "Nomad- Low",
+   "pt": "Nômade Fraco"
+  },
+  {
+   "i": 225,
+   "n": 20900,
+   "som": "",
+   "en": "Nomad- Med",
+   "pt": "Nômade Médio"
+  },
+  {
+   "i": 226,
+   "n": 21000,
+   "som": "",
+   "en": "Nomad- Low",
+   "pt": "Nômade Fraco"
+  },
+  {
+   "i": 227,
+   "n": 21100,
+   "som": "",
+   "en": "Nomad- Med",
+   "pt": "Nômade Médio"
+  },
+  {
+   "i": 228,
+   "n": 21200,
+   "som": "",
+   "en": "Bandit",
+   "pt": "Salteador"
+  },
+  {
+   "i": 229,
+   "n": 21300,
+   "som": "",
+   "en": "Bandit",
+   "pt": "Salteador"
+  },
+  {
+   "i": 230,
+   "n": 21400,
+   "som": "",
+   "en": "Farmer",
+   "pt": "Fazendeiro"
+  },
+  {
+   "i": 231,
+   "n": 21500,
+   "som": "",
+   "en": "Farmer",
+   "pt": "Fazendeiro"
+  },
+  {
+   "i": 232,
+   "n": 21600,
+   "som": "",
+   "en": "Mantis",
+   "pt": "Louva-a-Deus"
+  },
+  {
+   "i": 233,
+   "n": 21700,
+   "som": "",
+   "en": "Slaver",
+   "pt": "Escravagista"
+  },
+  {
+   "i": 234,
+   "n": 21800,
+   "som": "",
+   "en": "Slaver",
+   "pt": "Escravagista"
+  },
+  {
+   "i": 235,
+   "n": 21900,
+   "som": "",
+   "en": "Wild Brahmin",
+   "pt": "Brahmin Selvagem"
+  },
+  {
+   "i": 236,
+   "n": 22000,
+   "som": "",
+   "en": "Homesteader",
+   "pt": "Colono"
+  },
+  {
+   "i": 237,
+   "n": 22100,
+   "som": "",
+   "en": "Homesteader",
+   "pt": "Colono"
+  },
+  {
+   "i": 238,
+   "n": 22200,
+   "som": "",
+   "en": "Vault City Patrol",
+   "pt": "Patrulha de Vault City"
+  },
+  {
+   "i": 239,
+   "n": 22300,
+   "som": "",
+   "en": "Vault City Patrol",
+   "pt": "Patrulha de Vault City"
+  },
+  {
+   "i": 240,
+   "n": 22400,
+   "som": "",
+   "en": "Strong Slaver",
+   "pt": "Escravagista Forte"
+  },
+  {
+   "i": 241,
+   "n": 22500,
+   "som": "",
+   "en": "Strong Slaver",
+   "pt": "Escravagista Forte"
+  },
+  {
+   "i": 242,
+   "n": 22600,
+   "som": "",
+   "en": "Crazies",
+   "pt": "Malucos"
+  },
+  {
+   "i": 243,
+   "n": 22700,
+   "som": "",
+   "en": "Scavengers",
+   "pt": "Saqueadores"
+  },
+  {
+   "i": 244,
+   "n": 22800,
+   "som": "",
+   "en": "Glow Crazies",
+   "pt": "Malucos do Glow"
+  },
+  {
+   "i": 245,
+   "n": 22900,
+   "som": "",
+   "en": "Glow Scavengers",
+   "pt": "Saqueadores do Glow"
+  },
+  {
+   "i": 246,
+   "n": 23000,
+   "som": "",
+   "en": "Fisherman",
+   "pt": "Pescador"
+  },
+  {
+   "i": 247,
+   "n": 23100,
+   "som": "",
+   "en": "Fisherwoman",
+   "pt": "Pescadora"
+  },
+  {
+   "i": 248,
+   "n": 23200,
+   "som": "",
+   "en": "Wilder",
+   "pt": "Selvagem"
+  },
+  {
+   "i": 249,
+   "n": 23300,
+   "som": "",
+   "en": "Wilder",
+   "pt": "Selvagem"
+  },
+  {
+   "i": 250,
+   "n": 23400,
+   "som": "",
+   "en": "Bootlegger",
+   "pt": "Contrabandista"
+  },
+  {
+   "i": 251,
+   "n": 23500,
+   "som": "",
+   "en": "Bootlegger",
+   "pt": "Contrabandista"
+  },
+  {
+   "i": 252,
+   "n": 23600,
+   "som": "",
+   "en": "Prospector",
+   "pt": "Garimpeiro"
+  },
+  {
+   "i": 253,
+   "n": 23700,
+   "som": "",
+   "en": "Prospector",
+   "pt": "Garimpeiro"
+  },
+  {
+   "i": 254,
+   "n": 23800,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 255,
+   "n": 23900,
+   "som": "",
+   "en": "Raider",
+   "pt": "Invasor"
+  },
+  {
+   "i": 256,
+   "n": 24000,
+   "som": "",
+   "en": "Fire Gecko",
+   "pt": "Lagartixa de Fogo"
+  },
+  {
+   "i": 257,
+   "n": 24100,
+   "som": "",
+   "en": "Tough Fire Gecko",
+   "pt": "Lagartixa de Fogo Durona"
+  },
+  {
+   "i": 258,
+   "n": 24200,
+   "som": "",
+   "en": "Alien",
+   "pt": "Alienígena"
+  },
+  {
+   "i": 259,
+   "n": 24300,
+   "som": "",
+   "en": "Tough Alien",
+   "pt": "Alienígena Durão"
+  },
+  {
+   "i": 260,
+   "n": 24400,
+   "som": "",
+   "en": "Sm Tough Deathclaw",
+   "pt": "Destroçador Pequeno Durão"
+  },
+  {
+   "i": 261,
+   "n": 24500,
+   "som": "",
+   "en": "Tough Deathclaw",
+   "pt": "Destroçador Durão"
+  },
+  {
+   "i": 262,
+   "n": 24600,
+   "som": "",
+   "en": "Floater",
+   "pt": "Flutuador"
+  },
+  {
+   "i": 263,
+   "n": 24700,
+   "som": "",
+   "en": "Nasty Floater",
+   "pt": "Flutuador Asqueroso"
+  },
+  {
+   "i": 264,
+   "n": 24800,
+   "som": "",
+   "en": "Centaur",
+   "pt": "Centauro"
+  },
+  {
+   "i": 265,
+   "n": 24900,
+   "som": "",
+   "en": "Mean Centaur",
+   "pt": "Centauro Malvado"
+  },
+  {
+   "i": 266,
+   "n": 25000,
+   "som": "",
+   "en": "Enclave Patrol",
+   "pt": "Patrulha do Enclave"
+  },
+  {
+   "i": 267,
+   "n": 25100,
+   "som": "",
+   "en": "Enclave Patrol",
+   "pt": "Patrulha do Enclave"
+  },
+  {
+   "i": 268,
+   "n": 25200,
+   "som": "",
+   "en": "Press Gang",
+   "pt": "Recrutadores à Força"
+  },
+  {
+   "i": 269,
+   "n": 25300,
+   "som": "",
+   "en": "Press Gang",
+   "pt": "Recrutadores à Força"
+  },
+  {
+   "i": 270,
+   "n": 25400,
+   "som": "",
+   "en": "Mercenary",
+   "pt": "Mercenário"
+  },
+  {
+   "i": 271,
+   "n": 25500,
+   "som": "",
+   "en": "Mercenary",
+   "pt": "Mercenário"
+  },
+  {
+   "i": 272,
+   "n": 25600,
+   "som": "",
+   "en": "Nightkin",
+   "pt": "Nightkin"
+  },
+  {
+   "i": 273,
+   "n": 25700,
+   "som": "",
+   "en": "Tough Nightkin",
+   "pt": "Nightkin Durão"
+  },
+  {
+   "i": 274,
+   "n": 25800,
+   "som": "",
+   "en": "Tough Ghoul",
+   "pt": "Necrótico Durão"
+  },
+  {
+   "i": 275,
+   "n": 25900,
+   "som": "",
+   "en": "Mobster",
+   "pt": "Mafioso"
+  },
+  {
+   "i": 276,
+   "n": 26000,
+   "som": "",
+   "en": "Yakuza",
+   "pt": "Yakuza"
+  },
+  {
+   "i": 277,
+   "n": 26100,
+   "som": "",
+   "en": "NCR Ranger",
+   "pt": "Vigia da NRC"
+  },
+  {
+   "i": 278,
+   "n": 26200,
+   "som": "",
+   "en": "NCR Ranger",
+   "pt": "Vigia da NRC"
+  },
+  {
+   "i": 279,
+   "n": 26300,
+   "som": "",
+   "en": "Maurader",
+   "pt": "Saqueador"
+  },
+  {
+   "i": 280,
+   "n": 26400,
+   "som": "",
+   "en": "Maurader",
+   "pt": "Saqueador"
+  },
+  {
+   "i": 281,
+   "n": 26500,
+   "som": "",
+   "en": "Pretty Boy Lloyd",
+   "pt": "Pretty Boy Lloyd"
+  },
+  {
+   "i": 282,
+   "n": 26600,
+   "som": "",
+   "en": "Vorpal Rat",
+   "pt": "Rato Vorpal"
+  },
+  {
+   "i": 283,
+   "n": 26700,
+   "som": "",
+   "en": "Vault 13 Man",
+   "pt": "Homem do Refúgio 13"
+  },
+  {
+   "i": 284,
+   "n": 26800,
+   "som": "",
+   "en": "Vault 13 Woman",
+   "pt": "Mulher do Refúgio 13"
+  },
+  {
+   "i": 285,
+   "n": 26900,
+   "som": "",
+   "en": "Bridge Guardian",
+   "pt": "Guardião da Ponte"
+  },
+  {
+   "i": 286,
+   "n": 27000,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 287,
+   "n": 27100,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 288,
+   "n": 27200,
+   "som": "",
+   "en": "Hakeswill",
+   "pt": "Hakeswill"
+  },
+  {
+   "i": 289,
+   "n": 27300,
+   "som": "",
+   "en": "Big Jesus Mordino",
+   "pt": "Big Jesus Mordino"
+  },
+  {
+   "i": 290,
+   "n": 27400,
+   "som": "",
+   "en": "Dumar",
+   "pt": "Dumar"
+  },
+  {
+   "i": 291,
+   "n": 27500,
+   "som": "",
+   "en": "Mother Deathclaw",
+   "pt": "Mãe Destroçadora"
+  },
+  {
+   "i": 292,
+   "n": 27600,
+   "som": "",
+   "en": "The Dragon",
+   "pt": "The Dragon"
+  },
+  {
+   "i": 293,
+   "n": 27700,
+   "som": "",
+   "en": "Lo Pan",
+   "pt": "Lo Pan"
+  },
+  {
+   "i": 294,
+   "n": 27800,
+   "som": "",
+   "en": "Hubologist",
+   "pt": "Hubologista"
+  },
+  {
+   "i": 295,
+   "n": 27900,
+   "som": "",
+   "en": "Hubologist",
+   "pt": "Hubologista"
+  },
+  {
+   "i": 296,
+   "n": 28000,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 297,
+   "n": 28100,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 298,
+   "n": 28200,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 299,
+   "n": 28300,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 300,
+   "n": 28400,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 301,
+   "n": 28500,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 302,
+   "n": 28600,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 303,
+   "n": 28700,
+   "som": "",
+   "en": "Mysterious Stranger",
+   "pt": "Estranho Misterioso"
+  },
+  {
+   "i": 304,
+   "n": 28800,
+   "som": "",
+   "en": "Pres. Bodyguard",
+   "pt": "Guarda-Costas Presidencial"
+  },
+  {
+   "i": 305,
+   "n": 28900,
+   "som": "",
+   "en": "Deathclaw Egg",
+   "pt": "Ovo de Destroçador"
+  },
+  {
+   "i": 306,
+   "n": 29000,
+   "som": "",
+   "en": "Metzger",
+   "pt": "Metzger"
+  },
+  {
+   "i": 307,
+   "n": 29100,
+   "som": "",
+   "en": "Enclave Guard",
+   "pt": "Guarda do Enclave"
+  },
+  {
+   "i": 308,
+   "n": 29200,
+   "som": "",
+   "en": "Enclave Guard",
+   "pt": "Guarda do Enclave"
+  },
+  {
+   "i": 309,
+   "n": 29300,
+   "som": "",
+   "en": "President",
+   "pt": "Presidente"
+  },
+  {
+   "i": 310,
+   "n": 29400,
+   "som": "",
+   "en": "Vice President",
+   "pt": "Vice-Presidente"
+  },
+  {
+   "i": 311,
+   "n": 29500,
+   "som": "",
+   "en": "Technicion",
+   "pt": "Técnico"
+  },
+  {
+   "i": 312,
+   "n": 29600,
+   "som": "",
+   "en": "Badger",
+   "pt": "Badger"
+  },
+  {
+   "i": 313,
+   "n": 29700,
+   "som": "",
+   "en": "Dr. Fung",
+   "pt": "Dr. Fung"
+  },
+  {
+   "i": 314,
+   "n": 29800,
+   "som": "",
+   "en": "Kid",
+   "pt": "Garoto"
+  },
+  {
+   "i": 315,
+   "n": 29900,
+   "som": "",
+   "en": "Kid",
+   "pt": "Garoto"
+  },
+  {
+   "i": 316,
+   "n": 30000,
+   "som": "",
+   "en": "Gun Merchant",
+   "pt": "Comerciante de Armas"
+  },
+  {
+   "i": 317,
+   "n": 30100,
+   "som": "",
+   "en": "Shi Lab Tech",
+   "pt": "Técnico do Laboratório Shi"
+  },
+  {
+   "i": 318,
+   "n": 30200,
+   "som": "",
+   "en": "Shi Guard",
+   "pt": "Guarda dos Shi"
+  },
+  {
+   "i": 319,
+   "n": 30300,
+   "som": "",
+   "en": "Shi Peasant",
+   "pt": "Camponês Shi"
+  },
+  {
+   "i": 320,
+   "n": 30400,
+   "som": "",
+   "en": "Shi Peasant",
+   "pt": "Camponês Shi"
+  },
+  {
+   "i": 321,
+   "n": 30500,
+   "som": "",
+   "en": "Lo Pan Peasant",
+   "pt": "Camponês do Lo Pan"
+  },
+  {
+   "i": 322,
+   "n": 30600,
+   "som": "",
+   "en": "Lo Pan Peasant",
+   "pt": "Camponês do Lo Pan"
+  },
+  {
+   "i": 323,
+   "n": 30700,
+   "som": "",
+   "en": "Dock Worker",
+   "pt": "Estivador"
+  },
+  {
+   "i": 324,
+   "n": 30800,
+   "som": "",
+   "en": "Shi Merchant",
+   "pt": "Comerciante Shi"
+  },
+  {
+   "i": 325,
+   "n": 30900,
+   "som": "",
+   "en": "Keeng Ra'at",
+   "pt": "Keeng Ra'at"
+  },
+  {
+   "i": 326,
+   "n": 31000,
+   "som": "",
+   "en": "Sulik - Stage 1",
+   "pt": "Sulik - Estágio 1"
+  },
+  {
+   "i": 327,
+   "n": 31100,
+   "som": "",
+   "en": "Sulik - Stage 2",
+   "pt": "Sulik - Estágio 2"
+  },
+  {
+   "i": 328,
+   "n": 31200,
+   "som": "",
+   "en": "Sulik - Stage 3",
+   "pt": "Sulik - Estágio 3"
+  },
+  {
+   "i": 329,
+   "n": 31300,
+   "som": "",
+   "en": "Sulik - Stage 4",
+   "pt": "Sulik - Estágio 4"
+  },
+  {
+   "i": 330,
+   "n": 31400,
+   "som": "",
+   "en": "Sulik - Stage 5",
+   "pt": "Sulik - Estágio 5"
+  },
+  {
+   "i": 331,
+   "n": 31500,
+   "som": "",
+   "en": "Sulik - Stage 6",
+   "pt": "Sulik - Estágio 6"
+  },
+  {
+   "i": 332,
+   "n": 31600,
+   "som": "",
+   "en": "Lenny - Stage 1",
+   "pt": "Lenny - Estágio 1"
+  },
+  {
+   "i": 333,
+   "n": 31700,
+   "som": "",
+   "en": "Lenny - Stage 2",
+   "pt": "Lenny - Estágio 2"
+  },
+  {
+   "i": 334,
+   "n": 31800,
+   "som": "",
+   "en": "Lenny - Stage 3",
+   "pt": "Lenny - Estágio 3"
+  },
+  {
+   "i": 335,
+   "n": 31900,
+   "som": "",
+   "en": "Goris - Stage 1",
+   "pt": "Goris - Estágio 1"
+  },
+  {
+   "i": 336,
+   "n": 32000,
+   "som": "",
+   "en": "Goris - Stage 2",
+   "pt": "Goris - Estágio 2"
+  },
+  {
+   "i": 337,
+   "n": 32100,
+   "som": "",
+   "en": "Goris - Stage 3",
+   "pt": "Goris - Estágio 3"
+  },
+  {
+   "i": 338,
+   "n": 32200,
+   "som": "",
+   "en": "Goris - Stage 4",
+   "pt": "Goris - Estágio 4"
+  },
+  {
+   "i": 339,
+   "n": 32300,
+   "som": "",
+   "en": "Goris - Stage 5",
+   "pt": "Goris - Estágio 5"
+  },
+  {
+   "i": 340,
+   "n": 32400,
+   "som": "",
+   "en": "Goris - Stage 6",
+   "pt": "Goris - Estágio 6"
+  },
+  {
+   "i": 341,
+   "n": 32500,
+   "som": "",
+   "en": "Myron - Stage 1",
+   "pt": "Myron - Estágio 1"
+  },
+  {
+   "i": 342,
+   "n": 32600,
+   "som": "",
+   "en": "Myron - Stage 2",
+   "pt": "Myron - Estágio 2"
+  },
+  {
+   "i": 343,
+   "n": 32700,
+   "som": "",
+   "en": "Myron - Stage 3",
+   "pt": "Myron - Estágio 3"
+  },
+  {
+   "i": 344,
+   "n": 32800,
+   "som": "",
+   "en": "Myron - Stage 4",
+   "pt": "Myron - Estágio 4"
+  },
+  {
+   "i": 345,
+   "n": 32900,
+   "som": "",
+   "en": "Marcus - Stage 1",
+   "pt": "Marcus - Estágio 1"
+  },
+  {
+   "i": 346,
+   "n": 33000,
+   "som": "",
+   "en": "Marcus - Stage 2",
+   "pt": "Marcus - Estágio 2"
+  },
+  {
+   "i": 347,
+   "n": 33100,
+   "som": "",
+   "en": "Marcus - Stage 3",
+   "pt": "Marcus - Estágio 3"
+  },
+  {
+   "i": 348,
+   "n": 33200,
+   "som": "",
+   "en": "Marcus - Stage 4",
+   "pt": "Marcus - Estágio 4"
+  },
+  {
+   "i": 349,
+   "n": 33300,
+   "som": "",
+   "en": "Marcus - Stage 5",
+   "pt": "Marcus - Estágio 5"
+  },
+  {
+   "i": 350,
+   "n": 33400,
+   "som": "",
+   "en": "Cyberdog - Stage 1",
+   "pt": "Cibercão - Estágio 1"
+  },
+  {
+   "i": 351,
+   "n": 33500,
+   "som": "",
+   "en": "Cyberdog - Stage 2",
+   "pt": "Cibercão - Estágio 2"
+  },
+  {
+   "i": 352,
+   "n": 33600,
+   "som": "",
+   "en": "Cyberdog - Stage 3",
+   "pt": "Cibercão - Estágio 3"
+  },
+  {
+   "i": 353,
+   "n": 33700,
+   "som": "",
+   "en": "Cyberdog - Stage 4",
+   "pt": "Cibercão - Estágio 4"
+  },
+  {
+   "i": 354,
+   "n": 33800,
+   "som": "",
+   "en": "Cassidy - Stage 1",
+   "pt": "Cassidy - Estágio 1"
+  },
+  {
+   "i": 355,
+   "n": 33900,
+   "som": "",
+   "en": "Cassidy - Stage 2",
+   "pt": "Cassidy - Estágio 2"
+  },
+  {
+   "i": 356,
+   "n": 34000,
+   "som": "",
+   "en": "Cassidy - Stage 3",
+   "pt": "Cassidy - Estágio 3"
+  },
+  {
+   "i": 357,
+   "n": 34100,
+   "som": "",
+   "en": "Cassidy - Stage 4",
+   "pt": "Cassidy - Estágio 4"
+  },
+  {
+   "i": 358,
+   "n": 34200,
+   "som": "",
+   "en": "Dogmeat",
+   "pt": "Dogmeat"
+  },
+  {
+   "i": 359,
+   "n": 34300,
+   "som": "",
+   "en": "Dogmeat - Stage 1",
+   "pt": "Dogmeat - Estágio 1"
+  },
+  {
+   "i": 360,
+   "n": 34400,
+   "som": "",
+   "en": "Dogmeat - Stage 2",
+   "pt": "Dogmeat - Estágio 2"
+  },
+  {
+   "i": 361,
+   "n": 34500,
+   "som": "",
+   "en": "Dogmeat - Stage 3",
+   "pt": "Dogmeat - Estágio 3"
+  },
+  {
+   "i": 362,
+   "n": 34600,
+   "som": "",
+   "en": "Dogmeat - Stage 4",
+   "pt": "Dogmeat - Estágio 4"
+  },
+  {
+   "i": 363,
+   "n": 34700,
+   "som": "",
+   "en": "Dogmeat - Stage 5",
+   "pt": "Dogmeat - Estágio 5"
+  },
+  {
+   "i": 364,
+   "n": 34800,
+   "som": "",
+   "en": "Dogmeat - Stage 6",
+   "pt": "Dogmeat - Estágio 6"
+  },
+  {
+   "i": 365,
+   "n": 34900,
+   "som": "",
+   "en": "Robobrain - Stage 1",
+   "pt": "Robomente - Estágio 1"
+  },
+  {
+   "i": 366,
+   "n": 35000,
+   "som": "",
+   "en": "Robobrain - Stage 2",
+   "pt": "Robomente - Estágio 2"
+  },
+  {
+   "i": 367,
+   "n": 35100,
+   "som": "",
+   "en": "Robobrain - Stage 3",
+   "pt": "Robomente - Estágio 3"
+  },
+  {
+   "i": 368,
+   "n": 35200,
+   "som": "",
+   "en": "Robobrain - Stage 4",
+   "pt": "Robomente - Estágio 4"
+  },
+  {
+   "i": 369,
+   "n": 35300,
+   "som": "",
+   "en": "Robobrain - Stage 5",
+   "pt": "Robomente - Estágio 5"
+  },
+  {
+   "i": 370,
+   "n": 35400,
+   "som": "",
+   "en": "Queen Alien",
+   "pt": "Rainha Alienígena"
+  },
+  {
+   "i": 371,
+   "n": 35500,
+   "som": "",
+   "en": "Black Radscorpion",
+   "pt": "Escorpião Radioativo Negro"
+  },
+  {
+   "i": 372,
+   "n": 35600,
+   "som": "",
+   "en": "Black Radscorpion",
+   "pt": "Escorpião Radioativo Negro"
+  },
+  {
+   "i": 373,
+   "n": 35700,
+   "som": "",
+   "en": "Spud",
+   "pt": "Spud"
+  },
+  {
+   "i": 374,
+   "n": 35800,
+   "som": "",
+   "en": "Mercenary Captain",
+   "pt": "Capitão Mercenário"
+  },
+  {
+   "i": 375,
+   "n": 35900,
+   "som": "",
+   "en": "Mercenary",
+   "pt": "Mercenário"
+  },
+  {
+   "i": 376,
+   "n": 36000,
+   "som": "",
+   "en": "Mercenary",
+   "pt": "Mercenário"
+  },
+  {
+   "i": 377,
+   "n": 36100,
+   "som": "",
+   "en": "Shadow-Who-Walks",
+   "pt": "Shadow-Who-Walks"
+  },
+  {
+   "i": 378,
+   "n": 36200,
+   "som": "",
+   "en": "Punk",
+   "pt": "Punk"
+  },
+  {
+   "i": 379,
+   "n": 36300,
+   "som": "",
+   "en": "Punk",
+   "pt": "Punk"
+  },
+  {
+   "i": 380,
+   "n": 36400,
+   "som": "",
+   "en": "Marc",
+   "pt": "Marc"
+  },
+  {
+   "i": 381,
+   "n": 36500,
+   "som": "",
+   "en": "Dave H.",
+   "pt": "Dave H."
+  },
+  {
+   "i": 382,
+   "n": 36600,
+   "som": "",
+   "en": "Capt. A. Ron Meyers",
+   "pt": "Cap. A. Ron Meyers"
+  },
+  {
+   "i": 383,
+   "n": 36700,
+   "som": "",
+   "en": "Chip",
+   "pt": "Chip"
+  },
+  {
+   "i": 384,
+   "n": 36800,
+   "som": "",
+   "en": "AHS-9",
+   "pt": "AHS-9"
+  },
+  {
+   "i": 385,
+   "n": 36900,
+   "som": "",
+   "en": "Hubologist Guard",
+   "pt": "Guarda Hubologista"
+  },
+  {
+   "i": 386,
+   "n": 37000,
+   "som": "",
+   "en": "Hubologist Guard",
+   "pt": "Guarda Hubologista"
+  },
+  {
+   "i": 387,
+   "n": 37100,
+   "som": "",
+   "en": "Juan",
+   "pt": "Juan"
+  },
+  {
+   "i": 388,
+   "n": 37200,
+   "som": "",
+   "en": "Vikki",
+   "pt": "Vikki"
+  },
+  {
+   "i": 389,
+   "n": 37300,
+   "som": "",
+   "en": "Vic - Stage 1",
+   "pt": "Vic - Estágio 1"
+  },
+  {
+   "i": 390,
+   "n": 37400,
+   "som": "",
+   "en": "Vic - Stage 2",
+   "pt": "Vic - Estágio 2"
+  },
+  {
+   "i": 391,
+   "n": 37500,
+   "som": "",
+   "en": "Vic - Stage 3",
+   "pt": "Vic - Estágio 3"
+  },
+  {
+   "i": 392,
+   "n": 37600,
+   "som": "",
+   "en": "Vic - Stage 4",
+   "pt": "Vic - Estágio 4"
+  },
+  {
+   "i": 393,
+   "n": 37700,
+   "som": "",
+   "en": "Vic - Stage 5",
+   "pt": "Vic - Estágio 5"
+  },
+  {
+   "i": 394,
+   "n": 37800,
+   "som": "",
+   "en": "Vic - Stage 6",
+   "pt": "Vic - Estágio 6"
+  },
+  {
+   "i": 395,
+   "n": 37900,
+   "som": "",
+   "en": "RoboBrain - Chimp",
+   "pt": "Robomente - Chimpanzé"
+  },
+  {
+   "i": 396,
+   "n": 38000,
+   "som": "",
+   "en": "Robobrain - Abnormal",
+   "pt": "Robomente - Anormal"
+  },
+  {
+   "i": 397,
+   "n": 38100,
+   "som": "",
+   "en": "Robobrain - Human",
+   "pt": "Robomente - Humano"
+  },
+  {
+   "i": 398,
+   "n": 38200,
+   "som": "",
+   "en": "Giant Ant",
+   "pt": "Formiga Gigante"
+  },
+  {
+   "i": 399,
+   "n": 38300,
+   "som": "",
+   "en": "Tough Giant Ant",
+   "pt": "Formiga Gigante Durona"
+  },
+  {
+   "i": 400,
+   "n": 38400,
+   "som": "",
+   "en": "Pariah Dog",
+   "pt": "Cão Pária"
+  },
+  {
+   "i": 401,
+   "n": 38500,
+   "som": "",
+   "en": "Zurak",
+   "pt": "Zurak"
+  },
+  {
+   "i": 402,
+   "n": 38600,
+   "som": "",
+   "en": "Imbot",
+   "pt": "Imbot"
+  },
+  {
+   "i": 403,
+   "n": 38700,
+   "som": "",
+   "en": "Jimmy",
+   "pt": "Jimmy"
+  },
+  {
+   "i": 404,
+   "n": 38800,
+   "som": "",
+   "en": "Wejungh",
+   "pt": "Wejungh"
+  },
+  {
+   "i": 405,
+   "n": 38900,
+   "som": "",
+   "en": "Herb",
+   "pt": "Herb"
+  },
+  {
+   "i": 406,
+   "n": 39000,
+   "som": "",
+   "en": "Loopal",
+   "pt": "Loopal"
+  },
+  {
+   "i": 407,
+   "n": 39100,
+   "som": "",
+   "en": "Jobe",
+   "pt": "Jobe"
+  },
+  {
+   "i": 408,
+   "n": 39200,
+   "som": "",
+   "en": "Smitty",
+   "pt": "Smitty"
+  },
+  {
+   "i": 409,
+   "n": 39300,
+   "som": "",
+   "en": "Rube",
+   "pt": "Rube"
+  },
+  {
+   "i": 410,
+   "n": 39400,
+   "som": "",
+   "en": "Master Krall",
+   "pt": "Mestre Krall"
+  },
+  {
+   "i": 411,
+   "n": 39500,
+   "som": "",
+   "en": "Ziggy",
+   "pt": "Ziggy"
+  },
+  {
+   "i": 412,
+   "n": 39600,
+   "som": "",
+   "en": "Master Khung",
+   "pt": "Mestre Khung"
+  },
+  {
+   "i": 413,
+   "n": 39700,
+   "som": "",
+   "en": "John Bishop",
+   "pt": "John Bishop"
+  },
+  {
+   "i": 414,
+   "n": 39800,
+   "som": "",
+   "en": "Angela Bishop",
+   "pt": "Angela Bishop"
+  },
+  {
+   "i": 415,
+   "n": 39900,
+   "som": "",
+   "en": "Mrs. Bishop",
+   "pt": "Sra. Bishop"
+  },
+  {
+   "i": 416,
+   "n": 40000,
+   "som": "",
+   "en": "Bishop's Guard 1",
+   "pt": "Guarda do Bishop 1"
+  },
+  {
+   "i": 417,
+   "n": 40100,
+   "som": "",
+   "en": "Bishop's Guard 2",
+   "pt": "Guarda do Bishop 2"
+  },
+  {
+   "i": 418,
+   "n": 40200,
+   "som": "",
+   "en": "Bishop's Thug 1",
+   "pt": "Capanga do Bishop 1"
+  },
+  {
+   "i": 419,
+   "n": 40300,
+   "som": "",
+   "en": "Bishop's Thug 2",
+   "pt": "Capanga do Bishop 2"
+  },
+  {
+   "i": 420,
+   "n": 40400,
+   "som": "",
+   "en": "Angry Brahmin",
+   "pt": "Brahmin Furiosa"
+  },
+  {
+   "i": 421,
+   "n": 40500,
+   "som": "",
+   "en": "Lil' Jesus",
+   "pt": "Lil' Jesus"
+  },
+  {
+   "i": 422,
+   "n": 40600,
+   "som": "",
+   "en": "Big Jesus",
+   "pt": "Big Jesus"
+  },
+  {
+   "i": 423,
+   "n": 40700,
+   "som": "",
+   "en": "Mordino Men 1",
+   "pt": "Homens dos Mordino 1"
+  },
+  {
+   "i": 424,
+   "n": 40800,
+   "som": "",
+   "en": "Mordino Men 2",
+   "pt": "Homens dos Mordino 2"
+  },
+  {
+   "i": 425,
+   "n": 40900,
+   "som": "",
+   "en": "Mordino Men 3",
+   "pt": "Homens dos Mordino 3"
+  },
+  {
+   "i": 426,
+   "n": 41000,
+   "som": "",
+   "en": "Myron's Guard 1",
+   "pt": "Guarda do Myron 1"
+  },
+  {
+   "i": 427,
+   "n": 41100,
+   "som": "",
+   "en": "Myron's Guard 2",
+   "pt": "Guarda do Myron 2"
+  },
+  {
+   "i": 428,
+   "n": 41200,
+   "som": "",
+   "en": "Mr. Wright",
+   "pt": "Sr. Wright"
+  },
+  {
+   "i": 429,
+   "n": 41300,
+   "som": "",
+   "en": "Mrs. Wright",
+   "pt": "Sra. Wright"
+  },
+  {
+   "i": 430,
+   "n": 41400,
+   "som": "",
+   "en": "Chris Wright",
+   "pt": "Chris Wright"
+  },
+  {
+   "i": 431,
+   "n": 41500,
+   "som": "",
+   "en": "Keith Wright",
+   "pt": "Keith Wright"
+  },
+  {
+   "i": 432,
+   "n": 41600,
+   "som": "",
+   "en": "Wright Son 1",
+   "pt": "Filho Wright 1"
+  },
+  {
+   "i": 433,
+   "n": 41700,
+   "som": "",
+   "en": "Wright Son 2",
+   "pt": "Filho Wright 2"
+  },
+  {
+   "i": 434,
+   "n": 41800,
+   "som": "",
+   "en": "Wright Daughter 1",
+   "pt": "Filha Wright 1"
+  },
+  {
+   "i": 435,
+   "n": 41900,
+   "som": "",
+   "en": "Wright Daughter 2",
+   "pt": "Filha Wright 2"
+  },
+  {
+   "i": 436,
+   "n": 42000,
+   "som": "",
+   "en": "Mr. Salvatore",
+   "pt": "Sr. Salvatore"
+  },
+  {
+   "i": 437,
+   "n": 42100,
+   "som": "",
+   "en": "Mason",
+   "pt": "Mason"
+  },
+  {
+   "i": 438,
+   "n": 42200,
+   "som": "",
+   "en": "Salvatore Thug 1",
+   "pt": "Capanga do Salvatore 1"
+  },
+  {
+   "i": 439,
+   "n": 42300,
+   "som": "",
+   "en": "Salvatore Thug 2",
+   "pt": "Capanga do Salvatore 2"
+  },
+  {
+   "i": 440,
+   "n": 42400,
+   "som": "",
+   "en": "Generic Bartender 1",
+   "pt": "Barman Comum 1"
+  },
+  {
+   "i": 441,
+   "n": 42500,
+   "som": "",
+   "en": "Generic Bartender 2",
+   "pt": "Barman Comum 2"
+  },
+  {
+   "i": 442,
+   "n": 42600,
+   "som": "",
+   "en": "Generic Bartender 3",
+   "pt": "Barman Comum 3"
+  },
+  {
+   "i": 443,
+   "n": 42700,
+   "som": "",
+   "en": "Boxer 1",
+   "pt": "Boxeador 1"
+  },
+  {
+   "i": 444,
+   "n": 42800,
+   "som": "",
+   "en": "Boxer 2",
+   "pt": "Boxeador 2"
+  },
+  {
+   "i": 445,
+   "n": 42900,
+   "som": "",
+   "en": "Boxer 3",
+   "pt": "Boxeador 3"
+  },
+  {
+   "i": 446,
+   "n": 43000,
+   "som": "",
+   "en": "Boxer 4",
+   "pt": "Boxeador 4"
+  },
+  {
+   "i": 447,
+   "n": 43100,
+   "som": "",
+   "en": "Mike the Masticator",
+   "pt": "Mike the Masticator"
+  },
+  {
+   "i": 448,
+   "n": 43200,
+   "som": "",
+   "en": "Holyfeld",
+   "pt": "Holyfeld"
+  },
+  {
+   "i": 449,
+   "n": 43300,
+   "som": "",
+   "en": "McKneely",
+   "pt": "McKneely"
+  },
+  {
+   "i": 450,
+   "n": 43400,
+   "som": "",
+   "en": "Stuart Little",
+   "pt": "Stuart Little"
+  },
+  {
+   "i": 451,
+   "n": 43500,
+   "som": "",
+   "en": "Corsican Brothers",
+   "pt": "Corsican Brothers"
+  },
+  {
+   "i": 452,
+   "n": 43600,
+   "som": "",
+   "en": "Corsican Bitches",
+   "pt": "Corsican Bitches"
+  },
+  {
+   "i": 453,
+   "n": 43700,
+   "som": "",
+   "en": "Father Tully",
+   "pt": "Padre Tully"
+  },
+  {
+   "i": 454,
+   "n": 43800,
+   "som": "",
+   "en": "Casino Bouncer 1",
+   "pt": "Segurança do Cassino 1"
+  },
+  {
+   "i": 455,
+   "n": 43900,
+   "som": "",
+   "en": "Casino Bouncer 2",
+   "pt": "Segurança do Cassino 2"
+  },
+  {
+   "i": 456,
+   "n": 44000,
+   "som": "",
+   "en": "Casino Girl",
+   "pt": "Garota do Cassino"
+  },
+  {
+   "i": 457,
+   "n": 44100,
+   "som": "",
+   "en": "Drug Dealer/Pimp1",
+   "pt": "Traficante/Cafetão 1"
+  },
+  {
+   "i": 458,
+   "n": 44200,
+   "som": "",
+   "en": "Drug Dealer/Pimp2",
+   "pt": "Traficante/Cafetão 2"
+  },
+  {
+   "i": 459,
+   "n": 44300,
+   "som": "",
+   "en": "Drug Dealer/Pimp3",
+   "pt": "Traficante/Cafetão 3"
+  },
+  {
+   "i": 460,
+   "n": 44400,
+   "som": "",
+   "en": "Drug Dealer/Pimp4",
+   "pt": "Traficante/Cafetão 4"
+  },
+  {
+   "i": 461,
+   "n": 44500,
+   "som": "",
+   "en": "McGee",
+   "pt": "McGee"
+  },
+  {
+   "i": 462,
+   "n": 44600,
+   "som": "",
+   "en": "Miss Kitty",
+   "pt": "Miss Kitty"
+  },
+  {
+   "i": 463,
+   "n": 44700,
+   "som": "",
+   "en": "Generic Slut 1",
+   "pt": "Vadia Comum 1"
+  },
+  {
+   "i": 464,
+   "n": 44800,
+   "som": "",
+   "en": "Generic Slut 2",
+   "pt": "Vadia Comum 2"
+  },
+  {
+   "i": 465,
+   "n": 44900,
+   "som": "",
+   "en": "Jagged Jimmy J",
+   "pt": "Jagged Jimmy J"
+  },
+  {
+   "i": 466,
+   "n": 45000,
+   "som": "",
+   "en": "Renesco",
+   "pt": "Renesco"
+  },
+  {
+   "i": 467,
+   "n": 45100,
+   "som": "",
+   "en": "Scientist",
+   "pt": "Cientista"
+  },
+  {
+   "i": 468,
+   "n": 45200,
+   "som": "",
+   "en": "Eldridge",
+   "pt": "Eldridge"
+  },
+  {
+   "i": 469,
+   "n": 45300,
+   "som": "",
+   "en": "Algernon",
+   "pt": "Algernon"
+  },
+  {
+   "i": 470,
+   "n": 45400,
+   "som": "",
+   "en": "Jules",
+   "pt": "Jules"
+  },
+  {
+   "i": 471,
+   "n": 45500,
+   "som": "",
+   "en": "Bureaucrat 1",
+   "pt": "Burocrata 1"
+  },
+  {
+   "i": 472,
+   "n": 45600,
+   "som": "",
+   "en": "Bureaucrat 2",
+   "pt": "Burocrata 2"
+  },
+  {
+   "i": 473,
+   "n": 45700,
+   "som": "",
+   "en": "Trader 1",
+   "pt": "Comerciante 1"
+  },
+  {
+   "i": 474,
+   "n": 45800,
+   "som": "",
+   "en": "Trader 2",
+   "pt": "Comerciante 2"
+  },
+  {
+   "i": 475,
+   "n": 45900,
+   "som": "",
+   "en": "Guard 1",
+   "pt": "Guarda 1"
+  },
+  {
+   "i": 476,
+   "n": 46000,
+   "som": "",
+   "en": "Guard 2",
+   "pt": "Guarda 2"
+  },
+  {
+   "i": 477,
+   "n": 46100,
+   "som": "",
+   "en": "Guard 3",
+   "pt": "Guarda 3"
+  },
+  {
+   "i": 478,
+   "n": 46200,
+   "som": "",
+   "en": "Guard 4",
+   "pt": "Guarda 4"
+  },
+  {
+   "i": 479,
+   "n": 46300,
+   "som": "",
+   "en": "Soldier 1",
+   "pt": "Soldado 1"
+  },
+  {
+   "i": 480,
+   "n": 46400,
+   "som": "",
+   "en": "Soldier 2",
+   "pt": "Soldado 2"
+  },
+  {
+   "i": 481,
+   "n": 46500,
+   "som": "",
+   "en": "Soldier 3",
+   "pt": "Soldado 3"
+  },
+  {
+   "i": 482,
+   "n": 46600,
+   "som": "",
+   "en": "Soldier 4",
+   "pt": "Soldado 4"
+  },
+  {
+   "i": 483,
+   "n": 46700,
+   "som": "",
+   "en": "Sgt. Stark",
+   "pt": "Sgt. Stark"
+  },
+  {
+   "i": 484,
+   "n": 46800,
+   "som": "",
+   "en": "\"Doc\" Andrew",
+   "pt": "\"Doc\" Andrew"
+  },
+  {
+   "i": 485,
+   "n": 46900,
+   "som": "",
+   "en": "Bartender",
+   "pt": "Barman"
+  },
+  {
+   "i": 486,
+   "n": 47000,
+   "som": "",
+   "en": "Gun Turret",
+   "pt": "Torreta"
+  },
+  {
+   "i": 487,
+   "n": 47001,
+   "som": "",
+   "en": "This is an automated gun turret equipped with a Dual Plasma Cannon.",
+   "pt": "Esta é uma torreta automática equipada com um Canhão de Plasma Duplo."
+  },
+  {
+   "i": 488,
+   "n": 47100,
+   "som": "",
+   "en": "K-9 (base)",
+   "pt": "K-9 (base)"
+  },
+  {
+   "i": 489,
+   "n": 47200,
+   "som": "",
+   "en": "K-9 (stage 1)",
+   "pt": "K-9 (estágio 1)"
+  },
+  {
+   "i": 490,
+   "n": 47300,
+   "som": "",
+   "en": "K-9 (stage 2)",
+   "pt": "K-9 (estágio 2)"
+  },
+  {
+   "i": 491,
+   "n": 47400,
+   "som": "",
+   "en": "K-9 (stage 3)",
+   "pt": "K-9 (estágio 3)"
+  },
+  {
+   "i": 492,
+   "n": 47500,
+   "som": "",
+   "en": "K-9 (stage 4)",
+   "pt": "K-9 (estágio 4)"
+  },
+  {
+   "i": 493,
+   "n": 47600,
+   "som": "",
+   "en": "Generic Cyberdog",
+   "pt": "Cibercão Comum"
+  },
+  {
+   "i": 494,
+   "n": 47700,
+   "som": "",
+   "en": "Wanamingo Egg",
+   "pt": "Ovo de Wanamingo"
+  },
+  {
+   "i": 495,
+   "n": 47800,
+   "som": "",
+   "en": "Lo Pan Guard",
+   "pt": "Guarda do Lo Pan"
+  },
+  {
+   "i": 496,
+   "n": 47900,
+   "som": "",
+   "en": "Marjorie",
+   "pt": "Marjorie"
+  },
+  {
+   "i": 497,
+   "n": 48000,
+   "som": "",
+   "en": "Auto-Cannon",
+   "pt": "Canhão Automático"
+  },
+  {
+   "i": 498,
+   "n": 48100,
+   "som": "",
+   "en": "Special Gecko Critter",
+   "pt": "Lagartixa Especial"
+  },
+  {
+   "i": 499,
+   "n": 48200,
+   "som": "",
+   "en": "Grim Reaper",
+   "pt": "Ceifador"
+  },
+  {
+   "i": 500,
+   "n": 48300,
+   "som": "",
+   "en": "Frank Horrigan",
+   "pt": "Frank Horrigan"
+  },
+  {
+   "i": 501,
+   "n": 48301,
+   "som": "",
+   "en": "The President's Body Guard",
+   "pt": "Guarda-Costas do Presidente"
+  }
+ ]
+}

@@ -1,0 +1,943 @@
+{
+ "arquivo": "DIALOG/DCSLAVE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a big, primitive-looking man.",
+   "pt": "Você vê um homem grande, de aparência primitiva."
+  },
+  {
+   "i": 1,
+   "n": 125,
+   "som": "",
+   "en": "He has cuts and bruises all over his body.",
+   "pt": "Ele tem cortes e hematomas pelo corpo todo."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "You see a slender, primitive woman.",
+   "pt": "Você vê uma mulher primitiva e esguia."
+  },
+  {
+   "i": 3,
+   "n": 175,
+   "som": "",
+   "en": "She looks like she's been beaten.",
+   "pt": "Parece que ela apanhou."
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "You see a ragged-looking man.",
+   "pt": "Você vê um homem maltrapilho."
+  },
+  {
+   "i": 5,
+   "n": 225,
+   "som": "",
+   "en": "He doesn't look very healthy.",
+   "pt": "Ele não parece muito saudável."
+  },
+  {
+   "i": 6,
+   "n": 250,
+   "som": "",
+   "en": "You see a woman captive.",
+   "pt": "Você vê uma cativa."
+  },
+  {
+   "i": 7,
+   "n": 275,
+   "som": "",
+   "en": "She's filthy and seems to be malnourished.",
+   "pt": "Ela está imunda e parece desnutrida."
+  },
+  {
+   "i": 8,
+   "n": 300,
+   "som": "",
+   "en": "No hurt, please!",
+   "pt": "Não machucar, por favor!"
+  },
+  {
+   "i": 9,
+   "n": 301,
+   "som": "",
+   "en": "We leave now?",
+   "pt": "A gente ir agora?"
+  },
+  {
+   "i": 10,
+   "n": 302,
+   "som": "",
+   "en": "No talk. Must run.",
+   "pt": "Não falar. Precisar correr."
+  },
+  {
+   "i": 11,
+   "n": 303,
+   "som": "",
+   "en": "Thank you for help.",
+   "pt": "Valeu por ajudar."
+  },
+  {
+   "i": 12,
+   "n": 304,
+   "som": "",
+   "en": "Thank you very much!",
+   "pt": "Valeu demais!"
+  },
+  {
+   "i": 13,
+   "n": 305,
+   "som": "",
+   "en": "You are a saint.",
+   "pt": "Você é um anjo."
+  },
+  {
+   "i": 14,
+   "n": 306,
+   "som": "",
+   "en": "What are you doing? We should go.",
+   "pt": "O que você está fazendo? Temos que ir."
+  },
+  {
+   "i": 15,
+   "n": 307,
+   "som": "",
+   "en": "Please help us escape.",
+   "pt": "Por favor, ajude a gente a fugir."
+  },
+  {
+   "i": 16,
+   "n": 320,
+   "som": "",
+   "en": "You bad!",
+   "pt": "Você ruim!"
+  },
+  {
+   "i": 17,
+   "n": 321,
+   "som": "",
+   "en": "We no talk you.",
+   "pt": "A gente não falar você."
+  },
+  {
+   "i": 18,
+   "n": 322,
+   "som": "",
+   "en": "We get free.",
+   "pt": "A gente ficar livre."
+  },
+  {
+   "i": 19,
+   "n": 323,
+   "som": "",
+   "en": "You no keep us.",
+   "pt": "Você não prender a gente."
+  },
+  {
+   "i": 20,
+   "n": 324,
+   "som": "",
+   "en": "You slaver!",
+   "pt": "Você escravagista!"
+  },
+  {
+   "i": 21,
+   "n": 325,
+   "som": "",
+   "en": "Why you slavers do this?",
+   "pt": "Por que vocês, escravagistas, fazem isso?"
+  },
+  {
+   "i": 22,
+   "n": 326,
+   "som": "",
+   "en": "How could you work for these people?",
+   "pt": "Como você pode trabalhar pra essa gente?"
+  },
+  {
+   "i": 23,
+   "n": 327,
+   "som": "",
+   "en": "We're not primitives!",
+   "pt": "A gente não é primitivo!"
+  },
+  {
+   "i": 24,
+   "n": 328,
+   "som": "",
+   "en": "Don't you have any morals?",
+   "pt": "Você não tem moral nenhuma?"
+  },
+  {
+   "i": 25,
+   "n": 329,
+   "som": "",
+   "en": "What's going to happen to us?",
+   "pt": "O que vai acontecer com a gente?"
+  },
+  {
+   "i": 26,
+   "n": 330,
+   "som": "",
+   "en": "What did we do wrong?",
+   "pt": "O que a gente fez de errado?"
+  },
+  {
+   "i": 27,
+   "n": 331,
+   "som": "",
+   "en": "Leave us alone, slaver!",
+   "pt": "Deixe a gente em paz, escravagista!"
+  },
+  {
+   "i": 28,
+   "n": 332,
+   "som": "",
+   "en": "Don't hurt me!",
+   "pt": "Não me machuque!"
+  },
+  {
+   "i": 29,
+   "n": 333,
+   "som": "",
+   "en": "Get away from me!",
+   "pt": "Saia de perto de mim!"
+  },
+  {
+   "i": 30,
+   "n": 350,
+   "som": "",
+   "en": "Who you?",
+   "pt": "Quem você?"
+  },
+  {
+   "i": 31,
+   "n": 351,
+   "som": "",
+   "en": "You no slaver.",
+   "pt": "Você não escravagista."
+  },
+  {
+   "i": 32,
+   "n": 352,
+   "som": "",
+   "en": "You no hurt?",
+   "pt": "Você não machucar?"
+  },
+  {
+   "i": 33,
+   "n": 353,
+   "som": "",
+   "en": "Friend?",
+   "pt": "Amizade?"
+  },
+  {
+   "i": 34,
+   "n": 354,
+   "som": "",
+   "en": "You help?",
+   "pt": "Você ajudar?"
+  },
+  {
+   "i": 35,
+   "n": 355,
+   "som": "",
+   "en": "What's going to happen to us?",
+   "pt": "O que vai acontecer com a gente?"
+  },
+  {
+   "i": 36,
+   "n": 356,
+   "som": "",
+   "en": "Were you captured too?",
+   "pt": "Pegaram você também?"
+  },
+  {
+   "i": 37,
+   "n": 357,
+   "som": "",
+   "en": "We're not primitives!",
+   "pt": "A gente não é primitivo!"
+  },
+  {
+   "i": 38,
+   "n": 358,
+   "som": "",
+   "en": "Who do these people think they are?",
+   "pt": "Quem essa gente pensa que é?"
+  },
+  {
+   "i": 39,
+   "n": 359,
+   "som": "",
+   "en": "Please help us!",
+   "pt": "Por favor, ajude a gente!"
+  },
+  {
+   "i": 40,
+   "n": 360,
+   "som": "",
+   "en": "Get me out of here.",
+   "pt": "Me tire daqui."
+  },
+  {
+   "i": 41,
+   "n": 380,
+   "som": "",
+   "en": "You no keep us here!",
+   "pt": "Você não prender a gente aqui!"
+  },
+  {
+   "i": 42,
+   "n": 381,
+   "som": "",
+   "en": "No right!",
+   "pt": "Não ter direito!"
+  },
+  {
+   "i": 43,
+   "n": 382,
+   "som": "",
+   "en": "We no bad!",
+   "pt": "A gente não mau!"
+  },
+  {
+   "i": 44,
+   "n": 383,
+   "som": "",
+   "en": "We help?",
+   "pt": "A gente ajudar?"
+  },
+  {
+   "i": 45,
+   "n": 384,
+   "som": "",
+   "en": "Free us!",
+   "pt": "Soltar a gente!"
+  },
+  {
+   "i": 46,
+   "n": 385,
+   "som": "",
+   "en": "No like.",
+   "pt": "Não gostar."
+  },
+  {
+   "i": 47,
+   "n": 386,
+   "som": "",
+   "en": "Bad place.",
+   "pt": "Lugar ruim."
+  },
+  {
+   "i": 48,
+   "n": 387,
+   "som": "",
+   "en": "Why bad people do this?",
+   "pt": "Por que gente má fazer isso?"
+  },
+  {
+   "i": 49,
+   "n": 388,
+   "som": "",
+   "en": "We no slave!",
+   "pt": "A gente não escravo!"
+  },
+  {
+   "i": 50,
+   "n": 389,
+   "som": "",
+   "en": "We do nothing wrong.",
+   "pt": "A gente não fazer nada errado."
+  },
+  {
+   "i": 51,
+   "n": 390,
+   "som": "",
+   "en": "Let go!",
+   "pt": "Soltar!"
+  },
+  {
+   "i": 52,
+   "n": 391,
+   "som": "",
+   "en": "What go on?",
+   "pt": "O que acontecer?"
+  },
+  {
+   "i": 53,
+   "n": 392,
+   "som": "",
+   "en": "Big noise?",
+   "pt": "Barulho grande?"
+  },
+  {
+   "i": 54,
+   "n": 393,
+   "som": "",
+   "en": "Who fight?",
+   "pt": "Quem brigar?"
+  },
+  {
+   "i": 55,
+   "n": 394,
+   "som": "",
+   "en": "What happen?",
+   "pt": "O que houve?"
+  },
+  {
+   "i": 56,
+   "n": 395,
+   "som": "",
+   "en": "Something happen?",
+   "pt": "Acontecer algo?"
+  },
+  {
+   "i": 57,
+   "n": 396,
+   "som": "",
+   "en": "Someone help us!",
+   "pt": "Alguém ajude a gente!"
+  },
+  {
+   "i": 58,
+   "n": 397,
+   "som": "",
+   "en": "Hey! Can't anyone hear me?",
+   "pt": "Ei! Ninguém me ouve?"
+  },
+  {
+   "i": 59,
+   "n": 398,
+   "som": "",
+   "en": "This is wrong!",
+   "pt": "Isso é errado!"
+  },
+  {
+   "i": 60,
+   "n": 399,
+   "som": "",
+   "en": "We didn't do anything!",
+   "pt": "A gente não fez nada!"
+  },
+  {
+   "i": 61,
+   "n": 400,
+   "som": "",
+   "en": "Let us out of here!",
+   "pt": "Tirem a gente daqui!"
+  },
+  {
+   "i": 62,
+   "n": 401,
+   "som": "",
+   "en": "Someone get us out!",
+   "pt": "Alguém tire a gente daqui!"
+  },
+  {
+   "i": 63,
+   "n": 402,
+   "som": "",
+   "en": "What did we do?",
+   "pt": "O que foi que a gente fez?"
+  },
+  {
+   "i": 64,
+   "n": 403,
+   "som": "",
+   "en": "We didn't do anything.",
+   "pt": "A gente não fez nada."
+  },
+  {
+   "i": 65,
+   "n": 404,
+   "som": "",
+   "en": "We don't deserve this.",
+   "pt": "A gente não merece isso."
+  },
+  {
+   "i": 66,
+   "n": 405,
+   "som": "",
+   "en": "Those bastards!",
+   "pt": "Esses desgraçados!"
+  },
+  {
+   "i": 67,
+   "n": 406,
+   "som": "",
+   "en": "Help us!",
+   "pt": "Ajudem a gente!"
+  },
+  {
+   "i": 68,
+   "n": 407,
+   "som": "",
+   "en": "Let me out!",
+   "pt": "Me deixem sair!"
+  },
+  {
+   "i": 69,
+   "n": 408,
+   "som": "",
+   "en": "We're not slaves!",
+   "pt": "A gente não é escravo!"
+  },
+  {
+   "i": 70,
+   "n": 409,
+   "som": "",
+   "en": "We're not primitives! Let us out of here!",
+   "pt": "A gente não é primitivo! Deixem a gente sair daqui!"
+  },
+  {
+   "i": 71,
+   "n": 410,
+   "som": "",
+   "en": "What's happening?",
+   "pt": "O que está acontecendo?"
+  },
+  {
+   "i": 72,
+   "n": 411,
+   "som": "",
+   "en": "Is someone here to save us?",
+   "pt": "Tem alguém aí pra salvar a gente?"
+  },
+  {
+   "i": 73,
+   "n": 412,
+   "som": "",
+   "en": "Over here!",
+   "pt": "Aqui!"
+  },
+  {
+   "i": 74,
+   "n": 413,
+   "som": "",
+   "en": "Help! Don't leave us!",
+   "pt": "Socorro! Não abandonem a gente!"
+  },
+  {
+   "i": 75,
+   "n": 414,
+   "som": "",
+   "en": "What was all that shooting?",
+   "pt": "O que foi aquele tiroteio todo?"
+  },
+  {
+   "i": 76,
+   "n": 415,
+   "som": "",
+   "en": "What's going on?",
+   "pt": "O que está havendo?"
+  },
+  {
+   "i": 77,
+   "n": 420,
+   "som": "",
+   "en": "Ahhh!",
+   "pt": "Ahhh!"
+  },
+  {
+   "i": 78,
+   "n": 421,
+   "som": "",
+   "en": "Ug!",
+   "pt": "Ug!"
+  },
+  {
+   "i": 79,
+   "n": 422,
+   "som": "",
+   "en": "Don't stop!",
+   "pt": "Não parem!"
+  },
+  {
+   "i": 80,
+   "n": 423,
+   "som": "",
+   "en": "Yes!",
+   "pt": "Isso!"
+  },
+  {
+   "i": 81,
+   "n": 424,
+   "som": "",
+   "en": "I'm heading as far away from this place as possible.",
+   "pt": "Vou pro lugar mais longe possível daqui."
+  },
+  {
+   "i": 82,
+   "n": 425,
+   "som": "",
+   "en": "Keep moving!",
+   "pt": "Continuem andando!"
+  },
+  {
+   "i": 83,
+   "n": 426,
+   "som": "",
+   "en": "Freedom! Freedom at last!",
+   "pt": "Liberdade! Liberdade, finalmente!"
+  },
+  {
+   "i": 84,
+   "n": 440,
+   "som": "",
+   "en": "What loud gun noise? What you want?",
+   "pt": "Que barulho alto de arma? O que você querer?"
+  },
+  {
+   "i": 85,
+   "n": 441,
+   "som": "",
+   "en": "Hey! What was all that gunfire? Are the slavers dead?",
+   "pt": "Ei! Que tiroteio todo foi aquele? Os escravagistas morreram?"
+  },
+  {
+   "i": 86,
+   "n": 442,
+   "som": "",
+   "en": "Hey! What was all that gunfire? What's going on?",
+   "pt": "Ei! Que tiroteio todo foi aquele? O que está havendo?"
+  },
+  {
+   "i": 87,
+   "n": 443,
+   "som": "",
+   "en": "That was Metzger's nightcap.",
+   "pt": "Era a saideira do Metzger."
+  },
+  {
+   "i": 88,
+   "n": 444,
+   "som": "",
+   "en": "Oh, nothing. Just checking up on you. Bye.",
+   "pt": "Ah, nada. Só passei pra ver como vocês estão. Tchau."
+  },
+  {
+   "i": 89,
+   "n": 445,
+   "som": "",
+   "en": "You are free to go. Metzger's dead.",
+   "pt": "Vocês estão livres pra ir. O Metzger morreu."
+  },
+  {
+   "i": 90,
+   "n": 446,
+   "som": "",
+   "en": "You free.",
+   "pt": "Você livre."
+  },
+  {
+   "i": 91,
+   "n": 447,
+   "som": "",
+   "en": " friend. He kill Mezgur. You go now.",
+   "pt": " amigo. Ele matar Mezgur. Você ir agora."
+  },
+  {
+   "i": 92,
+   "n": 448,
+   "som": "",
+   "en": " friend. She kill Mezgur. You go now.",
+   "pt": " amiga. Ela matar Mezgur. Você ir agora."
+  },
+  {
+   "i": 93,
+   "n": 460,
+   "som": "",
+   "en": "He dead? Me thank you! We leave fast. Bye. You friend.",
+   "pt": "Ele morrer? Eu agradecer! A gente ir rápido. Tchau. Você amizade."
+  },
+  {
+   "i": 94,
+   "n": 461,
+   "som": "",
+   "en": "What? Metzger's dead? Oh, thank you so much! We better leave before others show up. Thank you again.",
+   "pt": "O quê? O Metzger morreu? Ah, valeu demais! É melhor a gente ir antes que apareçam outros. Valeu de novo."
+  },
+  {
+   "i": 95,
+   "n": 462,
+   "som": "",
+   "en": "You're welcome. Now get out of here.",
+   "pt": "De nada. Agora saiam daqui."
+  },
+  {
+   "i": 96,
+   "n": 463,
+   "som": "",
+   "en": "Take care.",
+   "pt": "Se cuidem."
+  },
+  {
+   "i": 97,
+   "n": 464,
+   "som": "",
+   "en": "You're welcome.",
+   "pt": "De nada."
+  },
+  {
+   "i": 98,
+   "n": 480,
+   "som": "",
+   "en": "What you want?",
+   "pt": "O que você querer?"
+  },
+  {
+   "i": 99,
+   "n": 481,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 100,
+   "n": 482,
+   "som": "",
+   "en": "Oh, nothing.",
+   "pt": "Ah, nada."
+  },
+  {
+   "i": 101,
+   "n": 500,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 102,
+   "n": 501,
+   "som": "",
+   "en": "Never mind. You're free to go. Metzger's dead.",
+   "pt": "Deixa pra lá. Vocês estão livres pra ir. O Metzger morreu."
+  },
+  {
+   "i": 103,
+   "n": 510,
+   "som": "",
+   "en": "Wha? Free? Bad men gone? We go now! Thank you. You friend! Bye!",
+   "pt": "Hã? Livre? Homens maus sumir? A gente ir agora! Valeu. Você amizade! Tchau!"
+  },
+  {
+   "i": 104,
+   "n": 511,
+   "som": "",
+   "en": "Free? What? You killed them all? Thank you so much! We'd better leave while we still can. Thank you again, you're a saint!",
+   "pt": "Livre? O quê? Você matou todos eles? Valeu demais! É melhor a gente ir enquanto pode. Valeu de novo, você é um anjo!"
+  },
+  {
+   "i": 105,
+   "n": 520,
+   "som": "",
+   "en": "Damn you!",
+   "pt": "Vai pro inferno!"
+  },
+  {
+   "i": 106,
+   "n": 521,
+   "som": "",
+   "en": "Rot in hell!",
+   "pt": "Apodreça no inferno!"
+  },
+  {
+   "i": 107,
+   "n": 522,
+   "som": "",
+   "en": "You'll pay for this.",
+   "pt": "Você vai pagar por isso."
+  },
+  {
+   "i": 108,
+   "n": 523,
+   "som": "",
+   "en": "Why are you even talking to me?",
+   "pt": "Por que você ainda fala comigo?"
+  },
+  {
+   "i": 109,
+   "n": 524,
+   "som": "",
+   "en": "Leave me alone.",
+   "pt": "Me deixe em paz."
+  },
+  {
+   "i": 110,
+   "n": 525,
+   "som": "",
+   "en": "I don't want to talk to you.",
+   "pt": "Não quero falar com você."
+  },
+  {
+   "i": 111,
+   "n": 526,
+   "som": "",
+   "en": "How could you?!",
+   "pt": "Como você pôde?!"
+  },
+  {
+   "i": 112,
+   "n": 527,
+   "som": "",
+   "en": "I don't ever want to see you again.",
+   "pt": "Nunca mais quero te ver."
+  },
+  {
+   "i": 113,
+   "n": 528,
+   "som": "",
+   "en": "This isn't going to change things.",
+   "pt": "Isso não vai mudar nada."
+  },
+  {
+   "i": 114,
+   "n": 529,
+   "som": "",
+   "en": "I'll be on my way, if you don't mind.",
+   "pt": "Vou seguir meu caminho, se não se importa."
+  },
+  {
+   "i": 115,
+   "n": 530,
+   "som": "",
+   "en": "Please, just let me leave.",
+   "pt": "Por favor, só me deixe ir embora."
+  },
+  {
+   "i": 116,
+   "n": 531,
+   "som": "",
+   "en": "Just let me be on my way.",
+   "pt": "Só me deixe seguir meu caminho."
+  },
+  {
+   "i": 117,
+   "n": 532,
+   "som": "",
+   "en": "I still don't want to talk to you.",
+   "pt": "Ainda não quero falar com você."
+  },
+  {
+   "i": 118,
+   "n": 533,
+   "som": "",
+   "en": "Leave me alone.",
+   "pt": "Me deixe em paz."
+  },
+  {
+   "i": 119,
+   "n": 534,
+   "som": "",
+   "en": "No chance.",
+   "pt": "Sem chance."
+  },
+  {
+   "i": 120,
+   "n": 535,
+   "som": "",
+   "en": "You think this makes things better?",
+   "pt": "Você acha que isso conserta as coisas?"
+  },
+  {
+   "i": 121,
+   "n": 600,
+   "som": "",
+   "en": "We go?",
+   "pt": "A gente ir?"
+  },
+  {
+   "i": 122,
+   "n": 601,
+   "som": "",
+   "en": "No hurt?",
+   "pt": "Não machucar?"
+  },
+  {
+   "i": 123,
+   "n": 602,
+   "som": "",
+   "en": "Go!",
+   "pt": "Vai!"
+  },
+  {
+   "i": 124,
+   "n": 603,
+   "som": "",
+   "en": "Home!",
+   "pt": "Casa!"
+  },
+  {
+   "i": 125,
+   "n": 604,
+   "som": "",
+   "en": "Free?",
+   "pt": "Livre?"
+  },
+  {
+   "i": 126,
+   "n": 605,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 127,
+   "n": 606,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 128,
+   "n": 607,
+   "som": "",
+   "en": "Did you say free?",
+   "pt": "Você disse livre?"
+  },
+  {
+   "i": 129,
+   "n": 608,
+   "som": "",
+   "en": "I'm out of here!",
+   "pt": "Tô fora daqui!"
+  },
+  {
+   "i": 130,
+   "n": 609,
+   "som": "",
+   "en": "Let's go!",
+   "pt": "Vamos!"
+  },
+  {
+   "i": 131,
+   "n": 610,
+   "som": "",
+   "en": "Everyone! We're free!",
+   "pt": "Pessoal! A gente está livre!"
+  },
+  {
+   "i": 132,
+   "n": 611,
+   "som": "",
+   "en": "Yaaahooo!",
+   "pt": "Iaaahuuu!"
+  },
+  {
+   "i": 133,
+   "n": 700,
+   "som": "",
+   "en": "You free the slaves from their pens.",
+   "pt": "Você solta os escravos dos cercados."
+  }
+ ]
+}

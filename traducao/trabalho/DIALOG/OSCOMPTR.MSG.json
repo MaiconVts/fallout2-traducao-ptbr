@@ -1,0 +1,257 @@
+{
+ "arquivo": "DIALOG/OSCOMPTR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a computer terminal.",
+   "pt": "Você vê um terminal de computador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the voice interface terminal.",
+   "pt": "Você vê o terminal da interface de voz."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a standard computer terminal, modified for voice commands.",
+   "pt": "Você vê um terminal de computador padrão, modificado para comandos de voz."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You examine the computer terminal, but cannot find anything obviously wrong with it. What do\r\n you do?",
+   "pt": "Você examina o terminal, mas não encontra nada obviamente errado nele. O que você faz?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hit it in that 'special' way.",
+   "pt": "Dar aquela pancada com \"jeitinho\"."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Kick it in that 'special' spot.",
+   "pt": "Chutar naquele lugar \"especial\"."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Run the diagnostic program.",
+   "pt": "Executar o programa de diagnóstico."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Open it up and look inside.",
+   "pt": "Abrir e olhar por dentro."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Leave it alone.",
+   "pt": "Deixar quieto."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You gaze at the console for a while and decide upon the best spot to place a punch. After giving\r\n it your best 'this'll fix it' hit, the monitor flashes a couple of times and then stabilizes. There is\r\n no other effect.\r\n\r\nWhat do you do?",
+   "pt": "Você contempla o console por um tempo e escolhe o melhor lugar para dar um soco. Depois do seu melhor golpe de \"agora vai\", o monitor pisca algumas vezes e então se estabiliza. Não há nenhum outro efeito. O que você faz?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Kick it in that 'special' spot.",
+   "pt": "Chutar naquele lugar \"especial\"."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Run the diagnostic program.",
+   "pt": "Executar o programa de diagnóstico."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Open it up and look inside.",
+   "pt": "Abrir e olhar por dentro."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Leave it alone.",
+   "pt": "Deixar quieto."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "This well-known repair method produces two results. First, the monitor seems to go haywire for\r\n several seconds and then stabilizes. Second, you hear a breaking metal type of sound and the panel you\r\n kicked falls to the floor. What do you do?",
+   "pt": "Esse conhecido método de conserto produz dois resultados. Primeiro, o monitor parece enlouquecer por vários segundos e depois se estabiliza. Segundo, você ouve um som de metal quebrando e o painel que você chutou cai no chão. O que você faz?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Run the diagnostic program.",
+   "pt": "Executar o programa de diagnóstico."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Damn thing's open. Might as well look inside.",
+   "pt": "A porcaria abriu. Já que está assim, olhar por dentro."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Leave it alone.",
+   "pt": "Deixar quieto."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You are certain that the system should have a set of diagnostic routines available. However, the\r\n keyboard input seems to have been disabled. The unit accepts voice commands only. What do you do?",
+   "pt": "Você tem certeza de que o sistema deve ter um conjunto de rotinas de diagnóstico disponível. No entanto, a entrada pelo teclado parece ter sido desativada. O aparelho aceita somente comandos de voz. O que você faz?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "The only thing left is to look inside.",
+   "pt": "Só resta olhar por dentro."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Leave it alone.",
+   "pt": "Deixar quieto."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Peering into the mass of cables and circuit boards, you find that the system has been deliberately sabotaged.\r\n One of the circuit boards, the voice recognition module, is beyond repair and must be replaced.\r\n Now all you need to do is find a replacement module.",
+   "pt": "Espiando o emaranhado de cabos e placas de circuito, você descobre que o sistema foi sabotado de propósito. Uma das placas, o módulo de reconhecimento de voz, não tem conserto e precisa ser substituída. Agora só falta achar um módulo novo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Done.",
+   "pt": "Feito."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Done.",
+   "pt": "Feito."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You install the module in the terminal. The system is repaired.",
+   "pt": "Você instala o módulo no terminal. O sistema está consertado."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "The terminal needs a voice recognition module installed before it can become operational.",
+   "pt": "O terminal precisa de um módulo de reconhecimento de voz instalado para voltar a funcionar."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Done.",
+   "pt": "Feito."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "The system is working fine now.",
+   "pt": "O sistema agora está funcionando direito."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Accessing security footage, loading holographic playback...",
+   "pt": "Acessando imagens de segurança, carregando reprodução holográfica..."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You are the last, Gruthar. The stain of your kind will soon be wiped clean.",
+   "pt": "Você é o último, Gruthar. A mancha da sua espécie logo será apagada."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You tell your so-called President that he will burn for this.",
+   "pt": "Diga ao seu suposto Presidente que ele vai arder por isso."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Whatever. You were never anything more than a talking animal.",
+   "pt": "Tanto faz. Você nunca passou de um animal falante."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "That may be, but we were created through your experimentation. Your gave us life!",
+   "pt": "Pode ser, mas fomos criados pelos experimentos de vocês. Vocês nos deram a vida!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "And now I give you death.",
+   "pt": "E agora eu lhe dou a morte."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Take his body. The doctor wanted a specimen.",
+   "pt": "Levem o corpo. O doutor queria um espécime."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Their blood will run like the Nile!",
+   "pt": "O sangue deles vai correr como o Nilo!"
+  }
+ ]
+}

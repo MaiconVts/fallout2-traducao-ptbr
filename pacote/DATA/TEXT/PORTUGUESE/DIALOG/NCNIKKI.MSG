@@ -1,0 +1,268 @@
+# 0. QUICK LOOK (KNOW_NIKKI)
+{100}{}{Você vê Darlin' Nikki.}
+
+# 0. QUICK LOOK (DON'T KNOW_NIKKI)
+{125}{}{Você vê uma das crupiês do cassino.}
+
+# 0. LOOK [MALE, KNOW NIKKI] (WTG)
+{150}{}{Você vê Darlin' Nikki.}
+{000}{}{Você vê Darlin' Nikki. Ela pisca pra você.}
+{000}{}{Você vê Darlin' Nikki. Ela faz sinal pra você vir jogar.}
+{000}{}{Você vê Darlin' Nikki. O Mason tinha razão sobre a bunda dela.}
+{000}{}{Você vê Darlin' Nikki. O vestido mal cobre o corpo dela.}
+{000}{}{Você vê Darlin' Nikki. O Mason tinha razão sobre a bunda dela.}
+{000}{}{Você vê Darlin' Nikki. O vestido mal cobre o corpo dela.}
+
+# 1. LOOK [FEMALE, KNOW NIKKI] (WTG)
+{160}{}{Você vê Darlin' Nikki. Ela faz sinal pra você vir jogar.}
+{000}{}{Você vê Darlin' Nikki. O vestido mal cobre o corpo dela.}
+{000}{}{Você vê Darlin' Nikki. O vestido mal cobre o corpo dela.}
+
+# 2. LOOK (MALE, DON'T KNOW NIKKI) (WTG)
+{170}{}{Você vê uma das crupiês do cassino.}
+{000}{}{Você vê uma das crupiês do cassino. Ela pisca pra você.}
+{000}{}{Você vê uma das crupiês do cassino. Ela faz sinal pra você vir jogar.}
+{000}{}{Você vê uma das crupiês do cassino. Ela tem um belo par de pernas.}
+{000}{}{Você vê uma das crupiês do cassino. O vestido mal cobre o corpo dela.}
+{000}{}{Você vê uma das crupiês do cassino. Ela tem um cheiro muuuito bom.}
+
+# 3. LOOK (FEMALE, DON'T KNOW NIKKI) (WTG)
+{180}{}{Você vê uma das crupiês do cassino. Ela faz sinal pra você vir jogar.}
+{000}{}{Você vê uma das crupiês do cassino. O vestido mal cobre o corpo dela.}
+{000}{}{Você vê uma das crupiês do cassino. O vestido mal cobre o corpo dela.}
+{000}{}{Você vê uma das crupiês do cassino. Ela faz sinal pra você vir jogar.}
+
+# 4. FLOAT [ENCLAVE_DESTROYED = TRUE] (WTG)
+{200}{}{::Comemora::}
+{000}{}{::Bate palmas::}
+{000}{}{::Assobia::}
+{000}{}{[X]! Boas-vindas ao cassino, lenda!}
+{000}{}{Pensei que você tinha esquecido da gente enquanto salvava o mundo.}
+
+# 5. FLOAT [MADE MAN, SAME CASINO] (WTG)
+{210}{}{Olá, [MM]. Posso ajudar em... alguma coisa?}
+{000}{}{Se quiser um pouco de companhia mais tarde...}
+{000}{}{Ei, você... (pisca)... quer jogar?}
+{000}{}{Tem um ar tão... (arrepio)... perigoso.}
+{000}{}{Boas-vindas ao cassino, [MM].}
+{000}{}{Dá uma moral pra mim com o chefe?}
+{000}{}{Olá, senhora. Se precisar de alguma coisa, é só chamar.}
+{000}{}{Vai querer jogar, senhora?}
+{000}{}{Ela tem um ar tão... (arrepio)... perigoso.}
+
+# 7. FLOAT [MADE MAN, WRONG CASINO] (WTG)
+{220}{}{Parece que esse aí já tá apostando a própria vida.}
+{000}{}{Ih, acho que ele entrou no cassino errado...}
+{000}{}{Se ele não sair antes que os rapazes vejam...}
+{000}{}{Ih. Encrenca...}
+{000}{}{Parece que essa aí já tá apostando a própria vida.}
+{000}{}{Ih, acho que ela entrou no cassino errado...}
+{000}{}{Se ela não sair antes que os rapazes vejam...}
+
+# 9. FLOAT [PRIZEFIGHTER] (WTG)
+{230}{}{Ei, músculos. Quer gastar umas fichas?}
+{000}{}{Ei, fera... (pisca)... quer jogar?}
+{000}{}{Ei, fera... (sorri)... quer arriscar a sorte?}
+{000}{}{Se quiser um pouco de companhia mais tarde...}
+{000}{}{Será que eu falo com ele...}
+{000}{}{Ei, [PF]. Quer gastar umas fichas?}
+{000}{}{Se quer ganhar umas fichas, veio ao lugar certo.}
+{000}{}{Melhor cassino de New Reno. Do MUNDO, até.}
+{000}{}{A Dona Sorte tá na casa hoje... só dá ganhador!}
+{000}{}{Chega mais, [PF], vem ganhar umas fichas.}
+{000}{}{Quer mais uma bebida?}
+{000}{}{Boas-vindas ao cassino, [PF].}
+{000}{}{Olá, [PF]. Se precisar de alguma coisa, é só chamar.}
+{000}{}{Vai querer jogar, [PF]?}
+{000}{}{Boas-vindas ao cassino, [PF].}
+
+# 11. FLOAT [PORN STAR] (WTG)
+{250}{}{Ei, astro do cinema. Quer gastar umas fichas?}
+{000}{}{Ei, [PS]... (pisca)... quer jogar?}
+{000}{}{Ei, [PS]... (sorri)... quer arriscar a sorte?}
+{000}{}{Se quer ganhar umas fichas, [PS], veio ao lugar certo.}
+{000}{}{Melhor cassino de New Reno. Do MUNDO, até.}
+{000}{}{A Dona Sorte tá na casa hoje... só dá ganhador!}
+{000}{}{Chega mais, [PS], vem ganhar umas fichas.}
+{000}{}{Quer mais uma bebida?}
+{000}{}{Boas-vindas ao cassino, [PS].}
+{000}{}{Ei, dona estrela de cinema. Quer gastar um salário?}
+{000}{}{Vai dançar hoje?}
+
+# 13. FLOAT [NO REP] (WTG)
+{270}{}{Ei, docinho. Quer gastar umas fichas?}
+{000}{}{Ei, docinho... (pisca)... quer jogar?}
+{000}{}{Ei, docinho... (sorri)... quer arriscar a sorte?}
+{000}{}{Se quer ganhar umas fichas, veio ao lugar certo.}
+{000}{}{Melhor cassino de New Reno. Do MUNDO, até.}
+{000}{}{A Dona Sorte tá na casa hoje... só dá ganhador!}
+{000}{}{Chega mais, vem ganhar umas fichas.}
+{000}{}{Quer mais uma bebida, meu bem?}
+{000}{}{Boas-vindas ao cassino, meu bem.}
+{000}{}{Esta mesa tá livre, se quiser jogar...}
+{000}{}{Ei, meu bem. Quer gastar umas fichas?}
+{000}{}{Vai querer jogar, meu bem?}
+{000}{}{Boas-vindas ao cassino, meu bem.}
+
+# 15.  PLACE YOUR BETS (WTG, 22, 23)
+{290}{}{Olha, você tem que ter um parafuso a menos pra entrar aqui, mas... façam suas apostas. Aposta mínima de 5 fichas. Façam suas apostas...}
+{000}{}{Hum... façam suas apostas... aposta mínima de 5 fichas. Façam suas apostas...}
+{000}{}{Faça sua aposta, senhor. Aposta mínima de 5 fichas. Façam suas apostas...}
+{000}{}{Faça sua aposta, senhora. Aposta mínima de 5 fichas. Façam suas apostas...}
+{000}{}{Façam suas apostas, aposta mínima de 5 fichas. Façam suas apostas...}
+{000}{}{Mim a-pos-tar melhor que tu}
+{000}{}{Mim jogar dado nas calças}
+{000}{}{Que jogo ser esse? Poder apostar pele de Lagartixa? Mim ter lagar... ooooh... luz bonita ali!}
+{000}{}{Você tem [C] fichas. Apostar 5 fichas?}
+{000}{}{Apostar 15 fichas?}
+{000}{}{Apostar 25 fichas?}
+{000}{}{Apostar 50 fichas?}
+{000}{}{Você é a Nikki?}
+{000}{}{Como vai, Nikki?}
+{000}{}{Eita, muito caro pro meu bolso. Tô fora.}
+{000}{}{Hoje não vou apostar, valeu.}
+
+# 16.  RETARD (15)
+{310}{}{Ah, muito bem, senhor. Volte sempre.}
+{000}{}{Ah, muito bem, senhora. Volte sempre.}
+{000}{}{Hum... ouvi dizer que tão dando cérebro lá nos fundos. Talvez você devesse ir conferir.}
+{000}{}{Tchaaau-tchaaau}
+{000}{}{Booom. [X] sempre pode usar item novo no inventário}
+{000}{}{Ahn... cérebro... que ser isso?}
+
+# 17. POOR MAN (15)
+{320}{}{Muito bem, senhor. Volte sempre.}
+{000}{}{Muito bem, senhora. Volte sempre.}
+{000}{}{5 fichas? 'Muito caro pro seu bolso?' Meu chapa, você tá na cidade errada.}
+{000}{}{5 fichas? 'Muito caro pro seu bolso?' Meu chapa, você tá na cidade errada.}
+{000}{}{5 fichas? 'Muito caro pro seu bolso?' Garota, você tá na cidade errada.}
+{000}{}{5 fichas? 'Muito caro pro seu bolso?' Garota, você tá na cidade errada.}
+{000}{}{Vou conferir, valeu.}
+{000}{}{Pode ser, mas pelo menos *eu* não moro aqui.}
+
+# 18. LOOOOOOSER (15)
+{330}{}{Que pena, senhor. Mais sorte na próxima.}
+{000}{}{Que pena, senhora. Mais sorte na próxima.}
+{000}{}{Que pena, mais sorte na próxima.}
+{000}{}{Você tem [C] fichas. Continuar jogando?}
+{000}{}{Encerrar o dia.}
+{000}{}{Encerrar a noite.}
+
+# 19. WINNER (15)
+{340}{}{Ganhou! Muito bem, senhor!}
+{000}{}{Ganhou! Muito bem, senhora!}
+{000}{}{Ganhou!}
+{000}{}{Você tem [C] fichas. Continuar jogando?}
+{000}{}{Encerrar o dia.}
+{000}{}{Encerrar a noite.}
+
+# 20. WINNER x2 (15)
+{350}{}{Ganhou! Dobrou o seu dinheiro! Muito bem, senhor!}
+{000}{}{Ganhou! Dobrou o seu dinheiro! Muito bem, senhora!}
+{000}{}{Ganhou! Dobrou o seu dinheiro!}
+{000}{}{Você tem [C] fichas. Continuar jogando?}
+{000}{}{Encerrar o dia.}
+{000}{}{Encerrar a noite.}
+
+# 21. WINNER x3 (15)
+{360}{}{Ganhou! Triplicou o seu dinheiro! A sorte tá na casa hoje! Muito bem, senhor!}
+{000}{}{Ganhou! Triplicou o seu dinheiro! A sorte tá na casa hoje! Muito bem, senhor!}
+{000}{}{Ganhou! Triplicou o seu dinheiro!}
+{000}{}{Você tem [C] fichas. Continuar jogando?}
+{000}{}{Encerrar o dia.}
+{000}{}{Encerrar a noite.}
+
+# 22. YOU NIKKI? (15)
+{370}{}{Que que você quer agora? Veio desperdiçar o meu tempo ou vai fazer uma aposta?}
+{000}{}{Eu sou quem você QUISER que eu seja, querido. Agora, vai fazer uma aposta?}
+{000}{}{Eu sou quem você QUISER que eu seja, amiga. Agora, vai fazer uma aposta?}
+{000}{}{Fazer uma aposta.}
+{000}{}{É. Aposto que você sabe onde tá o Pretty Boy Lloyd.}
+{000}{}{É, aposto que você e o Pretty Boy Lloyd estavam roubando o dinheiro do Sr. Salvatore. Difícil acreditar que você não percebeu ele trapaceando tantas vezes.}
+{000}{}{Conhece alguém chamado Pretty Boy Lloyd?}
+{000}{}{A gente conversa depois, Nikki.}
+
+# 23. YOU NIKKI (NICE)? (22)
+{380}{}{É, ouvi dizer que ele tá MORTO. É isso que você quer ouvir, hein, máquina de matar?! Hein?! Agora vai fazer uma aposta ou me enrolar mais um pouco?}
+{000}{}{Não. Vai fazer uma aposta?}
+{000}{}{Fazer uma aposta.}
+{000}{}{É. Aposto que você sabe onde tá o Pretty Boy Lloyd.}
+{000}{}{É, aposto que você e o Pretty Boy Lloyd estavam roubando o dinheiro do Sr. Salvatore. Difícil acreditar que você não percebeu o Lloyd trapaceando tantas vezes.}
+{000}{}{A gente conversa depois, Nikki.}
+
+# 24.  KNOW WHERE LLOYD IS? (22, 23)
+{390}{}{Então essa é uma aposta que você PERDERIA, querido, mas se a sua burrice for do tamanho da sua feiura, ia apostar mesmo assim. Não vejo aquele vagabundo desde que ele aplicou o golpe no Sr. Salvatore.}
+{000}{}{Então essa é uma aposta que você perderia, querido. Não vejo aquele vagabundo desde que ele deu aquele golpe no Sr. Salvatore.}
+{000}{}{Então essa é uma aposta que você perderia, amiga. Não vejo aquele vagabundo desde que ele deu aquele golpe no Sr. Salvatore.}
+{000}{}{Talvez você não tenha ouvido da primeira vez, então, em benefício de quem tem audição ruim: Cadê o Lloyd?}
+{000}{}{Muito suspeito você não ter percebido ele trapaceando tantas vezes. Só sendo cega... ou subornada.}
+{000}{}{Tá bom. A gente conversa depois, Nikki.}
+
+# 25. KNOW WHERE LLOYD IS? (24)
+{400}{}{Querido, eu JÁ DISSE que não sei onde ele tá. Agora olha, tô TRABALHANDO aqui, então volta pra debaixo da pedra de onde você --}
+{000}{}{Amiga, eu JÁ DISSE que não sei onde ele tá. Agora olha, tô TRABALHANDO aqui, então volta pra debaixo da pedra de onde você --}
+{000}{}{Nikki, Nikki... tô perdendo a PACIÊNCIA aqui. Se não me disser onde o Lloyd tá, vou perder a calma também.}
+{000}{}{Nikki, não sei o que rolou entre você e o Lloyd. Mas adivinha? Não PRECISO saber. É só eu contar pro Sr. Salvatore o que eu desconfio.}
+{000}{}{Nikki, eu sei que você ajudou o Lloyd a trapacear. Me diz onde o Lloyd tá, e eu te dou metade da parte dele: 500 fichas.}
+{000}{}{Muito suspeito você não ter percebido ele trapaceando tantas vezes. Só sendo cega... ou subornada.}
+{000}{}{A gente conversa depois, então, Nikki.}
+
+# 26. I'M GOING TO HAVE TO GET ROUGH (25)
+{410}{}{Encosta em mim, e o Sr. Salvatore te esfola vivo.}
+{000}{}{O Salvatore não vai te proteger; crupiê que nem você sai a uma ficha a dúzia. Corta o papo e me diz onde o Lloyd tá, OU ENTÃO.}
+{000}{}{O Salvatore não vai te proteger; ele tá morto. Corta o papo e me diz onde o Lloyd tá, OU ENTÃO.}
+{000}{}{Nikki, eu sei que você ajudou o Lloyd a trapacear. Me diz onde o Lloyd tá, e eu te dou metade da parte dele: 500 fichas.}
+{000}{}{Muito suspeito você não ter percebido ele trapaceando tantas vezes. Só sendo cega... ou subornada.}
+{000}{}{A gente conversa depois, então, Nikki.}
+
+# 27. I'M GOING TO TELL MR. SAL WHAT I SUSPECT (25)
+{420}{}{Do que você tá falando?}
+{000}{}{Nikki, se você não me contar tudo agora mesmo, vou dizer pro Sr. Salvatore que você tava no esquema, estando ou não. Ele vai mandar o Mason te picar de tudo quanto é jeito, e a sua vaga vai estar preenchida em uma hora.}
+{000}{}{Nikki, eu sei que você ajudou o Lloyd a trapacear. Me diz onde o Lloyd tá, e eu te dou metade da parte dele: 500 fichas.}
+{000}{}{Muito suspeito você não ter percebido ele trapaceando tantas vezes. Só sendo cega... ou subornada.}
+{000}{}{A gente conversa depois, então, Nikki.}
+
+# 28. INTIMIDATE NIKKI (25, 26, 27, 29)
+{430}{}{Olha, COMO EU DISSE, não sei onde ele tá. Mas *quem sabe* eu ouvi que ele tinha um quarto no Desperado. Pode ser que você ache alguma coisa lá. Agora, se não se importa, tenho que voltar pro trabalho.}
+{000}{}{Nikki, eu sei que você ajudou o Lloyd a trapacear. Me diz onde o Lloyd tá, e eu te dou metade da parte dele: 500 fichas.}
+{000}{}{Muito suspeito você não ter percebido ele trapaceando tantas vezes. Só sendo cega... ou subornada.}
+{000}{}{A gente conversa depois, então, Nikki.}
+
+# 29. FAIL TO INTIMIDATE NIKKI (30)
+{440}{}{Olha, eu COMECEI a trabalhar aqui agora, e não dá pra reconhecer todo contador de carta e trapaceiro de meia-tigela que entra. Mas tenho um olho muito bom pra merdinha que nem você.}
+{000}{}{Ah, então foi assim que você e o Lloyd se juntaram?}
+{000}{}{Então você acabou de começar a trabalhar, é? Muito conveniente. Bom, é tudo o que eu preciso saber. Diz pro Lloyd que ele é um homem morto.}
+{000}{}{Nikki, eu sei que você ajudou o Lloyd a trapacear. Me diz onde o Lloyd tá, e eu te dou metade da parte dele: 500 fichas.}
+{000}{}{A gente conversa depois, então, Nikki.}
+
+# 30. ACCUSE NIKKI OF SNEAKY SHIT (22, 23, 24, 25, 26, 27, 28)
+{450}{}{É, toma Jet bastante, e tudo parece suspeito, né?}
+{000}{}{É suspeito SIM. Você devia ter sacado qual era a do Lloyd assim que ele pisou neste cassino.}
+{000}{}{Nikki, eu sei que você ajudou o Lloyd a trapacear. Me diz onde o Lloyd tá, e eu te dou metade da parte dele: 500 fichas.}
+{000}{}{A gente conversa depois, então, Nikki.}
+
+# 31. NIKKI PISSED (25, 26, 27, 28, 29, 30)
+{460}{}{Some daqui agora mesmo, porra. Não tenho mais nada pra te dizer.}
+{000}{}{Não tenho nada pra te dizer. Sai daqui.}
+{000}{}{Agora não, talvez. Mas a gente vai conversar depois, Nikki. Pode contar com isso.}
+
+# 32. NIKKI BRIBED (25, 26, 27, 28, 29, 30)
+{470}{}{Você tem lábia... mas cobra também tem. TALVEZ eu saiba onde o Lloyd tá, TALVEZ não. Você tem 500 fichas?}
+{000}{}{Talvez. Depende do que você tem pra mim.}
+
+# 33. GO ON . . . (32)
+{480}{}{PODE SER que o Lloyd ainda esteja com a minha parte, e não sei se ele vai me entregar. Então PODE SER que - por 500 fichas - eu POSSA te dizer onde aquele mentiroso tá enfiado.}
+{000}{}{Feito. Toma as 500 fichas. Me diz onde ele tá.}
+{000}{}{É um preço bem salgado por um monte de "talvez" e "pode ser". Eu acho ele por conta própria.}
+
+# 34. NIKKI SETS PLAYER UP (33)
+{490}{}{(Embolsa o dinheiro.) Dá uma olhada na sala da caldeira, no porão do Desperado. É pra lá que o filho da puta ia fugir se o bicho pegasse.}
+{000}{}{Tudo bem, então. Até mais, Nikki.}
+
+# 35. NIKKI TELLS PLAYER NOT TO AROUSE SUSPICION (WTG)
+{500}{}{Quer sumir daqui?! Se o povo vê a gente conversando assim, AÍ é que vão falar. Entendeu?}
+{000}{}{Tudo bem, então. Até mais, Nikki.}
+
+# 36. NIKKI PISSED 2 (33)
+{510}{}{Vai pro inferno, então! Não tenho mais nada pra te dizer, NUNCA.}
+{000}{}{Que dor no coração. Até mais, Nikki.}

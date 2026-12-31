@@ -1,0 +1,329 @@
+# 0. Look
+{100}{}{Você vê um homem de cara ruim.}
+{101}{}{Você vê Metzger, o mestre dos escravagistas.}
+
+{150}{}{Metzger é o chefe da Guilda dos Escravagistas.}
+
+# 1. CF: Hostile (From WTG)
+{200}{}{Vai pagar por isso.}
+
+# 2. 1st Time, Self Initiated (From 2-WTG)
+{210}{}{Que porra você quer? Aqui é a Guilda dos Escravagistas, não um abrigo pra vocês, seus viciados em Jet.}
+{211}{}{Que diabos você quer, sua vaca feia? Aqui é a Guilda dos Escravagistas, não um puteiro.}
+{212}{}{Que diabos você quer, vaca? Aqui é a Guilda dos Escravagistas, não um puteiro.}
+{213}{}{Você está começando a me irritar. Que diabos você quer agora?}
+{214}{}{Que foi agora, porra?}
+{215}{}{O quê?}
+{216}{}{Ah, é bom ser rápido.}
+{217}{}{Veio trabalhar pra variar, porra?}
+{218}{}{Estou começando a me acostumar com a sua cara feia. Então... veio por algum motivo ou o quê?}
+{219}{}{Eu tenho cara de ser o seu pai ou algo assim? Espero muito que não. Agora desembucha, o que você quer?}
+{220}{}{Ah, olha quem está aqui. Acha que é alguém especial? Fala logo ou some daqui.}
+{221}{}{O que você quer agora, escravagista?}
+{222}{}{Vai ficar aí só olhando ou vai dizer alguma coisa?}
+{223}{}{Fala logo. Não tenho o dia inteiro pra essa merda.}
+
+# 3. Selling NPC (From 5, 13)
+{230}{}{Ah, e 'quem' seria? Espero que você não pretenda ver essa pessoa de novo...}
+{231}{}{Você não tem ninguém que me interesse. Só me interesso por gente - gente normal, quero dizer.}
+{232}{}{Sua anta, você acha que eu sou o quê, uma porra de uma loja? Se arrumar um escravo pra vender, me avisa. Se quer vender outra coisa, vai numa porra de uma loja.}
+{233}{}{Miria}
+{234}{}{Davin}
+{235}{}{Vic}
+{236}{}{Myron}
+{237}{}{MacRae}
+{238}{}{Sulik}
+{239}{}{Posso fazer outra pergunta?}
+{240}{}{Mudei de ideia. Tchau.}
+
+# 4. Before PC responses (From ?Everywhere?)
+{245}{}{Vai em frente.}
+{246}{}{É?}
+{247}{}{Não sou seu empregado, porra, então anda logo.}
+{248}{}{O que é? Não tenho o dia inteiro.}
+{249}{}{Manda.}
+{250}{}{Talvez.}
+
+# 5. Main body, yes? (From 3)
+{255}{}{Tenho uma coisa que quero vender.}
+{256}{}{Sobre o Vic...}
+{257}{}{Estou procurando um comerciante.}
+{258}{}{A Lara pediu pra eu pedir sua permissão pra lutar com o Tyler.}
+{259}{}{Posso entrar pra guilda?}
+{260}{}{O que você pode me dizer sobre a sua guilda?}
+{261}{}{Quero ir numa caçada de escravos.}
+{262}{}{Deixa pra lá. Tchau.}
+{263}{}{ querer matar.}
+{264}{}{Nah.}
+
+# 6. Want to join slaver's guild? (From 5, 7, 8)
+{270}{}{Acha que aguenta? Não aceito qualquer um... Que se dane. Se fizer besteira, eu te vendo. Vai ter que fazer uma tatuagem na testa que mostre a todo mundo que é escravagista. É permanente, então sem arrependimento.}
+{271}{}{Ora, a nossa florzinha delicada voltou... Mudou de ideia, então? Vai fazer a tatuagem, afinal?}
+{272}{}{É, pode ser que sirva... Não precisa de muito cérebro pra ir numa corrida. Se fizer besteira, eu te vendo. Se acha que aguenta, vai ter que fazer uma tatuagem na testa que mostre a todo mundo que é escravagista.}
+{273}{}{Vamos nessa.}
+{274}{}{Preciso pensar. Depois eu te falo.}
+{275}{}{Acho que não. Tchau.}
+{276}{}{Uia! [acena que sim]}
+{277}{}{Não não não não não!}
+
+# 7. Tell me about Guild (From 4)
+{285}{}{O que você acha, porra? Isto é uma guilda de escravagistas. Eu compro e vendo escravos.}
+{286}{}{Onde vocês arrumam os escravos?}
+{287}{}{Quero entrar.}
+{288}{}{Mais uma pergunta, por favor.}
+{289}{}{Ah, tá. Tchau.}
+
+# 8. Slaves from? (From 7)
+{300}{}{Ah, aqui e ali. Basicamente a gente recolhe primitivos e nômades quando topa com eles.}
+{301}{}{Parece divertido. Como faço pra participar?}
+{302}{}{Tenho outra pergunta.}
+{303}{}{Ah, tá. Tchau.}
+
+# 9. Self Initiated, Just got Tattoo (From WTG)
+{310}{}{Ora, ora, nem chorou. Que orgulho de você... na verdade, essa tatuagem caiu bem. É só gritar quando quiser sua primeira caçada de escravos.}
+{311}{}{Valeu. Tchau.}
+{312}{}{Quero ir agora mesmo.}
+{313}{}{Eu Matar AGORA!}
+{314}{}{Okey-Dokey}
+
+# 10. Slave Run (From 9)
+{320}{}{Dois homens meus vão levar você bem perto dos alvos. O pagamento depende do número de escravos que trouxer, mas cubram as costas uns dos outros. Se alguém morrer, o pagamento cai feio.}
+{321}{}{Droga, acabou o estoque. Temos que esperar uns primitivos voltarem pra região. Talvez a gente devesse começar a criá-los.}
+{322}{}{Desculpa, você não está dando certo. Perdas demais, e isto é um negócio. Preciso ganhar dinheiro, não perder.}
+{323}{}{Certo. Eles estão prontos.}
+{324}{}{Bom, pode ir agora.}
+{325}{}{Então anda logo.}
+{326}{}{Bom. Vem falar comigo quando terminar.}
+{327}{}{Tá.}
+{328}{}{Hã.}
+
+# 11. Slave Run Description (From 10)
+{340}{}{É só matar os hostis. Se atacarem você, mate. Não quero mais lidar com eles, dá uma dor de cabeça do caralho. Quando acabar, os outros escravagistas vão juntar e marcar o resto.}
+{341}{}{Tá.}
+{342}{}{Ah.}
+
+# 12. Slave Run Description 2 (From 11)
+{350}{}{Quando começarem a marcar os escravos, pode voltar se quiser. Isso pede treino especial, então não tente dominar os outros por conta própria. Faça o que quiser, desde que não estrague a mercadoria.}
+{351}{}{Está bem.}
+{352}{}{Ahã.}
+
+# 13. Selling other NPCs (From 3)
+{360}{}{Ah, é. Ela é bem bonitinha. Te dou $}
+{1360}{}{ por ela. Que tal?}
+{361}{}{Ele é razoável. Eu podia tirar ele das suas mãos por, ah, digamos, $}
+{1361}{}{?}
+{362}{}{Sua anta. O que te faz pensar que quero aquele imbecil de volta? Ele levou uma eternidade pra consertar um maldito rádio! Um rádio! Agora é problema seu. Não quero ele quebrando mais nada por aqui.}
+{363}{}{Sei não, este aqui é bem magrelo... mas esperto? Isso pode valer alguma coisa. Te dou $}
+{1363}{}{.}
+{364}{}{Este parece que daria trabalho numa briga. Hmm... $}
+{1364}{}{.}
+{365}{}{Outro primitivo. Este é uma aberração. Mas parece forte, e essa cara pode render um extra. $}
+{1365}{}{?}
+{366}{}{Que tal outra pessoa?}
+{367}{}{Bom, então deixa eu fazer outra pergunta}
+{368}{}{Tá.}
+{369}{}{Tudo bem.}
+{370}{}{Tá.}
+{371}{}{Não vale a pena.}
+{372}{}{Não.}
+
+# 14. NPC Sold SPECIAL DIALOG (From 13)
+{380}{}{Beleza, rapazes, ponham ele no cercado.}
+{381}{}{Beleza, rapazes, ponham ela no cercado.}
+{382}{}{Certo, chefe.}
+
+# 15. Turned down Selling NPC (From 13)
+{390}{}{Então não desperdiça o meu tempo, porra. Se um dia arrumar algo que queira passar adiante, vem falar comigo.}
+{391}{}{Tenho outra pergunta pra você.}
+{392}{}{Tá. Tchau.}
+
+# 16. Permission (From 5)
+{400}{}{Que diabos deu nela de repente? Dei uma chance praquela vaca faz um tempo. Não achei que ela tivesse peito pra tentar uma dessas.}
+{401}{}{Do que você está falando?}
+{402}{}{Então pode?}
+
+# 17. What kind of outfit… (From 16)
+{410}{}{Ah, não se faça de inocente. Sei exatamente o que ela está planejando. Dei uma chance faz um tempo e ela não deu conta, mas se acha que agora dá...}
+{411}{}{Então, pode?}
+
+# 18. So it's okay? (From 17)
+{420}{}{Bom, eu disse que a oferta ia continuar de pé. Se ela finalmente acha que dá um pau nele e que consegue guardar melhor as minhas coisas...}
+{421}{}{E então?}
+{422}{}{Então é um sim?}
+
+# 19. Permission Granted (From 18)
+{430}{}{Olha, estou pouco me lixando pra qual dos dois guarda. Desde que nenhuma mercadoria minha se estrague, não ligo.}
+{431}{}{Outra pergunta, por favor.}
+{432}{}{Tá, valeu.}
+
+# 20. I'm looking for a Merchant (From 5, 20)
+{440}{}{Que porra de pergunta é essa? Tenho cara de ser algum tipo de... ah, espera. Você deve estar procurando o Vic?}
+{441}{}{É o cara que se 'especializa' em tecnologia de Refúgio, ou diz que se especializa. Agora é propriedade minha. Não vai a lugar nenhum.}
+{442}{}{O que tem ele?}
+{443}{}{É, esse mesmo.}
+{444}{}{Posso vê-lo?}
+{445}{}{Por que você o mantém aqui?}
+{446}{}{Tá, valeu. Tchau.}
+
+# 21. Radio Fix/Not Fixed (From 20)
+{455}{}{Aquele merdinha - me vendeu um rádio que disse que ia captar umas transmissões. Não captou. Peguei o desgraçado tentando fugir da cidade antes que eu descobrisse. Péssimo erro. Ninguém me sacaneia. Tem sorte de estar vivo.}
+{456}{}{Como eu disse. Ele precisa consertar uma coisa primeiro. Depois a gente vê.}
+{457}{}{Bom, ele finalmente fez o maldito rádio funcionar, mas isso não quer dizer que vou deixar barato.}
+{458}{}{Mesmo assim ele tentou me passar a perna.}
+{459}{}{Posso vê-lo?}
+{460}{}{De que tipo de transmissão você está falando?}
+{461}{}{Tá, valeu.}
+{462}{}{Talvez um dinheiro ajude a resolver as coisas?}
+{463}{}{De que tipo de transmissão você estava falando antes?}
+
+# 22. Set See Vic is Okay (From 20-21)
+{475}{}{Pra quê? Ah, foda-se, esquece. Só não atrapalhe ele de consertar o maldito rádio - e é bom ele consertar logo. Estou cansado de sustentar esse preguiçoso.}
+{476}{}{Por que você o mantém aqui?}
+{477}{}{Valeu.}
+
+# 23. Transmissions (From 21)
+{485}{}{O Enclave e New... ei. Que porra te interessa? São negócios. Preciso ter certeza de que ninguém está tentando me sacanear. É só o que você precisa saber.}
+{486}{}{Cuide da sua vida.}
+{487}{}{Tá.}
+
+# 24. Pay for Vic (From 21, 23)
+{495}{}{Claro, mas vai custar $}
+{496}{}{$}
+{1496}{}{.}
+{497}{}{A gente não pode se acertar?}
+{498}{}{Tá. Aqui está.}
+{499}{}{Posso fazer mais umas perguntas antes.}
+{500}{}{Desculpa, ainda não tenho isso.}
+
+# 25. Bought Vic (From 24)
+{510}{}{Tá, ele é seu, mas tira essa carcaça daqui antes que eu mude de ideia e meta uma bala naquela cabeça de merda dele.}
+{511}{}{Posso fazer mais umas perguntas antes?}
+{512}{}{Valeu.}
+
+# 26. Female Sex (From 24)
+{520}{}{Ah, sim. A gente resolve tudo numa boa... Faço pela metade do preço se você fizer valer a pena...}
+{521}{}{É melhor parar de me provocar, menina. Não sou muito paciente.}
+{522}{}{Só se você for legal comigo.}
+{523}{}{Claro, por que não.}
+{524}{}{Talvez depois.}
+
+# 27. Good to me (From 26)
+{530}{}{Ah, pode apostar.}
+{531}{}{Bom.}
+
+# 28. Paying for Run (From WTG)
+{540}{}{Toma $}
+{1540}{}{. Serviço bom pra caralho .}
+{2540}{}{.}
+{541}{}{Toma os seus $}
+{1541}{}{. Você arrebentou de verdade. Continue assim.}
+{542}{}{Bom trabalho lá fora. Toma $.}
+{1542}{}{.}
+{543}{}{Toma o seu dinheiro .}
+{1543}{}{, $.}
+{2543}{}{.}
+{544}{}{$.}
+{1544}{}{ não é de se jogar fora, mas não dá pra tirar muito mais que isso.}
+{545}{}{Bom, são $}
+{1545}{}{ desta vez. Um bom serviço.}
+{546}{}{Não foi tão difícil, foi? Da próxima, sem erro. Toma $.}
+{1546}{}{.}
+{547}{}{$}
+{1547}{}{? Nada mal.}
+{548}{}{Qual é! $.}
+{1548}{}{? Dá pra fazer melhor que isso.}
+{549}{}{Lembrem: cubram as costas uns dos outros e só matem os escravos hostis. Toma $.}
+{1549}{}{.}
+{550}{}{Só $.}
+{1550}{}{! Isso é uma vergonha, porra! Tome jeito ou te boto pra fora.}
+{551}{}{Quer ganhar dinheiro ou não? Está me irritando. Que dificuldade pode ter, porra? Agora pega os seus $.}
+{1551}{}{ e some daqui.}
+{552}{}{Qual foi o seu problema, porra? Desta vez não ganha merda nenhuma. A gente está aqui pra ganhar dinheiro, não pra ficar de bobeira.}
+{553}{}{Da próxima vez vou melhor.}
+{554}{}{Valeu por nada.}
+{555}{}{Valeu}
+{556}{}{Ugh.}
+
+# 29. (From WTG)
+{570}{}{Caramba, vaca, foi a sua primeira vez? Não tem como não ter sido a sua primeira vez.}
+{571}{}{Caramba, garota, foi a sua primeira vez?}
+{572}{}{Razoável, eu acho.}
+{573}{}{Muito bom, quem sabe a gente repete um dia.}
+{574}{}{Caramba! Isso foi... dinheiro muito bem gasto.}
+{575}{}{Caramba! Você foi a melhor transa que já tive, e já tive muitas.}
+
+# 43. Abandon Slave Run
+{600}{}{SUA ANTA DE MERDA! Como ousa abandonar os colegas escravagistas lá fora. [Cospe na sua cara] MATEM!}
+{601}{}{Mas eu...}
+{602}{}{Beleza, vamos nessa.}
+
+# 30. Returned from run, attacked slaver and lived to tell about it. (From WTG)
+{620}{}{Ora, que bom que conseguiu voltar.}
+{621}{}{É, foi uma corrida dura.}
+{622}{}{Valeu. A coisa ficou meio feia lá fora.}
+{623}{}{Agra Mu ne!}
+
+# 31. Dumb hostile run (From 30)
+{630}{}{Ah, você quer dinheiro? Quer receber?}
+{631}{}{Iá.}
+{632}{}{Ugh.}
+
+# 32. Dumb 2 (From 31)
+{640}{}{Claro que eu ADORARIA ajudar, mas... tem esse probleminha... alguma coisa sobre atacar um dos meus homens.}
+{641}{}{Desculpa! Não era pra- quer dizer... Ug?}
+{642}{}{Ih.}
+
+# 33. Dumb 3 (From 32)
+{650}{}{Ah, não se preocupe. Tenho certeza de que acho no coração um jeito de te pagar- quer dizer, de retribuir. Rapazes, é dia de pagamento.}
+{651}{}{Ah, não se preocupe. Tenho certeza de que acho no coração um jeito de te pagar- quer dizer, de retribuir. Rapazes, acabem com essa vaca.}
+{652}{}{Ops.}
+{653}{}{Garaka!}
+{654}{}{Hã... Tanque?}
+
+# 34. Tough run, hostile (From 30)
+{670}{}{Ah, com certeza. Este ramo não é coisa pra se levar na brincadeira. Exige confiança e lealdade. Um cuida das costas do outro. Boa política, não acha?}
+{671}{}{Acho que sim.}
+{672}{}{Hã, o que está acontecendo?}
+{673}{}{Com certeza.}
+
+# 35. I guess (From 34)
+{680}{}{Você acha? Não achei que você tivesse tanta esperteza. Você é mesmo uma anta. [Metzger encara você, depois olha para os guardas e faz um gesto na sua direção.]}
+{681}{}{Ações?}
+{682}{}{O quê?}
+
+# 36. What's going on? (From 34)
+{690}{}{Ah, então você não tem tão pouco miolo quanto finge. Bom, é uma pena. Veja, estou num certo dilema. Alguém teve a ousadia de atacar os meus homens.}
+{691}{}{Sério?}
+{692}{}{Foi um acidente!}
+
+# 37. Definitely (From 34)
+{700}{}{Sério? Que bom que você concorda. Agora, o que você faria se alguém traísse essa confiança?}
+{701}{}{Hã, daria um aviso?}
+{702}{}{Aqui. Deixa eu te mostrar. [atacar]}
+{703}{}{Faria pagar.}
+
+# 38. Trust, warn? (From 37)
+{710}{}{Acha mesmo? Sinceramente? Sei não. Eu pensava em algo um pouco mais... permanente. [Com um sorriso maligno, Metzger olha para os guardas e faz que sim.]}
+{711}{}{O quê?}
+{712}{}{Ai, ai...}
+
+# 39. Trust Pay? (From 37)
+{720}{}{Que bom que estamos de acordo. [Metzger olha para os guardas.] Rapazes, é dia de pagamento.}
+{721}{}{Hã...}
+
+# 40. Really? (From 36)
+{730}{}{Sim. É uma pena, na verdade. Essa pessoa parece que não entende, mas acho que está prestes a entender. [Você vê Metzger fazer um pequeno gesto de mão para os homens.] Hora de brincar.}
+{731}{}{Ah, é?}
+{732}{}{Xi.}
+
+# 41. Accident? (From 36)
+{740}{}{Sim, infelizmente acidentes acontecem com bastante frequência por aqui. Aliás, temo que estamos prestes a ter mais um. [Metzger sorri com simpatia e acena para os homens.]}
+{741}{}{Manda ver!}
+{742}{}{Não vou escapar dessa, vou?}
+
+# 42. Getting out? (From 41)
+{750}{}{Ah, mas vai ser divertido. Pode confiar.}
+{751}{}{Vai se foder.}
+{752}{}{Hã, tá.}
+
+{800}{}{Você matou o líder da Guilda dos Escravagistas.}

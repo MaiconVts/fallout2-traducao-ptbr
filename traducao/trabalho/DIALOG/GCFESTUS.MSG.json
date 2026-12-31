@@ -1,0 +1,1174 @@
+{
+ "arquivo": "DIALOG/GCFESTUS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a particularly unkempt ghoul.",
+   "pt": "Você vê um necrótico particularmente desleixado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Festus, the atomic power plant supervisor.",
+   "pt": "Você vê Festus, o supervisor da usina atômica."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a glum looking ghoul with a particularly rancid appearance. He smells like an\r\n infected wound.",
+   "pt": "Você vê um necrótico carrancudo, com uma aparência especialmente rançosa. Cheira a ferida infeccionada."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "Aren’t you just as stupid as they get? Hah, hah, hah.",
+   "pt": "Você é a burrice em pessoa, hein? Rá, rá, rá."
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "Are you dumb or what? Hah, hah, hah. You look just like a Vault City person.",
+   "pt": "Você tem problema ou o quê? Rá, rá, rá. Igualzinho a alguém de Vault City."
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "Well, you’re pretty dumb, aren’t you? You should head on over to Vault City.",
+   "pt": "Bom, inteligência não é o seu forte, hein? Devia ir lá pra Vault City."
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "I just have so many important things to do. Why don't you get back to Vault City, where you belong?",
+   "pt": "Eu tenho tanta coisa importante pra fazer. Por que você não volta pra Vault City, que é o seu lugar?"
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "Hah, hah, hah. You just have such a stupid look on your face.",
+   "pt": "Rá, rá, rá. Você tem uma cara tão idiota."
+  },
+  {
+   "i": 8,
+   "n": 120,
+   "som": "",
+   "en": "Hello there. I’m Festus. I run the whole reactor. Without me, this whole town would be shut\r\n down. I’m a very busy man. They really overwork me here.",
+   "pt": "Olá. Eu sou o Festus. Eu toco o reator inteiro. Sem mim, a cidade toda parava. Sou um homem muito ocupado. Me fazem trabalhar demais aqui."
+  },
+  {
+   "i": 9,
+   "n": 121,
+   "som": "",
+   "en": "I’ve got so much to do here. I could really use a break. But, you know, nobody else can run the\r\n atomic power plant. I’m harnessing the power of the atom, you know. Really tires a fellow out.",
+   "pt": "Tenho tanta coisa pra fazer aqui. Bem que eu queria uma folga. Mas, sabe, ninguém mais consegue tocar a usina atômica. Eu estou domando o poder do átomo, sabe. Cansa um bocado o sujeito."
+  },
+  {
+   "i": 10,
+   "n": 122,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 11,
+   "n": 123,
+   "som": "",
+   "en": "I understand that the reactor isn’t running very well. Is that true?",
+   "pt": "Ouvi dizer que o reator não está funcionando muito bem. É verdade?"
+  },
+  {
+   "i": 12,
+   "n": 124,
+   "som": "",
+   "en": "Why do you look -- and smell -- as though you’re falling apart?",
+   "pt": "Por que você parece -- e cheira -- como se estivesse caindo aos pedaços?"
+  },
+  {
+   "i": 13,
+   "n": 125,
+   "som": "",
+   "en": "Well, I wouldn’t want to take up your valuable time. I’ll just be on my way. Goodbye.",
+   "pt": "Bom, não quero tomar o seu precioso tempo. Vou indo. Tchau."
+  },
+  {
+   "i": 14,
+   "n": 130,
+   "som": "",
+   "en": "I sure have the reactor running smoothly now. I’m just that good.",
+   "pt": "Agora o reator está rodando lisinho. Eu sou bom assim mesmo."
+  },
+  {
+   "i": 15,
+   "n": 131,
+   "som": "",
+   "en": "The reactor's running pretty good now, all right. Could still do with a tiny bit of a tuneup mebbe, but I'd say it's a pretty good job all the same.",
+   "pt": "O reator tá rodando bem direitinho agora, tá sim. Talvez ainda desse pra fazer uma regulagenzinha, mas eu diria que foi um trabalho bem bom assim mesmo."
+  },
+  {
+   "i": 16,
+   "n": 132,
+   "som": "",
+   "en": "More work? What do you mean?",
+   "pt": "Mais trabalho? Como assim?"
+  },
+  {
+   "i": 17,
+   "n": 133,
+   "som": "",
+   "en": "Well, nothing's ever perfect. Goodbye, Festus.",
+   "pt": "Bom, nada nunca é perfeito. Tchau, Festus."
+  },
+  {
+   "i": 18,
+   "n": 141,
+   "som": "",
+   "en": "Well, I supervise the atomic power plant. Really, though, I run the whole thing by myself.",
+   "pt": "Bom, eu supervisiono a usina atômica. Mas, na real, eu toco tudo sozinho."
+  },
+  {
+   "i": 19,
+   "n": 142,
+   "som": "",
+   "en": "Yup, I run the whole thing -- in a supervisory capacity. All by myself. It would be impossible if\r\n I just weren’t so darn good at it. It’s a gift, really...",
+   "pt": "É, eu toco tudo -- na qualidade de supervisor. Sozinho. Seria impossível se eu não fosse bom demais nisso. É um dom, de verdade..."
+  },
+  {
+   "i": 20,
+   "n": 143,
+   "som": "",
+   "en": "By yourself? What are all those other people in the next room doing then?",
+   "pt": "Sozinho? Então o que aquele povo todo está fazendo na sala ao lado?"
+  },
+  {
+   "i": 21,
+   "n": 144,
+   "som": "",
+   "en": "You must know quite a bit about atomic power, then.",
+   "pt": "Então você deve entender bastante de energia atômica."
+  },
+  {
+   "i": 22,
+   "n": 145,
+   "som": "",
+   "en": "Well, I don’t want to keep you from your work. Goodbye.",
+   "pt": "Bom, não quero atrapalhar o seu trabalho. Tchau."
+  },
+  {
+   "i": 23,
+   "n": 150,
+   "som": "",
+   "en": "Wastrels. That’s all they are. They don’t really understand what needs to be done. They’re just\r\n placeholders. It irks me that they think they know something about atomic power plants. Why, if it\r\n weren’t for me...",
+   "pt": "Vagabundos. É isso que eles são. Não entendem de verdade o que precisa ser feito. Estão lá só ocupando espaço. Me irrita eles acharem que sabem alguma coisa de usina atômica. Ora, se não fosse por mim..."
+  },
+  {
+   "i": 24,
+   "n": 151,
+   "som": "",
+   "en": "Hmm. What did you say you do here?",
+   "pt": "Hmm. O que foi que você disse que faz aqui?"
+  },
+  {
+   "i": 25,
+   "n": 152,
+   "som": "",
+   "en": "Ah, yes. Well, I’d better be going now. Goodbye.",
+   "pt": "Ah, sim. Bom, é melhor eu ir andando. Tchau."
+  },
+  {
+   "i": 26,
+   "n": 160,
+   "som": "",
+   "en": "Know about atomic power? Well, I almost invented it. I know more about atomic power than anyone\r\n alive. If it’s atomic power -— I’m your man.",
+   "pt": "Entender de energia atômica? Bom, eu quase que inventei isso. Sei mais de energia atômica que qualquer um vivo. Se o assunto é energia atômica -- eu sou o cara."
+  },
+  {
+   "i": 27,
+   "n": 161,
+   "som": "",
+   "en": "Hmm. What did you say you do here?",
+   "pt": "Hmm. O que foi que você disse que faz aqui?"
+  },
+  {
+   "i": 28,
+   "n": 162,
+   "som": "",
+   "en": "Ah, yes. Well, I’d better be going now. Goodbye.",
+   "pt": "Ah, sim. Bom, é melhor eu ir andando. Tchau."
+  },
+  {
+   "i": 29,
+   "n": 170,
+   "som": "",
+   "en": "You know, I really do run the whole thing. It’s pretty tough. But I do have many years of\r\n experience. I’m all pro when it comes to running atomic power plants.",
+   "pt": "Sabe, eu toco tudo mesmo. É bem puxado. Mas eu tenho muitos anos de experiência. Sou profissional quando se trata de tocar usina atômica."
+  },
+  {
+   "i": 30,
+   "n": 171,
+   "som": "",
+   "en": "You must be very good at your job.",
+   "pt": "Você deve ser muito bom no seu trabalho."
+  },
+  {
+   "i": 31,
+   "n": 172,
+   "som": "",
+   "en": "I’m sure you are. Uh, I better be going now. Goodbye.",
+   "pt": "Com certeza é. Ahn, é melhor eu ir agora. Tchau."
+  },
+  {
+   "i": 32,
+   "n": 180,
+   "som": "",
+   "en": "Most people think it’s easy. They think that just anyone can run an atomic reactor. But it’s\r\n not for the untrained or faint of heart. I’m harnessing the power of the atom here!",
+   "pt": "A maioria acha que é fácil. Acham que qualquer um toca um reator atômico. Mas isso não é pra quem não tem treino nem pra quem tem coração fraco. Eu estou domando o poder do átomo aqui!"
+  },
+  {
+   "i": 33,
+   "n": 181,
+   "som": "",
+   "en": "I’m impressed.",
+   "pt": "Impressionante."
+  },
+  {
+   "i": 34,
+   "n": 182,
+   "som": "",
+   "en": "Well, I wouldn’t want to keep you. Goodbye.",
+   "pt": "Bom, não quero te segurar. Tchau."
+  },
+  {
+   "i": 35,
+   "n": 190,
+   "som": "",
+   "en": "It sure would be nice to have some help. But, you see, no one else is qualified to do what I do.\r\n They don’t even understand the basics of what I do.",
+   "pt": "Ia ser bom ter uma ajuda. Mas, veja, mais ninguém é qualificado pra fazer o que eu faço. Eles não entendem nem o básico do meu serviço."
+  },
+  {
+   "i": 36,
+   "n": 191,
+   "som": "",
+   "en": "How could anyone hope to keep up with you?",
+   "pt": "Como alguém ia conseguir acompanhar você?"
+  },
+  {
+   "i": 37,
+   "n": 192,
+   "som": "",
+   "en": "You’re really special, no doubt about it. Goodbye.",
+   "pt": "Você é mesmo especial, sem dúvida. Tchau."
+  },
+  {
+   "i": 38,
+   "n": 200,
+   "som": "",
+   "en": "You know I am. I can tell that you really understand things like this. If I weren’t so busy here\r\n I’d run Gecko. And let me tell you, I’d run it right.",
+   "pt": "É claro que sou. Dá pra ver que você entende mesmo dessas coisas. Se eu não fosse tão ocupado aqui, eu mandava em Gecko. E vou te dizer, mandava direito."
+  },
+  {
+   "i": 39,
+   "n": 201,
+   "som": "",
+   "en": "You’d run the town, too?",
+   "pt": "Você mandaria na cidade também?"
+  },
+  {
+   "i": 40,
+   "n": 202,
+   "som": "",
+   "en": "Arrrrrgh! I’m leaving now. I am. Don’t try to stop me. Goodbye!",
+   "pt": "Aaaaargh! Estou indo embora. Estou mesmo. Não tente me impedir. Tchau!"
+  },
+  {
+   "i": 41,
+   "n": 210,
+   "som": "",
+   "en": "Well, there wouldn’t be any of this trading with Broken Hills for uranium ore. We’d just trade\r\n them power for it, instead. They could run their city using the power of the atom.",
+   "pt": "Bom, não ia ter esse negócio de trocar com Broken Hills por minério de urânio. A gente trocava energia por ele. Eles iam poder tocar a cidade deles com o poder do átomo."
+  },
+  {
+   "i": 42,
+   "n": 211,
+   "som": "",
+   "en": "Wouldn’t you have to run powerlines across miles and miles of hazardous desert?",
+   "pt": "Não ia ter que puxar fio por quilômetros e quilômetros de deserto perigoso?"
+  },
+  {
+   "i": 43,
+   "n": 212,
+   "som": "",
+   "en": "Do you smell something? Something foul? I better leave. Goodbye.",
+   "pt": "Está sentindo um cheiro? Uma coisa podre? É melhor eu ir. Tchau."
+  },
+  {
+   "i": 44,
+   "n": 220,
+   "som": "",
+   "en": "Well, I suppose so. Then we’d have them buy giant batteries from us. Yes, that’s the beauty of\r\n it. Then they’d have to buy the batteries from us, too. And that’s just to start; I have other big\r\n plans, like...",
+   "pt": "Bom, acho que sim. Aí a gente fazia eles comprarem baterias gigantes da gente. É, essa é a beleza da coisa. Aí eles iam ter que comprar as baterias da gente também. E isso é só o começo; eu tenho outros planos grandes, tipo..."
+  },
+  {
+   "i": 45,
+   "n": 221,
+   "som": "",
+   "en": "You’re a politician, too? It’s incredible that your talents cover such diverse fields.",
+   "pt": "Você é político também? Incrível como os seus talentos cobrem áreas tão diferentes."
+  },
+  {
+   "i": 46,
+   "n": 222,
+   "som": "",
+   "en": "Is something rotting in here? I think I need some fresh air. Goodbye.",
+   "pt": "Tem alguma coisa apodrecendo aqui? Acho que preciso de ar fresco. Tchau."
+  },
+  {
+   "i": 47,
+   "n": 230,
+   "som": "",
+   "en": "I’m just multi-faceted. Really, I’m very good at whatever I try. Seldom is there anyone better.\r\n Of course, I just happen to prefer running the atomic power plant. But, if I wanted to, I could do\r\n anything else.",
+   "pt": "Eu sou é multifacetado. Sou muito bom em tudo que eu tento, de verdade. Difícil ter alguém melhor. Claro, eu prefiro tocar a usina atômica. Mas, se eu quisesse, fazia qualquer outra coisa."
+  },
+  {
+   "i": 48,
+   "n": 231,
+   "som": "",
+   "en": "I can’t believe that everyone in Gecko doesn’t see your true worth. I’m going to go tell them\r\n right now. Goodbye.",
+   "pt": "Não acredito que ninguém em Gecko enxerga o seu verdadeiro valor. Vou lá contar pra eles agora mesmo. Tchau."
+  },
+  {
+   "i": 49,
+   "n": 232,
+   "som": "",
+   "en": "Must break free. Strength fading. Must leave.",
+   "pt": "Preciso escapar. Forças acabando. Preciso sair."
+  },
+  {
+   "i": 50,
+   "n": 240,
+   "som": "",
+   "en": "What brings you to this part of my atomic reactor?",
+   "pt": "O que te traz a esta parte do meu reator atômico?"
+  },
+  {
+   "i": 51,
+   "n": 241,
+   "som": "",
+   "en": "Well, I have a part that you can use to fix the reactor.",
+   "pt": "Bom, eu tenho uma peça que você pode usar pra consertar o reator."
+  },
+  {
+   "i": 52,
+   "n": 242,
+   "som": "",
+   "en": "Uh, I was just looking around. Goodbye.",
+   "pt": "Ahn, eu só estava dando uma olhada. Tchau."
+  },
+  {
+   "i": 53,
+   "n": 250,
+   "som": "",
+   "en": "You know, I’m not so sure that this is the right part after all. Maybe you should take it back\r\n to Vault City to check. I don’t think I can help you with this, after all.",
+   "pt": "Sabe, no fim das contas não tenho tanta certeza de que essa é a peça certa. Talvez você devesse levar de volta pra Vault City pra conferir. Acho que não vou poder te ajudar com isso, afinal."
+  },
+  {
+   "i": 54,
+   "n": 251,
+   "som": "",
+   "en": "I’m sure it’s the right part. I have great confidence in your abilities.",
+   "pt": "Tenho certeza de que é a peça certa. Confio muito na sua capacidade."
+  },
+  {
+   "i": 55,
+   "n": 252,
+   "som": "",
+   "en": "I guess you’re right. I better find another way to install the part.",
+   "pt": "Acho que você tem razão. É melhor eu achar outro jeito de instalar a peça."
+  },
+  {
+   "i": 56,
+   "n": 260,
+   "som": "",
+   "en": "I don’t think that those people in Vault City really like us all that much. I wouldn’t put it\r\n past them to booby-trap this part. Maybe it only looks like the right part, and it’s really a bomb!\r\n You can’t fool me that easily. I’m not installing this thing.",
+   "pt": "Acho que aquele povo de Vault City não vai muito com a nossa cara. Não duvido nada que tenham armado uma arapuca nessa peça. Vai ver ela só parece a peça certa, e na verdade é uma bomba! Não me engana tão fácil assim. Eu não vou instalar esse troço."
+  },
+  {
+   "i": 57,
+   "n": 261,
+   "som": "",
+   "en": "With your technical expertise, if it were a bomb, you would already know it. Please just\r\n install the part.",
+   "pt": "Com o seu conhecimento técnico, se fosse uma bomba, você já saberia. Instale a peça, por favor."
+  },
+  {
+   "i": 58,
+   "n": 262,
+   "som": "",
+   "en": "I guess you’re right. I better find another way to install the part.",
+   "pt": "Acho que você tem razão. É melhor eu achar outro jeito de instalar a peça."
+  },
+  {
+   "i": 59,
+   "n": 270,
+   "som": "",
+   "en": "Okay, I’m here. But I’m still not sure that this isn’t the right part, or that it’s not a trap\r\n somehow. You know, I’m much too valuable to waste. Maybe I should just let someone else do this...\r\n later... much later.",
+   "pt": "Tá bom, estou aqui. Mas ainda não tenho certeza de que essa é a peça certa, ou de que não é algum tipo de armadilha. Sabe, eu sou valioso demais pra ser desperdiçado. Talvez fosse melhor deixar outro fazer isso... depois... bem depois."
+  },
+  {
+   "i": 60,
+   "n": 271,
+   "som": "",
+   "en": "It needs to be done now. And you’re the only person that can do it right. Come on, all Gecko\r\n depends on you!",
+   "pt": "Tem que ser feito agora. E você é a única pessoa capaz de fazer direito. Vamos lá, Gecko inteira depende de você!"
+  },
+  {
+   "i": 61,
+   "n": 272,
+   "som": "",
+   "en": "I guess you’re right. I better find another way to install the part.",
+   "pt": "Acho que você tem razão. É melhor eu achar outro jeito de instalar a peça."
+  },
+  {
+   "i": 62,
+   "n": 300,
+   "som": "",
+   "en": "Well, it sure uses a lot of uranium. And it leaks some. You know, I’ve asked somebody to fix it,\r\n but no one listens to me.",
+   "pt": "Bom, ele gasta um bocado de urânio mesmo. E vaza um pouco. Sabe, eu já pedi pra alguém consertar, mas ninguém me escuta."
+  },
+  {
+   "i": 63,
+   "n": 301,
+   "som": "",
+   "en": "I’ve heard that it’s leaking radiation into the groundwater. Is that true?",
+   "pt": "Ouvi dizer que ele está vazando radiação na água do subsolo. É verdade?"
+  },
+  {
+   "i": 64,
+   "n": 302,
+   "som": "",
+   "en": "I thought you were the expert. Why don’t you fix it? Just what do you do here anyway?",
+   "pt": "Achei que o especialista era você. Por que não conserta? O que você faz aqui, afinal?"
+  },
+  {
+   "i": 65,
+   "n": 310,
+   "som": "",
+   "en": "Well, that’s possible, but I don’t think it would do any harm to anything. It’s underground,\r\n after all.",
+   "pt": "Bom, é possível, mas acho que não faz mal a nada, não. Fica debaixo da terra, afinal."
+  },
+  {
+   "i": 66,
+   "n": 311,
+   "som": "",
+   "en": "I think you may be wrong. Vault City’s been complaining that your atomic reactor has been\r\n tainting their water with radiation.",
+   "pt": "Acho que você pode estar errado. Vault City vem reclamando que o seu reator atômico está contaminando a água deles com radiação."
+  },
+  {
+   "i": 67,
+   "n": 312,
+   "som": "",
+   "en": "Well, if you say so. Goodbye.",
+   "pt": "Bom, se você diz. Tchau."
+  },
+  {
+   "i": 68,
+   "n": 320,
+   "som": "",
+   "en": "Not possible. No one would know more about it than me. They’re just looking for someone to blame\r\n for their problem. We don’t even draw from the same aquifer.",
+   "pt": "Impossível. Ninguém saberia disso mais do que eu. Eles só estão procurando em quem botar a culpa do problema deles. A gente nem puxa água do mesmo aquífero."
+  },
+  {
+   "i": 69,
+   "n": 321,
+   "som": "",
+   "en": "You sound sure. But so did they.",
+   "pt": "Você parece ter certeza. Mas eles também pareciam."
+  },
+  {
+   "i": 70,
+   "n": 330,
+   "som": "",
+   "en": "Well, they’re just a bunch of amateurs when it comes to atomic power. I’m the real expert here.\r\n You can take what I say to the bank. If there were any banks left, that is.",
+   "pt": "Bom, eles são um bando de amadores quando o assunto é energia atômica. O especialista de verdade aqui sou eu. Pode botar no banco o que eu digo. Quer dizer, se ainda sobrasse algum banco."
+  },
+  {
+   "i": 71,
+   "n": 331,
+   "som": "",
+   "en": "Well, I guess you know what you’re talking about. Goodbye.",
+   "pt": "Bom, acho que você sabe do que está falando. Tchau."
+  },
+  {
+   "i": 72,
+   "n": 332,
+   "som": "",
+   "en": "I’m not as sure as you are. Goodbye.",
+   "pt": "Não tenho tanta certeza quanto você. Tchau."
+  },
+  {
+   "i": 73,
+   "n": 340,
+   "som": "",
+   "en": "You have a spare Hydroelectric Magnetosphere Regulator on you?",
+   "pt": "Você tem aí um Regulador Hidrelétrico de Magnetosfera sobrando?"
+  },
+  {
+   "i": 74,
+   "n": 341,
+   "som": "",
+   "en": "You actually know what that is?",
+   "pt": "Você sabe mesmo o que é isso?"
+  },
+  {
+   "i": 75,
+   "n": 342,
+   "som": "",
+   "en": "Of course. Are you ready to install it?",
+   "pt": "Claro. Está tudo pronto pra você instalar?"
+  },
+  {
+   "i": 76,
+   "n": 350,
+   "som": "",
+   "en": "Surprised? I told you that I know all about atomic power plants. You shoulda listened to me.",
+   "pt": "Não esperava? Eu te disse que sei tudo de usina atômica. Você devia ter me escutado."
+  },
+  {
+   "i": 77,
+   "n": 351,
+   "som": "",
+   "en": "Well, since you know what it is, you must know how to install it.",
+   "pt": "Bom, já que você sabe o que é, deve saber instalar."
+  },
+  {
+   "i": 78,
+   "n": 352,
+   "som": "",
+   "en": "I think I’ve listened to you too much already. Goodbye.",
+   "pt": "Acho que já te escutei demais. Tchau."
+  },
+  {
+   "i": 79,
+   "n": 360,
+   "som": "",
+   "en": "Of course I do. Why, that’s just plain simple for someone of my experience and talent. I was\r\n weaned on Magnetoshpere Regulators as a pup, you know.",
+   "pt": "Claro que sei. Ora, isso é moleza pra alguém com a minha experiência e talento. Eu fui criado desde filhote no meio de Reguladores de Magnetosfera, sabe."
+  },
+  {
+   "i": 80,
+   "n": 361,
+   "som": "",
+   "en": "That’s great. Could you install it for me?",
+   "pt": "Que ótimo. Você pode instalar pra mim?"
+  },
+  {
+   "i": 81,
+   "n": 370,
+   "som": "",
+   "en": "Well, I guess I could install it. I’m certainly the only one that could install it right.\r\n Installing a Hydroelectric Magnetosphere Regulator is pretty tricky.",
+   "pt": "Bom, acho que eu podia instalar. Com certeza sou o único que ia instalar direito. Instalar um Regulador Hidrelétrico de Magnetosfera é bem complicado."
+  },
+  {
+   "i": 82,
+   "n": 371,
+   "som": "",
+   "en": "Here’s the Regulator. I knew I could count on you.",
+   "pt": "Aqui está o Regulador. Eu sabia que podia contar com você."
+  },
+  {
+   "i": 83,
+   "n": 372,
+   "som": "",
+   "en": "On second thought, I think I’d better find another way. Goodbye.",
+   "pt": "Pensando melhor, acho que é melhor eu achar outro jeito. Tchau."
+  },
+  {
+   "i": 84,
+   "n": 380,
+   "som": "",
+   "en": "I guess I could install it. But, you know, installing a Hydroelectric Magnetosphere Regulator\r\n is pretty tricky. And it’s dangerous. Not that I’m afraid for myself. But who could run the atomic\r\n power plant if something were to happen to me? I’m sorry, I can’t help you.",
+   "pt": "Acho que eu podia instalar. Mas, sabe, instalar um Regulador Hidrelétrico de Magnetosfera é bem complicado. E é perigoso. Não que eu tenha medo por mim. Mas quem ia tocar a usina atômica se me acontecesse alguma coisa? Desculpa, não posso te ajudar."
+  },
+  {
+   "i": 85,
+   "n": 381,
+   "som": "",
+   "en": "I should have known you’d chicken out. Goodbye.",
+   "pt": "Eu devia saber que você ia amarelar. Tchau."
+  },
+  {
+   "i": 86,
+   "n": 390,
+   "som": "",
+   "en": "Can’t help you now. I’m too busy.",
+   "pt": "Não posso te ajudar agora. Estou muito ocupado."
+  },
+  {
+   "i": 87,
+   "n": 391,
+   "som": "",
+   "en": "Come back next week. I may have some time then.",
+   "pt": "Volta semana que vem. Talvez eu tenha um tempinho."
+  },
+  {
+   "i": 88,
+   "n": 392,
+   "som": "",
+   "en": "Uh, you have the wrong part anyway. Yeah, that’s it.",
+   "pt": "Ahn, e a sua peça está errada, de todo jeito. É, é isso."
+  },
+  {
+   "i": 89,
+   "n": 393,
+   "som": "",
+   "en": "Sorry, I’m too busy to help you.",
+   "pt": "Desculpa, estou ocupado demais pra te ajudar."
+  },
+  {
+   "i": 90,
+   "n": 394,
+   "som": "",
+   "en": "I can’t betray Gecko by endangering myself.",
+   "pt": "Não posso trair Gecko me colocando em perigo."
+  },
+  {
+   "i": 91,
+   "n": 400,
+   "som": "",
+   "en": "Oh yeah. Heh, heh. Sure, it’s the right part. It’s just, uh, a more primitive model than I’m\r\n used to. That’s all.",
+   "pt": "Ah, é. He, he. Claro, é a peça certa. É só que, ahn, é um modelo mais primitivo do que eu estou acostumado. Só isso."
+  },
+  {
+   "i": 92,
+   "n": 401,
+   "som": "",
+   "en": "Good. Then go ahead and install it.",
+   "pt": "Ótimo. Então vá em frente e instale."
+  },
+  {
+   "i": 93,
+   "n": 410,
+   "som": "",
+   "en": "I guess they’d know better than to try and fool me with a bomb. I’m certain that they know just\r\n who they’re dealing with here.",
+   "pt": "Acho que eles sabem que não adianta tentar me enganar com uma bomba. Tenho certeza de que eles sabem muito bem com quem estão lidando aqui."
+  },
+  {
+   "i": 94,
+   "n": 411,
+   "som": "",
+   "en": "They spoke of you often in Vault City. Usually in hushed tones of reverence. Now, just install\r\n the damn part.",
+   "pt": "Falaram muito de você em Vault City. Geralmente em tom baixo de reverência. Agora instala essa maldita peça."
+  },
+  {
+   "i": 95,
+   "n": 420,
+   "som": "",
+   "en": "Okay, that’s got it. Hey! I did it. I really am that good.",
+   "pt": "Pronto, foi. Ei! Eu consegui. Eu sou bom assim mesmo."
+  },
+  {
+   "i": 96,
+   "n": 421,
+   "som": "",
+   "en": "Damn, I’m good.",
+   "pt": "Caramba, como eu sou bom."
+  },
+  {
+   "i": 97,
+   "n": 422,
+   "som": "",
+   "en": "It was difficult, but I did it. I’m a hero.",
+   "pt": "Foi difícil, mas eu consegui. Eu sou um herói."
+  },
+  {
+   "i": 98,
+   "n": 423,
+   "som": "",
+   "en": "I deserve a raise for the work I do.",
+   "pt": "Eu mereço um aumento pelo trabalho que faço."
+  },
+  {
+   "i": 99,
+   "n": 424,
+   "som": "",
+   "en": "Gecko sure owes me now.",
+   "pt": "Agora Gecko me deve uma, com certeza."
+  },
+  {
+   "i": 100,
+   "n": 425,
+   "som": "",
+   "en": "Did you see me out there? Never even faltered.",
+   "pt": "Você me viu ali? Não vacilei nem uma vez."
+  },
+  {
+   "i": 101,
+   "n": 430,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 102,
+   "n": 431,
+   "som": "",
+   "en": "I heard that you take care of parts requisitions and I need one.",
+   "pt": "Ouvi dizer que você cuida das requisições de peças, e eu preciso de uma."
+  },
+  {
+   "i": 103,
+   "n": 432,
+   "som": "",
+   "en": "I just wondered what you do here. ",
+   "pt": "Só queria saber o que você faz aqui. "
+  },
+  {
+   "i": 104,
+   "n": 440,
+   "som": "",
+   "en": "You? What do you need one for?",
+   "pt": "Você? Pra que você precisa de uma?"
+  },
+  {
+   "i": 105,
+   "n": 441,
+   "som": "",
+   "en": "Well, the guys in the other room need it. But I told them I wanted to get it from you just so\r\n that I could see you in action.",
+   "pt": "Bom, o pessoal da outra sala precisa dela. Mas eu disse pra eles que queria pegar com você, só pra ver você em ação."
+  },
+  {
+   "i": 106,
+   "n": 442,
+   "som": "",
+   "en": "I just need one. Come on, be a pal. Just give me one. Okay?",
+   "pt": "Eu só preciso de uma. Vai, quebra essa. Me dá uma só. Tá?"
+  },
+  {
+   "i": 107,
+   "n": 443,
+   "som": "",
+   "en": "I just think you’d better give me one. Working in a power plant, sometimes people have accidents.\r\n Understand me?",
+   "pt": "Acho que é melhor você me dar uma. Trabalhando numa usina, às vezes as pessoas sofrem acidentes. Entende?"
+  },
+  {
+   "i": 108,
+   "n": 444,
+   "som": "",
+   "en": "I need one for- Hey, isn’t that Fershlubiner Widget Activator running in the red?",
+   "pt": "Preciso de uma pra- Ei, aquele Ativador de Traquitana Fershlubiner não está no vermelho?"
+  },
+  {
+   "i": 109,
+   "n": 450,
+   "som": "",
+   "en": "Well, okay. Here’s your Part Requisition Form. I guess you have your reasons for neeeding it.",
+   "pt": "Bom, tá certo. Aqui está o seu Formulário de Requisição de Peça. Você deve ter os seus motivos pra precisar disso."
+  },
+  {
+   "i": 110,
+   "n": 451,
+   "som": "",
+   "en": "Well, okay. Here’s your…Hey? Where’d I put that darn thing? It must be here somewhere… Hmm, I guess\r\n I can’t find it right now. It’ll turn up, though.",
+   "pt": "Bom, tá certo. Aqui está o seu... Ei? Onde foi que eu botei esse negócio? Tem que estar aqui em algum lugar... Hmm, acho que não estou achando agora. Mas uma hora aparece."
+  },
+  {
+   "i": 111,
+   "n": 452,
+   "som": "",
+   "en": "Thanks. Goodbye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 112,
+   "n": 453,
+   "som": "",
+   "en": "Oh, well. Maybe I’ll come back later, then. Goodbye.",
+   "pt": "Ah, tudo bem. Então talvez eu volte depois. Tchau."
+  },
+  {
+   "i": 113,
+   "n": 460,
+   "som": "",
+   "en": "I don’t care what you want. Those Part Requisition Forms are for official business only. They\r\n only entrust them to key personnel. That’s why I have them. Get me? Key personnel, only. ",
+   "pt": "Não me interessa o que você quer. Esses Formulários de Requisição de Peça são só pra assunto oficial. Só confiam eles a pessoal chave. É por isso que eu tenho. Sacou? Só pessoal chave. "
+  },
+  {
+   "i": 114,
+   "n": 461,
+   "som": "",
+   "en": "Yeah, I get you. Goodbye.",
+   "pt": "Tá, saquei. Tchau."
+  },
+  {
+   "i": 115,
+   "n": 462,
+   "som": "",
+   "en": "Well, you’ll get yours. Maybe not today, but soon. Goodbye.",
+   "pt": "Bom, você vai ter o que merece. Talvez não hoje, mas logo. Tchau."
+  },
+  {
+   "i": 116,
+   "n": 470,
+   "som": "",
+   "en": "Uh, well, it’s supposed to be that way. I’ve got plenty of important work to do. If that’s all\r\n you came in for...",
+   "pt": "Ahn, bom, é pra ser desse jeito mesmo. Eu tenho muito trabalho importante pra fazer. Se foi só pra isso que você veio..."
+  },
+  {
+   "i": 117,
+   "n": 471,
+   "som": "",
+   "en": "Well, actually I need a Part Requisition Form.",
+   "pt": "Bom, na verdade eu preciso de um Formulário de Requisição de Peça."
+  },
+  {
+   "i": 118,
+   "n": 472,
+   "som": "",
+   "en": "I guess I don’t need anything after all. Goodbye.",
+   "pt": "Acho que no fim não preciso de nada. Tchau."
+  },
+  {
+   "i": 119,
+   "n": 480,
+   "som": "",
+   "en": "What do you mean? Oh, well, I guess I’ve been working pretty darn hard lately. Haven’t had time\r\n to really take care of myself the way I should. Maybe the radiation just affects me a little\r\n differently.",
+   "pt": "Como assim? Ah, bom, acho que eu ando trabalhando duro demais ultimamente. Não tive tempo de me cuidar do jeito que eu devia. Vai ver a radiação só me afeta um pouco diferente."
+  },
+  {
+   "i": 120,
+   "n": 481,
+   "som": "",
+   "en": "Uh, well... maybe you should consider bathing or something, to take care of the funk.",
+   "pt": "Ahn, bom... talvez você devesse pensar em tomar um banho, pra resolver essa catinga."
+  },
+  {
+   "i": 121,
+   "n": 490,
+   "som": "",
+   "en": "Well, I guess I should. Whenever I bathe, though, a lot of my skin sloughs off and all my scabs\r\n break open. And another thing, my fingernails keep tearing...",
+   "pt": "Bom, acho que devia mesmo. Mas sempre que eu tomo banho, um monte de pele desgruda e todas as minhas casquinhas abrem. E tem mais, minhas unhas vivem rasgando..."
+  },
+  {
+   "i": 122,
+   "n": 491,
+   "som": "",
+   "en": "Hold on! Wait! I think I’ve heard enough. Uh, let’s back up a little.",
+   "pt": "Calma! Espera! Acho que já ouvi o bastante. Ahn, vamos voltar um pouquinho."
+  },
+  {
+   "i": 123,
+   "n": 500,
+   "som": "",
+   "en": "Festus leaves and then comes back. He is still carrying the part.",
+   "pt": "Festus sai e depois volta. Ele ainda está carregando a peça."
+  },
+  {
+   "i": 124,
+   "n": 510,
+   "som": "",
+   "en": "[Done]",
+   "pt": "[Feito]"
+  },
+  {
+   "i": 125,
+   "n": 520,
+   "som": "",
+   "en": "Festus gives you back the part.",
+   "pt": "Festus devolve a peça pra você."
+  },
+  {
+   "i": 126,
+   "n": 530,
+   "som": "",
+   "en": "Festus leaves and then comes back. He looks very pleased about something.",
+   "pt": "Festus sai e depois volta. Ele parece muito satisfeito com alguma coisa."
+  },
+  {
+   "i": 127,
+   "n": 600,
+   "som": "",
+   "en": "I have a reactor data disk that may help you optimize the reactor.",
+   "pt": "Eu tenho um disco de dados do reator que pode te ajudar a otimizar o reator."
+  },
+  {
+   "i": 128,
+   "n": 610,
+   "som": "",
+   "en": "Okay, give it to me and I'll see what I can do.",
+   "pt": "Tá, me dá aqui que eu vejo o que posso fazer."
+  },
+  {
+   "i": 129,
+   "n": 620,
+   "som": "",
+   "en": "Here you go.",
+   "pt": "Toma aí."
+  },
+  {
+   "i": 130,
+   "n": 630,
+   "som": "",
+   "en": "No, I think I'll keep it for now.",
+   "pt": "Não, acho que vou ficar com ele por enquanto."
+  },
+  {
+   "i": 131,
+   "n": 640,
+   "som": "",
+   "en": "Okay. Looks good. Thanks for all your help.",
+   "pt": "Tá. Parece bom. Valeu por toda a ajuda."
+  },
+  {
+   "i": 132,
+   "n": 650,
+   "som": "",
+   "en": "Sure. No problem.",
+   "pt": "Claro. Sem problema."
+  },
+  {
+   "i": 133,
+   "n": 700,
+   "som": "",
+   "en": "You convinced Festus to help you with the power plant.",
+   "pt": "Você convenceu Festus a te ajudar com a usina."
+  },
+  {
+   "i": 134,
+   "n": 800,
+   "som": "",
+   "en": "I mean that the reactor's running now, but it sure could run better. I mean better by a long country mile, if we jist had a smidge more data. Now if you could\r\n get the optimization data, we'd be cooking with gas, uh, well, you know what I mean.",
+   "pt": "O que eu quero dizer é que o reator tá rodando agora, mas bem que podia rodar melhor. Melhor por uma bela duma légua, se a gente tivesse só um tiquinho mais de dados. Agora, se você arrumasse os dados de otimização, aí a gente tava feito, ahn, bom, você sabe o que eu quero dizer."
+  },
+  {
+   "i": 135,
+   "n": 801,
+   "som": "",
+   "en": "Optimization data? Where would I get that?",
+   "pt": "Dados de otimização? Onde eu ia arrumar isso?"
+  },
+  {
+   "i": 136,
+   "n": 802,
+   "som": "",
+   "en": "Well, you could probably get the information from the Vault City central\r\n computer.",
+   "pt": "Bom, você provavelmente consegue a informação no computador central de Vault City."
+  },
+  {
+   "i": 137,
+   "n": 803,
+   "som": "",
+   "en": "Well, let me see what I can do.",
+   "pt": "Bom, vou ver o que consigo fazer."
+  },
+  {
+   "i": 138,
+   "n": 804,
+   "som": "",
+   "en": "Hmm, that's a thought.",
+   "pt": "Hmm, é uma ideia."
+  },
+  {
+   "i": 139,
+   "n": 805,
+   "som": "",
+   "en": "That's only going to happen when a paper dog successfully chases an asbestos\r\n cat through hell. Goodbye, Festus.",
+   "pt": "Isso só vai acontecer quando um cachorro de papel correr atrás de um gato de amianto pelo inferno e pegar. Tchau, Festus."
+  },
+  {
+   "i": 140,
+   "n": 806,
+   "som": "",
+   "en": "I bet a clever one like you could jist sneak in there and use a\r\n holodisk with the reactor performance information on the central computer. Then\r\n sneak the disk right back here. That'd do it. I'd do it myself, but I'm just too\r\n valuable here to leave, even for a moment.",
+   "pt": "Aposto que alguém esperto que nem você podia só se esgueirar lá dentro e usar um holodisco com as informações de desempenho do reator no computador central. Aí traz o disco de volta rapidinho. Isso resolvia. Eu mesmo ia, mas sou valioso demais aqui pra sair, nem que seja um minutinho."
+  },
+  {
+   "i": 141,
+   "n": 807,
+   "som": "",
+   "en": "I hate to leave a job only half-done.",
+   "pt": "Detesto deixar um serviço pela metade."
+  },
+  {
+   "i": 142,
+   "n": 808,
+   "som": "",
+   "en": "Hmm, I don't think I could get away with that. Sorry, Festus. Goodbye.",
+   "pt": "Hmm, acho que eu não ia conseguir me safar dessa. Desculpa, Festus. Tchau."
+  },
+  {
+   "i": 143,
+   "n": 809,
+   "som": "",
+   "en": "That just might work. I guess some of my cleverness is rubbing off on\r\n you. Good, good. Say, you should prolly bring it to a feller named McClure. From\r\n what I hear, he's the only one there that'd bend an ear about anything but Vault\r\n City's precious citizens.",
+   "pt": "Pode ser que funcione. Acho que um pouco da minha esperteza tá passando pra você. Bom, bom. Ó, é bom você levar isso pra um sujeito chamado McClure. Pelo que ouvi, é o único lá que dá ouvido pra alguma coisa que não sejam os preciosos cidadãos de Vault City."
+  },
+  {
+   "i": 144,
+   "n": 810,
+   "som": "",
+   "en": "Councilman McClure is the man to see. OK, thanks for the tip. I guess I'll do it\r\n then.",
+   "pt": "O Conselheiro McClure é o homem a procurar. Certo, valeu pela dica. Acho que vou fazer isso, então."
+  },
+  {
+   "i": 145,
+   "n": 811,
+   "som": "",
+   "en": "Gee, I'd just love to get locked up in Vault City for being a mutie sympathizer. No\r\n thanks, Festus. You're on your own. Goodbye.",
+   "pt": "Nossa, eu ia simplesmente adorar ir parar atrás das grades em Vault City por simpatizar com mutantes. Não, valeu, Festus. Se vira. Tchau."
+  },
+  {
+   "i": 146,
+   "n": 812,
+   "som": "",
+   "en": "That's the spirit. I was a-hopin' you'd say that. Great. Just use this disk here\r\n on Vault City's central computer and then git it right back here. We'll use less uranium, the\r\n core won't leak so bad, and this Vault City won't have any reason to come exterminate us.",
+   "pt": "É assim que se fala. Eu tava torcendo pra você dizer isso. Ótimo. É só usar este disco aqui no computador central de Vault City e trazer ele direto de volta. A gente vai gastar menos urânio, o núcleo não vai vazar tanto, e essa tal de Vault City não vai ter motivo nenhum pra vir exterminar a gente."
+  },
+  {
+   "i": 147,
+   "n": 813,
+   "som": "",
+   "en": "I sure don't want to see Gecko destroyed. I'll do it.",
+   "pt": "Eu é que não quero ver Gecko destruída. Eu faço."
+  },
+  {
+   "i": 148,
+   "n": 814,
+   "som": "",
+   "en": "I just don't think I'm up to that. Sorry, Festus. Goodbye.",
+   "pt": "Só acho que não dou conta disso. Desculpa, Festus. Tchau."
+  },
+  {
+   "i": 149,
+   "n": 815,
+   "som": "",
+   "en": "I sure wish I could spare the time to go do it myself but I can't. All I can say is\r\n thanks, kid. You'll be doing all of us here a big favor. (sniff, sniff) You make me so\r\n proud.",
+   "pt": "Bem que eu queria ter tempo pra ir fazer isso eu mesmo, mas não posso. Só posso dizer obrigado, cria. Você vai fazer um baita favor pra todo mundo aqui. (snif, snif) Você me enche de orgulho."
+  },
+  {
+   "i": 150,
+   "n": 816,
+   "som": "",
+   "en": "Well, I better get going. Goodbye, Festus. I'll be back with the data you need just\r\n as soon as I can.",
+   "pt": "Bom, é melhor eu ir andando. Tchau, Festus. Eu volto com os dados que você precisa assim que der."
+  },
+  {
+   "i": 151,
+   "n": 817,
+   "som": "",
+   "en": "Don't just lollygag there. Get that data.",
+   "pt": "Não fica aí de bobeira. Vai pegar esses dados."
+  },
+  {
+   "i": 152,
+   "n": 818,
+   "som": "",
+   "en": "Don't just stand there. The reactor's not gonna keep workin' forever.",
+   "pt": "Não fica aí parado. O reator não vai funcionar pra sempre."
+  },
+  {
+   "i": 153,
+   "n": 819,
+   "som": "",
+   "en": "Get moving and get that optimization data, like you said you would.",
+   "pt": "Se mexe e vai buscar os dados de otimização, que nem você disse que ia."
+  },
+  {
+   "i": 154,
+   "n": 820,
+   "som": "",
+   "en": "Plenty of time to chat *after* we optimize the reactor.",
+   "pt": "Vai ter tempo de sobra pra papo *depois* que a gente otimizar o reator."
+  },
+  {
+   "i": 155,
+   "n": 821,
+   "som": "",
+   "en": "Go to Vault City and trade McClure the Econ disk for the reactor data we need. Get\r\n it?",
+   "pt": "Vai até Vault City e troca com McClure o disco de economia pelos dados do reator que a gente precisa. Entendeu?"
+  },
+  {
+   "i": 156,
+   "n": 822,
+   "som": "",
+   "en": "Come on now. Get that disk to McClure.",
+   "pt": "Anda logo. Leva esse disco pro McClure."
+  },
+  {
+   "i": 157,
+   "n": 823,
+   "som": "",
+   "en": "Vault City? Job undone? Ring any bells in that hollow between your ears?",
+   "pt": "Vault City? Serviço por fazer? Isso faz algum sino tocar nesse oco entre as suas orelhas?"
+  },
+  {
+   "i": 158,
+   "n": 824,
+   "som": "",
+   "en": "Hurry up!",
+   "pt": "Anda depressa!"
+  },
+  {
+   "i": 159,
+   "n": 825,
+   "som": "",
+   "en": "Thanks for getting the data we needed from Vault City to optimize this leaky old beast.\r\n You're a sly one, no denying it, by cracky. Almost as good a job as I could have done myself.\r\n 'Course...if'n you wanna actually *finish* the dang job, just use that disk on the Robot Control Terminal.\r\n Understand me? Well, OK then.",
+   "pt": "Obrigado por arrumar os dados que a gente precisava em Vault City pra otimizar essa velharia vazante. Você tem uma esperteza danada, não dá pra negar, caramba. Um serviço quase tão bom quanto eu mesmo teria feito. Claro... se você quiser *terminar* o diabo do serviço de verdade, é só usar esse disco no Terminal de Controle dos Robôs. Entendeu? Bom, então tá."
+  },
+  {
+   "i": 160,
+   "n": 826,
+   "som": "",
+   "en": "Well, I didn't like leaving the job only half-done. Goodbye, Festus.",
+   "pt": "Bom, eu não gostei de deixar o serviço pela metade. Tchau, Festus."
+  },
+  {
+   "i": 161,
+   "n": 827,
+   "som": "",
+   "en": "Yeah, I bet you would have done it. You festering windbag. Goodbye.",
+   "pt": "É, aposto que você ia fazer mesmo. Seu saco de vento purulento. Tchau."
+  },
+  {
+   "i": 162,
+   "n": 828,
+   "som": "",
+   "en": "You're a peach. There's no doubt about it. I knew you'd do it.",
+   "pt": "Você é uma joia. Não tem a menor dúvida. Eu sabia que você ia conseguir."
+  },
+  {
+   "i": 163,
+   "n": 829,
+   "som": "",
+   "en": "You make me so proud.",
+   "pt": "Você me enche de orgulho."
+  },
+  {
+   "i": 164,
+   "n": 830,
+   "som": "",
+   "en": "Thanks. Now let me get back to my important work.",
+   "pt": "Valeu. Agora me deixa voltar pro meu trabalho importante."
+  },
+  {
+   "i": 165,
+   "n": 831,
+   "som": "",
+   "en": "Keep that up and you may get to be just like me someday.",
+   "pt": "Continua assim que um dia você ainda pode ficar igualzinho a mim."
+  },
+  {
+   "i": 166,
+   "n": 900,
+   "som": "",
+   "en": "Can't you see that I am busy?",
+   "pt": "Não está vendo que eu estou ocupado?"
+  }
+ ]
+}

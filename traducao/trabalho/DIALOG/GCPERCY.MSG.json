@@ -1,0 +1,418 @@
+{
+ "arquivo": "DIALOG/GCPERCY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a short ghoul.",
+   "pt": "Você vê um necrótico baixinho."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Percy Crump, the successful ghoul merchant.",
+   "pt": "Você vê Percy Crump, o bem-sucedido comerciante necrótico."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a shorter and rather stout ghoul. He's nattily attired-uh, for a ghoul, that is.",
+   "pt": "Você vê um necrótico mais baixo e bem rechonchudo. Está vestido com esmero -- ahn, pra um necrótico, quer dizer."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "By gosh and by golly. I just shore cain't thank you enough fer gettin' my friend back. Gee-whillikers. I've got to give ya sumpin' fer yer troubles.",
+   "pt": "Ô trem bão, meu Deus do céu. Num tenho nem como agradecê ocê por trazê meu amigo de vorta. Vixe Maria. Tenho que te dá um trem pelo trabaio."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I was glad to help you out.",
+   "pt": "Fiquei feliz em te ajudar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What do I get?",
+   "pt": "O que eu ganho?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Well, it better be worth it. That sure was a lot of work, and a lot of travelling too. Hazardous, that's what it was. I coulda been hurt.",
+   "pt": "Bom, é melhor valer a pena. Deu um trabalhão, e uma viajada também. Perigoso, foi isso que foi. Eu podia ter me machucado."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You shore you don't want to help ole Percy out with his problem? I shore could use the help.",
+   "pt": "Ocê tem certeza que num qué ajudá o véio Percy com o problema dele? Eu tava precisado memo duma mão."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Uh, let me think about it a bit longer. In the meantime, got anything to trade?",
+   "pt": "Ahn, deixa eu pensar mais um pouco. Enquanto isso, tem alguma coisa pra negociar?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Well, why don't you tell me about it again.",
+   "pt": "Bom, por que você não me conta de novo?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I didn't know you were going to pester me about that everytime I came in. Sheesh. Goodbye.",
+   "pt": "Não sabia que você ia me atazanar com isso toda vez que eu entrasse. Nossa. Tchau."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You find Woody yet? I'm a-gettin' real worried-like. He ain't never been gone so long afore.",
+   "pt": "Ocê já achou o Woody? Tô ficando preocupado dimais da conta. Ele nunca sumiu tanto tempo assim."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Uh, not yet, but I'm still looking. Hey, do you have anything I could barter for?",
+   "pt": "Ahn, ainda não, mas continuo procurando. Ei, você tem alguma coisa que eu possa trocar?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "No, I sure haven't. I better get back out there and keep looking.",
+   "pt": "Não, não achei mesmo. É melhor eu voltar lá e continuar procurando."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hello there, Percy Crump here, Master Merchant in this locality. But you kin call me just plain ole Percy. Yes, you can.\r\n Heck, everybody does. Now, what can I do ya' for?",
+   "pt": "Olá, Percy Crump aqui, Mestre Comerciante desta localidade. Mas pode me chamá só de Percy véio. Pode, sim. Uai, todo mundo chama. Intão, no que posso servi ocê?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What can ole Percy do fer ya?",
+   "pt": "No que o véio Percy pode servi ocê?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I was just wondering what's going on here in town.",
+   "pt": "Só queria saber o que está acontecendo aqui na cidade."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I was wondering if you had anything I could buy or trade for?",
+   "pt": "Queria saber se você tem alguma coisa pra vender ou trocar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Uh, nothing really, I was just looking around. Goodbye.",
+   "pt": "Ahn, nada não, só estava dando uma olhada. Tchau."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Trade?",
+   "pt": "Negociar?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Goo? Me go bye-bye.",
+   "pt": "Gu? Mim dar tchau."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Jist wanna congra-chew-late you fer makin' our atomic reactor run so purdy. She's a purrin' like a kitten now.\r\n Anyhow's, t'other than that, my friend Woody's done gone missin'.",
+   "pt": "Só quiria dá os parabéns procê por fazê o nosso reator atômico rodá tão bunito. Ele tá ronronando que nem um gatinho agora. Mas enfim, tirando isso, meu amigo Woody sumiu."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I gotta be thankee-kindly for fixin' up our Atomic Reactor. That dang fool Festus tweren't never no darn good.\r\n Anyhow's, t'other than that, my friend Woody's done gone missin'.",
+   "pt": "Tenho que agradecê dimais por consertá o nosso Reator Atômico. Aquele tonto do Festus nunca prestô pra nada, não. Mas enfim, tirando isso, meu amigo Woody sumiu."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Not a whole lot new here in town. I hear Wooz rooked some newbie out of a Black Orchid the other day.  Heh, heh, hee.\r\n Anyhow's, t'other than that, my friend Woody's done gone missin'.",
+   "pt": "Num tem muita novidade na cidade, não. Ouvi dizê que o Wooz passô a perna num novato e levô uma Orquídea Negra dele dia desses. He, he, hii. Mas enfim, tirando isso, meu amigo Woody sumiu."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Well, tell me more about that.",
+   "pt": "Bom, me conta mais sobre isso."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Oh, that's too bad. Well, I hate sad tales. I'll leave you alone with your grief. Goodbye.",
+   "pt": "Ah, que pena. Bom, detesto história triste. Vou te deixar a sós com o seu luto. Tchau."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Why I shore do, heck, got all kinds of stuff here fer the right price I do.",
+   "pt": "Uai, tenho sim, tenho tudo quanto é trem aqui, pelo preço certo, tenho sim."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Get everything you need or do you want some more?",
+   "pt": "Pegô tudo que precisava ou qué mais?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Me want stuff?",
+   "pt": "Mim querer coisas?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Hmm, let's see what you've got.",
+   "pt": "Hmm, vamos ver o que você tem."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Let me take another look at your wares.",
+   "pt": "Deixa eu dar mais uma olhada nas suas mercadorias."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "That's it for me. Thanks, Percy. Goodbye.",
+   "pt": "Pra mim é só isso. Valeu, Percy. Tchau."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Oog. Me go bye-bye.",
+   "pt": "Uga. Mim dar tchau."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "This big ole chest of antee-radee-ation medicine shore ain't doin' me no good. Jist about a hunnert-sumpin' years too\r\n late fer me ta use it. Heh, heh, heee. Here ya go, I'm findin' that friends is worth more'n more every year. Thanks...friend.",
+   "pt": "Esse baú véio grandão de remédio anti-radia-ção num tá me servindo de nada. Só uns cento e tanto ano atrasado pra eu usá. He, he, hiii. Toma aí, tô descobrindo que amigo vale cada vez mais a cada ano. Obrigado... amizade."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I was glad to help you and Woody. Thanks for the meds.",
+   "pt": "Fiquei feliz em ajudar você e o Woody. Valeu pelos remédios."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Cool, easy job for lotsa loot. I like it.",
+   "pt": "Legal, serviço fácil por um monte de prêmio. Gostei."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Well you see, I had a friend, name o' Woody. That Woody, he can sleep like nobody I ever did see. What's worse, he\r\n likes to travel. Really likes to kick up the dust that one does.",
+   "pt": "Bom, óia só, eu tinha um amigo, de nome Woody. Esse Woody dorme que nem ninguém que eu já vi. E o pior, ele gosta de viajá. Gosta memo de levantá poeira, aquele lá."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Well, that ain't so much of a problem, 'round here that is. But, last I heard Woody was goin' to take a stroll over\r\n to the Den. You know where the Den is?",
+   "pt": "Bom, isso num é lá um pobrema, por aqui não é. Mas, da úrtima vez que ouvi, o Woody ia dá um passeio até o Den. Ocê sabe onde fica o Den?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yes, I know where the Den is. Go on.",
+   "pt": "Sim, sei onde fica o Den. Continua."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Actually, I don't know where the Den is.",
+   "pt": "Na verdade, não sei onde fica o Den."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Oh, it's real easy to get to. Here: I'll mark it in for ya on your little mappy-thing-doohickie.",
+   "pt": "Ah, é facinho de chegá. Ó: vô marcá pra ocê nesse seu trequinho de mapa aí."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Hey, be careful with that! Okay, go on now.",
+   "pt": "Ei, cuidado com isso! Tá, pode continuar."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Well, anyhows, like I been sayin' that ain't so much of a problem 'round Gecko. But, ya see, people in other parts\r\n ain't so usta the way we look.",
+   "pt": "Bom, enfim, como eu tava dizendo, isso num é lá um pobrema em Gecko. Mas, óia, o povo dos outros canto num tá muito custumado com o nosso jeitão."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "So?",
+   "pt": "E daí?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Cain't ya put two an' two ta-gether? I'm worried that Woody might have takin' himself a nap in the Den - it's a long\r\n trip after all - and then they woulda buried the poor cuss alive! I need someone to go look fer 'im there.",
+   "pt": "Ocê num consegue juntá dois mais dois? Tô cum medo do Woody tê tirado um cochilo no Den - a viagem é longa, afinar - e aí iam interrá o coitado vivo! Preciso que alguém vá procurá ele lá."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "And...?",
+   "pt": "E...?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Well, I miss 'im. That's why. (Percy blinks, moistly, at you) Oh, I see, you wanna know what's in it for you?",
+   "pt": "Bom, tô com sodade dele. É por isso. (Percy pisca pra você, os olhos úmidos) Ah, entendi, ocê qué sabê o que que ganha com isso?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "This is usually the part where I get more interested. Tell on.",
+   "pt": "Geralmente é nessa parte que o meu interesse aumenta. Conta."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Well, I know where I kin get ahold of a heck of a lot of pre-war stock of, jan-u-wine, Rad-X and RadAway. Don't do me\r\n no good no how, but I figure that outgha be worth sumpin to a smoothy like you. You gonna take the job fer me or not? I'll\r\n only pay ya off if'n I know Woody's safe.",
+   "pt": "Bom, eu sei onde arrumá um bocado de estoque de antes da guerra, ge-nu-íno, de Rad-X e RadAway. Num me serve de nada memo, mas acho que deve valê arguma coisa pra um lisinho que nem ocê. Vai pegá o serviço ou não? Só pago se eu sobé que o Woody tá são e sarvo."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Just how much is a heck-of-a-lot?",
+   "pt": "E quanto é um bocado, exatamente?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Yes, I'll do it. I'll get back to you soon.",
+   "pt": "Sim, eu faço. Logo te dou notícia."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "No, I don't think I want to help you out right now.",
+   "pt": "Não, acho que não quero te ajudar agora."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Let me think about it. Goodbye.",
+   "pt": "Deixa eu pensar. Tchau."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "It's a darn sight more'n you'll ever need, that's how much it is. You gonna do it?",
+   "pt": "É bem mais do que ocê vai precisá na vida, é esse tanto. Vai fazê?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Yes, I'll do it. I'll get back to you soon.",
+   "pt": "Sim, eu faço. Logo te dou notícia."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "No, I don't think I want to help you out right now.",
+   "pt": "Não, acho que não quero te ajudar agora."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Let me think about it. Goodbye.",
+   "pt": "Deixa eu pensar. Tchau."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Thankee-kindly for findin' my pal Woody. Now what kin ol' Percy do fer ya?",
+   "pt": "Brigado dimais por achá o meu parça Woody. Agora, no que o véio Percy pode servi ocê?"
+  }
+ ]
+}

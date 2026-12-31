@@ -1,0 +1,166 @@
+#############################################################
+#  Message File: ziGenGrv.msg                               #
+#                                                           #
+#  Note: Characters within curly braces (like line 100)     #
+#        will be read in as a message string. Caution       #
+#        should be used when making comments. All comments  #
+#        should be prepended with a pound symbol for        #
+#        visual ease. This does not comment out the line    #
+#        though.                                            #
+#                                                           #
+#  Purpose: This message file contains the dialog for a     #
+#           new character from which is used by the         #
+#           design tool. It will be updated using the       #
+#           the tool. This is just a tool file, and not     #
+#           meant to be used in the game.                   #
+#                                                           #
+#  Log: Please note any changes that have been made to this #
+#       file and comment which lines have changed.          #
+#                                                           #
+#  Created: January 15, 1998                                #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the item when     #
+#  glanced and and examined.                                #
+#############################################################
+
+# 100-199 are for grave site messages
+{100}{}{Você vê uma cova.}
+{101}{}{Você vê uma cova aberta.}
+{102}{}{Este é um túmulo.}
+{103}{}{Este túmulo foi aberto.}
+{150}{}{O túmulo foi coberto.}
+{151}{}{O túmulo foi aberto.}
+
+# 200 on are all for headstones
+{200}{}{Você vê uma lápide.}
+{201}{}{Você vê um marco de sepultura.}
+
+# 250 + long descriptions
+# generic no name sites
+{250}{}{Não há nenhuma inscrição nesta lápide.}
+{251}{}{O nome na lápide foi riscado.}
+{252}{}{O nome na lápide diz: João Ninguém.}
+{253}{}{O nome e a data nesta lápide foram apagados pelo tempo.}
+# for crosses
+{260}{}{Não há nenhuma inscrição neste marco de sepultura.}
+{261}{}{O nome no marco de sepultura foi riscado.}
+{262}{}{O nome no marco de sepultura diz: João Ninguém.}
+{263}{}{O nome e a data nesta lápide foram apagados pelo tempo.}
+
+# leader
+{275}{}{A lápide diz: }
+{276}{}{O marco de sepultura diz: }
+
+# specific cases
+{300}{}{"Aqui jaz Chris Avellone, Rei da Pista de Dança."}
+{301}{}{"Chris Jones. Nightwing."}
+{302}{}{"Christopher Michael Holland, vulgo 'Chris Holland', vulgo 'Chris': há dois motivos e meio para ler esta lápide... Normalmente era de se esperar que os motivos estivessem listados."}
+{303}{}{"Colin McComb: mais uma vida sem sentido"}
+{304}{}{"David Hendee: o mais barulhento entre os mortos. Que descanse em paz, em silêncio."}
+{305}{}{"Ed Hyland. Mandou o mundo 'chupar'."}
+{306}{}{"Eric Demilt. O VERDADEIRO Combat Boy."}
+{307}{}{"Feargus Urquhart: fez só uma maldita lista a mais."}
+{308}{}{"Fred Hatch. Morreu tentando gravar a voz do Myron."}
+{309}{}{"Gary Platner. Morto por não fazer mais modelos de Cidadãos de Vault City."}
+{310}{}{"Jason Anderson: não é mais um deus vivo."}
+{311}{}{"Jason G. Suinn."}
+{312}{}{"Jason Taylor."}
+{313}{}{"Jeremy Barnes. O macaco careca da Black Isle."}
+{314}{}{"Jesse Reynolds. Gostava de biscoito de gengibre. Demais."}
+{315}{}{"John Deiley."}
+{316}{}{"John Price."}
+{317}{}{"Leonard Boyarski. Exilado de Vault City."}
+{318}{}{"Rupert Dinkos, morreu no inverno de '00."}
+{319}{}{"Matt Norton. Podia ter sido alguém. Podia ter sido um campeão, em vez de um vagabundo, que é o que ele foi."}
+{320}{}{"Nick Kesting." [Há um baldinho de balas redondas de cobre em cima]}
+{321}{}{"Robert Collier. Silencioso. Mortal. Rob."}
+{322}{}{"Robert Hertenstein 2. O médico tentou avisar, mas ele insistiu: 'Isso é informação demais.'"}
+{323}{}{"Scott Campbell. Não a sopa."}
+{324}{}{"Aqui jaz Scott Everts. Atrasado para o trabalho. Atrasado para a vida."}
+{325}{}{"Scott Rodenhizer. Construiu cabeças em 3D."}
+{326}{}{"Thomas French:  morreu tentando dominar a Guilhotina Voadora."}
+{327}{}{"Tim Cain. Fundador, Amante, Lutador, Programador."}
+{328}{}{"Tramell Ray Isaac: aqui jaz um dos homens que mais trabalharam neste ramo. Animador extraordinário (é assim que se escreve?). Eu acho. R.I.P. T.Ray"}
+{329}{}{"Zeb -- Ainda Mais Velho Que a Terra"}
+{330}{}{"Dennis Presnell. Quase dá para ouvir o cara agora. 'Vocês chamam isso de enterro?! Foi uma droga! Vocês são uns !@#otas! Nunca mais eu morro! Blá blá blá...'" Riscado embaixo está escrito: "Que Deus dê descanso ao 'Chorão' D, devia ter continuado com o adesivo."}
+{331}{}{"Rupert Diukos, morreu em 24/9/96"}
+{332}{}{"Sal De Ban, morreu em 24/9/96"}
+{333}{}{"Greg Zeschule, outono de '99"}
+{334}{}{"Ray Muzyka, verão de '98"}
+{335}{}{"Evan Chantland, 74-??: não era paranoia, estavam mesmo atrás dele."}
+{336}{}{"Aqui jaz Moose, frio e morto. Nós o achamos aqui, sem a cabeça."}
+{337}{}{"Amy Presnell"}
+{338}{}{"Stephen Bokkes, 25 anos. Ceifado na flor da idade pelas fundas e flechas da fortuna ultrajante." }
+{339}{}{"R.I.P. Doug "Skully" Finch (a data não importa) Morto por fumar no French Market. Últimas palavras - `Donkey Punches pra vocês!'"}
+{340}{}{"Aqui jaz Donnie Cornwell, bem morto.  Num caixão extragrande para caber a cabeça extragrande."}
+{341}{}{"Rob Giampa viveu a vida como gostava das mulheres: rápida, barata e fácil."}
+{342}{}{"T. D. Hamilton: aqui jaz uma piranha fedorenta que já devia ter morrido há muito tempo. descanse no inferno, VACA!"}
+{343}{}{"Mais uma vítima do prazo."}
+{344}{}{"Dogbomb morreu. Vida longa ao Dog."}
+{345}{}{"Kris Snider: competitivo demais"}
+{346}{}{"Você está fazendo alguma coisa útil da vida?"}
+{347}{}{"Por que não se mata logo e poupa o trabalho de outra pessoa?"}
+{348}{}{"Charles Cuevas: certa vez ele disse: 'Deem-me hóquei ou deem-me a morte.' Ele não entendeu muito bem o hóquei."}
+{349}{}{"William Lebus"}
+{350}{}{"Reg Arnedo: ainda ouvimos a voz dele pelos corredores."}
+{351}{}{"Shanna SanPaolo"}
+{352}{}{"Vaqueiro de Brahmin"}
+{353}{}{"Josh Walters, 1971-2011.  Morreu de complicações durante o quinto transplante de fígado."}
+{354}{}{"Doug Avery. Odiava a guerra por ter destruído o seu estilo de vida no parque de trailers."}
+# joke ones
+{355}{}{"Aqui jaz Ezekial Aikle, 102 anos. Os bons morrem jovens."}
+{356}{}{"Aqui jaz Ann Mann, que viveu solteirona, mas morreu uma velha Mann. 8 de dez. de 1767"}
+{357}{}{"Os filhos de Israel queriam pão e o Senhor lhes mandou maná; o velho escrivão Wallace queria uma esposa, e o Diabo lhe mandou Anna."}
+{358}{}{"Aqui jaz Johnny Yeast. Desculpe não me levantar."}
+{359}{}{"Aqui jaz o corpo de Jonathan Blake, que pisou no acelerador em vez do freio."}
+{360}{}{"Aqui jaz Butch, plantado cru. Era rápido no gatilho, mas lento no saque."}
+{361}{}{"Consagrado à memória do meu marido John Barnes, falecido em 3 de janeiro de 1803. Sua jovem e formosa viúva, de 23 anos, tem muitas qualidades de boa esposa e anseia por consolo."}
+{362}{}{"Sir John Strange, aqui jaz um advogado honesto, e isso é Strange (estranho)."}
+{363}{}{"Eu fui alguém. Quem, não é da sua conta."}
+{364}{}{"Aqui jaz Lester Moore, quatro tiros de uma .44, nem mais, nem menos."}
+{365}{}{"Eu falei que estava doente!"}
+{366}{}{"Leitor, se precisa de dinheiro, cave 4 pés de fundo e achará um Penny (um centavo)."}
+{367}{}{"Ela sempre dizia que os pés a estavam matando, mas ninguém acreditava."}
+{368}{}{"Em 22 de junho - Jonathan Fiddle - Desafinou."}
+{369}{}{"Aqui jaz o corpo da nossa Anna, levada à morte por uma banana. Não foi a fruta que a derrubou, mas a casca que a fez se ir."}
+{370}{}{"Foi-se embora Owen Moore, devendo mais do que podia pagar."}
+{371}{}{"Em memória do pequeno Chris Wood. Aqui jaz um Wood (madeira) envolto em madeira, um Wood dentro de outro. A madeira de fora é muito boa, mas da outra não se pode dizer o mesmo.}
+{372}{}{"Sob a relva e sob as árvores jaz o corpo de Jonathan Pease. Ele não está aqui, só ficou a vagem: Pease (ervilha) saiu da casca e foi para Deus."}
+{373}{}{"Fatalmente queimado em 21 de março de 1870 pela explosão de um lampião cheio do "Fluido de Queima Não Explosivo de R.E. Danforth""}
+{374}{}{"Nasceu em 1903 -- Morreu em 1942. Olhou pelo poço do elevador para ver se a cabine estava descendo. Estava."}
+{375}{}{"Aqui jaz uma pessoa ateia, toda arrumada e sem lugar para ir."}
+{376}{}{"Eileen Suh: cursou Direito na W&M, agora é Eileen Sue"}
+{377}{}{"Sarah Smart: Oradora, Autora, Professora, De Amicitia."}
+{378}{}{"Tim Winkle - não tolero hipocrisia que não seja a minha"}
+{379}{}{"Jughead - Rei do Mundo da Rainha Archie"}
+# new additions
+{380}{}{"R.I.P Casey Donahue Morreu em 6/8/98  Morto por um Robalo Mutante Mal-Humorado."}
+{381}{}{"Christopher 'Nightwing' Jones: administrador do hematoma de cogumelo"}
+{382}{}{"Jay "Pé de Batata" Nielson.  Músico.  Faleceu aos 104 anos, durante um solo de bateria."}
+{383}{}{"Nitsa - o motivo de Charles não ter entendido muito bem o hóquei."}
+{384}{}{"Thuy Dang. Que Deus tenha piedade do seu nome."}
+
+# trapping the grave
+{500}{}{Você arma habilmente uma armadilha na cova.}
+{501}{}{Você não consegue armar a armadilha na cova.}
+
+{510}{}{ arma habilmente uma armadilha na cova.}
+{511}{}{ não consegue armar a armadilha na cova.}
+
+# Find Trap on grave
+{515}{}{Você acha uma armadilha na cova.}
+{516}{}{Você não acha nenhuma armadilha na cova.}
+
+{520}{}{ acha uma armadilha na cova.}
+{521}{}{ não acha nenhuma armadilha na cova.}
+
+# Disarm the Trap on grave
+{525}{}{Você desarma habilmente a armadilha.}
+{526}{}{Você não consegue desarmar a armadilha.}
+
+{530}{}{ desarma habilmente a armadilha.}
+{531}{}{ não consegue desarmar a armadilha.}

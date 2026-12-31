@@ -1,0 +1,362 @@
+{
+ "arquivo": "DIALOG/ECNOMSHA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A nomad.",
+   "pt": "Um nômade."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Nomad shaman.",
+   "pt": "Xamã nômade."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "The strong smell of herbs cling to this one's clothing.",
+   "pt": "Um cheiro forte de ervas está impregnado nas roupas dele."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello, stranger. I am the tribe shaman. I am skilled in the art of healing.",
+   "pt": "Olá, visitante. Sou o xamã da tribo. Sou versado na arte da cura."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hello again.",
+   "pt": "Olá de novo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I am in need of healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Can you combine the xander root and the broc flower?",
+   "pt": "Você consegue combinar a raiz de xander e a flor de broc?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Ooga.",
+   "pt": "Uga."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Be still and I will examine you.",
+   "pt": "Fique quieto, que vou examinar você."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "[Continue]",
+   "pt": "[Continuar]"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I have found these afflictions.",
+   "pt": "Encontrei estes males."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Can you help me?",
+   "pt": "Pode me ajudar?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I can perform the following for a price:",
+   "pt": "Posso fazer o seguinte, por um preço:"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Please extract the poison from my body.",
+   "pt": "Por favor, tire o veneno do meu corpo."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Please heal me.",
+   "pt": "Por favor, me cure."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "See what you can do for my broken limb.",
+   "pt": "Veja o que pode fazer pelo meu membro quebrado."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Your have been healed.",
+   "pt": "Você recebeu a cura."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You have been healed.",
+   "pt": "Você recebeu a cura."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You have been healed.",
+   "pt": "Você recebeu a cura."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I am in need of more of your skills.",
+   "pt": "Preciso de mais das suas habilidades."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Thank you; I feel much better. Bye.",
+   "pt": "Valeu; estou me sentindo bem melhor. Tchau."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "My skills are limited, and I cannot help you any further in this area.",
+   "pt": "Minhas habilidades são limitadas, e não posso ajudar mais nessa parte."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "[Continue]",
+   "pt": "[Continuar]"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You do not require this type of healing.",
+   "pt": "Você não precisa desse tipo de cura."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "[Continue]",
+   "pt": "[Continuar]"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Ahh...You are familiar with the healing properties of these two plants. It will only cost\r\n you",
+   "pt": "Ahh... Você conhece as propriedades curativas destas duas plantas. Vai lhe custar só"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Please combine the two plants for me.",
+   "pt": "Por favor, combine as duas plantas para mim."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Maybe later, bye.",
+   "pt": "Talvez mais tarde, tchau."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "[You watch as he carefully crushes and combines the two plants, and then hands you precisely\r\n measured doses of the powder.]",
+   "pt": "[Você observa enquanto ele esmaga e combina as duas plantas com cuidado e depois lhe entrega doses medidas com precisão do pó.]"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You seem to be short on cash. Return later when your purse is fatter.",
+   "pt": "Parece que você está com pouco dinheiro. Volte quando a bolsa estiver mais gorda."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "[END]",
+   "pt": "[FIM]"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I do not have time for such nonsense. Leave!",
+   "pt": "Não tenho tempo para essas bobagens. Vá embora!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "[END]",
+   "pt": "[FIM]"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "[Poisoned]",
+   "pt": "[Envenenado]"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "[Injured]",
+   "pt": "[Ferido]"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "[Radiated]",
+   "pt": "[Irradiado]"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "[Crippled]",
+   "pt": "[Aleijado]"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Cure poison,",
+   "pt": "Curar veneno,"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Fix crippled limbs,",
+   "pt": "Consertar membros aleijados,"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Healing $",
+   "pt": "Cura $"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Infidel!",
+   "pt": "Infiel!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Why do you attack us?",
+   "pt": "Por que nos ataca?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I will defend the tribe with my life!",
+   "pt": "Vou defender a tribo com a minha vida!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "How dare you violate our hospitality.",
+   "pt": "Como ousa violar a nossa hospitalidade."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Be gone!",
+   "pt": "Vá embora!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Leave us.",
+   "pt": "Deixe-nos."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "We are a peaceful tribe.",
+   "pt": "Somos uma tribo pacífica."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "and I will combine the two for you.",
+   "pt": "e eu combino as duas para você."
+  }
+ ]
+}

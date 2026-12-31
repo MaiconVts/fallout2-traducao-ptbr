@@ -1,0 +1,355 @@
+{
+ "arquivo": "DIALOG/SCSLVOVR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a stocky man with a submachine gun slung under his arm.",
+   "pt": "Você vê um homem atarracado com uma submetralhadora pendurada debaixo do braço."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's the slave overseer.",
+   "pt": "É o capataz dos escravos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Well, from his tattoo you know he's a slaver. Looks like he's in charge of the guards around here.",
+   "pt": "Bom, pela tatuagem dá pra saber que é um escravagista. Parece que manda nos guardas daqui."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What the hell are you? Some kind of burglar?",
+   "pt": "Que diabos é você? Veio roubar alguma coisa?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "NCR meddling do-gooder! I got a cure for you.",
+   "pt": "Gente boazinha e intrometida da NRC! Tenho uma cura pra isso."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Vortis, we've got an intruder!",
+   "pt": "Vortis, temos invasores!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Guards! Alert!",
+   "pt": "Guardas! Alerta!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Kurg?",
+   "pt": "Kurg?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "The Rangers sent me.",
+   "pt": "Os Vigias me mandaram."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm looking for the owner.",
+   "pt": "Procuro o dono."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Brother slaver, I've got a few questions.",
+   "pt": "Irmão escravagista, tenho umas perguntas."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Sorry, wrong guy.",
+   "pt": "Desculpa, pessoa errada."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Go on, get out of here. I've already got enough idiot guards!",
+   "pt": "Anda, some daqui. Já tenho guarda idiota de sobra!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What are you chump, blind? This is a slave pen. You want to know more, talk to Vortis.",
+   "pt": "Qual é, toupeira, não enxerga? Isto é um cercado de escravos. Quer saber mais, fale com o Vortis."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "It that so? Well, I'm sending you back in a body bag.",
+   "pt": "É mesmo? Pois vou te mandar de volta num saco de defunto."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "That'd be Vortis, the old guy.",
+   "pt": "Esse é o Vortis, o velhote."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Thanks. Say, you seem like a bright guy. I'll bet you can help me out with a few questions",
+   "pt": "Valeu. Olha, você parece ser um sujeito esperto. Aposto que pode me ajudar com umas perguntas"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "The old guy, eh? Okay.",
+   "pt": "O velhote, hein? Tá."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Well now, you put it that way, I can't really say no. What's on your mind?",
+   "pt": "Ora, falando desse jeito, não tenho como dizer não. No que você está pensando?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Thanks, stranger.",
+   "pt": "Valeu, visitante."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I know more than old Vortis gives me credit for, you know.",
+   "pt": "Sei mais do que o velho Vortis imagina, sabe."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Well, I've done a lot more than most people suspect. Like this job, though. It's nice and cushy.",
+   "pt": "Bom, já fiz muito mais coisa do que a maioria desconfia. Mas este emprego eu curto. É uma moleza boa."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Tanto faz."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What's the deal with these Rangers I hear about?",
+   "pt": "Qual é a desses Vigias de que ouço falar?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'm looking for Vault 13. Ever hear of it?",
+   "pt": "Procuro o Refúgio 13. Já ouviu falar?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Ever hear of a GECK?",
+   "pt": "Já ouviu falar de um G.E.C.K.?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Know anything about an outfit called the Enclave?",
+   "pt": "Sabe alguma coisa sobre um bando chamado Enclave?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I'm looking for work. Know anybody who's hiring?",
+   "pt": "Procuro trabalho. Conhece alguém que esteja contratando?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Forget it. I don't want to take up your time.",
+   "pt": "Esquece. Não quero tomar o seu tempo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Those bastards killed my brother and then said it was for the good of the people!  I want them dead. If you can help, talk to Vortis.",
+   "pt": "Aqueles desgraçados mataram o meu irmão e depois disseram que foi pelo bem do povo! Quero eles mortos. Se puder ajudar, fale com o Vortis."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Sounds like a good idea to me.",
+   "pt": "Me parece uma boa ideia."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Vortis, eh? You're a fountain of wisdom. What else do you know?",
+   "pt": "Vortis, é? Você é uma fonte de sabedoria. O que mais você sabe?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Right. Think I'll do that right now.",
+   "pt": "Certo. Acho que vou fazer isso agora mesmo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Everybody's heard of Vault 13. When I was a kid, me and my friends used to go prospecting for it. Supposed to be east of here, so we searched everything but never did find it.",
+   "pt": "Todo mundo já ouviu falar do Refúgio 13. Quando eu era moleque, eu e os meus amigos saíamos pra garimpar atrás dele. Diziam que ficava a leste daqui, então vasculhamos tudo, mas nunca achamos."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I'm sure you tried hard. I'd like to ask some more questions, since you know so much.",
+   "pt": "Tenho certeza de que você se esforçou. Queria fazer mais umas perguntas, já que você sabe tanto."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Well, I got to go.",
+   "pt": "Bom, tenho que ir."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "GECK, eh? Back when I was studying Vault tech, I read about those. Supposedly every vault got one and it was supposed to be the first thing used once a vault got opened. They say that's how Shady Sands got its start - from a GECK. That help at all?",
+   "pt": "G.E.C.K., hein? Na época em que eu estudava a tecnologia dos Refúgios, li sobre isso. Parece que todo Refúgio ganhou um e que era pra ser a primeira coisa usada quando o Refúgio fosse aberto. Dizem que foi assim que Shady Sands começou: com um G.E.C.K. Isso ajuda em algo?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You studied vault tech? Impressive. Say, I got some more questions for you.",
+   "pt": "Você estudou a tecnologia dos Refúgios? Impressionante. Olha, tenho mais umas perguntas pra você."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Well, I got to go.",
+   "pt": "Bom, tenho que ir."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "The Enclave.... You know, there's a doc in town, goes by the name of Henry. One night when he was drunk he started going on about some guys he called the Enclave.",
+   "pt": "O Enclave.... Sabe, tem um doutor na cidade, atende pelo nome de Henry. Uma noite, bêbado, ele começou a falar sem parar de uns sujeitos que chamava de Enclave."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "That's just what I needed to know. You are a well-informed man.",
+   "pt": "Era justamente o que eu precisava saber. Você está muito bem informado."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "That's all I need bother you with. Thanks.",
+   "pt": "Era só com isso que eu queria te incomodar. Valeu."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Me, I'm always on the lookout - problem is, nobody ever wants to hire a slaver anymore. Vortis, my boss, has got something hush-hush. And in town the ranchers at the Stockmen's Association are always hiring plus Dorothy can always use a hand at the powerplant if you got skills. Word is even President Tandi's looking for a specialist.",
+   "pt": "Eu, estou sempre de olho aberto; o problema é que ninguém mais quer contratar escravagista. O Vortis, meu chefe, está com um esquema na moita. E na cidade os rancheiros da Associação dos Criadores vivem contratando, além de que a Dorothy sempre aceita uma mãozinha na usina pra quem tem habilidade. Dizem que até a presidenta Tandi está atrás de um especialista."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Man, you know a lot. I could spend all day asking you questions.",
+   "pt": "Cara, você sabe de muita coisa. Eu podia passar o dia inteiro te fazendo perguntas."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Well, I'll get right on these leads.",
+   "pt": "Bom, vou atrás dessas pistas já."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You cut their... you knows... off for me, okay?",
+   "pt": "Você corta fora as... você sabe o quê... deles pra mim, tá?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No problem. There's some other stuff I'd like to know, though.",
+   "pt": "Sem problema. Mas tem mais umas coisas que quero saber."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I'll take care of them, don't worry.",
+   "pt": "Eu dou um jeito neles, não se preocupe."
+  }
+ ]
+}

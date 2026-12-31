@@ -1,0 +1,936 @@
+{
+ "arquivo": "DIALOG/KCMAIDA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a plain looking, sturdily built young woman with a scowl on her face.",
+   "pt": "Você vê uma moça sem muitos atrativos, de porte robusto, com a cara fechada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Maida Buckner, Mrs. Buckner’s daughter",
+   "pt": "Você vê Maida Buckner, filha da Sra. Buckner"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a plain looking, sturdily built young woman. She’s looking back at you with a scowl on\r\n her face.",
+   "pt": "Você vê uma moça sem muitos atrativos, de porte robusto. Ela te encara de volta com a cara fechada."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "You’ve really made me angry. I don’t want anything further to do with you. Now just get out.\r\n Tribals, humph! (mutter, mutter) ...shiftless, worthless, lazy...",
+   "pt": "Você me deixou com muita raiva. Não quero mais nada com você. Agora fora. Tribais, humpf! (resmunga, resmunga) ...folgados, imprestáveis, preguiçosos..."
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "You are even more infuriating than Sulik! I don’t have time to talk to you. Go away.",
+   "pt": "Você irrita mais que o Sulik! Não tenho tempo pra conversar. Vai embora."
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "I don’t want to have anything to do with you either. Goodbye.",
+   "pt": "Eu também não quero nada com você. Adeus."
+  },
+  {
+   "i": 6,
+   "n": 203,
+   "som": "",
+   "en": "I’m very sorry that I upset you. I’m just ignorant of your ways here. I was trying to show you\r\n respect in the manner of my tribe.",
+   "pt": "Sinto muito por ter te irritado. Só desconheço os costumes daqui. Eu estava tentando mostrar respeito do jeito da minha tribo."
+  },
+  {
+   "i": 7,
+   "n": 204,
+   "som": "",
+   "en": "Gosh, I’m really, really sorry. I’m just an ignorant tribal, after all. Can you possibly forgive\r\n me?",
+   "pt": "Poxa, me desculpa de verdade. Sou só gente de tribo, sem instrução, afinal. Você consegue me perdoar?"
+  },
+  {
+   "i": 8,
+   "n": 205,
+   "som": "",
+   "en": "I just didn’t know what to say to someone as attractive as yourself. I always get nervous when\r\n I’m near a beautiful woman. Please accept my apologies.",
+   "pt": "Eu só não sabia o que dizer pra alguém tão atraente como você. Sempre fico sem graça perto de uma mulher bonita. Por favor, aceite minhas desculpas."
+  },
+  {
+   "i": 9,
+   "n": 206,
+   "som": "",
+   "en": "It’s just that you seem so civilized and so beautiful. I was jealous of you. Please forgive me.\r\n I have so much to learn from women like you.",
+   "pt": "É que você parece tão civilizada e tão bonita. Fiquei com inveja. Por favor, me perdoe. Tenho tanto a aprender com mulheres como você."
+  },
+  {
+   "i": 10,
+   "n": 210,
+   "som": "",
+   "en": "Hello there, my name’s Maida Buckner. I help my mother run Buckner house. Can I help you?",
+   "pt": "Olá, meu nome é Maida Buckner. Ajudo minha mãe a tocar a Buckner House. Posso ajudar?"
+  },
+  {
+   "i": 11,
+   "n": 211,
+   "som": "",
+   "en": "Ungh?",
+   "pt": "Ungh?"
+  },
+  {
+   "i": 12,
+   "n": 212,
+   "som": "",
+   "en": "Me ",
+   "pt": "Eu "
+  },
+  {
+   "i": 13,
+   "n": 213,
+   "som": "",
+   "en": "Unker Rouse?",
+   "pt": "Ti Rouse?"
+  },
+  {
+   "i": 14,
+   "n": 220,
+   "som": "",
+   "en": "Hmm - seems as though your elevator doesn’t rise all the way to the top floor. Why don’t you\r\n talk to my brother, Torr? He’s a little closer to your speed. Goodbye.",
+   "pt": "Hmm - pelo jeito o seu elevador não sobe até o último andar. Por que você não vai falar com o meu irmão, Torr? Ele está mais no seu ritmo. Adeus."
+  },
+  {
+   "i": 15,
+   "n": 230,
+   "som": "",
+   "en": "My name’s Maida Buckner; I take care of trading and drinks here. I don’t tolerate any tribals\r\n messing our family’s place up. So you just better watch your step here, or you’ll end up like Sulik.\r\n What do you want?",
+   "pt": "Meu nome é Maida Buckner; cuido das trocas e das bebidas aqui. Não tolero tribal bagunçando a casa da nossa família. Então é melhor pisar em ovos aqui, ou vai acabar como o Sulik. O que você quer?"
+  },
+  {
+   "i": 16,
+   "n": 231,
+   "som": "",
+   "en": "My name’s Maida Buckner; I take care of trading and drinks here. What will it be for you, friend?",
+   "pt": "Meu nome é Maida Buckner; cuido das trocas e das bebidas aqui. O que vai ser, amizade?"
+  },
+  {
+   "i": 17,
+   "n": 232,
+   "som": "",
+   "en": "Hello there, my good friend.",
+   "pt": "Olá, amizade."
+  },
+  {
+   "i": 18,
+   "n": 233,
+   "som": "",
+   "en": "What may I help you with?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 19,
+   "n": 234,
+   "som": "",
+   "en": "Well, you just better be more civil from now on. Just what do you want anyway? What can I help\r\n you with here?",
+   "pt": "Bom, é melhor ter mais modos daqui pra frente. O que você quer, afinal? Em que posso ajudar?"
+  },
+  {
+   "i": 20,
+   "n": 235,
+   "som": "",
+   "en": "I have some questions for you.",
+   "pt": "Tenho umas perguntas para você."
+  },
+  {
+   "i": 21,
+   "n": 236,
+   "som": "",
+   "en": "I was looking for someplace to stay.",
+   "pt": "Estava procurando um lugar pra ficar."
+  },
+  {
+   "i": 22,
+   "n": 237,
+   "som": "",
+   "en": "I need to buy some things.",
+   "pt": "Preciso comprar umas coisas."
+  },
+  {
+   "i": 23,
+   "n": 238,
+   "som": "",
+   "en": "I’d like a drink.",
+   "pt": "Queria uma bebida."
+  },
+  {
+   "i": 24,
+   "n": 239,
+   "som": "",
+   "en": "I guess I don’t need anything right now. Goodbye.",
+   "pt": "Acho que não preciso de nada agora. Adeus."
+  },
+  {
+   "i": 25,
+   "n": 240,
+   "som": "",
+   "en": "Questions, huh? Well get on with it, then. Talking to you doesn’t get my work any closer to\r\n being finished.",
+   "pt": "Perguntas, é? Então anda logo. Ficar falando com você não me adianta o serviço."
+  },
+  {
+   "i": 26,
+   "n": 241,
+   "som": "",
+   "en": "More questions? Well go on, then, and be quick about it.",
+   "pt": "Mais perguntas? Então vai, e sem enrolar."
+  },
+  {
+   "i": 27,
+   "n": 242,
+   "som": "",
+   "en": "Have you ever heard of something called a Garden of Eden Creation Kit?",
+   "pt": "Você já ouviu falar de uma coisa chamada Gerador do Éden Contido em Kit?"
+  },
+  {
+   "i": 28,
+   "n": 243,
+   "som": "",
+   "en": "Tell me about Sulik.",
+   "pt": "Me fale do Sulik."
+  },
+  {
+   "i": 29,
+   "n": 244,
+   "som": "",
+   "en": "Tell me about what’s going on here in Klamath.",
+   "pt": "Me conta o que anda acontecendo aqui em Klamath."
+  },
+  {
+   "i": 30,
+   "n": 245,
+   "som": "",
+   "en": "What other towns are nearby?",
+   "pt": "Que outras cidades têm por perto?"
+  },
+  {
+   "i": 31,
+   "n": 246,
+   "som": "",
+   "en": "I think that’s all I need to know for now. Goodbye",
+   "pt": "Acho que é tudo que preciso saber por agora. Adeus"
+  },
+  {
+   "i": 32,
+   "n": 250,
+   "som": "",
+   "en": "My mother takes care of the rooms. You should talk to her about that.",
+   "pt": "Minha mãe cuida dos quartos. Você devia falar com ela sobre isso."
+  },
+  {
+   "i": 33,
+   "n": 251,
+   "som": "",
+   "en": "Ok, thanks. There’s something else that I wanted to know, though.",
+   "pt": "Tá, valeu. Mas tem outra coisa que eu queria saber."
+  },
+  {
+   "i": 34,
+   "n": 252,
+   "som": "",
+   "en": "I’ll talk to her about that then. Goodbye.",
+   "pt": "Vou falar com ela sobre isso então. Adeus."
+  },
+  {
+   "i": 35,
+   "n": 260,
+   "som": "",
+   "en": "You want to barter? I’m always looking for good quality gecko pelts, and I pay a fair price\r\n for them, too.",
+   "pt": "Quer trocar? Estou sempre atrás de couro de lagartixa de boa qualidade, e pago um preço justo, viu."
+  },
+  {
+   "i": 36,
+   "n": 261,
+   "som": "",
+   "en": "You want to buy something? I hope you have something other than gecko pelts to pay with; we’re\r\n overstocked on pelts right now.",
+   "pt": "Quer comprar alguma coisa? Espero que tenha alguma coisa além de couro de lagartixa pra pagar; estamos abarrotados de couro agora."
+  },
+  {
+   "i": 37,
+   "n": 262,
+   "som": "",
+   "en": "Yes, I’d like to trade with you.",
+   "pt": "Sim, quero negociar com você."
+  },
+  {
+   "i": 38,
+   "n": 263,
+   "som": "",
+   "en": "I’m more interested in something else at the moment.",
+   "pt": "No momento tenho interesse em outra coisa."
+  },
+  {
+   "i": 39,
+   "n": 264,
+   "som": "",
+   "en": "I guess I don’t need to trade right now. Goodbye.",
+   "pt": "Acho que não preciso trocar nada agora. Adeus."
+  },
+  {
+   "i": 40,
+   "n": 270,
+   "som": "",
+   "en": "The only way I know to create a Garden of Eden is through plain old hard work. That's something\r\n you tribals just don’t seem to understand. But I guess that’s the difference between us civilized folk\r\n and yourselves.",
+   "pt": "O único jeito que conheço de criar um Jardim do Éden é com trabalho duro de verdade. É uma coisa que vocês, tribais, parecem não entender. Mas acho que essa é a diferença entre nós, gente civilizada, e vocês."
+  },
+  {
+   "i": 41,
+   "n": 271,
+   "som": "",
+   "en": "Uh, I guess. Tell me about something else then.",
+   "pt": "Ahn, pode ser. Me fale de outra coisa então."
+  },
+  {
+   "i": 42,
+   "n": 272,
+   "som": "",
+   "en": "Gee, I guess I have a lot to learn from you folks. I’d like to be civilized, too, someday.",
+   "pt": "Nossa, acho que tenho muito a aprender com vocês. Queria ser gente civilizada também, um dia."
+  },
+  {
+   "i": 43,
+   "n": 273,
+   "som": "",
+   "en": "Civilized? You think you’re civilized because you live in the burnt-out ruins of a beforetime\r\n town? Tell me something else.",
+   "pt": "Civilizada? Você se acha civilizada porque mora nas ruínas queimadas de uma cidade de antigamente? Me conta outra."
+  },
+  {
+   "i": 44,
+   "n": 274,
+   "som": "",
+   "en": "I think I’ve heard just about enough. Goodbye.",
+   "pt": "Acho que já ouvi o bastante. Adeus."
+  },
+  {
+   "i": 45,
+   "n": 280,
+   "som": "",
+   "en": "Well now, anything else that I can do for you?",
+   "pt": "Muito bem, mais alguma coisa que eu possa fazer por você?"
+  },
+  {
+   "i": 46,
+   "n": 281,
+   "som": "",
+   "en": "I’ve got enough gecko pelts to last me for a while. Anything else I can do for you?",
+   "pt": "Já tenho couro de lagartixa pra um bom tempo. Mais alguma coisa que eu possa fazer por você?"
+  },
+  {
+   "i": 47,
+   "n": 282,
+   "som": "",
+   "en": "Actually, there was something else that I wanted to trade for.",
+   "pt": "Na verdade, tinha outra coisa que eu queria trocar."
+  },
+  {
+   "i": 48,
+   "n": 283,
+   "som": "",
+   "en": "I was hoping for better prices. You sure aren’t cheap. Tell me about something else.",
+   "pt": "Eu esperava preços melhores. Você não é nada barateira. Me fale de outra coisa."
+  },
+  {
+   "i": 49,
+   "n": 284,
+   "som": "",
+   "en": "You’re a tough bargainer, but fair. Tell me about something else.",
+   "pt": "Você é dura na barganha, mas justa. Me fale de outra coisa."
+  },
+  {
+   "i": 50,
+   "n": 285,
+   "som": "",
+   "en": "That’s all I need for now. Goodbye.",
+   "pt": "Por agora é só. Adeus."
+  },
+  {
+   "i": 51,
+   "n": 290,
+   "som": "",
+   "en": "There are only a couple of other towns nearby. There’s Redding far to the southwest, and the Den\r\n a few days south. But I wouldn’t go to the Den.",
+   "pt": "Só tem umas duas outras cidades por perto. Tem Redding, bem a sudoeste, e o Den, a uns dias ao sul. Mas eu não iria pro Den."
+  },
+  {
+   "i": 52,
+   "n": 291,
+   "som": "",
+   "en": "Why wouldn’t you go to the Den?",
+   "pt": "Por que você não iria pro Den?"
+  },
+  {
+   "i": 53,
+   "n": 292,
+   "som": "",
+   "en": "What about tribes in the area?",
+   "pt": "E as tribos da região?"
+  },
+  {
+   "i": 54,
+   "n": 293,
+   "som": "",
+   "en": "Thanks for the advice. Tell me something else though.",
+   "pt": "Valeu pelo conselho. Mas me fale de outra coisa."
+  },
+  {
+   "i": 55,
+   "n": 294,
+   "som": "",
+   "en": "That’s all I need to know about for now. Goodbye.",
+   "pt": "Por agora é tudo que preciso saber. Adeus."
+  },
+  {
+   "i": 56,
+   "n": 300,
+   "som": "",
+   "en": "Well, I didn’t count tribes when you asked about civilized towns. But I guess there’s a group of\r\n savages somewhere to the northwest -- and then Sulik’s tribe, far to the southwest.",
+   "pt": "Bom, não contei as tribos quando você perguntou de cidade civilizada. Mas acho que tem um bando de selvagens em algum lugar a noroeste -- e tem a tribo do Sulik, bem a sudoeste."
+  },
+  {
+   "i": 57,
+   "n": 301,
+   "som": "",
+   "en": "That’s funny, my tribe doesn’t count pre-war towns when we talk about civilized places. Tell me\r\n something else.",
+   "pt": "Engraçado, a minha tribo não conta cidade de antes da guerra quando fala de lugar civilizado. Me fale de outra coisa."
+  },
+  {
+   "i": 58,
+   "n": 302,
+   "som": "",
+   "en": "Oh, you’re civilized all right...and I don’t think I want any part of it. Tell me\r\n something else.",
+   "pt": "Ah, vocês são muito civilizados mesmo... e acho que não quero parte nisso. Me fale de outra coisa."
+  },
+  {
+   "i": 59,
+   "n": 303,
+   "som": "",
+   "en": "Tell me about Sulik.",
+   "pt": "Me fale do Sulik."
+  },
+  {
+   "i": 60,
+   "n": 304,
+   "som": "",
+   "en": "What about the Den?",
+   "pt": "E o Den?"
+  },
+  {
+   "i": 61,
+   "n": 305,
+   "som": "",
+   "en": "Interesting. Let me ask you something else, though.",
+   "pt": "Interessante. Mas deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 62,
+   "n": 310,
+   "som": "",
+   "en": "The Den is a bad place to go. They even enslave ignorant tribals like yourself. It’s a week or\r\n so south of here, but most folks that’ve gone there don’t come back.",
+   "pt": "O Den é um lugar ruim de se ir. Até escravizam tribais ignorantes como você. Fica a uma semana ou mais ao sul daqui, mas a maioria de quem foi não volta."
+  },
+  {
+   "i": 63,
+   "n": 311,
+   "som": "",
+   "en": "Tell me about the local tribes.",
+   "pt": "Me fale das tribos daqui."
+  },
+  {
+   "i": 64,
+   "n": 312,
+   "som": "",
+   "en": "Isn’t Sulik your slave? Or do you just treat him like one?",
+   "pt": "O Sulik não é seu escravo? Ou vocês só tratam ele como um?"
+  },
+  {
+   "i": 65,
+   "n": 313,
+   "som": "",
+   "en": "Interesting. Let me ask you something else, though.",
+   "pt": "Interessante. Mas deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 66,
+   "n": 320,
+   "som": "",
+   "en": "Sulik’s a tribal that’s working here to pay off a debt he foolishly incurred. He is not a\r\n slave. We don’t have slaves here in Klamath.",
+   "pt": "O Sulik é um tribal que está trabalhando aqui pra pagar uma dívida que arrumou por burrice. Ele não é escravo. Aqui em Klamath a gente não tem escravo."
+  },
+  {
+   "i": 67,
+   "n": 321,
+   "som": "",
+   "en": "Paying off a debt? What do you mean?",
+   "pt": "Pagando uma dívida? Como assim?"
+  },
+  {
+   "i": 68,
+   "n": 330,
+   "som": "",
+   "en": "Well, you see, Sulik got real upset one night and had too much booze. Then, when he was good\r\n and drunk, he busted up the place. He did nearly $500 worth of damage. Just now getting the place\r\n repaired.",
+   "pt": "Bom, é que o Sulik ficou muito transtornado uma noite e bebeu demais. Aí, já caindo de bêbado, quebrou tudo aqui. Deu quase $500 de prejuízo. Só agora estamos terminando de consertar a casa."
+  },
+  {
+   "i": 69,
+   "n": 331,
+   "som": "",
+   "en": "Why’d he get so upset?",
+   "pt": "Por que ele ficou tão transtornado?"
+  },
+  {
+   "i": 70,
+   "n": 340,
+   "som": "",
+   "en": "He said he found out that his sister had been kidnapped by slavers. But you’d have to ask him\r\n more about that. He’s here until he can pay off the rest of the damage he did while he was drunk.",
+   "pt": "Ele disse que descobriu que a irmã tinha sido sequestrada por escravagistas. Mas você vai ter que perguntar mais pra ele. Ele fica aqui até pagar o resto do estrago que fez bêbado."
+  },
+  {
+   "i": 71,
+   "n": 341,
+   "som": "",
+   "en": "How much does he have to work off?",
+   "pt": "Quanto ele ainda precisa trabalhar pra quitar?"
+  },
+  {
+   "i": 72,
+   "n": 350,
+   "som": "",
+   "en": "He still has to pay off $350. If he weren’t so lazy and shiftless it would go quicker for him.\r\n He’s not leaving here until his debt is paid in full.",
+   "pt": "Ele ainda tem que pagar $350. Se não fosse tão preguiçoso e folgado, ia mais rápido. Daqui ele não sai até a dívida estar quitada."
+  },
+  {
+   "i": 73,
+   "n": 351,
+   "som": "",
+   "en": "That’s a lot of money. I think he’s going to be here for a long time.",
+   "pt": "É muito dinheiro. Acho que ele vai ficar aqui um bom tempo."
+  },
+  {
+   "i": 74,
+   "n": 360,
+   "som": "",
+   "en": "Well, he may be slow, but he does sort of grow on you after a while. (looks away wistfully)...\r\n(flustered) Now that’s enough jaw flapping; do you need anything else?",
+   "pt": "Bom, ele pode ser devagar, mas meio que vai conquistando a gente. (olha pro lado, sonhadora)... (sem graça) Agora chega de blá-blá-blá; precisa de mais alguma coisa?"
+  },
+  {
+   "i": 75,
+   "n": 361,
+   "som": "",
+   "en": "I was curious about something else.",
+   "pt": "Fiquei com outra curiosidade."
+  },
+  {
+   "i": 76,
+   "n": 362,
+   "som": "",
+   "en": "What if someone else paid Sulik’s damages?",
+   "pt": "E se outra pessoa pagasse o prejuízo do Sulik?"
+  },
+  {
+   "i": 77,
+   "n": 363,
+   "som": "",
+   "en": "That’s all I need for now. Goodbye.",
+   "pt": "Por agora é só. Adeus."
+  },
+  {
+   "i": 78,
+   "n": 370,
+   "som": "",
+   "en": "I don’t know why anyone would want to pay off his debt, but they could. His bill comes to $350.\r\n But you wouldn’t want to do that -- he’d only get into trouble again.",
+   "pt": "Não sei por que alguém ia querer pagar a dívida dele, mas podia. A conta dele dá $350. Mas você não ia querer fazer isso -- ele só ia se meter em encrenca de novo."
+  },
+  {
+   "i": 79,
+   "n": 371,
+   "som": "",
+   "en": "I don’t like him having to stay here with a bigot like you. I want to pay for his damages.",
+   "pt": "Não gosto de ele ter que ficar aqui com uma preconceituosa como você. Quero pagar o prejuízo dele."
+  },
+  {
+   "i": 80,
+   "n": 372,
+   "som": "",
+   "en": "Well, I’m sure he must be happy working for you folks, but I still want to pay his damages. I\r\n don’t think anyone should be trapped the way he is.",
+   "pt": "Bom, tenho certeza de que ele adora trabalhar pra vocês, mas quero pagar o prejuízo mesmo assim. Acho que ninguém devia ficar preso do jeito que ele está."
+  },
+  {
+   "i": 81,
+   "n": 373,
+   "som": "",
+   "en": "I guess you’re right. I don’t have that much money to spare, anyway. Goodbye.",
+   "pt": "Acho que você tem razão. Não tenho tanto dinheiro sobrando mesmo. Adeus."
+  },
+  {
+   "i": 82,
+   "n": 380,
+   "som": "",
+   "en": "Well, okay then. If you really want to pay for the damage he caused...I guess all of you tribals\r\n really stick together.",
+   "pt": "Bom, tudo bem então. Se você quer mesmo pagar o estrago que ele fez... acho que vocês, tribais, são mesmo unidos."
+  },
+  {
+   "i": 83,
+   "n": 381,
+   "som": "",
+   "en": "Yes, I do. I have enough to pay for the damages that he caused.",
+   "pt": "Quero, sim. Tenho o bastante pra pagar o estrago que ele fez."
+  },
+  {
+   "i": 84,
+   "n": 382,
+   "som": "",
+   "en": "Maybe that is too much money. I don’t think I want to pay for his damages after all. Goodbye.",
+   "pt": "Talvez seja dinheiro demais. Acho que não quero pagar o prejuízo dele, afinal. Adeus."
+  },
+  {
+   "i": 85,
+   "n": 390,
+   "som": "",
+   "en": "You must be crazy. I’ll sure be glad to have that damn (sob) tribal (sob) away (sob, sob) from\r\n here. (sob)",
+   "pt": "Você só pode estar doido. Vai ser um alívio ter aquele maldito (soluço) tribal (soluço) longe (soluço, soluço) daqui. (soluço)"
+  },
+  {
+   "i": 86,
+   "n": 391,
+   "som": "",
+   "en": "(sob) I suppose that’s a fair trade, one idiot brother for one idiot (sob) savage. I won’t miss\r\n him a bit.",
+   "pt": "(soluço) Acho que é uma troca justa, um irmão idiota por um selvagem (soluço) idiota. Não vou sentir falta nenhuma dele."
+  },
+  {
+   "i": 87,
+   "n": 392,
+   "som": "",
+   "en": "Well, somehow, I think Sulik might actually miss being here. But we’ll be back to visit\r\n sometime, I’m sure. Right now, though, I need something.",
+   "pt": "Bom, de algum jeito, acho que o Sulik até vai sentir falta daqui. Mas tenho certeza de que a gente volta pra visitar um dia. Agora, porém, preciso de uma coisa."
+  },
+  {
+   "i": 88,
+   "n": 393,
+   "som": "",
+   "en": "I think Sulik’s going to be a lot better off away from you.",
+   "pt": "Acho que o Sulik vai ficar muito melhor longe de você."
+  },
+  {
+   "i": 89,
+   "n": 394,
+   "som": "",
+   "en": "Thanks; I guess maybe I should be going now.",
+   "pt": "Valeu; acho que talvez seja hora de eu ir."
+  },
+  {
+   "i": 90,
+   "n": 400,
+   "som": "",
+   "en": "You’re back, huh? I hope you’re taking care of Sulik. I’m sure he’s lost without me telling\r\n him what to do.",
+   "pt": "Você voltou, é? Espero que esteja cuidando do Sulik. Aposto que ele fica perdido sem eu dizendo o que fazer."
+  },
+  {
+   "i": 91,
+   "n": 401,
+   "som": "",
+   "en": "I’m back because I need something.",
+   "pt": "Voltei porque preciso de uma coisa."
+  },
+  {
+   "i": 92,
+   "n": 402,
+   "som": "",
+   "en": "Well, I’m sure I can’t do as good a job of taking care of him as you did, but I’ll sure try.",
+   "pt": "Bom, sei que não consigo cuidar dele tão bem quanto você, mas vou tentar."
+  },
+  {
+   "i": 93,
+   "n": 420,
+   "som": "",
+   "en": "Well, you’d be better off asking momma about what’s going on right here in town.",
+   "pt": "Bom, é melhor você perguntar pra minha mãe o que anda acontecendo aqui na cidade."
+  },
+  {
+   "i": 94,
+   "n": 421,
+   "som": "",
+   "en": "You’d be better off asking momma about things here in town. Have you seen Torr anywhere? It\r\n seems as though he’s run off, and we’re sure worried.",
+   "pt": "É melhor perguntar pra minha mãe sobre as coisas aqui da cidade. Você viu o Torr em algum lugar? Parece que ele fugiu, e a gente está muito preocupada."
+  },
+  {
+   "i": 95,
+   "n": 422,
+   "som": "",
+   "en": "OK, I’ll talk to Mrs. Buckner about that then. Let me ask you something else though.",
+   "pt": "Tá, vou falar com a Sra. Buckner sobre isso então. Mas deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 96,
+   "n": 423,
+   "som": "",
+   "en": "No, I haven’t seen Torr anywhere. I’ll let you know if I do. Let me ask you something else,\r\n though.",
+   "pt": "Não, não vi o Torr em lugar nenhum. Se eu vir, te aviso. Mas deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 97,
+   "n": 430,
+   "som": "",
+   "en": "Thanks for finding my brother, Torr. Ma and I were so worried.  What can I do for you?",
+   "pt": "Obrigada por achar o meu irmão, Torr. A mãe e eu estávamos tão preocupadas. Em que posso ajudar?"
+  },
+  {
+   "i": 98,
+   "n": 431,
+   "som": "",
+   "en": "Thanks again for finding Torr. What can I do for you?",
+   "pt": "Obrigada de novo por achar o Torr. Em que posso ajudar?"
+  },
+  {
+   "i": 99,
+   "n": 432,
+   "som": "",
+   "en": "I was happy to help Torr.",
+   "pt": "Foi um prazer ajudar o Torr."
+  },
+  {
+   "i": 100,
+   "n": 433,
+   "som": "",
+   "en": "Happy to find Torr, but I don’t think I need anything right now. Goodbye.",
+   "pt": "Que bom que achei o Torr, mas acho que não preciso de nada agora. Adeus."
+  },
+  {
+   "i": 101,
+   "n": 434,
+   "som": "",
+   "en": "Happy to help you out. Maybe you could do me a favor and free Sulik in return for my finding\r\n your brother?",
+   "pt": "Foi um prazer ajudar. Quem sabe você me faz um favor e solta o Sulik em troca de eu ter achado o seu irmão?"
+  },
+  {
+   "i": 102,
+   "n": 440,
+   "som": "",
+   "en": "Have you seen my brother Torr anywhere? He lost some more brahmin and ma yelled at him. He must\r\n have run off after that.",
+   "pt": "Você viu o meu irmão Torr em algum lugar? Ele perdeu mais uns brahmin e a mãe gritou com ele. Deve ter fugido depois disso."
+  },
+  {
+   "i": 103,
+   "n": 441,
+   "som": "",
+   "en": "Uh-oh, where do you think he might have gone?",
+   "pt": "Opa, pra onde você acha que ele pode ter ido?"
+  },
+  {
+   "i": 104,
+   "n": 442,
+   "som": "",
+   "en": "I’m sorry to hear that, but I need information about something else.",
+   "pt": "Lamento ouvir isso, mas preciso de informação sobre outra coisa."
+  },
+  {
+   "i": 105,
+   "n": 450,
+   "som": "",
+   "en": "I don’t know where he went for certain, but I think that he might have run off to that canyon\r\n he was always talking about.",
+   "pt": "Não sei com certeza pra onde foi, mas acho que pode ter fugido pro tal desfiladeiro de que vivia falando."
+  },
+  {
+   "i": 106,
+   "n": 451,
+   "som": "",
+   "en": "A canyon? What canyon?",
+   "pt": "Desfiladeiro? Que desfiladeiro?"
+  },
+  {
+   "i": 107,
+   "n": 460,
+   "som": "",
+   "en": "Well there’s a canyon just east of where we graze the brahmin. Torr used to come up with wild\r\n stories about bugmen coming from there. He said that it was bugmen what mutilated our brahmin. Scared\r\n himself silly with those fool stories.",
+   "pt": "Bom, tem um desfiladeiro logo a leste de onde os brahmin pastam. O Torr vivia inventando histórias malucas de homens-inseto que vinham de lá. Dizia que eram os homens-inseto que mutilavam os nossos brahmin. Ficou apavorado com essas histórias bobas."
+  },
+  {
+   "i": 108,
+   "n": 461,
+   "som": "",
+   "en": "Sounds as though it would scare just about anybody.",
+   "pt": "Parece que ia assustar quase qualquer um."
+  },
+  {
+   "i": 109,
+   "n": 470,
+   "som": "",
+   "en": "I think he might have taken off to the canyon to prove his bravery or something. I sure hope\r\n someone can find him before he hurts himself.",
+   "pt": "Acho que ele pode ter ido pro desfiladeiro pra provar a coragem ou coisa assim. Espero que alguém ache ele antes que se machuque."
+  },
+  {
+   "i": 110,
+   "n": 471,
+   "som": "",
+   "en": "Maybe I should try to find him.",
+   "pt": "Talvez eu deva tentar achar ele."
+  },
+  {
+   "i": 111,
+   "n": 472,
+   "som": "",
+   "en": "I’m really sorry you can’t find him. I’m sure he’s fine. I need some information.",
+   "pt": "Sinto muito que vocês não consigam achar ele. Tenho certeza de que ele está bem. Preciso de uma informação."
+  },
+  {
+   "i": 112,
+   "n": 473,
+   "som": "",
+   "en": "Who knows where your idiot brother went to -- and who cares? I need some information.",
+   "pt": "Quem sabe pra onde o idiota do seu irmão foi -- e quem liga? Preciso de uma informação."
+  },
+  {
+   "i": 113,
+   "n": 480,
+   "som": "",
+   "en": "I’d be so grateful if you could find my brother for mom and me.",
+   "pt": "Eu ficaria tão grata se você achasse o meu irmão pra mim e pra minha mãe."
+  },
+  {
+   "i": 114,
+   "n": 481,
+   "som": "",
+   "en": "I’d be happy to look for him.",
+   "pt": "Vai ser um prazer procurar por ele."
+  },
+  {
+   "i": 115,
+   "n": 482,
+   "som": "",
+   "en": "I’m sorry, but I don’t think I really have time for that right now. Goodbye.",
+   "pt": "Desculpa, mas acho que não tenho tempo pra isso agora. Adeus."
+  },
+  {
+   "i": 116,
+   "n": 500,
+   "som": "",
+   "en": "Thanks so much. I take back all those things I said about tribals. Please find my brother for\r\n me.",
+   "pt": "Muito obrigada. Retiro tudo que falei sobre tribais. Por favor, ache o meu irmão pra mim."
+  },
+  {
+   "i": 117,
+   "n": 501,
+   "som": "",
+   "en": "I will; you can count on me.",
+   "pt": "Vou achar; pode contar comigo."
+  },
+  {
+   "i": 118,
+   "n": 510,
+   "som": "",
+   "en": "Have you found my brother yet? I sure hope he’s alright.",
+   "pt": "Já achou o meu irmão? Espero que ele esteja bem."
+  },
+  {
+   "i": 119,
+   "n": 520,
+   "som": "",
+   "en": "You want a drink? That’ll be $5 for a glass of Buckner’s Best Brew.",
+   "pt": "Quer uma bebida? São $5 o copo da Melhor da Buckner."
+  },
+  {
+   "i": 120,
+   "n": 521,
+   "som": "",
+   "en": "I’d love a nice beer. Fill ‘er up.",
+   "pt": "Eu adoraria uma cerveja gostosa. Pode encher."
+  },
+  {
+   "i": 121,
+   "n": 522,
+   "som": "",
+   "en": "I’d like to buy a round of drinks for everyone here by way of introducing myself. I’m ",
+   "pt": "Quero pagar uma rodada pra todo mundo aqui, pra me apresentar. Eu sou "
+  },
+  {
+   "i": 122,
+   "n": 523,
+   "som": "",
+   "en": " from Arroyo.",
+   "pt": " de Arroyo."
+  },
+  {
+   "i": 123,
+   "n": 524,
+   "som": "",
+   "en": "I don’t think I need a beer after all. Maybe just some information will do.",
+   "pt": "Acho que não preciso de cerveja, afinal. Só uma informação já resolve."
+  },
+  {
+   "i": 124,
+   "n": 530,
+   "som": "",
+   "en": "A round for everyone. My, my - aren’t you a generous one? That’ll be $30.",
+   "pt": "Uma rodada pra todo mundo. Ora, ora - quanta generosidade, hein? São $30."
+  },
+  {
+   "i": 125,
+   "n": 531,
+   "som": "",
+   "en": "Have one on me, folks. Now, how about some information as well?",
+   "pt": "Essa é por minha conta, pessoal. Agora, que tal uma informação também?"
+  },
+  {
+   "i": 126,
+   "n": 532,
+   "som": "",
+   "en": "I guess I’d rather just have a drink for myself after all.",
+   "pt": "Acho que prefiro só uma bebida pra mim, afinal."
+  },
+  {
+   "i": 127,
+   "n": 533,
+   "som": "",
+   "en": "I think maybe I’ll just settle for some information for now.",
+   "pt": "Acho que vou ficar só com a informação por agora."
+  },
+  {
+   "i": 128,
+   "n": 540,
+   "som": "",
+   "en": "Looks as though you don’t have enough money for that. ",
+   "pt": "Parece que você não tem dinheiro pra isso. "
+  },
+  {
+   "i": 129,
+   "n": 541,
+   "som": "",
+   "en": "Uh, well, I guess I’ll settle for some information then.",
+   "pt": "Ahn, bom, então fico só com a informação."
+  },
+  {
+   "i": 130,
+   "n": 542,
+   "som": "",
+   "en": "Oh, maybe I’ll come back when I have more. Goodbye.",
+   "pt": "Ah, quem sabe eu volto quando tiver mais. Adeus."
+  },
+  {
+   "i": 131,
+   "n": 550,
+   "som": "",
+   "en": "I’ll sure be glad to have that damn (sob) tribal (sob) away (sob, sob) from\r\n here. (sob)",
+   "pt": "Vai ser um alívio ter aquele maldito (soluço) tribal (soluço) longe (soluço, soluço) daqui. (soluço)"
+  },
+  {
+   "i": 132,
+   "n": 600,
+   "som": "",
+   "en": "[MORE]",
+   "pt": "[MAIS]"
+  }
+ ]
+}

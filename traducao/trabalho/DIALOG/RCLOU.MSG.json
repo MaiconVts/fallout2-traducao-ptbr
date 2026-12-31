@@ -1,0 +1,908 @@
+{
+ "arquivo": "DIALOG/RCLOU.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a tired woman who might have been quite a looker when she was younger.",
+   "pt": "Você vê uma mulher cansada que devia ser um mulherão quando mais nova."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Lou, the owner of the Malamute Saloon.",
+   "pt": "Você vê Lou, a dona do Saloon Malamute."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see an older woman wearing quite a bit of rouge.",
+   "pt": "Você vê uma mulher mais velha com um bocado de ruge."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I just want you to know that I'm thankful for what you did. How can I help you?",
+   "pt": "Só quero que saiba que sou grata pelo que você fez. Em que posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Jail's too good for what that bastard done.",
+   "pt": "Cadeia é pouco pro que aquele desgraçado fez."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I cain't rightly believe that you let the bastard that cut my gal go free. You've got some nerve\r\n coming back in here. What the hell do you want?",
+   "pt": "Num consigo acreditar que você deixou solto o desgraçado que cortou a minha menina. Tem muita cara de pau de voltar aqui. Que diabos você quer?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You're still a damn idiot. But life goes on, for the rest of us. Now just what the hell do you\r\n want?",
+   "pt": "Você continua sendo uma anta. Mas a vida segue, pro resto da gente. Agora, que diabos você quer?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Remember what I said. Too much money ain't good for that gal. Now whattya need?",
+   "pt": "Lembre do que eu disse. Dinheiro demais não faz bem praquela menina. Agora, o que vai querer?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hello there. I'm Lou. Owner of the Malamute Saloon, finest house north of San Fran.",
+   "pt": "Olá. Sou a Lou. Dona do Saloon Malamute, a melhor casa ao norte de San Fran."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What now?",
+   "pt": "O que foi agora?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Ooo?",
+   "pt": "Uuu?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Hello, Lou. I'm interested in getting something here.",
+   "pt": "Olá, Lou. Quero arrumar uma coisa aqui."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Have you heard of something called a Garden of Eden Creation Kit?",
+   "pt": "Já ouviu falar de um tal de Gerador do Éden Contido em Kit?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Hello, Lou. What's going on in this town?",
+   "pt": "Olá, Lou. O que está acontecendo nesta cidade?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What's a Malamute?",
+   "pt": "O que é um Malamute?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Where's San Fran from here?",
+   "pt": "Onde fica San Fran a partir daqui?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm helping out the Sheriff. He told me you had one of your girls get all cut up?",
+   "pt": "Estou ajudando o Xerife. Ele me contou que uma das suas meninas foi toda cortada?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Sorry, I don't have much time or patience for stupid people. What do you want?",
+   "pt": "Foi mal, não tenho muito tempo nem paciência pra gente burra. O que você quer?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Grink?",
+   "pt": "Bibida?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Room?",
+   "pt": "Quarto?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Bye bye.",
+   "pt": "Tchau tchau."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "A drink huh? Well that'll be $25 for a nice cold bottle of beer. I'm giving you the special\r\n discount price too, 'cause I have a soft spot in my heart for the simple.",
+   "pt": "Uma bebida, é? Bom, vai dar $25 por uma boa garrafa de cerveja gelada. E tô fazendo o preço especial com desconto, porque tenho um fraco no coração pela gente simplória."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Grink? (you hold out your purse in your hand)",
+   "pt": "Bibida? (você estende a sua bolsa na mão)"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Room?",
+   "pt": "Quarto?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "No grink. Bye bye.",
+   "pt": "Nada de bibida. Tchau tchau."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You want a room, huh? Well I might have some room somewheres for you. It'll cost you $50 for a\r\n cozy spot.",
+   "pt": "Quer um quarto, é? Bom, talvez eu tenha um quarto em algum canto pra você. Vai custar $50 um cantinho aconchegante."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Room. (you hold out your purse in your hand)",
+   "pt": "Quarto. (você estende a sua bolsa na mão)"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Grink?",
+   "pt": "Bibida?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "No room. Bye bye.",
+   "pt": "Nada de quarto. Tchau tchau."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You can come in here, but your travelling freakshow stays outside.",
+   "pt": "Você pode entrar, mas o seu circo de aberrações ambulante fica do lado de fora."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Didn't you hear me? No freaks in my saloon.",
+   "pt": "Não me ouviu? Nada de aberração no meu saloon."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Those *things* aren't coming into my saloon. Leave them outside.",
+   "pt": "Essas *coisas* não entram no meu saloon. Deixe lá fora."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Cain't rightly say that I've heard of one of those afore. What is it?",
+   "pt": "Num posso dizer que já ouvi falar de um troço desses. O que é?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Well it's a device used to…uh, hmm. It's just something that I'm looking for. Tell me something\r\n else.",
+   "pt": "Bom, é um aparelho usado pra... ahn, hmm. É só uma coisa que estou procurando. Me fale de outra coisa."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Nothing important. Well, I better be on my way.",
+   "pt": "Nada importante. Bom, melhor eu seguir caminho."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Well, mostly we mine gold ore here and trade it to other areas.",
+   "pt": "Bom, aqui a gente minera mais é minério de ouro e troca com outras regiões."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You mine gold ore here?",
+   "pt": "Vocês mineram minério de ouro aqui?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Where do you trade the ore?",
+   "pt": "Onde vocês trocam o minério?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "That's interesting. Tell me something else, though.",
+   "pt": "Interessante. Mas me fale de outra coisa."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yup. Just in the north part of town alone there are two working gold mines.",
+   "pt": "Isso. Só na parte norte da cidade tem duas minas de ouro funcionando."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You said that you trade the ore?",
+   "pt": "Você disse que trocam o minério?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Interesting. Let me ask you about something else, though.",
+   "pt": "Interessante. Mas deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Well, we trade gold ore to Vault City in return for medical supplies. We trade ore to the New\r\n California Republic in return for fresh brahmin and other victuals, and we trade gold to New Reno for\r\n chems and booze.",
+   "pt": "Bom, a gente troca minério de ouro com Vault City por material médico. Troca minério com a Nova República da Califórnia por brahmin fresca e outros mantimentos, e troca ouro com New Reno por narco e birita."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You mine the gold here?",
+   "pt": "Vocês mineram o ouro aqui?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Interesting. Let me ask you about something else, though.",
+   "pt": "Interessante. Mas deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Jist a big dog.",
+   "pt": "É só um cachorrão."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Oh, I see. Hmm, let me ask you about something else.",
+   "pt": "Ah, entendi. Hmm, deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Of course. That's all I really wanted to know. Thanks. Goodbye.",
+   "pt": "Claro. Era só o que eu queria mesmo saber. Valeu. Adeus."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "San Fransisco is quite a ways south of here. You're a long ways from there. South and jist a\r\n tich to the west. It's right next to the ocean, don'tcha know. Don't know why any sane person'd want\r\n to go there for.",
+   "pt": "San Francisco fica um bom pedaço ao sul daqui. Você tá bem longe de lá. Pro sul e um tiquinho pro oeste. Fica bem do lado do oceano, sabia não? Num sei por que gente com a cabeça no lugar ia querer ir pra lá."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Why? Is it dangerous?",
+   "pt": "Por quê? É perigoso?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Interesting. Let me ask you about something else, though.",
+   "pt": "Interessante. Mas deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Thanks for the information. Goodbye.",
+   "pt": "Valeu pela informação. Adeus."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Well, I hear all kinds of things about the whole city bein' full o' nuthin' but crazy followers\r\n of some kind of kooky religion.",
+   "pt": "Bom, ouço tudo que é tipo de coisa sobre a cidade inteira só ter seguidor maluco de um tipo de religião esquisita."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Crazed followers?",
+   "pt": "Seguidores malucos?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Some things haven't changed as much as others. Thanks. Goodbye.",
+   "pt": "Algumas coisas não mudaram tanto quanto outras. Valeu. Adeus."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Yup. That's right. I aheard that they're buildin' some huge device that'll let them get in touch\r\n with their gods. Or sumthin' like that. Don't know much for certain. It's a long ways off.",
+   "pt": "Isso. Isso mesmo. Ouvi dizer que tão construindo um aparelho enorme que vai deixar eles entrar em contato com os deuses deles. Ou coisa assim. Num sei muito de certeza. É lá longe."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Seems like monuments to gods always seem to have some sort of trouble at the heart of them. Tell\r\n me about something else.",
+   "pt": "Parece que monumento pra deus sempre tem alguma encrenca no meio. Me fale de outra coisa."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "That's all I need to know for now. Thanks. Goodbye.",
+   "pt": "É só o que preciso saber por ora. Valeu. Adeus."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "That's right. She's in a bad way. Used to be such a perty thing, too. I sure hope you take care\r\n of this quick. It's bad for business to let those miners think they can get away with something like this.",
+   "pt": "Isso mesmo. Ela tá mal. Era uma coisinha tão bonita, também. Espero mesmo que você resolva isso logo. É ruim pro negócio deixar esses mineiros acharem que podem sair impunes de uma coisa dessas."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Can I see the girl?",
+   "pt": "Posso ver a garota?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Do you know who did it?",
+   "pt": "Sabe quem foi?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Do you know what happened?",
+   "pt": "Sabe o que aconteceu?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Sounds like a problem, all right. Let me ask you about something else, though.",
+   "pt": "Parece um problema, mesmo. Mas deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I sent her away. She wasn't going to be no good in this business any more. Not that anybody'd\r\n want to be with her after that bastard finished with her. I gave her some money and let her go.",
+   "pt": "Mandei ela embora. Num ia mais servir pra esse ramo. Não que alguém fosse querer ficar com ela depois do que aquele desgraçado fez. Dei um dinheiro e deixei ela ir."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Do you know who did it?",
+   "pt": "Sabe quem foi?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Do you know what happened?",
+   "pt": "Sabe o que aconteceu?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I'll sort this out for you. You can count on me. Goodbye.",
+   "pt": "Vou resolver isso pra você. Pode contar comigo. Adeus."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I don't know 'xactly who did it, but she had a Morningstar Mine pay scrip in her hand when we\r\n found her, and it was a miner who was with her last.",
+   "pt": "Num sei direitinho quem foi, mas ela tava com um vale de pagamento da Mina Morningstar na mão quando a gente achou, e foi um mineiro o último que ficou com ela."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Can I see the girl?",
+   "pt": "Posso ver a garota?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Do you know what happened?",
+   "pt": "Sabe o que aconteceu?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "A Morningstar Mine pay scrip? What's that?",
+   "pt": "Um vale de pagamento da Mina Morningstar? O que é isso?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I'll sort this out for you. You can count on me. Goodbye.",
+   "pt": "Vou resolver isso pra você. Pode contar comigo. Adeus."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Well, there was some screaming and carrying on and so I went to the room. When I got there, the\r\n bastard what did it was already gone and my girl was in a bad way. So I called the doc and then the\r\n Sheriff. You know the rest.",
+   "pt": "Bom, teve uma gritaria e um fuzuê, aí fui até o quarto. Quando cheguei, o desgraçado que fez aquilo já tinha sumido e a minha menina tava mal. Aí chamei o doutor e depois o Xerife. O resto você sabe."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Do you know who did it?",
+   "pt": "Sabe quem foi?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Can I see the girl?",
+   "pt": "Posso ver a garota?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I'll sort this out for you. You can count on me. Goodbye.",
+   "pt": "Vou resolver isso pra você. Pode contar comigo. Adeus."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "In the north part of town Dan McGrew runs the Morningstar mine. Usually the miners get paid on\r\n account or with chits from each mine...you know, scrip. Well, my girl was found with one of those\r\n pieces of scrip in her hand. Here it is. Look for yourself. (She hands you the scrip)",
+   "pt": "Na parte norte da cidade o Dan McGrew toca a mina Morningstar. Normalmente os mineiros recebem na conta ou em vales de cada mina... sabe, vale. Pois a minha menina foi achada com um desses vales na mão. Aqui está. Veja com os próprios olhos. (Ela lhe entrega o vale)"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Oh, I see. Can I see the girl?",
+   "pt": "Ah, entendi. Posso ver a garota?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Oh, I see. Do you know what happened?",
+   "pt": "Ah, entendi. Sabe o que aconteceu?"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I'll sort this out for you. You can count on me. Goodbye.",
+   "pt": "Vou resolver isso pra você. Pode contar comigo. Adeus."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Well, I'm sure glad that someone's workin' on it. This type of thing is just bad all the way\r\n around. I sure hope you make the bastard pay for what he did to my girl. Make sure he cain't never do\r\n that to no one ever again.",
+   "pt": "Bom, que bom que alguém tá cuidando disso. Esse tipo de coisa é ruim de todo jeito. Espero mesmo que você faça o desgraçado pagar pelo que fez com a minha menina. Garanta que ele num possa nunca mais fazer isso com ninguém."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Well, I'll do what I can. Let me ask you something else, though.",
+   "pt": "Bom, vou fazer o que puder. Mas deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "I'll see what I can do. Goodbye.",
+   "pt": "Vou ver o que consigo fazer. Adeus."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "What can I do for you? You want an empty bed, a full one? Maybe some booze or other goods?",
+   "pt": "Em que posso ajudar? Quer uma cama vazia, uma cheia? Quem sabe uma birita ou outras mercadorias?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "I'd like a room with an empty bed, Lou.",
+   "pt": "Quero um quarto com uma cama vazia, Lou."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "A full bed? That sounds good. Tell me more about that.",
+   "pt": "Cama cheia? Parece bom. Me conte mais."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Booze and other goods. Yeah, that's the ticket. Let's barter.",
+   "pt": "Birita e outras mercadorias. É, é disso que eu preciso. Vamos negociar."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Hmm, let me ask you about something else.",
+   "pt": "Hmm, deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "That do it for you, or was there something else you wanted to buy?",
+   "pt": "Resolveu, ou tinha mais alguma coisa que você queria comprar?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Seems like you're having a little trouble making up your mind. That it, or you wanna look again?",
+   "pt": "Parece que você tá com um pouco de dificuldade pra se decidir. É só isso, ou quer olhar de novo?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Nope. I have all I need right now. Thanks. Tell me about something else, though.",
+   "pt": "Não. Tenho tudo o que preciso agora. Valeu. Mas me fale de outra coisa."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Hmm, let me take another look at your stock.",
+   "pt": "Hmm, deixa eu dar outra olhada no seu estoque."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Thanks, Lou. That's it for now. Goodbye.",
+   "pt": "Valeu, Lou. Por ora é só. Adeus."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "You wanna get some sleep, huh? Well, that's going to cost you $40. Includes fresh, mostly clean\r\n sheets too. You still interested?",
+   "pt": "Quer dormir um pouco, é? Bom, isso vai custar $40. Inclui lençóis limpos, ou quase. Ainda quer?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "I'll take it, Lou.",
+   "pt": "Vou querer, Lou."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Hmm, I guess I'm not that tired. Let me ask you about something else. ",
+   "pt": "Hmm, acho que não estou com tanto sono assim. Deixa eu perguntar sobre outra coisa. "
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "I don't have enough money for that right now. Let me ask you about something, though.",
+   "pt": "Não tenho dinheiro suficiente pra isso agora. Mas deixa eu perguntar uma coisa."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "You're one of Fannie's regulars, aren't you? Why don't you go talk to her. She's in back someplace.",
+   "pt": "Você é freguês cativo da Fannie, não é? Por que não vai falar com ela? Ela tá lá atrás em algum canto."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Listen. You're a jinx here. After what happened to Fannie Mae, none of my other girls has much\r\n interest in being with you...and I cain't say as I blame 'em.",
+   "pt": "Escuta. Você dá azar aqui. Depois do que aconteceu com a Fannie Mae, nenhuma das minhas outras meninas tem muito interesse em ficar com você... e num posso dizer que culpo elas."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Looking for someone to help you warm up that big lonely bed, huh? Let me see who I've got\r\n available. Hmm, why don't you try Fannie Mae? She oughta be around here somewheres. You can make the\r\n arrangements with her yourself.",
+   "pt": "Procurando alguém pra ajudar a esquentar aquela cama grande e solitária, é? Deixa eu ver quem tá disponível. Hmm, por que não tenta a Fannie Mae? Ela deve tá por aqui em algum canto. Você pode acertar tudo com ela."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Sounds like a good idea. I'll go do that. Goodbye.",
+   "pt": "Parece uma boa ideia. Vou fazer isso. Adeus."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "But I didn't…okay. Goodbye.",
+   "pt": "Mas eu não... tá bom. Adeus."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "You and Fannie already worked things out. Why don't you go see her. She's right in back\r\n someplace.",
+   "pt": "Você e a Fannie já se acertaram. Por que não vai ver ela? Tá logo ali atrás em algum canto."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Listen. You're a jinx here. After what happened to Fannie Mae, none of my other girls has much\r\n interest in being with you...and I cain't say as I blame 'em.",
+   "pt": "Escuta. Você dá azar aqui. Depois do que aconteceu com a Fannie Mae, nenhuma das minhas outras meninas tem muito interesse em ficar com você... e num posso dizer que culpo elas."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "We've only got gals working here, hun. If that's alright by you, a buck's a buck. You might try\r\n talking to Fannie Mae. She's in back someplace here. You can make the arrangements with her.",
+   "pt": "Aqui só trabalha mulher, meu bem. Se isso não for problema pra você, um dólar é um dólar. Pode tentar falar com a Fannie Mae. Ela tá lá atrás em algum canto. Você acerta tudo com ela."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Sounds like a good idea. I'll go do that. Goodbye.",
+   "pt": "Parece uma boa ideia. Vou fazer isso. Adeus."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "But I didn't…okay. Goodbye.",
+   "pt": "Mas eu não... tá bom. Adeus."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "I cain't believe that you were dumb enough to give Fannie enough money all at once to overdose\r\n herself. You're just an idjit, ain't ya?",
+   "pt": "Num acredito que você teve a burrice de dar pra Fannie dinheiro suficiente de uma vez pra ela ter uma overdose. Você é uma anta mesmo, né?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "I didn't know. Honest. Come on, Lou…I need to ask you about something.",
+   "pt": "Eu não sabia. Juro. Qual é, Lou... preciso perguntar uma coisa."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "What she did with her life was her own business. Goodbye.",
+   "pt": "O que ela fez da vida era problema dela. Adeus."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "I gave her the only release from this shitty existence that she could take. You're no saint\r\n yourself, Lou. Goodbye.",
+   "pt": "Dei a ela a única libertação desta existência de merda que ela podia alcançar. Você também não é santa, Lou. Adeus."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "So you're the sucker giving my Fannie all that money. I wouldn't do that if I were you. You're\r\n not helping her like you think you are.",
+   "pt": "Então é você que anda dando aquele dinheiro todo pra minha Fannie. Eu não faria isso se fosse você. Não está ajudando tanto quanto pensa."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "I'm helping her to start a new life.",
+   "pt": "Estou ajudando ela a começar uma vida nova."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Yeah, whatever. Let's talk about something else.",
+   "pt": "Tá, tanto faz. Vamos falar de outra coisa."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "What I mean is that Fannie's got a problem and money isn't the answer for it. I hate to break\r\n your heart, but Fannie's just playing you for a sucker. She just wants money so that she can buy Jet.\r\n Too damn much Jet.",
+   "pt": "O que quero dizer é que a Fannie tem um problema, e dinheiro não é a resposta. Odeio partir o seu coração, mas a Fannie tá só fazendo você de trouxa. Ela só quer dinheiro pra comprar Jet. Jet demais da conta."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "I think you're just worried that you're going to loose one of your best earners. You just want\r\n to keep your girls down.",
+   "pt": "Acho que você só tá com medo de perder uma das que mais faturam. Você só quer manter as suas meninas por baixo."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Yeah, sure. I've heard enough. Goodbye.",
+   "pt": "É, claro. Já ouvi o bastante. Adeus."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Helping her into the afterlife is what your extra money is doing. She's just using that money\r\n to buy too much Jet. She'll O.D. one of these days if you keep giving her money.",
+   "pt": "O que o seu dinheiro extra tá fazendo é ajudar ela a ir pro outro mundo. Ela só usa o dinheiro pra comprar Jet demais. Um dia desses ela tem uma overdose se você continuar dando dinheiro."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Hmm, I'll have to think about that.",
+   "pt": "Hmm, vou ter que pensar nisso."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "I'll think that over. Goodbye.",
+   "pt": "Vou pensar no assunto. Adeus."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "You can think whatever you like. I just thought I'd try to tell you what the straight scoop\r\n really is. Your choice whether you want to listen or not.",
+   "pt": "Pense o que quiser. Só achei que devia tentar contar como as coisas são de verdade. Você decide se quer ouvir ou não."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "I've heard it all before. Let's get down to other business.",
+   "pt": "Já ouvi essa antes. Vamos tratar de outro assunto."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Thanks, I'll think about what you've told me. Let me ask you about something else, though.",
+   "pt": "Valeu, vou pensar no que você me contou. Mas deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "I'll have to think this over. Goodbye.",
+   "pt": "Vou ter que pensar nisso. Adeus."
+  }
+ ]
+}

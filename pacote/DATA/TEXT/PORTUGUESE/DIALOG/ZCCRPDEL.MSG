@@ -1,0 +1,186 @@
+{100}{}{Você vê um homem de olhar atento e jeito de negócios.}
+{101}{}{Você vê um crupiê de dados.}
+{102}{}{Ele tem um bastão e muitas fichas. Dá para tentar a sorte com ele.}
+
+{103}{}{Façam suas apostas. Temos mais alguém nos dados.}
+{104}{}{Quanto você vai apostar na PASSLINE?}
+{105}{}{Quanto você vai apostar na DON'T PASSLINE?}
+{106}{}{Quanto você vai apostar na COMELINE?}
+{107}{}{Quanto você vai apostar na DON'T COMELINE?}
+{108}{}{Quanto você vai apostar no FIELD?}
+{157}{}{Quanto você vai apostar no seu PLACEBET?}
+#options
+# 2 3 12 crap out. 7 11 win auto..
+
+{109}{}{Point marcado}
+
+{110}{}{Pass line.}
+{111}{}{Don't Pass line.}
+
+{112}{}{Come line.}
+{113}{}{Don't Come line.}
+
+{114}{}{Apostas Proposition...}
+{115}{}{Apostas Place...}
+{116}{}{Apostar no Field}
+{118}{}{Jogar}
+
+{119}{}{Aposta na Pass line:}
+{120}{}{Aposta na Don't Pass line:}
+{121}{}{Aposta na Come line:}
+{122}{}{Aposta na Don't Come line:}
+
+{123}{}{7:}
+{124}{}{d3s:}
+{125}{}{d4s:}
+{126}{}{d5s:}
+{127}{}{d2s:}
+{128}{}{1&2:}
+{129}{}{5&6:}
+{130}{}{1&1:}
+{131}{}{6&6:}
+{132}{}{Craps:}
+
+{133}{}{Pls 4:}
+{134}{}{Pls 5:}
+{135}{}{Pls 6:}
+{136}{}{Pls 8:}
+{137}{}{Pls 9:}
+{138}{}{Pls 10:}
+
+{139}{}{On 4:}
+{140}{}{On 5:}
+{141}{}{On 6:}
+{142}{}{On 8:}
+{143}{}{On 9:}
+{144}{}{On 10:}
+
+{145}{}{Odds 4:}
+{146}{}{Odds 5:}
+{147}{}{Odds 6:}
+{148}{}{Odds 8:}
+{149}{}{Odds 9:}
+{150}{}{Odds 10:}
+
+{151}{}{Aposta no Field:}
+
+{152}{}{Qual PROPOSITION BET?}
+{153}{}{Quanto?}
+{154}{}{Apostas Single Roll...}
+{155}{}{Apostas Hardway...}
+{156}{}{Que tipo de aposta?}
+
+#proposition bets
+{200}{}{sair 7 (paga 5 por 1)}
+{201}{}{duplo 3 (paga 10 por 1)}
+{202}{}{duplo 4 (paga 10 por 1)}
+{203}{}{duplo 5 (paga 8 por 1)}
+{204}{}{duplo 2 (paga 8 por 1)}
+{205}{}{1 & 2 (paga 15 por 1)}
+{206}{}{5 & 6 (paga 15 por 1)}
+{207}{}{1 & 1 (paga 30 por 1)}
+{208}{}{6 & 6 (paga 30 por 1)}
+{209}{}{Any Craps (paga 8 por 1)}
+
+#place bets
+{299}{}{Qual PLACE BET?}
+{300}{}{no 4 (paga 1,8)}
+{301}{}{no 5 (paga 1,4)}
+{302}{}{no 6 (paga 1,16)}
+{303}{}{no 8 (paga 1,16)}
+{304}{}{no 9 (paga 1,4)}
+{305}{}{no 10 (paga 1,8)}
+
+{400}{}{Voltar...}
+
+{500}{}{$}
+{501}{}{.}
+
+#reward messages
+#pass line strings
+{600}{}{Sete paga a linha, point encerrado.}
+{601}{}{Onze paga a linha.}
+{602}{}{Dois, craps, a linha perde.}
+{603}{}{Três, craps, a linha perde.}
+{604}{}{Doze, craps, a linha perde.}
+
+#don't pass line strings
+{610}{}{Sete derruba a don't line, point encerrado.}
+{611}{}{Onze derruba a don't line.}
+{612}{}{Dois, craps, a don't line ganha.}
+{613}{}{Três, craps, a don't line ganha.}
+{614}{}{Doze, craps, a don't line empata.}
+
+#proposition begs
+{620}{}{Prop bet 7}
+{621}{}{Prop bet duplo 3}
+{622}{}{Prop bet duplo 4}
+{623}{}{Prop bet duplo 5}
+{624}{}{Prop bet duplo 2}
+{625}{}{Prop bet 1 e 2}
+{626}{}{Prop bet 5 e 6}
+{627}{}{Prop bet 1 e 1}
+{628}{}{Prop bet 6 e 6}
+{629}{}{Prop bet Craps 2,3,12}
+{630}{}{Perdeu!}
+{631}{}{Ganhou!}
+
+#place bets
+{650}{}{Place bet 4}
+{651}{}{Place bet 5}
+{652}{}{Place bet 6}
+{653}{}{Place bet 8}
+{654}{}{Place bet 9}
+{655}{}{Place bet 10}
+
+#field bets
+{660}{}{Field bet 2 paga em dobro.}
+{661}{}{Field bet 3 ganha.}
+{662}{}{Field bet 4 ganha.}
+{663}{}{Field bet 9 ganha.}
+{664}{}{Field bet 10 ganha.}
+{665}{}{Field bet 11 ganha.}
+{666}{}{Field bet 12 paga o triplo.}
+{667}{}{Field bet perde.}
+
+#flat bet
+{670}{}{Flat bet 4}
+{671}{}{Flat bet 5}
+{672}{}{Flat bet 6}
+{673}{}{Flat bet 8}
+{674}{}{Flat bet 9}
+{675}{}{Flat bet 10}
+
+{680}{}{Odds bet 4}
+{681}{}{Odds bet 5}
+{682}{}{Odds bet 6}
+{683}{}{Odds bet 8}
+{684}{}{Odds bet 9}
+{685}{}{Odds bet 10}
+
+{700}{}{Sem point, odds devolvidas.}
+{701}{}{Play}
+{702}{}{Don't}
+
+{710}{}{Dado1:}
+{711}{}{Dado2:}
+
+{712}{}{Foi mal, preciso ir.}
+{713}{}{Foi mal, não quero fazer essa aposta.}
+{714}{}{Point encerrado.}
+
+#odds bet stuff
+{800}{}{Apostar Odds nos números Play.}
+{801}{}{Escolha o multiplicador das odds. Odds em:}
+{802}{}{x de odds.}
+{803}{}{atualmente em:}
+{804}{}{Odds bet no 4.}
+{805}{}{Odds bet no 5.}
+{806}{}{Odds bet no 6.}
+{807}{}{Odds bet no 8.}
+{808}{}{Odds bet no 9.}
+{809}{}{Odds bet no 10.}
+{810}{}{Apostar em qual número?}
+
+{1100}{}{Você vê uma mulher de olhar atento e jeito de negócios.}
+{1102}{}{Ela tem um bastão e muitas fichas. Dá para tentar a sorte com ela.}

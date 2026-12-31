@@ -1,0 +1,1223 @@
+{
+ "arquivo": "DIALOG/GCSKEETR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a ghoul wearing old, grease-stained clothing.",
+   "pt": "Você vê um necrótico com roupas velhas e manchadas de graxa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Skeeter, the Ghoul Gadgeteer.",
+   "pt": "Você vê Skeeter, o necrótico engenhoqueiro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a grubby but intelligent-looking ghoul, wearing greasy overalls with a micrometer\r\n sticking out of his pocket.",
+   "pt": "Você vê um necrótico encardido, mas de ar inteligente, com um macacão engordurado e um micrômetro saindo do bolso."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "Just don’t touch anything -— you might hurt yourself.",
+   "pt": "Só não encosta em nada -- ocê pode se machucá."
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "I thought tribals were just unsophisticated.",
+   "pt": "Achei que os tribal era só gente simples."
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "You can watch. You might learn something, but I doubt it.",
+   "pt": "Pode oiá. Capaz de aprendê arguma coisa, mas duvido."
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "Well, ain’t you something else.",
+   "pt": "Ora, mas ocê é uma figura, hein."
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "Are you just pretending to be dumb, or are you really that stupid?",
+   "pt": "Ocê tá só se fingindo de burro, ou é tapado memo?"
+  },
+  {
+   "i": 8,
+   "n": 120,
+   "som": "",
+   "en": "Funny you should ask that. Ya see, cars use replaceable fuel cells, or batteries, for fuel. What\r\n usually broke down was the Fuel Cell Controller. Most amateur mechanics jist assume that it’s the\r\n battery itself. But you know what ass-uming things does, dontcha?",
+   "pt": "Engraçado ocê perguntá isso. Óia só, os carro usa célula de combustível trocável, ou bateria, como combustível. O que costumava quebrá era o Controlador de Célula de Combustível. A maioria dos mecânico amadô já vai presumindo que é a bateria. Mas ocê sabe o que acontece com quem presume, né?"
+  },
+  {
+   "i": 9,
+   "n": 121,
+   "som": "",
+   "en": "No, I don’t. What do you mean?",
+   "pt": "Não sei, não. Como assim?"
+  },
+  {
+   "i": 10,
+   "n": 122,
+   "som": "",
+   "en": "So does that mean you have a Fuel Cell Controller?",
+   "pt": "Então quer dizer que você tem um Controlador de Célula de Combustível?"
+  },
+  {
+   "i": 11,
+   "n": 130,
+   "som": "",
+   "en": "Well, assuming something makes an ass out of you and me. Get it? That’s still a good one, ain’t\r\n it? Heh heh! I haven’t used that for years.",
+   "pt": "Bom, quem muito presume acaba levando fumo. Pegô? Essa ainda é boa, num é? He he! Fazia anos que eu num usava essa."
+  },
+  {
+   "i": 12,
+   "n": 131,
+   "som": "",
+   "en": "Uh, thanks for the lesson. Now, do you have a Fuel Cell Controller?",
+   "pt": "Ahn, valeu pela aula. Agora, você tem um Controlador de Célula de Combustível?"
+  },
+  {
+   "i": 13,
+   "n": 140,
+   "som": "",
+   "en": "Yep. Sure do. Got it right here. Jist waitin’ fer a car to be put into. You got a car?",
+   "pt": "Ih, tenho sim. Tá bem aqui. Só esperando um carro pra sê botado. Ocê tem um carro?"
+  },
+  {
+   "i": 14,
+   "n": 141,
+   "som": "",
+   "en": "I know where one is. What’s it going to cost me to get that Fuel Cell Controller?",
+   "pt": "Sei onde tem um. Quanto vai me custar esse Controlador de Célula de Combustível?"
+  },
+  {
+   "i": 15,
+   "n": 142,
+   "som": "",
+   "en": "I might have one. Maybe I just like old chipsets. How much for the Fuel Cell Controller?",
+   "pt": "Pode ser que eu tenha um. Vai ver eu só goste de chipset velho. Quanto é o Controlador de Célula de Combustível?"
+  },
+  {
+   "i": 16,
+   "n": 143,
+   "som": "",
+   "en": "I wish I did. If I find one, I’ll know where to come for a new Fuel Cell Controller. Goodbye.",
+   "pt": "Quem dera. Se eu achar um, sei onde vir buscar um Controlador de Célula de Combustível novo. Tchau."
+  },
+  {
+   "i": 17,
+   "n": 144,
+   "som": "",
+   "en": "Actually, I have another question for you.",
+   "pt": "Na verdade, tenho outra pergunta."
+  },
+  {
+   "i": 18,
+   "n": 150,
+   "som": "",
+   "en": "Well, money’s nice, but I need sumthin’ else right now. Sumthin’ I cain’t get for myself.",
+   "pt": "Bom, dinheiro é bão, mas agora eu tô precisado é de ôtra coisa. Uma coisa que eu num consigo arrumá sozinho."
+  },
+  {
+   "i": 19,
+   "n": 151,
+   "som": "",
+   "en": "What do you need?",
+   "pt": "Do que você precisa?"
+  },
+  {
+   "i": 20,
+   "n": 160,
+   "som": "",
+   "en": "Great. You’ve got my Plasma Regulator. Thanks. Now I owe you some free work. What did you want\r\n me to work on? I’ll tell you how much it would’ve cost, but this one’s already paid for.",
+   "pt": "Que beleza. Ocê trouxe o meu Regulador de Plasma. Brigado. Agora tô te devendo um serviço de graça. No que ocê queria que eu mexesse? Vou falá quanto ia custá, mas esse já tá pago."
+  },
+  {
+   "i": 21,
+   "n": 161,
+   "som": "",
+   "en": "Let me see what you can work on.",
+   "pt": "Deixa eu ver no que você pode mexer."
+  },
+  {
+   "i": 22,
+   "n": 162,
+   "som": "",
+   "en": "I think I’ll take a raincheck on that for now. Goodbye.",
+   "pt": "Acho que vou deixar isso pra depois. Tchau."
+  },
+  {
+   "i": 23,
+   "n": 170,
+   "som": "",
+   "en": "Thanks for fixin’ up our atomic reactor. It shore needed some work. I woulda show’d ‘em how, but\r\n they don’t trust me in there any more. They got that idjit loudmouth Festus doin’ all the work now. ",
+   "pt": "Brigado por consertá o nosso reator atômico. Tava precisado dum trato memo. Eu tinha mostrado pra eles como é que faz, mas eles num confia mais em mim lá dentro. Agora é aquele bocudo paiaço do Festus que faz o serviço tudo. "
+  },
+  {
+   "i": 24,
+   "n": 171,
+   "som": "",
+   "en": "Well, I was glad to help. Right now I need something, though.",
+   "pt": "Bom, fiquei feliz em ajudar. Mas agora preciso de uma coisa."
+  },
+  {
+   "i": 25,
+   "n": 172,
+   "som": "",
+   "en": "It sure would have been easier if they’d let you fix it. Oh well, it’s done now. See you later.",
+   "pt": "Ia tê sido bem mais fácil se eles tivesse deixado ocê consertá. Enfim, agora tá feito. Inté."
+  },
+  {
+   "i": 26,
+   "n": 180,
+   "som": "",
+   "en": "Did you get my 3-Step Plasma Transformer yet?",
+   "pt": "Ocê já arrumô o meu Transformador de Plasma de 3 Estágios?"
+  },
+  {
+   "i": 27,
+   "n": 181,
+   "som": "",
+   "en": "I haven’t yet, but I’m still working on it. Let me ask you something else.",
+   "pt": "Ainda não, mas estou trabalhando nisso. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 28,
+   "n": 182,
+   "som": "",
+   "en": "Not yet. But I will. Goodbye.",
+   "pt": "Ainda não. Mas vou. Tchau."
+  },
+  {
+   "i": 29,
+   "n": 190,
+   "som": "",
+   "en": "Hello there, I’m Skeeter. I sort of put things together here.",
+   "pt": "Opa, eu sou o Skeeter. Eu meio que monto uns trem aqui."
+  },
+  {
+   "i": 30,
+   "n": 191,
+   "som": "",
+   "en": "Hello there. Whatcha lookin’ fer?",
+   "pt": "Opa. Tá caçando o quê?"
+  },
+  {
+   "i": 31,
+   "n": 192,
+   "som": "",
+   "en": "Whaddya need?",
+   "pt": "Cê tá precisado de quê?"
+  },
+  {
+   "i": 32,
+   "n": 200,
+   "som": "",
+   "en": "Have you heard of something called a Garden of Eden Creation Kit?",
+   "pt": "Você já ouviu falar de uma coisa chamada Gerador do Éden Contido em Kit?"
+  },
+  {
+   "i": 33,
+   "n": 201,
+   "som": "",
+   "en": "Do you have a battery that I could use to fix a car?",
+   "pt": "Você tem uma bateria que eu possa usar pra consertar um carro?"
+  },
+  {
+   "i": 34,
+   "n": 202,
+   "som": "",
+   "en": "I have some things that I want you to take a look at.",
+   "pt": "Tenho umas coisas que queria que você desse uma olhada."
+  },
+  {
+   "i": 35,
+   "n": 203,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 36,
+   "n": 204,
+   "som": "",
+   "en": "Uh, I was just looking around. Goodbye.",
+   "pt": "Ahn, só estava dando uma olhada. Tchau."
+  },
+  {
+   "i": 37,
+   "n": 210,
+   "som": "",
+   "en": "What do ya want me to look at?",
+   "pt": "Qué que eu oie o quê?"
+  },
+  {
+   "i": 38,
+   "n": 211,
+   "som": "",
+   "en": "Ready for me to take a gander at something else? What do ya want me to look at now?",
+   "pt": "Pronto pra eu dá uma espiada em ôtra coisa? Qué que eu oie o quê agora?"
+  },
+  {
+   "i": 39,
+   "n": 212,
+   "som": "",
+   "en": "I’ve got this telescope thing.",
+   "pt": "Tenho este troço de luneta."
+  },
+  {
+   "i": 40,
+   "n": 213,
+   "som": "",
+   "en": "I’ve got an ‘X’",
+   "pt": "Tenho um 'X'"
+  },
+  {
+   "i": 41,
+   "n": 214,
+   "som": "",
+   "en": "I’ve got an ‘X’",
+   "pt": "Tenho um 'X'"
+  },
+  {
+   "i": 42,
+   "n": 215,
+   "som": "",
+   "en": "I’ve got an ‘X’",
+   "pt": "Tenho um 'X'"
+  },
+  {
+   "i": 43,
+   "n": 216,
+   "som": "",
+   "en": "I’ve got an ‘X’",
+   "pt": "Tenho um 'X'"
+  },
+  {
+   "i": 44,
+   "n": 217,
+   "som": "",
+   "en": "Can I swap the parts around later?",
+   "pt": "Dá pra trocar as peças depois?"
+  },
+  {
+   "i": 45,
+   "n": 218,
+   "som": "",
+   "en": "I don’t need anything else. Goodbye.",
+   "pt": "Não preciso de mais nada. Tchau."
+  },
+  {
+   "i": 46,
+   "n": 220,
+   "som": "",
+   "en": "Hmm, I can attach this scope you’ve got to that rifle of yours.",
+   "pt": "Hmm, dá pra eu prendê essa luneta que ocê tem naquele seu fuzil."
+  },
+  {
+   "i": 47,
+   "n": 221,
+   "som": "",
+   "en": "Well, I can attach this scope to one of your rifles. Which one do you want me to attach it to?",
+   "pt": "Bom, dá pra eu prendê essa luneta num dos seus fuzil. Em qual ocê qué que eu prenda?"
+  },
+  {
+   "i": 48,
+   "n": 222,
+   "som": "",
+   "en": "How much is it going to cost to attach this scope to my Hunting Rifle?",
+   "pt": "Quanto vai custar pra prender essa luneta no meu Fuzil de Caça?"
+  },
+  {
+   "i": 49,
+   "n": 223,
+   "som": "",
+   "en": "How much is it going to cost to attach this scope to my Assault Rifle?",
+   "pt": "Quanto vai custar pra prender essa luneta no meu Fuzil de Assalto?"
+  },
+  {
+   "i": 50,
+   "n": 224,
+   "som": "",
+   "en": "How much is it going to cost to attach this scope to my Sniper Rifle?",
+   "pt": "Quanto vai custar pra prender essa luneta no meu Fuzil de Precisão?"
+  },
+  {
+   "i": 51,
+   "n": 225,
+   "som": "",
+   "en": "Let me ask you about another item.",
+   "pt": "Deixa eu te perguntar sobre outro item."
+  },
+  {
+   "i": 52,
+   "n": 226,
+   "som": "",
+   "en": "I think that’s all I need to know. Goodbye.",
+   "pt": "Acho que é só isso que preciso saber. Tchau."
+  },
+  {
+   "i": 53,
+   "n": 230,
+   "som": "",
+   "en": "Hmm, I thought so. Well, ya see, I cain’t do nuthin’ with your [Selected partname]. You need to\r\n have sumthin’ else for me to do sumthin’ with it.",
+   "pt": "Hmm, bem que eu achei. Óia, num dá pra fazê nada com o seu [Nome da peça selecionada]. Ocê precisa tê ôtra coisa preu fazê alguma coisa com isso."
+  },
+  {
+   "i": 54,
+   "n": 231,
+   "som": "",
+   "en": "Hmm, what about a different item, then?",
+   "pt": "Hmm, então que tal outro item?"
+  },
+  {
+   "i": 55,
+   "n": 232,
+   "som": "",
+   "en": "What part do I need?",
+   "pt": "De que peça eu preciso?"
+  },
+  {
+   "i": 56,
+   "n": 233,
+   "som": "",
+   "en": "I guess I better come back when I have something else. Goodbye.",
+   "pt": "Acho melhor eu voltar quando tiver outra coisa. Tchau."
+  },
+  {
+   "i": 57,
+   "n": 240,
+   "som": "",
+   "en": "There ya go. I think that ought to work for you all right. Anything else?",
+   "pt": "Prontin. Acho que isso vai funcioná direitin procê. Mais arguma coisa?"
+  },
+  {
+   "i": 58,
+   "n": 241,
+   "som": "",
+   "en": "Yes, could you take a look at another item for me?",
+   "pt": "Sim, pode dar uma olhada em outro item pra mim?"
+  },
+  {
+   "i": 59,
+   "n": 242,
+   "som": "",
+   "en": "That’s all I need right now. Thanks. Goodbye.",
+   "pt": "Por agora é só. Valeu. Tchau."
+  },
+  {
+   "i": 60,
+   "n": 250,
+   "som": "",
+   "en": "Hmm, you don’t have enough money to cover the cost of working on that. Got sumthin’ else ya\r\n want me ta look at?",
+   "pt": "Hmm, ocê num tem dinheiro bastante pra pagá o serviço nisso aí. Tem ôtra coisa que qué que eu oie?"
+  },
+  {
+   "i": 61,
+   "n": 251,
+   "som": "",
+   "en": "How much would it cost to combine something else?",
+   "pt": "Quanto custaria pra combinar outra coisa?"
+  },
+  {
+   "i": 62,
+   "n": 252,
+   "som": "",
+   "en": "I don’t think so. Thanks anyhow. Goodbye.",
+   "pt": "Acho que não. Valeu mesmo assim. Tchau."
+  },
+  {
+   "i": 63,
+   "n": 260,
+   "som": "",
+   "en": "Mostly I jist sorta tinker with things. Take ‘em apart an try to put ‘em all back t’gether…\r\n mostly. Make ‘em work better… sometimes. Keepin’ myself outta trouble. Know what I mean?",
+   "pt": "O que eu mais faço é fuçá nas coisa. Desmonto e tento montá tudo de vorta... quase tudo. Faço funcioná mió... de vez em quando. Fico longe de encrenca. Cê me entende?"
+  },
+  {
+   "i": 64,
+   "n": 261,
+   "som": "",
+   "en": "I guess. Let me ask you something else.",
+   "pt": "Acho que sim. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 65,
+   "n": 262,
+   "som": "",
+   "en": "Well, I think I better go do something myself. Goodbye.",
+   "pt": "Bom, acho melhor eu ir fazer alguma coisa. Tchau."
+  },
+  {
+   "i": 66,
+   "n": 270,
+   "som": "",
+   "en": "You’re lookin’ fer a GECK, huh? Well, I don’t rightly know where ya might find one of them thar\r\n things. I know that Vault City prolly used ta have themselves one.",
+   "pt": "Ocê tá caçando um G.E.C.K., é? Bom, num sei dizê direito onde ocê vai achá um trem desses. Sei que Vault City deve de tê tido um."
+  },
+  {
+   "i": 67,
+   "n": 271,
+   "som": "",
+   "en": "Vault City had one?",
+   "pt": "Vault City tinha um?"
+  },
+  {
+   "i": 68,
+   "n": 272,
+   "som": "",
+   "en": "Hmm. Well, let me ask you something else then.",
+   "pt": "Hmm. Bom, deixa eu te perguntar outra coisa, então."
+  },
+  {
+   "i": 69,
+   "n": 273,
+   "som": "",
+   "en": "Oh well, I better keep looking. Goodbye.",
+   "pt": "Ah, tá, é melhor eu continuar procurando. Tchau."
+  },
+  {
+   "i": 70,
+   "n": 280,
+   "som": "",
+   "en": "They sure did. That’s how come they’re so darn well off. It sure ain’t ‘cause they know what to\r\n do. It’s ‘cause the GECK done started up their crops, and got their town running when they came outta\r\n the Vault.",
+   "pt": "Tinha, sim. É por isso que eles tão tão bem de vida. Num é por sabê o que faz, não. É porque o G.E.C.K. deu o arranque nas roça deles e botô a cidade pra funcioná quando eles saíro do Refúgio."
+  },
+  {
+   "i": 71,
+   "n": 281,
+   "som": "",
+   "en": "Who would have an unused GECK?",
+   "pt": "Quem teria um G.E.C.K. sem usar?"
+  },
+  {
+   "i": 72,
+   "n": 290,
+   "som": "",
+   "en": "Well, lemme see here now. As I recollect, most Vaults were s’posed to have themselves a GECK.\r\n You might try lookin fer another vault somewheres.",
+   "pt": "Uai, deixa eu vê. Pelo que me alembro, era pra maioria dos Refúgio tê um G.E.C.K. Ocê pode tentá caçá ôtro refúgio em argum canto."
+  },
+  {
+   "i": 73,
+   "n": 291,
+   "som": "",
+   "en": "Thanks for the advice. Let me ask you something else.",
+   "pt": "Valeu pela dica. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 74,
+   "n": 292,
+   "som": "",
+   "en": "Well, I better get looking then. Goodbye.",
+   "pt": "Bom, então é melhor eu começar a procurar. Tchau."
+  },
+  {
+   "i": 75,
+   "n": 300,
+   "som": "",
+   "en": "Ta be right-honest with ya, I jist dunno. If’n I get all da parts together, I jist get sort of a\r\n feel fer how they all goes together. Know whatta mean?",
+   "pt": "Pra falá bem a verdade, num sei, não. Se eu junto as peça tudo, pego meio que o jeito de como elas se encaixa. Cê me entende?"
+  },
+  {
+   "i": 76,
+   "n": 301,
+   "som": "",
+   "en": "Uh, you mean you’re doing this by guesswork?",
+   "pt": "Ahn, quer dizer que você faz isso no chute?"
+  },
+  {
+   "i": 77,
+   "n": 302,
+   "som": "",
+   "en": "How about taking a look at something else, then?",
+   "pt": "Que tal dar uma olhada em outra coisa, então?"
+  },
+  {
+   "i": 78,
+   "n": 303,
+   "som": "",
+   "en": "Well, I guess that makes sense. I better go look for another part, then. Goodbye.",
+   "pt": "Bom, acho que faz sentido. Então é melhor eu ir procurar outra peça. Tchau."
+  },
+  {
+   "i": 79,
+   "n": 310,
+   "som": "",
+   "en": "Well, yup. But you see, it’s right edu-ma-cated guesswork. That’s what it is. Know whatta mean?",
+   "pt": "Uai, é. Mas óia só, é um chute bem es-tru-da-do. É isso que é. Cê me entende?"
+  },
+  {
+   "i": 80,
+   "n": 311,
+   "som": "",
+   "en": "I don’t know what you mean exactly, but I guess I’ll go look for another part. Goodbye.",
+   "pt": "Não sei bem o que você quer dizer, mas acho que vou procurar outra peça. Tchau."
+  },
+  {
+   "i": 81,
+   "n": 312,
+   "som": "",
+   "en": "How about taking a look at something else, then?",
+   "pt": "Que tal dar uma olhada em outra coisa, então?"
+  },
+  {
+   "i": 82,
+   "n": 313,
+   "som": "",
+   "en": "Well, I guess that makes sense. I better go look for another part, then. Goodbye.",
+   "pt": "Bom, acho que faz sentido. Então é melhor eu ir procurar outra peça. Tchau."
+  },
+  {
+   "i": 83,
+   "n": 320,
+   "som": "",
+   "en": "These days, good tools is harder to git than parts is. I need myself a bran' new Super Tool Kit.\r\n Snap-sumthin brand’s best.",
+   "pt": "Hoje em dia, ferramenta boa é mais difícil de arrumá que peça. Eu tô precisado dum Super Kit de Ferramentas novin em folha. Os da marca Snap-num-sei-quê são os mió."
+  },
+  {
+   "i": 84,
+   "n": 321,
+   "som": "",
+   "en": "A new tool kit? Where can I get that?",
+   "pt": "Um kit de ferramentas novo? Onde eu arrumo?"
+  },
+  {
+   "i": 85,
+   "n": 330,
+   "som": "",
+   "en": "I reckon that the best place to go an' git that would be down in Vault City somewheres. They’ve\r\n got all kinds of tools, but they sure as heck wouldn’t give ‘em to a ghoul, no how.",
+   "pt": "Eu carculo que o mió lugar pra arrumá um trem desses é lá em Vault City, em argum canto. Eles tem tudo quanto é ferramenta, mas nem que a vaca tussa iam dá pra um necrótico."
+  },
+  {
+   "i": 86,
+   "n": 331,
+   "som": "",
+   "en": "So, you want me to bring you a Super Tool Kit, and then you’ll give me the car part?",
+   "pt": "Então você quer que eu te traga um Super Kit de Ferramentas, e aí você me dá a peça do carro?"
+  },
+  {
+   "i": 87,
+   "n": 340,
+   "som": "",
+   "en": "Egg-zactly. That’s the deal. One Super Tool Kit for one Fuel Cell Controller.",
+   "pt": "I-zatamente. É esse o trato. Um Super Kit de Ferramentas por um Controlador de Célula de Combustível."
+  },
+  {
+   "i": 88,
+   "n": 341,
+   "som": "",
+   "en": "Sounds like a fair deal, I guess. Let me ask you something else.",
+   "pt": "Parece um trato justo, acho. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 89,
+   "n": 342,
+   "som": "",
+   "en": "What if I just do this the easy way? I kill you and take the part I need.",
+   "pt": "E se eu fizer do jeito mais fácil? Eu te mato e pego a peça que preciso."
+  },
+  {
+   "i": 90,
+   "n": 343,
+   "som": "",
+   "en": "I think I’m going to walk around a bit and think about it. Goodbye.",
+   "pt": "Acho que vou dar uma volta e pensar no assunto. Tchau."
+  },
+  {
+   "i": 91,
+   "n": 360,
+   "som": "",
+   "en": "Well, now. You could do that, maybe. Then agin, you might be in fer a little surprise there. I\r\n might be tougher than you think. Then again, mebbe you’d jist be slittin’ yur own throat. I kin be\r\n pretty useful puttin’ items together. Always nice to know someone’s able to do that, ain’t it?",
+   "pt": "Ora, ora. Ocê podia fazê isso, podia. Mas capaz de tê uma surpresinha. Eu posso sê mais durão do que ocê pensa. Ou capaz de ocê tá é cortando o próprio pescoço. Eu sou bem útil pra juntá uns trem. É sempre bão conhecê quem sabe fazê isso, num é?"
+  },
+  {
+   "i": 92,
+   "n": 361,
+   "som": "",
+   "en": "Well, maybe you’re right. I’ll let you live, for now. Tell me something else, though. ",
+   "pt": "Bom, talvez você tenha razão. Vou te deixar viver, por enquanto. Mas me diz outra coisa. "
+  },
+  {
+   "i": 93,
+   "n": 362,
+   "som": "",
+   "en": "You sure have a lot of answers, don’t you? Hope you have an answer for what’s in the afterlife,\r\n ‘cause I’m sending you there -— right now.",
+   "pt": "Você tem resposta pra tudo, né? Tomara que tenha resposta pro que tem no além, porque é pra lá que eu vou te mandar -- agora mesmo."
+  },
+  {
+   "i": 94,
+   "n": 363,
+   "som": "",
+   "en": "I’ll have to think about that one. Goodbye, for now. ",
+   "pt": "Vou ter que pensar nessa. Tchau, por enquanto. "
+  },
+  {
+   "i": 95,
+   "n": 370,
+   "som": "",
+   "en": "I see that you’ve got a mighty fine tool kit there. Snap-off, ain’t it? I’ll trade you this Fuel\r\n Cell Controller for it.",
+   "pt": "Tô vendo que ocê tem um baita kit de ferramentas aí. Snap-off, num é? Te dou este Controlador de Célula de Combustível em troca."
+  },
+  {
+   "i": 96,
+   "n": 371,
+   "som": "",
+   "en": "Hey there! yur back with my repair kit. Mmm, Snap-off -— they’re the best. Ready to trade?",
+   "pt": "Opa! Ocê vortô com o meu kit de conserto. Mmm, Snap-off -- são os mió. Pronto pra trocá?"
+  },
+  {
+   "i": 97,
+   "n": 372,
+   "som": "",
+   "en": "It’s a deal.",
+   "pt": "Fechado."
+  },
+  {
+   "i": 98,
+   "n": 373,
+   "som": "",
+   "en": "No right now. I’m holding on to this for a while. Goodbye.",
+   "pt": "Agora não. Vou ficar com ele mais um tempo. Tchau."
+  },
+  {
+   "i": 99,
+   "n": 380,
+   "som": "",
+   "en": "That’s a mighty fine trade. You should be able to jist plug that sucker in and git your car\r\n a’workin’.",
+   "pt": "Essa foi uma troca das boa. É só encaixá essa belezura que o seu carro vai tá funcionando."
+  },
+  {
+   "i": 100,
+   "n": 381,
+   "som": "",
+   "en": "That’s a mighty fine trade. You should be able to jist plug that sucker in and git your car\r\n a’workin’. You know I could do you another favor by fixin’ up some of yur stuff for free, too.",
+   "pt": "Essa foi uma troca das boa. É só encaixá essa belezura que o seu carro vai tá funcionando. Sabe, eu podia te fazê ôtro favô e consertá uns trem seu de graça também."
+  },
+  {
+   "i": 101,
+   "n": 382,
+   "som": "",
+   "en": "Really? For free, huh? What do I need to do for you?",
+   "pt": "Sério? De graça, é? O que preciso fazer pra você?"
+  },
+  {
+   "i": 102,
+   "n": 383,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 103,
+   "n": 384,
+   "som": "",
+   "en": "I’m going to go try that right away. Goodbye.",
+   "pt": "Vou testar isso agora mesmo. Tchau."
+  },
+  {
+   "i": 104,
+   "n": 390,
+   "som": "",
+   "en": "Well, ya see, I need a darn 3-Step Plasma Transformer. An the only place I can figger to git one\r\n is from the supply room.",
+   "pt": "Uai, óia só, eu tô precisado dum danado dum Transformador de Plasma de 3 Estágios. E o único lugar que eu carculo que dá pra arrumá é na sala de suprimentos."
+  },
+  {
+   "i": 105,
+   "n": 391,
+   "som": "",
+   "en": "Why don’t you just get it from there, then?",
+   "pt": "Então por que você não pega lá?"
+  },
+  {
+   "i": 106,
+   "n": 400,
+   "som": "",
+   "en": "I kinda wore out my welcome there. An it was only a little fire, too. Coulda happened to jist\r\n anyone. Anyhow, they won’t let me anywhere’s inside the reactor building now. I need someone else to\r\n git my part for me. ",
+   "pt": "Meio que gastei a minha boa vontade por lá. E foi só um foguinho de nada. Podia tê acontecido com quarqué um. Enfim, agora eles num deixa eu entrar em canto nenhum do prédio do reator. Preciso que ôtra pessoa busque a peça pra mim. "
+  },
+  {
+   "i": 107,
+   "n": 401,
+   "som": "",
+   "en": "How do I get the Plasma Transformer for you?",
+   "pt": "Como eu consigo o Transformador de Plasma pra você?"
+  },
+  {
+   "i": 108,
+   "n": 410,
+   "som": "",
+   "en": "Youz gotta git yourself a Supply Requisition Form. Once you have that, jist give it to Jeremy in\r\n the Supply Room and he’ll give you any darn thing you want. You can get Supply Requisitions from\r\n Harold or Festus.",
+   "pt": "Ocê tem que arrumá um Formulário de Requisição de Suprimentos. Quando tivé, é só entregá pro Jeremy na Sala de Suprimentos que ele te dá quarqué trem que ocê quisé. Dá pra conseguir Requisição de Suprimentos com o Harold ou o Festus."
+  },
+  {
+   "i": 109,
+   "n": 411,
+   "som": "",
+   "en": "Where are Harold and Festus and will they just give me the form I need?",
+   "pt": "Onde estão o Harold e o Festus, e eles vão simplesmente me dar o formulário que preciso?"
+  },
+  {
+   "i": 110,
+   "n": 420,
+   "som": "",
+   "en": "Harold’s in the Settlement, and Festus is in the reactor control room. But you might have to\r\n kind of get the forms on the sly, if ya know what I mean.",
+   "pt": "O Harold tá no Povoado, e o Festus tá na sala de controle do reator. Mas capaz de ocê tê que pegá os formulário meio que na moita, se é que cê me entende."
+  },
+  {
+   "i": 111,
+   "n": 421,
+   "som": "",
+   "en": "You mean I have to steal the Requisition Form, don’t you?",
+   "pt": "Quer dizer que tenho que roubar o Formulário de Requisição, né?"
+  },
+  {
+   "i": 112,
+   "n": 430,
+   "som": "",
+   "en": "Well, err, yeah. I guess so. You might ask them, but I wouldn’t put your chances too high there.",
+   "pt": "Uai, ãh, é. Acho que sim. Ocê pode até pedir, mas eu num apostava muito nisso, não."
+  },
+  {
+   "i": 113,
+   "n": 431,
+   "som": "",
+   "en": "Well, I’ll see what I can find out.",
+   "pt": "Bom, vou ver o que descubro."
+  },
+  {
+   "i": 114,
+   "n": 432,
+   "som": "",
+   "en": "I don’t think I want any part of this. Goodbye.",
+   "pt": "Acho que não quero me meter nisso. Tchau."
+  },
+  {
+   "i": 115,
+   "n": 440,
+   "som": "",
+   "en": "Didja come here to take me up on that work I owe you?",
+   "pt": "Veio cobrá o serviço que eu tô te devendo?"
+  },
+  {
+   "i": 116,
+   "n": 441,
+   "som": "",
+   "en": "I sure did. Let me see what you can work on for me.",
+   "pt": "Vim, sim. Deixa eu ver no que você pode mexer pra mim."
+  },
+  {
+   "i": 117,
+   "n": 442,
+   "som": "",
+   "en": "Not yet. Just came by to see if you’re still here. Well, Goodbye for now.",
+   "pt": "Ainda não. Só passei pra ver se você ainda está aqui. Bom, tchau por enquanto."
+  },
+  {
+   "i": 118,
+   "n": 450,
+   "som": "",
+   "en": "I’m sorry. You don’t have anything that I can use that with. Anything else?",
+   "pt": "Disculpa. Ocê num tem nada que dê pra usá com isso. Mais arguma coisa?"
+  },
+  {
+   "i": 119,
+   "n": 451,
+   "som": "",
+   "en": "Take a look at something else I have.",
+   "pt": "Dá uma olhada em outra coisa que eu tenho."
+  },
+  {
+   "i": 120,
+   "n": 452,
+   "som": "",
+   "en": "I guess that’s it for now. Goodbye.",
+   "pt": "Acho que por agora é só. Tchau."
+  },
+  {
+   "i": 121,
+   "n": 460,
+   "som": "",
+   "en": "Let’s see. It’s going to cost you $[Cost of combining item a with item b]. Do you want to do\r\n that?",
+   "pt": "Vamo vê. Vai te custá $[Custo de combinar o item a com o item b]. Qué fazê?"
+  },
+  {
+   "i": 122,
+   "n": 461,
+   "som": "",
+   "en": "Yes. I do. Thanks.",
+   "pt": "Sim, quero. Valeu."
+  },
+  {
+   "i": 123,
+   "n": 462,
+   "som": "",
+   "en": "I don’t think that I want to do that after all. What about something else?",
+   "pt": "Acho que no fim não quero fazer isso. Que tal outra coisa?"
+  },
+  {
+   "i": 124,
+   "n": 463,
+   "som": "",
+   "en": "I guess I don’t want you to work on anything right now after all. Goodbye.",
+   "pt": "Acho que no fim não quero que você mexa em nada agora. Tchau."
+  },
+  {
+   "i": 125,
+   "n": 470,
+   "som": "",
+   "en": "Once I put things together they stay put. You cain’t pull ‘em apart later and attach ‘em to\r\n other things. Better pick right the first time, I guess.",
+   "pt": "Os trem que eu monto fica montado. Num dá pra desmontá depois e prendê em ôtras coisa. É mió escolhê certo de primeira, eu acho."
+  },
+  {
+   "i": 126,
+   "n": 471,
+   "som": "",
+   "en": "OK, I understand. Take a look at something for me, then.",
+   "pt": "Tá, entendi. Então dá uma olhada numa coisa pra mim."
+  },
+  {
+   "i": 127,
+   "n": 472,
+   "som": "",
+   "en": "I guess I don’t want you to work on anything right now after all. Goodbye.",
+   "pt": "Acho que no fim não quero que você mexa em nada agora. Tchau."
+  },
+  {
+   "i": 128,
+   "n": 500,
+   "som": "",
+   "en": "I was wunderin’ where the heck my Repair Kit is. You did say you were gonna git it, didn’t ya?\r\n I cain’t rightly do much fer ya without that. Sorry. Should be plenty of ‘em available in Vault City.",
+   "pt": "Eu tava me perguntando onde diacho foi pará o meu Kit de Conserto. Ocê falô que ia buscá, num falô? Sem ele num dá pra fazê muita coisa procê. Disculpa. Deve de tê um monte lá em Vault City."
+  },
+  {
+   "i": 129,
+   "n": 501,
+   "som": "",
+   "en": "I’ll have to come back when I have that. Goodbye.",
+   "pt": "Vou ter que voltar quando tiver isso. Tchau."
+  },
+  {
+   "i": 130,
+   "n": 502,
+   "som": "",
+   "en": "I don’t think I need your help with anything right now, anyway. Goodbye.",
+   "pt": "Acho que não preciso da sua ajuda com nada agora, de qualquer jeito. Tchau."
+  },
+  {
+   "i": 131,
+   "n": 600,
+   "som": "",
+   "en": "What do ya want me to look at?",
+   "pt": "Qué que eu oie o quê?"
+  },
+  {
+   "i": 132,
+   "n": 601,
+   "som": "",
+   "en": "I have a pistol here and I was wondering....",
+   "pt": "Tenho uma pistola aqui e queria saber..."
+  },
+  {
+   "i": 133,
+   "n": 602,
+   "som": "",
+   "en": "It sure looks as though you could bolt an accessory to this long arm here.",
+   "pt": "Parece que dava pra parafusar um acessório nesta arma comprida aqui."
+  },
+  {
+   "i": 134,
+   "n": 603,
+   "som": "",
+   "en": "Sometimes I like to get up close and personal. Anything you can do to improve my powered melee weapon?",
+   "pt": "Às vezes eu gosto de chegar bem pertinho. Dá pra melhorar a minha arma branca motorizada?"
+  },
+  {
+   "i": 135,
+   "n": 604,
+   "som": "",
+   "en": "Uh, maybe later. Let me ask you about something else.",
+   "pt": "Ahn, talvez depois. Deixa eu te perguntar sobre outra coisa."
+  },
+  {
+   "i": 136,
+   "n": 605,
+   "som": "",
+   "en": "I don't need anything else. Goodbye.",
+   "pt": "Não preciso de mais nada. Tchau."
+  },
+  {
+   "i": 137,
+   "n": 610,
+   "som": "",
+   "en": "[Spots your magnum revolver.] I can rig a speed loader on that there magnum for $",
+   "pt": "[Repara no seu revólver magnum.] Dá pra eu armá um carregador rápido nesse magnum aí por $"
+  },
+  {
+   "i": 138,
+   "n": 611,
+   "som": "",
+   "en": "Hmm, that Desert Eagle would sure be a sweet rig with an expanded magazine. I can do that for $",
+   "pt": "Hmm, essa Desert Eagle ia ficá um brinco com um pente ampliado. Faço isso por $"
+  },
+  {
+   "i": 139,
+   "n": 612,
+   "som": "",
+   "en": "Put the speed loader on the magnum.",
+   "pt": "Coloque o carregador rápido no magnum."
+  },
+  {
+   "i": 140,
+   "n": 613,
+   "som": "",
+   "en": "Expand the magazine in my Desert Eagle here.",
+   "pt": "Amplie o pente da minha Desert Eagle."
+  },
+  {
+   "i": 141,
+   "n": 614,
+   "som": "",
+   "en": "Actually, I had another weapon in mind....",
+   "pt": "Na verdade, eu tinha outra arma em mente..."
+  },
+  {
+   "i": 142,
+   "n": 615,
+   "som": "",
+   "en": "Hmm, let me ask you about something else.",
+   "pt": "Hmm, deixa eu te perguntar sobre outra coisa."
+  },
+  {
+   "i": 143,
+   "n": 616,
+   "som": "",
+   "en": "Maybe I'll come back later on.",
+   "pt": "Talvez eu volte mais tarde."
+  },
+  {
+   "i": 144,
+   "n": 617,
+   "som": "",
+   "en": "Too rich for my blood. I'll be back when I have more cash.",
+   "pt": "Caro demais pra mim. Volto quando tiver mais grana."
+  },
+  {
+   "i": 145,
+   "n": 620,
+   "som": "",
+   "en": "[Skeeter studies your long arm, and nods slowly.]",
+   "pt": "[Skeeter estuda a sua arma comprida e assente devagar.]"
+  },
+  {
+   "i": 146,
+   "n": 621,
+   "som": "",
+   "en": "I can put a nice all-weather scope on that hunting rifle for $",
+   "pt": "Dá pra eu botá uma luneta boa, pra quarqué tempo, nesse fuzil de caça por $"
+  },
+  {
+   "i": 147,
+   "n": 622,
+   "som": "",
+   "en": "Nothing like having an assault rifle with an expanded magazine. I can fix\r\n yours up with one for $",
+   "pt": "Nada como um fuzil de assalto com pente ampliado. Arrumo o seu com um por $"
+  },
+  {
+   "i": 148,
+   "n": 623,
+   "som": "",
+   "en": "That FN FAL is a good gun. Hey, I got a low-light scope for that. It's yours\r\n for $",
+   "pt": "Essa FN FAL é uma arma boa. Ó, tenho uma luneta de pouca luz pra ela. É sua por $"
+  },
+  {
+   "i": 149,
+   "n": 624,
+   "som": "",
+   "en": "All right then...put a scope on the Colt hunting rifle.",
+   "pt": "Então tá... coloque a luneta no fuzil de caça Colt."
+  },
+  {
+   "i": 150,
+   "n": 625,
+   "som": "",
+   "en": "Expand the magazine of the AK-112 assault rifle.",
+   "pt": "Amplie o pente do fuzil de assalto AK-112."
+  },
+  {
+   "i": 151,
+   "n": 626,
+   "som": "",
+   "en": "Attach that low-light scope on the FN FAL.",
+   "pt": "Prenda a luneta de pouca luz na FN FAL."
+  },
+  {
+   "i": 152,
+   "n": 627,
+   "som": "",
+   "en": "Too rich for my blood. I'll be back when I have more cash.",
+   "pt": "Caro demais pra mim. Volto quando tiver mais grana."
+  },
+  {
+   "i": 153,
+   "n": 630,
+   "som": "",
+   "en": "You want that melee weapon juiced up? I can *supercharge* it for $",
+   "pt": "Qué turbiná essa arma branca? Dá pra eu *superturbiná* ela por $"
+  },
+  {
+   "i": 154,
+   "n": 631,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 155,
+   "n": 640,
+   "som": "",
+   "en": "[Skeeter takes the item and looks it over with a weird gleam in his\r\n eye] Well, this is a mite challengin', but I think I can fix this up real nice\r\n for ya. Just sit tight for a while. [Skeeter takes the weapon over to his\r\n workbench and locks it in a really big vise.]",
+   "pt": "[Skeeter pega o item e o examina com um brilho estranho no olhar] Ora, esse é um tiquinho enjoado, mas acho que dá pra deixar um espetáculo procê. Só espera aí um bocado. [Skeeter leva a arma até a bancada e a prende num torno bem grande.]"
+  },
+  {
+   "i": 156,
+   "n": 641,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 157,
+   "n": 650,
+   "som": "",
+   "en": "[As you wait you can see Skeeter's back as he works on your weapon. You\r\n dont't know exactly what he's doing but that weird chuckle and all the pounding are\r\n making you nervous.]",
+   "pt": "[Enquanto espera, você vê as costas de Skeeter trabalhando na sua arma. Você não sabe exatamente o que ele está fazendo, mas aquela risadinha esquisita e as marteladas estão te deixando com nervosismo.]"
+  },
+  {
+   "i": 158,
+   "n": 651,
+   "som": "",
+   "en": "Wait...",
+   "pt": "Esperar..."
+  },
+  {
+   "i": 159,
+   "n": 660,
+   "som": "",
+   "en": "[More pounding and cackling as you wait some more....]",
+   "pt": "[Mais marteladas e gargalhadinhas enquanto você espera mais um pouco...]"
+  },
+  {
+   "i": 160,
+   "n": 661,
+   "som": "",
+   "en": "[You whistle tunelessly and make shadow-puppets against the back wall of\r\n Skeeter's workshop....]",
+   "pt": "[Você assobia sem melodia e faz sombras com as mãos na parede dos fundos da oficina de Skeeter...]"
+  },
+  {
+   "i": 161,
+   "n": 670,
+   "som": "",
+   "en": "There you go. [You wake suddenly as Skeeter takes your weapon from the\r\n workbench - you can see a number of small shiny, metal parts lingering on the\r\n bench as Skeeter returns your weapon to you.] That *should* do it, I reckon. Give\r\n 'er a try.",
+   "pt": "Prontin. [Você acorda de repente quando Skeeter pega a sua arma da bancada - dá pra ver várias pecinhas brilhantes de metal largadas na bancada enquanto Skeeter te devolve a arma.] Isso *deve* de resolvê, eu acho. Experimenta aí."
+  },
+  {
+   "i": 162,
+   "n": 671,
+   "som": "",
+   "en": "Thanks. Can you upgrade any of my other weapons?",
+   "pt": "Valeu. Dá pra melhorar mais alguma arma minha?"
+  },
+  {
+   "i": 163,
+   "n": 672,
+   "som": "",
+   "en": "Thanks, Skeeter. Uh, let me ask you something else.",
+   "pt": "Valeu, Skeeter. Ahn, deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 164,
+   "n": 673,
+   "som": "",
+   "en": "Thanks, Skeeter. I'll go try it out.",
+   "pt": "Valeu, Skeeter. Vou experimentar."
+  },
+  {
+   "i": 165,
+   "n": 680,
+   "som": "",
+   "en": "[Spots your magnum revolver.] I can rig a speed loader on that there magnum for free.",
+   "pt": "[Repara no seu revólver magnum.] Dá pra eu armá um carregador rápido nesse magnum aí de graça."
+  },
+  {
+   "i": 166,
+   "n": 681,
+   "som": "",
+   "en": "Hmm, that Desert Eagle would sure be a sweet rig with an expanded magazine. I can do that for free.",
+   "pt": "Hmm, essa Desert Eagle ia ficá um brinco com um pente ampliado. Faço isso de graça."
+  },
+  {
+   "i": 167,
+   "n": 682,
+   "som": "",
+   "en": "I can put a nice scope all-weather on that hunting rifle for free.",
+   "pt": "Dá pra eu botá uma luneta boa, pra quarqué tempo, nesse fuzil de caça de graça."
+  },
+  {
+   "i": 168,
+   "n": 683,
+   "som": "",
+   "en": "Nothing like having an assault rifle with an expanded magazine. I can fix\r\n yours up with one for free.",
+   "pt": "Nada como um fuzil de assalto com pente ampliado. Arrumo o seu com um de graça."
+  },
+  {
+   "i": 169,
+   "n": 684,
+   "som": "",
+   "en": "That FN FAL is a good gun. Hey, I got a low-light scope for that. It's yours\r\n for free.",
+   "pt": "Essa FN FAL é uma arma boa. Ó, tenho uma luneta de pouca luz pra ela. É sua de graça."
+  },
+  {
+   "i": 170,
+   "n": 685,
+   "som": "",
+   "en": "You want that melee weapon juiced up? I can *supercharge* it for free.",
+   "pt": "Qué turbiná essa arma branca? Dá pra eu *superturbiná* ela de graça."
+  },
+  {
+   "i": 171,
+   "n": 700,
+   "som": "",
+   "en": "You delivered the part to Skeeter.",
+   "pt": "Você entregou a peça a Skeeter."
+  },
+  {
+   "i": 172,
+   "n": 710,
+   "som": "",
+   "en": "You delivered the repair kit to Skeeter.",
+   "pt": "Você entregou o kit de conserto a Skeeter."
+  },
+  {
+   "i": 173,
+   "n": 5500,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  }
+ ]
+}

@@ -1,0 +1,462 @@
+# 0. QUICK LOOK (ANY)
+{100}{}{Você vê um dos moradores de Reno.}
+
+# 1. LOOK, MALE (WTG)
+{150}{}{Você vê um homem maltrapilho. Ele parece entediado.}
+{151}{}{Você vê um homem maltrapilho. Ele tem o olhar apagado.}
+{152}{}{Você vê um homem maltrapilho. Parece que está curando uma ressaca.}
+{153}{}{Você vê um homem maltrapilho. Ele parece meio alegrinho.}
+{154}{}{Você vê um homem maltrapilho. Ele olha pra você com irritação e depois te ignora.}
+{155}{}{Você vê um homem maltrapilho. Ele parece puto.}
+
+# 2. LOOK, FEMALE (WTG)
+{160}{}{Você vê uma mulher maltrapilha. Ela parece entediada.}
+{161}{}{Você vê uma mulher maltrapilha. Ela tem o olhar apagado.}
+{162}{}{Você vê uma mulher maltrapilha. Está com o olhar perdido a quilômetros daqui.}
+{163}{}{Você vê uma mulher maltrapilha. Ela parece meio bêbada.}
+{164}{}{Você vê uma mulher maltrapilha. Ela olha pra você com irritação e depois te ignora.}
+{165}{}{Você vê uma mulher maltrapilha. Quando cruza o olhar com você, faz cara de desprezo.}
+
+# 3. FLOAT (ANY) TO [FLAG: ENCLAVE DESTROYED] (WTG)
+{200}{}{::Bate palmas::}
+{201}{}{::Comemora::}
+{202}{}{Mandou bem torrando aqueles filhos da puta do Enclave! Aí, hein!}
+{203}{}{Mandou bem esmagando o Enclave, }
+{204}{}{Parabéns por passar por cima do Enclave, }
+{205}{}{Parabéns por passar por cima do Enclave, }
+
+# 4. FLOAT (ANY) TO [POWER ARMOR] (WTG)
+{215}{}{Ih. Sai da frente.}
+{216}{}{Só de olhar pra ele... ela... isso... SEJA LÁ o que for, me dá arrepio.}
+{217}{}{Será que aquele troço tá querendo apagar alguém?}
+{218}{}{É a fúria do inferno em carne e osso. Ahn, debaixo da armadura, quer dizer.}
+{219}{}{Fica longe do caminho daquele troço.}
+{220}{}{Isso é que é cara de perigo...}
+{221}{}{*Glup*}
+{222}{}{Acho que aquele tal de Mr. Roboto tava me escaneando.}
+{223}{}{Acho que aquele tanque ambulante acabou de me dar o olhar da morte. Tô fora.}
+{224}{}{Ouvi dizer que aquele troço despachou três matadores ontem mesmo.}
+
+# 5. FLOAT AND CLICK (FEMALE) TO [MALE, PORN STAR] (WTG)
+{240}{}{Ora, olááá, garanhão.}
+{241}{}{Um garanhão como você precisando de sela? Tô livre amanhã à noite.}
+{242}{}{Que que cê vai fazer mais tarde, marujo?}
+{243}{}{Posso apalpar os teus músculos?}
+{244}{}{Como é que você não desmaia quando fica duro?}
+{245}{}{Quer passar lá em casa pra uma bebida?}
+{246}{}{Quero jantar em cima do teu peito.}
+{247}{}{Precisa de parceira pro teu próximo filme?}
+{248}{}{::Fica olhando pros seus bíceps.::}
+{249}{}{::Bate palmas e assobia::}
+
+# 6. FLOAT (MALE) TO [FEMALE, PORN STAR] (WTG)
+{255}{}{Eita. Olha só aquilo.}
+{256}{}{Cê viu AQUILO?}
+{257}{}{::Faz com a boca, sem som: "caramba".::}
+{258}{}{Eu SABIA que devia ter feito a barba hoje.}
+{259}{}{Vem bater um papo comigo, peitinho de mel.}
+{260}{}{Essas tribais têm uns peitos! Caramba!}
+{261}{}{Olha a comissão de frente daquela tribal.}
+{262}{}{Aquela ali é a potranca principal da minha manada.}
+{263}{}{Eu até tomava banho por aquela mulher.}
+{264}{}{Tua mina de ouro tá bem aqui.}
+{265}{}{Rebola!}
+{266}{}{Arrasa!}
+{267}{}{::Assobia::}
+{268}{}{Essas pernas vão até lá em cima?}
+{269}{}{Ei, linda, cê tem uma língua pra combinar com essa bunda?}
+{270}{}{Cê tem batata frita pra acompanhar esse shake, linda?}
+{271}{}{Quem sabe hoje ela dance.}
+{272}{}{Cê viu o último filme dela? Pegando fogo, cara, PEGANDO FOGO.}
+{273}{}{Licença. Tenho que ir no banheiro e, ahn, pentear o cabelo um segundinho.}
+{274}{}{Queria ser a calcinha dela.}
+{275}{}{Queria ser a roupa de baixo dela.}
+{276}{}{Queria cheirar o short dela.}
+{277}{}{Que gata mais fogosa.}
+{278}{}{Caramba. Tanta curva e eu sem freio.}
+{279}{}{Olha o tamanho daqueles melões!}
+{280}{}{Olha só aquelas begônias!}
+{281}{}{Quero ver mais de perto aqueles olhões castanhos.}
+{282}{}{Caraaaamba.}
+{283}{}{Olha os faróis.}
+{284}{}{Aposto que ela tem problema de coluna.}
+
+# 7. FLOAT AND CLICK (ANY) TO [MALE, PRIZEFIGHTER] (WTG)
+{285}{}{Cê não parece tão durão, Sr. Lutador.}
+{286}{}{Tenho 20 fichas apostadas em você!}
+{287}{}{Ei, fera! A última luta foi demais!}
+{288}{}{Te vi lutar no ringue. Que gancho de direita danado de bom cê tem.}
+{289}{}{Vai entregar a luta? Tenho 30 fichas apostadas em você.}
+{290}{}{Quanto cê pega no supino?}
+{291}{}{Onde cê malha?}
+{292}{}{Cuidado com o Masticator. Ele tem gosto por orelha.}
+{293}{}{Eu te pagava uma bebida se não tivesse torrado todo o meu dinheiro apostando no teu adversário.}
+{294}{}{Cê não parece tão durona, Sra. Gancho de Esquerda.}
+{295}{}{Posso ver o teu abdômen contraído?}
+
+# 8. FLOAT (ANY) TO [MADE MAN] (WTG)
+{300}{}{Fica longe do caminho daquele homem.}
+{301}{}{Acho que ele tava olhando pra mim.}
+{302}{}{Acho que ele acabou de me dar o olhar da morte. Tô fora.}
+{303}{}{Ouvi dizer que ele derrubou três matadores ontem mesmo.}
+{304}{}{Só de olhar pra ele, me dá arrepio.}
+{305}{}{Será que ele tá querendo apagar alguém?}
+{306}{}{Ih. Sai da frente.}
+{307}{}{É a fúria do inferno em carne e osso.}
+{308}{}{Isso é que é cara de perigo...}
+{309}{}{*Glup*}
+{310}{}{A La Femme Nikita e mais um pouco.}
+{311}{}{Só de olhar pra ela, me dá arrepio.}
+{312}{}{Será que ela tá querendo apagar alguém?}
+{313}{}{Acho que ela tava olhando pra mim.}
+{314}{}{Acho que ela acabou de me dar o olhar da morte. Tô fora.}
+{315}{}{Ouvi dizer que ela derrubou três matadores ontem mesmo.}
+{316}{}{Que bunda! Ahn, da pesada, quer dizer.}
+
+# 9. FLOAT (ANY) TO [SLAVER] (WTG)
+{320}{}{Que que tá acontecendo com tanto escravagista por aqui ultimamente?}
+{321}{}{Nunca vi aquele escravagista por aqui...}
+{322}{}{Será que o escravagista tá indo pros Stables...}
+{323}{}{Será que aquele escravagista tem mercadoria...}
+{324}{}{Indo pros Stables, escravagista?}
+{325}{}{MAIS UM escravagista. O Mordino deve ter descoberto uma mina de ouro em algum lugar...}
+{326}{}{Escravagista tem passagem marcada pra Golgotha.}
+{327}{}{Aquele fedor de Golgotha tava desgraçado ontem à noite...}
+{328}{}{Escravagistas de merda...}
+{329}{}{Que azar do cão...}
+{330}{}{Ouvi dizer que chegou uma safra nova de escravos.}
+{331}{}{Safra nova de escravos no puteiro.}
+{332}{}{Conjunction, Junction.}
+{333}{}{Tô faturando.}
+{334}{}{Às vezes, bebida demais não é o bastante.}
+{335}{}{Trapaceiros malditos nos cassinos...}
+{336}{}{Ótimo, mais um apostador pé-rapado.}
+{337}{}{A casa tava contra mim.}
+{338}{}{A sorte tá contra mim.}
+{339}{}{Ainda bem que botaram aquele cara no potro de tortura...}
+{340}{}{Fedorento imundo...}
+{341}{}{Escravagista andando por aí como se fosse dono do lugar...}
+{342}{}{Que a Casa tenha piedade de mim.}
+{343}{}{Azar, vento ruim, tempos ruins, tempos ruins...}
+{344}{}{Reno tá esquentando, hora de picar a mula.}
+{345}{}{Aquela filha do Bishop tá fora de controle.}
+{346}{}{Se a Liga da Temperança me der mais um sermão...}
+{347}{}{Vi o Tully desmaiado na sarjeta de novo.}
+{348}{}{Lixo de sarjeta do Den maldito.}
+{349}{}{Tenho que sair desta cidade.}
+{350}{}{Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO.}
+{351}{}{Eu TENTEI largar, mas...}
+{352}{}{Escravagista que se cuide nesta cidade...}
+{353}{}{Odeio esta cidade desgraçada.}
+{354}{}{Tô nesta cidade há tempo demais.}
+{355}{}{Esta cidade é ótima... tirando os turistas.}
+{356}{}{Esta cidade é ótima... tirando os escravagistas.}
+{357}{}{Esta cidade é ótima... tirando os cafetões e as putas.}
+
+# 10. FLOAT AND CLICK (ANY) TO [COMPANION: ROBOBRAIN] (WTG)
+{365}{}{Isso aí é algum caça-níquel te seguindo?}
+{366}{}{Isso é um robô-caça-níquel?}
+{367}{}{O teu robô faz truques? Ahn... truques de mágica, quer dizer.}
+
+# 11. FLOAT (ANY) TO [COMPANION: MARCUS] (WTG)
+{375}{}{Me diz que aquilo não é um mutante.}
+{376}{}{Aquilo é um mutante?}
+{377}{}{Puta que pariu. Mutantes em New Reno. Só pode ser encrenca.}
+{378}{}{Aquele mutante é um baita filho da mãe.}
+{379}{}{Amante de mutante imundo...}
+
+# 12. FLOAT (ANY) TO [COMPANION: BONE-NOSE] OR MALE TOWNSPERSON REACTION TO [COMPANION = FEMALE SPOUSE] (WTG)
+{385}{}{Teu amigo tem um osso no nariz.}
+{386}{}{Todo mundo do teu bandinho enfia um osso no nariz pra provar o valor?}
+{387}{}{Aquele sujeito contigo é da tribo "enfia-um-osso-na-fuça"?}
+{388}{}{Aquele sujeito com o osso no nariz é a prova de que tribal nunca vai ser civilizado.}
+{389}{}{Aquele sujeito tem um osso no nariz?}
+{390}{}{Aquele sujeito tem um osso no nariz do tamanho do meu braço. Jesus Cristo.}
+{391}{}{Não quero nem saber como aquele teu amigo arrumou o osso no nariz.}
+{392}{}{Ótimo. É um daqueles tribais caipiras.}
+{393}{}{Quantos tribais vão aparecer nesta cidade?}
+{394}{}{Mais um primata.}
+{395}{}{O moleque tem passagem marcada pra Golgotha.}
+{396}{}{Aquele fedor de Golgotha tava desgraçado ontem à noite...}
+{397}{}{Turistas de merda.}
+{398}{}{Que azar do cão...}
+{399}{}{Ouvi dizer que chegou uma safra nova de escravos.}
+{400}{}{Conjunction, Junction.}
+{401}{}{Tô faturando.}
+{402}{}{Às vezes, bebida demais não é o bastante.}
+{403}{}{Trapaceiros malditos nos cassinos...}
+{404}{}{A casa tava contra mim.}
+{405}{}{A sorte tá contra mim.}
+{406}{}{Ainda bem que botaram aquele cara no potro de tortura...}
+{407}{}{Fedorento imundo...}
+{408}{}{Que a Casa tenha piedade de mim.}
+{409}{}{Azar, vento ruim, tempos ruins, tempos ruins...}
+{410}{}{Reno tá esquentando, hora de picar a mula.}
+{411}{}{Aquela filha do Bishop tá fora de controle.}
+{412}{}{Se a Liga da Temperança me der mais um sermão...}
+{413}{}{Vi o Tully desmaiado na sarjeta de novo.}
+{414}{}{Gente de fora maldita.}
+{415}{}{Tá na cara que não é daqui.}
+{416}{}{Tenho que sair desta cidade.}
+{417}{}{Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO.}
+{418}{}{Eu TENTEI largar, mas...}
+{419}{}{Por que se arriscar a invadir um garimpo desses?}
+{420}{}{Odeio esta cidade desgraçada.}
+{421}{}{Tô nesta cidade há tempo demais.}
+{422}{}{Esta cidade é ótima... tirando os turistas.}
+{423}{}{Esta cidade é ótima... tirando os escravagistas.}
+{424}{}{Esta cidade é ótima... tirando os cafetões e as putas.}
+{425}{}{Tá vendendo essa tua mulher?}
+{426}{}{Quanto quer por essa mulher que tá contigo?}
+{427}{}{Essa mulher que tá contigo é bonita que só.}
+{428}{}{Essa tua mulher sabe cozinhar? Se sabe, eu fico com ela.}
+{429}{}{Quanto quer pelo rabo de saia que tá contigo?}
+{430}{}{Olha o novo dono do pedaço.}
+{431}{}{Hoje à noiiite eu vou me dar bem!}
+{432}{}{A Sra. Bishop tem uma bunda gostosa que só.}
+
+# 13. FLOAT [NO REP] (WTG)
+{450}{}{A Sra. Bishop tem uma bunda gostosa que só.}
+{451}{}{Se a Liga da Temperança me der mais um sermão...}
+{452}{}{Ótimo. É um daqueles tribais caipiras.}
+{453}{}{Quantos tribais vão aparecer nesta cidade?}
+{454}{}{Mais um primata.}
+{455}{}{Tribal tem passagem marcada pra Golgotha.}
+{456}{}{Aquele fedor de Golgotha tava desgraçado ontem à noite...}
+{457}{}{Não acha a própria bunda numa tempestade de areia...}
+{458}{}{Turistas de merda.}
+{459}{}{Que azar do cão...}
+{460}{}{Ouvi dizer que chegou uma safra nova de escravos.}
+{461}{}{Conjunction, Junction.}
+{462}{}{Tô faturando.}
+{463}{}{Às vezes, bebida demais não é o bastante.}
+{464}{}{Trapaceiros malditos nos cassinos...}
+{465}{}{Ótimo, mais um apostador pé-rapado.}
+{466}{}{A casa tava contra mim.}
+{467}{}{A sorte tá contra mim.}
+{468}{}{Ainda bem que botaram aquele cara no potro de tortura...}
+{469}{}{Fedorento imundo...}
+{470}{}{Que a Casa tenha piedade de mim.}
+{471}{}{Azar, vento ruim, tempos ruins, tempos ruins...}
+{472}{}{Reno tá esquentando, hora de picar a mula.}
+{473}{}{Aquela filha do Bishop tá fora de controle.}
+{474}{}{Vi o Tully desmaiado na sarjeta de novo.}
+{475}{}{Gente de fora maldita.}
+{476}{}{Tá na cara que não é daqui.}
+{477}{}{Tenho que sair desta cidade.}
+{478}{}{Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO.}
+{479}{}{Eu TENTEI largar, mas...}
+{480}{}{Por que se arriscar a invadir um garimpo desses?}
+{481}{}{Odeio esta cidade desgraçada.}
+{482}{}{Tô nesta cidade há tempo demais.}
+{483}{}{Esta cidade é ótima... tirando os turistas.}
+{484}{}{Esta cidade é ótima... tirando os escravagistas.}
+{485}{}{Esta cidade é ótima... tirando os cafetões e as putas.}
+{486}{}{Acho que vou pro centro, ver se tem homem novo na cidade...}
+{487}{}{Se a Liga da Temperança me der mais um sermão...}
+
+# 14. CLICK (ANY) TO [FLAG: ENCLAVE DESTROYED] (WTG)
+{490}{}{Mandou bem torrando aqueles filhos da puta do Enclave! Aí, hein!}
+{491}{}{Eu sempre soube que o Presidente queria matar todo mundo.}
+{492}{}{O Presidente tava vivo? Quando foi a última eleição?}
+{493}{}{Mandou bem esmagando o Enclave, }
+{494}{}{O Enclave nunca mexeu comigo, mas que bom que sumiu.}
+{495}{}{Não acredito que o Enclave ainda tava lutando a guerra depois desse tempo todo. Idiotas.}
+{496}{}{Senti uma grande perturbação... como se cem filhos da puta malignos numa plataforma de petróleo gritassem de terror de repente e fossem silenciados de repente. Estranho.}
+{497}{}{Parabéns por passar por cima do Enclave, }
+{498}{}{Este jogo foi trazido até você pela letra Z.}
+{499}{}{Sentimos falta do Tim Cain. Ele fazia um pão maravilhoso. Depois dava palmada na gente que nem em criancinha.}
+{500}{}{É, é, eu também sou o Avatar.}
+{501}{}{New Reno foi projetada por Chris Avellone e Tom French. Dizem os boatos que os dois vão se casar em breve.}
+{502}{}{O Feargus fez aquela cara de bravo quando viu quantas mensagens flutuantes eu tenho.}
+{503}{}{Sua pontuação é 192 de 208. Você devia mesmo ter usado o dedão mutante no Horrigan.}
+
+# 15. CLICK (ANY) TO [POWER ARMOR) (WTG)
+{510}{}{Tá procurando o teu irmão Robby? Sabe, o Robô? Ah, deixa pra lá.}
+{511}{}{Desculpa, tava no teu caminho? Vou sair da cidade.}
+{512}{}{Desculpa, tava respirando o teu ar? Vou parar.}
+{513}{}{::Bate na armadura:: Tem alguém aí dentro?}
+{514}{}{"Perigo, Will Robinson! Perigo, Will Robinson!" Heh-heh. Ahn... é só uma piada.}
+{515}{}{Armadura maaaneira. Tem ar-condicionado?}
+{516}{}{Não esquenta aí dentro, não?}
+{517}{}{Perdeu o coração, homem de lata?}
+{518}{}{Ahn, olá, senhor... senhora... seja lá o que for.}
+{519}{}{Algum problema, senhor... senhora... ahn, seja lá o que for?}
+{520}{}{Cê é algum fliperama ambulante de último tipo?}
+{521}{}{Cê é um daqueles consoles novos que tão saindo?}
+{522}{}{Não, NÃO vou lubrificar as tuas juntas.}
+{523}{}{Cê parece que tava indo pra um daqueles jogos de robô de batalha pra PC e se perdeu.}
+{524}{}{É, é, "clanc-vrrr-clanc" pra você também.}
+{525}{}{Se cê acha que essa armadura me intimida, acertou.}
+
+# 16. CLICK (MALE) TO [FEMALE, PORN STAR] (WTG)
+{540}{}{Tá vendendo?}
+{541}{}{Posso comprar a tua roupa? Tipo, agora mesmo?}
+{542}{}{Eu SABIA que devia ter feito a barba hoje.}
+{543}{}{Vem bater um papo comigo, docinho.}
+{544}{}{Vem, boquinha de mel... caminha comigo.}
+{545}{}{Danadinha ligeira, hein?}
+{546}{}{Eu até tomava banho por você.}
+{547}{}{Tua mina de ouro tá bem aqui.}
+{548}{}{Essas pernas vão até lá em cima?}
+{549}{}{Vai dançar hoje?}
+{550}{}{Licença. Tenho que ir no banheiro e, ahn, pentear o cabelo um segundinho.}
+{551}{}{Queria ser a tua calcinha.}
+{552}{}{Queria cheirar o teu short.}
+{553}{}{Cê é uma gata fogosa.}
+{554}{}{Me joga na parede se eu tiver errado, meu bem, mas cê não tá querendo me beijar?}
+{555}{}{Caramba. Tanta curva e eu sem freio.}
+{556}{}{Sabe o que ia ficar bem em você? Eu.}
+{557}{}{A tua calcinha pode não ser a melhor coisa do mundo, mas tá bem perto.}
+{558}{}{Que melões!}
+{559}{}{Belas begônias!}
+{560}{}{Esses teus faróis vão me cegar.}
+{561}{}{Tá com problema de coluna?}
+
+# 17. CLICK (ANY) TO [MALE, MADE MAN) (WTG)
+{580}{}{Olá, senhor. Como vai?}
+{581}{}{Algum problema, senhor?}
+{582}{}{Desculpa, tava no teu caminho? Vou sair da cidade.}
+{583}{}{Desculpa, tava respirando o teu ar? Vou parar.}
+{584}{}{Manda lembranças pro teu chefe.}
+{585}{}{Olha, por favor... não quero encrenca.}
+{586}{}{Olá, senhora. Como vai?}
+{587}{}{Algum problema, senhora?}
+
+# 18. CLICK (ANY) TO [SLAVER] (WTG)
+{600}{}{Que que tá acontecendo com tanto escravagista por aqui ultimamente?}
+{601}{}{Nunca te vi por aqui...}
+{602}{}{Se cê quer vender escravo, tenta os Mordinos.}
+{603}{}{Indo pros Stables? É lá que guardam a maioria dos escravos.}
+{604}{}{Me mostra a tua mercadoria.}
+{605}{}{Se cê quer vender escravo, fala com os Mordinos.}
+{606}{}{Odeio esta cidade desgraçada.}
+{607}{}{Tô nesta cidade há tempo demais.}
+{608}{}{Esta cidade é ótima... tirando os turistas.}
+{609}{}{Esta cidade é ótima... tirando os escravagistas.}
+{610}{}{Esta cidade é ótima... tirando os cafetões e as putas.}
+{611}{}{Ouvi dizer que tão testando narco em escravo ao norte de New Reno.}
+{612}{}{Golgotha fica ao sul de Reno, no deserto.}
+{613}{}{Posso ser pobre, mas não de espírito.}
+{614}{}{Não sou pobre, só tenho um azar desgraçado.}
+{615}{}{Aquele fedor de Golgotha tava desgraçado ontem à noite...}
+{616}{}{Porra! Olha, eu tava 53 fichas no lucro, aí...}
+{617}{}{Melhor tomar cuidado por estas bandas, ou cê vai parar em Golgotha.}
+{618}{}{New Reno não seria um lugar ruim se não fosse por essa turistada de merda.}
+{619}{}{Conjunction, Junction.}
+{620}{}{Tô faturando.}
+{621}{}{Às vezes, bebida demais não é o bastante.}
+{622}{}{Trapaceiros malditos nos cassinos...}
+{623}{}{Pé-rapado é quem chega na cidade e aposta só uma ou duas fichas nas mesas.}
+{624}{}{A casa tava contra mim.}
+{625}{}{A sorte tá contra mim.}
+{626}{}{Ainda bem que botaram aquele cara no potro de tortura...}
+{627}{}{Fedorento imundo...}
+{628}{}{Que que você quer?}
+{629}{}{Azar, vento ruim, tempos ruins, tempos ruins...}
+{630}{}{Reno tá esquentando, hora de picar a mula.}
+{631}{}{Aquela filha do Bishop tá fora de controle.}
+{632}{}{Se a Liga da Temperança me der mais um sermão...}
+{633}{}{Vi o Tully desmaiado na sarjeta de novo.}
+{634}{}{Tenho que sair desta cidade.}
+{635}{}{Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO.}
+{636}{}{Eu TENTEI largar, mas...}
+{637}{}{Para de me encher.}
+{638}{}{Olha, não tenho tempo pra falar com você agora.}
+
+# 19. CLICK (ANY) TO [COMPANION: BONE-NOSE] OR MALE TOWNSPERSON TO (COMPANION: SPOUSE = FEMALE) (WTG)
+{650}{}{Teu amigo tem um osso no nariz.}
+{651}{}{Todo mundo do teu bandinho enfia um osso no nariz pra provar o valor?}
+{652}{}{Aquele sujeito contigo é da tribo "enfia-um-osso-na-fuça"?}
+{653}{}{Aquele sujeito com o osso no nariz é a prova de que tribal nunca vai ser civilizado.}
+{654}{}{Aquele sujeito tem um osso no nariz?}
+{655}{}{Aquele sujeito tem um osso no nariz do tamanho do meu braço. Jesus Cristo.}
+{656}{}{Não quero nem saber como aquele teu amigo arrumou o osso no nariz.}
+{657}{}{Odeio esta cidade desgraçada.}
+{658}{}{Tô nesta cidade há tempo demais.}
+{659}{}{Esta cidade é ótima... tirando os turistas.}
+{660}{}{Esta cidade é ótima... tirando os escravagistas.}
+{661}{}{Esta cidade é ótima... tirando os cafetões e as putas.}
+{662}{}{Ouvi dizer que tão testando narco em escravo ao norte de New Reno.}
+{663}{}{Golgotha fica ao sul de Reno, no deserto.}
+{664}{}{Posso ser pobre, mas não de espírito.}
+{665}{}{Não sou pobre, só tenho um azar desgraçado.}
+{666}{}{Aquele fedor de Golgotha tava desgraçado ontem à noite...}
+{667}{}{Porra! Olha, eu tava 53 fichas no lucro, aí...}
+{668}{}{Melhor tomar cuidado por estas bandas, ou cê vai parar em Golgotha.}
+{669}{}{New Reno não seria um lugar ruim se não fosse por essa turistada de merda.}
+{670}{}{Conjunction, Junction.}
+{671}{}{Tô faturando.}
+{672}{}{Às vezes, bebida demais não é o bastante.}
+{673}{}{Trapaceiros malditos nos cassinos...}
+{674}{}{Pé-rapado é quem chega na cidade e aposta só uma ou duas fichas nas mesas.}
+{675}{}{A casa tava contra mim.}
+{676}{}{A sorte tá contra mim.}
+{677}{}{Ainda bem que botaram aquele cara no potro de tortura...}
+{678}{}{Fedorento imundo...}
+{679}{}{Que que você quer?}
+{680}{}{Azar, vento ruim, tempos ruins, tempos ruins...}
+{681}{}{Reno tá esquentando, hora de picar a mula.}
+{682}{}{Aquela filha do Bishop tá fora de controle.}
+{683}{}{Se a Liga da Temperança me der mais um sermão...}
+{684}{}{Vi o Tully desmaiado na sarjeta de novo.}
+{685}{}{Tenho que sair desta cidade.}
+{686}{}{Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO.}
+{687}{}{Eu TENTEI largar, mas...}
+{688}{}{Para de me encher.}
+{689}{}{Olha, não tenho tempo pra falar com você agora.}
+{690}{}{Ela é a tua "esposa", é? Pode me emprestar por uma ou duas horas?}
+{691}{}{Quer trocar de esposa um tempinho?}
+{692}{}{Tá vendendo essa tua mulher?}
+{693}{}{Quanto quer por essa mulher que tá contigo?}
+{694}{}{Essa mulher que tá contigo é bonita que só.}
+{695}{}{Essa tua mulher sabe cozinhar? Se sabe, eu fico com ela.}
+{696}{}{Quanto quer pelo rabo de saia que tá contigo?}
+{697}{}{A Sra. Bishop tem uma bunda gostosa que só.}
+
+# 20. CLICK (ANY) TO [NO REP] (WTG)
+{700}{}{Hoje à noiiite eu vou me dar bem!}
+{701}{}{Achar uma puta, me divertir um pouco.}
+{702}{}{A Sra. Bishop tem uma bunda gostosa que só.}
+{703}{}{Ouvi dizer que tão testando narco em escravo ao norte de New Reno.}
+{704}{}{Golgotha fica ao sul de Reno, no deserto.}
+{705}{}{Posso ser pobre, mas não de espírito.}
+{706}{}{Não sou pobre, só tenho um azar desgraçado.}
+{707}{}{Quantos tribais vão aparecer nesta cidade?}
+{708}{}{Fala pro resto da tua tribo ficar em casa.}
+{709}{}{Mais um primata? Vocês tribais procriam que nem louva-a-deus.}
+{710}{}{Aquele fedor de Golgotha tava desgraçado ontem à noite...}
+{711}{}{Porra! Olha, eu tava 53 fichas no lucro, aí...}
+{712}{}{Melhor tomar cuidado por estas bandas, ou cê vai parar em Golgotha.}
+{713}{}{New Reno não seria um lugar ruim se não fosse por essa turistada de merda.}
+{714}{}{Ouvi dizer que chegou uma safra nova de escravos.}
+{715}{}{Safra nova de escravos no puteiro.}
+{716}{}{Conjunction, Junction.}
+{717}{}{Tô faturando.}
+{718}{}{Às vezes, bebida demais não é o bastante.}
+{719}{}{Trapaceiros malditos nos cassinos...}
+{720}{}{Pé-rapado é quem chega na cidade e aposta só uma ou duas fichas nas mesas.}
+{721}{}{A casa tava contra mim.}
+{722}{}{A sorte tá contra mim.}
+{723}{}{Ainda bem que botaram aquele cara no potro de tortura...}
+{724}{}{Fedorento imundo...}
+{725}{}{Que que você quer?}
+{726}{}{Azar, vento ruim, tempos ruins, tempos ruins...}
+{727}{}{Reno tá esquentando, hora de picar a mula.}
+{728}{}{Aquela filha do Bishop tá fora de controle.}
+{729}{}{Se a Liga da Temperança me der mais um sermão...}
+{730}{}{Vi o Tully desmaiado na sarjeta de novo.}
+{731}{}{Tenho que sair desta cidade.}
+{732}{}{Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO.}
+{733}{}{Eu TENTEI largar, mas...}
+{734}{}{Para de me encher.}
+{735}{}{Olha, não tenho tempo pra falar com você agora.}
+{736}{}{Acho que vou pro centro, ver se tem homem novo na cidade...}
+{737}{}{Ainda bem que botaram aquele babaca no potro de tortura...}
+
+# endlines
+{1203}{}{!}
+{1204}{}{! Cê é foda! FODA!}
+{1205}{}{! Cê é DEMAIS!}
+{1493}{}{!}
+{1497}{}{! Cê é foda! FODA!}

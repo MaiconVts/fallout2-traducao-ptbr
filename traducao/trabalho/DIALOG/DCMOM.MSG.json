@@ -1,0 +1,796 @@
+{
+ "arquivo": "DIALOG/DCMOM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a kindly-looking older woman.",
+   "pt": "Você vê uma senhora de ar bondoso."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see Mom, busily cooking and cleaning.",
+   "pt": "Você vê Mamãe, ocupada cozinhando e limpando."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see a robust older woman, with a cheerful smile on her face.",
+   "pt": "Você vê uma senhora robusta, com um sorriso alegre no rosto."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "Hello there, I'm Mom. I haven't seen you around here before.",
+   "pt": "Olá, eu sou a Mamãe. Nunca vi você por aqui antes."
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "Hello again. What can Mom do for you?",
+   "pt": "Olá de novo. O que a Mamãe pode fazer por você?"
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "Me .",
+   "pt": "Eu ."
+  },
+  {
+   "i": 6,
+   "n": 203,
+   "som": "",
+   "en": "Mmmm. Ook? Bye bye Mommy.",
+   "pt": "Hummm. Uk? Tchau tchau Mamãe."
+  },
+  {
+   "i": 7,
+   "n": 220,
+   "som": "",
+   "en": "You already half-ate me out of house and home. Why dontcha find someplace else to hang out for a while? You've eaten here enough today.",
+   "pt": "Você já quase comeu tudo o que eu tinha em casa. Por que não arruma outro lugar pra ficar um pouco? Já comeu demais aqui por hoje."
+  },
+  {
+   "i": 8,
+   "n": 221,
+   "som": "",
+   "en": "Well.",
+   "pt": "Olha."
+  },
+  {
+   "i": 9,
+   "n": 222,
+   "som": "",
+   "en": " you sure do look as though you're a might confused. I hate to see a critter suffer. Want something to eat?",
+   "pt": " você está com uma cara bem perdida. Detesto ver uma criatura sofrer. Quer comer alguma coisa?"
+  },
+  {
+   "i": 10,
+   "n": 223,
+   "som": "",
+   "en": "Me full. Mom food good. Bye Mom.",
+   "pt": "Eu cheio. Comida de Mamãe boa. Tchau Mamãe."
+  },
+  {
+   "i": 11,
+   "n": 224,
+   "som": "",
+   "en": "Me pay?",
+   "pt": "Eu pagar?"
+  },
+  {
+   "i": 12,
+   "n": 225,
+   "som": "",
+   "en": "Me go. Bye Mom.",
+   "pt": "Eu ir. Tchau Mamãe."
+  },
+  {
+   "i": 13,
+   "n": 240,
+   "som": "",
+   "en": "Well, OK. Whatcha got? (Mom reaches for your purse)",
+   "pt": "Bom, tá. O que você tem aí? (Mamãe estende a mão para a sua bolsa)"
+  },
+  {
+   "i": 14,
+   "n": 241,
+   "som": "",
+   "en": "Mom? (you hold out your purse)",
+   "pt": "Mamãe? (você estende a bolsa)"
+  },
+  {
+   "i": 15,
+   "n": 242,
+   "som": "",
+   "en": "No! Me go. Bye Mommy.",
+   "pt": "Não! Eu ir. Tchau Mamãe."
+  },
+  {
+   "i": 16,
+   "n": 250,
+   "som": "",
+   "en": "No, not really. I'm sorry. We just have rat-pie, rat-loaf, and spaghetti.",
+   "pt": "Na verdade, não. Sinto muito. Só temos torta de rato, bolo de carne de rato e espaguete."
+  },
+  {
+   "i": 17,
+   "n": 251,
+   "som": "",
+   "en": "What'll it be this time around?",
+   "pt": "O que vai ser desta vez?"
+  },
+  {
+   "i": 18,
+   "n": 252,
+   "som": "",
+   "en": "Uh, could I get something without so much rat in it?",
+   "pt": "Hã, será que dá pra pegar algo com menos rato?"
+  },
+  {
+   "i": 19,
+   "n": 253,
+   "som": "",
+   "en": "I guess I'll have the rat-loaf.",
+   "pt": "Acho que vou querer o bolo de carne de rato."
+  },
+  {
+   "i": 20,
+   "n": 254,
+   "som": "",
+   "en": "I guess I'll have the rat-pie.",
+   "pt": "Acho que vou querer a torta de rato."
+  },
+  {
+   "i": 21,
+   "n": 270,
+   "som": "",
+   "en": "You could have the spaghetti. It doesn't have too much rat in it - just the sauce, that's all.",
+   "pt": "Pode pegar o espaguete. Não tem muito rato - só no molho, só isso."
+  },
+  {
+   "i": 22,
+   "n": 271,
+   "som": "",
+   "en": "Well, OK, I guess I'll have the spaghetti with rat-sauce.",
+   "pt": "Bom, tá, acho que vou querer o espaguete com molho de rato."
+  },
+  {
+   "i": 23,
+   "n": 280,
+   "som": "",
+   "en": "I'll get you a nice helping right away. That'll be $10.",
+   "pt": "Já vou trazer um prato caprichado. São $10."
+  },
+  {
+   "i": 24,
+   "n": 281,
+   "som": "",
+   "en": "I don't have enough money right now. Let me ask you a question instead.",
+   "pt": "Não tenho dinheiro suficiente agora. Deixa eu fazer uma pergunta em vez disso."
+  },
+  {
+   "i": 25,
+   "n": 282,
+   "som": "",
+   "en": "$10 for rat? You've got to be crazy. Heck, around the village we charge much more for a nice juicy one. That's a deal.",
+   "pt": "$10 por rato? Você só pode estar maluca. Ora, lá na aldeia a gente cobra bem mais por um bem suculento. Negócio fechado."
+  },
+  {
+   "i": 26,
+   "n": 283,
+   "som": "",
+   "en": "Well, OK. Here's your money.",
+   "pt": "Bom, tá. Aqui está o dinheiro."
+  },
+  {
+   "i": 27,
+   "n": 284,
+   "som": "",
+   "en": "I think I've changed my mind. Let me ask you a question instead.",
+   "pt": "Acho que mudei de ideia. Deixa eu fazer uma pergunta em vez disso."
+  },
+  {
+   "i": 28,
+   "n": 285,
+   "som": "",
+   "en": "I think I'll come back later. Goodbye.",
+   "pt": "Acho que volto mais tarde. Tchau."
+  },
+  {
+   "i": 29,
+   "n": 300,
+   "som": "",
+   "en": "You have quite an appetite there. I love to see a healthy eater. Will that do it for you?",
+   "pt": "Que apetite, hein. Adoro ver quem come com vontade. Isso basta pra você?"
+  },
+  {
+   "i": 30,
+   "n": 301,
+   "som": "",
+   "en": "Not a chance, Mom. I want seconds.",
+   "pt": "De jeito nenhum, Mamãe. Quero repetir."
+  },
+  {
+   "i": 31,
+   "n": 302,
+   "som": "",
+   "en": "Sure will. Let me ask you something, Mom.",
+   "pt": "Basta sim. Deixa eu perguntar uma coisa, Mamãe."
+  },
+  {
+   "i": 32,
+   "n": 303,
+   "som": "",
+   "en": "That's it for now. Goodbye, Mom.",
+   "pt": "Por enquanto é só. Tchau, Mamãe."
+  },
+  {
+   "i": 33,
+   "n": 320,
+   "som": "",
+   "en": "Well, I sure need someone to deliver a meal to Smitty. He's just west of here at the junkyard. Will you do it for me? I'll give you a free meal if you do.",
+   "pt": "Bom, estou precisando de alguém pra levar uma refeição pro Smitty. Ele fica logo a oeste daqui, no ferro-velho. Faz isso pra mim? Te dou uma refeição de graça se fizer."
+  },
+  {
+   "i": 34,
+   "n": 321,
+   "som": "",
+   "en": "Sure, I don't mind.",
+   "pt": "Claro, sem problema."
+  },
+  {
+   "i": 35,
+   "n": 322,
+   "som": "",
+   "en": "Let me think about it. In the meantime, let me ask you about something else.",
+   "pt": "Deixa eu pensar. Enquanto isso, deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 36,
+   "n": 323,
+   "som": "",
+   "en": "Uh, sorry, Mom. I can't. Goodbye.",
+   "pt": "Hã, desculpa, Mamãe. Não posso. Tchau."
+  },
+  {
+   "i": 37,
+   "n": 340,
+   "som": "",
+   "en": "You're in luck. We're having radscorpion stew.",
+   "pt": "Você está com sorte. Temos ensopado de radscorpion."
+  },
+  {
+   "i": 38,
+   "n": 341,
+   "som": "",
+   "en": "We're having braised pig-rat.",
+   "pt": "Temos pig rat na panela."
+  },
+  {
+   "i": 39,
+   "n": 342,
+   "som": "",
+   "en": "We're serving steamed radscorpion tails in drawn butter.",
+   "pt": "Estamos servindo caudas de radscorpion no vapor com manteiga derretida."
+  },
+  {
+   "i": 40,
+   "n": 343,
+   "som": "",
+   "en": "Cabbage soup is all I've got right now.",
+   "pt": "Sopa de repolho é só o que tenho agora."
+  },
+  {
+   "i": 41,
+   "n": 344,
+   "som": "",
+   "en": "Fresh brahmin fries!",
+   "pt": "Batata frita de brahmin fresquinha!"
+  },
+  {
+   "i": 42,
+   "n": 345,
+   "som": "",
+   "en": "Pipin' hot gecko pie, comin' up.",
+   "pt": "Torta de lagartixa pelando, saindo agora."
+  },
+  {
+   "i": 43,
+   "n": 346,
+   "som": "",
+   "en": "Flank steak.",
+   "pt": "Bife de fraldinha."
+  },
+  {
+   "i": 44,
+   "n": 347,
+   "som": "",
+   "en": "Well-marbled molerat.",
+   "pt": "Rato-toupeira bem marmorizado."
+  },
+  {
+   "i": 45,
+   "n": 348,
+   "som": "",
+   "en": "Fricasseed floater.",
+   "pt": "Fricassê de Flutuador."
+  },
+  {
+   "i": 46,
+   "n": 349,
+   "som": "",
+   "en": "Filet mignon.",
+   "pt": "Filé mignon."
+  },
+  {
+   "i": 47,
+   "n": 350,
+   "som": "",
+   "en": "Medallions of grilled gecko.",
+   "pt": "Medalhões de lagartixa grelhada."
+  },
+  {
+   "i": 48,
+   "n": 351,
+   "som": "",
+   "en": "Mantis marsala.",
+   "pt": "Louva-a-deus ao marsala."
+  },
+  {
+   "i": 49,
+   "n": 352,
+   "som": "",
+   "en": "Molerat manicotti.",
+   "pt": "Manicotti de rato-toupeira."
+  },
+  {
+   "i": 50,
+   "n": 353,
+   "som": "",
+   "en": "Brahmin en brochette.",
+   "pt": "Espetinho de brahmin."
+  },
+  {
+   "i": 51,
+   "n": 354,
+   "som": "",
+   "en": "Radscorpion en croute.",
+   "pt": "Radscorpion em crosta."
+  },
+  {
+   "i": 52,
+   "n": 355,
+   "som": "",
+   "en": "It's Smeat!",
+   "pt": "É Smeat!"
+  },
+  {
+   "i": 53,
+   "n": 356,
+   "som": "",
+   "en": "Uh, I'm not sure, but it tastes like chicken.",
+   "pt": "Hã, não tenho certeza, mas tem gosto de frango."
+  },
+  {
+   "i": 54,
+   "n": 357,
+   "som": "",
+   "en": "Centaur chops, my specialty.",
+   "pt": "Costeletas de Centauro, minha especialidade."
+  },
+  {
+   "i": 55,
+   "n": 358,
+   "som": "",
+   "en": "It's a surprise.",
+   "pt": "É surpresa."
+  },
+  {
+   "i": 56,
+   "n": 359,
+   "som": "",
+   "en": "I can't give away my secret recipes!",
+   "pt": "Não posso entregar minhas receitas secretas!"
+  },
+  {
+   "i": 57,
+   "n": 360,
+   "som": "",
+   "en": "Really?",
+   "pt": "Sério?"
+  },
+  {
+   "i": 58,
+   "n": 375,
+   "som": "",
+   "en": "Here you go. You look half-starved. (Mom hands you a big steaming plate of delicious smelling food.)",
+   "pt": "Aqui está. Você parece estar morrendo de fome. (Mamãe entrega a você um prato enorme e fumegante de comida com um cheiro delicioso.)"
+  },
+  {
+   "i": 59,
+   "n": 376,
+   "som": "",
+   "en": "Tank-u, Mom.",
+   "pt": "Valeu, Mamãe."
+  },
+  {
+   "i": 60,
+   "n": 385,
+   "som": "",
+   "en": "There you go. I knew you'd enjoy that.",
+   "pt": "Aí está. Eu sabia que você ia gostar."
+  },
+  {
+   "i": 61,
+   "n": 386,
+   "som": "",
+   "en": "Mmm, yum yum. Bye, Mom.",
+   "pt": "Hummm, delícia. Tchau, Mamãe."
+  },
+  {
+   "i": 62,
+   "n": 395,
+   "som": "",
+   "en": "Thanks so much. I'd do it myself but there's nobody to watch the place while I'm gone. Here's Smitty's meal. If I didn't have it brought to him I'm sure he'd forget to eat.",
+   "pt": "Muito obrigada. Eu mesma levaria, mas não tem ninguém pra cuidar do lugar enquanto eu estiver fora. Aqui está a refeição do Smitty. Se eu não mandasse levar, com certeza ele esquecia de comer."
+  },
+  {
+   "i": 63,
+   "n": 396,
+   "som": "",
+   "en": "I'll bring it right over to him.",
+   "pt": "Levo direto pra ele."
+  },
+  {
+   "i": 64,
+   "n": 405,
+   "som": "",
+   "en": "I'm so disappointed in you. Poor Smitty had to come get his own meal. Now what do you want?",
+   "pt": "Que decepção com você. O pobre do Smitty teve que vir buscar a própria refeição. Agora, o que você quer?"
+  },
+  {
+   "i": 65,
+   "n": 406,
+   "som": "",
+   "en": "Hello there, my name's Mom and I run this place. Got the best food north of New Reno, too.",
+   "pt": "Olá, meu nome é Mamãe e este lugar é meu. E tem a melhor comida ao norte de New Reno, também."
+  },
+  {
+   "i": 66,
+   "n": 407,
+   "som": "",
+   "en": "What did you want to talk to Mom about?",
+   "pt": "Sobre o que você queria falar com a Mamãe?"
+  },
+  {
+   "i": 67,
+   "n": 408,
+   "som": "",
+   "en": "You're not my mom.",
+   "pt": "Você não é minha mãe."
+  },
+  {
+   "i": 68,
+   "n": 409,
+   "som": "",
+   "en": "Have you heard of a Vault or anyone named Vic?",
+   "pt": "Já ouviu falar de um Refúgio ou de alguém chamado Vic?"
+  },
+  {
+   "i": 69,
+   "n": 410,
+   "som": "",
+   "en": "What's there to do here in town?",
+   "pt": "O que tem pra fazer aqui na cidade?"
+  },
+  {
+   "i": 70,
+   "n": 411,
+   "som": "",
+   "en": "What do you have to eat here?",
+   "pt": "O que você tem pra comer aqui?"
+  },
+  {
+   "i": 71,
+   "n": 425,
+   "som": "",
+   "en": "I know that. But everyone calls me that. Heck, I even treat people like they're my kin - long as you obey my rules that is.",
+   "pt": "Eu sei disso. Mas todo mundo me chama assim. Ora, eu até trato as pessoas como se fossem da família - desde que obedeçam às minhas regras, claro."
+  },
+  {
+   "i": 72,
+   "n": 426,
+   "som": "",
+   "en": "Rules?",
+   "pt": "Regras?"
+  },
+  {
+   "i": 73,
+   "n": 435,
+   "som": "",
+   "en": "That's right. No stealing, no cursing, and no fighting - not in my shop you don't. 'Cause if'n you do, out you'll go. I like things peaceful here.",
+   "pt": "Isso mesmo. Nada de roubar, nada de xingar e nada de brigar - na minha casa, não. Porque se fizer, vai pra rua. Gosto de paz aqui."
+  },
+  {
+   "i": 74,
+   "n": 436,
+   "som": "",
+   "en": "I see. Let me ask you something else.",
+   "pt": "Entendi. Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 75,
+   "n": 437,
+   "som": "",
+   "en": "That makes sense. See you later, Mom.",
+   "pt": "Faz sentido. Até mais, Mamãe."
+  },
+  {
+   "i": 76,
+   "n": 445,
+   "som": "",
+   "en": "Well now, there's a Vault City a ways east of here and a little north. And Vic, hmm, lemme think.",
+   "pt": "Bom, tem uma Vault City um tanto a leste daqui e um pouco ao norte. E o Vic, hmm, deixa eu pensar."
+  },
+  {
+   "i": 77,
+   "n": 446,
+   "som": "",
+   "en": "I sure hope you know where Vic is. He's a trader.",
+   "pt": "Tomara que você saiba onde o Vic está. Ele é comerciante."
+  },
+  {
+   "i": 78,
+   "n": 447,
+   "som": "",
+   "en": "Thanks but that's all I need to know. Bye, Mom.",
+   "pt": "Valeu, mas é só o que eu precisava saber. Tchau, Mamãe."
+  },
+  {
+   "i": 79,
+   "n": 455,
+   "som": "",
+   "en": "Trader Vic? Now that rings a bell. Yes, I think he's being held by Metzger for some reason.",
+   "pt": "O comerciante Vic? Isso me lembra alguma coisa. Sim, acho que o Metzger está mantendo ele preso por algum motivo."
+  },
+  {
+   "i": 80,
+   "n": 456,
+   "som": "",
+   "en": "Who's Metzger and where do I find him?",
+   "pt": "Quem é Metzger e onde eu o encontro?"
+  },
+  {
+   "i": 81,
+   "n": 457,
+   "som": "",
+   "en": "That's great, Mom. Thanks.",
+   "pt": "Que ótimo, Mamãe. Valeu."
+  },
+  {
+   "i": 82,
+   "n": 465,
+   "som": "",
+   "en": "Metzger's the head of the local Slaver's Guild. He's got all kinds of people locked up in his place. It's right up the street, just north of here.",
+   "pt": "O Metzger é o chefe da Guilda dos Escravagistas daqui. Ele tem todo tipo de gente trancada na casa dele. Fica logo ali na rua, ao norte."
+  },
+  {
+   "i": 83,
+   "n": 466,
+   "som": "",
+   "en": "Metzger used to be the head of the local Slaver's Guild. He had all kinds of people locked up in his place. But I don't know now - I heard he's been killed.",
+   "pt": "O Metzger era o chefe da Guilda dos Escravagistas daqui. Ele tinha todo tipo de gente trancada na casa dele. Mas agora não sei - ouvi dizer que foi morto."
+  },
+  {
+   "i": 84,
+   "n": 467,
+   "som": "",
+   "en": "Thanks for the information. Let me ask you something else, Mom.",
+   "pt": "Valeu pela informação. Deixa eu perguntar outra coisa, Mamãe."
+  },
+  {
+   "i": 85,
+   "n": 468,
+   "som": "",
+   "en": "I need to go take care of some business. Thanks, Mom.",
+   "pt": "Preciso resolver uns negócios. Valeu, Mamãe."
+  },
+  {
+   "i": 86,
+   "n": 475,
+   "som": "",
+   "en": "Go on and get that meal to Smitty now.",
+   "pt": "Agora vai levar essa refeição pro Smitty."
+  },
+  {
+   "i": 87,
+   "n": 476,
+   "som": "",
+   "en": "I won't help you out until you keep your word.",
+   "pt": "Não ajudo você enquanto não cumprir sua palavra."
+  },
+  {
+   "i": 88,
+   "n": 477,
+   "som": "",
+   "en": "Hurry up now.",
+   "pt": "Anda logo."
+  },
+  {
+   "i": 89,
+   "n": 478,
+   "som": "",
+   "en": "Go give Smitty his meal. Hurry up.",
+   "pt": "Vai entregar a refeição do Smitty. Anda logo."
+  },
+  {
+   "i": 90,
+   "n": 479,
+   "som": "",
+   "en": "Stop your lollygaging and get that meal to Smitty.",
+   "pt": "Para de enrolar e leva essa refeição pro Smitty."
+  },
+  {
+   "i": 91,
+   "n": 485,
+   "som": "",
+   "en": "That was good work. You must have worked up quite an appetite.\r\n I have a real treat for you as a reward. A combination plate of the best\r\n darn food I have here, just for you.",
+   "pt": "Bom trabalho. Deve ter aberto um baita apetite. Tenho um agrado pra você como recompensa. Um prato misto com a melhor comida que tenho aqui, só pra você."
+  },
+  {
+   "i": 92,
+   "n": 486,
+   "som": "",
+   "en": "That sounds great! Let me at it!",
+   "pt": "Que maravilha! Deixa comigo!"
+  },
+  {
+   "i": 93,
+   "n": 487,
+   "som": "",
+   "en": "Gee, Mom. I don't think I can eat just now, but thanks anyhow. Goodbye.",
+   "pt": "Puxa, Mamãe. Acho que não consigo comer agora, mas valeu mesmo assim. Tchau."
+  },
+  {
+   "i": 94,
+   "n": 500,
+   "som": "",
+   "en": "Hmm, don't know much about that. Someone's probably just having\r\n a little fun, that's all.",
+   "pt": "Hmm, não sei muito sobre isso. Alguém deve estar só se divertindo um pouco, só isso."
+  },
+  {
+   "i": 95,
+   "n": 501,
+   "som": "",
+   "en": "Has it always been haunted?",
+   "pt": "Sempre foi mal-assombrada?"
+  },
+  {
+   "i": 96,
+   "n": 502,
+   "som": "",
+   "en": "Does anyone use that house?",
+   "pt": "Alguém usa essa casa?"
+  },
+  {
+   "i": 97,
+   "n": 503,
+   "som": "",
+   "en": "I agree. Bye.",
+   "pt": "Concordo. Tchau."
+  },
+  {
+   "i": 98,
+   "n": 520,
+   "som": "",
+   "en": "Started about 2 years back. I heard about the moaning and the spirits and all.\r\n Don't believe it myself.",
+   "pt": "Começou há uns 2 anos. Ouvi falar dos gemidos e dos espíritos e tudo. Eu mesma não acredito."
+  },
+  {
+   "i": 99,
+   "n": 521,
+   "som": "",
+   "en": "Two years, huh? Anybody use the place back then?",
+   "pt": "Dois anos, é? Alguém usava o lugar naquela época?"
+  },
+  {
+   "i": 100,
+   "n": 522,
+   "som": "",
+   "en": "Me neither. Thanks.",
+   "pt": "Eu também não. Valeu."
+  },
+  {
+   "i": 101,
+   "n": 540,
+   "som": "",
+   "en": "One of the boys used to sleep there a few years back. Maybe he knows something.",
+   "pt": "Um dos garotos dormia lá uns anos atrás. Talvez ele saiba alguma coisa."
+  },
+  {
+   "i": 102,
+   "n": 541,
+   "som": "",
+   "en": "Who?",
+   "pt": "Quem?"
+  },
+  {
+   "i": 103,
+   "n": 542,
+   "som": "",
+   "en": "Probably not. Bye.",
+   "pt": "Provavelmente não. Tchau."
+  },
+  {
+   "i": 104,
+   "n": 560,
+   "som": "",
+   "en": "He used to come by and try to pawn stuff. Jewelry mostly. I remember\r\n a little gold locket he kept for himself.",
+   "pt": "Ele costumava passar por aqui tentando penhorar coisas. Joia, na maioria. Lembro de um medalhãozinho de ouro que ele guardou pra si."
+  },
+  {
+   "i": 105,
+   "n": 561,
+   "som": "",
+   "en": "Do you remember his name?",
+   "pt": "Você lembra o nome dele?"
+  },
+  {
+   "i": 106,
+   "n": 562,
+   "som": "",
+   "en": "Locket? Strange. Who was it?",
+   "pt": "Medalhão? Estranho. Quem era?"
+  },
+  {
+   "i": 107,
+   "n": 563,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 108,
+   "n": 564,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 109,
+   "n": 580,
+   "som": "",
+   "en": "Not sure. Think it was Joseph, Joel or something like that. He's almost 19\r\n now.... A shame, really. I believe he's joined up with some local thugs.",
+   "pt": "Não tenho certeza. Acho que era Joseph, Joel ou algo assim. Deve estar com quase 19 agora... Uma pena, na verdade. Acho que se juntou a uns bandidinhos daqui."
+  },
+  {
+   "i": 110,
+   "n": 581,
+   "som": "",
+   "en": "Thanks. I have another question for you.",
+   "pt": "Valeu. Tenho outra pergunta pra você."
+  },
+  {
+   "i": 111,
+   "n": 582,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 112,
+   "n": 600,
+   "som": "",
+   "en": "What do you know about that haunted house?",
+   "pt": "O que você sabe sobre aquela casa mal-assombrada?"
+  }
+ ]
+}

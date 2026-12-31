@@ -1,0 +1,199 @@
+#
+# Miscellaneous game engine messages.
+#
+# Defined in game.h
+#
+{0}{}{Tem certeza de que quer sair?}
+{1}{}{Versão de demonstração}
+{2}{}{O personagem padrão será usado.}
+{3}{}{Captura de tela salva.}
+{4}{}{Jogo do salvamento rápido carregado.}
+{5}{}{Salvamento rápido concluído.}
+{6}{}{Tempo limite da demonstração esgotado.}
+{7}{}{Pip-Boy indisponível em combate!}
+{8}{}{Erro ao salvar a captura de tela.}
+{9}{}{INTRO}
+{10}{}{NOVO JOGO}
+{11}{}{CARREGAR JOGO}
+{12}{}{OPÇÕES}
+{13}{}{CRÉDITOS}
+{14}{}{SAIR}
+{15}{}{Pontos de Ação}
+{16}{}{Pontos de Vida}
+{17}{}{O sensor de movimento não está instalado.}
+{18}{}{O sensor de movimento está sem cargas.}
+{20}{}{Copyright(c) 1998 Interplay Productions. Todos os direitos reservados.}
+
+{30}{}{Quer continuar jogando?}
+
+{50}{}{É preciso o CD para rodar o Fallout 2!}
+
+#
+# Game config text. Defined in gconfig.c
+#
+{100}{}{Erro ao salvar o arquivo de configuração do jogo!}
+{101}{}{As configurações do jogo não foram salvas.}
+#
+# Some radiation messages used in critter.c
+#
+{1000}{}{Você sente muito enjoo.}
+{1001}{}{Você sente muito enjoo e, depois de vomitar um pouco, um leve cansaço.}
+{1002}{}{Você sente um cansaço enorme, o vômito não para e sua recuperação fica prejudicada.}
+{1003}{}{Você está com uma hemorragia violenta. Seu mal-estar é grave, e seu cabelo está caindo.}
+{1004}{}{Você sangra violenta e continuamente. O vômito sai vermelho de sangue. Sua pele está caindo dos ossos.}
+{1005}{}{Há sangramento nos intestinos e você tem uma diarreia forte. Sua barriga incha e a agonia é intensa.}
+{1006}{}{Você morreu de doença da radiação.}
+{1007}{}{Você recebeu uma grande dose de radiação.}
+{1008}{}{O contador Geiger está estalando.}
+{1009}{}{O contador Geiger está estalando feito louco.}
+#
+# Message used in actions.c
+#
+{2000}{}{Não dá para chegar aí.}
+{2001}{}{A fechadura emperrou.}
+#
+# poison messages from critter.c
+#
+{3000}{}{Você sofreu envenenamento!}
+{3001}{}{Você sofre dano por causa do veneno.}
+{3002}{}{Você se sente um pouco melhor.}
+{3003}{}{Você se sente melhor.}
+#
+# from queue.c
+#
+{4000}{}{Por causa do seu manuseio desastrado, o explosivo detona antes da hora.}
+#
+# from combatai.c
+#
+{5000}{}{usa}
+{5001}{}{está sem munição para:}
+{5002}{}{recarrega:}
+#
+# from gdialog.c - new tell me about stuff
+#
+{6000}{}{Perguntar sobre o quê?}
+
+#
+# from pipboy.c -- Fallout 2
+#
+// Fallout 2:  For Pipboy
+{7000}{}{Você não está usando o Pip-Boy!}
+
+#
+# from anim.c -- Fallout 2
+#
+{8000}{}{Você está com excesso de peso.}  # Carrying too much weight
+{8001}{}{%s está com excesso de peso.}
+
+#
+# from worldmap.c -- Fallout 2
+#
+{8500}{}{Você ganha %d pontos de experiência por usar bem a perícia Natureba.}
+
+#
+# from party.c -- Fallout 2
+#
+{9000}{}{%s ganhou algumas habilidades.} # Party Member has gained experience/level
+# Individuals
+
+{9010}{}{Uau. De repente senti uma onda de experiência.} # pMMyron_PID
+{9011}{}{Subi de nível, galera! Nível novo!}
+{9012}{}{Sinto uma grande perturbação na Força. Como se todas as minhas perícias ganhassem % pontos.}
+{9013}{}{Sinto que estou mais forte. Mais casca-grossa. Mais inteligente.}
+
+{9020}{}{Uau! Parece que passei de um valor qualquer de experiência e ganhei mais poder!} # pMMarcus_PID
+{9021}{}{Aaarrrgh! Músculos... inchando... Atributos... aumentando.... Subindo de nível...}
+{9022}{}{Me deem um diploma e um chapéu ridículo com borla, porque eu acabei de me formar!}
+{9023}{}{Ei, sinto que estou com mais poder! Isso quer dizer que vou ganhar aumento?}
+
+{9030}{}{Agora está voltando tudo...} # pMMacRae_PID
+{9031}{}{He. Pelo visto dá para ensinar truque novo a cachorro velho.}
+{9032}{}{Parece que toda essa viagem valeu a pena.}
+{9033}{}{Aprendi uns truques novos.}
+
+{9040}{}{O Vovô ensina. Nós aprende.} # pMSulik_PID
+{9041}{}{Nós aprende mais com os espíritos, cara.}
+{9042}{}{Nós tá aprendendo agora.}
+{9043}{}{O grande espírito se mexe no Sulik agora.}
+{9044}{}{Nós é um só com o Vovô Osso agora, cara.}
+{9045}{}{Nós é o Vovô agora.}
+
+{9050}{}{Ai, meu Deus... eu realmente aprendi alguma coisa com isso.} # pMLenny_PID
+{9051}{}{A culpa por isso vai me matar.}
+{9052}{}{Nem acredito que sobrevivi até aqui.}
+
+{9060}{}{Au!} # pMCyberdog_PID
+{9061}{}{Au!}
+{9062}{}{Au!}
+{9063}{}{Au!}
+{9064}{}{Au! Au!}
+
+{9070}{}{Eu aprendi coisas novas!} # pMDoc_PID
+{9071}{}{Eu aprendi coisas novas!}
+
+{9080}{}{Creio que adquiri algum conhecimento!} # pMGoris_PID
+{9081}{}{A clareza do conhecimento é uma dádiva.}
+{9082}{}{Parece que estou amadurecendo bem.}
+{9083}{}{Já supero até Gruthar em conhecimento.}
+{9084}{}{Agora sou mais forte entre os do bando.}
+{9085}{}{Agora sou o mais poderoso do meu bando.}
+
+{9090}{}{Eu aprendi coisas novas!} # pMDavin_PID
+{9091}{}{Eu aprendi coisas novas!}
+
+{9100}{}{Eu aprendi coisas novas!} # pMMaria_PID
+{9101}{}{Eu aprendi coisas novas!}
+
+{9110}{}{Eu aprendi coisas novas!} # pMLaddie_PID
+{9111}{}{Eu aprendi coisas novas!}
+
+{9120}{}{ANÁLISE DE DADOS CONCLUÍDA. ATUALIZANDO TODOS OS SISTEMAS.} # pMRoboBrain_PID  -- CyberBrain
+{9121}{}{NOVOS DADOS COLETADOS. APRIMORANDO SISTEMAS DE MIRA.}
+{9122}{}{MODERNIZAÇÃO DOS SISTEMAS CONCLUÍDA.}
+{9123}{}{SISTEMAS DE MIRA RECALIBRADOS. PRECISÃO AUMENTADA EM 20%.}
+{9124}{}{DESEMPENHO IDEAL ALCANÇADO.}
+
+{9130}{}{Chefe! Acho que finalmente estou pegando o jeito.} # pMVic_PID
+{9131}{}{Estou melhorando mesmo! Falei que não ia te decepcionar, Chefe.}
+{9132}{}{Ei... espera... agora entendi. Acho que não estou dando a antecipação certa na mira.}
+{9133}{}{Viu, Chefe! Dá para ensinar truque novo a cachorro velho!}
+{9134}{}{Sabe de uma coisa, Chefe? Acho que estou mesmo aprendendo uma coisa ou outra.}
+{9135}{}{Estou ficando muito bom nisso. Viu, Chefe. Tudo que é bom melhora com o tempo.}
+
+{9140}{}{Eu aprendi coisas novas!} # pMBess_PID
+{9141}{}{Eu aprendi coisas novas!}
+
+{9150}{}{Eu aprendi coisas novas!} # pMChicken_PID
+{9151}{}{Eu aprendi coisas novas!}
+
+{9160}{}{Eu aprendi coisas novas!} # pMKarl_PID
+{9161}{}{Eu aprendi coisas novas!}
+
+{9170}{}{Eu aprendi coisas novas!} # pMJonny_PID
+{9171}{}{Eu aprendi coisas novas!}
+
+{9180}{}{Eu aprendi coisas novas!} # pMLloyd_PID
+{9181}{}{Eu aprendi coisas novas!}
+
+{9190}{}{Au AUUU!} # pMDogMeat_PID
+{9191}{}{Au AUUU AUUUUU!}
+{9192}{}{Au AUUU AUUUUU!}
+{9193}{}{Au AUUU AUUUUU!}
+{9194}{}{Au AUUU AUUUUU!}
+{9195}{}{Uá-AUUUUU!}
+
+{9200}{}{} # pMRoboBrain_PID -- Human
+
+{9210}{}{} # pMRoboBrain_PID -- Abnormal
+
+{9220}{}{} # pMRoboBrain_PID -- Chimp
+
+{9230}{}{} # pMPariahDog_PID
+
+{9240}{}{Iniciando atualização de programa, Mestre... Atualização concluída.}  # pMK9_PID
+{9241}{}{Instalando atualização de software, Mestre... Versão 2.0 instalada.}
+{9242}{}{Realizando modificações de hardware, Mestre... Sistemas nominais.}
+{9243}{}{Realizando modificações de hardware, Mestre... Sistemas ideais!}
+
+
+{9250}{}{} # pMCarTrunk_PID

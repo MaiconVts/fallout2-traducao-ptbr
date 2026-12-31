@@ -1,0 +1,235 @@
+# 0. QUICK LOOK
+{100}{}{Você vê o chefe de mesa do cassino.}
+
+# 0. LOOK
+{150}{}{Você vê um homem bem vestido. Ele observa o cassino.}
+{151}{}{Você vê um chefe de mesa. Ele observa o cassino.}
+
+# 1. FLOAT DIALOGUE: POWER ARMOR (WTG)
+{200}{}{Ahn... vai precisar tirar essa armadura.}
+{201}{}{Ahn, senhor... ou senhora... vai precisar tirar essa armadura.}
+{202}{}{Senhor... senhora... não pode usar isso no cassino.}
+
+# 2. FLOAT DIALOGUE: MALE, MADE MAN, SAME CASINO, SNEAK (WTG)
+{205}{}{Ahn, por que o senhor está se esgueirando por aí?}
+{206}{}{Ahn, o senhor está disfarçado?}
+
+# 3. FLOAT DIALOGUE: FEMALE, MADE MAN, SAME CASINO, SNEAK (WTG)
+{210}{}{Ahn, por que a senhora está se esgueirando por aí?}
+{211}{}{Ahn, a senhora está disfarçada?}
+
+# 4. FLOAT DIALOGUE: MALE, MADE MAN, SAME CASINO, NIGHT (WTG)
+{215}{}{Boa noite, }
+{1215}{}{, senhor.}
+{216}{}{Noite, }
+{1216}{}{, senhor.}
+
+# 5. FLOAT DIALOGUE: FEMALE, MADE MAN, SAME CASINO, NIGHT (WTG)
+{220}{}{Boa noite, }
+{1220}{}{, senhora.}
+{221}{}{Noite, }
+{1221}{}{, senhora.}
+
+# 6. FLOAT DIALOGUE: MALE, MADE MAN, SAME CASINO (WTG)
+{225}{}{Bom dia, }
+{1225}{}{, senhor.}
+
+# 7. FLOAT DIALOGUE: FEMALE, MADE MAN, SAME CASINO (WTG)
+{230}{}{Bom dia, }
+{1230}{}{, senhora.}
+
+# 8. FLOAT DIALOGUE: MALE, MADE MAN, NOT SAME CASINO (WTG)
+{235}{}{Escuta, você está entrando no cassino errado.}
+{236}{}{Melhor sair. Agora.}
+{237}{}{Aqui não é lugar de apostar com a própria vida. Melhor ir embora.}
+{238}{}{Sua vadia, você está entrando no cassino errado.}
+
+# 10. FLOAT DIALOGUE: MALE, PRIZEFIGHTER/PORN STAR (ARMED) (WTG)
+{245}{}{Perdão, senhor, vai precisar guardar essa arma.}
+
+# 11. FLOAT DIALOGUE: FEMALE, PRIZEFIGHTER (ARMED) (WTG)
+{250}{}{Perdão, senhora, vai precisar guardar essa arma.}
+
+# 12. FLOAT DIALOGUE: PORN STAR, FEMALE (ARMED) (WTG)
+{255}{}{Docinho, me desculpe, não pode entrar com arma no cassino. He-he... você já é perigosa o bastante.}
+
+# 13. FLOAT DIALOGUE: PORN STAR, FEMALE (SNEAK) (WTG)
+{260}{}{Docinho, com um corpo desses, você não vai conseguir se esgueirar em lugar nenhum.}
+
+# 14. FLOAT DIALOGUE: MALE, NO REP (ARMED) (WTG)
+{265}{}{Tribal, é bom guardar essa arma AGORA.}
+
+# 15. FLOAT DIALOGUE: MALE, NO REP (SNEAK) (WTG)
+{270}{}{Tribal, é bom parar com essa merda de se esgueirar AGORA.}
+
+# 16. MYRON, MORDINO (WTG)
+{275}{}{Ei, ei... Myron! Faz tempo que não te vejo fora do laboratório.}
+{276}{}{Veio experimentar a mercadoria nova, Myron?}
+{277}{}{Ei! Pode entrar, Myron.}
+
+# 17. MARCUS (WTG)
+{285}{}{Nada de mutante. Ele espera lá fora.}
+{286}{}{Não quero saber se seu amigo é um dos Ex-Men, mutante espera lá fora.}
+{287}{}{Essa aberração mutante não entra aqui.}
+
+# 18. ROBOBRAIN (WTG)
+{295}{}{Nada de droide.}
+{296}{}{Não atendemos droides.}
+{297}{}{Nada de droide. Eles esperam lá fora.}
+
+# 19. FLOAT DIALOGUE: FLAG: ENCLAVE DESTROYED IS TRUE  (WTG)
+{305}{}{Eu não devia ficar de papo em serviço, mas que bom que você chutou a bunda do Enclave.}
+{306}{}{Ei, }
+{1306}{}{. Dá um tempo de salvar o mundo e vai se divertir.}
+
+# 20. FLOAT DIALOGUE: DAY (WTG)
+{315}{}{Precisa de mais fichas na mesa três...}
+{316}{}{Movimento bom hoje...}
+
+# 21. FLOAT DIALOGUE: NIGHT (WTG)
+{325}{}{Precisa de mais fichas na mesa três...}
+{326}{}{Movimento bom esta noite...}
+
+# 22. INTRO (WTG)
+{335}{}{Ei, }
+{336}{}{! Soube que foi o senhor que mandou o Enclave de volta pra idade da pedra! Recebi ordem de lhe entregar umas fichas, cortesia do cassino. Divirta-se, senhor.}
+{337}{}{! Soube que foi a senhora que mandou o Enclave de volta pra idade da pedra! Recebi ordem de lhe entregar umas fichas, cortesia do cassino. Divirta-se, senhora.}
+{338}{}{. E aí, chefia? Quer alguma coisa? Uma bebida? Uma garçonete?}
+{339}{}{. A garota mais bonita do cassino. Quer alguma coisa? Uma bebida? Uma mesa reservada?}
+{340}{}{O que posso fazer por você, parceiro?}
+{341}{}{O que posso fazer por você, meu bem?}
+{342}{}{Fuuuuuuu fu fu fuuuuu}
+{343}{}{Sair andando à toa}
+{344}{}{Quem é você?}
+{345}{}{Que cassino é este?}
+{346}{}{Pode me falar um pouco sobre o cassino?}
+{347}{}{Conhece alguém chamado Pretty Boy Lloyd?}
+{348}{}{Quem é aquele velho no caça-níquel?}
+{349}{}{Esse comediante que você botou no palco é fraco. Posso tentar?}
+{350}{}{Valeu. Precisa de alguém pra dançar esta noite? Estou disponível por tempo limitado.}
+{351}{}{Valeu, vou sim.}
+{352}{}{Nada, valeu. Desculpe incomodar.}
+{353}{}{Só dando uma olhada nas coisas. Pode continuar.}
+
+# 23. PORN STAR (WTG)
+{360}{}{Ei, olha quem está aqui! Ei, }
+{361}{}{. Boas-vindas ao [CN]. Adoro seus filmes.}
+{362}{}{Fuuuuuuu fu fu fuuuuu}
+{363}{}{Sair andando à toa}
+{364}{}{Quem é você?}
+{365}{}{Que cassino é este?}
+{366}{}{Pode me falar um pouco sobre o cassino?}
+{367}{}{Conhece alguém chamado Pretty Boy Lloyd?}
+{368}{}{Quem é aquele velho no caça-níquel?}
+{369}{}{Valeu. Precisa de alguém pra dançar esta noite? Estou disponível por tempo limitado.}
+{370}{}{Valeu, que honra. Só passei pra dar um oi.}
+
+# 24. I HAD SOME QUESTIONS (31, 32, 33, 34, 35, 36, 37, 38)
+{280}{}{Manda. O que quer saber?}
+{281}{}{Fuuuuuuu fu fu fuuuuu}
+{282}{}{Sair andando à toa}
+{283}{}{Quem é você?}
+{284}{}{Que cassino é este?}
+{285}{}{Pode me falar um pouco sobre o cassino?}
+{286}{}{Conhece alguém chamado Pretty Boy Lloyd?}
+{287}{}{Quem é aquele velho no caça-níquel?}
+{288}{}{Esse comediante que você botou no palco é fraco. Posso tentar?}
+{289}{}{Valeu. Precisa de alguém pra dançar esta noite? Estou disponível por tempo limitado.}
+{290}{}{Valeu, vou sim.}
+{291}{}{Nada, valeu. Desculpe incomodar.}
+{292}{}{Só dando uma olhada nas coisas. Pode continuar.}
+
+# 25.  RETARD (22, 23, 24)
+{300}{}{Ahn, é melhor ir andando, senhor.}
+{301}{}{Ahn, é melhor ir andando, senhora.}
+{302}{}{Some daqui, retardado.}
+{303}{}{Mamãe diz que eu sou ispecial}
+{304}{}{Sair andando à toa}
+
+# 26.  MOM SAYS I WAS SPESHAL (25)
+{315}{}{É, sua mãe disse que eu também era especial. Agora vaza... vai ver ela está lá pela Virgin Street.}
+{316}{}{Oba! Tchauzinho}
+{317}{}{Sair andando à toa}
+
+# 27.  WHO ARE YOU? (22, 23, 24, 29, 30, 31)
+{325}{}{Sou o chefe de mesa. E então, o que posso fazer por você?}
+{326}{}{Eu mando no salão do cassino. Precisando de qualquer coisa, é só pedir.}
+{327}{}{Que cassino é este?}
+{328}{}{Pode me falar um pouco sobre o cassino?}
+{329}{}{Nada, valeu. Desculpe incomodar.}
+
+# 28.  WHAT CASINO IS THIS? (22, 23, 24, 27)
+{335}{}{Este é o [CN]. Precisando de qualquer coisa, é só pedir.}
+{336}{}{Este é o [CN]. Pelo menos era, da última vez que olhei a placa lá fora. E então, o que posso fazer por você?}
+{337}{}{Quem é você?}
+{338}{}{Pode me falar um pouco sobre o cassino?}
+{339}{}{Nada, valeu. Desculpe incomodar.}
+
+# 29.  WHAT CAN YOU TELL ME ABOUT THIS CASINO? (22, 23, 24, 27, 28, 30)
+{345}{}{O melhor cassino da porra da cidade... mas sou um pouco suspeito pra falar. Quer saber mais alguma coisa?}
+{346}{}{O melhor cassino da porra da cidade, as melhores mesas... agora por que você não vai lá conferir, hein? Certo?}
+{347}{}{Quem é você?}
+{348}{}{Quem é o dono deste cassino?}
+{349}{}{Tá bom, valeu. Desculpe incomodar.}
+
+# 30.  WHO OWNS THIS CASINO? (29)
+{355}{}{A família [CA]. Botaram muita vida neste lugar, fizeram dele uma noitada de verdade, uma joia brilhando em New Reno.}
+{356}{}{A Família [CA]. Algum problema? Porque se você não veio apostar, este não é o seu lugar. Entendeu?}
+{357}{}{Quem é você?}
+{358}{}{Pode me falar um pouco sobre o cassino?}
+{359}{}{Entendi. Valeu pelo seu tempo.}
+
+# 31.  McGEE (22, 23, 24)
+{365}{}{Aquele? O Velho McGee? Filho da mãe maluco... faz uns anos que ele joga naquela máquina, esperando o prêmio grande. A fortuna da vida dele deve estar dentro daquele troço, mas ela não dá uma ficha sequer pra ele.}
+{366}{}{Aquele? O Velho McGee? Filho da mãe maluco, isso é certo. He. Ficou puto de você ter levado a fortuna dele. Eu tomaria cuidado perto dele.}
+{367}{}{A máquina é viciada?}
+{368}{}{Eu tinha outras perguntas...}
+{369}{}{Valeu pela informação.}
+
+# 32.  IS THE MACHINE RIGGED? (31)
+{375}{}{Não, é só teimosa... que nem ele. Até que precisava de um conserto, mas a gente não tem mecânico de caça-níquel que arrume aquela joça.}
+{376}{}{Eu tinha outras perguntas...}
+{377}{}{Interessante. Valeu pela informação.}
+
+# 33.  PRETTY BOY LLOYD? (22, 23, 24)
+{385}{}{É, aquele filho da puta apareceu aqui faz uma semana, raspou umas mil fichas de uma mesa e se mandou. Não sei onde está agora, mas ele tinha um quarto no Desperado.}
+{386}{}{É, um sujeito com esse nome alugava um dos quartos lá em cima... o 204. Estava tudo pago, mas ele se mandou faz uns dias e ninguém viu sair.}
+{387}{}{O Sr. Salvatore falou que o Lloyd ganhou o dinheiro de um carteador específico. Quem era?}
+{388}{}{Eu tinha outras perguntas...}
+{389}{}{Valeu pela informação.}
+
+# 34.  NIKKI? (33)
+{395}{}{Nikki? É, ela está ali, na mesa do meio. Tem algum problema?}
+{396}{}{Problema nenhum. Só queria conhecer. Eu tinha outras perguntas...}
+{397}{}{Valeu pela informação.}
+
+# 35.  NIKKI DEAD (33)
+{405}{}{O nome dela ERA Nikki. Trabalhava aqui, mas foi apagada... não faz muito tempo.}
+{406}{}{Hmmm. Se importa se eu fizer outras perguntas...?}
+{407}{}{Interessante. Valeu pela informação.}
+
+# 36.  NIKKI RAN (33)
+{415}{}{O nome dela era Nikki. Trabalhava aqui, mas deu no pé não faz muito tempo. Juntou as tralhas e se mandou.}
+{416}{}{Se importa se eu fizer outras perguntas...}
+{417}{}{Interessante. Valeu pela informação.}
+
+# 37.  NEED A DANCER (22, 23, 24)
+{425}{}{Claro, vai ser bom pro movimento. O camarim fica nos fundos...}
+{426}{}{Excelente. Subo no palco daqui a uns minutos...}
+{427}{}{Agora não. Eu tinha outras perguntas...}
+{428}{}{Agora não, mas eu volto.}
+
+# 38.  NEED A DANCER (22, 23, 24)
+{435}{}{Não, a gente ainda está se recuperando da sua última apresentação. Quem sabe você tenta outro cassino.}
+{436}{}{Tá, valeu. Olha, eu tinha outras perguntas...}
+{437}{}{Tá... mas eu vou voltar.}
+
+# 39.  PERFORM (37)
+{445}{}{Você conta a féria da noite. fichas. Nada mal.}
+{446}{}{O couro deu um toque especial.}
+{447}{}{Aquela mordaça de bola que você trouxe também não atrapalhou.}
+{448}{}{Da próxima vez eu vou fazer melhor ainda...}
+
+# 40.  PERFORM (22, 24)
+{455}{}{É, ele fede mais que bosta de brahmin. Mas você...? Ah, que se dane. Um improvisozinho não mata ninguém, mas a plateia é dureza... torça pra mandar bem.}
+{456}{}{Ah, eu mando bem... é só olhar.}

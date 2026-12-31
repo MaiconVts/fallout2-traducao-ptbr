@@ -1,0 +1,1559 @@
+{
+ "arquivo": "DIALOG/GCHAROLD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a particularly leathery-looking Ghoul.",
+   "pt": "Você vê um Necrótico com uma cara especialmente curtida, feito couro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Harold.",
+   "pt": "Você vê Harold."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a very old but still spry-looking ghoul.",
+   "pt": "Você vê um Necrótico muito velho, mas que ainda parece bem esperto."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "hld1a",
+   "en": "I gotta tell ya, ol’ Harold’s a bit slow on the draw hisself. The two of us talkin’ wouldn’t get a whole lot done.",
+   "pt": "Vou te contar, o velho Harold também já anda meio lerdo. Nós dois de prosa não ia render muita coisa."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "hld1b",
+   "en": "Ahh, ain’t you cute.  I just don’t have time to try understanding ya right now.",
+   "pt": "Ahh, mas que gracinha. Só não tô com tempo de tentar te entender agora."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "hld1c",
+   "en": "Heh heh, ain’t you a kick. ",
+   "pt": "Heh heh, você é uma comédia. "
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "hld2a",
+   "en": "Hello there, smoothskin. The name’s Harold. I help keep this town running.",
+   "pt": "Olá, pele lisa. Meu nome é Harold. Eu ajudo a manter esta cidade funcionando."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "hld2a1",
+   "en": "Whatcha need, youngster?",
+   "pt": "O que é que manda, criança?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "hld2b",
+   "en": "Well, golly-be-damned, smoothskin. You did us a great favor helping out our power plant. The name’s Harold. I keep this town running.",
+   "pt": "Ora, macacos me mordam, pele lisa. Você fez um baita favor pra gente ajudando com a nossa usina. Meu nome é Harold. Sou eu que mantenho esta cidade funcionando."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "hld2c",
+   "en": "Mighty kind o' ya helping us out with the atomic power plant. We’re in your debt. Now, what can this cranky-old carcass do for ya?",
+   "pt": "Foi muita bondade sua ajudar a gente com a usina atômica. Estamos te devendo. Agora, o que esta carcaça velha e rabugenta pode fazer por você?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "hld2d",
+   "en": "You are somethin'. Just like the original. What can old Harold do for ya, Vault Dweller? ",
+   "pt": "Você é mesmo uma figura. Igual à figura original. O que o velho Harold pode fazer por você, Habitante do Refúgio? "
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "hld2e",
+   "en": "Haven’t you done enough harm, smoothskin? What do you want now?",
+   "pt": "Você já não causou estrago demais, pele lisa? O que é que quer agora?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Smoothskin? Why did you call me that?",
+   "pt": "Pele lisa? Por que me chamou assim?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Vault Dweller? I’m not a Vault Dweller.",
+   "pt": "Habitante do Refúgio? Eu não sou Habitante do Refúgio."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Hello, Harold. What do you do here?",
+   "pt": "Olá, Harold. O que você faz aqui?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Is there someplace I can barter or re-supply here?",
+   "pt": "Tem algum lugar por aqui onde eu possa trocar mercadorias ou me reabastecer?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Is that a tree growing out of your head?",
+   "pt": "Isso aí é uma árvore crescendo na sua cabeça?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You must know if there’s something called a Garden of Eden Creation kit here.",
+   "pt": "Você deve saber se existe aqui uma coisa chamada Gerador do Éden Contido em Kit."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Harold, I’d like to know where I can get some healing.",
+   "pt": "Harold, eu queria saber onde posso conseguir tratamento."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I know you’re probably still mad, but you mentioned the Master. My ancestor killed him.",
+   "pt": "Sei que você ainda deve estar bravo, mas você falou no Mestre. Foi alguém da minha linhagem que matou ele."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Hello, Harold. Just passing through. Goodbye.",
+   "pt": "Olá, Harold. Só estou de passagem. Adeus."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "hld3",
+   "en": "Wha-whatever it takes to keep this place together. Better job on it than me.",
+   "pt": "O que, o que for preciso pra manter este lugar de pé. E com ele o serviço tá saindo melhor do que comigo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "This place is coming apart?",
+   "pt": "Este lugar está caindo aos pedaços?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You don’t sound so good.",
+   "pt": "Sua voz não está nada boa."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "hld3a",
+   "en": "Yep, but I’m doing great for being dead! I never get tired of the looks when I tell that one.",
+   "pt": "Pois é, mas pra quem já morreu, até que eu tô ótimo! Nunca me canso da cara que o povo faz quando eu solto essa."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Ahh, right....So you say the place is falling apart?",
+   "pt": "Ahh, certo... Então você está dizendo que o lugar está caindo aos pedaços?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Dead, you say? Well, in that case you’re doing great. So good you can answer my next question.",
+   "pt": "Morto, é? Bom, nesse caso você está ótimo. Tão bem que pode responder à minha próxima pergunta."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "hld4a",
+   "en": "Well, sorta. Our atomic reactor’s a mite...sensitive. The people I got running it mean well, but... well, they are not the sharpest tools in the shed. If you know what I mean.",
+   "pt": "Bom, mais ou menos. Nosso reator atômico é um tantinho... sensível. O pessoal que eu botei pra cuidar dele tem boa intenção, mas... bom, não são as facas mais afiadas da gaveta. Se é que você me entende."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "hld4b",
+   "en": "Well, we’re doing better now you’ve fixed our reactor. I’d never thought anybody’d get those idjits in Vault City to help us out.",
+   "pt": "Bom, a coisa melhorou agora que você consertou o nosso reator. Nunca pensei que alguém fosse fazer aquelas antas de Vault City ajudarem a gente."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "hld4c",
+   "en": "You know, it’s not so bad now. You fix the power plant, then you get the info we need to make it good-as-new. Golly-be-damned, ain’t you somethin'?!",
+   "pt": "Sabe, agora a coisa não tá tão ruim. Você conserta a usina, depois arruma as informações que a gente precisa pra deixar ela novinha em folha. Macacos me mordam, você é mesmo demais, hein?!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I didn’t want to see Vault City destroy your town.",
+   "pt": "Eu não queria ver Vault City destruir a sua cidade."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Well, I didn’t want to see Vault City destroy your town. Besides it was in their best interest to fix your power plant as well.",
+   "pt": "Bom, eu não queria ver Vault City destruir a sua cidade. Além disso, também era do interesse deles consertar a usina de vocês."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Well, since it’s in Vault City’s best interest to fix up your reactor, it wasn’t too hard to get the Optimization info from them.",
+   "pt": "Bom, como é do interesse de Vault City consertar o reator de vocês, não foi muito difícil conseguir com eles os dados de otimização."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I don’t like to complete any job only half-way.",
+   "pt": "Não gosto de deixar nenhum serviço pela metade."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Well, I’d love to stay and chat with you but I’ve got things to do and places to go. Good luck.",
+   "pt": "Bom, eu adoraria ficar de conversa, mas tenho coisas a fazer e lugares aonde ir. Boa sorte."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "hld5",
+   "en": "Well, technically... it’s a thingie.",
+   "pt": "Bom, tecnicamente... é um treco."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Okay, what does it do?",
+   "pt": "Certo, e o que ele faz?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "hld6",
+   "en": "Need a little time on the whetstone yourself, huh? I mean they are not too bright. Here’s an example. The other day I get a report. On it, it says the main coolant valve should be shut down. That woulda caused a meltdown that would make the Grand Canyon look like a pig wallow.",
+   "pt": "Você também tá precisando de um tempinho no amolador, hein? Quero dizer que eles não são lá muito espertos. Olha um exemplo. Outro dia me chega um relatório. Nele dizia que a válvula principal de refrigeração devia ser fechada. Isso ia causar um derretimento do reator que ia fazer o Grand Canyon parecer um lamaçal de porco."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "That sounds bad.",
+   "pt": "Isso parece ruim."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "hld7",
+   "en": "Uh, yeah, that would be bad. Now, I got things fixed up in time, but we came close to the end there. They need someone to watch out for ‘em.",
+   "pt": "Ah, é, seria ruim. Olha, eu arrumei as coisas a tempo, mas a gente chegou bem perto do fim. Eles precisam de alguém que fique de olho neles."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Good thing you’re here to help them.",
+   "pt": "Ainda bem que você está aqui para ajudar."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "hld8",
+   "en": "Who’d a thought I’d be making things right?  Although if we don’t get a Hydroelectric Magnetosphere Regulator pretty damn quick, there is gonna be trouble.",
+   "pt": "Quem diria que eu ia acabar botando as coisas nos eixos? Só que, se a gente não arrumar um Regulador Hidrelétrico de Magnetosfera depressa pra cacete, vai dar problema."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "What the hell is Hydra-magna-whateveraltor?",
+   "pt": "Que diabos é um Hidro-magna-sei-lá-o-quê-dor?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Hmm, sounds like a real problem all right. Let me ask you something else.",
+   "pt": "Hmm, parece um problemão mesmo. Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Trouble? What kind of trouble?",
+   "pt": "Problema? Que tipo de problema?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Well, I’ve taken enough of your valuable time. Goodbye.",
+   "pt": "Bom, já tomei demais do seu precioso tempo. Adeus."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "hld9",
+   "en": "Heck, if it weren’t for you, them damn idjits in Vault City woulda laid us out for the big dirt nap.",
+   "pt": "Caramba, se não fosse você, aquelas malditas antas de Vault City tinham botado a gente pra comer capim pela raiz."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I couldn’t let Vault City kill all of you.",
+   "pt": "Eu não podia deixar Vault City matar vocês todos."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Happy to help out, Harold. Let me ask you about something else, though.",
+   "pt": "Foi um prazer ajudar, Harold. Mas deixe eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "hld11a",
+   "en": "Mighty kind a'ya. Not many smoothskins would do that for a town full of ghouls. Kinda reminds me of a smoothie I knew, way back when.",
+   "pt": "Muita bondade sua. Não é qualquer pele lisa que faria isso por uma cidade cheia de Necróticos. Me lembra um lisinho que eu conheci, lá nos velhos tempos."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "hld11b",
+   "en": "You know, you’re a lot like the Vault Dweller.",
+   "pt": "Sabe, você se parece muito com o Habitante do Refúgio."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Another smoothie? What do you mean?",
+   "pt": "Outro lisinho? Como assim?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Thanks. I’m hoping to live up to my ancestor. Let me ask you something else while I'm here that might help.",
+   "pt": "Valeu. Espero estar à altura de quem veio antes de mim na família. Já que estou aqui, deixe eu perguntar outra coisa que pode ajudar."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Happy to help. Let me ask you about something else though.",
+   "pt": "Foi um prazer ajudar. Mas deixe eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Well, all in a day’s work really. I need to be going now, though. People to save, monsters to slay, disasters to avert, you know, all that sort of thing. Goodbye.",
+   "pt": "Bom, é só mais um dia de trabalho. Mas agora preciso ir. Gente para salvar, monstros para matar, desastres para evitar, essas coisas, sabe como é. Adeus."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "hld14",
+   "en": "You cut with the dull edge of the knife, don’t ya?  You don’t look like an orange peel left in the sun all day. Your skin’s still soft and purty. ",
+   "pt": "Você corta com o lado cego da faca, né? Você não parece casca de laranja largada no sol o dia inteiro. Sua pele ainda é macia e bonitinha. "
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Got me there. I’ll try to make my next question a little more worthwhile.",
+   "pt": "Nessa você me pegou. Vou tentar fazer a próxima pergunta valer um pouco mais a pena."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Oh. Yeah. Hey, let me ask you something else.",
+   "pt": "Ah. É. Ei, deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "You just better not be getting any funny ideas about my soft skin.",
+   "pt": "É melhor você não começar a ter ideias esquisitas com a minha pele macia."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Uh, well, I better be going. Goodbye.",
+   "pt": "Ah, bom, é melhor eu ir. Adeus."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "hld15",
+   "en": "Funny ideas? Well, you mean like skinning you alive with a rusty, dull, old knife and then grafting your still-warm, wet, glistening, oh-so-soft, skin over my crusty-rotten gook?",
+   "pt": "Ideias esquisitas? Você diz, tipo te esfolar com você ainda respirando, usando uma faca velha, cega e enferrujada, e depois enxertar a sua pele ainda quente, úmida, brilhante e tão, tão macia por cima da minha gosma podre e cascuda?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Hey! You just keep the hell away from me. I’m getting out of here while I still have my skin!",
+   "pt": "Ei! Fique bem longe de mim. Vou cair fora enquanto ainda tenho pele!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Yeah, that’s exactly what I meant. Good call.",
+   "pt": "É, era exatamente isso que eu queria dizer. Acertou em cheio."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "hld16",
+   "en": "Well, you don’t have anything to worry about....can’t find my knife.",
+   "pt": "Bom, você não tem com o que se preocupar... não tô achando a minha faca."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "How ‘bout I change the subject with another question?",
+   "pt": "Que tal eu mudar de assunto com outra pergunta?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Well, you just better keep your grubby mitts off my skin. Goodbye.",
+   "pt": "Pois é melhor você manter essas patas imundas longe da minha pele. Adeus."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "hld17",
+   "en": "More skin! ... Need more skin! (chuckles) What happ'n? Drop your sense of humor in the dust on the way into town?",
+   "pt": "Mais pele! ... Preciso de mais pele! [risadinha] O que foi? Deixou cair o senso de humor na poeira vindo pra cidade?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I’ve got a lot on my mind, all right? I need some more information.",
+   "pt": "Estou com muita coisa na cabeça, tá? Preciso de mais informações."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I think I’ll go look for it. Goodbye.",
+   "pt": "Acho que vou lá procurar. Adeus."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "hld18",
+   "en": "I just let a big fart and it still doesn’t cover your stink. Why don’t you just drift outta here?",
+   "pt": "Acabei de soltar um peidão e nem assim cobriu o seu fedor. Por que você não vai circulando pra fora daqui?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Okay, but first I wanted to apologize for the way I acted earlier.",
+   "pt": "Tudo bem, mas antes eu queria pedir desculpas pelo jeito que agi."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Put a sock in it ya smelly old ghoul. Goodbye.",
+   "pt": "Cala essa boca, seu Necrótico velho e fedorento. Adeus."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "hld19",
+   "en": "That’s a start, but you’re gonna have to do better.",
+   "pt": "Já é um começo, mas vai ter que caprichar mais."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "I don’t know what else to say. I guess I just don’t deal well with things that are new to me. I am sorry, though.",
+   "pt": "Não sei mais o que dizer. Acho que não sei lidar muito bem com coisas que são novidade para mim. Mas peço desculpas."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Okay, how ‘bout this? If I had jerky that looked half as bad as you do I’d burn it just to keep from poisoning any scavengers that might happen upon it. Bye.",
+   "pt": "Certo, que tal isto? Se eu tivesse uma carne-seca com metade da sua cara feia, eu tacava fogo só para não envenenar nenhum bicho carniceiro que topasse com ela. Tchau."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "hld20a",
+   "en": "Well, alright. But you’d better stop being a bonehead. ",
+   "pt": "Tá, tudo bem. Mas é melhor parar de ser cabeça de bagre. "
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "hld20b",
+   "en": "Well, I tell ya youngster. Nice try but yer still an idjit. Maybe this’ll be the lesson you need. You are outta here.",
+   "pt": "Olha, vou te dizer, criança. Boa tentativa, mas você continua sendo uma besta. Quem sabe essa é a lição que tá te faltando. Cai fora daqui."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I’m sorry. Now that we’ve got that settled. Let me ask you something.",
+   "pt": "Foi mal. Agora que isso está resolvido, deixe eu perguntar uma coisa."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Okay, goodbye.",
+   "pt": "Tá bom, adeus."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "hld21a",
+   "en": "I’d rather look like this than look like you and have to be you. You are a bonehead. Get the hell outta here. ",
+   "pt": "Prefiro ter esta cara do que ter a sua e ainda ter que ser você. Você é cabeça de bagre. Some daqui, que inferno. "
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "hld21b",
+   "en": "You’re like that bad booger ya can’t shake off your finger. But I’m still shaking.... Oh look, there ya go!",
+   "pt": "Você é que nem aquela meleca nojenta que não solta do dedo. Mas eu continuo sacudindo... Olha lá, foi!"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "hld21c",
+   "en": "Well, look what the wind pooped in. My favorite turd. Why don’tcha just squish on outta here?",
+   "pt": "Ora, ora, olha o que o vento cagou aqui dentro. Meu cocozinho favorito. Por que não vai se esparramar lá fora?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "hld21d",
+   "en": "Wanna know how to keep an idjit in suspense?",
+   "pt": "Quer saber como deixar uma besta em suspense?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "hld21e",
+   "en": "Hey, I was hoping you’d show up. You won a prize for bein' the biggest jerk. There’s a party in your honor ten miles north of town. Better hurry.",
+   "pt": "Ei, eu tava torcendo pra você aparecer. Você ganhou o prêmio de pessoa mais babaca. Tem uma festa em sua homenagem dez milhas ao norte da cidade. Melhor correr."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "hld26",
+   "en": "Their best interest? What do you mean?",
+   "pt": "Interesse deles? Como assim?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Well, according to some economic data I got hold of Vault City is much better off if they help you to repair your power plant.",
+   "pt": "Bom, segundo uns dados econômicos que consegui, Vault City sai ganhando muito mais se ajudar vocês a consertar a usina."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I mean, it’s always better to try to get along with others.",
+   "pt": "Quer dizer, é sempre melhor tentar se entender com os outros."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Uh, nothing.",
+   "pt": "Ah, nada."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Wow, it’s much later than I thought it was. I better be going. Goodbye.",
+   "pt": "Nossa, é muito mais tarde do que eu pensava. Melhor eu ir. Adeus."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "hld27",
+   "en": "Economic data? You didn’t give them that information th-that Gordon keeps flapping his yap about, did you?",
+   "pt": "Dados econômicos? Você não entregou pra eles aquela informação que, que o Gordon vive matraqueando, entregou?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Uh, yes I did. Why?",
+   "pt": "Ah, entreguei sim. Por quê?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Uh, no, of course not.",
+   "pt": "Ah, não, claro que não."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "hld28",
+   "en": "Yeah, well, I’m sure some bonehead, very much like yourself, said the same thing about the Master.",
+   "pt": "É, pois eu aposto que alguma besta, bem parecida com você, disse a mesma coisa sobre o Mestre."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Sounds like a great story. Wish I had time to hear it but I gotta go.",
+   "pt": "Parece uma ótima história. Queria ter tempo para ouvir, mas preciso ir."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "The Master? My ancestor killed him!",
+   "pt": "O Mestre? Alguém da minha linhagem matou ele!"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "hld29",
+   "en": "Nothing, huh? I’m not buyin' it. You just put us in a bind. Why don’t you skidaddle while I thinka what to do.",
+   "pt": "Nada, é? Não engulo essa. Você acabou de botar a gente numa enrascada. Por que não dá no pé enquanto eu penso no que fazer?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Uh, sorry.",
+   "pt": "Ah, foi mal."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Yeah, sure. Why don’t you just do that. Geez, try to help some people....",
+   "pt": "É, claro. Faça isso mesmo. Caramba, a gente tenta ajudar as pessoas..."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "hld30",
+   "en": "Why?! Now Vault City knows just how much we need uranium ore from Broken Hills. They could cut off them shipments and we’d be finished.",
+   "pt": "Por quê?! Agora Vault City sabe direitinho o quanto a gente precisa do minério de urânio de Broken Hills. Eles podem cortar os carregamentos, e aí é o nosso fim."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Oh, it can’t be as bad as all that. They seemed like reasonable people to me.",
+   "pt": "Ah, não pode ser tão ruim assim. Eles me pareceram gente sensata."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "I didn’t know that was what they’d use the information for. I’m sorry. Goodbye.",
+   "pt": "Eu não sabia que era para isso que eles iam usar a informação. Sinto muito. Adeus."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "hld31",
+   "en": "Well, I sure hope not. Those idjits in Vault City hate ghouls. They’d cut off our ore shipments from Broken Hills in a white-hot minute. Then they’d set the terms. Wouldn’t be long until Gecko’d be a slave camp.",
+   "pt": "Bom, eu espero mesmo que não. Aquelas antas de Vault City odeiam Necróticos. Eles cortavam o nosso minério de Broken Hills num piscar de olhos. Depois eles é que iam ditar as regras. Não demorava pra Gecko virar um campo de escravos."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Oh, I’m sure they wouldn’t do that. They seem pretty reasonable.",
+   "pt": "Ah, tenho certeza de que não fariam isso. Eles parecem bem sensatos."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Well, it’s a good thing I didn’t tell them anything like that then. Heh, heh. Hey, let me ask you something else.",
+   "pt": "Bom, então ainda bem que eu não contei nada disso para eles. Heh, heh. Ei, deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Well, shit happens. Sometimes it happens to you. Goodbye.",
+   "pt": "Bom, merda acontece. Às vezes acontece com você. Adeus."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "hld32",
+   "en": "Reasonable? Reasonable! Well, I’m sure people said the Master was reasonable, too. What a bonehead. Get the hell out. Now!",
+   "pt": "Sensatos? Sensatos! Pois aposto que teve gente que disse que o Mestre também era sensato. Mas que cabeça de bagre. Cai fora, que diabo. Agora!"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Maybe they have the right idea. Maybe it’s time to put an end to freaks like you. Goodbye.",
+   "pt": "Talvez eles estejam certos. Talvez seja hora de acabar com aberrações como você. Adeus."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Uh, well, I uh, that is. Goodbye.",
+   "pt": "Ah, bom, eu, ah, quer dizer... Adeus."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "hld33",
+   "en": "Well, you might try talking to Wooz over in the Harp. You can’t miss it - it’s just across the way. ",
+   "pt": "Bom, você pode tentar falar com o Wooz, lá no Harp. Não tem como errar, é logo ali do outro lado. "
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Thanks. Let me ask you something else.",
+   "pt": "Valeu. Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Thanks, that’s all I need to know for now. Goodbye.",
+   "pt": "Valeu, é só o que preciso saber por enquanto. Adeus."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "hld34",
+   "en": "Jealous? His name’s Herbert. I talk to him when I get lonely... Heh heh. Just kiddin'... His name’s Bob.",
+   "pt": "Com inveja? O nome dele é Herbert. Eu converso com ele quando bate a solidão... Heh heh. Tô brincando... O nome dele é Bob."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Right...Well, maybe you or Bob will know the answer to this.",
+   "pt": "Certo... Bom, talvez você ou o Bob saibam responder isto."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Thanks, that’s way more than I need to know for now. Goodbye.",
+   "pt": "Valeu, isso é muito mais do que eu preciso saber por enquanto. Adeus."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "hld35",
+   "en": "A Garden of Eden Creation Kit? A GECK, right? I seem to remember Vaults had those. Don’t know where you’d find one today. ",
+   "pt": "Um Gerador do Éden Contido em Kit? Um G.E.C.K., né? Se bem me lembro, os Refúgios tinham desses. Não sei onde você ia achar um hoje em dia. "
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Thanks. Let me ask you something else.",
+   "pt": "Valeu. Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Thanks, that’s all I need to know for now. Goodbye.",
+   "pt": "Valeu, é só o que preciso saber por enquanto. Adeus."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "hld36",
+   "en": "Just talk to my assistant, Lenny. He’ll be able to fix ya right up.",
+   "pt": "É só falar com o meu assistente, o Lenny. Ele dá um jeito em você."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Thanks. Let me ask you something else.",
+   "pt": "Valeu. Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Thanks, that’s all I need to know for now. Goodbye.",
+   "pt": "Valeu, é só o que preciso saber por enquanto. Adeus."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "hld37",
+   "en": "Another smoothskin. Had a lot of respect for that one.",
+   "pt": "Outra figura de pele lisa. Eu tinha o maior respeito por aquela figura."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Who was that?",
+   "pt": "Quem era?"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "hld38",
+   "en": "Well, I could probably remember if I wasn’t dead. I never get tired of that joke. ",
+   "pt": "Bom, eu até podia lembrar, se não estivesse morto. Nunca me canso dessa piada. "
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Maybe you don’t...",
+   "pt": "Talvez você não..."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "hld38a",
+   "en": "Well, to be honest, can’t remember the name. But they wore a funny suit. Kinda like the one you’re wearing.",
+   "pt": "Bom, pra ser sincero, não lembro do nome. Mas usava uma roupa engraçada. Meio parecida com essa sua."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "I’m wearing the Vault Suit that my ancestor wore. It’s a totem of my holy quest.",
+   "pt": "Estou usando o Traje de Refúgio que pertenceu a quem veio antes de mim na família. É um totem da minha missão sagrada."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Oh, this old thing?",
+   "pt": "Ah, esta coisa velha?"
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "hld38b",
+   "en": "No lie?",
+   "pt": "Sem mentira?"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "I’m wearing the Vault Suit that my ancestor wore. It’s a totem of my holy quest.",
+   "pt": "Estou usando o Traje de Refúgio que pertenceu a quem veio antes de mim na família. É um totem da minha missão sagrada."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "No lie, Harold.",
+   "pt": "Sem mentira, Harold."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "hld39",
+   "en": "That so? Well, well, well. That explains a thing or two. I wondered why you looked familiar. I’m not losing the last coupla marbles I got left.",
+   "pt": "É mesmo? Ora, ora, ora. Isso explica uma coisa ou outra. Eu tava me perguntando por que a sua cara não me era estranha. Então não tô perdendo os últimos parafusos que me sobraram."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "We really look alike?",
+   "pt": "A gente se parece tanto assim?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Tell me what the Vault Dweller was like.",
+   "pt": "Conte como era o Habitante do Refúgio."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "hld40",
+   "en": "Yea, it looked just like that. Come to think of it, it had a 13 on it too. ",
+   "pt": "É, era igualzinha a essa. Pensando bem, também tinha um treze nela. "
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Actually, this is the suit of my ancestor, the Vault Dweller.",
+   "pt": "Na verdade, este traje era do Habitante do Refúgio, de quem eu descendo."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "hld41",
+   "en": "There is a resemblance. Near as I can remember, anyways. You know, your ancestor saved the whole darn lot of us.",
+   "pt": "Tem uma semelhança, sim. Pelo menos até onde eu me lembro. Sabe, essa pessoa da sua família salvou todo o nosso bando."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "The Vault Dweller saved all of the ghouls?",
+   "pt": "O Habitante do Refúgio salvou todos os Necróticos?"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Thanks. It’s nice to know. Look, I have to run off for a bit. I’ll see you later.",
+   "pt": "Valeu. É bom saber. Olhe, preciso dar uma saída. Até mais tarde."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "hld42",
+   "en": "Jumpin’ to conclusions, youngster. That’s gonna get your ass shot off someday. All of us. Saved every two-legged-shuffler on the dang planet. ",
+   "pt": "Tá tirando conclusão apressada, criança. Um dia isso vai fazer você levar chumbo na bunda. Todos nós. Salvou cada bicho de duas pernas que se arrasta por esta droga de planeta. "
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "I didn’t realize that.",
+   "pt": "Eu não sabia disso."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "I think I’ve heard enough for now. Goodbye.",
+   "pt": "Acho que já ouvi o bastante por enquanto. Adeus."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "hld43",
+   "en": "Well. Now ya do. And what happened next? For a thank you, the damn high-and-mighty Vaulties booted the Vault Dweller out. I always wondered what happened after that.",
+   "pt": "Pois é. Agora sabe. E o que aconteceu depois? Como agradecimento, aquela gente metida e besta do Refúgio botou o Habitante do Refúgio pra fora. Sempre quis saber o que aconteceu depois disso."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "I can tell you what happened.",
+   "pt": "Eu posso contar o que aconteceu."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Enough reminiscing let me ask you something else.",
+   "pt": "Chega de recordações, deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "hld44",
+   "en": "Well, I’d sure like to hear that.",
+   "pt": "Ah, isso eu queria muito ouvir."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "The legend of the Vault Dweller starts with the Vault casting him out into the dry Wastes.... [You tell Harold the story of your ancestor]…and so that’s why I’m looking for Vault 13 now.",
+   "pt": "A lenda do Habitante do Refúgio começa quando o Refúgio expulsa o Habitante para a secura dos Ermos... [Você conta a Harold a história de quem veio antes de você na família]... e é por isso que agora estou à procura do Refúgio 13."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "hld45",
+   "en": "Thanks for telling. I sure was curious all these years. You sure got your work cut out for ya. Huh, ya know....",
+   "pt": "Valeu por contar. Passei todos esses anos curioso. E você tem um trabalhão pela frente, hein. Hã, sabe de uma coisa..."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "Know what?",
+   "pt": "Que coisa?"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "I’ve taken enough of your time already. I better be going. Goodbye.",
+   "pt": "Já tomei demais do seu tempo. Melhor eu ir. Adeus."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "hld46a",
+   "en": "Well, I been saving these for a rainy day, but it sounds like you're gonna need'em more than I ever will. Here, take these.",
+   "pt": "Olha, eu tava guardando isso pra um dia de aperto, mas pelo jeito você vai precisar bem mais do que eu. Toma, leva."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "hld46b",
+   "en": "I was gonna give you some healing supplies but damn me if I didn’t do that already. I tell you, gettin’ old’s hell on the memory.",
+   "pt": "Eu ia te dar uns remédios, mas macacos me mordam se eu já não dei. Vou te contar, ficar velho é um inferno pra memória."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "Thanks. Let me ask you about something though.",
+   "pt": "Valeu. Mas deixe eu perguntar sobre uma coisa."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "Thanks for everything. I better be going though. Goodbye.",
+   "pt": "Valeu por tudo. Mas é melhor eu ir. Adeus."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "hld48a",
+   "en": "Without a functional Hydroelectric Magnetosphere Regulator we’re leaking radioactive coolant into the groundwater. Now that means, anyone using that water is not gunna need a night-light to take a midnight piss. Also, we need more fuel because our power plant is not burnin’ it very efficiently.",
+   "pt": "Sem um Regulador Hidrelétrico de Magnetosfera funcionando, a gente tá vazando líquido de refrigeração radioativo na água do subsolo. Ou seja, quem usar aquela água não vai precisar de abajur pra mijar de madrugada. E a gente ainda precisa de mais combustível, porque a nossa usina não tá queimando ele direito."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "hld48b",
+   "en": "We need a Hydroelectric Magnetosphere Regulator and it needs to be installed soon or we have got some real problems. ",
+   "pt": "A gente precisa de um Regulador Hidrelétrico de Magnetosfera, e ele tem que ser instalado logo, senão vamos ter problema de verdade. "
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "Sounds bad. Where would you get a Hydro magnetosomething-or-other?",
+   "pt": "Parece ruim. Onde se arruma um Hidro-magneto-não-sei-das-quantas?"
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "What happens if you don’t get the part?",
+   "pt": "O que acontece se vocês não conseguirem a peça?"
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "Who do you buy your fuel from?",
+   "pt": "De quem vocês compram o combustível?"
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "Sorry to hear it. Let me ask you about something else.",
+   "pt": "Sinto muito por isso. Deixe eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "I think I’m going to have to leave you to your troubles for right now. Goodbye.",
+   "pt": "Acho que por enquanto vou ter que deixar você com os seus problemas. Adeus."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "hld49",
+   "en": "Well, I’m certain those ornery bastards in Vault City have one. Not that they’d share. Hell, even if we had one of those thingies, I’m not so certain Festus could install the dang thing.",
+   "pt": "Olha, eu tenho certeza que aqueles desgraçados ranzinzas de Vault City têm um. Não que eles fossem dividir. Que diabo, mesmo que a gente tivesse um treco desses, não sei se o Festus ia conseguir instalar o danado."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "",
+   "en": "Vault City wouldn’t give you the part? Even if it means that the groundwater won’t be polluted anymore?",
+   "pt": "Vault City não daria a peça para vocês? Mesmo que isso acabasse com a poluição da água do subsolo?"
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "Sounds like you’ve got a lot on your mind. Goodbye.",
+   "pt": "Parece que você está com muita coisa na cabeça. Adeus."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "hld50",
+   "en": "If we don’t get it, you can bet those boneheads from Vault City will shut down our power plant, permanently.",
+   "pt": "Se a gente não arrumar, pode apostar que aquelas toupeiras de Vault City vão desligar a nossa usina de vez."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "What will you do then?",
+   "pt": "E o que vocês vão fazer?"
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "hld51",
+   "en": "We get our fuel from the Broken Hills. That’s a mining community some ways south.",
+   "pt": "A gente pega o nosso combustível em Broken Hills. É uma comunidade de mineração um bom pedaço ao sul."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "Interesting. Where would you get one of those Hydro magnetosomething-or-others?",
+   "pt": "Interessante. Onde se arruma um desses Hidro-magneto-não-sei-das-quantas?"
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "What happens if you don’t get that Hydro-part?",
+   "pt": "O que acontece se vocês não conseguirem essa peça Hidro?"
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "",
+   "en": "Hmm, I think I should let you figure this out on your own. Goodbye.",
+   "pt": "Hmm, acho melhor deixar você resolver isso por conta própria. Adeus."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "hld52",
+   "en": "Take dirt naps. Vault City doesn’t play nice. They’ll just come up here and kill all of us if we don’t get that part. Well, at least I’ll have a tree for a monument.",
+   "pt": "Comer capim pela raiz. Vault City não brinca em serviço. Eles vão simplesmente subir até aqui e matar todo mundo se a gente não conseguir a peça. Bom, pelo menos eu vou ter uma árvore de monumento."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "What was the name of that part again?",
+   "pt": "Como era mesmo o nome daquela peça?"
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "Sounds like you need that Hydro-thingy pretty badly. Let me ask you something else right now, though.",
+   "pt": "Parece que vocês precisam muito desse Hidro-treco. Mas agora deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "Sounds like trouble. I need to run off and see what I can do. Bye.",
+   "pt": "Isso cheira a encrenca. Preciso correr e ver o que posso fazer. Tchau."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "hld53",
+   "en": "Well, they’d only help us if they thought it was in their own best interest to do so. Huh. Not much chance of that happening.",
+   "pt": "Olha, eles só iam ajudar a gente se achassem que era do interesse deles. Hã. Não tem muita chance disso acontecer."
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "Hmm, you may be right. Still if someone could convince them that they should help you….",
+   "pt": "Hmm, talvez você tenha razão. Mas se alguém conseguisse convencê-los de que deveriam ajudar vocês..."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "hld54",
+   "en": "They shoot ghouls on sight. Makes conversation a bit tricky.",
+   "pt": "Eles atiram em Necrótico assim que botam o olho. Isso complica um pouco a conversa."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "I wonder if someone else could tell them.",
+   "pt": "Será que outra pessoa poderia falar com eles?"
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "Yes, it would. Right now I’ve got another question.",
+   "pt": "Complica mesmo. Agora tenho outra pergunta."
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "Hey, you never know. I’ll see you later.",
+   "pt": "Ei, nunca se sabe. Até mais."
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "To the north",
+   "pt": "Ao norte"
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "",
+   "en": "To the northwest",
+   "pt": "A noroeste"
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "To the wWest",
+   "pt": "A oeste"
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "To the southwest",
+   "pt": "A sudoeste"
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "To the south",
+   "pt": "Ao sul"
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "To the southeast",
+   "pt": "A sudeste"
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "To the east of here",
+   "pt": "A leste daqui"
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "",
+   "en": "To the northeast",
+   "pt": "A nordeste"
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "",
+   "en": "I don’t understand.",
+   "pt": "Não entendo."
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": "I don’t know.",
+   "pt": "Não sei."
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "",
+   "en": "That hurts.",
+   "pt": "Isso dói."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "That really hurts.",
+   "pt": "Isso dói pra valer."
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "",
+   "en": "That’s got to hurt.",
+   "pt": "Essa deve ter doído."
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "",
+   "en": "I don’t know anything about that.",
+   "pt": "Não sei nada sobre isso."
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "",
+   "en": "Yes",
+   "pt": "Sim"
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "",
+   "en": "No",
+   "pt": "Não"
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "",
+   "en": "Why do you talk to me this way?",
+   "pt": "Por que você fala assim comigo?"
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "",
+   "en": "You’re not nice.",
+   "pt": "Você não é legal."
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "",
+   "en": "Thank you. ",
+   "pt": "Obrigado. "
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "",
+   "en": "This is good.",
+   "pt": "Isso é bom."
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "",
+   "en": "This isn’t good.",
+   "pt": "Isso não é bom."
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "",
+   "en": "I have a good feeling about this.",
+   "pt": "Estou com um bom pressentimento."
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "",
+   "en": "I have a bad feeling about this.",
+   "pt": "Estou com um mau pressentimento."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "",
+   "en": "These people are crazy.",
+   "pt": "Esse povo é doido."
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "",
+   "en": "I didn’t learn anything.",
+   "pt": "Não aprendi nada."
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "",
+   "en": "I learned something",
+   "pt": "Aprendi uma coisa"
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "",
+   "en": "Is everyone else crazy here?",
+   "pt": "Todo mundo aqui é doido?"
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "",
+   "en": "There must be another way.",
+   "pt": "Tem que haver outro jeito."
+  },
+  {
+   "i": 208,
+   "n": 308,
+   "som": "",
+   "en": "Follow me.",
+   "pt": "Venha comigo."
+  },
+  {
+   "i": 209,
+   "n": 309,
+   "som": "",
+   "en": "Try this.",
+   "pt": "Tente isto."
+  },
+  {
+   "i": 210,
+   "n": 310,
+   "som": "",
+   "en": "Come here.",
+   "pt": "Venha cá."
+  },
+  {
+   "i": 211,
+   "n": 311,
+   "som": "",
+   "en": "I’m scared.",
+   "pt": "Estou com medo."
+  },
+  {
+   "i": 212,
+   "n": 312,
+   "som": "",
+   "en": "I’m worried.",
+   "pt": "Estou preocupado."
+  },
+  {
+   "i": 213,
+   "n": 313,
+   "som": "",
+   "en": "I found something.",
+   "pt": "Achei uma coisa."
+  },
+  {
+   "i": 214,
+   "n": 314,
+   "som": "",
+   "en": "I got lucky.",
+   "pt": "Dei sorte."
+  },
+  {
+   "i": 215,
+   "n": 315,
+   "som": "",
+   "en": "You need to fix this.",
+   "pt": "Você precisa consertar isto."
+  },
+  {
+   "i": 216,
+   "n": 316,
+   "som": "",
+   "en": "You need to turn this on.",
+   "pt": "Você precisa ligar isto."
+  },
+  {
+   "i": 217,
+   "n": 317,
+   "som": "",
+   "en": "You need to unlock this.",
+   "pt": "Você precisa destrancar isto."
+  },
+  {
+   "i": 218,
+   "n": 318,
+   "som": "",
+   "en": "You need to open this.",
+   "pt": "Você precisa abrir isto."
+  },
+  {
+   "i": 219,
+   "n": 319,
+   "som": "",
+   "en": "Maybe we should come back here.",
+   "pt": "Talvez a gente deva voltar aqui."
+  },
+  {
+   "i": 220,
+   "n": 320,
+   "som": "",
+   "en": "No, lie. I'll make sure the reactor gets fixed. One way or another. Hmm,\r\n I wonder if I can get Festus to do it. Oh well, goodbye for now.",
+   "pt": "Sem mentira. Vou dar um jeito de consertarem o reator. De um jeito ou de outro. Hmm, será que consigo fazer o Festus cuidar disso? Bom, por enquanto, adeus."
+  },
+  {
+   "i": 221,
+   "n": 321,
+   "som": "",
+   "en": "Hey Harold. I got that part you need to fix your reactor. I guess I should get it installed somehow.",
+   "pt": "Ei, Harold. Consegui a peça de que você precisa para consertar o reator. Acho que agora tenho que dar um jeito de instalar."
+  }
+ ]
+}

@@ -1,0 +1,831 @@
+{
+ "arquivo": "DIALOG/BSELEV.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a wooden door.",
+   "pt": "Você vê uma porta de madeira."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a metal door.",
+   "pt": "Você vê uma porta de metal."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a sturdy door with a lock, which can be picked with\r\n lockpicks, and a highly explosive trap in the doorframe, which\r\n you may be able to pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura que pode ser aberta com gazuas e uma armadilha altamente explosiva no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a sturdy door with a lock on it and a highly\r\n explosive trap in the doorframe, which you may be able to\r\n pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura e uma armadilha altamente explosiva no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a sturdy door with no apparent locking device and\r\n a highly explosive trap in the doorframe, which you may be able\r\n to pry open.",
+   "pt": "Você vê uma porta resistente sem mecanismo de tranca aparente e uma armadilha altamente explosiva no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see a sturdy door with an old, rusty lock and a highly\r\n explosive trap in the doorframe, which you may be able to pry\r\n open.",
+   "pt": "Você vê uma porta resistente com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You see a sturdy door with a lock (which can be picked with\r\n lockpicks) and a trap in the doorframe, which you may be able to\r\n pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura que pode ser aberta com gazuas e uma armadilha no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see a sturdy door with a lock on it and a trap in\r\n the doorframe, which you may be able to pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura e uma armadilha no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You see a sturdy door with no apparent locking device and\r\n a trap in the doorframe, which you may be able to pry open.",
+   "pt": "Você vê uma porta resistente sem mecanismo de tranca aparente e uma armadilha no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see a sturdy door with an old, rusty lock and a trap\r\n in the doorframe, which you may be able to pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura velha e enferrujada e uma armadilha no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You see a sturdy door with a lock, which can be picked with\r\n lockpicks, and a cut wire in the doorframe, which you may be\r\n able to pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura que pode ser aberta com gazuas e um fio cortado no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You see a sturdy door with a lock on it and a severed wire\r\n in the doorframe, which you may be able to pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura e um fio cortado no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You see a sturdy door with no apparent locking device and\r\n a severed wire in the doorframe, which you may be able to pry\r\n open.",
+   "pt": "Você vê uma porta resistente sem mecanismo de tranca aparente e um fio cortado no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You see a sturdy door with an old, rusty lock and a cut\r\n wire in the doorframe, which you may be able to pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura velha e enferrujada e um fio cortado no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You see a sturdy door with a lock (which can be picked with\r\n lockpicks), which you may be able to pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura que pode ser aberta com gazuas, que talvez dê pra forçar."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You see a sturdy door with a lock on it, which you may be\r\n able to pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura, que talvez dê pra forçar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You see a sturdy door with no apparent locking device,\r\n which you may be able to pry open.",
+   "pt": "Você vê uma porta resistente sem mecanismo de tranca aparente, que talvez dê pra forçar."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You see a sturdy door with an old, rusty lock, which\r\n you may be able to pry open.",
+   "pt": "Você vê uma porta resistente com uma fechadura velha e enferrujada, que talvez dê pra forçar."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You see a sturdy door with a lock, which can be picked with\r\n lockpicks, and a highly explosive trap in the doorframe.",
+   "pt": "Você vê uma porta resistente com uma fechadura que pode ser aberta com gazuas e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You see a sturdy door with a lock on it and a highly\r\n explosive trap in the doorframe.",
+   "pt": "Você vê uma porta resistente com uma fechadura e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You see a sturdy door with no apparent locking device and\r\n a highly explosive trap in the doorframe.",
+   "pt": "Você vê uma porta resistente sem mecanismo de tranca aparente e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You see a sturdy door with an old, rusty lock and a highly\r\n explosive trap in the doorframe.",
+   "pt": "Você vê uma porta resistente com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You see a sturdy door with a lock, which can be picked with\r\n lockpicks, and a trap in the doorframe.",
+   "pt": "Você vê uma porta resistente com uma fechadura que pode ser aberta com gazuas e uma armadilha no batente."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You see a sturdy door with a lock on it and a trap in\r\n the doorframe.",
+   "pt": "Você vê uma porta resistente com uma fechadura e uma armadilha no batente."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You see a sturdy door with no apparent locking device and\r\n a trap in the doorframe.",
+   "pt": "Você vê uma porta resistente sem mecanismo de tranca aparente e uma armadilha no batente."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You see a sturdy door with an old, rusty lock and a trap\r\n in the doorframe.",
+   "pt": "Você vê uma porta resistente com uma fechadura velha e enferrujada e uma armadilha no batente."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You see a sturdy door with a lock, which can be picked with\r\n lockpicks, and a cut wire in the doorframe.",
+   "pt": "Você vê uma porta resistente com uma fechadura que pode ser aberta com gazuas e um fio cortado no batente."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "You see a sturdy door with a lock on it and a severed wire\r\n in the doorframe.",
+   "pt": "Você vê uma porta resistente com uma fechadura e um fio cortado no batente."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You see a sturdy door with no apparent locking device and\r\n a severed wire in the doorframe.",
+   "pt": "Você vê uma porta resistente sem mecanismo de tranca aparente e um fio cortado no batente."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You see a sturdy door with an old, rusty lock and a cut\r\n wire in the doorframe.",
+   "pt": "Você vê uma porta resistente com uma fechadura velha e enferrujada e um fio cortado no batente."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You see a sturdy door with a lock, which can be picked with\r\n lockpicks, on it.",
+   "pt": "Você vê uma porta resistente com uma fechadura que pode ser aberta com gazuas."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You see a sturdy door with a lock on it.",
+   "pt": "Você vê uma porta resistente com uma fechadura."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You see a sturdy door with no apparent locking device.",
+   "pt": "Você vê uma porta resistente sem mecanismo de tranca aparente."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "You see a sturdy door with an old, rusty lock.",
+   "pt": "Você vê uma porta resistente com uma fechadura velha e enferrujada."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You see a damaged door with a lock, which can be picked with\r\n lockpicks, and a highly explosive trap in the doorframe.",
+   "pt": "Você vê uma porta danificada com uma fechadura que pode ser aberta com gazuas e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "You see a damaged door with a lock on it and a highly\r\n explosive trap in the doorframe.",
+   "pt": "Você vê uma porta danificada com uma fechadura e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You see a damaged door with no apparent locking device and\r\n a highly explosive trap in the doorframe.",
+   "pt": "Você vê uma porta danificada sem mecanismo de tranca aparente e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You see a damaged door with an old, rusty lock and a highly\r\n explosive trap in the doorframe.",
+   "pt": "Você vê uma porta danificada com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "You see a damaged door with a lock, which can be picked with\r\n lockpicks, and a trap in the doorframe.",
+   "pt": "Você vê uma porta danificada com uma fechadura que pode ser aberta com gazuas e uma armadilha no batente."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You see a damaged door with a lock on it and a trap in\r\n the doorframe.",
+   "pt": "Você vê uma porta danificada com uma fechadura e uma armadilha no batente."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You see a damaged door with no apparent locking device and\r\n a trap in the doorframe.",
+   "pt": "Você vê uma porta danificada sem mecanismo de tranca aparente e uma armadilha no batente."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You see a damaged door with an old, rusty lock and a trap\r\n in the doorframe.",
+   "pt": "Você vê uma porta danificada com uma fechadura velha e enferrujada e uma armadilha no batente."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You see a damaged door with a lock, which can be picked with\r\n lockpicks, and a cut wire in the doorframe.",
+   "pt": "Você vê uma porta danificada com uma fechadura que pode ser aberta com gazuas e um fio cortado no batente."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You see a damaged door with a lock on it and a severed wire\r\n in the doorframe.",
+   "pt": "Você vê uma porta danificada com uma fechadura e um fio cortado no batente."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You see a damaged door with no apparent locking device and\r\n a severed wire in the doorframe.",
+   "pt": "Você vê uma porta danificada sem mecanismo de tranca aparente e um fio cortado no batente."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You see a damaged door with an old, rusty lock and a cut\r\n wire in the doorframe.",
+   "pt": "Você vê uma porta danificada com uma fechadura velha e enferrujada e um fio cortado no batente."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You see a damaged door with a lock, which can be picked with\r\n lockpicks.",
+   "pt": "Você vê uma porta danificada com uma fechadura que pode ser aberta com gazuas."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "You see a damaged door with a lock on it.",
+   "pt": "Você vê uma porta danificada com uma fechadura."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "You see a damaged door with no apparent locking device.",
+   "pt": "Você vê uma porta danificada sem mecanismo de tranca aparente."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "You see a damaged door with an old, rusty lock.",
+   "pt": "Você vê uma porta danificada com uma fechadura velha e enferrujada."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "You see an old door with a lock, which can be picked with\r\n lockpicks, and a highly explosive trap in the doorframe.",
+   "pt": "Você vê uma porta velha com uma fechadura que pode ser aberta com gazuas e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You see an old door with a lock on it and a highly\r\n explosive trap in the doorframe.",
+   "pt": "Você vê uma porta velha com uma fechadura e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You see an old door with no apparent locking device and\r\n a highly explosive trap in the doorframe.",
+   "pt": "Você vê uma porta velha sem mecanismo de tranca aparente e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You see an old door with an old, rusty lock and a highly\r\n explosive trap in the doorframe.",
+   "pt": "Você vê uma porta velha com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "You see an old door with a lock, which can be picked with\r\n lockpicks, and a trap in the doorframe.",
+   "pt": "Você vê uma porta velha com uma fechadura que pode ser aberta com gazuas e uma armadilha no batente."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "You see an old door with a lock on it and a trap in\r\n the doorframe.",
+   "pt": "Você vê uma porta velha com uma fechadura e uma armadilha no batente."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You see an old door with no apparent locking device and\r\n a trap in the doorframe.",
+   "pt": "Você vê uma porta velha sem mecanismo de tranca aparente e uma armadilha no batente."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You see an old door with an old, rusty lock and a trap\r\n in the doorframe.",
+   "pt": "Você vê uma porta velha com uma fechadura velha e enferrujada e uma armadilha no batente."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "You see an old door with a lock, which can be picked with\r\n lockpicks, and a cut wire in the doorframe.",
+   "pt": "Você vê uma porta velha com uma fechadura que pode ser aberta com gazuas e um fio cortado no batente."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "You see an old door with a lock on it and a severed wire\r\n in the doorframe.",
+   "pt": "Você vê uma porta velha com uma fechadura e um fio cortado no batente."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "You see an old door with no apparent locking device and\r\n a severed wire in the doorframe.",
+   "pt": "Você vê uma porta velha sem mecanismo de tranca aparente e um fio cortado no batente."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "You see an old door with an old, rusty lock and a cut\r\n wire in the doorframe.",
+   "pt": "Você vê uma porta velha com uma fechadura velha e enferrujada e um fio cortado no batente."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You see an old door with a lock, which can be picked with\r\n lockpicks,.",
+   "pt": "Você vê uma porta velha com uma fechadura que pode ser aberta com gazuas."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "You see an old door with a lock on it.",
+   "pt": "Você vê uma porta velha com uma fechadura."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You see an old door with no apparent locking device.",
+   "pt": "Você vê uma porta velha sem mecanismo de tranca aparente."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "You see an old door with an old, rusty lock.",
+   "pt": "Você vê uma porta velha com uma fechadura velha e enferrujada."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You set off the trap and were hit for ",
+   "pt": "Você disparou a armadilha e levou "
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": " sets off the trap and was hit for ",
+   "pt": " dispara a armadilha e leva "
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "You deftly pick the lock on the door.",
+   "pt": "Você abre a fechadura da porta com destreza."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Your lack of skill has jammed the lock on this door.",
+   "pt": "Sua falta de habilidade emperrou a fechadura desta porta."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You fail to pick the lock on this door.",
+   "pt": "Você não consegue abrir a fechadura desta porta."
+  },
+  {
+   "i": 73,
+   "n": 189,
+   "som": "",
+   "en": "You deftly lock the door.",
+   "pt": "Você tranca a porta com destreza."
+  },
+  {
+   "i": 74,
+   "n": 190,
+   "som": "",
+   "en": "You fail to lock the door.",
+   "pt": "Você não consegue trancar a porta."
+  },
+  {
+   "i": 75,
+   "n": 194,
+   "som": "",
+   "en": "You find a trap on the door.",
+   "pt": "Você encontra uma armadilha na porta."
+  },
+  {
+   "i": 76,
+   "n": 195,
+   "som": "",
+   "en": "You fail to find any traps on the door.",
+   "pt": "Você não encontra nenhuma armadilha na porta."
+  },
+  {
+   "i": 77,
+   "n": 196,
+   "som": "",
+   "en": "You skillfully disarm the trap.",
+   "pt": "Você desarma a armadilha com habilidade."
+  },
+  {
+   "i": 78,
+   "n": 198,
+   "som": "",
+   "en": "You fail to disarm the trap.",
+   "pt": "Você não consegue desarmar a armadilha."
+  },
+  {
+   "i": 79,
+   "n": 173,
+   "som": "",
+   "en": " deftly picks the lock on the door.",
+   "pt": " abre a fechadura da porta com destreza."
+  },
+  {
+   "i": 80,
+   "n": 174,
+   "som": "",
+   "en": "'s lack of skill has jammed the lock on this door.",
+   "pt": ", por falta de habilidade, emperrou a fechadura desta porta."
+  },
+  {
+   "i": 81,
+   "n": 175,
+   "som": "",
+   "en": " failed to pick the lock on this door.",
+   "pt": " não conseguiu abrir a fechadura desta porta."
+  },
+  {
+   "i": 82,
+   "n": 191,
+   "som": "",
+   "en": " deftly locks the door.",
+   "pt": " tranca a porta com destreza."
+  },
+  {
+   "i": 83,
+   "n": 192,
+   "som": "",
+   "en": " failed to lock the door.",
+   "pt": " não conseguiu trancar a porta."
+  },
+  {
+   "i": 84,
+   "n": 199,
+   "som": "",
+   "en": " finds a trap on the door.",
+   "pt": " encontra uma armadilha na porta."
+  },
+  {
+   "i": 85,
+   "n": 200,
+   "som": "",
+   "en": " fails to find any traps on the door.",
+   "pt": " não encontra nenhuma armadilha na porta."
+  },
+  {
+   "i": 86,
+   "n": 201,
+   "som": "",
+   "en": " skillfully disarms the trap.",
+   "pt": " desarma a armadilha com habilidade."
+  },
+  {
+   "i": 87,
+   "n": 202,
+   "som": "",
+   "en": " fails to disarm the trap.",
+   "pt": " não consegue desarmar a armadilha."
+  },
+  {
+   "i": 88,
+   "n": 400,
+   "som": "",
+   "en": "You unlock the door.",
+   "pt": "Você destranca a porta."
+  },
+  {
+   "i": 89,
+   "n": 176,
+   "som": "",
+   "en": "You bust the lock off the door.",
+   "pt": "Você arrebenta a fechadura da porta."
+  },
+  {
+   "i": 90,
+   "n": 177,
+   "som": "",
+   "en": "While trying to bust the lock, you strain your back and\r\n take a point of damage.",
+   "pt": "Ao tentar arrebentar a fechadura, você dá um mau jeito nas costas e leva um ponto de dano."
+  },
+  {
+   "i": 91,
+   "n": 178,
+   "som": "",
+   "en": "While trying to bust the lock, you strain your back and\r\n take ",
+   "pt": "Ao tentar arrebentar a fechadura, você dá um mau jeito nas costas e leva "
+  },
+  {
+   "i": 92,
+   "n": 179,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 93,
+   "n": 180,
+   "som": "",
+   "en": "You are too weak to bust the lock.",
+   "pt": "Você não tem força pra arrebentar a fechadura."
+  },
+  {
+   "i": 94,
+   "n": 181,
+   "som": "",
+   "en": " busts the lock off the door.",
+   "pt": " arrebenta a fechadura da porta."
+  },
+  {
+   "i": 95,
+   "n": 182,
+   "som": "",
+   "en": " strains his back while trying to bust the lock and takes\r\n a point of damage.",
+   "pt": " dá um mau jeito nas costas ao tentar arrebentar a fechadura e leva um ponto de dano."
+  },
+  {
+   "i": 96,
+   "n": 183,
+   "som": "",
+   "en": " strains his back while trying to bust the lock and takes ",
+   "pt": " dá um mau jeito nas costas ao tentar arrebentar a fechadura e leva "
+  },
+  {
+   "i": 97,
+   "n": 184,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 98,
+   "n": 185,
+   "som": "",
+   "en": " is too weak to bust the lock.",
+   "pt": " não tem força pra arrebentar a fechadura."
+  },
+  {
+   "i": 99,
+   "n": 186,
+   "som": "",
+   "en": " strains her back while trying to bust the lock and takes\r\n a point of damage.",
+   "pt": " dá um mau jeito nas costas ao tentar arrebentar a fechadura e leva um ponto de dano."
+  },
+  {
+   "i": 100,
+   "n": 187,
+   "som": "",
+   "en": " strains her back while trying to bust the lock and takes ",
+   "pt": " dá um mau jeito nas costas ao tentar arrebentar a fechadura e leva "
+  },
+  {
+   "i": 101,
+   "n": 188,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 102,
+   "n": 193,
+   "som": "",
+   "en": "The explosives don't even put a scratch on the door.",
+   "pt": "Os explosivos nem arranham a porta."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "The door appears to be locked. It looks like it takes some kind of thin card as a key.",
+   "pt": "A porta parece estar trancada. Pelo jeito, a chave é algum tipo de cartão fino."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "You hear the crackling of electricity running through the door.",
+   "pt": "Você ouve o estalar da eletricidade correndo pela porta."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": " notices the crackling of electricity running through the door.",
+   "pt": " percebe o estalar da eletricidade correndo pela porta."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "You are unable to place a trap on this door because\r\n the door is open.",
+   "pt": "Você não consegue pôr uma armadilha nesta porta porque ela está aberta."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": " is unable to place a trap on this door because the\r\n door is open.",
+   "pt": " não consegue pôr uma armadilha nesta porta porque ela está aberta."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "You skillfully set a trap in the door frame.",
+   "pt": "Você arma uma armadilha no batente com habilidade."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "You fail to set the trap properly in the door frame.",
+   "pt": "Você não consegue montar direito a armadilha no batente."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": " skillfully sets a trap in the door frame.",
+   "pt": " arma uma armadilha no batente com habilidade."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": " fails to set the trap properly in the door frame.",
+   "pt": " não consegue montar direito a armadilha no batente."
+  },
+  {
+   "i": 112,
+   "n": 300,
+   "som": "",
+   "en": "You unlock the door.",
+   "pt": "Você destranca a porta."
+  },
+  {
+   "i": 113,
+   "n": 301,
+   "som": "",
+   "en": "You lock the door.",
+   "pt": "Você tranca a porta."
+  },
+  {
+   "i": 114,
+   "n": 302,
+   "som": "",
+   "en": "You are unable to lock this door while it is open.",
+   "pt": "Você não consegue trancar esta porta enquanto ela está aberta."
+  },
+  {
+   "i": 115,
+   "n": 303,
+   "som": "",
+   "en": "That key does not fit in this lock.",
+   "pt": "Essa chave não entra nesta fechadura."
+  },
+  {
+   "i": 116,
+   "n": 320,
+   "som": "",
+   "en": "There's no way to lock this door.",
+   "pt": "Não há como trancar esta porta."
+  },
+  {
+   "i": 117,
+   "n": 500,
+   "som": "",
+   "en": "There is no way to untrap the door.",
+   "pt": "Não há como tirar a armadilha da porta."
+  }
+ ]
+}

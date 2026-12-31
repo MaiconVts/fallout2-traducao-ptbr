@@ -1,0 +1,299 @@
+{
+ "arquivo": "DIALOG/NEWRVB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You have arrived on a desert plain outside of New Reno.",
+   "pt": "Você chegou a uma planície desértica nos arredores de New Reno."
+  },
+  {
+   "i": 1,
+   "n": 110,
+   "som": "",
+   "en": "You see several crates filled with chemicals.",
+   "pt": "Você vê vários caixotes cheios de produtos químicos."
+  },
+  {
+   "i": 2,
+   "n": 120,
+   "som": "",
+   "en": "You see several crates filled with chemicals. You can't identify the chemicals,\r\n but they have been packed VERY carefully.",
+   "pt": "Você vê vários caixotes cheios de produtos químicos. Não dá para identificar quais são, mas foram embalados com MUITO cuidado."
+  },
+  {
+   "i": 3,
+   "n": 130,
+   "som": "",
+   "en": "You see a Vertibird.",
+   "pt": "Você vê um Vertibird."
+  },
+  {
+   "i": 4,
+   "n": 140,
+   "som": "",
+   "en": "You see a Vertibird... an advanced form of helicopter. Unfortunately, you have no\r\n idea how to operate it.",
+   "pt": "Você vê um Vertibird... um tipo avançado de helicóptero. Infelizmente, você não faz ideia de como operá-lo."
+  },
+  {
+   "i": 5,
+   "n": 150,
+   "som": "",
+   "en": "You have no idea how to operate it.",
+   "pt": "Você não faz ideia de como operá-lo."
+  },
+  {
+   "i": 6,
+   "n": 200,
+   "som": "",
+   "en": "(These guys give me the creeps...)",
+   "pt": "(Esses caras me dão arrepio...)"
+  },
+  {
+   "i": 7,
+   "n": 201,
+   "som": "",
+   "en": "(Shut up. Here they come.)",
+   "pt": "(Cala a boca. Lá vêm eles.)"
+  },
+  {
+   "i": 8,
+   "n": 202,
+   "som": "",
+   "en": "*Zztttt* Do you have the cargo we requested? *Zzzttt*",
+   "pt": "*Zztttt* Vocês estão com a carga que solicitamos? *Zzzttt*"
+  },
+  {
+   "i": 9,
+   "n": 203,
+   "som": "",
+   "en": "Yes, the chemicals are all here. You can check them if you like.",
+   "pt": "Sim, os produtos químicos estão todos aqui. Podem conferir se quiserem."
+  },
+  {
+   "i": 10,
+   "n": 204,
+   "som": "",
+   "en": "*Zztttt* That will not be necessary. *Zzzttt*",
+   "pt": "*Zztttt* Isso não será necessário. *Zzzttt*"
+  },
+  {
+   "i": 11,
+   "n": 205,
+   "som": "",
+   "en": "*Zztttt* You know what will happen if the chemicals do not meet the specifications\r\n we requested. *Zzzttt*",
+   "pt": "*Zztttt* Vocês sabem o que acontecerá se os produtos não atenderem às especificações que solicitamos. *Zzzttt*"
+  },
+  {
+   "i": 12,
+   "n": 206,
+   "som": "",
+   "en": "Right, of course. Uh, and you brought the lightbringers...?",
+   "pt": "Certo, claro. Ahn, e vocês trouxeram os lança-luz...?"
+  },
+  {
+   "i": 13,
+   "n": 207,
+   "som": "",
+   "en": "*Zztttt* The laser weapons are in our cargo bay. *Zzzttt**",
+   "pt": "*Zztttt* As armas laser estão no nosso compartimento de carga. *Zzzttt**"
+  },
+  {
+   "i": 14,
+   "n": 208,
+   "som": "",
+   "en": "*Zztttt* To insure your cooperation, we will transmit the arming sequence for them\r\n once the chemicals are loaded. *Zzzttt*",
+   "pt": "*Zztttt* Para garantir a cooperação de vocês, transmitiremos a sequência de ativação assim que os produtos forem embarcados. *Zzzttt*"
+  },
+  {
+   "i": 15,
+   "n": 209,
+   "som": "",
+   "en": "Uh...well...all right then. Load her up, boys --",
+   "pt": "Ahn... bom... tudo bem, então. Carreguem ela, rapazes --"
+  },
+  {
+   "i": 16,
+   "n": 210,
+   "som": "",
+   "en": "*Zztttt* No. *Zzzttt*",
+   "pt": "*Zztttt* Não. *Zzzttt*"
+  },
+  {
+   "i": 17,
+   "n": 211,
+   "som": "",
+   "en": "*Zztttt* We will load the cargo. *Zzzttt*",
+   "pt": "*Zztttt* Nós carregaremos a carga. *Zzzttt*"
+  },
+  {
+   "i": 18,
+   "n": 212,
+   "som": "",
+   "en": "Uh, right...right. Of course. Give them room, boys.",
+   "pt": "Ahn, certo... certo. Claro. Abram espaço pra eles, rapazes."
+  },
+  {
+   "i": 19,
+   "n": 213,
+   "som": "",
+   "en": "All right; we're good here. The rest of you guards head back to Reno. We'll meet up with you.",
+   "pt": "Beleza; tudo certo aqui. O resto dos guardas volta pra Reno. A gente encontra vocês."
+  },
+  {
+   "i": 20,
+   "n": 250,
+   "som": "",
+   "en": "Look! Someone's been watching us!",
+   "pt": "Olha! Tinha alguém vigiando a gente!"
+  },
+  {
+   "i": 21,
+   "n": 251,
+   "som": "",
+   "en": "Kill them!",
+   "pt": "Matem!"
+  },
+  {
+   "i": 22,
+   "n": 252,
+   "som": "",
+   "en": "Looks like we got us a spy...!",
+   "pt": "Parece que temos um espião...!"
+  },
+  {
+   "i": 23,
+   "n": 253,
+   "som": "",
+   "en": "*Zztttt* Mission aborted. Cargo failsafe sequence engaged. *Zzzttt*",
+   "pt": "*Zztttt* Missão abortada. Sequência de segurança da carga acionada. *Zzzttt*"
+  },
+  {
+   "i": 24,
+   "n": 254,
+   "som": "",
+   "en": "*Zztttt* Terminate hostiles, then return to base. *Zzzttt*",
+   "pt": "*Zztttt* Eliminar os hostis e retornar à base. *Zzzttt*"
+  },
+  {
+   "i": 25,
+   "n": 300,
+   "som": "",
+   "en": "Don't get near those armored fellas. They'll carve you up.",
+   "pt": "Não chega perto desses caras blindados. Eles te retalham."
+  },
+  {
+   "i": 26,
+   "n": 301,
+   "som": "",
+   "en": "Get back in position.",
+   "pt": "Volta pro seu posto."
+  },
+  {
+   "i": 27,
+   "n": 302,
+   "som": "",
+   "en": "Stop twitching...those armored guys don't like it much.",
+   "pt": "Para de se mexer... esses blindados não gostam muito disso."
+  },
+  {
+   "i": 28,
+   "n": 350,
+   "som": "",
+   "en": "Dammit! What are you doing, dipshit?!",
+   "pt": "Droga! O que você tá fazendo, seu merda?!"
+  },
+  {
+   "i": 29,
+   "n": 351,
+   "som": "",
+   "en": "Get back to your post! What the hell are you do --?!",
+   "pt": "Volta pro seu posto! Que porra você tá faze --?!"
+  },
+  {
+   "i": 30,
+   "n": 352,
+   "som": "",
+   "en": "*Zztttt* Mission aborted. Cargo failsafe sequence engaged. *Zzzttt*",
+   "pt": "*Zztttt* Missão abortada. Sequência de segurança da carga acionada. *Zzzttt*"
+  },
+  {
+   "i": 31,
+   "n": 353,
+   "som": "",
+   "en": "*Zztttt* Terminate hostiles, then return to base. *Zzzttt*",
+   "pt": "*Zztttt* Eliminar os hostis e retornar à base. *Zzzttt*"
+  },
+  {
+   "i": 32,
+   "n": 400,
+   "som": "",
+   "en": "[Looks like there is a door. Open it and climb in?]",
+   "pt": "[Parece que há uma porta. Abrir e entrar?]"
+  },
+  {
+   "i": 33,
+   "n": 401,
+   "som": "",
+   "en": "Yup",
+   "pt": "Sim"
+  },
+  {
+   "i": 34,
+   "n": 402,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando à toa"
+  },
+  {
+   "i": 35,
+   "n": 403,
+   "som": "",
+   "en": "Board the Vertibird.",
+   "pt": "Embarcar no Vertibird."
+  },
+  {
+   "i": 36,
+   "n": 404,
+   "som": "",
+   "en": "Leave it alone.",
+   "pt": "Deixar pra lá."
+  },
+  {
+   "i": 37,
+   "n": 450,
+   "som": "",
+   "en": "[The door seals behind you, and the Vertibird takes off! You can't open the door!]",
+   "pt": "[A porta se fecha atrás de você, e o Vertibird decola! Você não consegue abrir a porta!]"
+  },
+  {
+   "i": 38,
+   "n": 451,
+   "som": "",
+   "en": "Uh-oh",
+   "pt": "Ih, rapaz"
+  },
+  {
+   "i": 39,
+   "n": 452,
+   "som": "",
+   "en": "Oh, shit...",
+   "pt": "Ah, merda..."
+  },
+  {
+   "i": 40,
+   "n": 500,
+   "som": "",
+   "en": "These crates are filled with heavy metal canisters. Judging from the care packing\r\n them, you suspect that they contain some sort of hazardous chemicals.",
+   "pt": "Estes caixotes estão cheios de tambores de metal pesado. Pelo cuidado com que foram embalados, você suspeita que contenham algum tipo de substância química perigosa."
+  },
+  {
+   "i": 41,
+   "n": 550,
+   "som": "",
+   "en": "Now's probably not the best time to be striking up conversation.",
+   "pt": "Agora provavelmente não é a melhor hora para puxar conversa."
+  }
+ ]
+}

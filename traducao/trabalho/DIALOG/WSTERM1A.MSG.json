@@ -1,0 +1,271 @@
+{
+ "arquivo": "DIALOG/WSTERM1A.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an active computer terminal.",
+   "pt": "Você vê um terminal de computador ligado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Looking closely at the terminal you notice sign stating \"I*tel Inside\".",
+   "pt": "Olhando de perto o terminal, você nota um aviso escrito \"I*tel Inside\"."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You are unable to read what is on the monitor.",
+   "pt": "Você não consegue ler o que está no monitor."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": " is unable to read what is on the monitor.",
+   "pt": " não consegue ler o que está no monitor."
+  },
+  {
+   "i": 4,
+   "n": 103,
+   "som": "",
+   "en": "Main Power = Offline                      \r\n                       Backup power = Online\r\n                                             Reinitiating Security Program    \r\n                                  Warning - Low Power - Force Fields at 50%\r\n                      Finished loading...\r\n                                                  Skynet Security Check Point 1\r\n                               Please Enter Password:_",
+   "pt": "Energia Principal = Desligada                      \r\n                       Energia de Reserva = Ligada\r\n                                             Reiniciando Programa de Segurança    \r\n                                  Atenção - Pouca Energia - Campos de Força a 50%\r\n                      Carregamento concluído...\r\n                                                  Posto de Controle de Segurança Skynet 1\r\n                               Digite a Senha:_"
+  },
+  {
+   "i": 5,
+   "n": 104,
+   "som": "",
+   "en": "Skynet Security Check Point 1\r\n                             Please Enter Password:_",
+   "pt": "Posto de Controle de Segurança Skynet 1\r\n                             Digite a Senha:_"
+  },
+  {
+   "i": 6,
+   "n": 105,
+   "som": "",
+   "en": "Tchaikovsky",
+   "pt": "Tchaikovsky"
+  },
+  {
+   "i": 7,
+   "n": 106,
+   "som": "",
+   "en": "Open Says Me",
+   "pt": "Abre-te, Sésamo"
+  },
+  {
+   "i": 8,
+   "n": 107,
+   "som": "",
+   "en": "Sierra",
+   "pt": "Sierra"
+  },
+  {
+   "i": 9,
+   "n": 108,
+   "som": "",
+   "en": "Armageddon",
+   "pt": "Armageddon"
+  },
+  {
+   "i": 10,
+   "n": 109,
+   "som": "",
+   "en": "Hack into security systems",
+   "pt": "Invadir os sistemas de segurança"
+  },
+  {
+   "i": 11,
+   "n": 110,
+   "som": "",
+   "en": "You don't have a clue. Exit.",
+   "pt": "Você não faz ideia. Sair."
+  },
+  {
+   "i": 12,
+   "n": 113,
+   "som": "",
+   "en": "Force Fields Disabled - Level 1",
+   "pt": "Campos de Força Desativados - Nível 1"
+  },
+  {
+   "i": 13,
+   "n": 115,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 14,
+   "n": 117,
+   "som": "",
+   "en": "Access to this terminal has been terminated.",
+   "pt": "O acesso a este terminal foi encerrado."
+  },
+  {
+   "i": 15,
+   "n": 119,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 16,
+   "n": 121,
+   "som": "",
+   "en": "Error 29\r\n                                                            Unable to contact server\r\n                                     Please reboot",
+   "pt": "Erro 29\r\n                                                            Não foi possível contatar o servidor\r\n                                     Reinicie"
+  },
+  {
+   "i": 17,
+   "n": 123,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 18,
+   "n": 124,
+   "som": "",
+   "en": "Access Granted\r\n                                                 Force Fields Level 1: Deactivated",
+   "pt": "Acesso Concedido\r\n                                                 Campos de Força Nível 1: Desativados"
+  },
+  {
+   "i": 19,
+   "n": 125,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 20,
+   "n": 126,
+   "som": "",
+   "en": "Invalid Password\r\n                                                      Access Denied\r\n                                                      Please enter Password:_",
+   "pt": "Senha Inválida\r\n                                                      Acesso Negado\r\n                                                      Digite a Senha:_"
+  },
+  {
+   "i": 21,
+   "n": 127,
+   "som": "",
+   "en": "Tchaikovsky",
+   "pt": "Tchaikovsky"
+  },
+  {
+   "i": 22,
+   "n": 128,
+   "som": "",
+   "en": "Open Says Me",
+   "pt": "Abre-te, Sésamo"
+  },
+  {
+   "i": 23,
+   "n": 129,
+   "som": "",
+   "en": "Sierra",
+   "pt": "Sierra"
+  },
+  {
+   "i": 24,
+   "n": 130,
+   "som": "",
+   "en": "Armageddon",
+   "pt": "Armageddon"
+  },
+  {
+   "i": 25,
+   "n": 131,
+   "som": "",
+   "en": "Hack into Security Systems",
+   "pt": "Invadir os Sistemas de Segurança"
+  },
+  {
+   "i": 26,
+   "n": 132,
+   "som": "",
+   "en": "You don't have a clue. Exit.",
+   "pt": "Você não faz ideia. Sair."
+  },
+  {
+   "i": 27,
+   "n": 133,
+   "som": "",
+   "en": "[Pressing <Ctrl><Alt><C> causes the program to crash. You hope the rest of the security measures are this easy to defeat.]",
+   "pt": "[Apertar <Ctrl><Alt><C> faz o programa travar. Você torce para o resto das medidas de segurança ser fácil assim de derrotar.]"
+  },
+  {
+   "i": 28,
+   "n": 134,
+   "som": "",
+   "en": "Exit.",
+   "pt": "Sair."
+  },
+  {
+   "i": 29,
+   "n": 135,
+   "som": "",
+   "en": "Security Breach Level 1\r\n                                   Activating Security Protocol\r\n                                   User access to this terminal is terminated\r\n                      End Transmission",
+   "pt": "Violação de Segurança Nível 1\r\n                                   Ativando Protocolo de Segurança\r\n                                   O acesso de usuário a este terminal foi encerrado\r\n                      Fim da Transmissão"
+  },
+  {
+   "i": 30,
+   "n": 136,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 31,
+   "n": 137,
+   "som": "",
+   "en": "Your ineptness has caused you to set off the alarm system.",
+   "pt": "A sua falta de jeito fez você disparar o sistema de alarme."
+  },
+  {
+   "i": 32,
+   "n": 138,
+   "som": "",
+   "en": "It's no use, the program is just too complicated for you to understand.",
+   "pt": "Não adianta, o programa é complicado demais para você entender."
+  },
+  {
+   "i": 33,
+   "n": 139,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 34,
+   "n": 300,
+   "som": "",
+   "en": "The computer seems to have some sort of defense mechanism.",
+   "pt": "O computador parece ter algum tipo de mecanismo de defesa."
+  },
+  {
+   "i": 35,
+   "n": 301,
+   "som": "",
+   "en": "You are shocked for ",
+   "pt": "Você leva um choque de "
+  },
+  {
+   "i": 36,
+   "n": 302,
+   "som": "",
+   "en": " is shocked for ",
+   "pt": " leva um choque de "
+  },
+  {
+   "i": 37,
+   "n": 303,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  }
+ ]
+}

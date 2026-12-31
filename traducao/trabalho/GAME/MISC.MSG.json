@@ -1,0 +1,887 @@
+{
+ "arquivo": "GAME/MISC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 0,
+   "som": "",
+   "en": "Are you sure you want to quit?",
+   "pt": "Tem certeza de que quer sair?"
+  },
+  {
+   "i": 1,
+   "n": 1,
+   "som": "",
+   "en": "Demo version",
+   "pt": "Versão de demonstração"
+  },
+  {
+   "i": 2,
+   "n": 2,
+   "som": "",
+   "en": "Default character will be used.",
+   "pt": "O personagem padrão será usado."
+  },
+  {
+   "i": 3,
+   "n": 3,
+   "som": "",
+   "en": "Saved screenshot.",
+   "pt": "Captura de tela salva."
+  },
+  {
+   "i": 4,
+   "n": 4,
+   "som": "",
+   "en": "Quick load game successfully loaded.",
+   "pt": "Jogo do salvamento rápido carregado."
+  },
+  {
+   "i": 5,
+   "n": 5,
+   "som": "",
+   "en": "Quick save game successfully saved.",
+   "pt": "Salvamento rápido concluído."
+  },
+  {
+   "i": 6,
+   "n": 6,
+   "som": "",
+   "en": "Demo time limit exceeded.",
+   "pt": "Tempo limite da demonstração esgotado."
+  },
+  {
+   "i": 7,
+   "n": 7,
+   "som": "",
+   "en": "Pipboy not available in combat!",
+   "pt": "Pip-Boy indisponível em combate!"
+  },
+  {
+   "i": 8,
+   "n": 8,
+   "som": "",
+   "en": "Error saving screenshot.",
+   "pt": "Erro ao salvar a captura de tela."
+  },
+  {
+   "i": 9,
+   "n": 9,
+   "som": "",
+   "en": "INTRO",
+   "pt": "INTRO"
+  },
+  {
+   "i": 10,
+   "n": 10,
+   "som": "",
+   "en": "NEW GAME",
+   "pt": "NOVO JOGO"
+  },
+  {
+   "i": 11,
+   "n": 11,
+   "som": "",
+   "en": "LOAD GAME",
+   "pt": "CARREGAR JOGO"
+  },
+  {
+   "i": 12,
+   "n": 12,
+   "som": "",
+   "en": "OPTIONS",
+   "pt": "OPÇÕES"
+  },
+  {
+   "i": 13,
+   "n": 13,
+   "som": "",
+   "en": "CREDITS",
+   "pt": "CRÉDITOS"
+  },
+  {
+   "i": 14,
+   "n": 14,
+   "som": "",
+   "en": "EXIT",
+   "pt": "SAIR"
+  },
+  {
+   "i": 15,
+   "n": 15,
+   "som": "",
+   "en": "Action Points",
+   "pt": "Pontos de Ação"
+  },
+  {
+   "i": 16,
+   "n": 16,
+   "som": "",
+   "en": "Hit Points",
+   "pt": "Pontos de Vida"
+  },
+  {
+   "i": 17,
+   "n": 17,
+   "som": "",
+   "en": "The motion sensor option is not installed.",
+   "pt": "O sensor de movimento não está instalado."
+  },
+  {
+   "i": 18,
+   "n": 18,
+   "som": "",
+   "en": "The motion sensor has no charges remaining.",
+   "pt": "O sensor de movimento está sem cargas."
+  },
+  {
+   "i": 19,
+   "n": 20,
+   "som": "",
+   "en": "Copyright(c) 1998 Interplay Productions.  All rights reserved.",
+   "pt": "Copyright(c) 1998 Interplay Productions. Todos os direitos reservados."
+  },
+  {
+   "i": 20,
+   "n": 30,
+   "som": "",
+   "en": "Do you wish to continue playing?",
+   "pt": "Quer continuar jogando?"
+  },
+  {
+   "i": 21,
+   "n": 50,
+   "som": "",
+   "en": "Running Fallout 2 requires the CD!",
+   "pt": "É preciso o CD para rodar o Fallout 2!"
+  },
+  {
+   "i": 22,
+   "n": 100,
+   "som": "",
+   "en": "Error saving game config file!",
+   "pt": "Erro ao salvar o arquivo de configuração do jogo!"
+  },
+  {
+   "i": 23,
+   "n": 101,
+   "som": "",
+   "en": "Game settings not saved.",
+   "pt": "As configurações do jogo não foram salvas."
+  },
+  {
+   "i": 24,
+   "n": 1000,
+   "som": "",
+   "en": "You feel very nauseous.",
+   "pt": "Você sente muito enjoo."
+  },
+  {
+   "i": 25,
+   "n": 1001,
+   "som": "",
+   "en": "You feel very nauseous, and after some mild vomiting, slightly fatigued.",
+   "pt": "Você sente muito enjoo e, depois de vomitar um pouco, um leve cansaço."
+  },
+  {
+   "i": 26,
+   "n": 1002,
+   "som": "",
+   "en": "You are very fatigued, the vomiting does not stop, and your recovery time is impaired.",
+   "pt": "Você sente um cansaço enorme, o vômito não para e sua recuperação fica prejudicada."
+  },
+  {
+   "i": 27,
+   "n": 1003,
+   "som": "",
+   "en": "You are hemorrhaging violently. You are very sick, and your hair is falling out.",
+   "pt": "Você está com uma hemorragia violenta. Seu mal-estar é grave, e seu cabelo está caindo."
+  },
+  {
+   "i": 28,
+   "n": 1004,
+   "som": "",
+   "en": "You are hemorrhaging violently and continuously. The vomitus is stained red from your blood. Your skin is falling off of your bones.",
+   "pt": "Você sangra violenta e continuamente. O vômito sai vermelho de sangue. Sua pele está caindo dos ossos."
+  },
+  {
+   "i": 29,
+   "n": 1005,
+   "som": "",
+   "en": "There is bleeding from your intestines and you have severe diarrhea. You feel bloated and are in intense agony.",
+   "pt": "Há sangramento nos intestinos e você tem uma diarreia forte. Sua barriga incha e a agonia é intensa."
+  },
+  {
+   "i": 30,
+   "n": 1006,
+   "som": "",
+   "en": "You have died from radiation sickness.",
+   "pt": "Você morreu de doença da radiação."
+  },
+  {
+   "i": 31,
+   "n": 1007,
+   "som": "",
+   "en": "You have received a large dose of radiation.",
+   "pt": "Você recebeu uma grande dose de radiação."
+  },
+  {
+   "i": 32,
+   "n": 1008,
+   "som": "",
+   "en": "The geiger counter is clicking.",
+   "pt": "O contador Geiger está estalando."
+  },
+  {
+   "i": 33,
+   "n": 1009,
+   "som": "",
+   "en": "The geiger counter is clicking wildly.",
+   "pt": "O contador Geiger está estalando feito louco."
+  },
+  {
+   "i": 34,
+   "n": 2000,
+   "som": "",
+   "en": "You cannot get there.",
+   "pt": "Não dá para chegar aí."
+  },
+  {
+   "i": 35,
+   "n": 2001,
+   "som": "",
+   "en": "The lock is jammed.",
+   "pt": "A fechadura emperrou."
+  },
+  {
+   "i": 36,
+   "n": 3000,
+   "som": "",
+   "en": "You have been poisoned!",
+   "pt": "Você sofreu envenenamento!"
+  },
+  {
+   "i": 37,
+   "n": 3001,
+   "som": "",
+   "en": "You take damage from poison.",
+   "pt": "Você sofre dano por causa do veneno."
+  },
+  {
+   "i": 38,
+   "n": 3002,
+   "som": "",
+   "en": "You feel a little better.",
+   "pt": "Você se sente um pouco melhor."
+  },
+  {
+   "i": 39,
+   "n": 3003,
+   "som": "",
+   "en": "You feel better.",
+   "pt": "Você se sente melhor."
+  },
+  {
+   "i": 40,
+   "n": 4000,
+   "som": "",
+   "en": "Due to your inept handling, the explosive detonates prematurely.",
+   "pt": "Por causa do seu manuseio desastrado, o explosivo detona antes da hora."
+  },
+  {
+   "i": 41,
+   "n": 5000,
+   "som": "",
+   "en": "uses",
+   "pt": "usa"
+  },
+  {
+   "i": 42,
+   "n": 5001,
+   "som": "",
+   "en": "is out of ammo for the",
+   "pt": "está sem munição para:"
+  },
+  {
+   "i": 43,
+   "n": 5002,
+   "som": "",
+   "en": "reloads the",
+   "pt": "recarrega:"
+  },
+  {
+   "i": 44,
+   "n": 6000,
+   "som": "",
+   "en": "Ask about what?",
+   "pt": "Perguntar sobre o quê?"
+  },
+  {
+   "i": 45,
+   "n": 7000,
+   "som": "",
+   "en": "You aren't wearing the pipboy!",
+   "pt": "Você não está usando o Pip-Boy!"
+  },
+  {
+   "i": 46,
+   "n": 8000,
+   "som": "",
+   "en": "You are overloaded.",
+   "pt": "Você está com excesso de peso."
+  },
+  {
+   "i": 47,
+   "n": 8001,
+   "som": "",
+   "en": "%s is overloaded.",
+   "pt": "%s está com excesso de peso."
+  },
+  {
+   "i": 48,
+   "n": 8500,
+   "som": "",
+   "en": "You gain %d experience points for successful use of the outdoorsman skill.",
+   "pt": "Você ganha %d pontos de experiência por usar bem a perícia Natureba."
+  },
+  {
+   "i": 49,
+   "n": 9000,
+   "som": "",
+   "en": "%s has gained in some abilities.",
+   "pt": "%s ganhou algumas habilidades."
+  },
+  {
+   "i": 50,
+   "n": 9010,
+   "som": "",
+   "en": "Whoa. I suddenly felt a rush of experience.",
+   "pt": "Uau. De repente senti uma onda de experiência."
+  },
+  {
+   "i": 51,
+   "n": 9011,
+   "som": "",
+   "en": "Level up, baby! Level up!",
+   "pt": "Subi de nível, galera! Nível novo!"
+  },
+  {
+   "i": 52,
+   "n": 9012,
+   "som": "",
+   "en": "I feel a great disturbance in the force. As if all my skills have gained % points.",
+   "pt": "Sinto uma grande perturbação na Força. Como se todas as minhas perícias ganhassem % pontos."
+  },
+  {
+   "i": 53,
+   "n": 9013,
+   "som": "",
+   "en": "I feel tougher. Stronger. Smarter.",
+   "pt": "Sinto que estou mais forte. Mais casca-grossa. Mais inteligente."
+  },
+  {
+   "i": 54,
+   "n": 9020,
+   "som": "",
+   "en": "Wow! I feel as if I've passed some arbitrary experience value and gained more power!",
+   "pt": "Uau! Parece que passei de um valor qualquer de experiência e ganhei mais poder!"
+  },
+  {
+   "i": 55,
+   "n": 9021,
+   "som": "",
+   "en": "Aaagggh! Muscles... bulging... Stats... increasing.... Gaining level...",
+   "pt": "Aaarrrgh! Músculos... inchando... Atributos... aumentando.... Subindo de nível..."
+  },
+  {
+   "i": 56,
+   "n": 9022,
+   "som": "",
+   "en": "Gimme a diploma and a silly lookin' hat with a tassel, 'cause I just graduated!",
+   "pt": "Me deem um diploma e um chapéu ridículo com borla, porque eu acabei de me formar!"
+  },
+  {
+   "i": 57,
+   "n": 9023,
+   "som": "",
+   "en": "Hey, I feel more powerful! Does that mean I get a pay raise?",
+   "pt": "Ei, sinto que estou com mais poder! Isso quer dizer que vou ganhar aumento?"
+  },
+  {
+   "i": 58,
+   "n": 9030,
+   "som": "",
+   "en": "It's all comin' back to me now...",
+   "pt": "Agora está voltando tudo..."
+  },
+  {
+   "i": 59,
+   "n": 9031,
+   "som": "",
+   "en": "Heh. Guess you can teach an old dog new tricks.",
+   "pt": "He. Pelo visto dá para ensinar truque novo a cachorro velho."
+  },
+  {
+   "i": 60,
+   "n": 9032,
+   "som": "",
+   "en": "Looks like all this travelling has paid off.",
+   "pt": "Parece que toda essa viagem valeu a pena."
+  },
+  {
+   "i": 61,
+   "n": 9033,
+   "som": "",
+   "en": "I've learned some new tricks.",
+   "pt": "Aprendi uns truques novos."
+  },
+  {
+   "i": 62,
+   "n": 9040,
+   "som": "",
+   "en": "Grandfather teaches. We learn.",
+   "pt": "O Vovô ensina. Nós aprende."
+  },
+  {
+   "i": 63,
+   "n": 9041,
+   "som": "",
+   "en": "We learn more from the spirits, Mahn.",
+   "pt": "Nós aprende mais com os espíritos, cara."
+  },
+  {
+   "i": 64,
+   "n": 9042,
+   "som": "",
+   "en": "We be learnin' now.",
+   "pt": "Nós tá aprendendo agora."
+  },
+  {
+   "i": 65,
+   "n": 9043,
+   "som": "",
+   "en": "Da great spirit move in Sulik now.",
+   "pt": "O grande espírito se mexe no Sulik agora."
+  },
+  {
+   "i": 66,
+   "n": 9044,
+   "som": "",
+   "en": "We be one wit da Grandfather Bone now, Mahn.",
+   "pt": "Nós é um só com o Vovô Osso agora, cara."
+  },
+  {
+   "i": 67,
+   "n": 9045,
+   "som": "",
+   "en": "We be the Grandfather now.",
+   "pt": "Nós é o Vovô agora."
+  },
+  {
+   "i": 68,
+   "n": 9050,
+   "som": "",
+   "en": "Oh dear...I've actually learned something from this.",
+   "pt": "Ai, meu Deus... eu realmente aprendi alguma coisa com isso."
+  },
+  {
+   "i": 69,
+   "n": 9051,
+   "som": "",
+   "en": "The guilt of this is going to kill me.",
+   "pt": "A culpa por isso vai me matar."
+  },
+  {
+   "i": 70,
+   "n": 9052,
+   "som": "",
+   "en": "I can't believe I survived this far.",
+   "pt": "Nem acredito que sobrevivi até aqui."
+  },
+  {
+   "i": 71,
+   "n": 9060,
+   "som": "",
+   "en": "Woof!",
+   "pt": "Au!"
+  },
+  {
+   "i": 72,
+   "n": 9061,
+   "som": "",
+   "en": "Woof!",
+   "pt": "Au!"
+  },
+  {
+   "i": 73,
+   "n": 9062,
+   "som": "",
+   "en": "Woof!",
+   "pt": "Au!"
+  },
+  {
+   "i": 74,
+   "n": 9063,
+   "som": "",
+   "en": "Woof!",
+   "pt": "Au!"
+  },
+  {
+   "i": 75,
+   "n": 9064,
+   "som": "",
+   "en": "Woof! Woof!",
+   "pt": "Au! Au!"
+  },
+  {
+   "i": 76,
+   "n": 9070,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 77,
+   "n": 9071,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 78,
+   "n": 9080,
+   "som": "",
+   "en": "I do believe I have gained some knowledge!",
+   "pt": "Creio que adquiri algum conhecimento!"
+  },
+  {
+   "i": 79,
+   "n": 9081,
+   "som": "",
+   "en": "Clarity of knowledge is a gift.",
+   "pt": "A clareza do conhecimento é uma dádiva."
+  },
+  {
+   "i": 80,
+   "n": 9082,
+   "som": "",
+   "en": "I seem to be maturing nicely.",
+   "pt": "Parece que estou amadurecendo bem."
+  },
+  {
+   "i": 81,
+   "n": 9083,
+   "som": "",
+   "en": "I am surpassing even Gruthar in knowlege.",
+   "pt": "Já supero até Gruthar em conhecimento."
+  },
+  {
+   "i": 82,
+   "n": 9084,
+   "som": "",
+   "en": "I am stronger amongst those of the pack now.",
+   "pt": "Agora sou mais forte entre os do bando."
+  },
+  {
+   "i": 83,
+   "n": 9085,
+   "som": "",
+   "en": "I am now the mightiest amongst my pack.",
+   "pt": "Agora sou o mais poderoso do meu bando."
+  },
+  {
+   "i": 84,
+   "n": 9090,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 85,
+   "n": 9091,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 86,
+   "n": 9100,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 87,
+   "n": 9101,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 88,
+   "n": 9110,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 89,
+   "n": 9111,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 90,
+   "n": 9120,
+   "som": "",
+   "en": "DATA ANALYSIS COMPLETE. UPGRADING ALL SYSTEMS.",
+   "pt": "ANÁLISE DE DADOS CONCLUÍDA. ATUALIZANDO TODOS OS SISTEMAS."
+  },
+  {
+   "i": 91,
+   "n": 9121,
+   "som": "",
+   "en": "NEW DATA COLLECTED. ENHANCING TARGETING SYSTEMS.",
+   "pt": "NOVOS DADOS COLETADOS. APRIMORANDO SISTEMAS DE MIRA."
+  },
+  {
+   "i": 92,
+   "n": 9122,
+   "som": "",
+   "en": "SYSTEM RETROFITTING COMPLETED.",
+   "pt": "MODERNIZAÇÃO DOS SISTEMAS CONCLUÍDA."
+  },
+  {
+   "i": 93,
+   "n": 9123,
+   "som": "",
+   "en": "TARGETING SYSTEMS RECALIBRATED. 20% INCREASE IN ACCURACY.",
+   "pt": "SISTEMAS DE MIRA RECALIBRADOS. PRECISÃO AUMENTADA EM 20%."
+  },
+  {
+   "i": 94,
+   "n": 9124,
+   "som": "",
+   "en": "OPTIMAL PERFORMANCE REACHED.",
+   "pt": "DESEMPENHO IDEAL ALCANÇADO."
+  },
+  {
+   "i": 95,
+   "n": 9130,
+   "som": "",
+   "en": "Boss! I think I'm finally getting the hang of this.",
+   "pt": "Chefe! Acho que finalmente estou pegando o jeito."
+  },
+  {
+   "i": 96,
+   "n": 9131,
+   "som": "",
+   "en": "I'm actually getting better! Told you I wouldn't let you down, Boss.",
+   "pt": "Estou melhorando mesmo! Falei que não ia te decepcionar, Chefe."
+  },
+  {
+   "i": 97,
+   "n": 9132,
+   "som": "",
+   "en": "Hey... wait... now I get it. I don't think I'm leading my targets enough.",
+   "pt": "Ei... espera... agora entendi. Acho que não estou dando a antecipação certa na mira."
+  },
+  {
+   "i": 98,
+   "n": 9133,
+   "som": "",
+   "en": "See, Boss! You can teach an old dog new tricks!",
+   "pt": "Viu, Chefe! Dá para ensinar truque novo a cachorro velho!"
+  },
+  {
+   "i": 99,
+   "n": 9134,
+   "som": "",
+   "en": "You know what, Boss? I think I'm actually learning a thing or two.",
+   "pt": "Sabe de uma coisa, Chefe? Acho que estou mesmo aprendendo uma coisa ou outra."
+  },
+  {
+   "i": 100,
+   "n": 9135,
+   "som": "",
+   "en": "I'm getting pretty good at this. See, Boss. All good things get better with time.",
+   "pt": "Estou ficando muito bom nisso. Viu, Chefe. Tudo que é bom melhora com o tempo."
+  },
+  {
+   "i": 101,
+   "n": 9140,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 102,
+   "n": 9141,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 103,
+   "n": 9150,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 104,
+   "n": 9151,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 105,
+   "n": 9160,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 106,
+   "n": 9161,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 107,
+   "n": 9170,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 108,
+   "n": 9171,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 109,
+   "n": 9180,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 110,
+   "n": 9181,
+   "som": "",
+   "en": "I learned some new things!",
+   "pt": "Eu aprendi coisas novas!"
+  },
+  {
+   "i": 111,
+   "n": 9190,
+   "som": "",
+   "en": "Woof WOOF!",
+   "pt": "Au AUUU!"
+  },
+  {
+   "i": 112,
+   "n": 9191,
+   "som": "",
+   "en": "Woof WOOF WOOOOF!",
+   "pt": "Au AUUU AUUUUU!"
+  },
+  {
+   "i": 113,
+   "n": 9192,
+   "som": "",
+   "en": "Woof WOOF WOOOOF!",
+   "pt": "Au AUUU AUUUUU!"
+  },
+  {
+   "i": 114,
+   "n": 9193,
+   "som": "",
+   "en": "Woof WOOF WOOOOF!",
+   "pt": "Au AUUU AUUUUU!"
+  },
+  {
+   "i": 115,
+   "n": 9194,
+   "som": "",
+   "en": "Woof WOOF WOOOOF!",
+   "pt": "Au AUUU AUUUUU!"
+  },
+  {
+   "i": 116,
+   "n": 9195,
+   "som": "",
+   "en": "Wa-WOOOOF!",
+   "pt": "Uá-AUUUUU!"
+  },
+  {
+   "i": 117,
+   "n": 9200,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 118,
+   "n": 9210,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 119,
+   "n": 9220,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 120,
+   "n": 9230,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 121,
+   "n": 9240,
+   "som": "",
+   "en": "Initiating program update, Master... Upgrade complete.",
+   "pt": "Iniciando atualização de programa, Mestre... Atualização concluída."
+  },
+  {
+   "i": 122,
+   "n": 9241,
+   "som": "",
+   "en": "Installing software upgrade, Master... Version 2.0 installed.",
+   "pt": "Instalando atualização de software, Mestre... Versão 2.0 instalada."
+  },
+  {
+   "i": 123,
+   "n": 9242,
+   "som": "",
+   "en": "Performing hardware modifications, Master... Systems nominal.",
+   "pt": "Realizando modificações de hardware, Mestre... Sistemas nominais."
+  },
+  {
+   "i": 124,
+   "n": 9243,
+   "som": "",
+   "en": "Performing hardware modifications, Master... Systems optimal!",
+   "pt": "Realizando modificações de hardware, Mestre... Sistemas ideais!"
+  },
+  {
+   "i": 125,
+   "n": 9250,
+   "som": "",
+   "en": "",
+   "pt": ""
+  }
+ ]
+}

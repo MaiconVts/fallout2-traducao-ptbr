@@ -1,0 +1,1531 @@
+{
+ "arquivo": "DIALOG/NCORVILL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Orville Wright.",
+   "pt": "Você vê Orville Wright."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a well-dressed gentleman. He looks perpetually pissed off. That's probably why his brown hair is graying around the edges.",
+   "pt": "Você vê um cavalheiro bem-vestido. Ele parece estar sempre puto. Deve ser por isso que o cabelo castanho dele está ficando grisalho nas pontas."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see a grumbling Orville Wright. He looks like he is about to pull out what remains of his hair.",
+   "pt": "Você vê Orville Wright resmungando. Parece que ele vai arrancar o que sobrou do próprio cabelo."
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "You see a grumbling Orville Wright. He looks upset and is sighing a lot.",
+   "pt": "Você vê Orville Wright resmungando. Ele parece chateado e não para de suspirar."
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "Get away from there!",
+   "pt": "Sai daí!"
+  },
+  {
+   "i": 5,
+   "n": 210,
+   "som": "",
+   "en": "Kids, get away! It's a hitman!",
+   "pt": "Crianças, saiam daí! É um matador!"
+  },
+  {
+   "i": 6,
+   "n": 211,
+   "som": "",
+   "en": "You're gonna die, you sonuvabitch.",
+   "pt": "Cê vai morrer, seu filho duma égua."
+  },
+  {
+   "i": 7,
+   "n": 212,
+   "som": "",
+   "en": "Come into my house, will you…",
+   "pt": "Entrar na minha casa, é..."
+  },
+  {
+   "i": 8,
+   "n": 213,
+   "som": "",
+   "en": "So they send you to do their dirty work…",
+   "pt": "Então eles mandam você pra fazer o serviço sujo..."
+  },
+  {
+   "i": 9,
+   "n": 214,
+   "som": "",
+   "en": "You two-bit hitman, this is your last job…",
+   "pt": "Seu matador de meia-tigela, este é o teu último serviço..."
+  },
+  {
+   "i": 10,
+   "n": 220,
+   "som": "",
+   "en": "Marriage ain't a word. It's a life sentence.",
+   "pt": "Casamento não é palavra. É pena de prisão perpétua."
+  },
+  {
+   "i": 11,
+   "n": 221,
+   "som": "",
+   "en": "Damn Salvatores…",
+   "pt": "Salvatores malditos..."
+  },
+  {
+   "i": 12,
+   "n": 222,
+   "som": "",
+   "en": "Where are those damn kids…",
+   "pt": "Cadê aqueles moleques danados..."
+  },
+  {
+   "i": 13,
+   "n": 223,
+   "som": "",
+   "en": "Anybody seen Christopher around? Tell that boy I want to see him. Now.",
+   "pt": "Alguém viu o Christopher? Fala pra esse menino que quero ver ele. Agora."
+  },
+  {
+   "i": 14,
+   "n": 224,
+   "som": "",
+   "en": "I wonder if our marriage is legally binding…",
+   "pt": "Será que o nosso casamento tem valor na lei..."
+  },
+  {
+   "i": 15,
+   "n": 225,
+   "som": "",
+   "en": "Profits this quarter are down…better start watering down the hootch.",
+   "pt": "O lucro caiu neste trimestre... melhor começar a batizar a birita."
+  },
+  {
+   "i": 16,
+   "n": 226,
+   "som": "",
+   "en": "Need more ethyl alcohol. And less Ethyl Wright…",
+   "pt": "Preciso de mais álcool etílico. E de menos Ethyl Wright..."
+  },
+  {
+   "i": 17,
+   "n": 227,
+   "som": "",
+   "en": "Salvatores are being quiet…",
+   "pt": "Os Salvatores andam quietos..."
+  },
+  {
+   "i": 18,
+   "n": 228,
+   "som": "",
+   "en": "Where the hell is that woman? Ethyl! Ethyl!",
+   "pt": "Cadê o diabo daquela mulher? Ethyl! Ethyl!"
+  },
+  {
+   "i": 19,
+   "n": 229,
+   "som": "",
+   "en": "Need to stop cursing around the kids...",
+   "pt": "Tenho que parar de xingar perto das crianças..."
+  },
+  {
+   "i": 20,
+   "n": 230,
+   "som": "",
+   "en": "We're gonna have to expand distribution if we're gonna stay on the Reno map...",
+   "pt": "A gente vai ter que aumentar a distribuição se quiser continuar no mapa de Reno..."
+  },
+  {
+   "i": 21,
+   "n": 231,
+   "som": "",
+   "en": "If Christopher gives me any more backtalk...",
+   "pt": "Se o Christopher me responder atravessado mais uma vez..."
+  },
+  {
+   "i": 22,
+   "n": 232,
+   "som": "",
+   "en": "Bring me my book.",
+   "pt": "Traz o meu livro."
+  },
+  {
+   "i": 23,
+   "n": 233,
+   "som": "",
+   "en": "Poor Richard…",
+   "pt": "Pobre Richard..."
+  },
+  {
+   "i": 24,
+   "n": 234,
+   "som": "",
+   "en": "Is a little peace and quiet too much to ask?!! Keep it down!",
+   "pt": "É pedir demais um pouco de paz e sossego?!! Baixa esse barulho!"
+  },
+  {
+   "i": 25,
+   "n": 240,
+   "som": "",
+   "en": "(Wrinkles cover this old man's face...it looks like any expression other than a scowl is foreign to him. Only a few brown\r\n hairs are left in his thick gray hair.) ",
+   "pt": "(As rugas cobrem o rosto deste velho... parece que qualquer expressão além de uma carranca é estranha pra ele. Restam só uns fios castanhos no seu cabelo grisalho e grosso.) "
+  },
+  {
+   "i": 26,
+   "n": 241,
+   "som": "",
+   "en": "Start talking, tribal. Who are you and what do you want?",
+   "pt": "Desembucha, tribal. Quem é você e que que você quer?"
+  },
+  {
+   "i": 27,
+   "n": 242,
+   "som": "",
+   "en": "Start talking, slaver. Who are you and what do you want?",
+   "pt": "Desembucha, escravagista. Quem é você e que que você quer?"
+  },
+  {
+   "i": 28,
+   "n": 243,
+   "som": "",
+   "en": "Me ",
+   "pt": "Mim "
+  },
+  {
+   "i": 29,
+   "n": 244,
+   "som": "",
+   "en": "Boogity boogity",
+   "pt": "Bugalu bugalu"
+  },
+  {
+   "i": 30,
+   "n": 245,
+   "som": "",
+   "en": "Yoo Boo Hoo Yooooo",
+   "pt": "Tu Buuu Ruuu Tuuuuu"
+  },
+  {
+   "i": 31,
+   "n": 246,
+   "som": "",
+   "en": "Kootchie Kootchie Koooo",
+   "pt": "Cuti Cuti Cuuuu"
+  },
+  {
+   "i": 32,
+   "n": 247,
+   "som": "",
+   "en": "Who hell you",
+   "pt": "Quem diabo tu"
+  },
+  {
+   "i": 33,
+   "n": 248,
+   "som": "",
+   "en": "I'm a simple traveler…looking for work.",
+   "pt": "Sou só gente de passagem... procurando serviço."
+  },
+  {
+   "i": 34,
+   "n": 249,
+   "som": "",
+   "en": "The name's ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 35,
+   "n": 250,
+   "som": "",
+   "en": "Actually, I seem to have entered the wrong room. I'll be leaving now.",
+   "pt": "Na verdade, acho que entrei na sala errada. Já vou indo."
+  },
+  {
+   "i": 36,
+   "n": 260,
+   "som": "",
+   "en": "(Scowls.) Get outta my sight. You come around here again, I'll have you shot, you hear me?",
+   "pt": "(Fecha a cara.) Some da minha frente. Aparece aqui de novo, e eu mando te fuzilarem, tá me ouvindo?"
+  },
+  {
+   "i": 37,
+   "n": 262,
+   "som": "",
+   "en": "Uh-uh",
+   "pt": "Ã-ã"
+  },
+  {
+   "i": 38,
+   "n": 263,
+   "som": "",
+   "en": "You kiss mommee with that mouth?",
+   "pt": "Tu beijar mamãe com essa boca?"
+  },
+  {
+   "i": 39,
+   "n": 264,
+   "som": "",
+   "en": "You betta NOT shoot me. Shooting me just makes me ANGREE",
+   "pt": "Melhor NÃO atirar em mim. Atirar em mim só me deixar BRAVO"
+  },
+  {
+   "i": 40,
+   "n": 265,
+   "som": "",
+   "en": "Go way n' find sumone else to talk to who izint such a meanie",
+   "pt": "Ir embora e achar outra pessoa pra falar que não ser tão malvada"
+  },
+  {
+   "i": 41,
+   "n": 275,
+   "som": "",
+   "en": "(When he sees you, Mr. Wright's face breaks into a snarl and he starts shouting.) ",
+   "pt": "(Quando vê você, o rosto do Sr. Wright se contrai num rosnado e ele começa a gritar.) "
+  },
+  {
+   "i": 42,
+   "n": 276,
+   "som": "",
+   "en": "(Mr. Wright's face breaks into a snarl and he starts shouting.) ",
+   "pt": "(O rosto do Sr. Wright se contrai num rosnado e ele começa a gritar.) "
+  },
+  {
+   "i": 43,
+   "n": 277,
+   "som": "",
+   "en": "Boys! We got a visitor lookin' for a plot of land in Golgotha! Get in here!",
+   "pt": "Rapazes! Temos visita procurando um pedacinho de terra em Golgotha! Cheguem aqui!"
+  },
+  {
+   "i": 44,
+   "n": 278,
+   "som": "",
+   "en": "Get in here, boyz! Me wanna play",
+   "pt": "Vem cá, rapazes! Mim querer brincar"
+  },
+  {
+   "i": 45,
+   "n": 279,
+   "som": "",
+   "en": "Whoa, now hold on…!",
+   "pt": "Eita, peraí...!"
+  },
+  {
+   "i": 46,
+   "n": 280,
+   "som": "",
+   "en": "That DOES it! I'm sick of your bullshit. You'll be dead before your little boys can get here.",
+   "pt": "AGORA CHEGA! Tô de saco cheio das tuas merdas. Você vai morrer antes que os teus meninos cheguem."
+  },
+  {
+   "i": 47,
+   "n": 281,
+   "som": "",
+   "en": "They won't get in here in time to save your life...",
+   "pt": "Eles não vão chegar a tempo de salvar a tua vida..."
+  },
+  {
+   "i": 48,
+   "n": 282,
+   "som": "",
+   "en": "Excuse me. Me and the exit have an appointment.",
+   "pt": "Com licença. Eu e a saída temos um compromisso."
+  },
+  {
+   "i": 49,
+   "n": 290,
+   "som": "",
+   "en": "Yeah, maybe you BETTER leave, and quickly. If you're still here in five seconds, I'll have you shot, you hear me?",
+   "pt": "É, quem sabe é MELHOR cê ir embora, e rápido. Se ainda estiver aqui em cinco segundos, eu mando te fuzilarem, tá me ouvindo?"
+  },
+  {
+   "i": 50,
+   "n": 291,
+   "som": "",
+   "en": "Yeah, seems like you got this habit o' coming in and stepping out. Maybe we better take care of that problem o' yours.",
+   "pt": "É, parece que cê pegou essa mania de entrar e sair. Melhor a gente cuidar desse teu problema."
+  },
+  {
+   "i": 51,
+   "n": 292,
+   "som": "",
+   "en": "I'm going.",
+   "pt": "Já vou indo."
+  },
+  {
+   "i": 52,
+   "n": 293,
+   "som": "",
+   "en": "What do you m --?",
+   "pt": "Como assim --?"
+  },
+  {
+   "i": 53,
+   "n": 294,
+   "som": "",
+   "en": "My thoughts exactly. Time for you to die.",
+   "pt": "Foi o que eu pensei. Hora de você morrer."
+  },
+  {
+   "i": 54,
+   "n": 300,
+   "som": "",
+   "en": "No SHIT? (Sneers.) Well, pleased to meet you, \"simple traveler.\" Glad you stopped by, damn neighborly of you. (Sneer\r\n crumbles into a frown as he scopes you out.) Looking for work in family Wright, huh?",
+   "pt": "Não brinca? (Faz cara de desprezo.) Pois é um prazer, \"gente de passagem\". Que bom que passou aqui, muita gentileza sua. (O desprezo vira carranca enquanto ele te mede.) Procurando serviço na família Wright, é?"
+  },
+  {
+   "i": 55,
+   "n": 301,
+   "som": "",
+   "en": "No SHIT? (Sneers.) Well, pleased to meet you, SLAVER. Glad you stopped by, damn neighborly of you. (Sneer crumbles\r\n into a scowl.) We don't deal with your kind, you hear? Now, get out!",
+   "pt": "Não brinca? (Faz cara de desprezo.) Pois é um prazer, ESCRAVAGISTA. Que bom que passou aqui, muita gentileza sua. (O desprezo vira uma carranca.) A gente não faz negócio com gente da tua laia, ouviu? Agora some!"
+  },
+  {
+   "i": 56,
+   "n": 302,
+   "som": "",
+   "en": "Yes, I --",
+   "pt": "Sim, eu --"
+  },
+  {
+   "i": 57,
+   "n": 303,
+   "som": "",
+   "en": "Actually, I seem to have entered the wrong room. Pardon me.",
+   "pt": "Na verdade, acho que entrei na sala errada. Com licença."
+  },
+  {
+   "i": 58,
+   "n": 304,
+   "som": "",
+   "en": "Hold on a minute, I haven't FINISHED talking to you yet. I…",
+   "pt": "Segura aí, que eu ainda não TERMINEI de falar com você. Eu..."
+  },
+  {
+   "i": 59,
+   "n": 305,
+   "som": "",
+   "en": "All right. Looks like I'll be going.",
+   "pt": "Tudo bem. Parece que vou indo."
+  },
+  {
+   "i": 60,
+   "n": 310,
+   "som": "",
+   "en": "No SHIT? (Sneers.) Well, pleased to meet you, \"",
+   "pt": "Não brinca? (Faz cara de desprezo.) Pois é um prazer, \""
+  },
+  {
+   "i": 61,
+   "n": 311,
+   "som": "",
+   "en": "Yes, I --",
+   "pt": "Sim, eu --"
+  },
+  {
+   "i": 62,
+   "n": 320,
+   "som": "",
+   "en": "So happens MY family IS family Wright. Blood thicker than water and all. (Scowls.) ",
+   "pt": "Acontece que a MINHA família É a família Wright. O sangue fala mais alto e coisa e tal. (Fecha a cara.) "
+  },
+  {
+   "i": 63,
+   "n": 321,
+   "som": "",
+   "en": "What makes you think I'd want tribal trash like you in my family? I got all the hitmen I need.",
+   "pt": "Que que te faz pensar que eu ia querer lixo tribal que nem você na minha família? Já tenho todo o matador que preciso."
+  },
+  {
+   "i": 64,
+   "n": 322,
+   "som": "",
+   "en": "What makes you think I need a piece of tribal ass like you in my family? I got enough whores to suck off all of Northern Cali.",
+   "pt": "Que que te faz pensar que eu preciso de um rabo tribal que nem você na minha família? Já tenho puta suficiente pra chupar o norte inteiro da Califórnia."
+  },
+  {
+   "i": 65,
+   "n": 323,
+   "som": "",
+   "en": "Give me a test, then. Let me prove myself.",
+   "pt": "Então me faça um teste. Deixe eu provar o que valho."
+  },
+  {
+   "i": 66,
+   "n": 324,
+   "som": "",
+   "en": "Looks like I came to the wrong place. I'll be going now.",
+   "pt": "Parece que vim ao lugar errado. Já vou indo."
+  },
+  {
+   "i": 67,
+   "n": 330,
+   "som": "",
+   "en": "(Studies you for a moment.) All right. Maybe you not being in the family could be a good thing. (Scowl fades.) You got children?",
+   "pt": "(Fica te estudando um momento.) Tá certo. Quem sabe você não ser da família seja uma coisa boa. (A carranca some.) Cê tem filho?"
+  },
+  {
+   "i": 68,
+   "n": 331,
+   "som": "",
+   "en": "Not to my knowledge.",
+   "pt": "Que eu saiba, não."
+  },
+  {
+   "i": 69,
+   "n": 332,
+   "som": "",
+   "en": "Not to my knowledge. I think I'd remember.",
+   "pt": "Que eu saiba, não. Acho que eu lembraria."
+  },
+  {
+   "i": 70,
+   "n": 340,
+   "som": "",
+   "en": "One of my sons…my boy, Richard, passed away recently. Chem overdose. Jet.",
+   "pt": "Um dos meus filhos... meu menino, o Richard, faleceu faz pouco. Overdose de narco. Jet."
+  },
+  {
+   "i": 71,
+   "n": 341,
+   "som": "",
+   "en": "How can I help?",
+   "pt": "Como posso ajudar?"
+  },
+  {
+   "i": 72,
+   "n": 342,
+   "som": "",
+   "en": "Uh…I don't really see how I can --",
+   "pt": "Ahn... não vejo bem como eu posso --"
+  },
+  {
+   "i": 73,
+   "n": 350,
+   "som": "",
+   "en": "I want to know what dealer gave that SHIT to Richard and forced him to take it. Every time I send my boys to find out,\r\n they turn up nothin'. Maybe somebody who ain't got Wright blood could get some answers.",
+   "pt": "Quero saber qual traficante deu essa MERDA pro Richard e forçou ele a tomar. Toda vez que mando os meus rapazes descobrir, eles não acham nada. Quem sabe alguém que não tenha sangue Wright consiga umas respostas."
+  },
+  {
+   "i": 74,
+   "n": 351,
+   "som": "",
+   "en": "Uh, \"forced him to take it?\"",
+   "pt": "Ahn, \"forçou ele a tomar\"?"
+  },
+  {
+   "i": 75,
+   "n": 352,
+   "som": "",
+   "en": "I'll take the job.",
+   "pt": "Aceito o serviço."
+  },
+  {
+   "i": 76,
+   "n": 353,
+   "som": "",
+   "en": "No, this job isn't my style. I better be going.",
+   "pt": "Não, esse serviço não faz o meu estilo. Melhor eu ir."
+  },
+  {
+   "i": 77,
+   "n": 360,
+   "som": "",
+   "en": "(Face turns red.) My boys are clean, and they know to stay away from that shit, or I'll kill them. Then SUDDENLY, Richie ODs.\r\n Someone pumped a ton of Jet in him, so much that fumes was runnin' outta his nose.",
+   "pt": "(O rosto fica vermelho.) Os meus rapazes são limpos, e sabem ficar longe dessa merda, senão eu mato eles. Aí DE REPENTE, o Richie tem uma overdose. Alguém meteu uma tonelada de Jet nele, tanto que saía fumaça pelo nariz."
+  },
+  {
+   "i": 78,
+   "n": 361,
+   "som": "",
+   "en": "Well…that doesn't mean someone else is responsible. Your son could have taken too much. Jet is highly habit-forming.",
+   "pt": "Bom... isso não quer dizer que a culpa seja de outra pessoa. Seu filho pode ter tomado demais. Jet vicia muito."
+  },
+  {
+   "i": 79,
+   "n": 362,
+   "som": "",
+   "en": "Hmmm. I'll take the job.",
+   "pt": "Hmmm. Aceito o serviço."
+  },
+  {
+   "i": 80,
+   "n": 370,
+   "som": "",
+   "en": "(Nods.) All right then. Now look: You find that son of a bitch who killed my boy, don't you touch 'im…you just come back\r\n and TELL me the dead man's name. (Eyes blaze.) I'LL take care of it from there.",
+   "pt": "(Assente.) Tá certo então. Agora olha: Se achar o filho da puta que matou o meu menino, não encosta nele... só volta e me CONTA o nome do defunto. (Os olhos faíscam.) EU cuido do resto."
+  },
+  {
+   "i": 81,
+   "n": 371,
+   "som": "",
+   "en": "We haven't talked a price.",
+   "pt": "Não falamos de preço."
+  },
+  {
+   "i": 82,
+   "n": 372,
+   "som": "",
+   "en": "Any leads?",
+   "pt": "Alguma pista?"
+  },
+  {
+   "i": 83,
+   "n": 373,
+   "som": "",
+   "en": "Find the person who gave him the Jet, don't hurt them, just come back and tell you. Got it.",
+   "pt": "Achar quem deu o Jet pra ele, não machucar a pessoa, só voltar e te contar. Entendi."
+  },
+  {
+   "i": 84,
+   "n": 380,
+   "som": "",
+   "en": "Yer right, we ain't talked price, cause you ain't done nothing BUT talk. I'm letting you prove your worth. Do your job,\r\n and you don't need to worry about money. I give you my word as a Wright.",
+   "pt": "Cê tá certo, a gente não falou de preço, porque cê não fez nada ALÉM de falar. Tô te deixando provar o teu valor. Faz o serviço, e não precisa se preocupar com dinheiro. Te dou a minha palavra de Wright."
+  },
+  {
+   "i": 85,
+   "n": 383,
+   "som": "",
+   "en": "Forget this, then. Only fools work for nothing. I'm out of here.",
+   "pt": "Então deixa pra lá. Só otário trabalha de graça. Tô fora."
+  },
+  {
+   "i": 86,
+   "n": 390,
+   "som": "",
+   "en": "(Eyes blaze.) No…everybody's too scared to talk…to a Wright, anyway. If I were you, I would 'question' some of the Reno\r\n chem pushers, see what they know. That Jet came from SOMEWHERE.",
+   "pt": "(Os olhos faíscam.) Não... todo mundo tem medo demais de falar... com um Wright, pelo menos. Se eu fosse você, ia \"interrogar\" uns traficantes de narco de Reno, ver o que eles sabem. Aquele Jet veio de ALGUM lugar."
+  },
+  {
+   "i": 87,
+   "n": 391,
+   "som": "",
+   "en": "Any pushers you suspect?",
+   "pt": "Algum traficante que você suspeita?"
+  },
+  {
+   "i": 88,
+   "n": 393,
+   "som": "",
+   "en": "Look, this job isn't my style. I better be going.",
+   "pt": "Olha, esse serviço não faz o meu estilo. Melhor eu ir."
+  },
+  {
+   "i": 89,
+   "n": 400,
+   "som": "",
+   "en": "You again. You find out who killed my boy?",
+   "pt": "Cê de novo. Descobriu quem matou o meu menino?"
+  },
+  {
+   "i": 90,
+   "n": 401,
+   "som": "",
+   "en": "Not yet. I'm working on it.",
+   "pt": "Ainda não. Estou trabalhando nisso."
+  },
+  {
+   "i": 91,
+   "n": 402,
+   "som": "",
+   "en": "Yeah, it was Jules, the dealer at the front of town.",
+   "pt": "É, foi o Jules, o traficante na entrada da cidade."
+  },
+  {
+   "i": 92,
+   "n": 403,
+   "som": "",
+   "en": "Jagged Jimmy J, the dealer on 2nd Street.",
+   "pt": "Jagged Jimmy J, o traficante da 2nd Street."
+  },
+  {
+   "i": 93,
+   "n": 404,
+   "som": "",
+   "en": "That old geezer, Renesco the Rocketman.",
+   "pt": "Aquele velho coroca, o Renesco, o Rocketman."
+  },
+  {
+   "i": 94,
+   "n": 405,
+   "som": "",
+   "en": "Lil' Jesus Mordino. He deals Jet.",
+   "pt": "O Lil' Jesus Mordino. Ele vende Jet."
+  },
+  {
+   "i": 95,
+   "n": 406,
+   "som": "",
+   "en": "Your son didn't die of an overdose. He was poisoned.",
+   "pt": "Seu filho não morreu de overdose. Ele foi envenenado."
+  },
+  {
+   "i": 96,
+   "n": 415,
+   "som": "",
+   "en": "That so? Word is, the bastard's ALREADY dead, but I ain't telling you nothing new. I TOLD you not to touch him\r\n - you screwed up. Now, YOU'RE dead.",
+   "pt": "Ah, é? Dizem que o desgraçado JÁ tá morto, mas não tô te contando novidade. Eu TE DISSE pra não encostar nele - cê fez merda. Agora, VOCÊ vai morrer."
+  },
+  {
+   "i": 97,
+   "n": 416,
+   "som": "",
+   "en": "Wait --",
+   "pt": "Espera --"
+  },
+  {
+   "i": 98,
+   "n": 417,
+   "som": "",
+   "en": "Oh, yeah, well --",
+   "pt": "Ah, é, bom --"
+  },
+  {
+   "i": 99,
+   "n": 425,
+   "som": "",
+   "en": "That bastard's seen his last days. Come morning, he'll be dead. But he'll be a LONG time dying…",
+   "pt": "Esse desgraçado viu os últimos dias dele. Ao amanhecer, vai tá morto. Mas vai levar um tempo LONGO pra morrer..."
+  },
+  {
+   "i": 100,
+   "n": 426,
+   "som": "",
+   "en": "Now, about the price for doing my work…",
+   "pt": "Agora, sobre o preço pelo meu serviço..."
+  },
+  {
+   "i": 101,
+   "n": 427,
+   "som": "",
+   "en": "No less than he deserves.",
+   "pt": "Não é menos do que ele merece."
+  },
+  {
+   "i": 102,
+   "n": 428,
+   "som": "",
+   "en": "Uh, but Renesco didn't give Richard the Jet...he didn't know who it was for...it was the SALVATORES\r\n that poisoned your son.",
+   "pt": "Ahn, mas o Renesco não deu o Jet pro Richard... ele nem sabia pra quem era... foram os SALVATORES que envenenaram o seu filho."
+  },
+  {
+   "i": 103,
+   "n": 435,
+   "som": "",
+   "en": "I owe you…I owe you. ",
+   "pt": "Eu te devo... te devo. "
+  },
+  {
+   "i": 104,
+   "n": 436,
+   "som": "",
+   "en": "Well now, before I get into specifics, let's settle accounts first… ",
+   "pt": "Bom, antes de entrar em detalhes, vamos acertar as contas primeiro... "
+  },
+  {
+   "i": 105,
+   "n": 437,
+   "som": "",
+   "en": "Here's a little cash for your trouble, plus some ammo, liquor from my private stock… and another\r\n job for you, if you're interested.",
+   "pt": "Aqui tá um dinheirinho pelo teu trabalho, mais um pouco de munição, birita do meu estoque particular... e outro serviço, se cê tiver interesse."
+  },
+  {
+   "i": 106,
+   "n": 438,
+   "som": "",
+   "en": "I'm interested.",
+   "pt": "Tenho interesse."
+  },
+  {
+   "i": 107,
+   "n": 439,
+   "som": "",
+   "en": "No thanks. I'll see you around.",
+   "pt": "Não, valeu. A gente se vê."
+  },
+  {
+   "i": 108,
+   "n": 445,
+   "som": "",
+   "en": "If you come back here again and you ain't done what I asked, I'll see you hang in Golgotha, tribal. NO ONE\r\n wastes my time. You understand me?",
+   "pt": "Se cê voltar aqui de novo sem ter feito o que pedi, eu vou te ver pendurado em Golgotha, tribal. NINGUÉM desperdiça o meu tempo. Tá me entendendo?"
+  },
+  {
+   "i": 109,
+   "n": 446,
+   "som": "",
+   "en": "If you think you can jerk me around on this, tribal, you're dead wrong. I've HAD it with your bullshit. (Starts shouting.)\r\n Boys! Get in here!",
+   "pt": "Se cê acha que pode me enrolar nessa, tribal, tá muito enganado. JÁ CHEGA das tuas merdas. (Começa a gritar.) Rapazes! Cheguem aqui!"
+  },
+  {
+   "i": 110,
+   "n": 447,
+   "som": "",
+   "en": "Understood.",
+   "pt": "Entendido."
+  },
+  {
+   "i": 111,
+   "n": 448,
+   "som": "",
+   "en": "I'm not the one for this job, Mr. Wright. Find somebody else.",
+   "pt": "Não sou a pessoa certa pra este serviço, Sr. Wright. Ache outra."
+  },
+  {
+   "i": 112,
+   "n": 449,
+   "som": "",
+   "en": "Fuck this job, fuck your dead chem-using son, and fuck you. I'm outta here.",
+   "pt": "Que se foda o serviço, que se foda o seu filho drogado morto, e que se foda você. Tô fora."
+  },
+  {
+   "i": 113,
+   "n": 451,
+   "som": "",
+   "en": "That DOES it! I'm sick of your bullshit. You'll be joining your dead chem-using son in hell.",
+   "pt": "AGORA CHEGA! Tô de saco cheio das tuas merdas. Cê vai se juntar ao meu filho drogado morto no inferno."
+  },
+  {
+   "i": 114,
+   "n": 453,
+   "som": "",
+   "en": "Get out of here.",
+   "pt": "Some daqui."
+  },
+  {
+   "i": 115,
+   "n": 465,
+   "som": "",
+   "en": "It so happens, not too long ago, I came across a map that shows an old army base in the mountains not far from here. You find a way in there, and I'll see that you're taken care of…",
+   "pt": "Acontece que, não faz muito tempo, achei um mapa que mostra uma base militar velha nas montanhas não muito longe daqui. Cê acha um jeito de entrar lá, e eu cuido de você..."
+  },
+  {
+   "i": 116,
+   "n": 466,
+   "som": "",
+   "en": "Okee Dokee Mister Orderville",
+   "pt": "Okei Dokei Seu Orvílio"
+  },
+  {
+   "i": 117,
+   "n": 467,
+   "som": "",
+   "en": " go. ",
+   "pt": " ir. "
+  },
+  {
+   "i": 118,
+   "n": 468,
+   "som": "",
+   "en": "All right. I'll go check it out.",
+   "pt": "Tudo bem. Vou lá conferir."
+  },
+  {
+   "i": 119,
+   "n": 469,
+   "som": "",
+   "en": "Why should I go? Didn't you send somebody already?",
+   "pt": "Por que eu deveria ir? Você já não mandou alguém?"
+  },
+  {
+   "i": 120,
+   "n": 470,
+   "som": "",
+   "en": "Not interested, thanks. Goodbye.",
+   "pt": "Não me interessa, valeu. Adeus."
+  },
+  {
+   "i": 121,
+   "n": 471,
+   "som": "",
+   "en": "I already found a way to get inside the base. There's a lot of old weapons\r\n and military hardware there, all for the taking.",
+   "pt": "Já achei um jeito de entrar na base. Tem um monte de armas velhas e equipamento militar lá, tudo de graça."
+  },
+  {
+   "i": 122,
+   "n": 472,
+   "som": "",
+   "en": "I already found a way inside the base. Problem is, there was an... accident...\r\n the base is contaminated.",
+   "pt": "Já achei um jeito de entrar na base. O problema é que houve um... acidente... a base está contaminada."
+  },
+  {
+   "i": 123,
+   "n": 480,
+   "som": "",
+   "en": "(Mr. Wright's expression tightens for a moment, then he snorts.) Heh. Not exactly. The fellas I got the map from are dead.\r\n They were a tough bunch, but they all got wiped out tryin' to get inside the base.",
+   "pt": "(A expressão do Sr. Wright se fecha por um momento, depois ele bufa.) Heh. Não é bem assim. Os sujeitos de quem peguei o mapa tão mortos. Era um bando durão, mas foram todos pro saco tentando entrar na base."
+  },
+  {
+   "i": 124,
+   "n": 481,
+   "som": "",
+   "en": "They didn't even get INSIDE?",
+   "pt": "Eles nem chegaram a ENTRAR?"
+  },
+  {
+   "i": 125,
+   "n": 485,
+   "som": "",
+   "en": "Yeah, the only survivor said…shortly before his unfortunate death…said that there were some kind of super gun turrets\r\n guarding the entrance. Wiped out most of his boys.",
+   "pt": "É, o único sobrevivente disse... pouco antes da sua morte infeliz... disse que tinha umas torres com metralhadoras gigantes guardando a entrada. Acabaram com a maior parte dos rapazes dele."
+  },
+  {
+   "i": 126,
+   "n": 486,
+   "som": "",
+   "en": "What happened to the survivor?",
+   "pt": "O que aconteceu com o sobrevivente?"
+  },
+  {
+   "i": 127,
+   "n": 487,
+   "som": "",
+   "en": "Hmmmm. I'll have to be careful then. I'll take the job.",
+   "pt": "Hmmmm. Então vou ter que tomar cuidado. Aceito o serviço."
+  },
+  {
+   "i": 128,
+   "n": 488,
+   "som": "",
+   "en": "Forget this. No one said it would be that dangerous.",
+   "pt": "Esquece. Ninguém disse que seria tão perigoso."
+  },
+  {
+   "i": 129,
+   "n": 495,
+   "som": "",
+   "en": "Oh, ol' Sam Pritchard? Sad story. Got drunk one night, mentioned to my boy Keith he'd found this 'base,' and 'fore y'know\r\n it, he draws me a map and DIES. He's sleeping in Golgotha now.",
+   "pt": "Ah, o velho Sam Pritchard? História triste. Ficou bêbado uma noite, falou pro meu rapaz Keith que tinha achado essa \"base\", e antes que cê se dê conta, ele me desenha um mapa e MORRE. Agora tá dormindo em Golgotha."
+  },
+  {
+   "i": 130,
+   "n": 496,
+   "som": "",
+   "en": "Seems like Reno's filled with sad stories these days. I'll take the job.",
+   "pt": "Parece que Reno anda cheia de histórias tristes ultimamente. Aceito o serviço."
+  },
+  {
+   "i": 131,
+   "n": 497,
+   "som": "",
+   "en": "Y'know, it's stories like that that make me realize I really can't take this job. Later, Wright.",
+   "pt": "Sabe, são histórias assim que me fazem perceber que não posso mesmo aceitar este serviço. Até mais, Wright."
+  },
+  {
+   "i": 132,
+   "n": 505,
+   "som": "",
+   "en": "(Shakes his head.) Too bad. You come back and see me if you change your mind.",
+   "pt": "(Balança a cabeça.) Que pena. Se mudar de ideia, volta e fala comigo."
+  },
+  {
+   "i": 133,
+   "n": 506,
+   "som": "",
+   "en": "I'll do that.",
+   "pt": "Vou fazer isso."
+  },
+  {
+   "i": 134,
+   "n": 515,
+   "som": "",
+   "en": "(Wright smiles when he sees you.) You change your mind about that proposition I had?",
+   "pt": "(O Wright sorri quando vê você.) Mudou de ideia sobre aquela proposta que eu tinha?"
+  },
+  {
+   "i": 135,
+   "n": 516,
+   "som": "",
+   "en": "What was this proposition again?",
+   "pt": "Que proposta era essa mesmo?"
+  },
+  {
+   "i": 136,
+   "n": 517,
+   "som": "",
+   "en": "No, just stopping by. I'll be going now.",
+   "pt": "Não, só passei pra dar um oi. Já vou indo."
+  },
+  {
+   "i": 137,
+   "n": 525,
+   "som": "",
+   "en": "(Nods, smiles.) All right then. Come back when you found a way in, and I'll see you're well rewarded. Now, as for\r\n the location of the base…head north, then… (Gives you the coordinates for the army base.)",
+   "pt": "(Assente e sorri.) Tá certo então. Volta quando achar um jeito de entrar, e eu te recompenso bem. Agora, quanto à localização da base... vai pro norte, depois... (Dá a você as coordenadas da base militar.)"
+  },
+  {
+   "i": 138,
+   "n": 526,
+   "som": "",
+   "en": "All right. I'll go check it out. When I find a way inside, I'll be back.",
+   "pt": "Tudo bem. Vou lá conferir. Quando achar um jeito de entrar, eu volto."
+  },
+  {
+   "i": 139,
+   "n": 535,
+   "som": "",
+   "en": "Ah, it's you. You got some good news for me? You find a way into that army base?",
+   "pt": "Ah, é você. Tem notícia boa pra mim? Achou um jeito de entrar naquela base militar?"
+  },
+  {
+   "i": 140,
+   "n": 536,
+   "som": "",
+   "en": "If you're back and ain't done what I asked, then you're in for a world of hurt.",
+   "pt": "Se voltou sem ter feito o que pedi, cê vai se ver numa dor daquelas."
+  },
+  {
+   "i": 141,
+   "n": 537,
+   "som": "",
+   "en": "Not yet.",
+   "pt": "Ainda não."
+  },
+  {
+   "i": 142,
+   "n": 538,
+   "som": "",
+   "en": "Yes. I managed to get inside and found a lot of old weapons and military hardware there. It's all there for the taking.\r\n Now, about my payment…",
+   "pt": "Sim. Consegui entrar e achei um monte de armas velhas e equipamento militar lá. Está tudo lá, de graça. Agora, sobre o meu pagamento..."
+  },
+  {
+   "i": 143,
+   "n": 539,
+   "som": "",
+   "en": "I got inside the base, but there was an…accident…the base is contaminated.",
+   "pt": "Entrei na base, mas houve um... acidente... a base está contaminada."
+  },
+  {
+   "i": 144,
+   "n": 540,
+   "som": "",
+   "en": "Sorry. I'll return once I get inside the Army base.",
+   "pt": "Desculpe. Volto quando entrar na base militar."
+  },
+  {
+   "i": 145,
+   "n": 541,
+   "som": "",
+   "en": "Screw this job, and screw you. I'm outta here.",
+   "pt": "Que se foda o serviço, e que se foda você. Tô fora."
+  },
+  {
+   "i": 146,
+   "n": 550,
+   "som": "",
+   "en": "If you ain't DONE what I asked, then what in HELL are you doing back here?! I need you to crack that base, so don't\r\n be coming back here until you've done it!",
+   "pt": "Se cê não FEZ o que pedi, que DIABO tá fazendo de volta aqui?! Preciso que cê arrombe aquela base, então não volta enquanto não fizer!"
+  },
+  {
+   "i": 147,
+   "n": 551,
+   "som": "",
+   "en": "All right. I'll return once I get inside the Army base.",
+   "pt": "Tudo bem. Volto quando entrar na base militar."
+  },
+  {
+   "i": 148,
+   "n": 560,
+   "som": "",
+   "en": "If you come back here again and you ain't done what I asked, I'll see you hang in Golgotha, tribal. NO ONE wastes my\r\n time. You understand me?",
+   "pt": "Se cê voltar aqui de novo sem ter feito o que pedi, eu vou te ver pendurado em Golgotha, tribal. NINGUÉM desperdiça o meu tempo. Tá me entendendo?"
+  },
+  {
+   "i": 149,
+   "n": 561,
+   "som": "",
+   "en": "Sorry? SORRY?! That don't cut it this time, tribal. If you think you can waste my time, you're wrong. I can get\r\n someone else to fill your shoes. (Shouts at door.) Boys! Get in here!",
+   "pt": "Desculpe? DESCULPE?! Dessa vez não cola, tribal. Se cê acha que pode desperdiçar o meu tempo, tá enganado. Arrumo outra pessoa pra ocupar o teu lugar. (Grita pra porta.) Rapazes! Cheguem aqui!"
+  },
+  {
+   "i": 150,
+   "n": 562,
+   "som": "",
+   "en": "Understood. I'll be back when I've done the job.",
+   "pt": "Entendido. Volto quando tiver feito o serviço."
+  },
+  {
+   "i": 151,
+   "n": 575,
+   "som": "",
+   "en": ". I like it, I like it. It's got style. Now you stop on by the Cat's Paw and New Reno Arms, and they'll take care of\r\n you. You need free hootch, head on by the train station, too. I'll set you up.",
+   "pt": ". Gostei, gostei. Tem estilo. Agora cê passa na Cat's Paw e na New Reno Arms, que eles cuidam de você. Se quiser birita de graça, passa na estação de trem também. Eu te arrumo."
+  },
+  {
+   "i": 152,
+   "n": 576,
+   "som": "",
+   "en": "Thanks. I'll do that.",
+   "pt": "Valeu. Vou fazer isso."
+  },
+  {
+   "i": 153,
+   "n": 580,
+   "som": "",
+   "en": "(Eyes gleam.) You done good, ",
+   "pt": "(Os olhos brilham.) Mandou bem, "
+  },
+  {
+   "i": 154,
+   "n": 581,
+   "som": "",
+   "en": "An 'accident?' Aw, hell, I don't even want to know. Get outta here and don't ever come back.",
+   "pt": "Um \"acidente\"? Ah, diabo, não quero nem saber. Some daqui e não volta nunca mais."
+  },
+  {
+   "i": 155,
+   "n": 582,
+   "som": "",
+   "en": "Thanks, Mr. Wright. If I'm a Made Man, then I'd like to be called…",
+   "pt": "Valeu, Sr. Wright. Se agora sou gente feita, então quero que me chamem de..."
+  },
+  {
+   "i": 156,
+   "n": 583,
+   "som": "",
+   "en": "All right then.",
+   "pt": "Tudo bem então."
+  },
+  {
+   "i": 157,
+   "n": 584,
+   "som": "",
+   "en": "So what do you want us to call ya?",
+   "pt": "E como cê quer que a gente te chame?"
+  },
+  {
+   "i": 158,
+   "n": 590,
+   "som": "",
+   "en": "(Smiles when he sees you.) ",
+   "pt": "(Sorri quando vê você.) "
+  },
+  {
+   "i": 159,
+   "n": 591,
+   "som": "",
+   "en": "Sure. How are things with you, Mr. Wright?",
+   "pt": "Claro. Como vão as coisas, Sr. Wright?"
+  },
+  {
+   "i": 160,
+   "n": 592,
+   "som": "",
+   "en": "Sure. I was just stopping by, Mr. Wright. You take care, sir.",
+   "pt": "Claro. Só passei pra dar um oi, Sr. Wright. Se cuida, senhor."
+  },
+  {
+   "i": 161,
+   "n": 600,
+   "som": "",
+   "en": "(Chuckles.) Not bad, not bad. My wife is still being a holy terror, but that's nothing new. The joys of marriage.",
+   "pt": "(Dá uma risadinha.) Nada mal, nada mal. Minha mulher continua um demônio, mas isso não é novidade. As alegrias do casamento."
+  },
+  {
+   "i": 162,
+   "n": 601,
+   "som": "",
+   "en": "I understand. Well, I was just stopping by, Mr. Wright. You take care, sir.",
+   "pt": "Entendo. Bom, só passei pra dar um oi, Sr. Wright. Se cuide, senhor."
+  },
+  {
+   "i": 163,
+   "n": 610,
+   "som": "",
+   "en": "Angry? Hell, yes, my goddamn wife just went berserk on one of my stills. Don't know how the hell she found out, but…",
+   "pt": "Bravo? Se tô, a diaba da minha mulher surtou em cima de um dos meus alambiques. Não sei como ela descobriu, mas..."
+  },
+  {
+   "i": 164,
+   "n": 611,
+   "som": "",
+   "en": "Angry? Hell, yes, some low-down sonuvabitch destroyed one of my stills. Don't know how the hell he pulled it off, but…",
+   "pt": "Bravo? Se tô, algum filho duma égua de quinta destruiu um dos meus alambiques. Não sei como ele conseguiu, mas..."
+  },
+  {
+   "i": 165,
+   "n": 612,
+   "som": "",
+   "en": "Angry? Hell, yes, my customers are dropping off...literally. Something's wrong with the alcohol, and I think it's killing\r\n people. I wonder if the fermenting process is poisonous...",
+   "pt": "Bravo? Se tô, os meus fregueses tão caindo... literalmente. Tem alguma coisa errada com o álcool, e acho que tá matando gente. Será que o processo de fermentação é venenoso..."
+  },
+  {
+   "i": 166,
+   "n": 613,
+   "som": "",
+   "en": "She probably just stumbled across it. Dumb luck, no doubt! I don't think anyone told her, nope. Very unlikely.",
+   "pt": "Ela deve ter só topado com ele. Pura sorte, sem dúvida! Acho que ninguém contou pra ela, não. Muito improvável."
+  },
+  {
+   "i": 167,
+   "n": 614,
+   "som": "",
+   "en": "Well, those old machines break down all the time! I don't think anyone did it on purpose. Very unlikely.",
+   "pt": "Bom, essas máquinas velhas quebram o tempo todo! Acho que ninguém fez de propósito. Muito improvável."
+  },
+  {
+   "i": 168,
+   "n": 615,
+   "som": "",
+   "en": "Well, it certainly couldn't have anything to do with radscorpion venom leaking into the vats from a severed radscorpion\r\n tail being dropped in there. I wouldn't dwell on it.",
+   "pt": "Bom, com certeza não pode ter nada a ver com veneno de escorpião radioativo vazando pros tonéis de um rabo de escorpião cortado que jogaram lá dentro. Eu não ficaria remoendo isso."
+  },
+  {
+   "i": 169,
+   "n": 620,
+   "som": "",
+   "en": "Funny you should ask. My son got a gun from somewhere…I think it's one of the other families, trying to get him to shoot\r\n himself or his old man. When I catch the bastard…",
+   "pt": "Engraçado você perguntar. Meu filho arrumou uma arma em algum lugar... acho que é alguma das outras famílias, tentando fazer ele dar um tiro em si mesmo ou no velho dele. Quando eu pegar o desgraçado..."
+  },
+  {
+   "i": 170,
+   "n": 621,
+   "som": "",
+   "en": "Uh, a gun? Really? You're right, sir, probably one of the other families gave it to him. Be hard to track down whoever\r\n did it, though. I wouldn't pay it any mind.",
+   "pt": "Ahn, uma arma? Sério? O senhor tem razão, provavelmente foi uma das outras famílias que deu pra ele. Mas vai ser difícil achar quem foi. Eu não daria bola."
+  },
+  {
+   "i": 171,
+   "n": 625,
+   "som": "",
+   "en": "(Nods.) Probably nothing. Aw, well…",
+   "pt": "(Assente.) Deve não ser nada. Ah, bom..."
+  },
+  {
+   "i": 172,
+   "n": 626,
+   "som": "",
+   "en": "Sure. Oh, well, I was just stopping by, Mr. Wright. You take care, sir.",
+   "pt": "Claro. Ah, bom, só passei pra dar um oi, Sr. Wright. Se cuide, senhor."
+  },
+  {
+   "i": 173,
+   "n": 630,
+   "som": "",
+   "en": "(Frowns.) Way I see it, it was probably a Mordino pusher…that goddamn family controls nearly all the Jet in Reno.\r\n I'd scope out the Desperado, see what dealers hang out round there.",
+   "pt": "(Franze a testa.) Do jeito que eu vejo, deve ter sido um traficante dos Mordinos... aquela família maldita controla quase todo o Jet de Reno. Eu daria uma sondada no Desperado, pra ver que traficantes rondam por lá."
+  },
+  {
+   "i": 174,
+   "n": 640,
+   "som": "",
+   "en": "Wh -? \"Poisoned?\" What in hell's name are you talking about?",
+   "pt": "Qu -? \"Envenenado\"? Do que diabo você tá falando?"
+  },
+  {
+   "i": 175,
+   "n": 641,
+   "som": "",
+   "en": "I inspected your son's body. Jet didn't kill him...his body still had traces of radscorpion venom in it.",
+   "pt": "Examinei o corpo do seu filho. Não foi o Jet que matou ele... o corpo ainda tinha traços de veneno de escorpião radioativo."
+  },
+  {
+   "i": 176,
+   "n": 642,
+   "som": "",
+   "en": "I found this Jet canister that Richard used… er, was used on Richard. There were traces of radscorpion venom\r\n in the cartridge.",
+   "pt": "Achei este frasco de Jet que o Richard usou... quer dizer, que usaram no Richard. Tinha traços de veneno de escorpião radioativo no cartucho."
+  },
+  {
+   "i": 177,
+   "n": 643,
+   "som": "",
+   "en": "I found a Jet canister that Richard used… er, was used on Richard. There were traces of radscorpion venom\r\n in the cartridge.",
+   "pt": "Achei um frasco de Jet que o Richard usou... quer dizer, que usaram no Richard. Tinha traços de veneno de escorpião radioativo no cartucho."
+  },
+  {
+   "i": 178,
+   "n": 644,
+   "som": "",
+   "en": "He was poisoned with radscorpion venom. The Jet overdose was just a cover for the poisoning.",
+   "pt": "Ele foi envenenado com veneno de escorpião radioativo. A overdose de Jet foi só pra encobrir o envenenamento."
+  },
+  {
+   "i": 179,
+   "n": 650,
+   "som": "",
+   "en": "\"Inspected my son's body?\"",
+   "pt": "\"Examinou o corpo do meu filho\"?"
+  },
+  {
+   "i": 180,
+   "n": 651,
+   "som": "",
+   "en": "Yeah, I had to open his grave to do an autopsy.",
+   "pt": "É, tive que abrir a cova dele pra fazer uma autópsia."
+  },
+  {
+   "i": 181,
+   "n": 652,
+   "som": "",
+   "en": "Uh…you know, I DIDN'T. I misspoke. \"Son's body?\" I meant \"somebody's.\" Yes, that's what I meant.",
+   "pt": "Ahn... sabe, NÃO examinei. Me expressei mal. \"Corpo do filho\"? Eu quis dizer \"o corpo de alguém\". Sim, era isso que eu queria dizer."
+  },
+  {
+   "i": 182,
+   "n": 653,
+   "som": "",
+   "en": "This might not be the best time to discuss this. I'll talk to you later.",
+   "pt": "Talvez não seja a melhor hora pra falar disso. Depois a gente conversa."
+  },
+  {
+   "i": 183,
+   "n": 660,
+   "som": "",
+   "en": "You ghoulish son of a bitch…",
+   "pt": "Seu necrófago filho da puta..."
+  },
+  {
+   "i": 184,
+   "n": 661,
+   "som": "",
+   "en": "You ghoulish bitch…",
+   "pt": "Sua vadia necrófaga..."
+  },
+  {
+   "i": 185,
+   "n": 662,
+   "som": "",
+   "en": " you just earned YOURSELF a plot o' land on Golgotha. IF they find all the pieces. (Starts shouting.) Boys! Get in here!\r\n And bring yer knives!",
+   "pt": " cê acaba de ganhar um pedaço de terra em Golgotha. SE acharem todos os pedaços. (Começa a gritar.) Rapazes! Cheguem aqui! E tragam as facas!"
+  },
+  {
+   "i": 186,
+   "n": 663,
+   "som": "",
+   "en": "Hold on! Can't we talk about this?",
+   "pt": "Segura aí! A gente não pode conversar?"
+  },
+  {
+   "i": 187,
+   "n": 664,
+   "som": "",
+   "en": "You're going to need more than knives to take me down…",
+   "pt": "Você vai precisar de mais que facas pra me derrubar..."
+  },
+  {
+   "i": 188,
+   "n": 665,
+   "som": "",
+   "en": "Excuse me. The exit and I have an appointment.",
+   "pt": "Com licença. A saída e eu temos um compromisso."
+  },
+  {
+   "i": 189,
+   "n": 670,
+   "som": "",
+   "en": "Assuming I believe this for a second... and I ain't saying I AM... then who POISONED my son? And why did they go to the\r\n trouble of dosin' him with Jet?",
+   "pt": "Supondo que eu acredite nisso por um segundo... e não tô dizendo que ACREDITO... então quem ENVENENOU o meu filho? E por que se deram ao trabalho de encher ele de Jet?"
+  },
+  {
+   "i": 190,
+   "n": 671,
+   "som": "",
+   "en": "Word is it was the Salvatores. They pumped him with Jet laced with radscorpion venom, then left him for you to find.",
+   "pt": "Dizem que foram os Salvatores. Eles encheram ele de Jet batizado com veneno de escorpião radioativo e deixaram pra você encontrar."
+  },
+  {
+   "i": 191,
+   "n": 672,
+   "som": "",
+   "en": "I don't know which of the Salvatores did it. Renesco doctored up some Jet for them, not knowing they'd use it to\r\n poison your son.",
+   "pt": "Não sei qual dos Salvatores fez isso. O Renesco batizou um Jet pra eles, sem saber que iam usar pra envenenar o seu filho."
+  },
+  {
+   "i": 192,
+   "n": 673,
+   "som": "",
+   "en": "I don't know.",
+   "pt": "Não sei."
+  },
+  {
+   "i": 193,
+   "n": 680,
+   "som": "",
+   "en": "Now why in hell would they do that?",
+   "pt": "E por que diabo eles fariam isso?"
+  },
+  {
+   "i": 194,
+   "n": 681,
+   "som": "",
+   "en": "Way I see it, the Mordinos control the Jet in Reno. Naturally, you'd blame them for a chem overdose... and then there'd\r\n be war. IF you two didn't wipe each other out, you'd at least be weakened by the fight. That makes life easier for the\r\n Salvatores…all they have to worry about then is the Bishops.",
+   "pt": "Do jeito que eu vejo, os Mordinos controlam o Jet de Reno. Naturalmente, o senhor culparia eles por uma overdose de narco... e aí ia ter guerra. SE os dois não se eliminassem, pelo menos iam sair enfraquecidos da briga. Isso facilita a vida dos Salvatores... aí eles só teriam que se preocupar com os Bishops."
+  },
+  {
+   "i": 195,
+   "n": 682,
+   "som": "",
+   "en": "I don't know. Maybe you should ask them.",
+   "pt": "Não sei. Talvez o senhor devesse perguntar a eles."
+  },
+  {
+   "i": 196,
+   "n": 690,
+   "som": "",
+   "en": "(Stares at you for a long time, then a dry chuckle escapes his lips.) You give me an answer, and I can't do nothing about\r\n it. The Salvatores…goddammit. (Takes a deep breath.)",
+   "pt": "(Fica olhando pra você por um bom tempo, depois solta uma risadinha seca.) Cê me dá uma resposta, e eu não posso fazer nada a respeito. Os Salvatores... porra. (Respira fundo.)"
+  },
+  {
+   "i": 197,
+   "n": 691,
+   "som": "",
+   "en": "What's wrong?",
+   "pt": "Qual é o problema?"
+  },
+  {
+   "i": 198,
+   "n": 692,
+   "som": "",
+   "en": "\"You can't do anything about it?\" What do you mean?",
+   "pt": "\"Não pode fazer nada a respeito\"? Como assim?"
+  },
+  {
+   "i": 199,
+   "n": 700,
+   "som": "",
+   "en": "Know what those Salvatore bastards are ARMED with, friend? Those damned lightbringers. ONE Salvatore packing that kind\r\n of heat can kill my whole family without batting an eye. To beat that, I'd need…",
+   "pt": "Sabe com o que aqueles Salvatores desgraçados tão ARMADOS? Aquelas malditas lança-luz. UM Salvatore com um troço daqueles mata a minha família inteira sem piscar. Pra vencer isso, eu ia precisar de..."
+  },
+  {
+   "i": 200,
+   "n": 701,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 201,
+   "n": 702,
+   "som": "",
+   "en": "Don't worry about it, I've kicked the shins out from underneath the Salvatores already.",
+   "pt": "Não se preocupe, já dei uma rasteira nos Salvatores."
+  },
+  {
+   "i": 202,
+   "n": 710,
+   "som": "",
+   "en": "Ha! The ones in Reno maybe, but you got a lot to learn about the families... there's still Salvatores kicking\r\n around beyond Reno, and even if there's just one left, that's trouble. To beat them, I'd need...",
+   "pt": "Há! Os de Reno, talvez, mas cê tem muito que aprender sobre as famílias... ainda tem Salvatore rondando fora de Reno, e mesmo que sobre um só, já é problema. Pra vencer eles, eu ia precisar de..."
+  },
+  {
+   "i": 203,
+   "n": 720,
+   "som": "",
+   "en": "(Frown deepens.) This smells like a pile of brahmin shit to me...",
+   "pt": "(A carranca se fecha.) Isso tá com cheiro de um monte de bosta de brahmin..."
+  },
+  {
+   "i": 204,
+   "n": 721,
+   "som": "",
+   "en": "Don't believe me? Look, I inspected your son's body, and it REEKED of radscorpion venom.",
+   "pt": "Não acredita em mim? Olha, examinei o corpo do seu filho, e ele FEDIA a veneno de escorpião radioativo."
+  },
+  {
+   "i": 205,
+   "n": 722,
+   "som": "",
+   "en": "Look, trust me... your son was POISONED. I don't know by who, but somebody went to great pains to make it look like a\r\n Jet overdose.",
+   "pt": "Olha, acredite em mim... seu filho foi ENVENENADO. Não sei por quem, mas alguém se deu muito trabalho pra fazer parecer overdose de Jet."
+  },
+  {
+   "i": 206,
+   "n": 750,
+   "som": "",
+   "en": "You have solved the murder.",
+   "pt": "Você resolveu o assassinato."
+  },
+  {
+   "i": 207,
+   "n": 775,
+   "som": "",
+   "en": "You fingered a suspect in Richard Wright's death.",
+   "pt": "Você apontou um suspeito na morte de Richard Wright."
+  },
+  {
+   "i": 208,
+   "n": 800,
+   "som": "",
+   "en": "You have correctly identified who killed Richard Wright and the motive.",
+   "pt": "Você identificou corretamente quem matou Richard Wright e o motivo."
+  },
+  {
+   "i": 209,
+   "n": 825,
+   "som": "",
+   "en": "You have become a made man of the Wright family.",
+   "pt": "Você virou gente feita da família Wright."
+  },
+  {
+   "i": 210,
+   "n": 5243,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  },
+  {
+   "i": 211,
+   "n": 5249,
+   "som": "",
+   "en": ". I'm interested in a job.",
+   "pt": ". Tenho interesse num serviço."
+  },
+  {
+   "i": 212,
+   "n": 5261,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  },
+  {
+   "i": 213,
+   "n": 5310,
+   "som": "",
+   "en": ".\" Glad you stopped by, damn neighborly of you. (Sneer crumbles into a frown.) Looking for work in family Wright, huh?",
+   "pt": ".\" Que bom que passou aqui, muita gentileza sua. (O desprezo vira uma carranca.) Procurando serviço na família Wright, é?"
+  },
+  {
+   "i": 214,
+   "n": 5467,
+   "som": "",
+   "en": " crack base. ",
+   "pt": " arrombar base. "
+  },
+  {
+   "i": 215,
+   "n": 6467,
+   "som": "",
+   "en": " smash!",
+   "pt": " esmagar!"
+  },
+  {
+   "i": 216,
+   "n": 5580,
+   "som": "",
+   "en": ". Go to the Cat's Paw and New Reno Arms…tell them you're from me, and they'll set you up. You're family now…a made\r\n man, and all Reno's gonna know it.",
+   "pt": ". Vai na Cat's Paw e na New Reno Arms... diz que fui eu que mandei, e eles te arrumam. Cê é da família agora... gente feita, e toda Reno vai saber."
+  },
+  {
+   "i": 217,
+   "n": 5590,
+   "som": "",
+   "en": "…everyone treating you all right? No problems?",
+   "pt": "... todo mundo tá te tratando bem? Sem problema?"
+  }
+ ]
+}

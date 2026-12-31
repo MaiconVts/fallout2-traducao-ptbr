@@ -1,0 +1,122 @@
+{
+ "anciao": {
+  "filtro": "anull",
+  "lufs_antes": -18.0,
+  "lufs": -15.4,
+  "pico_dbfs": -0.4,
+  "duracao_bruto": 594.36,
+  "duracao": 594.36
+ },
+ "frank": {
+  "filtro": "rubberband=pitch=0.84090:formant=shifted,bass=g=5:f=120",
+  "lufs_antes": -19.3,
+  "lufs": -16.0,
+  "pico_dbfs": -0.8,
+  "duracao_bruto": 111.99,
+  "duracao": 111.99
+ },
+ "guarda_portao": {
+  "filtro": "anull",
+  "lufs_antes": -17.9,
+  "lufs": -15.9,
+  "pico_dbfs": 0.3,
+  "duracao_bruto": 104.24,
+  "duracao": 104.24
+ },
+ "hakunin": {
+  "filtro": "anull",
+  "lufs_antes": -20.7,
+  "lufs": -15.8,
+  "pico_dbfs": -0.5,
+  "duracao_bruto": 526.93,
+  "duracao": 526.93
+ },
+ "harold": {
+  "filtro": "rubberband=pitch=0.94387:formant=shifted,volume=8dB,asoftclip=type=atan,volume=-8dB,lowpass=f=4200",
+  "lufs_antes": -23.1,
+  "lufs": -14.3,
+  "pico_dbfs": -2.7,
+  "duracao_bruto": 669.28,
+  "duracao": 669.28
+ },
+ "lynette": {
+  "filtro": "anull",
+  "lufs_antes": -14.2,
+  "lufs": -14.7,
+  "pico_dbfs": 0.1,
+  "duracao_bruto": 1540.09,
+  "duracao": 1540.09
+ },
+ "marcus": {
+  "filtro": "rubberband=pitch=0.84090:formant=shifted,bass=g=4:f=120",
+  "lufs_antes": -20.6,
+  "lufs": -16.0,
+  "pico_dbfs": -0.4,
+  "duracao_bruto": 529.57,
+  "duracao": 529.57
+ },
+ "myron": {
+  "filtro": "anull",
+  "lufs_antes": -16.5,
+  "lufs": -15.5,
+  "pico_dbfs": 0.3,
+  "duracao_bruto": 1049.92,
+  "duracao": 1049.92
+ },
+ "narrador": {
+  "filtro": "anull",
+  "lufs_antes": -19.4,
+  "lufs": -15.7,
+  "pico_dbfs": -0.0,
+  "duracao_bruto": 1674.48,
+  "duracao": 1674.48
+ },
+ "narrador_extras": {
+  "filtro": "anull",
+  "lufs_antes": -19.0,
+  "lufs": -15.2,
+  "pico_dbfs": -0.5,
+  "duracao_bruto": 70.07,
+  "duracao": 70.07
+ },
+ "oficial_enclave": {
+  "filtro": "anull",
+  "lufs_antes": -18.1,
+  "lufs": -15.6,
+  "pico_dbfs": 0.1,
+  "duracao_bruto": 172.74,
+  "duracao": 172.74
+ },
+ "presidente": {
+  "filtro": "anull",
+  "lufs_antes": -15.6,
+  "lufs": -15.1,
+  "pico_dbfs": -0.2,
+  "duracao_bruto": 906.39,
+  "duracao": 906.39
+ },
+ "sargento": {
+  "filtro": "anull",
+  "lufs_antes": -14.8,
+  "lufs": -14.8,
+  "pico_dbfs": 1.1,
+  "duracao_bruto": 251.46,
+  "duracao": 251.46
+ },
+ "sulik": {
+  "filtro": "anull",
+  "lufs_antes": -18.0,
+  "lufs": -15.5,
+  "pico_dbfs": -0.3,
+  "duracao_bruto": 1061.95,
+  "duracao": 1061.95
+ },
+ "tandi": {
+  "filtro": "anull",
+  "lufs_antes": -13.3,
+  "lufs": -14.4,
+  "pico_dbfs": 0.8,
+  "duracao_bruto": 502.21,
+  "duracao": 502.21
+ }
+}

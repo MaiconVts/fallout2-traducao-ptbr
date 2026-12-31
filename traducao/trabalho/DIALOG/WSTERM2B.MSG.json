@@ -1,0 +1,481 @@
+{
+ "arquivo": "DIALOG/WSTERM2B.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A computer terminal.",
+   "pt": "Um terminal de computador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Pictures of scantily clad women are affixed to various spots on the computer.",
+   "pt": "Há fotos de mulheres seminuas coladas em vários pontos do computador."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You are unable to read what's on the monitor.",
+   "pt": "Você não consegue ler o que está no monitor."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Munitions Access Terminal\r\n                                        Force Field - Disabled\r\n                                              Shock Plates - Disabled",
+   "pt": "Terminal de Acesso às Munições\r\n                                        Campo de Força - Desativado\r\n                                              Placas de Choque - Desativadas"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Munitions Access Terminal\r\n                                         Force Field - Disabled\r\n                                         Shock Plates - Active",
+   "pt": "Terminal de Acesso às Munições\r\n                                         Campo de Força - Desativado\r\n                                         Placas de Choque - Ativas"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Munitions Access Terminal\r\n                                     Force Field - Active\r\n                                                  Shock Plates - Disabled",
+   "pt": "Terminal de Acesso às Munições\r\n                                     Campo de Força - Ativo\r\n                                                  Placas de Choque - Desativadas"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Munitions Access Terminal\r\n                                         Force Field - Active\r\n                                                  Shock Plates - Active",
+   "pt": "Terminal de Acesso às Munições\r\n                                         Campo de Força - Ativo\r\n                                                  Placas de Choque - Ativas"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Disable Shock Plates",
+   "pt": "Desativar Placas de Choque"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Disable Force Fields",
+   "pt": "Desativar Campos de Força"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Read Mail",
+   "pt": "Ler Correio"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "[No matter how you try, the squiggly lines don't make sense to you.]",
+   "pt": "[Por mais que você tente, os rabiscos não fazem sentido.]"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Disable Shock Plates\r\n                                               Please Enter Password:",
+   "pt": "Desativar Placas de Choque\r\n                                               Digite a Senha:"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Hack into security systems",
+   "pt": "Invadir os sistemas de segurança"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Guess Password",
+   "pt": "Adivinhar a Senha"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "[This program is just too complex for you to understand.]",
+   "pt": "[Este programa é complexo demais para você entender.]"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Return to Main Menu.",
+   "pt": "Voltar ao Menu Principal."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "[You manage to bypass the password and turn off the Shock Plates.]",
+   "pt": "[Você consegue contornar a senha e desligar as Placas de Choque.]"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Disable Force Fields\r\n                                                  Please Enter Password:",
+   "pt": "Desativar Campos de Força\r\n                                                  Digite a Senha:"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Hack into security systems",
+   "pt": "Invadir os sistemas de segurança"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Guess Password",
+   "pt": "Adivinhar a Senha"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "[The files are encrypted and without a decoder you are unable to read anything.]",
+   "pt": "[Os arquivos estão criptografados e, sem um decodificador, você não consegue ler nada.]"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "[Mere child's play. The force fields are now deactivated.]",
+   "pt": "[Brincadeira de criança. Os campos de força agora estão desativados.]"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "[Somebody forgot to close their mailbox.]\r\n                     Order Confirmation\r\n                                                Notice to Evacuate\r\n                                                   Penpal Greetings\r\n                                                      Trade",
+   "pt": "[Alguém esqueceu de fechar a caixa de correio.]\r\n                     Confirmação de Pedido\r\n                                                Aviso de Evacuação\r\n                                                   Saudações do Correspondente\r\n                                                      Troca"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "[Choose a file to read]",
+   "pt": "[Escolha um arquivo para ler]"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Read Order Confirmation",
+   "pt": "Ler Confirmação de Pedido"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Read Notice to Evacuate",
+   "pt": "Ler Aviso de Evacuação"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Read Penpal Greetings",
+   "pt": "Ler Saudações do Correspondente"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Read Trade",
+   "pt": "Ler Troca"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "This is to confirm your video order for Debbie Does the Army and Deep Throat volume 1059. Your order should arrive by mail in 2-4 weeks.  Thank you for your order.",
+   "pt": "Confirmamos o seu pedido dos vídeos Debbie Does the Army e Deep Throat volume 1059. O pedido deve chegar pelo correio em 2 a 4 semanas.  Agradecemos o seu pedido."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Read more mail",
+   "pt": "Ler mais correio"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Evacuation of Sierra Army Depot has been moved up by one week. All security measures must be in place by that time. By order of General Clifton.",
+   "pt": "A evacuação do Sierra Army Depot foi antecipada em uma semana. Todas as medidas de segurança devem estar implantadas até lá. Por ordem do General Clifton."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Read more mail",
+   "pt": "Ler mais correio"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "[You hear faint whirring noise as smoke starts to rise from the computer terminal. You stand by and watch as the keyboard melts into a puddle of goo. Hmm...must have been one of those viruses you've been hearing about.]",
+   "pt": "[Você ouve um leve zumbido enquanto uma fumaça começa a subir do terminal. Você fica olhando o teclado derreter até virar uma poça de gosma. Hmm... deve ter sido um daqueles vírus de que você anda ouvindo falar.]"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "This is Klinger from the 8063rd.  We're in desperate need of part number 102-53B.  I've got a case of Chateau Lafayette 2155 if you could expedite the order. Get back to me ASAP.",
+   "pt": "Aqui é o Klinger do 8063º.  Estamos precisando desesperadamente da peça número 102-53B.  Tenho uma caixa de Chateau Lafayette 2155 se você puder apressar o pedido. Responda o mais rápido possível."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Read more mail",
+   "pt": "Ler mais correio"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "[What incredible luck! You manage to guess the correct password. \"Hooters\"]\r\n                                                Deactivating Shock Plates",
+   "pt": "[Que sorte incrível! Você consegue adivinhar a senha correta. \"Hooters\"]\r\n                                                Desativando Placas de Choque"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "[No matter how hard you try, you cannot guess the password.]",
+   "pt": "[Por mais que tente, você não consegue adivinhar a senha.]"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "[This person must have an infatuation with breasts. The password was \"nipples\"]\r\n                                Deactivating Force Fields",
+   "pt": "[Essa pessoa deve ter uma obsessão por seios. A senha era \"nipples\"]\r\n                                Desativando Campos de Força"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "[No matter how hard you try, you cannot guess the password.]",
+   "pt": "[Por mais que tente, você não consegue adivinhar a senha.]"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Return to Main Menu",
+   "pt": "Voltar ao Menu Principal"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "[Somehow your tampering causes the terminal to explode in your face.]",
+   "pt": "[De algum jeito, a sua mexida faz o terminal explodir na sua cara.]"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 67,
+   "n": 200,
+   "som": "",
+   "en": "[This terminal is no longer operational.]",
+   "pt": "[Este terminal não funciona mais.]"
+  }
+ ]
+}

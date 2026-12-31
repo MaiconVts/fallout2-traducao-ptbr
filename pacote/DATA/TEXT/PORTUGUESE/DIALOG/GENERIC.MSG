@@ -1,0 +1,458 @@
+#############################################################
+#  Message File: Generic.msg                                #
+#                                                           #
+#  Note: Characters within curly braces (like line 100)     #
+#        will be read in as a message string. Caution       #
+#        should be used when making comments. All comments  #
+#        should be prepended with a pound symbol for        #
+#        visual ease. This does not comment out the line    #
+#        though.                                            #
+#                                                           #
+#  Purpose: This message file contains the information      #
+#           concerning doors in a locked state, trapped     #
+#           state, locked and trapped state.                #
+#                                                           #
+#  Log: Please note any changes that have been made to this #
+#       file and comment which lines have changed.          #
+#                                                           #
+#  Created: October 1, 1997                                 #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for giving out experience points #
+#  to the player.                                           #
+#############################################################
+
+# Player gains [x] of experience points
+{100}{}{Você ganha }
+{101}{}{ pontos de experiência.}
+
+
+#############################################################
+#  The following lines are for what the player received     #
+#  experience for (ie, picking a lock, disarming traps).    #
+#############################################################
+{102}{}{Você desarma a armadilha com sucesso.}
+{103}{}{Você não consegue desarmar a armadilha.}
+{104}{}{Você dispara a armadilha sem querer.}
+
+# Prepend Lines with NPC name
+{105}{}{ desarma a armadilha com sucesso.}
+{106}{}{ não consegue desarmar a armadilha.}
+{107}{}{ dispara a armadilha sem querer.}
+
+{200}{}{Agradeço.}
+{201}{}{Bom dia.}
+{202}{}{Valeu.}
+{203}{}{Valeu!}
+{204}{}{Não, agradeço.}
+{205}{}{Não, valeu.}
+{206}{}{Claro.}
+{207}{}{Sim.}
+{208}{}{Não.}
+{209}{}{OK.}
+
+#############################################################
+#  The following lines are generic noises that the player   #
+#  makes when he/she has a low i.q. level.                  #
+#############################################################
+{300}{}{Ug.}
+{301}{}{Og.}
+{302}{}{Uga.}
+{303}{}{Urg.}
+
+#############################################################
+#  The following lines are generic non-spoken dialogs       #
+#############################################################
+{350}{}{[FIM]}
+{351}{}{[TCHAU]}
+{352}{}{[MAIS]}
+{353}{}{[CONTINUAR]}
+{354}{}{[COMBATE]}
+{355}{}{[DAR DINHEIRO]}
+
+#############################################################
+#  The following lines are generic departure dialogs        #
+#############################################################
+{375}{}{Tchau.}
+{376}{}{Adeus.}
+
+#############################################################
+#  The following lines are for special events in the        #
+#  dude_obj                                                 #
+#############################################################
+{400}{}{Você morre com a injeção letal do Dr. Troy.}
+
+{450}{}{A barra está limpa. Vamos nessa!}
+
+#############################################################
+#  The following lines are for Miscelleous things needed    #
+#  throughout the game.                                     #
+#############################################################
+
+{900}{}{A porta velha e gasta parece que poderia ser destruída com um explosivo bem colocado.}
+{901}{}{Você vê a carroça que leva os escravos de volta pro Den.}
+
+{905}{}{Au! Au!}
+
+{910}{}{Você leva um choque do piso eletrificado.}
+{911}{}{ leva um choque do piso eletrificado.}
+{912}{}{O nível de energia cai a zero e depois volta a 50% quando os geradores reserva entram em ação.}
+{913}{}{Um leve zumbido se ouve enquanto a energia volta a correr pela base.}
+
+{920}{}{Você topa com os restos de Nagor, que morreu tentando salvar o cachorro dele.}
+{921}{}{Nagor morreu tentando arrastar o corpo do cachorro de volta pra aldeia.}
+
+{930}{}{Aúúúúúúúú!}
+
+{950}{}{Você tira um tempo pra praticar uns golpes. Suas perícias de combate desarmado aumentam em 5%.}
+
+{951}{}{O lutador rato-toupeira parte para o golpe mortal.}
+{952}{}{A luta acabou.}
+
+
+#############################################################
+#  Quest Information. Mainly used for solving quests        #
+#############################################################
+
+{1000}{}{Você passou no Teste de Cidadania.}
+{1001}{}{Você informou McClure sobre a dependência de Jet em Redding.}
+{1002}{}{Você liberou o comércio com Redding.}
+{1003}{}{Você desativa os campos de força.}
+{1004}{}{Você invade o computador.}
+{1005}{}{Você conserta o poço.}
+{1006}{}{Você leva Hakeswill à justiça.}
+{1007}{}{Você entrega o chip escavador.}
+{1008}{}{Você resolveu o problema da Viúva Rooney.}
+{1009}{}{Você passou nas provações de Arroyo.}
+{1010}{}{Você entregou ao Dr. Troy a fórmula do antídoto.}
+{1011}{}{Você destruiu o reator.}
+{1012}{}{AVISO! FUSÃO total do Reator!}
+{1013}{}{AVISO! TOXINAS liberadas nos dutos de ar.}
+{1014}{}{Você limpa a Mina Wanamingo.}
+{1015}{}{Você sobreviveu à sala de quebra-cabeça.}
+{1016}{}{Ops, quase esqueci o G.E.C.K. Será que tem um por aqui em algum lugar?}
+{1017}{}{A porta se escancara com o seu código do G.E.C.K.}
+{1018}{}{Você acabou com a Gangue do Frog Morton.}
+
+{1050}{}{Você mói a toxina de escorpião para fazer antídoto.}
+{1051}{}{Você mistura a raiz de xander e a flor de broc para fazer pó curativo.}
+
+{1099}{}{O G.E.C.K. é valioso demais para a aldeia para você simplesmente largar aqui.}
+
+#############################################################
+#  These are for converting numeric values to number words. #
+#  You want it to go further, add 'em yourself.             #
+#############################################################
+{2000}{}{zero}
+{2001}{}{um}
+{2002}{}{dois}
+{2003}{}{três}
+{2004}{}{quatro}
+{2005}{}{cinco}
+{2006}{}{seis}
+{2007}{}{sete}
+{2008}{}{oito}
+{2009}{}{nove}
+{2010}{}{dez}
+{2011}{}{onze}
+{2012}{}{doze}
+{2013}{}{treze}
+{2014}{}{quatorze}
+{2015}{}{quinze}
+{2016}{}{dezesseis}
+{2017}{}{dezessete}
+{2018}{}{dezoito}
+{2019}{}{dezenove}
+{21020}{}{vinte}
+{2021}{}{vinte e um}
+{2022}{}{vinte e dois}
+{2023}{}{vinte e três}
+{2024}{}{vinte e quatro}
+{2025}{}{vinte e cinco}
+{2026}{}{vinte e seis}
+{2027}{}{vinte e sete}
+{2028}{}{vinte e oito}
+{2029}{}{vinte e nove}
+{2030}{}{trinta}
+{2031}{}{trinta e um}
+{2032}{}{trinta e dois}
+{2033}{}{trinta e três}
+{2034}{}{trinta e quatro}
+{2035}{}{trinta e cinco}
+{2036}{}{trinta e seis}
+{2037}{}{trinta e sete}
+{2038}{}{trinta e oito}
+{2039}{}{trinta e nove}
+{2040}{}{quarenta}
+{2041}{}{quarenta e um}
+{2042}{}{quarenta e dois}
+{2043}{}{quarenta e três}
+{2044}{}{quarenta e quatro}
+{2045}{}{quarenta e cinco}
+{2046}{}{quarenta e seis}
+{2047}{}{quarenta e sete}
+{2048}{}{quarenta e oito}
+{2049}{}{quarenta e nove}
+{2050}{}{cinquenta}
+{2051}{}{cinquenta e um}
+{2052}{}{cinquenta e dois}
+{2053}{}{cinquenta e três}
+{2054}{}{cinquenta e quatro}
+{2055}{}{cinquenta e cinco}
+{2056}{}{cinquenta e seis}
+{2057}{}{cinquenta e sete}
+{2058}{}{cinquenta e oito}
+{2059}{}{cinquenta e nove}
+{2060}{}{sessenta}
+{2061}{}{sessenta e um}
+{2062}{}{sessenta e dois}
+{2063}{}{sessenta e três}
+{2064}{}{sessenta e quatro}
+{2065}{}{sessenta e cinco}
+{2066}{}{sessenta e seis}
+{2067}{}{sessenta e sete}
+{2068}{}{sessenta e oito}
+{2069}{}{sessenta e nove}
+{2070}{}{setenta}
+{2071}{}{setenta e um}
+{2072}{}{setenta e dois}
+{2073}{}{setenta e três}
+{2074}{}{setenta e quatro}
+{2075}{}{setenta e cinco}
+{2076}{}{setenta e seis}
+{2077}{}{setenta e sete}
+{2078}{}{setenta e oito}
+{2079}{}{setenta e nove}
+{2080}{}{oitenta}
+{2081}{}{oitenta e um}
+{2082}{}{oitenta e dois}
+{2083}{}{oitenta e três}
+{2084}{}{oitenta e quatro}
+{2085}{}{oitenta e cinco}
+{2086}{}{oitenta e seis}
+{2087}{}{oitenta e sete}
+{2088}{}{oitenta e oito}
+{2089}{}{oitenta e nove}
+{2090}{}{noventa}
+{2091}{}{noventa e um}
+{2092}{}{noventa e dois}
+{2093}{}{noventa e três}
+{2094}{}{noventa e quatro}
+{2095}{}{noventa e cinco}
+{2096}{}{noventa e seis}
+{2097}{}{noventa e sete}
+{2098}{}{noventa e oito}
+{2099}{}{noventa e nove}
+{2100}{}{cem}
+
+#############################################################
+#  These are generic Reactions to the player's actions in   #
+#  the game to other NPC's. NPC's float these lines.        #
+#############################################################
+
+######
+#  Caught Pickpocketing (Warning)  (3000-3299)
+######
+
+# Tough Guard (3000-3024)
+{3000}{}{}
+
+# Guard (3025-3049)
+{3025}{}{}
+
+# Tough Citizen (3050-3074)
+{3050}{}{Se tentar isso de novo, vou ter que te matar.}
+{3051}{}{Eu não tenho nada pra roubar, anta.}
+{3052}{}{Acho que a gente não se conhece *tão* bem assim.}
+{3053}{}{Encosta nisso de novo e vai ter que pagar.}
+{3054}{}{Tira as mãos de mim.}
+{3055}{}{Faz isso de novo que eu arranco a sua cabeça.}
+{3056}{}{Tira a mão!}
+{3057}{}{Procurando encrenca?}
+{3058}{}{Encosta em mim de novo e morre.}
+{3059}{}{Aqui só encrenca é de graça.}
+{3060}{}{Ei! Pra trás.}
+{3061}{}{Cuidado!}
+{3062}{}{Tá querendo morrer?}
+{3063}{}{Tenta isso de novo, que eu arrebento a sua cabeça.}
+{3064}{}{Isso é meu; tira a mão!}
+
+# Citizen (3075-3099)
+{3075}{}{}
+
+# Custom (3100-3299)
+{3100}{}{}
+
+######
+#  Caught Stealing from Something (Warning)   (3300-3599)
+######
+
+# Tough Guard (3300-3324)
+{3300}{}{}
+
+# Guard (3325-3349)
+{3325}{}{Por que não bota tudo de volta onde achou?}
+{3326}{}{Sabe, não é legal pegar o que não é seu.}
+{3327}{}{Sai daí, moleque!}
+{3328}{}{Agora não vem me dizer que está "só procurando as chaves". Some daqui!}
+{3329}{}{O que quer que esteja procurando, não está aí. Entendeu?}
+
+# Tough Citizen (3350-3374)
+{3350}{}{}
+
+# Citizen (3375-3399)
+{3375}{}{}
+
+# Custom (3400-3599)
+{3400}{}{}
+
+######
+#  Caught Lockpicking Door (Warning)   (3600-3899)
+######
+
+# Tough Guard (3600-3624)
+{3600}{}{}
+
+# Guard (3625-3649)
+{3625}{}{Ei, você! Tá fuçando isso pra quê?}
+{3626}{}{Se não tiver uma chave na mão, é melhor se afastar.}
+{3627}{}{Tá trancado por um motivo, moleque.}
+{3628}{}{Para com isso antes que dê problema!}
+
+# Tough Citizen (3650-3674)
+{3650}{}{}
+
+# Citizen (3675-3699)
+{3675}{}{}
+
+# Custom (3700-3899)
+{3700}{}{}
+
+######
+#  Caught Sneaking (Warning)    (3900-4199)
+######
+
+# Tough Guard (3900-3925)
+{3900}{}{}
+
+# Guard (3925-3949)
+{3925}{}{Ei, você! O que está fazendo aí?}
+{3926}{}{Você não devia estar aqui!}
+{3927}{}{Se acha que vai passar por mim assim, pode esquecer!}
+{3928}{}{É bom você não estar planejando o que eu acho que está, visitante.}
+{3929}{}{Quê? Acha que eu não te vejo? Some daqui!}
+
+# Tough Citizen (3950-3974)
+{3950}{}{}
+
+# Citizen (3975-3999)
+{3975}{}{}
+
+# Custom (4000-4199)
+{4000}{}{}
+
+######
+#  Being Attacked by the player (Warning)    (4200-4499)
+######
+
+# Tough Guard (4200-4225)
+{4200}{}{}
+
+# Guard (4225-4249)
+{4225}{}{}
+
+# Tough Citizen (4250-4274)
+{4250}{}{}
+
+# Citizen (4275-4299)
+{4275}{}{}
+
+# Custom (4300-4499)
+{4300}{}{}
+
+######
+#  Call for Help Guards  (4500-4799)
+######
+
+# Tough Guard (4500-4525)
+{4500}{}{}
+
+# Guard (4525-4549)
+{4525}{}{}
+
+# Tough Citizen (4550-4574)
+{4550}{}{}
+
+# Citizen (4575-4599)
+{4575}{}{}
+
+# Custom (4600-4799)
+{4600}{}{}
+
+######
+# Call for Help Others    (4800-5099)
+######
+
+# Tough Guard (4800-4825)
+{4800}{}{}
+
+# Guard (4825-4849)
+{4825}{}{}
+
+# Tough Citizen (4850-4874)
+{4850}{}{}
+
+# Citizen (4875-4899)
+{4875}{}{}
+
+# Custom (4900-5099)
+{4900}{}{}
+
+######
+#  Attack Player  [War Cries]   (5100-5399)
+######
+
+# Tough Guard (5100-5125)
+{5100}{}{}
+
+# Guard (5125-5149)
+{5125}{}{}
+
+# Tough Citizen (5150-5174)
+{5150}{}{}
+
+# Citizen (5175-5199)
+{5175}{}{}
+
+# Custom (5200-5399)
+{5200}{}{}
+
+# Watched Comments(5400-5599)
+{5400}{}{Fica longe daí.}
+
+# For Repair Bots
+{9000}{}{Reparos Concluídos.}
+{9001}{}{Rearmamento Concluído.}
+{9002}{}{Reparando Danos Estruturais.}
+
+# default options for party members
+{10000}{}{Me diz uma coisa.}
+{10001}{}{Você devia se curar agora.}
+{10002}{}{Preciso que você espere aqui até eu voltar.}
+{10003}{}{Guarda a arma.}
+{10004}{}{Fica perto de mim.}
+{10005}{}{Não se afaste muito.}
+{10006}{}{A gente devia se espalhar um pouco.}
+{10007}{}{Por enquanto é só.}
+{10008}{}{Precisamos mudar a nossa distância um do outro.}
+{10009}{}{Preciso falar com você sobre o seu equipamento.}
+{10010}{}{Pensando bem, acho que essa distância está boa por enquanto.}
+{10011}{}{Na verdade, acho que não tem nada que eu precise saber sobre o seu equipamento agora.}
+{10012}{}{Preciso que você tire a armadura que está usando.}
+{10013}{}{Preciso saber que tipo de arma você sabe usar.}
+
+# default join me again message
+{10100}{}{Vamos.}

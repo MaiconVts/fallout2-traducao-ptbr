@@ -1,0 +1,425 @@
+{
+ "arquivo": "DIALOG/CCDRGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see someone in combat armor.",
+   "pt": "Você vê alguém de armadura de combate."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the commander’s door guard.",
+   "pt": "Você vê o guarda da porta do comandante."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see someone in combat armor. There is an insignia on the breastplate that you are not familiar with.",
+   "pt": "Você vê alguém de armadura de combate. No peitoral há uma insígnia que você não conhece."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Sir! What is your business here?",
+   "pt": "Alto lá! O que veio fazer aqui?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What this place?",
+   "pt": "Que lugar ser este?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uh... me new here.",
+   "pt": "Hã... eu novo aqui."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Me here clean.",
+   "pt": "Eu aqui limpar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Me not remember. Me go.",
+   "pt": "Eu não lembrar. Eu ir."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Hi, I’m new here.",
+   "pt": "Oi, acabei de chegar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I’m here to clean the commander’s office.",
+   "pt": "Vim limpar o escritório do comandante."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "This is the base commander’s office. This area is off limits to all personnel. I’ll have to ask you to leave, sir.",
+   "pt": "Este é o escritório do comandante da base. A área é proibida a todo o pessoal. Vou ter que pedir pra você sair, soldado."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Me have business with commander.",
+   "pt": "Eu ter negócio com comandante."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Fine.",
+   "pt": "Tá."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I have business with the commander.",
+   "pt": "Tenho assuntos a tratar com o comandante."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What is the nature of your business, sir?",
+   "pt": "Qual é a natureza do assunto, soldado?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Uh...",
+   "pt": "Hã..."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Shit. Me screw up...",
+   "pt": "Merda. Eu fazer besteira..."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Never mind. Me go",
+   "pt": "Deixa pra lá. Eu ir"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Well...",
+   "pt": "Bem..."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Uh, we got a call from base security. Seems they’re worried about the tanker passkey getting into the wrong hands. We’re to lock it up.",
+   "pt": "Hã, recebemos um chamado da segurança da base. Parece que estão com medo de a chave de acesso do petroleiro cair em mãos erradas. É pra gente trancar."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I’m leaving.",
+   "pt": "Estou indo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Sir, this is your final warning. I have to ask you to leave this area.",
+   "pt": "Soldado, este é o último aviso. Vou ter que pedir que saia desta área."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Tá."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Oh... Fuck it. Me shoot way in.",
+   "pt": "Ah... Foda-se. Eu entrar atirando."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Fuck it. Going in with guns blazing.",
+   "pt": "Foda-se. Vou entrar mandando bala."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "What? Oh, I get it. You screwed the pooch and Dornan’s got you on cleaning detail.",
+   "pt": "O quê? Ah, saquei. Você fez uma cachorrada daquelas e o Dornan te botou na faxina."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Yeah... me screw... doggy and... yuck.",
+   "pt": "É... eu fazer... cachorrada com cachorrinho e... eca."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "(speaking to self) Commander. Cleaning detail is here, sir. (pause) Yes, sir. (looking at you) Go on in.",
+   "pt": "(falando sozinho) Comandante. A equipe de limpeza está aqui, senhor. (pausa) Sim, senhor. (olhando para você) Pode entrar."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "(speaking to self) Commander. Security detail is here. Main base wants the tanker passkey secured. (pause) Yes, sir. (looking at you) Go on in.",
+   "pt": "(falando sozinho) Comandante. A equipe de segurança está aqui. A base principal quer a chave de acesso do petroleiro guardada. (pausa) Sim, senhor. (olhando para você) Pode entrar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Let me see your orders.",
+   "pt": "Deixa eu ver as suas ordens."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Oh, I didn’t bring them with me.",
+   "pt": "Ah, não trouxe comigo."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "(quietly) You must be lost then. This is the base commander’s office. Nobody’s allowed here unless the old man sends for you.",
+   "pt": "(baixinho) Então você se perdeu. Este é o escritório do comandante da base. Ninguém entra aqui a não ser que o velho mande chamar."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Nobody come here? Ever?",
+   "pt": "Ninguém vir aqui? Nunca?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Nobody sees him?",
+   "pt": "Ninguém o vê?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "(quietly) Nobody. Well, just the cleaning crew. They usually come by here in an hour or so. Other than that, this place is off limits. Now, you better head on out.",
+   "pt": "(baixinho) Ninguém. Bom, só a equipe de limpeza. Eles costumam passar daqui a mais ou menos uma hora. Fora isso, o lugar é proibido. Agora é melhor cair fora."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "(speaking to self) Commander. Cleaning detail is here, sir. (pause) Yes, sir. (looking at you) Go on in.",
+   "pt": "(falando sozinho) Comandante. A equipe de limpeza está aqui, senhor. (pausa) Sim, senhor. (olhando para você) Pode entrar."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You’re early. Come back later.",
+   "pt": "Chegou cedo. Volte mais tarde."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Then get back to comm center and have them print the order.",
+   "pt": "Então volte ao centro de comunicações e mande imprimirem a ordem."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You must be looking for the armory. Go back down the hall, turn right, and it’s the first door on the left. You’ll get your issue there.",
+   "pt": "Você deve estar procurando o arsenal. Volte pelo corredor, vire à direita, e é a primeira porta à esquerda. Lá você pega o seu equipamento."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Who the hell are you guys... Alert! Intruders!",
+   "pt": "Quem diabos são vocês... Alerta! Intrusos!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "We’ve been infiltrated! Alert!",
+   "pt": "Fomos infiltrados! Alerta!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Multiple intruders! Sound the alarm!",
+   "pt": "Vários intrusos! Soem o alarme!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Security alert! Seal the base!",
+   "pt": "Alerta de segurança! Selem a base!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Secure all stations! We’re on alert",
+   "pt": "Protejam todos os postos! Estamos em alerta"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Intruder alert! Go code red!",
+   "pt": "Alerta de intruso! Código vermelho!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "We’re going to put you under!",
+   "pt": "Vamos meter você debaixo da terra!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "The Enclave will rule the world!",
+   "pt": "O Enclave vai dominar o mundo!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You die so that the Enclave will survive!",
+   "pt": "Você morre pra que o Enclave sobreviva!"
+  },
+  {
+   "i": 57,
+   "n": 160,
+   "som": "",
+   "en": "You're back. Did you bring the order for the fob with you?",
+   "pt": "Você voltou. Trouxe a ordem pro chaveiro?"
+  },
+  {
+   "i": 58,
+   "n": 161,
+   "som": "",
+   "en": "No, not yet. I'll get it.",
+   "pt": "Não, ainda não. Vou buscar."
+  },
+  {
+   "i": 59,
+   "n": 162,
+   "som": "",
+   "en": "Yeah, right. I tell you the cleaning crew's coming and then you magically just become one of 'em.\r\n You haven't even left my sight. You think I'm a fuckin' moron? Get out of here!",
+   "pt": "Ah, tá. Eu te digo que a equipe de limpeza está vindo e, num passe de mágica, você já é da equipe. Você nem saiu da minha frente. Acha que eu sou um imbecil do caralho? Fora daqui!"
+  }
+ ]
+}

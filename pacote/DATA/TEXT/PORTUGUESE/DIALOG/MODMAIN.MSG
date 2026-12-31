@@ -1,0 +1,50 @@
+#############################################################
+#  Message File: ModMain.msg                                #
+#                                                           #
+#  Note: Characters within curly braces (like line 100)     #
+#        will be read in as a message string. Caution       #
+#        should be used when making comments. All comments  #
+#        should be prepended with a pound symbol for        #
+#        visual ease. This does not comment out the line    #
+#        though.                                            #
+#                                                           #
+#  Purpose: This message file contains the dialog for a     #
+#           new character from which is used by the         #
+#           design tool. It will be updated using the       #
+#           the tool. This is just a tool file, and not     #
+#           meant to be used in the game.                   #
+#                                                           #
+#  Log: Please note any changes that have been made to this #
+#       file and comment which lines have changed.          #
+#                                                           #
+#  Created: January 15, 1998                                #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for the map script in describing #
+#  what is happening when you first enter the map.          #
+#############################################################
+
+{100}{}{Uma pequena e pitoresca comunidade agrícola, cercada por vastos campos de plantações mortas ou morrendo.}
+
+# from the vermin hunter seed
+{500}{}{Parece que matei todos eles.}
+
+# Coin Bag Descriptions
+{600}{}{Você vê um saco de moedas.}
+{601}{}{Você vê um saco de moedas. Alguém deve ter jogado no poço para fazer um pedido.}
+{610}{}{Este é o MEU sonho, o MEU pedido, e vou pegá-lo de volta. Vou pegar todos de volta.}
+
+# KILL THEM ALL
+{1000}{}{Matem todos eles!}
+{1001}{}{Morte aos Slags!}
+{1002}{}{Quero ver eles gritarem!}
+{1003}{}{Vamos pegá-los!}
+
+# fall through floor
+{1100}{}{Você cai uns 5 metros numa caverna mal iluminada. Vários equipamentos agrícolas estão bem guardados contra a parede do fundo.}
+
+# blown out of hole
+{1200}{}{Você saiu do buraco bem a tempo de a explosão estourar atrás de você, lançando você pelos ares.}

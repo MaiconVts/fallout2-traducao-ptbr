@@ -1,0 +1,530 @@
+{
+ "arquivo": "DIALOG/SCWESTIN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man dressed in fancy ranch clothes.",
+   "pt": "Você vê um homem em roupas finas de rancheiro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's Councillor Westin.",
+   "pt": "É o conselheiro Westin."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Silver and turquoise rings, silver belt buckle, pistol at his side, this guy's clearly used to having money and having his own way.",
+   "pt": "Anéis de prata e turquesa, fivela de prata no cinto, pistola do lado: o sujeito está claramente acostumado a ter dinheiro e a fazer as coisas do jeito dele."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I'm Roger Westin and you can't come barging in here. What do you want?",
+   "pt": "Sou Roger Westin e você não pode ir entrando aqui desse jeito. O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You again? What do you want?",
+   "pt": "Você de novo? O que você quer?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Duh...",
+   "pt": "Dã..."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Me look Vault 13? You help?",
+   "pt": "Mim procurar Refúgio 13? Você ajudar?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm looking for Vault 13. Can you help me?",
+   "pt": "Procuro o Refúgio 13. Pode me ajudar?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I finished your dirty work.",
+   "pt": "Terminei o seu serviço sujo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Bad things come. Me scare off. Moo-moos safe.",
+   "pt": "Coisas más vir. Mim espantar. Mu-mus seguros."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "About your brahmin problem -- looks like all you've got to do is post a man out there. He doesn't even have to do anything, just be there. I know it sounds weird, but it will work. You mentioned some pay?",
+   "pt": "Sobre o seu problema com os brahmin: pelo jeito é só deixar um homem de vigia lá. Ele nem precisa fazer nada, é só estar lá. Sei que parece estranho, mas vai funcionar. Você falou em pagamento?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm here about a job.",
+   "pt": "Vim por causa de um serviço."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "First Citizen Lynette sends her greetings. She's got something for you.",
+   "pt": "A Primeira Cidadã Lynette manda saudações. Ela tem uma coisa para o senhor."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Bishop sent me.",
+   "pt": "O Bishop me mandou."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Oops.",
+   "pt": "Ops."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "That all? Talk to my foreman, Felix.",
+   "pt": "Só isso? Fale com o meu capataz, o Felix."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You don't understand. I'm here to do a job.",
+   "pt": "Você não está entendendo. Estou aqui pra fazer um serviço."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "The sheriff suggested I come talk to you personally.",
+   "pt": "O xerife sugeriu que eu viesse falar com o senhor pessoalmente."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Fine. Be that way.",
+   "pt": "Tá bom. Seja assim."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I should have guessed. What did he promise you - money, chems, or sex? It doesn't matter. You'll never see any of it.",
+   "pt": "Eu devia ter adivinhado. O que ele te prometeu: dinheiro, narcos ou sexo? Não importa. Você nunca vai ver nada disso."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Shut up.",
+   "pt": "Cala a boca."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Oh - simple are you? What a sad thing. It must be a hard cross to bear.\r\n\r\nListen - you go, talk to Fee-lix. He give you job. Savvy?",
+   "pt": "Ah, é meio devagar das ideias, é? Que coisa triste. Deve ser uma cruz pesada de carregar. Escuta: você ir, falar com Fê-lix. Ele dar trabalho. Sacar?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What do you think? You know too much. What if you come back to NCR and sell him out - or threaten to? You're as good as dead already.\r\n\r\nOn the other hand, I've got a better offer.",
+   "pt": "O que você acha? Você sabe demais. E se você volta pra NRC e entrega ele, ou ameaça entregar? Você já é cadáver. Por outro lado, tenho uma oferta melhor."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Such as?",
+   "pt": "Que tipo?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I don't believe you.",
+   "pt": "Não acredito em você."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Take out Bishop instead. I'll pay cash, whatever he was paying plus 50%. How much was it?",
+   "pt": "Dê cabo do Bishop em vez disso. Pago em dinheiro, o que ele estava pagando e mais 50%. Quanto era?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "(need info from Chris)",
+   "pt": "(falta informação do Chris)"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "(Avellone, that is)",
+   "pt": "(o Avellone, no caso)"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Fine.",
+   "pt": "Tá."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Deal.",
+   "pt": "Fechado."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Too bad for you, old man.",
+   "pt": "Azar o seu, velho."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I look forward to hearing from you. Now, go out the way you came.",
+   "pt": "Aguardo notícias suas. Agora saia por onde entrou."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Excellent. I knew you were the right person. Well, I promised you pay and I do not renege my deals. Here's your money.",
+   "pt": "Excelente. Eu sabia que você era a pessoa certa. Bom, prometi pagamento e não volto atrás nos meus acordos. Aqui está o seu dinheiro."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Anything else I can do for you?",
+   "pt": "Mais alguma coisa que eu possa fazer por você?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Thanks. Maybe you can help me out. I'm trying to find Vault 13.",
+   "pt": "Valeu. Talvez o senhor possa me ajudar. Estou tentando achar o Refúgio 13."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Dumont recommended you? Well, that's good enough for me. Something or someone has been raiding my brahmin at night. I need to find out what's up. How about going out there and looking into it for me? I'll pay you for your trouble.",
+   "pt": "O Dumont te indicou? Bom, pra mim basta. Alguma coisa ou alguém anda atacando os meus brahmin à noite. Preciso descobrir o que está acontecendo. Que tal ir lá averiguar pra mim? Pago pelo trabalho."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Sounds like easy work. I'll do it.",
+   "pt": "Parece trabalho fácil. Aceito."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I've decided against it.",
+   "pt": "Resolvi não aceitar."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Something or someone has been raiding my brahmin at night. I need to find out what's up. How about going out there and looking into it for me? I'll pay you for your trouble.",
+   "pt": "Alguma coisa ou alguém anda atacando os meus brahmin à noite. Preciso descobrir o que está acontecendo. Que tal ir lá averiguar pra mim? Pago pelo trabalho."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Sounds like a good idea. I'll do it.",
+   "pt": "Parece uma boa ideia. Aceito."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "No thanks. Sitting in a field, waiting for some mantoid to show sounds boring.",
+   "pt": "Não, valeu. Ficar no meio do pasto esperando aparecer um mantóide parece um tédio."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Excellent. Felix will guide you out there. Now, if you'll excuse me.",
+   "pt": "Excelente. O Felix vai te levar até lá. Agora, se me der licença."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Well, maybe I can. I've heard a lot of stories about Tandi and the Vaultdweller. Seems he saved her life years ago before NCR was even founded. Anyway, legend has it that he spent a lot of time exploring a vault east of here. If that isn't vault 13 then maybe you'll find a clue there that will lead you to it.",
+   "pt": "Bom, talvez eu possa. Ouvi muitas histórias sobre a Tandi e o Habitante do Refúgio. Parece que ele salvou a vida dela anos atrás, antes mesmo de a NRC ser fundada. Enfim, diz a lenda que ele passou muito tempo explorando um Refúgio a leste daqui. Se não for o Refúgio 13, talvez você ache lá uma pista que te leve até ele."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Ooooh. Good.",
+   "pt": "Aaah. Bom."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Well, maybe I can. However, I need a favor from you first. Something, or someone, has been raiding my brahmin at night. I need to find out what's up. How about going out there and looking into it for me? I'll pay you for it and I'll tell you what I know.",
+   "pt": "Bom, talvez eu possa. Mas primeiro preciso de um favor seu. Alguma coisa, ou alguém, anda atacando os meus brahmin à noite. Preciso descobrir o que está acontecendo. Que tal ir lá averiguar pra mim? Eu pago e te conto o que sei."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Sounds like a good idea. I'll do it.",
+   "pt": "Parece uma boa ideia. Aceito."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "No thanks. Sitting in a field, waiting for some mantoid to show sounds boring.",
+   "pt": "Não, valeu. Ficar no meio do pasto esperando aparecer um mantóide parece um tédio."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Well, then here you go. Nice to meet you, stranger.",
+   "pt": "Bom, então aqui está. Prazer em conhecer, visitante."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I'm not sure I believe you, but here's your pay. Hell, if you been lying, my boys will find you. I also said I'd give you some information, so here it is. I've heard a lot of stories about Tandi and the Vaultdweller. Seems he saved her life years ago before NCR was even founded. Anyway, legend has it that he spent a lot of time exploring a vault east of here. If that isn't Vault 13 then maybe you'll find a clue there that will lead you to it.",
+   "pt": "Não sei se acredito em você, mas aqui está o pagamento. Diabos, se você mentiu, os meus rapazes vão te achar. Também prometi umas informações, então lá vai. Ouvi muitas histórias sobre a Tandi e o Habitante do Refúgio. Parece que ele salvou a vida dela anos atrás, antes mesmo de a NRC ser fundada. Enfim, diz a lenda que ele passou muito tempo explorando um Refúgio a leste daqui. Se não for o Refúgio 13, talvez você ache lá uma pista que te leve até ele."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Me tank you!",
+   "pt": "Mim agradecer você!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "The 1st Citizen? Excellent, this is what I've been waiting for. Are you a Vault Citizen?",
+   "pt": "A Primeira Cidadã? Excelente, era por isso que eu estava esperando. Você tem cidadania de Vault City?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "And you're a good Citizen, I'm sure. I want you to take this holodisk back to the 1st Citizen. It's important. It has the information she needs to expose this NCR-New Reno plan.",
+   "pt": "E com certeza honra essa cidadania. Quero que leve este holodisco de volta para a Primeira Cidadã. É importante. Tem a informação de que ela precisa para desmascarar esse plano entre a NRC e New Reno."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I have some other questions.",
+   "pt": "Tenho outras perguntas."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Yes, sir.",
+   "pt": "Sim, senhor."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Well then, that's all.",
+   "pt": "Bom, então é só."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I have some other questions.",
+   "pt": "Tenho outras perguntas."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Tanto faz."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "A job. You mean--",
+   "pt": "Um serviço. Quer dizer..."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Bishop sent me. Got a little message for you.",
+   "pt": "O Bishop me mandou. Tenho um recadinho pra você."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Bye-bye and sleep tight, old man.",
+   "pt": "Tchauzinho e durma bem, velho."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "dollars it is. You do the job, I pay you. You say no, you don't get out of here alive. Well?",
+   "pt": "dólares, então. Você faz o serviço, eu pago. Se disser não, não sai daqui com vida. E aí?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Ohh yeah. Well, I was having some problem with varmits, but they stopped coming around. Sorry about that. Try Felix and see if he has anything for you to do.",
+   "pt": "Ahh, sim. Bom, eu andava com uns problemas com bicho daninho, mas eles pararam de aparecer. Lamento. Procure o Felix e veja se ele tem alguma coisa pra você fazer."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Ok, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Ehhh.... I have a bad heart condition... can't take...",
+   "pt": "Ehhh.... Tenho um problema no coração... não aguento..."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Must ..... ttteeeelll Feeellliixx.",
+   "pt": "Preciso ..... aaaaviiiisar o Feeellliixx."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Wow, I guess he did have a heart problem.",
+   "pt": "Uau, pelo jeito ele tinha mesmo um problema no coração."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "AHHAHH!!! AHAHAHHAH!!! AHHAHAH!!! IT BURNS!!!",
+   "pt": "AHHAHH!!! AHAHAHHAH!!! AHHAHAH!!! ESTÁ QUEIMANDO!!!"
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+{
+ "arquivo": "DIALOG/DCMAGGIE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the owner of the saloon.",
+   "pt": "Você vê a dona do saloon."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Becky.",
+   "pt": "Você vê Becky."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "This looks like the owner.",
+   "pt": "Parece ser a dona."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "This is Becky, owner of this place.",
+   "pt": "Esta é a Becky, dona do lugar."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "[TALK]",
+   "pt": "[Falar]"
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "Hello, stranger, and welcome to my saloon. I’m Becky.",
+   "pt": "Olá, visitante, e boas-vindas ao meu saloon. Meu nome é Becky."
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "Hello, I am ",
+   "pt": "Olá, eu sou "
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": ". What’s there to do around here?",
+   "pt": ". O que tem pra fazer por aqui?"
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "Hi, I’m ",
+   "pt": "Oi, eu sou "
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": ". Can I ask some questions?",
+   "pt": ". Posso fazer umas perguntas?"
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "Mom?",
+   "pt": "Mãe?"
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "Mag gah.",
+   "pt": "Mag gá."
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "Run along. I don’t need your kind here.",
+   "pt": "Circulando. Não preciso da sua laia aqui."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "Mmmm...",
+   "pt": "Hummm..."
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": "Screw you.",
+   "pt": "Vai se foder."
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "I’m going.",
+   "pt": "Estou indo."
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "Sorry, no offense was meant. Can I ask something?",
+   "pt": "Desculpa, não quis ofender. Posso perguntar uma coisa?"
+  },
+  {
+   "i": 17,
+   "n": 165,
+   "som": "",
+   "en": "Drink of whiskey is $5 and the gambling tables are right over there. Have a good one.",
+   "pt": "A dose de uísque é $5 e as mesas de jogo são bem ali. Divirta-se."
+  },
+  {
+   "i": 18,
+   "n": 166,
+   "som": "",
+   "en": "Can I ask a question?",
+   "pt": "Posso fazer uma pergunta?"
+  },
+  {
+   "i": 19,
+   "n": 167,
+   "som": "",
+   "en": "I want a drink!",
+   "pt": "Quero uma bebida!"
+  },
+  {
+   "i": 20,
+   "n": 168,
+   "som": "",
+   "en": "Hmm, those are some cheap drinks. Let’s see one.",
+   "pt": "Hmm, que bebida barata. Me vê uma."
+  },
+  {
+   "i": 21,
+   "n": 169,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 22,
+   "n": 170,
+   "som": "",
+   "en": "Vault 13? Nope, never heard of it.",
+   "pt": "Refúgio 13? Não, nunca ouvi falar."
+  },
+  {
+   "i": 23,
+   "n": 171,
+   "som": "",
+   "en": "Hmm, can I ask something else?",
+   "pt": "Hmm, posso perguntar outra coisa?"
+  },
+  {
+   "i": 24,
+   "n": 172,
+   "som": "",
+   "en": "Damn, I need to find it. Bye.",
+   "pt": "Droga, preciso achar. Tchau."
+  },
+  {
+   "i": 25,
+   "n": 173,
+   "som": "",
+   "en": "What would you like to know?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 26,
+   "n": 174,
+   "som": "",
+   "en": "Where’s a good place to eat?",
+   "pt": "Onde tem um bom lugar pra comer?"
+  },
+  {
+   "i": 27,
+   "n": 175,
+   "som": "",
+   "en": "Do you know where Vault 13 is?",
+   "pt": "Você sabe onde fica o Refúgio 13?"
+  },
+  {
+   "i": 28,
+   "n": 176,
+   "som": "",
+   "en": "Why are your drinks so cheap?",
+   "pt": "Por que suas bebidas são tão baratas?"
+  },
+  {
+   "i": 29,
+   "n": 177,
+   "som": "",
+   "en": "Nothing. Bye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 30,
+   "n": 178,
+   "som": "",
+   "en": "Mom runs a little restaurant across town.",
+   "pt": "A Mamãe tem um restaurantezinho do outro lado da cidade."
+  },
+  {
+   "i": 31,
+   "n": 179,
+   "som": "",
+   "en": "Mommy! Mommy!",
+   "pt": "Mamãe! Mamãe!"
+  },
+  {
+   "i": 32,
+   "n": 180,
+   "som": "",
+   "en": "One more question.",
+   "pt": "Mais uma pergunta."
+  },
+  {
+   "i": 33,
+   "n": 181,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 34,
+   "n": 182,
+   "som": "",
+   "en": "Beat it.",
+   "pt": "Cai fora."
+  },
+  {
+   "i": 35,
+   "n": 183,
+   "som": "",
+   "en": "Gwah.",
+   "pt": "Guá."
+  },
+  {
+   "i": 36,
+   "n": 184,
+   "som": "",
+   "en": "I’ll give you something to beat.",
+   "pt": "Vou te dar uma coisa pra bater."
+  },
+  {
+   "i": 37,
+   "n": 185,
+   "som": "",
+   "en": "Quick question first?",
+   "pt": "Uma pergunta rápida antes?"
+  },
+  {
+   "i": 38,
+   "n": 186,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 39,
+   "n": 187,
+   "som": "",
+   "en": "A shot of whiskey is $5. Pay first.",
+   "pt": "A dose de uísque é $5. Pague primeiro."
+  },
+  {
+   "i": 40,
+   "n": 188,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 41,
+   "n": 189,
+   "som": "",
+   "en": "Here’s the money.",
+   "pt": "Aqui está o dinheiro."
+  },
+  {
+   "i": 42,
+   "n": 190,
+   "som": "",
+   "en": "Changed my mind.",
+   "pt": "Mudei de ideia."
+  },
+  {
+   "i": 43,
+   "n": 191,
+   "som": "",
+   "en": "I’m a little short of cash. Can I have a tab?",
+   "pt": "Estou meio sem grana. Posso pendurar?"
+  },
+  {
+   "i": 44,
+   "n": 192,
+   "som": "",
+   "en": "Can I ask a question?",
+   "pt": "Posso fazer uma pergunta?"
+  },
+  {
+   "i": 45,
+   "n": 193,
+   "som": "",
+   "en": "Gotta go.",
+   "pt": "Tenho que ir."
+  },
+  {
+   "i": 46,
+   "n": 194,
+   "som": "",
+   "en": "Here’s the drink. Anything else?",
+   "pt": "Aqui está a bebida. Mais alguma coisa?"
+  },
+  {
+   "i": 47,
+   "n": 195,
+   "som": "",
+   "en": "Question?",
+   "pt": "Pergunta?"
+  },
+  {
+   "i": 48,
+   "n": 196,
+   "som": "",
+   "en": "Yeha, how about you and I...",
+   "pt": "É, que tal eu e você..."
+  },
+  {
+   "i": 49,
+   "n": 197,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 50,
+   "n": 198,
+   "som": "",
+   "en": "Hey, you don’t enough cash for this drink. You’re poorer than even these sops!",
+   "pt": "Ei, você não tem dinheiro pra essa bebida. Está mais sem grana que esses bebuns aí!"
+  },
+  {
+   "i": 51,
+   "n": 199,
+   "som": "",
+   "en": "Sorry.",
+   "pt": "Desculpa."
+  },
+  {
+   "i": 52,
+   "n": 200,
+   "som": "",
+   "en": "Hmm, I’ll come back.",
+   "pt": "Hmm, eu volto."
+  },
+  {
+   "i": 53,
+   "n": 201,
+   "som": "",
+   "en": "Hmm. Let me get someone to watch the bar. You and I can go into the back room and play a little\r\n game I call \"First Strike.\" If you’re good, well, there’s \"Ground Zero.\"",
+   "pt": "Hmm. Deixa eu arrumar alguém pra cuidar do bar. A gente pode ir pro quarto dos fundos brincar de um joguinho que eu chamo de \"Primeiro Ataque.\" Se você mandar bem, aí tem o \"Marco Zero\"."
+  },
+  {
+   "i": 54,
+   "n": 202,
+   "som": "",
+   "en": "OK!",
+   "pt": "Tá!"
+  },
+  {
+   "i": 55,
+   "n": 203,
+   "som": "",
+   "en": "Er...uh...I have to go.",
+   "pt": "É... hã... tenho que ir."
+  },
+  {
+   "i": 56,
+   "n": 205,
+   "som": "",
+   "en": "You were OK.",
+   "pt": "Você foi razoável."
+  },
+  {
+   "i": 57,
+   "n": 206,
+   "som": "",
+   "en": "Next time, let’s play \"Into the Glow.\" But for now...",
+   "pt": "Na próxima, a gente brinca de \"Rumo ao Glow.\" Mas por enquanto..."
+  },
+  {
+   "i": 58,
+   "n": 207,
+   "som": "",
+   "en": "Can you do something for me?",
+   "pt": "Você pode fazer uma coisa pra mim?"
+  },
+  {
+   "i": 59,
+   "n": 208,
+   "som": "",
+   "en": "I have to go, but I’ll come back.",
+   "pt": "Tenho que ir, mas eu volto."
+  },
+  {
+   "i": 60,
+   "n": 209,
+   "som": "",
+   "en": "What can I do for you, sweet cheeks?",
+   "pt": "O que posso fazer por você, docinho?"
+  },
+  {
+   "i": 61,
+   "n": 210,
+   "som": "",
+   "en": "I need some more lovin’.",
+   "pt": "Preciso de mais carinho."
+  },
+  {
+   "i": 62,
+   "n": 211,
+   "som": "",
+   "en": "I got some questions.",
+   "pt": "Tenho umas perguntas."
+  },
+  {
+   "i": 63,
+   "n": 212,
+   "som": "",
+   "en": "How can you sell your drinks so cheaply?",
+   "pt": "Como você consegue vender bebida tão barato?"
+  },
+  {
+   "i": 64,
+   "n": 213,
+   "som": "",
+   "en": "How about a drink?",
+   "pt": "Que tal uma bebida?"
+  },
+  {
+   "i": 65,
+   "n": 214,
+   "som": "",
+   "en": "Gotta run. See ya.",
+   "pt": "Tenho que correr. Até."
+  },
+  {
+   "i": 66,
+   "n": 215,
+   "som": "",
+   "en": "Not now. Maybe later. Yes, definitely later.",
+   "pt": "Agora não. Talvez depois. Sim, com certeza depois."
+  },
+  {
+   "i": 67,
+   "n": 216,
+   "som": "",
+   "en": "Can I ask a question?",
+   "pt": "Posso fazer uma pergunta?"
+  },
+  {
+   "i": 68,
+   "n": 217,
+   "som": "",
+   "en": "Later then.",
+   "pt": "Depois, então."
+  },
+  {
+   "i": 69,
+   "n": 218,
+   "som": "",
+   "en": "I have a still in the basement. I made it myself. Beats paying triple to those New Reno\r\n gangsters.",
+   "pt": "Tenho um alambique no porão. Eu mesma montei. Melhor que pagar o triplo praqueles gângsteres de New Reno."
+  },
+  {
+   "i": 70,
+   "n": 219,
+   "som": "",
+   "en": "Smart girl! I like that!",
+   "pt": "Garota esperta! Gostei!"
+  },
+  {
+   "i": 71,
+   "n": 220,
+   "som": "",
+   "en": "Hmm, I have to go. I’ll see you later.",
+   "pt": "Hmm, tenho que ir. A gente se vê depois."
+  },
+  {
+   "i": 72,
+   "n": 221,
+   "som": "",
+   "en": "Why? Why did you destroy my still? You bastard!",
+   "pt": "Por quê? Por que você destruiu meu alambique? Sua peste!"
+  },
+  {
+   "i": 73,
+   "n": 222,
+   "som": "",
+   "en": "Nothing personal. I got paid to do it.",
+   "pt": "Nada pessoal. Me pagaram pra isso."
+  },
+  {
+   "i": 74,
+   "n": 223,
+   "som": "",
+   "en": "I’m sorry.",
+   "pt": "Desculpa."
+  },
+  {
+   "i": 75,
+   "n": 224,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 76,
+   "n": 225,
+   "som": "",
+   "en": "I’ll just make another one, you know.",
+   "pt": "Vou montar outro, sabe."
+  },
+  {
+   "i": 77,
+   "n": 226,
+   "som": "",
+   "en": "I know.",
+   "pt": "Eu sei."
+  },
+  {
+   "i": 78,
+   "n": 227,
+   "som": "",
+   "en": "Well, that’s good.",
+   "pt": "Bom, que bom."
+  },
+  {
+   "i": 79,
+   "n": 228,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 80,
+   "n": 232,
+   "som": "",
+   "en": "Why? Why did you destroy my still? You bitch!",
+   "pt": "Por quê? Por que você destruiu meu alambique? Sua vaca!"
+  },
+  {
+   "i": 81,
+   "n": 233,
+   "som": "",
+   "en": "Where are you, baby?",
+   "pt": "Cadê você, benzinho?"
+  },
+  {
+   "i": 82,
+   "n": 234,
+   "som": "",
+   "en": "Are you coming?",
+   "pt": "Você vem?"
+  },
+  {
+   "i": 83,
+   "n": 235,
+   "som": "",
+   "en": "I'm waiting.",
+   "pt": "Estou esperando."
+  },
+  {
+   "i": 84,
+   "n": 236,
+   "som": "",
+   "en": "I'm in here, lover.",
+   "pt": "Estou aqui dentro, amor."
+  },
+  {
+   "i": 85,
+   "n": 237,
+   "som": "",
+   "en": "I've got a bar to run.",
+   "pt": "Tenho um bar pra cuidar."
+  },
+  {
+   "i": 86,
+   "n": 238,
+   "som": "",
+   "en": "Follow me, sugar.",
+   "pt": "Vem comigo, docinho."
+  },
+  {
+   "i": 87,
+   "n": 240,
+   "som": "",
+   "en": "How did you... Do that... Uhhh...",
+   "pt": "Como é que você... fez isso... ahhh..."
+  },
+  {
+   "i": 88,
+   "n": 241,
+   "som": "",
+   "en": "It's O.K., size doesn't really matter.",
+   "pt": "Tudo bem, tamanho não é o mais importante."
+  },
+  {
+   "i": 89,
+   "n": 242,
+   "som": "",
+   "en": "That was, ummm, nice -- I guess.",
+   "pt": "Isso foi, hummm, legal -- eu acho."
+  },
+  {
+   "i": 90,
+   "n": 243,
+   "som": "",
+   "en": "Thanks, sweety; that was fun.",
+   "pt": "Valeu, docinho; foi divertido."
+  }
+ ]
+}

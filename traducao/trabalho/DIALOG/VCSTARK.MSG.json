@@ -1,0 +1,2042 @@
+{
+ "arquivo": "DIALOG/VCSTARK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Citizen Sergeant Stark.",
+   "pt": "Você vê o Sargento Cidadão Stark."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a huge black man in heavy armor. He's watching you carefully.",
+   "pt": "Você vê um homem negro enorme em armadura pesada. Ele observa você com atenção."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Citizen Sergeant Stark.",
+   "pt": "Você vê o Sargento Cidadão Stark."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a huge black man in heavy armor. He's watching you carefully.",
+   "pt": "Você vê um homem negro enorme em armadura pesada. Ele observa você com atenção."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Good job down south. Saw the fireworks all the way up here.",
+   "pt": "Bom trabalho lá no sul. Vi os fogos de artifício daqui."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Good day... sir.",
+   "pt": "Bom dia... senhor."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Vault City prevails... sir.",
+   "pt": "Vault City prevalece... senhor."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Good day, Citizen.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Vault City prevails, Citizen.",
+   "pt": "Vault City prevalece."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You'll wish you stayed out of the city... Guards!",
+   "pt": "Você vai desejar não ter entrado na cidade... Guardas!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "A mutant! Guards!",
+   "pt": "Um mutante! Guardas!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "A ghoul! Guards!",
+   "pt": "Um necrótico! Guardas!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Need to compile those ammunition lists...",
+   "pt": "Preciso compilar aquelas listas de munição..."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Need to check the weapon lockers down in the Vault tomorrow...",
+   "pt": "Preciso conferir os armários de armas lá embaixo no Refúgio amanhã..."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Maybe being in these cells will teach you to behave yourselves.",
+   "pt": "Quem sabe ficar nestas celas ensine vocês a se comportar."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "And you'll STAY in these cells until the First Citizen pardons you.",
+   "pt": "E vocês vão FICAR nestas celas até a Primeira Cidadã conceder o perdão."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm sorry, Citizen, but no one's permitted in the Corrections Center after dark. Come back in the morning.",
+   "pt": "Sinto muito, mas ninguém pode entrar no Centro de Correção depois que escurece. Volte pela manhã."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "It's past curfew. What are you still doing in the city?",
+   "pt": "Já passou do toque de recolher. O que ainda está fazendo na cidade?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Yah!",
+   "pt": "Yah!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Uh, as a Citizen, I am allowed to be in the city after dark.",
+   "pt": "Hã, como tenho Cidadania, posso ficar na cidade depois que escurece."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I just had some business to take care of before I left.",
+   "pt": "Eu só tinha um assunto para resolver antes de partir."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'm leaving right now.",
+   "pt": "Estou indo embora agora mesmo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Is that so? Well, I know EVERY Citizen in Vault City, and I don't recognize you. Where's your papers?",
+   "pt": "É mesmo? Pois eu conheço TODOS os Cidadãos de Vault City, e não reconheço você. Cadê os seus documentos?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You want them? Come get them.",
+   "pt": "Quer os documentos? Vem pegar."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I don't have them on me.",
+   "pt": "Não estão comigo."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Here you go.",
+   "pt": "Aqui estão."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Then stop wasting my time, \"Citizen.\" Come on, let's move it.",
+   "pt": "Então pare de desperdiçar o meu tempo com essa sua \"Cidadania\". Vamos, andando."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Your business is over for the day. Come on, let's move it.",
+   "pt": "O seu expediente acabou por hoje. Vamos, andando."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I'm not going anywhere. You try and move me, you'll regret it.",
+   "pt": "Eu não vou a lugar nenhum. Tente me tirar daqui e vai se arrepender."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "All right, I'm going.",
+   "pt": "Tudo bem, estou indo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Captain. Can I help you... sir?",
+   "pt": "Comandante. Posso ajudar... senhor?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Can I help you, Citizen?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yah!",
+   "pt": "Yah!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Nothing, sorry to disturb you.",
+   "pt": "Nada, desculpe o incômodo."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Come with me, boy. NOW.",
+   "pt": "Venha comigo, garoto. AGORA."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Come with me, lady. NOW.",
+   "pt": "Venha comigo, moça. AGORA."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Me leave? Me leave!",
+   "pt": "Eu ir embora? Eu ir embora!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "ME NO GO. NOW.",
+   "pt": "EU NÃO IR. AGORA."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You'll wish you left.",
+   "pt": "Vai desejar ter ido embora."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "ME NO GO LEFT.",
+   "pt": "EU NÃO IR EMBORA."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Sergeant Stark... sir. Did you need something?",
+   "pt": "Sargento Stark... senhor. Precisava de alguma coisa?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I am Citizen SERGEANT Stark, Citizen. Was there something I could help you with?",
+   "pt": "Sou o SARGENTO Cidadão Stark. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I am Citizen SERGEANT Stark, Outsider. What do you want?",
+   "pt": "Sou o SARGENTO Cidadão Stark, gente de fora. O que você quer?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Can you tell me where the Vault is?",
+   "pt": "Pode me dizer onde fica o Refúgio?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Nothing, sorry to disturb you.",
+   "pt": "Nada, desculpe o incômodo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I do YOUR job, sir.",
+   "pt": "Eu faço o SEU trabalho, senhor."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I run the Corrections Center. And obey your orders, sir.",
+   "pt": "Eu comando o Centro de Correção. E obedeço às suas ordens, senhor."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I run the Corrections Center. Keep the Outworlders in line. Make sure the Servants behave. Organize patrols. Try and protect the city from raiders.",
+   "pt": "Eu comando o Centro de Correção. Mantenho a gente de fora na linha. Garanto que os serviçais se comportem. Organizo patrulhas. Tento proteger a cidade dos saqueadores."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You got a problem, Sergeant?",
+   "pt": "Algum problema, Sargento?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You the one who busted up Cassidy's bar?",
+   "pt": "Foi você quem arrebentou o bar do Cassidy?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Have you heard of a servant named Joshua?",
+   "pt": "Já ouviu falar de um serviçal chamado Joshua?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Patrols?",
+   "pt": "Patrulhas?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Raiders?",
+   "pt": "Saqueadores?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "About those Raiders...",
+   "pt": "Sobre aqueles saqueadores..."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Can I ask you some questions?",
+   "pt": "Posso fazer umas perguntas?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Thanks.  Goodbye.",
+   "pt": "Valeu. Até mais."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Permission to speak freely, sir.",
+   "pt": "Permissão para falar francamente, senhor."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Granted.",
+   "pt": "Concedida."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "No. I had some other questions for you, first.",
+   "pt": "Não. Antes eu tinha outras perguntas para você."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Not today, Sergeant.",
+   "pt": "Hoje não, Sargento."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "You don't DESERVE your post. I have lived in Vault City all my life. The men and women under MY command trust me and respect me, not you... sir.",
+   "pt": "Você não MERECE o seu posto. Eu vivi em Vault City a vida inteira. Os homens e mulheres sob o MEU comando confiam em mim e me respeitam, não a você... senhor."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "That's why I need you at your post, Sergeant. There is no doubt that you are capable and know Vault City better than I do. Nevertheless, I have shown RESULTS where you have NOT. Never forget that.",
+   "pt": "Por isso mesmo preciso de você no seu posto, Sargento. Não há dúvida de que você é capaz e conhece Vault City melhor do que eu. No entanto, eu mostrei RESULTADOS onde você NÃO mostrou. Nunca se esqueça disso."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Noted, Sergeant. Now I have some questions for you.",
+   "pt": "Anotado, Sargento. Agora tenho umas perguntas para você."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Noted, Sergeant. I suggest you swallow your attitude and get on with doing your job. Good day.",
+   "pt": "Anotado, Sargento. Sugiro que você engula essa atitude e vá fazer o seu trabalho. Bom dia."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Understood, sir.",
+   "pt": "Entendido, senhor."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Now I have some questions for you.",
+   "pt": "Agora tenho umas perguntas para você."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Carry on then, Sergeant.",
+   "pt": "Prossiga, então, Sargento."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Yes, sir. I conducted an authorized raid on Mr. Cassidy's establishment.",
+   "pt": "Sim, senhor. Fiz uma batida autorizada no estabelecimento do Sr. Cassidy."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Maybe your friend Cassidy there didn't tell you that he had illegal substances on the premises, and his license for alcohol distribution had expired. You forget to tell your friend here that, Cassidy?",
+   "pt": "Talvez o seu amigo Cassidy não tenha contado que tinha substâncias ilegais no local, e que a licença dele para distribuir álcool tinha vencido. Esqueceu de contar isso para quem está com você, Cassidy?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Cassidy says he was all paid up and you raided his place anyway.",
+   "pt": "O Cassidy diz que estava com tudo pago e que você deu a batida no lugar dele mesmo assim."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Forget it. I had some other questions...",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Never mind then.  Goodbye.",
+   "pt": "Então deixa. Até mais."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "No, sir. Mr. Cassidy had not paid his licensing fee for alcohol for the month, yet was still selling it on the premises. His list of payments are logged in the computer.",
+   "pt": "Não, senhor. O Sr. Cassidy não tinha pago a taxa de licença de álcool do mês, e mesmo assim continuava vendendo no local. A lista de pagamentos dele está registrada no computador."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Cassidy was guilty of possession without a license. He doesn't like it, he can leave Vault City. That simple.",
+   "pt": "O Cassidy era culpado de posse sem licença. Se não gosta, que vá embora de Vault City. Simples assim."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I believe you, Sergeant. Well done. Now listen to me: I want you to pardon Mr. Cassidy, wipe his record clean, and pay him restitution for the damages you caused his establishment.",
+   "pt": "Acredito em você, Sargento. Muito bem. Agora me escute: quero que você conceda perdão ao Sr. Cassidy, limpe a ficha dele e pague uma indenização pelos danos que causou ao estabelecimento."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "You know, I think my fist and your face are about to have a conversation.",
+   "pt": "Sabe, acho que o meu punho e a sua cara estão prestes a ter uma conversa."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Forget it. I had some other questions...",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Nevermind then. Goodbye.",
+   "pt": "Deixa então. Até mais."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Thanks for looking out for me, friend. Stark's one stubborn sonuvabitch.",
+   "pt": "Valeu por cuidar de mim. O Stark é um filho da puta teimoso pra cacete."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Just try it. I'll look forward to putting trash like you and Cassidy in their place.",
+   "pt": "Só tenta. Vai ser um prazer colocar um lixo como você e o Cassidy no devido lugar."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Fine. I was looking forward to kicking your ass anyway.",
+   "pt": "Ótimo. Eu estava mesmo com vontade de chutar o seu traseiro."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Forget it. I had some other questions...",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Nevermind then. Goodbye.",
+   "pt": "Deixa então. Até mais."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Yes... SIR.",
+   "pt": "Sim... SENHOR."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "NOW, Sergeant.",
+   "pt": "AGORA, Sargento."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Come on, Sergeant. Chop-chop.",
+   "pt": "Vamos, Sargento. Rapidinho."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Here you are, SIR.",
+   "pt": "Aqui está, SENHOR."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Now I have some questions for you, Sergeant.",
+   "pt": "Agora tenho umas perguntas para você, Sargento."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Very good, Sergeant. Carry on.",
+   "pt": "Muito bem, Sargento. Prossiga."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Yeah, he was that drunk Outworlder who struck one of my guards in that brawl in the Spittoon. He's over at the Servant Allocation Center getting... broken in. It's just down the street.",
+   "pt": "É, era aquela criatura de fora, bêbada, que acertou um dos meus guardas naquela briga no Spittoon. Está lá no Centro de Alocação de Serviçais, sendo... amansada. É logo ali na rua."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "I had another question...",
+   "pt": "Eu tinha outra pergunta..."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Hmmm. I'll head over there now.",
+   "pt": "Hmmm. Vou até lá agora."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "The Vault's right outside the door...sir.",
+   "pt": "O Refúgio fica logo ali fora... senhor."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "The Vault's right outside the door. Just tell the guards you're a Citizen, and they'll let you through.",
+   "pt": "O Refúgio fica logo ali fora. Basta dizer aos guardas que tem Cidadania, e eles deixam passar."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "The Vault's right outside the door. Only Citizens are allowed in there, so I don't want to catch you bothering the guards.",
+   "pt": "O Refúgio fica logo ali fora. Só Cidadãos podem entrar lá, então não quero pegar você incomodando os guardas."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "But I am a Citizen.",
+   "pt": "Mas eu tenho Cidadania."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "How do you become a citizen?",
+   "pt": "Como se consegue a Cidadania?"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Thanks. Goodbye.",
+   "pt": "Valeu. Até mais."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "That so? I don't recognize you, and I know every Citizen in Vault City.",
+   "pt": "É mesmo? Não reconheço você, e conheço todos os Cidadãos de Vault City."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Here's my papers. I think you'll find everything in order.",
+   "pt": "Aqui estão os meus documentos. Acho que vai encontrar tudo em ordem."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Uh, never mind. I had some other questions...",
+   "pt": "Hã, deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "I better be going.",
+   "pt": "É melhor eu ir."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Well, well, if it isn't those papers that were stolen last month. Looks like I finally found the culprit. Come with me, Outsider.",
+   "pt": "Ora, ora, se não são os documentos roubados no mês passado. Parece que finalmente achei quem roubou. Venha comigo, gente de fora."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Touch me, and you'll regret it.",
+   "pt": "Encoste em mim e vai se arrepender."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "I'm going, I'm going. Stop pushing.",
+   "pt": "Estou indo, estou indo. Para de empurrar."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "I was BORN a Citizen. Interested in becoming a Citizen? Find a council member.",
+   "pt": "Eu JÁ NASCI com Cidadania. Quer conseguir a Cidadania? Procure um membro do conselho."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "I will, thanks. Goodbye.",
+   "pt": "Vou procurar, valeu. Até mais."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Yeah, what about them?",
+   "pt": "Sim, o que tem eles?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "I found their base.",
+   "pt": "Achei a base deles."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "I wiped them out.",
+   "pt": "Acabei com eles."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Any idea where these raiders are striking from?",
+   "pt": "Alguma ideia de onde esses saqueadores estão atacando?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Never mind. I had some questions...",
+   "pt": "Deixa pra lá. Eu tinha umas perguntas..."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Forget it. Maybe we'll talk some other time.",
+   "pt": "Deixa pra lá. Quem sabe a gente conversa outra hora."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "You did? Where is it?",
+   "pt": "Achou? Onde fica?"
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Yes, you said that before. You should tell the First Citizen if you haven't already.",
+   "pt": "Sim, você já disse isso. Devia contar à Primeira Cidadã, se ainda não contou."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Down south, in a series of caves in the mountains. Here, let me point it out...",
+   "pt": "Lá no sul, numa série de cavernas nas montanhas. Aqui, deixa eu apontar..."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "I had some questions for you.",
+   "pt": "Eu tinha umas perguntas para você."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "All right. I'll go tell her.",
+   "pt": "Tudo bem. Vou contar a ela."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "You wiped them out?",
+   "pt": "Você acabou com eles?"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Yes, you said that before. You should tell the First Citizen if you haven't already.",
+   "pt": "Sim, você já disse isso. Devia contar à Primeira Cidadã, se ainda não contou."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Yeah, Vault City shouldn't have to worry about them anymore.",
+   "pt": "É, Vault City não precisa mais se preocupar com eles."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "I had some questions for you.",
+   "pt": "Eu tinha umas perguntas para você."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "All right. I'll go tell her.",
+   "pt": "Tudo bem. Vou contar a ela."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Go tell the First Citizen at once. She'll want to know about this immediately.",
+   "pt": "Vá contar à Primeira Cidadã agora mesmo. Ela vai querer saber disso imediatamente."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "I had some questions first.",
+   "pt": "Antes eu tinha umas perguntas."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "All right. I'll go tell her.",
+   "pt": "Tudo bem. Vou contar a ela."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Yeah, raiders. They've been hitting us pretty hard lately. (Frowns.) Why do you want to know about them?",
+   "pt": "Sim, saqueadores. Eles têm nos atacado pesado ultimamente. (Franze a testa.) Por que quer saber sobre eles?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "I'd like to try and find their base, maybe stop the attacks if I can.",
+   "pt": "Eu queria tentar achar a base deles, quem sabe parar os ataques, se conseguir."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "I was just curious.",
+   "pt": "Era só curiosidade."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Never mind. I had some questions...",
+   "pt": "Deixa pra lá. Eu tinha umas perguntas..."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Forget it. Maybe we'll talk some other time.",
+   "pt": "Deixa pra lá. Quem sabe a gente conversa outra hora."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "What, you some kind of good Samaritan? I don't buy it.",
+   "pt": "O que é, virou alma caridosa? Não caio nessa."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "I am not a Samaritan. I'm actually a native of Arroyo - it's a village to the west.",
+   "pt": "Não é caridade. Na verdade, venho de Arroyo, uma aldeia a oeste."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "I'd like to help if I could.",
+   "pt": "Eu queria ajudar, se puder."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Look, I've seen enough of the world to know that helping out people seems to come back and help me in the end.",
+   "pt": "Olha, já vi o bastante do mundo para saber que ajudar os outros parece que volta e me ajuda no fim."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Never mind. I had some questions...",
+   "pt": "Deixa pra lá. Eu tinha umas perguntas..."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "Forget it. Maybe we'll talk some other time.",
+   "pt": "Deixa pra lá. Quem sabe a gente conversa outra hora."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "What, you come in here to be a smartass? That it?",
+   "pt": "O que é, veio aqui fazer gracinha? É isso?"
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Oh, yeah? Well, tackling this band of raiders may be more than you can handle.",
+   "pt": "Ah, é? Bom, enfrentar esse bando de saqueadores talvez seja mais do que você aguenta."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "No, but if you need help, I'm willing to help you out.",
+   "pt": "Não, mas se precisar de ajuda, estou à disposição."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "I'd still like to try and help.",
+   "pt": "Eu ainda queria tentar ajudar."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "Never mind then. I had some questions...",
+   "pt": "Deixa então. Eu tinha umas perguntas..."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "Forget it. Maybe we'll talk some other time.",
+   "pt": "Deixa pra lá. Quem sabe a gente conversa outra hora."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Hmmm. Well, I ain't going to turn down any help at this point. You find their base, or even better, wipe them out, go tell the First Citizen.",
+   "pt": "Hmmm. Bom, a essa altura não vou recusar ajuda nenhuma. Se achar a base deles, ou melhor ainda, acabar com eles, vá contar à Primeira Cidadã."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "Actually, I already found their base.",
+   "pt": "Na verdade, já achei a base deles."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "Actually, I wiped them out already.",
+   "pt": "Na verdade, já acabei com eles."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "Any idea where these raiders are striking from?",
+   "pt": "Alguma ideia de onde esses saqueadores estão atacando?"
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "All right. I had some other questions...",
+   "pt": "Tudo bem. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "I'll do that.",
+   "pt": "Vou fazer isso."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "Curious, huh? So am I. Now, what do you know about the raiders?",
+   "pt": "Curiosidade, é? Eu também tenho. Agora, o que você sabe sobre os saqueadores?"
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "I'd like to try and find their base, maybe stop the attacks if I can.",
+   "pt": "Eu queria tentar achar a base deles, quem sabe parar os ataques, se conseguir."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "I don't know anything. That's why I'm asking you.",
+   "pt": "Não sei de nada. Por isso estou perguntando a você."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "Never mind. I had some questions...",
+   "pt": "Deixa pra lá. Eu tinha umas perguntas..."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "Forget it. Maybe we'll talk some other time.",
+   "pt": "Deixa pra lá. Quem sabe a gente conversa outra hora."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "Don't know anything? Maybe I'll keep you here in the Corrections Center until you REMEMBER something.",
+   "pt": "Não sabe de nada? Talvez eu segure você aqui no Centro de Correção até você se LEMBRAR de alguma coisa."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "I'd like to try and find their base, maybe stop the attacks if I can.",
+   "pt": "Eu queria tentar achar a base deles, quem sabe parar os ataques, se conseguir."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "",
+   "en": "You got me. I'm obviously in league with the raiders. Arrest me.",
+   "pt": "Você me pegou. É óbvio que estou de conluio com os saqueadores. Pode me prender."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "Look, I'm walking out of here right now. If you try and stop me, there's going to be trouble.",
+   "pt": "Olha, vou sair daqui agora mesmo. Se tentar me impedir, vai dar problema."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "You're already in trouble. You looking to make it worse?",
+   "pt": "Você já está com problema. Quer piorar?"
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "No, I'd like to try and find their base, maybe stop the attacks if I can.",
+   "pt": "Não, eu queria tentar achar a base deles, quem sabe parar os ataques, se conseguir."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "You got me. I'm obviously in league with the raiders. Arrest me.",
+   "pt": "Você me pegou. É óbvio que estou de conluio com os saqueadores. Pode me prender."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "I'm leaving. You want to stop me? Go ahead.",
+   "pt": "Vou embora. Quer me impedir? Vai em frente."
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "All right then...",
+   "pt": "Então tá..."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "",
+   "en": "Whoa! Whoa! I didn't --",
+   "pt": "Epa! Epa! Eu não --"
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "Bring it on, dead man.",
+   "pt": "Pode vir, que já morreu."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "I don't think we'll be dropping the subject quite that easily. Now... what do you know about the raiders?",
+   "pt": "Acho que não vamos mudar de assunto assim tão fácil. Agora... o que você sabe sobre os saqueadores?"
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "I'd like to try and find their base, maybe stop the attacks if I can.",
+   "pt": "Eu queria tentar achar a base deles, quem sabe parar os ataques, se conseguir."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "I was just curious.",
+   "pt": "Era só curiosidade."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "Look, I'm walking out of here right now. If you try and stop me, there's going to be trouble.",
+   "pt": "Olha, vou sair daqui agora mesmo. Se tentar me impedir, vai dar problema."
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "I don't know. These raiders don't make much sense. IF they are raiders.",
+   "pt": "Não sei. Esses saqueadores não fazem muito sentido. SE é que são saqueadores."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "I have to be going.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "They've got heavy firepower. Expensive firepower. They know military tactics. They stay in formation. They never cross their lines of fire. And they always stop short of breaking through our defenses.",
+   "pt": "Eles têm poder de fogo pesado. Poder de fogo caro. Conhecem táticas militares. Mantêm a formação. Nunca cruzam as linhas de tiro. E sempre param pouco antes de romper as nossas defesas."
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "Uh... they stop short of breaking through the defenses?",
+   "pt": "Hã... param pouco antes de romper as defesas?"
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "I have to be going.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "I've seen them do it. The last attack, they disabled a laser turret on the western perimeter. They had a clear shot into the city. Then I saw one of their \"captains\" ORDER them to fall back. Makes no sense.",
+   "pt": "Já vi eles fazerem isso. No último ataque, desativaram uma torreta laser no perímetro oeste. Tinham caminho livre para dentro da cidade. Aí vi um dos \"capitães\" deles MANDAR recuar. Não faz sentido."
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "Any idea where they're coming from?",
+   "pt": "Alguma ideia de onde eles vêm?"
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "Hmmm. I had some other questions...",
+   "pt": "Hmmm. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "Interesting. I have to be going.",
+   "pt": "Interessante. Preciso ir."
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "",
+   "en": "No. That's the most frustrating part. They keep retreating south. I can't spare any men to go and scout the area. I think the raiders have some native guide that leads them through the southern canyons.",
+   "pt": "Não. Essa é a parte mais frustrante. Eles sempre recuam para o sul. Não posso liberar nenhum homem para ir lá patrulhar a área. Acho que os saqueadores têm algum guia nativo que os leva pelos desfiladeiros do sul."
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "",
+   "en": "What's the deal with the south?",
+   "pt": "O que há de especial no sul?"
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": "Hmmm. I had some other questions...",
+   "pt": "Hmmm. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "",
+   "en": "Interesting. I have to be going.",
+   "pt": "Interessante. Preciso ir."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "Plenty of places to hide if you don't know where to look. The place is riddled with caves.",
+   "pt": "Muito lugar para se esconder, se você não souber onde procurar. A região é cheia de cavernas."
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "",
+   "en": "I could probably find them.",
+   "pt": "Eu provavelmente conseguiria achá-los."
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "",
+   "en": "Hmmm. I'll keep that in mind. Goodbye.",
+   "pt": "Hmmm. Vou ter isso em mente. Até mais."
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "",
+   "en": "Go ahead and try. I'm betting the only way they'd let us find them is by giving us a map.",
+   "pt": "Pode tentar. Aposto que o único jeito de eles deixarem a gente achar os caras é dando um mapa."
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "",
+   "en": "If that's what it takes...thanks for the information.",
+   "pt": "Se é o que precisa... valeu pela informação."
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "",
+   "en": "Yeah, we have a small group of patrols. Can barely spare the men to protect Vault City, much less do all the reconnaissance that needs to be done.",
+   "pt": "Sim, temos um pequeno grupo de patrulhas. Mal posso liberar homens para proteger Vault City, quanto mais para fazer todo o reconhecimento que precisa ser feito."
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "",
+   "en": "Recon-o-what?",
+   "pt": "Reco-o-quê?"
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "",
+   "en": "I do a lot of travelling. Anything I can help with?",
+   "pt": "Eu viajo muito. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "",
+   "en": "Sorry to hear that. I had some other questions...",
+   "pt": "Sinto muito por isso. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "",
+   "en": "Never mind then. Goodbye.",
+   "pt": "Deixa então. Até mais."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "",
+   "en": "Scouting.",
+   "pt": "Batedores."
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "",
+   "en": "I could do some recon for you if you're short-handed.",
+   "pt": "Eu posso fazer um reconhecimento para você, se está com pouca gente."
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "",
+   "en": "Forget it. I had some other questions...",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "",
+   "en": "Never mind then. Goodbye.",
+   "pt": "Deixa então. Até mais."
+  },
+  {
+   "i": 208,
+   "n": 308,
+   "som": "",
+   "en": "No, you'd need a Pip Boy to get the job done right, and I can't spare one right now.",
+   "pt": "Não, você ia precisar de um Pip-Boy para fazer o serviço direito, e não posso ceder nenhum agora."
+  },
+  {
+   "i": 209,
+   "n": 309,
+   "som": "",
+   "en": "I already got a Pip Boy. It's old... and cranky... and seems to have wires and buttons yanked out everywhere... but it works.",
+   "pt": "Eu já tenho um Pip-Boy. Ele é velho... e ranzinza... e parece ter fios e botões arrancados por todo lado... mas funciona."
+  },
+  {
+   "i": 210,
+   "n": 310,
+   "som": "",
+   "en": "Well, all right. I had some other questions...",
+   "pt": "Bom, então tá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 211,
+   "n": 311,
+   "som": "",
+   "en": "Never mind then. Goodbye.",
+   "pt": "Deixa então. Até mais."
+  },
+  {
+   "i": 212,
+   "n": 312,
+   "som": "",
+   "en": "Yeah? Has it got a Northern California world map installed?",
+   "pt": "É? Ele tem um mapa-múndi do norte da Califórnia instalado?"
+  },
+  {
+   "i": 213,
+   "n": 313,
+   "som": "",
+   "en": "Yes. Well, at least from what I can see through the fog of war on the damn thing.",
+   "pt": "Sim. Bom, pelo menos pelo que consigo ver através da névoa de guerra dessa porcaria."
+  },
+  {
+   "i": 214,
+   "n": 314,
+   "som": "",
+   "en": "I got a job for you, then. I need someone to scout the terrain around Gecko... that ghoul encampment to the northeast. Hit the eight sectors on the world map around the town, then report back.",
+   "pt": "Então tenho um serviço para você. Preciso de alguém para reconhecer o terreno em volta de Gecko... aquele acampamento de necróticos a nordeste. Passe pelos oito setores do mapa-múndi ao redor da cidade e depois venha me relatar."
+  },
+  {
+   "i": 215,
+   "n": 315,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 216,
+   "n": 316,
+   "som": "",
+   "en": "No problem. I've already scouted out the area.",
+   "pt": "Sem problema. Já reconheci a área."
+  },
+  {
+   "i": 217,
+   "n": 317,
+   "som": "",
+   "en": "All right. I'll come back when I've scouted the area.",
+   "pt": "Tudo bem. Volto quando tiver reconhecido a área."
+  },
+  {
+   "i": 218,
+   "n": 318,
+   "som": "",
+   "en": "On second thought, count me out. Goodbye.",
+   "pt": "Pensando bem, me tira dessa. Até mais."
+  },
+  {
+   "i": 219,
+   "n": 319,
+   "som": "",
+   "en": "If they keep poisoning our groundwater, we may be forced to take military action.",
+   "pt": "Se eles continuarem envenenando o nosso lençol freático, podemos ser forçados a tomar uma ação militar."
+  },
+  {
+   "i": 220,
+   "n": 320,
+   "som": "",
+   "en": "I want to see how much damage the plant meltdown caused to the area.",
+   "pt": "Quero ver quanto estrago o derretimento da usina causou na região."
+  },
+  {
+   "i": 221,
+   "n": 321,
+   "som": "",
+   "en": "We may be forced to take military action against them in the future, especially if they start poisoning the groundwater again.",
+   "pt": "Podemos ser forçados a tomar uma ação militar contra eles no futuro, principalmente se voltarem a envenenar o lençol freático."
+  },
+  {
+   "i": 222,
+   "n": 322,
+   "som": "",
+   "en": "Now do you want the job or not?",
+   "pt": "E então, quer o serviço ou não?"
+  },
+  {
+   "i": 223,
+   "n": 323,
+   "som": "",
+   "en": "Yes. I've already scouted out the area, though.",
+   "pt": "Sim. Mas eu já reconheci a área."
+  },
+  {
+   "i": 224,
+   "n": 324,
+   "som": "",
+   "en": "I'll take the job. I'll report back when I'm done.",
+   "pt": "Aceito o serviço. Volto para relatar quando terminar."
+  },
+  {
+   "i": 225,
+   "n": 325,
+   "som": "",
+   "en": "I'll take the job. I had some questions first, though...",
+   "pt": "Aceito o serviço. Mas antes eu tinha umas perguntas..."
+  },
+  {
+   "i": 226,
+   "n": 326,
+   "som": "",
+   "en": "No thanks. Maybe some other time.",
+   "pt": "Não, valeu. Talvez outra hora."
+  },
+  {
+   "i": 227,
+   "n": 327,
+   "som": "",
+   "en": "That so? Heh. Well... all right then.",
+   "pt": "É mesmo? Heh. Bom... então tá."
+  },
+  {
+   "i": 228,
+   "n": 328,
+   "som": "",
+   "en": "Good job. Download the information into my Pip Boy, and I'll log it into the patrol computers.",
+   "pt": "Bom trabalho. Transfira as informações para o meu Pip-Boy, e eu registro nos computadores de patrulha."
+  },
+  {
+   "i": 229,
+   "n": 329,
+   "som": "",
+   "en": "All right...",
+   "pt": "Tudo bem..."
+  },
+  {
+   "i": 230,
+   "n": 330,
+   "som": "",
+   "en": "This intelligence looks good. Well done. Here's your payment... three hundred dollars.",
+   "pt": "Essas informações parecem boas. Muito bem. Aqui está o seu pagamento... trezentos dólares."
+  },
+  {
+   "i": 231,
+   "n": 331,
+   "som": "",
+   "en": "All right then...you got any more work for me?",
+   "pt": "Então tá... tem mais algum serviço para mim?"
+  },
+  {
+   "i": 232,
+   "n": 332,
+   "som": "",
+   "en": "Great. I had some other questions...",
+   "pt": "Ótimo. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 233,
+   "n": 333,
+   "som": "",
+   "en": "Thanks. Pleasure doing business with you.",
+   "pt": "Valeu. É um prazer fazer negócio com você."
+  },
+  {
+   "i": 234,
+   "n": 334,
+   "som": "",
+   "en": "Yeah, actually... I need someone to travel to NCR. Lately, I've been hearing reports that\r\n the Republic might be building up military strength. True or not, I need someone to plot a route to NCR and report back.",
+   "pt": "Sim, na verdade... preciso de alguém para viajar até a NRC. Ultimamente tenho ouvido relatos de que a República talvez esteja aumentando a força militar. Verdade ou não, preciso de alguém que trace uma rota até a NRC e me relate."
+  },
+  {
+   "i": 235,
+   "n": 335,
+   "som": "",
+   "en": "No problem. Already done.",
+   "pt": "Sem problema. Já está feito."
+  },
+  {
+   "i": 236,
+   "n": 336,
+   "som": "",
+   "en": "Just travel to NCR, then come back?",
+   "pt": "É só viajar até a NRC e voltar?"
+  },
+  {
+   "i": 237,
+   "n": 337,
+   "som": "",
+   "en": "Forget it. I had some other questions...",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 238,
+   "n": 338,
+   "som": "",
+   "en": "No thanks. Goodbye.",
+   "pt": "Não, valeu. Até mais."
+  },
+  {
+   "i": 239,
+   "n": 339,
+   "som": "",
+   "en": "That's all I need. I'm more interested in the route than the Republic itself, but I'll still need you to enter the city once you get there.",
+   "pt": "É só disso que preciso. Estou mais interessado na rota do que na República em si, mas ainda assim você vai ter que entrar na cidade quando chegar lá."
+  },
+  {
+   "i": 240,
+   "n": 340,
+   "som": "",
+   "en": "No problem. Already done.",
+   "pt": "Sem problema. Já está feito."
+  },
+  {
+   "i": 241,
+   "n": 341,
+   "som": "",
+   "en": "I'll take the job. I'll report back when I'm done.",
+   "pt": "Aceito o serviço. Volto para relatar quando terminar."
+  },
+  {
+   "i": 242,
+   "n": 342,
+   "som": "",
+   "en": "I'll take the job. I had some questions before I left, however...",
+   "pt": "Aceito o serviço. Mas antes de partir eu tinha umas perguntas..."
+  },
+  {
+   "i": 243,
+   "n": 343,
+   "som": "",
+   "en": "No thanks. I had some other questions, though...",
+   "pt": "Não, valeu. Mas eu tinha outras perguntas..."
+  },
+  {
+   "i": 244,
+   "n": 344,
+   "som": "",
+   "en": "I don't think I want this job. Maybe some other time.",
+   "pt": "Acho que não quero esse serviço. Talvez outra hora."
+  },
+  {
+   "i": 245,
+   "n": 345,
+   "som": "",
+   "en": "That so? Heh.",
+   "pt": "É mesmo? Heh."
+  },
+  {
+   "i": 246,
+   "n": 346,
+   "som": "",
+   "en": "All right then. Download the information into my Pip Boy, and I'll log it into the patrol computers.",
+   "pt": "Então tá. Transfira as informações para o meu Pip-Boy, e eu registro nos computadores de patrulha."
+  },
+  {
+   "i": 247,
+   "n": 347,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 248,
+   "n": 348,
+   "som": "",
+   "en": "This intelligence looks good. Well done. Here's payment for your services, five hundred dollars... plus, you might find this useful.",
+   "pt": "Essas informações parecem boas. Muito bem. Aqui está o pagamento pelos seus serviços, quinhentos dólares... além disso, isto aqui pode ser útil para você."
+  },
+  {
+   "i": 249,
+   "n": 349,
+   "som": "",
+   "en": "What is it?",
+   "pt": "O que é?"
+  },
+  {
+   "i": 250,
+   "n": 350,
+   "som": "",
+   "en": "It's a Vault-Tec Motion sensor. We were going to strip it for parts, since it's too old for our Pip Boys, but it looks like it's compatible with your model.",
+   "pt": "É um sensor de movimento da Vault-Tec. Íamos desmontar para aproveitar as peças, porque é velho demais para os nossos Pip-Boys, mas parece que é compatível com o seu modelo."
+  },
+  {
+   "i": 251,
+   "n": 351,
+   "som": "",
+   "en": "How does it work?",
+   "pt": "Como funciona?"
+  },
+  {
+   "i": 252,
+   "n": 352,
+   "som": "",
+   "en": "Keep it in your hand and it IDs hostiles in your immediate area when you use it. Or you can call up the Pip Boy automap as normal, then just click the \"scanner\" button and they're lit up like a neon sign.",
+   "pt": "Segure na mão e, quando usar, ele identifica os hostis nas redondezas. Ou você pode abrir o automapa do Pip-Boy como sempre, e é só clicar no botão \"scanner\" que eles acendem feito letreiro de neon."
+  },
+  {
+   "i": 253,
+   "n": 353,
+   "som": "",
+   "en": "Thanks, this could be useful. Say, can I ask you some other questions?",
+   "pt": "Valeu, isso pode ser útil. Escuta, posso fazer outras perguntas?"
+  },
+  {
+   "i": 254,
+   "n": 354,
+   "som": "",
+   "en": "Much appreciated. I'll go try it out.",
+   "pt": "Muito agradecido. Vou experimentar."
+  },
+  {
+   "i": 255,
+   "n": 355,
+   "som": "",
+   "en": "Hello... Captain. Did you want something?",
+   "pt": "Olá... Comandante. Queria alguma coisa?"
+  },
+  {
+   "i": 256,
+   "n": 356,
+   "som": "",
+   "en": "Hello again, Citizen. Something I can help you with?",
+   "pt": "Olá de novo. Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 257,
+   "n": 357,
+   "som": "",
+   "en": "You're back again? You lost, or do you need something?",
+   "pt": "De volta? Perdeu o rumo, ou precisa de alguma coisa?"
+  },
+  {
+   "i": 258,
+   "n": 358,
+   "som": "",
+   "en": "Like what... sir?",
+   "pt": "Como o quê... senhor?"
+  },
+  {
+   "i": 259,
+   "n": 359,
+   "som": "",
+   "en": "Yes, Citizen. What did you want to know?",
+   "pt": "Sim. O que queria saber?"
+  },
+  {
+   "i": 260,
+   "n": 360,
+   "som": "",
+   "en": "Like what?",
+   "pt": "Como o quê?"
+  },
+  {
+   "i": 261,
+   "n": 361,
+   "som": "",
+   "en": "Hep-Hep Schlep-Bep",
+   "pt": "Hep-Hep Schlep-Bep"
+  },
+  {
+   "i": 262,
+   "n": 362,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 263,
+   "n": 363,
+   "som": "",
+   "en": "You got some kind of problem, Sergeant?",
+   "pt": "Você está com algum problema, Sargento?"
+  },
+  {
+   "i": 264,
+   "n": 364,
+   "som": "",
+   "en": "You the one who busted up Cassidy's bar?",
+   "pt": "Foi você quem arrebentou o bar do Cassidy?"
+  },
+  {
+   "i": 265,
+   "n": 365,
+   "som": "",
+   "en": "Have you heard of a Servant named Joshua?",
+   "pt": "Já ouviu falar de um serviçal chamado Joshua?"
+  },
+  {
+   "i": 266,
+   "n": 366,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 267,
+   "n": 367,
+   "som": "",
+   "en": "Can you tell me where the Vault is?",
+   "pt": "Pode me dizer onde fica o Refúgio?"
+  },
+  {
+   "i": 268,
+   "n": 368,
+   "som": "",
+   "en": "I surveyed the area around Gecko for you.",
+   "pt": "Fiz o reconhecimento da área em volta de Gecko para você."
+  },
+  {
+   "i": 269,
+   "n": 369,
+   "som": "",
+   "en": "Got any more recon work for me?",
+   "pt": "Tem mais algum serviço de reconhecimento para mim?"
+  },
+  {
+   "i": 270,
+   "n": 370,
+   "som": "",
+   "en": "I plotted that route to NCR for you.",
+   "pt": "Tracei aquela rota até a NRC para você."
+  },
+  {
+   "i": 271,
+   "n": 371,
+   "som": "",
+   "en": "About those Raiders...",
+   "pt": "Sobre aqueles saqueadores..."
+  },
+  {
+   "i": 272,
+   "n": 372,
+   "som": "",
+   "en": "Never mind. Goodbye.",
+   "pt": "Deixa pra lá. Até mais."
+  },
+  {
+   "i": 273,
+   "n": 373,
+   "som": "",
+   "en": "Good day...ma'am.",
+   "pt": "Bom dia... senhora."
+  },
+  {
+   "i": 274,
+   "n": 374,
+   "som": "",
+   "en": "Vault City prevails... ma'am.",
+   "pt": "Vault City prevalece... senhora."
+  },
+  {
+   "i": 275,
+   "n": 375,
+   "som": "",
+   "en": "Captain. Can I help you... ma'am?",
+   "pt": "Comandante. Posso ajudar... senhora?"
+  },
+  {
+   "i": 276,
+   "n": 376,
+   "som": "",
+   "en": "Sergeant Stark... ma'am. Did you need something?",
+   "pt": "Sargento Stark... senhora. Precisava de alguma coisa?"
+  },
+  {
+   "i": 277,
+   "n": 377,
+   "som": "",
+   "en": "I do YOUR job, ma'am.",
+   "pt": "Eu faço o SEU trabalho, senhora."
+  },
+  {
+   "i": 278,
+   "n": 378,
+   "som": "",
+   "en": "I run the Corrections Center. And obey your orders, ma'am.",
+   "pt": "Eu comando o Centro de Correção. E obedeço às suas ordens, senhora."
+  },
+  {
+   "i": 279,
+   "n": 379,
+   "som": "",
+   "en": "Permission to speak freely, ma'am.",
+   "pt": "Permissão para falar francamente, senhora."
+  },
+  {
+   "i": 280,
+   "n": 380,
+   "som": "",
+   "en": "You don't DESERVE your post. I have lived in Vault City all my life. The men and women under MY command trust me and respect me, not you... ma'am.",
+   "pt": "Você não MERECE o seu posto. Eu vivi em Vault City a vida inteira. Os homens e mulheres sob o MEU comando confiam em mim e me respeitam, não a você... senhora."
+  },
+  {
+   "i": 281,
+   "n": 381,
+   "som": "",
+   "en": "Understood, ma'am.",
+   "pt": "Entendido, senhora."
+  },
+  {
+   "i": 282,
+   "n": 382,
+   "som": "",
+   "en": "Yes, ma'am. I conducted an authorized raid on Mr. Cassidy's establishment.",
+   "pt": "Sim, senhora. Fiz uma batida autorizada no estabelecimento do Sr. Cassidy."
+  },
+  {
+   "i": 283,
+   "n": 383,
+   "som": "",
+   "en": "No, ma'am. Mr. Cassidy had not paid his licensing fee for alcohol for the month, yet was still selling it on the premises. His list of payments are logged in the computer.",
+   "pt": "Não, senhora. O Sr. Cassidy não tinha pago a taxa de licença de álcool do mês, e mesmo assim continuava vendendo no local. A lista de pagamentos dele está registrada no computador."
+  },
+  {
+   "i": 284,
+   "n": 384,
+   "som": "",
+   "en": "Yes... MA'AM.",
+   "pt": "Sim... SENHORA."
+  },
+  {
+   "i": 285,
+   "n": 385,
+   "som": "",
+   "en": "Here you are, MA'AM.",
+   "pt": "Aqui está, SENHORA."
+  },
+  {
+   "i": 286,
+   "n": 386,
+   "som": "",
+   "en": "You pulled rank on Stark to help out your friend Cassidy.",
+   "pt": "Você usou a patente contra o Stark para ajudar o seu amigo Cassidy."
+  },
+  {
+   "i": 287,
+   "n": 387,
+   "som": "",
+   "en": "The Vault's right outside the door... ma'am.",
+   "pt": "O Refúgio fica logo ali fora... senhora."
+  },
+  {
+   "i": 288,
+   "n": 388,
+   "som": "",
+   "en": "You have scouted Gecko for Vault City.",
+   "pt": "Você fez o reconhecimento de Gecko para Vault City."
+  },
+  {
+   "i": 289,
+   "n": 389,
+   "som": "",
+   "en": "You have scouted NCR for Vault City.",
+   "pt": "Você fez o reconhecimento da NRC para Vault City."
+  },
+  {
+   "i": 290,
+   "n": 390,
+   "som": "",
+   "en": "Like what... ma'am?",
+   "pt": "Como o quê... senhora?"
+  }
+ ]
+}

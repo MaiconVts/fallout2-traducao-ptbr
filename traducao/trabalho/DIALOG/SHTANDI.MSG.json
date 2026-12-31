@@ -1,0 +1,1524 @@
+{
+ "arquivo": "DIALOG/SHTANDI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an elderly woman, lean and weathered.",
+   "pt": "Você vê uma mulher idosa, magra e curtida pelo tempo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Tandi, president of the NCR.",
+   "pt": "Você vê Tandi, presidente da NRC."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a tough, self-confident woman. It's clear that she is used to the respect of others.",
+   "pt": "Você vê uma mulher durona e segura de si. Fica claro que está acostumada ao respeito dos outros."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "tand1",
+   "en": "I'm Tandi, president of NCR. My boys tell me you're looking for work. What are you handy at?",
+   "pt": "Eu sou Tandi, presidente da NRC. Meus rapazes disseram que você está procurando trabalho. O que você sabe fazer bem?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Me good gun. One of best.",
+   "pt": "Eu atirar bem. Um dos melhor."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Me good talk people.",
+   "pt": "Eu falar bem com gente."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Me good fighter. Kick ass.",
+   "pt": "Eu lutar bem. Quebrar tudo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Me sneaky. Get where want. No see or hear.",
+   "pt": "Eu andar escondido. Chegar onde querer. Ninguém ver nem ouvir."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Me got many talents.",
+   "pt": "Eu ter muito talento."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Uh, just stuff.",
+   "pt": "Hã, só umas coisa."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm good with a gun. One of the best.",
+   "pt": "Tenho boa mira. Das melhores que existem."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I've been told, Madame President, that I have a way with words.",
+   "pt": "Já me disseram, Senhora Presidente, que levo jeito com as palavras."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm good at unarmed combat, up close and personal.",
+   "pt": "Mando bem na luta desarmada, corpo a corpo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I'm good at getting to where I need to go without being seen or heard.",
+   "pt": "Sei chegar aonde preciso sem ninguém me ver nem ouvir."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I have many talents, and they are all at your disposal.",
+   "pt": "Tenho muitos talentos, e estão todos à sua disposição."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Just stuff I guess.",
+   "pt": "Só umas coisas aí, acho."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "tand2",
+   "en": "Hmmm. You're not quite what I'm looking for. Sure you can handle yourself?",
+   "pt": "Hum. Você não é bem o que eu estou procurando. Tem certeza de que sabe se virar?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Me not know. What job?",
+   "pt": "Eu não saber. Que trabalho?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Me believe in self. Me can do!",
+   "pt": "Eu acreditar em eu. Eu conseguir!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "That depends on the job you're offering.",
+   "pt": "Depende do trabalho que a senhora está oferecendo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Yes, I'm confident in my abilities and myself.",
+   "pt": "Sim, confio em mim e no que sei fazer."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "tand3",
+   "en": "You sound like just what's needed.",
+   "pt": "Pelo jeito, é de alguém assim que a gente precisa."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Good. How me help?",
+   "pt": "Bom. Como eu ajudar?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Excellent, how can I help you?",
+   "pt": "Excelente. Como posso ajudar?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "tand4",
+   "en": "We need some computer parts from our old base - Vault 15. Problem is there's squatters there who won't let anybody by. Somebody has to convince 'em to let us in - or just bring back the parts. Up for the job?",
+   "pt": "Precisamos de umas peças de computador da nossa antiga base, o Refúgio Quinze. O problema é que uns posseiros se instalaram lá e não deixam ninguém passar. Alguém tem que convencer essa gente a nos deixar entrar... ou só trazer as peças. Topa o serviço?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Me no like. Me go.",
+   "pt": "Eu não gostar. Eu ir."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Me do for you.",
+   "pt": "Eu fazer pra você."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Me been there. Squatters want deal. You teach, you help, they give you vault.",
+   "pt": "Eu já ir lá. Posseiro querer trato. Você ensinar, você ajudar, eles dar Refúgio pra você."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Me been there. Me got parts.",
+   "pt": "Eu já ir lá. Eu ter peças."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Me been there. Squatters want deal. You teach, you help, they give you vault. Here parts also.",
+   "pt": "Eu já ir lá. Posseiro querer trato. Você ensinar, você ajudar, eles dar Refúgio pra você. Aqui peças também."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Sorry, this doesn't sound like my line of work.",
+   "pt": "Desculpe, isso não parece ser a minha praia."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'd be happy to help you out.",
+   "pt": "Ajudo com prazer."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'm interested, but what's the job pay?",
+   "pt": "Tenho interesse, mas quanto paga o serviço?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I've handled most of this already. The squatters want a deal. You help them become self sufficient and they'll give you access to the vault.",
+   "pt": "Já resolvi quase tudo. Os posseiros querem um acordo. Vocês ajudam eles a se sustentar sozinhos e eles liberam o acesso ao Refúgio."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I've been there and I have the parts you're looking for.",
+   "pt": "Já estive lá e estou com as peças que a senhora procura."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I've handled this already. The squatters want a deal. You help them become self sufficient and they'll give you the vault. Also, here are the parts.",
+   "pt": "Já resolvi isso. Os posseiros querem um acordo. Vocês ajudam eles a se sustentar sozinhos e eles entregam o Refúgio. E aqui estão as peças."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "tand5",
+   "en": "Hell and thunder... Your choice - but if you change your mind...",
+   "pt": "Com mil raios... A escolha é sua. Mas se mudar de ideia..."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Done.",
+   "pt": "Fim."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "tand6a",
+   "en": "Fair enough. Do it right and there's a reward.",
+   "pt": "Justo. Faça direito e vai ter recompensa."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "tand6b",
+   "en": "Lord, I know I'm making a mistake but... give it a shot - if you understood anything I said.",
+   "pt": "Meu Deus, eu sei que estou cometendo um erro, mas... vai lá, tenta. Se é que você entendeu alguma coisa do que eu disse."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Ok. Me go.",
+   "pt": "Tá. Eu ir."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Me got questions.",
+   "pt": "Eu ter pergunta."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "All right. I'm off.",
+   "pt": "Certo. Já vou indo."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I'd like to ask you some questions.",
+   "pt": "Gostaria de fazer umas perguntas."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "tand7a",
+   "en": "Well, I got a little time to spare.",
+   "pt": "Bom, tenho um tempinho sobrando."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "tand7b",
+   "en": "What do you want to know?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "What you tell about Vault 15?",
+   "pt": "O que você contar de Refúgio 15?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Why no make deal with squatters?",
+   "pt": "Por que não fazer trato com posseiro?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "You know where vault 13?",
+   "pt": "Você saber onde Refúgio 13?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Me look for geck. You have?",
+   "pt": "Eu procurar G.E.C.K. Você ter?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "What you tell about New Reno?",
+   "pt": "O que você contar de New Reno?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "What you tell about Frank Westin?",
+   "pt": "O que você contar de Frank Westin?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "What you tell about Carlson?",
+   "pt": "O que você contar de Carlson?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Elder tell story. Talk about Vaultdweller, Tandi. You that Tandi?",
+   "pt": "Anciã contar história. Falar de Habitante do Refúgio, Tandi. Você ser essa Tandi?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "This Shadeesans Elder talk about?",
+   "pt": "Aqui ser Shadeesans que Anciã falar?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "That all. Me go now.",
+   "pt": "Só isso. Eu ir agora."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "What can you tell me about vault 15?",
+   "pt": "O que a senhora pode me contar sobre o Refúgio 15?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Why haven't you made a deal with the squatters?",
+   "pt": "Por que vocês não fizeram um acordo com os posseiros?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Do you know where vault 13 is?",
+   "pt": "A senhora sabe onde fica o Refúgio 13?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I'm looking for a geck. Would you happen to have one?",
+   "pt": "Estou procurando um G.E.C.K. Por acaso a senhora teria um?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "What can you tell me about New Reno?",
+   "pt": "O que a senhora pode me contar sobre New Reno?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "What can you tell me about Frank Westin?",
+   "pt": "O que a senhora pode me contar sobre Frank Westin?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "What you can tell me about Carlson?",
+   "pt": "O que a senhora pode me contar sobre Carlson?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "The Elder tells a story about the Vaultdweller and someone named Tandi. Are you that Tandi?",
+   "pt": "A Anciã conta uma história sobre o Habitante do Refúgio e alguém chamada Tandi. A senhora é essa Tandi?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Is this the Shadeesands the Elder speaks of?",
+   "pt": "Esta é a Shadeesands de que a Anciã fala?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "That's all for now. I'll be going.",
+   "pt": "Por enquanto é só. Vou indo."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "tand8",
+   "en": "It's just east of here, an underground shelter from the war. Most families in NCR came from it, so it's rightfully ours.",
+   "pt": "Fica logo a leste daqui. É um abrigo subterrâneo da época da guerra. A maioria das famílias da NRC saiu de lá, então é nosso por direito."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Tell more.",
+   "pt": "Contar mais."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Go on.",
+   "pt": "Continue."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "tand9",
+   "en": "A couple of years ago some squatters moved in and built a shantytown on the surface. They call it 'The Squat.' They're nothing but dogs in the manger. They can't get into the vault but they keep us out.",
+   "pt": "Faz uns dois anos, uns posseiros chegaram e montaram uma favela na superfície. Chamam o lugar de \"The Squat\". Não comem nem deixam comer. Não conseguem entrar no Refúgio, mas também não deixam a gente entrar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Me got more questions.",
+   "pt": "Eu ter mais pergunta."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I see. I need to ask you about a few other things.",
+   "pt": "Entendi. Preciso perguntar sobre outras coisas."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "tand10",
+   "en": "I tried. I sent some people down there but, after the first few, they stopped coming back. I can't prove the squatters are responsible either. My boys managed to capture one of 'em but he won't talk. Got 'em locked up downtown.",
+   "pt": "Eu tentei. Mandei um pessoal lá, mas, depois dos primeiros, ninguém mais voltou. E nem consigo provar que os posseiros são os culpados. Meus rapazes conseguiram pegar um deles, mas ele não abre o bico. Está trancafiado no centro."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Need know more.",
+   "pt": "Precisar saber mais."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "A few more questions please.",
+   "pt": "Mais algumas perguntas, por favor."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "tand11",
+   "en": "Get to it. I can't spend the day with you.",
+   "pt": "Desembucha. Não posso passar o dia inteiro com você."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Ok, me hurry",
+   "pt": "Tá, eu ir rápido."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I'll try to be quick.",
+   "pt": "Vou tentar ser breve."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "tand12",
+   "en": "With that suit you're wearing I figured you already knew.",
+   "pt": "Com essa roupa que você está usando, achei que já soubesse."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Suit been in village long time. Belong to Vaultdweller, tribe founder.",
+   "pt": "Roupa ficar na aldeia muito tempo. Ser de Habitante do Refúgio, que fundar tribo."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "This suit has been in our village since the beginning. It belonged to the Vaultdweller, our founder.",
+   "pt": "Esta roupa está na nossa aldeia desde o começo. Era do Habitante do Refúgio, que nos fundou."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "tand13",
+   "en": "You're serious aren't you? If we're talking about the same person, he saved my life. (snorts) Then vanished. When I start thinking it was only a dream, I go look at the statue out front.",
+   "pt": "Está falando sério, não está? Se for a mesma pessoa, ele salvou a minha vida. [bufa] E depois sumiu. Quando começo a achar que foi só um sonho, vou lá fora olhar a estátua."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Statue?",
+   "pt": "Estátua?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "tand14a",
+   "en": "That's right. For scaring off the raiders. They kept clear of Shady Sands afterwards we got time to get ourselves set up. We made him a hero... even if we didn't believe a word about him coming from Vault 13.",
+   "pt": "Isso mesmo. Por ter botado os invasores pra correr. Depois disso eles passaram longe de Shady Sands e a gente teve tempo de se organizar. Fizemos dele um herói... mesmo sem acreditar numa palavra daquela história de que ele vinha do Refúgio Treze."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Me remember. Ask more?",
+   "pt": "Eu lembrar. Perguntar mais?"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I'll keep that in mind. Can I ask you some more?",
+   "pt": "Vou me lembrar disso. Posso perguntar mais umas coisas?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "tand15",
+   "en": "Vault 13? Why are you asking?",
+   "pt": "Refúgio Treze? Por que a pergunta?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Me curious.",
+   "pt": "Eu só querer saber."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Me Chosen One. Me descendant Vaultdweller.",
+   "pt": "Eu ser Alma Escolhida. Eu descendente de Habitante do Refúgio."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Not matter. Me ask questions.",
+   "pt": "Não importar. Eu fazer pergunta."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "I've heard stories and I'm curious.",
+   "pt": "Ouvi umas histórias e fiquei com curiosidade."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I'm the Chosen One of my village. I am a descendant of the Vaultdweller.",
+   "pt": "Sou a Alma Escolhida da minha aldeia. Descendo do Habitante do Refúgio."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Never mind. I was just curious.",
+   "pt": "Deixa pra lá. Era só curiosidade."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "tand16",
+   "en": "It's just a damn myth like lost uranium mines. I did meet a stranger once who claimed to be from there. Lot of folks died trying to find that vault afterward.",
+   "pt": "Isso é só um maldito mito, que nem as minas de urânio perdidas. Uma vez conheci um forasteiro que dizia ter vindo de lá. Muita gente morreu depois tentando achar aquele Refúgio."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Vaultdweller real. Me descendant.",
+   "pt": "Habitante do Refúgio ser real. Eu descendente."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Me need know more.",
+   "pt": "Eu precisar saber mais."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "The Vaultdweller was real. I'm one of his descendants.",
+   "pt": "O Habitante do Refúgio existiu de verdade. Eu descendo dele."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I see. Let me ask you about something else.",
+   "pt": "Entendi. Deixa eu perguntar sobre outra coisa."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "tand17",
+   "en": "A geck? Like the lizard? We got them all over.",
+   "pt": "Um geck? Que nem o gecko, a lagartixa? Tem aos montes por aqui."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Not lizard... never mind. Me ask question.",
+   "pt": "Não lagartixa... deixar pra lá. Eu fazer pergunta."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "No, not the damn lizards... never mind. I need to ask you something else.",
+   "pt": "Não, não a droga das lagartixas... deixa pra lá. Preciso perguntar outra coisa."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "tand18",
+   "en": "New Reno? A damn bucket of brahmin spit. Got every vice there is. We've gotta be tough with them if we're going to unify this land. Congress has got to understand that.",
+   "pt": "New Reno? Um maldito balde de cuspe de brahmin. Tem tudo quanto é vício. A gente precisa jogar duro com eles se quiser unificar esta terra. O Congresso tem que entender isso."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "What know about Bishop?",
+   "pt": "O que saber de Bishop?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Tell about congress?",
+   "pt": "Contar de Congresso?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Me ask more.",
+   "pt": "Eu perguntar mais."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "What about the Bishops?",
+   "pt": "E os Bishop?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Tell me about the congress.",
+   "pt": "Me fale do Congresso."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "I see. Can you tell me some more?",
+   "pt": "Entendi. A senhora pode me contar mais?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "tand19",
+   "en": "Well, I'll talk to a snake, but don't expect me to hug him. If you see 'em, you can tell 'em that too.",
+   "pt": "Olha, eu converso até com cobra, mas não espere que eu dê um abraço nela. Se encontrar com eles, pode dizer isso também."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Me hear NCR make deal with Bishop.",
+   "pt": "Eu ouvir que NRC fazer trato com Bishop."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Ok. Me need know more.",
+   "pt": "Tá. Eu precisar saber mais."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Rumor has it that the NCR is making a deal with the Bishops.",
+   "pt": "Corre o boato de que a NRC está fazendo um acordo com os Bishop."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Ok, on to other things.",
+   "pt": "Certo, vamos a outros assuntos."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "tand20",
+   "en": "No point trying to keep secrets around here. We're negotiating with New Reno for membership in the NCR. They should have some pull with places like Vault City.",
+   "pt": "Não adianta tentar guardar segredo por aqui. Estamos negociando a entrada de New Reno na NRC. Eles devem ter alguma influência em lugares como Vault City."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Me see.",
+   "pt": "Eu entender."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "All right.",
+   "pt": "Está bem."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "tand21",
+   "en": "Most figure we've got to work with New Reno one way or another. But folks like Westin and the ranchers blame New Reno for rustling the cattle drives between here and Redding.",
+   "pt": "A maioria acha que, de um jeito ou de outro, vamos ter que trabalhar com New Reno. Mas tem gente, como o Westin e os rancheiros, que culpa New Reno pelo roubo de gado nas comitivas daqui até Redding."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Humph.",
+   "pt": "Hunf."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Who Westin?",
+   "pt": "Quem ser Westin?"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Who is this Westin person?",
+   "pt": "Quem é esse tal de Westin?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "tand22",
+   "en": "Congressman Westin? One of the biggest brahmin ranchers around. His spreads on the west side of town. Just don't bring up New Reno if you talk to him - it gets him going. If you're looking for a steady job... but you aren't that type, are you?",
+   "pt": "O congressista Westin? É um dos maiores criadores de brahmin da região. As terras dele ficam no lado oeste da cidade. Só não toque no assunto New Reno se for falar com ele, que aí o homem se exalta. Se você está procurando um emprego fixo... mas você não é desse tipo, é?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "tand23",
+   "en": "Stubborn as a mule... but a good man. Why?",
+   "pt": "Teimoso feito uma mula... mas é um bom homem. Por quê?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Me curious about work.",
+   "pt": "Eu querer saber de trabalho."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Me curious about work.",
+   "pt": "Eu querer saber de trabalho."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "I'm curious about some work.",
+   "pt": "Queria saber sobre um trabalho."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "I'm curious about some work.",
+   "pt": "Queria saber sobre um trabalho."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "tand24",
+   "en": "Seems to me that you've got enough on your plate already.",
+   "pt": "Pra mim, você já está com o prato bem cheio."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "OK. Never mind.",
+   "pt": "Tá. Deixar pra lá."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Yeah, you're right.",
+   "pt": "É, a senhora tem razão."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "tand25",
+   "en": "Ever since Westin died, Carlson's been holed up in his office. Probably won't see you, but you can talk to his boys.",
+   "pt": "Desde que o Westin morreu, o Carlson vive enfurnado no escritório. Provavelmente não vai receber você, mas dá pra falar com os rapazes dele."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Tá."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "tand26",
+   "en": "Listen. Lots of folks, me included, like old man Carlson even if we don't agree on New Reno. Something happens to him, we won't take kindly to it. Anyone thinking his or her life would be easier if he was gone is very, very wrong. Understand?",
+   "pt": "Escute. Muita gente, eu inclusive, gosta do velho Carlson, mesmo sem concordar com ele sobre New Reno. Se acontecer alguma coisa com ele, a gente não vai gostar nada. Quem estiver achando que a vida ficaria mais fácil sem ele está muito, muito enganado. Entendeu?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Yeah. Me understand.",
+   "pt": "É. Eu entender."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Yes, I understand.",
+   "pt": "Sim, entendi."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "tand27",
+   "en": "Lord, that was a long time ago! Hardly remember who I was then - just a naïve girl. The one you call the Vaultdweller - is he still alive?",
+   "pt": "Meu Deus, isso foi há tanto tempo! Mal me lembro de quem eu era... só uma menina ingênua. Esse que você chama de Habitante do Refúgio... ele ainda está vivo?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "He ancestor now. Live with spirits. Live in me.",
+   "pt": "Ele ser ancestral agora. Viver com espíritos. Viver em eu."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "The Vaultdweller is my ancestor. He lives on in me.",
+   "pt": "O Habitante do Refúgio é meu ancestral. Ele continua vivo em mim."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "tand28",
+   "en": "Yes... there's a resemblance - you've got the same fire, too. I was always afraid that he was nothing but a skeleton somewhere in the desert.",
+   "pt": "Sim... há uma semelhança. E você tem o mesmo fogo, também. Sempre tive medo de que ele não passasse de um esqueleto perdido no deserto."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Me want hear you story.",
+   "pt": "Eu querer ouvir sua história."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "I'd like to hear your story.",
+   "pt": "Gostaria de ouvir a sua história."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "tand29",
+   "en": "Figures. (sigh) Well, I was pretty young when we met. There was a gang of raiders - The Khans - Who'd gotten hold of me. Things were looking pretty bad when, all of a sudden, this stranger shows up and rescues me. Your Vaultdweller.",
+   "pt": "Imaginei. [suspira] Bom, eu era bem nova quando a gente se conheceu. Um bando de invasores, os Khans, tinha me levado. A coisa estava ficando feia quando, de repente, aparece um forasteiro e me resgata. O seu Habitante do Refúgio."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Vaultdweller have many adventures.",
+   "pt": "Habitante do Refúgio ter muita aventura."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "The Vaultdweller had many such adventures.",
+   "pt": "O Habitante do Refúgio viveu muitas aventuras assim."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "tand30",
+   "en": "I used to envy 'em that. I wanted a life of adventure, but I stayed here and took over as mayor when my dad died. Been running this place and building NCR ever since. Guess it turned out to be a pretty big life after all.",
+   "pt": "Eu tinha inveja disso. Queria uma vida de aventuras, mas fiquei aqui e assumi a prefeitura quando meu pai morreu. Desde então venho tocando este lugar e construindo a NRC. Acho que, no fim das contas, acabou sendo uma vida e tanto."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "Elder be happy know you still alive. Sorry, but me need ask more.",
+   "pt": "Anciã ficar feliz de saber que você ainda viva. Desculpa, mas eu precisar perguntar mais."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "The Elder will be happy to know that you are still alive. I'm sorry but I need to know more.",
+   "pt": "A Anciã vai ficar feliz em saber que a senhora está viva. Desculpe, mas preciso saber mais."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "tand31",
+   "en": "Was Shady Sands; Most folks call it NCR now. New California Republic - pretty impressive name, huh?",
+   "pt": "Era Shady Sands. Hoje quase todo mundo chama de NRC. Nova República da Califórnia... um nome e tanto, hein?"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Tell about NCR.",
+   "pt": "Contar de NRC."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "Me ask about something else.",
+   "pt": "Eu perguntar outra coisa."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "Tell me about the NCR please.",
+   "pt": "Me fale sobre a NRC, por favor."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "tand32",
+   "en": "Lord, I could talk about that forever and I just don't have the time. Here's a holodisk on the NCR. We make 'em to spread the good word.",
+   "pt": "Meu Deus, eu poderia falar disso pra sempre, e simplesmente não tenho tempo. Tome aqui um holodisco sobre a NRC. Fazemos esses discos para espalhar a boa nova."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "Uh, thanks.",
+   "pt": "Hã, valeu."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "tand33",
+   "en": "So, they finally got reasonable. I can bull the Congress into sending supplies and techs. You sure we can get into the vault?",
+   "pt": "Então eles finalmente criaram juízo. Posso pressionar o Congresso a mandar suprimentos e técnicos. Tem certeza de que dá pra entrar no Refúgio?"
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "Me sure. Lowlifes there but me kick ass.",
+   "pt": "Eu ter certeza. Ter uns canalha lá, mas eu descer porrada."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "Quite sure. There were some lowlifes there but I kicked their ass.",
+   "pt": "Certeza absoluta. Tinha uns canalhas lá, mas eu dei uma surra neles."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "tand34",
+   "en": "I've always believed in fair pay for fair work. My assistant will square things up.",
+   "pt": "Sempre acreditei em pagamento justo por trabalho justo. Meu assistente vai acertar as contas com você."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "Me find problem. You look disk. There spy at NCR.",
+   "pt": "Eu achar problema. Você olhar disco. Ter espião na NRC."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "Me need know one more thing. What if me found vault 13?",
+   "pt": "Eu precisar saber só mais uma coisa. E se eu ter achado Refúgio 13?"
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "I'm afraid you have another problem. If you'll look at this holodisk you'll see that you have a spy in the NCR.",
+   "pt": "Receio que vocês tenham outro problema. Olhe este holodisco e vai ver que há um espião na NRC."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "",
+   "en": "Just one more thing. What if I told you that I found vault 13?",
+   "pt": "Só mais uma coisa. E se eu dissesse que encontrei o Refúgio 13?"
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "tand35",
+   "en": "Damn, the only person who knew all this was Feargus! I'm not suggesting anything, but maybe Gunther should know about this.",
+   "pt": "Droga, a única pessoa que sabia disso tudo era o Feargus! Não estou insinuando nada, mas talvez o Gunther deva saber disso."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "Me tell. Me go now.",
+   "pt": "Eu contar. Eu ir agora."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "Me need know one more thing. What if me found vault 13?",
+   "pt": "Eu precisar saber só mais uma coisa. E se eu ter achado Refúgio 13?"
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "Just one more thing. What if I told you that I found vault 13?",
+   "pt": "Só mais uma coisa. E se eu dissesse que encontrei o Refúgio 13?"
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "I'll talk to him. Bye.",
+   "pt": "Vou falar com ele. Tchau."
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "tand36",
+   "en": "It's all business, huh? Fine. Five hundred, when it's done. I don't haggle, so take it or don't waste my time.",
+   "pt": "É só negócio, hein? Tudo bem. Quinhentos, quando o serviço estiver feito. Eu não pechincho, então ou você aceita, ou para de tomar o meu tempo."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "Me take but me need ask questions",
+   "pt": "Eu aceitar, mas eu precisar fazer pergunta"
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "Me not interested.",
+   "pt": "Eu não querer."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "I'll take it but I need some information.",
+   "pt": "Aceito, mas preciso de algumas informações."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "Not interested.",
+   "pt": "Não tenho interesse."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "tand37a",
+   "en": "I'm Tandi, president of the NCR. So you whupped my boy, Hoss, over at Dusty's? Maybe you're the right man at the right time. Interested in some work?",
+   "pt": "Eu sou Tandi, presidente da NRC. Então você deu uma coça no meu rapaz, o Hoss, lá no Dusty's? Talvez você seja o homem certo na hora certa. Interessado num serviço?"
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "tand37b",
+   "en": "I'm Tandi, president of the NCR. So you're the girl who whupped my boy Hoss? I should've had such a daughter! I've got a job you might want. Interested?",
+   "pt": "Eu sou Tandi, presidente da NRC. Então você é a moça que deu uma coça no meu rapaz, o Hoss? Quem me dera ter tido uma filha assim! Tenho um serviço que pode te agradar. Interessada?"
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "Maybe. What job?",
+   "pt": "Talvez. Que trabalho?"
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "I might be, what's the job?",
+   "pt": "Pode ser. Qual é o serviço?"
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "tand38",
+   "en": "I'm Tandi, president of the New California Republic. Welcome to Shady Sands. I hear some pretty impressive things about you. No point in dancing. Got some business I want to discuss.",
+   "pt": "Eu sou Tandi, presidente da Nova República da Califórnia. Boas-vindas a Shady Sands. Tenho ouvido coisas bem impressionantes a seu respeito. Não adianta ficar de rodeio. Tenho um assunto que quero discutir."
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "Uh, ok.",
+   "pt": "Hã, tá."
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "Fine, what can I do for you?",
+   "pt": "Certo. O que posso fazer pela senhora?"
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "tand39",
+   "en": "You're back. So, you interested in a job or not?",
+   "pt": "Você voltou. E então, quer o serviço ou não?"
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Tá."
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "tand40",
+   "en": "Back, are you stranger? So's the job done? Do we have access to the vault?",
+   "pt": "Voltou, é? E aí, o serviço está feito? Temos acesso ao Refúgio?"
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "Me working on it. Bye.",
+   "pt": "Eu ainda fazendo. Tchau."
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "Me been there. Squatters want deal. You teach, you help, they give you vault.",
+   "pt": "Eu já ir lá. Posseiro querer trato. Você ensinar, você ajudar, eles dar Refúgio pra você."
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "",
+   "en": "Me been there. Me got parts.",
+   "pt": "Eu já ir lá. Eu ter peças."
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "",
+   "en": "Me been there. Squatters want deal. You teach, you help, they give you vault. Here parts also.",
+   "pt": "Eu já ir lá. Posseiro querer trato. Você ensinar, você ajudar, eles dar Refúgio pra você. Aqui peças também."
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": "I'm still working on it. I'll see ya.",
+   "pt": "Ainda estou cuidando disso. Até mais."
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "",
+   "en": "I've handled most of this already. The squatters want a deal. You help them become self sufficient and they'll give you access to the vault.",
+   "pt": "Já resolvi quase tudo. Os posseiros querem um acordo. Vocês ajudam eles a se sustentar sozinhos e eles liberam o acesso ao Refúgio."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "I've been there and I have the parts you're looking for.",
+   "pt": "Já estive lá e estou com as peças que a senhora procura."
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "",
+   "en": "I've handled this already. The squatters want a deal. You help them become self sufficient and they'll give you the vault. Also, here are the parts.",
+   "pt": "Já resolvi isso. Os posseiros querem um acordo. Vocês ajudam eles a se sustentar sozinhos e eles entregam o Refúgio. E aqui estão as peças."
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "tand41",
+   "en": "Hell and thunder! Then stop wasting my time!",
+   "pt": "Com mil raios! Então pare de tomar o meu tempo!"
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "",
+   "en": "Sorry.",
+   "pt": "Desculpa."
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "tand42",
+   "en": "Vault 13 - you found it? That solves all of our problems! Where is it?",
+   "pt": "O Refúgio Treze... você encontrou? Isso resolve todos os nossos problemas! Onde fica?"
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "",
+   "en": "Uh, before me tell, there be one problem with vault.",
+   "pt": "Hã, antes de eu falar, ter um problema com Refúgio."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "",
+   "en": "Me draw map. Here.",
+   "pt": "Eu fazer mapa. Toma."
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "",
+   "en": "Before I tell you, there is one small problem with the vault.",
+   "pt": "Antes de eu contar, há um probleminha com o Refúgio."
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "",
+   "en": "I've drawn up a map. It's yours.",
+   "pt": "Desenhei um mapa. É seu."
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "",
+   "en": "I'm not one to just hand over a gold mine for free. I want 20 grand or you can forget it.",
+   "pt": "Não sou de entregar uma mina de ouro de graça. Quero 20 mil, ou pode esquecer."
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "tand43",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "",
+   "en": "It full of D'claws. Smart ones. They talk.",
+   "pt": "Ele cheio de Destroçador. Dos esperto. Eles falar."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "",
+   "en": "It's full of intelligent deathclaws. They can even talk.",
+   "pt": "Está cheio de Destroçadores inteligentes. Eles até falam."
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "tand44a",
+   "en": "Right. (shakes head) Lord, you're dumber than Hoss ever was! (sigh) There's the door.",
+   "pt": "Sei. [balança a cabeça] Meu Deus, até o Hoss tinha mais miolo que você! [suspira] A porta é ali."
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "tand44b",
+   "en": "Right. (shakes head) Well then, let's stop wasting each other's time. (sigh) There's the door.",
+   "pt": "Sei. [balança a cabeça] Bom, então vamos parar de perder tempo, eu e você. [suspira] A porta é ali."
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Eu ir agora."
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "",
+   "en": "Right. I'll be leaving.",
+   "pt": "Certo. Estou de saída."
+  },
+  {
+   "i": 208,
+   "n": 308,
+   "som": "tand45",
+   "en": "You earned yourself a bonus. My assistant will square things up.",
+   "pt": "Você fez por merecer um bônus. Meu assistente vai acertar as contas."
+  },
+  {
+   "i": 209,
+   "n": 309,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 210,
+   "n": 310,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 211,
+   "n": 311,
+   "som": "tand46",
+   "en": "A real horse trader you are. Fine, see Gunther. He'll handle the arrangements.",
+   "pt": "Você negocia que nem vendedor de cavalo, hein? Tudo bem, procure o Gunther. Ele cuida dos detalhes."
+  },
+  {
+   "i": 212,
+   "n": 312,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 213,
+   "n": 313,
+   "som": "tand47",
+   "en": "Boys, get this glob of brahmin spit out of my office! Time for you to head on out stranger.",
+   "pt": "Rapazes, tirem esse cuspe de brahmin do meu escritório! Está na hora de você pegar a estrada."
+  },
+  {
+   "i": 214,
+   "n": 314,
+   "som": "",
+   "en": "Done",
+   "pt": "Fim"
+  },
+  {
+   "i": 215,
+   "n": 315,
+   "som": "tand14b",
+   "en": "My dad and Seth searched for years trying to find Vault 13. They died looking - always said it was west of here. If somebody were to find Vault 13, that'd do us even better than 15.",
+   "pt": "Meu pai e o Seth passaram anos procurando o Refúgio Treze. Morreram procurando... sempre diziam que ficava a oeste daqui. Se alguém encontrasse o Refúgio Treze, seria ainda melhor pra nós do que o Quinze."
+  },
+  {
+   "i": 216,
+   "n": 316,
+   "som": "",
+   "en": "You'll have to talk to my aide, Gunther, about that.",
+   "pt": "Você vai ter que falar com o meu assessor, o Gunther, sobre isso."
+  }
+ ]
+}

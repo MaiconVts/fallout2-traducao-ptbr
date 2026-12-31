@@ -1,0 +1,796 @@
+{
+ "arquivo": "DIALOG/NCRESEAR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the lead researcher, Marjorie Reed.",
+   "pt": "Você vê a pesquisadora-chefe, Marjorie Reed."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a tired-looking woman. Her head has been shaved bald, and she is wearing a white coat.",
+   "pt": "Você vê uma mulher com ar cansado. Tem a cabeça raspada e usa um jaleco branco."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see Marjorie Reed. She is filling a hypodermic, grumbling slightly to herself.",
+   "pt": "Você vê Marjorie Reed. Ela enche uma seringa, resmungando baixinho."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "Hello, Myron.",
+   "pt": "Oi, Myron."
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "Myron, do you have a minute…?",
+   "pt": "Myron, tem um minuto...?"
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "Any more word when new slaves will be delivered, Myron?",
+   "pt": "Alguma notícia de quando vão entregar escravos novos, Myron?"
+  },
+  {
+   "i": 6,
+   "n": 203,
+   "som": "",
+   "en": "Myron, these new results are very promising…",
+   "pt": "Myron, esses resultados novos são muito promissores..."
+  },
+  {
+   "i": 7,
+   "n": 204,
+   "som": "",
+   "en": "Myron, a minute of your time?",
+   "pt": "Myron, um minuto do seu tempo?"
+  },
+  {
+   "i": 8,
+   "n": 215,
+   "som": "",
+   "en": "Where the hell is Myron…",
+   "pt": "Onde diabos está o Myron..."
+  },
+  {
+   "i": 9,
+   "n": 216,
+   "som": "",
+   "en": "Get Myron up here. He has to see this.",
+   "pt": "Tragam o Myron aqui em cima. Ele precisa ver isto."
+  },
+  {
+   "i": 10,
+   "n": 217,
+   "som": "",
+   "en": "Wish these slaves would shut up…",
+   "pt": "Queria que esses escravos calassem a boca..."
+  },
+  {
+   "i": 11,
+   "n": 218,
+   "som": "",
+   "en": "Where did I leave that syringe…",
+   "pt": "Onde foi que deixei aquela seringa..."
+  },
+  {
+   "i": 12,
+   "n": 219,
+   "som": "",
+   "en": "Has anyone seen No. 31? He was here just a second ago.",
+   "pt": "Alguém viu o Nº 31? Estava aqui agorinha."
+  },
+  {
+   "i": 13,
+   "n": 220,
+   "som": "",
+   "en": "Have the slaves bring more of the Jet Beta.",
+   "pt": "Mande os escravos trazerem mais do Jet Beta."
+  },
+  {
+   "i": 14,
+   "n": 221,
+   "som": "",
+   "en": "Test results from Jet Beta are very promising, but…",
+   "pt": "Os resultados do Jet Beta são muito promissores, mas..."
+  },
+  {
+   "i": 15,
+   "n": 222,
+   "som": "",
+   "en": "\"High\" lasts 15 min to an hour…calculate one dose/hour period…hmmmmnnn.",
+   "pt": "O \"barato\" dura de 15 min a uma hora... calcular uma dose/hora... hmmmmnnn."
+  },
+  {
+   "i": 16,
+   "n": 223,
+   "som": "",
+   "en": "No. 12 still keeps having nasal bleeding…",
+   "pt": "O Nº 12 continua tendo sangramento nasal..."
+  },
+  {
+   "i": 17,
+   "n": 224,
+   "som": "",
+   "en": "That's the fifth time No. 12 has had seizures…up the dose, see what happens…",
+   "pt": "É a quinta vez que o Nº 12 tem convulsão... aumentem a dose, vejam o que acontece..."
+  },
+  {
+   "i": 18,
+   "n": 225,
+   "som": "",
+   "en": "Well, what SORT of hallucinations was he having?",
+   "pt": "Bom, que TIPO de alucinação ele estava tendo?"
+  },
+  {
+   "i": 19,
+   "n": 226,
+   "som": "",
+   "en": "Check that one's heart rate. If it's still within tolerable limits, up the dosage.",
+   "pt": "Meça o batimento cardíaco daquele. Se ainda estiver nos limites toleráveis, aumente a dosagem."
+  },
+  {
+   "i": 20,
+   "n": 227,
+   "som": "",
+   "en": "Why did the slave in the control group kill herself? We weren't even testing her!",
+   "pt": "Por que a escrava do grupo de controle se matou? A gente nem estava testando ela!"
+  },
+  {
+   "i": 21,
+   "n": 228,
+   "som": "",
+   "en": "Damn guards can keep track of their own asses…",
+   "pt": "Os malditos guardas mal dão conta do próprio rabo..."
+  },
+  {
+   "i": 22,
+   "n": 235,
+   "som": "",
+   "en": "Hello, Myron, sir. Tests are proceeding as scheduled.",
+   "pt": "Olá, Sr. Myron. Os testes estão seguindo o cronograma."
+  },
+  {
+   "i": 23,
+   "n": 236,
+   "som": "",
+   "en": "Myron, sir, this new strain of Jet is extremely habit-forming. The slaves are almost willing to kill each other for it.",
+   "pt": "Sr. Myron, essa nova variante de Jet vicia demais. Os escravos quase se matam por ela."
+  },
+  {
+   "i": 24,
+   "n": 237,
+   "som": "",
+   "en": "Myron, sir, you'll be pleased to note that the slaves would rather take Jet than eat, it's so potent.",
+   "pt": "Sr. Myron, o senhor vai gostar de saber que os escravos preferem tomar Jet a comer, de tão potente."
+  },
+  {
+   "i": 25,
+   "n": 238,
+   "som": "",
+   "en": "Who are these people with you, Myron? New subjects?",
+   "pt": "Quem são essas pessoas com o senhor, Myron? Cobaias novas?"
+  },
+  {
+   "i": 26,
+   "n": 239,
+   "som": "",
+   "en": "Myron, sir, the third test group seem to be doing the best of all the groups.",
+   "pt": "Sr. Myron, o terceiro grupo de teste parece estar se saindo melhor que todos."
+  },
+  {
+   "i": 27,
+   "n": 240,
+   "som": "",
+   "en": "Myron, sir, if you have a moment...I think the next test group should include at least three children, sir.",
+   "pt": "Sr. Myron, se tiver um momento... acho que o próximo grupo de teste devia incluir pelo menos três crianças, senhor."
+  },
+  {
+   "i": 28,
+   "n": 241,
+   "som": "",
+   "en": "Myron, sir, No. 46 had a heart attack; we are restricting doses to six times a day from now on.",
+   "pt": "Sr. Myron, o Nº 46 teve um ataque cardíaco; a partir de hoje vamos restringir as doses a seis vezes por dia."
+  },
+  {
+   "i": 29,
+   "n": 242,
+   "som": "",
+   "en": "Myron, sir, please...we need a new shipment of hypodermics from Vault City. We can't keep re-using these.",
+   "pt": "Sr. Myron, por favor... precisamos de uma remessa nova de seringas de Vault City. Não dá pra continuar reaproveitando estas."
+  },
+  {
+   "i": 30,
+   "n": 243,
+   "som": "",
+   "en": "Any more word when new slaves will be delivered, Myron, sir?",
+   "pt": "Alguma notícia de quando vão entregar escravos novos, Sr. Myron?"
+  },
+  {
+   "i": 31,
+   "n": 244,
+   "som": "",
+   "en": "Myron, sir, we moved three slaves from the control group into the test group because of those respiratory failures we had last week.",
+   "pt": "Sr. Myron, passamos três escravos do grupo de controle pro grupo de teste por causa daquelas paradas respiratórias da semana passada."
+  },
+  {
+   "i": 32,
+   "n": 245,
+   "som": "",
+   "en": "Myron, bad news, sir. We had to shoot one slave for trying to escape. What a waste.",
+   "pt": "Myron, má notícia, senhor. Tivemos que atirar num escravo que tentou fugir. Que desperdício."
+  },
+  {
+   "i": 33,
+   "n": 246,
+   "som": "",
+   "en": "Myron, this new hallucinogen you've developed is promising, but it is not as habit-forming as jet…",
+   "pt": "Myron, esse alucinógeno novo que você desenvolveu é promissor, mas não vicia tanto quanto o Jet..."
+  },
+  {
+   "i": 34,
+   "n": 250,
+   "som": "",
+   "en": "(The bald woman doesn't even look up from her clipboard.) Yes?",
+   "pt": "(A mulher careca nem levanta os olhos da prancheta.) Sim?"
+  },
+  {
+   "i": 35,
+   "n": 251,
+   "som": "",
+   "en": "No!",
+   "pt": "Não!"
+  },
+  {
+   "i": 36,
+   "n": 252,
+   "som": "",
+   "en": "Yes!",
+   "pt": "Sim!"
+  },
+  {
+   "i": 37,
+   "n": 253,
+   "som": "",
+   "en": "Heh-heh. You bald. You look like man",
+   "pt": "He-he. Você careca. Você parece homem"
+  },
+  {
+   "i": 38,
+   "n": 254,
+   "som": "",
+   "en": "Delenn?",
+   "pt": "Delenn?"
+  },
+  {
+   "i": 39,
+   "n": 255,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando à toa"
+  },
+  {
+   "i": 40,
+   "n": 256,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 41,
+   "n": 257,
+   "som": "",
+   "en": "Sorry, I thought you were some other bald woman with a clipboard. I'll be going now.",
+   "pt": "Desculpe, achei que você fosse outra mulher careca de prancheta. Já vou indo."
+  },
+  {
+   "i": 42,
+   "n": 265,
+   "som": "",
+   "en": "(The woman looks up and glares at you.) Are you one of the control subjects? As if matters anyway...Guards! Detain this slave!",
+   "pt": "(A mulher levanta os olhos e encara você.) Você é uma das cobaias de controle? Como se importasse... Guardas! Detenham essa cobaia!"
+  },
+  {
+   "i": 43,
+   "n": 266,
+   "som": "",
+   "en": "Where slave? Me no see one",
+   "pt": "Cadê escravo? Mim não vê nenhum"
+  },
+  {
+   "i": 44,
+   "n": 275,
+   "som": "",
+   "en": "Look, I'm VERY busy, so if you don't mind… [Glances up from her clipboard at you, then scowls.] WHO are you? How did you get in here?",
+   "pt": "Olha, estou MUITO ocupada, então se não se importa... [Ergue os olhos da prancheta para você e fecha a cara.] QUEM é você? Como entrou aqui?"
+  },
+  {
+   "i": 45,
+   "n": 276,
+   "som": "",
+   "en": "Look, I'm VERY busy, so if you don't mind… [Glances up from her clipboard at you, then scowls.] You again? What do you want now?",
+   "pt": "Olha, estou MUITO ocupada, então se não se importa... [Ergue os olhos da prancheta para você e fecha a cara.] Você de novo? O que quer agora?"
+  },
+  {
+   "i": 46,
+   "n": 277,
+   "som": "",
+   "en": "Your barn door's open. Heh-heh…get it? I kill me.",
+   "pt": "Sua braguilha está aberta. He-he... pegou? Eu me mato de rir."
+  },
+  {
+   "i": 47,
+   "n": 278,
+   "som": "",
+   "en": "I'm one of the new personnel assigned here.",
+   "pt": "Faço parte do pessoal novo designado pra cá."
+  },
+  {
+   "i": 48,
+   "n": 279,
+   "som": "",
+   "en": "I'm looking for Myron. Is he around?",
+   "pt": "Estou procurando o Myron. Ele está por aí?"
+  },
+  {
+   "i": 49,
+   "n": 280,
+   "som": "",
+   "en": "Are those test results you have on that clipboard? Can I see them?",
+   "pt": "Essa prancheta tem resultados de teste? Posso ver?"
+  },
+  {
+   "i": 50,
+   "n": 282,
+   "som": "",
+   "en": "Nevermind. Sorry to bother you.",
+   "pt": "Deixa pra lá. Desculpe incomodar."
+  },
+  {
+   "i": 51,
+   "n": 295,
+   "som": "",
+   "en": "This area is not open for…visitors. Leave or I will call the guards.",
+   "pt": "Esta área não é aberta a... visitantes. Saia ou chamo os guardas."
+  },
+  {
+   "i": 52,
+   "n": 296,
+   "som": "",
+   "en": "But hey, I had some questions for you…",
+   "pt": "Mas olha, eu tinha umas perguntas pra você..."
+  },
+  {
+   "i": 53,
+   "n": 298,
+   "som": "",
+   "en": "Are those test results you have on that clipboard? Can I see them? I'm something of a researcher myself.",
+   "pt": "Essa prancheta tem resultados de teste? Posso ver? Também sou meio que da área de pesquisa."
+  },
+  {
+   "i": 54,
+   "n": 300,
+   "som": "",
+   "en": "Very well. Sorry to bother you.",
+   "pt": "Muito bem. Desculpe incomodar."
+  },
+  {
+   "i": 55,
+   "n": 310,
+   "som": "",
+   "en": "Guards! Guards, detain this person!",
+   "pt": "Guardas! Guardas, detenham essa pessoa!"
+  },
+  {
+   "i": 56,
+   "n": 315,
+   "som": "",
+   "en": "MORE guards. Ha! As if they do any good…look, you SHOULD have received instructions from whoever sent you here. Talk\r\n to the other guards to find out your assignment. Now go.",
+   "pt": "MAIS guardas. Rá! Como se adiantasse... olha, quem te mandou pra cá DEVIA ter dado instruções. Fale com os outros guardas pra saber sua função. Agora vá."
+  },
+  {
+   "i": 57,
+   "n": 316,
+   "som": "",
+   "en": "I'm not a guard; I'm one of the new researchers. Do you have an assignment for me?",
+   "pt": "Não faço parte da guarda; sou do novo pessoal de pesquisa. Tem alguma tarefa pra mim?"
+  },
+  {
+   "i": 58,
+   "n": 317,
+   "som": "",
+   "en": "Excuse me, but I was hoping YOU could show me around. I saw you standing over here and\r\n felt COMPELLED to talk to you. Perhaps after the tour we could have dinner…?",
+   "pt": "Com licença, mas eu esperava que VOCÊ pudesse me mostrar o lugar. Vi você parada aqui e me senti na OBRIGAÇÃO de vir falar. Quem sabe depois do passeio a gente janta...?"
+  },
+  {
+   "i": 59,
+   "n": 318,
+   "som": "",
+   "en": "Thanks. You've been very helpful.",
+   "pt": "Valeu. Você ajudou muito."
+  },
+  {
+   "i": 60,
+   "n": 325,
+   "som": "",
+   "en": "You're a RESEARCHER...? Hmmmm. I've never seen you before. How much do you know about pharmaceutical research?",
+   "pt": "Você é da PESQUISA...? Hmmmm. Nunca vi você antes. O que sabe sobre pesquisa farmacêutica?"
+  },
+  {
+   "i": 61,
+   "n": 326,
+   "som": "",
+   "en": "Uh, enough. Just sit back and watch me go.",
+   "pt": "Ahn, o bastante. É só sentar e me ver em ação."
+  },
+  {
+   "i": 62,
+   "n": 327,
+   "som": "",
+   "en": "I know a fair amount about the composition and manufacture of base neurochemical compounds, and I think I\r\n could be of some assistance in your studies.",
+   "pt": "Sei bastante sobre a composição e a fabricação de compostos neuroquímicos básicos, e acho que posso ajudar nos seus estudos."
+  },
+  {
+   "i": 63,
+   "n": 328,
+   "som": "",
+   "en": "I have to be going.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 64,
+   "n": 335,
+   "som": "",
+   "en": "Ha! I think I'll just watch you go, period. Leave before I call the guards.",
+   "pt": "Rá! Acho que vou ver você indo embora, e pronto. Saia antes que eu chame os guardas."
+  },
+  {
+   "i": 65,
+   "n": 336,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 66,
+   "n": 337,
+   "som": "",
+   "en": "I'm going…::mumble::…you bald-headed bitch.",
+   "pt": "Estou indo... ::resmunga:: ...sua vadia careca."
+  },
+  {
+   "i": 67,
+   "n": 345,
+   "som": "",
+   "en": "Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a metamphetamine\r\n called Jet.",
+   "pt": "Hmmmm. Então tá. Vou te resumir o que fazemos aqui: testamos os efeitos e a potência de uma metanfetamina chamada Jet."
+  },
+  {
+   "i": 68,
+   "n": 346,
+   "som": "",
+   "en": "I see. And how is the research coming?",
+   "pt": "Entendi. E como vai a pesquisa?"
+  },
+  {
+   "i": 69,
+   "n": 347,
+   "som": "",
+   "en": "I think I have the idea. I'll examine the rest of the testing area myself.",
+   "pt": "Acho que peguei a ideia. Vou examinar o resto da área de testes por conta própria."
+  },
+  {
+   "i": 70,
+   "n": 355,
+   "som": "",
+   "en": "Not so well. Our schedule is tight, and we need to purify the Jet manufacturing process soon.",
+   "pt": "Não muito bem. Nosso cronograma é apertado, e precisamos purificar logo o processo de fabricação do Jet."
+  },
+  {
+   "i": 71,
+   "n": 356,
+   "som": "",
+   "en": "Why? Jet seems habit-forming enough already.",
+   "pt": "Por quê? O Jet já parece viciar o bastante."
+  },
+  {
+   "i": 72,
+   "n": 357,
+   "som": "",
+   "en": "Why the tight schedule?",
+   "pt": "Por que o cronograma apertado?"
+  },
+  {
+   "i": 73,
+   "n": 358,
+   "som": "",
+   "en": "Sounds like a tough job. Look, I have to take care of something real quick - I'll be back.",
+   "pt": "Parece um trabalho duro. Olha, preciso resolver um negócio rapidinho - já volto."
+  },
+  {
+   "i": 74,
+   "n": 365,
+   "som": "",
+   "en": "No one's come out and said it, but it's probably due to Jet distribution in Redding. Jet's potent *enough,* but\r\n there's a good deal of room for improvement, and the 'brass' wants to increase Jet reliance in Redding.",
+   "pt": "Ninguém falou com todas as letras, mas deve ser por causa da distribuição de Jet em Redding. O Jet é potente o *bastante,* mas tem muito espaço pra melhorar, e os \"chefões\" querem aumentar a dependência em Redding."
+  },
+  {
+   "i": 75,
+   "n": 366,
+   "som": "",
+   "en": "What's the deal with Redding?",
+   "pt": "Qual é o lance com Redding?"
+  },
+  {
+   "i": 76,
+   "n": 367,
+   "som": "",
+   "en": "Well, good luck meeting the schedule.",
+   "pt": "Bom, boa sorte com o cronograma."
+  },
+  {
+   "i": 77,
+   "n": 375,
+   "som": "",
+   "en": "It's potent *enough,* but there's room for improvement. The 'brass' wants to increase Jet distribution in\r\n Redding, and they want the reliance rate as close to 100% as we can get it. It's going to require us pulling some long hours.",
+   "pt": "É potente o *bastante,* mas dá pra melhorar. Os \"chefões\" querem aumentar a distribuição de Jet em Redding, e querem a taxa de dependência o mais perto possível de 100%. Vamos ter que fazer muita hora extra."
+  },
+  {
+   "i": 78,
+   "n": 377,
+   "som": "",
+   "en": "Thanks for the information. I'll be back later.",
+   "pt": "Valeu pela informação. Volto mais tarde."
+  },
+  {
+   "i": 79,
+   "n": 385,
+   "som": "",
+   "en": "Hook the miners in Redding to Jet, and whoever controls the Jet, controls Redding. Typical power play.",
+   "pt": "É viciar os mineiros de Redding em Jet, e quem controla o Jet controla Redding. Jogada de poder clássica."
+  },
+  {
+   "i": 80,
+   "n": 386,
+   "som": "",
+   "en": "So…who does control the chems?",
+   "pt": "Então... quem é que controla os narcos?"
+  },
+  {
+   "i": 81,
+   "n": 395,
+   "som": "",
+   "en": "Who controls the chems? The Mordinos. Of course, Myron laid all the groundwork for Jet's composition.\r\n We do mostly clean-up work.",
+   "pt": "Quem controla os narcos? Os Mordino. Claro que foi o Myron que fez toda a base da composição do Jet. A gente faz mais o trabalho de acabamento."
+  },
+  {
+   "i": 82,
+   "n": 396,
+   "som": "",
+   "en": "Is Myron your boss?",
+   "pt": "O Myron é seu chefe?"
+  },
+  {
+   "i": 83,
+   "n": 405,
+   "som": "",
+   "en": "You COULD call it that. He's a smart one, I'll give him that, but he doesn't care much about what goes\r\n on up here. He mostly stays in the basement vault…no visitors except for the train of prostitutes. Typical project leader.",
+   "pt": "DÁ pra chamar assim. Ele é esperto, isso eu reconheço, mas não liga muito pro que acontece aqui em cima. Fica quase sempre no cofre do porão... sem visitas, tirando a fila de prostitutas. Típico líder de projeto."
+  },
+  {
+   "i": 84,
+   "n": 406,
+   "som": "",
+   "en": "Could I see him?",
+   "pt": "Posso falar com ele?"
+  },
+  {
+   "i": 85,
+   "n": 407,
+   "som": "",
+   "en": "Yeah, though marketing's worse. Anyway, thanks for the information. I'll be back later.",
+   "pt": "É, mas o marketing é pior. Enfim, valeu pela informação. Volto mais tarde."
+  },
+  {
+   "i": 86,
+   "n": 415,
+   "som": "",
+   "en": "I suppose…let me give you a temporary badge; just show it to the guards. Keep it quick, though, Myron doesn't\r\n like people staying long.",
+   "pt": "Suponho que sim... vou te dar um crachá temporário; é só mostrar aos guardas. Seja breve, o Myron não gosta que fiquem muito tempo."
+  },
+  {
+   "i": 87,
+   "n": 416,
+   "som": "",
+   "en": "I suppose…let me give you a temporary badge; just show it to the guards. Keep it quick, though, Myron doesn't\r\n like people staying long…though he may make an exception in your case.",
+   "pt": "Suponho que sim... vou te dar um crachá temporário; é só mostrar aos guardas. Seja breve, o Myron não gosta que fiquem muito tempo... se bem que talvez abra uma exceção no seu caso."
+  },
+  {
+   "i": 88,
+   "n": 417,
+   "som": "",
+   "en": "Thanks for the badge. I'll see you later.",
+   "pt": "Valeu pelo crachá. Até mais."
+  },
+  {
+   "i": 89,
+   "n": 425,
+   "som": "",
+   "en": "Look, I'm VERY busy, so if you don't mind…",
+   "pt": "Olha, estou MUITO ocupada, então se não se importa..."
+  },
+  {
+   "i": 90,
+   "n": 426,
+   "som": "",
+   "en": "Look, I…I'm, uh, very busy, so if you would please excuse me…",
+   "pt": "Olha, eu... eu estou, ahn, muito ocupada, então se me der licença..."
+  },
+  {
+   "i": 91,
+   "n": 427,
+   "som": "",
+   "en": "Nevermind then...",
+   "pt": "Deixa pra lá, então..."
+  },
+  {
+   "i": 92,
+   "n": 428,
+   "som": "",
+   "en": "Thanks anyway.",
+   "pt": "Valeu mesmo assim."
+  },
+  {
+   "i": 93,
+   "n": 429,
+   "som": "",
+   "en": "Thanks anyway...::mumble:: …you uppity cue-balled bitch.",
+   "pt": "Valeu mesmo assim... ::resmunga:: ...sua bola de bilhar metida."
+  },
+  {
+   "i": 94,
+   "n": 435,
+   "som": "",
+   "en": "This…hmm…I'm VERY flattered, but I'm also very busy at the moment…so…uh…",
+   "pt": "Isso... hmm... fico MUITO lisonjeada, mas também estou muito ocupada no momento... então... ahn..."
+  },
+  {
+   "i": 95,
+   "n": 436,
+   "som": "",
+   "en": "Well, do you mind if I came by and picked you up after work then? No pressure…just some dinner, some\r\n conversation. You look like someone who might need to take a little break from work. Things here must keep you very busy.",
+   "pt": "Bom, se importa se eu passar e te buscar depois do trabalho, então? Sem pressão... só um jantar, uma conversa. Você tem cara de quem precisa de uma pausa do trabalho. As coisas aqui devem te ocupar muito."
+  },
+  {
+   "i": 96,
+   "n": 437,
+   "som": "",
+   "en": "Well, I had to ask. Thanks anyway.",
+   "pt": "Bom, eu tinha que perguntar. Valeu mesmo assim."
+  },
+  {
+   "i": 97,
+   "n": 445,
+   "som": "",
+   "en": "Oh, not THAT busy…heh…well, no, pretty busy. I mean, mostly its routine chem testing, and occasionally we have\r\n a slave go over the edge…",
+   "pt": "Ah, não TÃO ocupada assim... he... bom, não, bem ocupada. Quer dizer, é quase tudo teste químico de rotina, e de vez em quando um escravo perde a cabeça..."
+  },
+  {
+   "i": 98,
+   "n": 446,
+   "som": "",
+   "en": "Doesn't purposely injecting experimental metamphetamines into enslaved humans make you question your basic humanity?",
+   "pt": "Injetar metanfetamina experimental de propósito em gente escravizada não faz você questionar a sua própria humanidade?"
+  },
+  {
+   "i": 99,
+   "n": 447,
+   "som": "",
+   "en": "Wow. That sounds dangerous. You ever get hurt? Do you have many patient fatalities?",
+   "pt": "Uau. Parece perigoso. Você já se machucou? Morrem muitos pacientes?"
+  },
+  {
+   "i": 100,
+   "n": 448,
+   "som": "",
+   "en": "Chem testing? Really? How are things going?",
+   "pt": "Teste químico? Sério? E como vão as coisas?"
+  },
+  {
+   "i": 101,
+   "n": 449,
+   "som": "",
+   "en": "Sounds interesting, but I have to go….uh, I'll be back, though.",
+   "pt": "Parece interessante, mas preciso ir... ahn, mas eu volto."
+  },
+  {
+   "i": 102,
+   "n": 455,
+   "som": "",
+   "en": "Was that some poor attempt at a joke?",
+   "pt": "Isso foi alguma tentativa fraca de piada?"
+  },
+  {
+   "i": 103,
+   "n": 456,
+   "som": "",
+   "en": "Just asking. I mean, what if you had been sold into slavery, been taken here, then pumped full of chems?",
+   "pt": "Só perguntando. Quer dizer, e se você tivesse sido vendida como escrava, trazida pra cá e entupida de narco?"
+  },
+  {
+   "i": 104,
+   "n": 457,
+   "som": "",
+   "en": "Uh, yes. I have to be going.",
+   "pt": "Ahn, sim. Preciso ir."
+  },
+  {
+   "i": 105,
+   "n": 465,
+   "som": "",
+   "en": "I'm on THIS side of the stalls, they're on THAT side. Since we're getting into hypotheticals, would\r\n YOU like to find out what it's like to be them? We have an extra stall or two.",
+   "pt": "Eu estou DESTE lado das baias, eles estão DAQUELE lado. Já que estamos nas hipóteses, VOCÊ gostaria de descobrir como é estar no lugar deles? Temos uma ou duas baias sobrando."
+  },
+  {
+   "i": 106,
+   "n": 466,
+   "som": "",
+   "en": "Now hold on a minute…",
+   "pt": "Agora espere um minuto..."
+  },
+  {
+   "i": 107,
+   "n": 467,
+   "som": "",
+   "en": "Uh, no thanks. Sorry to bother you.",
+   "pt": "Ahn, não, valeu. Desculpe incomodar."
+  },
+  {
+   "i": 108,
+   "n": 475,
+   "som": "",
+   "en": "Slave deaths? A few. Mostly accidental overdoses - usually a tech's fault - or self-inflicted injuries.\r\n Some ingest too much Jet, and they REALLY want to fly.",
+   "pt": "Mortes de escravos? Algumas. A maioria overdose acidental - quase sempre culpa de um técnico - ou ferimentos autoinfligidos. Alguns tomam Jet demais, e aí querem MUITO voar."
+  },
+  {
+   "i": 109,
+   "n": 476,
+   "som": "",
+   "en": "Other than that, how's the chem testing going?",
+   "pt": "Fora isso, como vão os testes químicos?"
+  },
+  {
+   "i": 110,
+   "n": 477,
+   "som": "",
+   "en": "I bet. Well, thanks for the information. You've been very helpful.",
+   "pt": "Imagino. Bom, valeu pela informação. Você ajudou muito."
+  },
+  {
+   "i": 111,
+   "n": 485,
+   "som": "",
+   "en": "Try downstairs in the lab. The guarded door. If you see him, tell him to  come up here when he has the\r\n chance. IF he's not too busy.",
+   "pt": "Procure lá embaixo, no laboratório. A porta vigiada. Se vir ele, diga pra subir quando tiver um tempo. SE não estiver ocupado demais."
+  },
+  {
+   "i": 112,
+   "n": 1000,
+   "som": "",
+   "en": "You get a temporary pass from Marjorie.",
+   "pt": "Você recebe um crachá temporário de Marjorie."
+  }
+ ]
+}

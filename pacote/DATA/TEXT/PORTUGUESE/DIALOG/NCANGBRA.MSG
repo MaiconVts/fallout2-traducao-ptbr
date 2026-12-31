@@ -1,0 +1,26 @@
+# 0. QUICK LOOK
+{100}{}{Você vê uma brahmin mal-humorada.}
+
+# 0. LOOK
+{150}{}{Você vê uma brahmin enorme e mal-humorada. A barriga parece inchada e os olhos estão injetados.}
+{151}{}{Você vê uma brahmin enorme e mal-humorada. A barriga parece inchada e os olhos estão injetados. Ela parece muito doente. Talvez haja algum jeito de ajudá-la.}
+
+# 2.  FLOAT/CLICK
+# success doctor skill
+{198}{}{::Rnnnrrrrr?::}
+{199}{}{::Hrrnnnnr?::}
+# any
+{200}{}{Muu}
+{201}{}{Muuuuuuuuu}
+{202}{}{Muuuu}
+{203}{}{::Rnnr::}
+# failed doctor skill
+{204}{}{::Rnnnrrrrr!!!::}
+{205}{}{::Gnnnnnrrrr!!!::}
+{206}{}{::Hrrnnnnr!!!::}
+
+# 3.  DESCRIPTION: GOOD DOCTOR SKILL
+{225}{}{Você puxou para fora algo que estava preso nos intestinos da brahmin.}
+
+# 4.  DESCRIPTION: FAIL DOCTOR ROLL
+{235}{}{Há algo preso nos intestinos da brahmin, mas você não conseguiu agarrar.}

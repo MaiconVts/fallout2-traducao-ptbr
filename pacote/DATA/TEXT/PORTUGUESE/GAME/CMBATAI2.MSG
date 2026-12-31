@@ -1,0 +1,2960 @@
+#
+# FALLOUT BATTLECRIES
+# When the Bomb Drops, the real fun begins - So let's get to Work!!!
+#
+# Version 1.0  May 13, 1997  Scott Bennie
+#         1.1  May 14, 1997  Chris Taylor (edits and line number change)
+#         1.2  June 19, 1997 Leonard, Jason, Chris (edits)
+#
+# Version 2.0 July 29, 1998 Feargus Urquhart - modified for Fallout 2, most text has been rearranged, however some lines were still authored by the above people.
+#
+#  READ THIS!! READ THIS!! READ THIS!! READ THIS!!
+#
+#  This new file is different than the old one in that body locations are listed in a generic fashion first and are only listed for particular types of characters.  This is followed by a list of generic characters, which is then followed by the more specific taunts and party member taunts.
+#
+#
+####################################################################################
+#
+#                    Generic Body Parts
+#
+####################################################################################
+#
+#                     Notes
+#
+#                     00-09 Hit in Head
+#                     10-19 Hit in Left Arm
+#                     20-29 Hit in Right Arm
+#                     30-59 Hit in Torso (Generic Non-Called Shot Hit)
+#                     60-69 Hit in Right Leg
+#                     70-79 Hit in Left Leg
+#                     80-89 Hit in Eyes
+#                     90-99 Hit in Groin
+#
+#                     1000 Wimpy Person
+#                     1100 Normal Person
+#                     1200 Tough Person
+#                     1300 Berserk Person
+#                     1400 Robot
+#                     1500 Primitive
+#                     1600 Ghoul
+#                     1700 Raider (Khan)
+#                     1800 Junkie
+#
+####################################################################################
+#
+#
+############################################
+# 1000 Wimpy Person
+############################################
+#
+# target hit in head
+#
+{1000}{}{Minha cara! Minha cara!}
+{1001}{}{Ai! Isso doeu!}
+{1002}{}{Ai! Preciso de gelo na cabeça}
+#
+# target hit in left arm
+#
+{1010}{}{Ai, meu braço}
+{1011}{}{Ai!}
+{1012}{}{Você quebrou meu braço!}
+#
+# target hit in right arm
+#
+{1020}{}{Ai, meu braço}
+{1021}{}{Buááá!}
+{1022}{}{Meu Deus! Meu braço!}
+#
+# target hit in torso
+#
+{1030}{}{Ai! Isso doeu mesmo!}
+{1031}{}{Acho que vou desmaiar}
+{1032}{}{Ui!}
+{1033}{}{Uuuf!}
+{1034}{}{Isso doeu!}
+{1035}{}{Me deixa em paz!}
+{1036}{}{Ahhh, que dor!}
+#
+# target hit in right leg
+#
+{1060}{}{Ai, minha perna}
+{1061}{}{Meu joelho!}
+{1062}{}{Ai!}
+#
+# target hit in left leg
+#
+{1070}{}{Ai, minha perna}
+{1071}{}{Meu joelho!}
+{1072}{}{Aaaarrrrggghhh!}
+#
+# target hit in eyes
+#
+{1080}{}{Ai!! Meus olhos!}
+{1081}{}{Minha cara! Meus olhos! Arrrrgh!}
+{1082}{}{Meus olhos!}
+#
+# target hit in groin
+#
+{1090}{}{Uuuuuuu, minha virilha! Uuuuuu...}
+{1091}{}{Aaai... Arde!}
+{1092}{}{Urp!}
+{1093}{}{Uuurp! aaaui...}
+{1094}{}{Não... consigo... respirar...}
+{1095}{}{A dor, a dor...}
+#
+############################################
+# 1100 Normal Person
+############################################
+#
+# target hit in head
+#
+{1100}{}{Droga!}
+{1101}{}{Meu crânio dolorido}
+{1102}{}{Minha cara! Minha cara!}
+#
+# target hit in left arm
+#
+{1110}{}{Aggghhh! Meu braço}
+{1111}{}{Meu braço!}
+{1112}{}{Ai, cara, como dói!}
+#
+# target hit in right arm
+#
+{1120}{}{Aggghhh! Meu braço}
+{1121}{}{Meu braço!}
+{1122}{}{}
+#
+# target hit in torso
+#
+{1130}{}{}
+{1131}{}{Uf!}
+{1132}{}{Ui!}
+{1133}{}{Uf! Minhas costelas doem}
+{1134}{}{Ugh! Isso doeu!}
+{1135}{}{Droga! Eu cuspo em você!}
+{1136}{}{Argh!}
+{1138}{}{Ai, minhas costelas!}
+{1139}{}{Ai!!!}
+{1140}{}{Uf!}
+#
+# target hit in right leg
+#
+{1160}{}{Aggghhh! Minha perna!}
+{1161}{}{Minha perna!}
+{1162}{}{Lá se vai meu joelho}
+#
+# target hit in left leg
+#
+{1170}{}{Aggghhh! Minha perna!}
+{1171}{}{Minha perna!}
+{1172}{}{Lá se vai meu joelho}
+#
+# target hit in eyes
+#
+{1180}{}{Aggghhh! Não enxergo!}
+{1181}{}{Meus olhos! Meus olhos!}
+{1182}{}{Meu olho! Você vai pagar por isso!}
+#
+# target hit in groin
+#
+{1190}{}{Uuuuuu, minha virilha!}
+{1191}{}{Uuuuuuuuuu!}
+{1192}{}{Não... consigo... respirar...}
+{1193}{}{Urg! Bem nas joias!}
+{1194}{}{A dor, a dor...}
+{1195}{}{Droga, como dói!}
+#
+############################################
+# 1200 Tough Person
+############################################
+#
+# target hit in head
+#
+{1200}{}{Ai! Seu filho da...}
+{1201}{}{Você quebrou meu nariz!}
+{1202}{}{Vou arrancar sua cabeça!}
+#
+# target hit in left arm
+#
+{1210}{}{Ai, meu braço}
+{1211}{}{Você acabou de cometer o maior erro da sua vida}
+{1212}{}{Meu braço!}
+#
+# target hit in right arm
+#
+{1220}{}{Ai, meu braço}
+{1221}{}{Você acabou de cometer o maior erro da sua vida}
+{1222}{}{Meu braço!}
+#
+# target hit in torso
+#
+{1230}{}{Urp!}
+{1231}{}{Uf!}
+{1232}{}{Ui!}
+{1233}{}{}
+{1234}{}{Ugh! Isso doeu!}
+{1235}{}{Ui!}
+{1236}{}{Argh!}
+{1237}{}{Ah, acho que você quebrou uma costela!}
+{1238}{}{Ai!!! Meu baço!}
+{1239}{}{Uf!}
+#
+# target hit in right leg
+#
+{1260}{}{Ai, minha perna}
+{1261}{}{Não preciso ficar de pé para matar você!}
+{1262}{}{Meu joelho!}
+#
+# target hit in left leg
+#
+{1270}{}{Ai, minha perna}
+{1271}{}{Não preciso ficar de pé para matar você!}
+{1272}{}{Meu joelho!}
+#
+# target hit in eyes
+#
+{1280}{}{Não consigo ver!}
+{1281}{}{Essa briga piora a cada segundo}
+{1282}{}{Essa foi muito golpe baixo!}
+#
+# target hit in groin
+#
+{1290}{}{Uuuuuu, minha virilha!}
+{1291}{}{Vou sentir isso amanhã de manhã}
+{1292}{}{}
+{1293}{}{Urp!}
+{1294}{}{}
+{1295}{}{}
+#
+############################################
+# 1300 Berserk Person
+############################################
+#
+# target hit in head
+#
+{1300}{}{Vai ficar uma cicatriz maneira!}
+{1301}{}{Já estou perdendo a paciência}
+{1302}{}{Faz isso de novo, sua imundície}
+#
+# target hit in left arm
+#
+{1310}{}{Me pegou de raspão!}
+{1311}{}{}
+{1312}{}{Você quebrou meu braço, mas eu quebro seu pescoço}
+#
+# target hit in right arm
+#
+{1320}{}{}
+{1321}{}{É só um arranhão...}
+{1322}{}{Você quebrou meu braço, então vou quebrar seu pescoço}
+#
+# target hit in torso
+#
+{1330}{}{Um sanguinho nunca fez mal a ninguém}
+{1331}{}{Uf! Vou acabar com você por isso...}
+{1332}{}{Ai!}
+{1333}{}{Eu gosto da dor!}
+{1334}{}{Adoro o som de costelas rachando!}
+{1335}{}{Isso não é nada!}
+{1336}{}{Argh!}
+#
+# target hit in right leg
+#
+{1360}{}{Adoro o som de ossos esmigalhando}
+{1361}{}{}
+{1362}{}{Você quebrou minha perna, mas eu quebro seu pescoço}
+#
+# target hit in left leg
+#
+{1370}{}{Adoro o som de ossos esmigalhando}
+{1371}{}{}
+{1372}{}{Você quebrou meu braço, mas eu quebro seu pescoço}
+#
+# target hit in eyes
+#
+{1380}{}{Ei, não enxergo}
+{1381}{}{Não consigo ver. Assim a luta fica justa}
+{1382{}{Meus olhos, desgraça!}
+#
+# target hit in groin
+#
+{1390}{}{Uf, minha virilha!}
+{1391}{}{Essa foi uma jogada de colhões}
+{1392}{}{}
+{1393}{}{}
+{1394}{}{Então é assim que você quer jogar}
+{1395}{}{Ack!}
+#
+############################################
+# 1400 Robot
+############################################
+#
+# target hit in CPU
+#
+{1400}{}{Aviso, falha na CPU registrada!}
+{1401}{}{Aviso! Dano na CPU! Processamento prejudicado!}
+{1402}{}{Aviso! CPU danificada! Redirecionando sistema crítico!}
+#
+# target hit in left manipulator
+#
+{1410}{}{Dano no manipulador registrado}
+{1411}{}{Unidade atingida no manipulador esquerdo. Avaliando dano}
+{1412}{}{Impacto no manipulador registrado. Tentando compensar}
+#
+# target hit in right manipulator
+#
+{1420}{}{Dano no manipulador registrado}
+{1421}{}{Unidade atingida no manipulador direito. Avaliando dano}
+{1422}{}{Impacto no manipulador registrado. Tentando compensar}
+#
+# target hit in frame
+#
+{1430}{}{Chassi atingido. Corrigindo o dano}
+{1431}{}{Chassi atingido. Reparos internos iniciados}
+{1432}{}{Estrutura principal sob ataque}
+{1433}{}{Armadura perfurada}
+{1434}{}{Estrutura principal sob ataque. Corrigindo}
+{1435}{}{Esta unidade está sob ataque}
+{1436}{}{Tentando manobra de combate}
+{1437}{}{Bzzzt!}
+{1438}{}{Dano leve}
+{1439}{}{Bzzzt!}
+#
+# target hit in right motivator
+#
+{1460}{}{Dano no motivador registrado}
+{1462}{}{Unidade atingida no motivador direito. Avaliando dano}
+{1463}{}{Impacto no motivador registrado. Tentando compensar}
+#
+# target hit in left motivator
+#
+{1470}{}{Dano no motivador registrado}
+{1471}{}{Unidade atingida no motivador esquerdo. Avaliando dano}
+{1472}{}{Impacto no motivador registrado. Tentando compensar}
+#
+# target hit in sensors
+#
+{1480}{}{Sensor atingido! Sensor atingido!}
+{1481}{}{Sensores prejudicados! Sensores prejudicados!}
+{1482}{}{Falha no sistema de sensores, tentando contornar}
+#
+# target hit in regulator
+#
+{1490}{}{Falha no regulador registrada!}
+{1491}{}{Dano no regulador! Regulagem prejudicada!}
+{1492}{}{Regulador danificado! Redirecionando sistema crítico!}
+#
+#
+############################################
+# 1500 Primitive
+############################################
+#
+# target hit in head
+#
+{1500}{}{Minha cabeça está cheia de espíritos maus.}
+{1501}{}{Ouço meus ancestrais me chamando.}
+{1502}{}{Isso vai deixar uma bela cicatriz.}
+{1503}{}{Auuuuu!}
+{1504}{}{Minha cabeça está pegando fogo!}
+{1505}{}{Queima, queima!}
+{1506}{}{A dor.}
+{1507}{}{Sua magia é poderosa.}
+{1508}{}{Você não vai roubar minha alma assim.}
+{1509}{}{Sua magia não pode me matar.}
+#
+# target hit in left arm
+#
+{1510}{}{Vou usar o braço direito para matar você.}
+{1511}{}{Só preciso de uma mão para matar você.}
+{1512}{}{Sua dor vai ser ainda maior!}
+{1513}{}{Eu não precisava de tantos dedos mesmo.}
+{1514}{}{Esse braço estava meio comprido mesmo.}
+{1515}{}{Vou arrancar seus dois braços por isso.}
+{1516}{}{Por isso, mato você devagar.}
+{1517}{}{Auch!}
+{1518}{}{Tanto sangue.}
+{1519}{}{Algo para mostrar aos pequenos.}
+ #
+# target hit in right arm
+#
+{1520}{}{Vou matar você com a mão esquerda.}
+{1521}{}{Sua mira é tão ruim assim?}
+{1522}{}{Só preciso de uma mão para matar você.}
+{1523}{}{Eu não precisava de tantos dedos mesmo.}
+{1524}{}{Por isso, mato você devagar.}
+{1525}{}{Vou arrancar seus dois braços por isso.}
+{1526}{}{Você leva meu braço, eu levo sua cabeça!}
+{1527}{}{Você quer me aleijar?}
+{1528}{}{Vou jantar suas tripas por isso.}
+{1529}{}{Você vai demorar muito para morrer.}
+#
+# target hit in torso
+#
+{1530}{}{Aaaaaug!}
+{1531}{}{Minhas entranhas ardem!}
+{1532}{}{Minhas tripas estão pegando fogo!}
+{1533}{}{Meus espíritos de vida fogem de mim.}
+{1534}{}{Me rasgaram!}
+{1535}{}{Que eu viva o bastante para acabar com você.}
+{1536}{}{Ancestrais, estou indo.}
+{1537}{}{Nunca mais vou ver a aldeia.}
+{1538}{}{Pelo menos vou morrer com honra.}
+{1539}{}{Meus irmãos vão me vingar.}
+{1540}{}{Não me resta fôlego.}
+{1541}{}{Você levou minha alma.}
+{1542}{}{Você vai me mutilar?}
+{1543}{}{Me abriram como um brahmin.}
+{1544}{}{Não me sinto bem.}
+{1545}{}{Não sinto minhas pernas.}
+{1546}{}{De repente, sinto calor e sono.}
+{1547}{}{Errrggggg!}
+{1548}{}{Gak! cof, cof.}
+{1549}{}{Preciso continuar, preciso matar o inimigo....}
+{1550}{}{A escuridão me chama.}
+{1551}{}{A hora da minha morte se aproxima.}
+{1552}{}{O Xamã tinha razão, eu não volto.}
+{1553}{}{Quem veio de fora me matou.}
+{1554}{}{Me mataram.}
+{1555}{}{Minhas tripas soltaram da espinha!}
+{1556}{}{Não me deixem passar vergonha na morte.}
+{1557}{}{Malditos intestinos irritantes.}
+{1558}{}{Ei, olha só, dá para ver meu almoço.}
+{1559}{}{Para onde foi todo o ar?}
+#
+# target hit in right leg
+#
+{1560}{}{Vou rastejando para matar você.}
+{1561}{}{Preciso ficar de pé, preciso....}
+{1562}{}{Não me faça correr para pegar você!}
+{1563}{}{Você quer me aleijar, seu covarde!}
+{1564}{}{Aaaauggg!}
+{1565}{}{Osso? Tão branco....}
+{1566}{}{Por que não consigo andar?}
+{1567}{}{Arrrrrrgh.}
+{1568}{}{Uuunh.}
+{1569}{}{A perna parece em fogo.}
+#
+# target hit in left leg
+#
+{1570}{}{Vou rastejando para matar você.}
+{1571}{}{Preciso ficar de pé, preciso....}
+{1572}{}{Não me faça correr para pegar você!}
+{1573}{}{Você quer me aleijar, seu covarde!}
+{1574}{}{Aaaauggg!}
+{1575}{}{Osso? Tão branco....}
+{1576}{}{Não consigo andar. Ah, que dor....}
+{1577}{}{Vou queimar seu pé por isso.}
+{1578}{}{Uuuuu-aaai!}
+{1579}{}{A perna queima como fogo.}
+#
+# target hit in eyes
+#
+{1580}{}{A escuridão chegou.}
+{1581}{}{Cadê você?}
+{1582}{}{Socorro, me ajudem.}
+{1583}{}{Ainda consigo ouvir você.}
+{1584}{}{Quer me cegar? Seu covarde!}
+{1585}{}{Roubaram minha visão.}
+{1586}{}{Pode levar meus olhos, mas não minha coragem!}
+{1587}{}{Vem cá para eu matar você!}
+{1588}{}{A escuridão, a escuridão, Aaaiiiiee!}
+{1589}{}{Cadê meu olho, cadê!?!}
+#
+# target hit in groin
+#
+{1590}{}{Já tenho filhos demais mesmo.}
+{1591}{}{Você luta sem honra.}
+{1592}{}{Depois do casamento eu nem usava mesmo.}
+{1593}{}{Santos espíritos, o mundo explodiu.}
+{1594}{}{Arf... não consigo respirar....}
+{1595}{}{Com uma vozinha aguda e esganiçada: Ai!}
+{1596}{}{Unnhhh. Preciso sentar um pouco.}
+{1597}{}{Desgraça... mato você devagar por isso.}
+{1598}{}{Você não sabe nada de honra.}
+{1599}{}{Vou te carnear como um bicho por isso.}
+#
+#
+############################################
+ # 1600 Ghoul
+############################################
+#
+# target hit in head
+#
+{1600}{}{Ah, meu rostinho lindo}
+{1601}{}{Meu cérebro dói.}
+{1602}{}{Agora pareço o Van Gogh.}
+{1603}{}{Droga, lá se vai meu nariz.}
+{1604}{}{Ei, esse era meu último dente.}
+{1605}{}{Me escalpelaram!}
+{1606}{}{Antes uma garrafa na frente do que uma lobotomia frontal...}
+{1607}{}{Vou te dar um pedaço do meu juízo.}
+{1608}{}{Lá se foi meu único olho bom, Arrr.}
+{1609}{}{Traz uma lágrima ao meu único olho bom.}
+#
+# target hit in left arm
+#
+{1610}{}{Você me desarmou!}
+{1611}{}{Uuuh, que dor, que dor.}
+{1612}{}{Ainda me sobraram uns dedos.}
+{1613}{}{Só preciso de um dedo para *você*, meu chapa.}
+{1614}{}{Então acho que vou te dar uma mãozinha.}
+{1615}{}{Isso é pior que uma unha encravada.}
+{1616}{}{Isso vai acabar com minha tacada.}
+{1617}{}{Vou te furar com o meu cotoco!}
+{1618}{}{Ei, para onde foram meus dedos?}
+{1619}{}{Vai ficar ótimo para o visual de Capitão Gancho.}
+#
+# target hit in right arm
+#
+{1620}{}{Devia ter caprichado no desodorante.}
+{1621}{}{Você quebrou meu braço!}
+{1622}{}{Você vai se arrepender disso!}
+{1623}{}{Tão me matando aqui, ó.}
+{1624}{}{Lá se vai Wimbledon.}
+{1625}{}{Sieg... ah, deixa pra lá.}
+{1626}{}{Você me desarmou!}
+{1627}{}{Só preciso de um dedo para *você*, meu chapa.}
+{1628}{}{Então vou te matar a chutes.}
+{1629}{}{Lá se vai minha luva de lantejoulas prateadas!}
+#
+# target hit in torso
+#
+{1630}{}{Esse é o *meu* fígado, devolve!}
+{1631}{}{Só mais um pouquinho para a direita, ahhh, assim está melhor.}
+{1632}{}{Grrk!}
+{1633}{}{Que cheiro de mofo é esse? Ah, são minhas entranhas.}
+{1634}{}{Agora que você me estripou, fiquei uma silhueta só! Valeu!}
+{1635}{}{./~ Deixei meu coração.../~}
+{1636}{}{Isso fez cócegas nas minhas costelas.}
+{1633}{}{Quem precisa de apêndice mesmo.}
+{1634}{}{Só apara um pouco as beiradas aí, doutor.}
+{1635}{}{Arrggghh, minha espinha!}
+{1636}{}{Minhas pernas, não sinto as pernas.}
+{1637}{}{É ferida na barriga, Sargento.}
+{1638}{}{Pulmão é para fracos.}
+{1639}{}{Ei, eu tenho costelas!}
+#
+# target hit in right leg
+#
+{1660}{}{Ai, minha perna}
+{1661}{}{Você vai pagar por isso!}
+{1662}{}{Argh! Você quebra minha perna, eu quebro seu pescoço!}
+{1663}{}{Droga, lá se vai meu tango.}
+{1664}{}{Droga, lá se vão meus dedos do pé.}
+{1665}{}{Acho que vou precisar de uma perna amiga.}
+{1666}{}{Você arranhou meus sapatos de camurça azul!}
+{1667}{}{Você acertou meus sapatos sociais!}
+{1668}{}{E eu tinha acabado de raspar as pernas.}
+{1669}{}{Vou arrancar seus joelhos a dentadas!}
+#
+# target hit in left leg
+#
+{1670}{}{Minha perna!}
+{1671}{}{Você chifrou meus Gucci!}
+{1672}{}{Ai! Ei! Isso é golpe abaixo da cintura!}
+{1673}{}{Ninguém deixa vergão como você.}
+{1674}{}{Me bate, mamãe, que eu fiz arte.}
+{1675}{}{Isso vai criar uma bela casca.}
+{1676}{}{Esse sangue todo é meu?}
+{1677}{}{Delegado Dillon, Delegado Dillon!}
+{1678}{}{Isso vai fazer bolha.}
+{1679}{}{Iupi-kai-ei, ai!}
+#
+# target hit in eyes
+#
+{1680}{}{Sangue maldito nos meus olhos!}
+{1681}{}{Meu olho! Você vai pagar por isso!}
+{1682}{}{Desgraça!}
+{1683}{}{Quem apagou a luz?}
+{1684}{}{Ha, esse era meu olho de vidro!}
+{1685}{}{Espreme que nem uva madura, né?}
+{1686}{}{Estou de olho em você, hã, pode devolver ele, por favor?}
+{1687}{}{Ainda consigo te seguir só pelo som!}
+{1688}{}{Aiiii! Aiiii! meu olho!}
+{1689}{}{Você está me cegando porque está com medo, né.}
+#
+# target hit in groin
+#
+{1690}{}{Que cavalheirismo, hein.}
+{1691}{}{Aaaaaaai!}
+{1692}{}{Uuunhhhh!}
+{1693}{}{Quem sabe se eu não me mexer por um tempo....}
+{1694}{}{Essa é minha linguiça!}
+{1695}{}{Lá se vai minha vida social.}
+{1693}{}{Acho que preciso sentar um pouco.}
+{1694}{}{Poxa, se existisse necrótica eu ia ficar uma fera com você.}
+{1695}{}{Uuh, isso doeu.}
+{1696}{}{Isso foi...? Ah, é, dói.}
+{1697}{}{Olha! Ostras da pradaria.}
+{1698}{}{Alguém quer castanhas picadas?}
+{1699}{}{Acabou escrever meu nome na neve.}
+#
+############################################
+# 1700 Raider (Khan)
+############################################
+#
+# target hit in head
+#
+{1700}{}{Na maldita cabeça não, seu...}
+{1701}{}{Minha... cabeça... ficando... tonta}
+{1702}{}{Ugnnn!}
+{1703}{}{Na cara não! Na cara não!}
+#
+# target hit in left arm
+#
+{1710}{}{Te venço com um braço só!}
+{1711}{}{Médico! Meu braço se fodeu!}
+{1712}{}{Ack! Ainda bem que sou ambi... sei lá o quê.}
+#
+# target hit in right arm
+#
+{1720}{}{Você quebrou meu braço! Agora a briga é justa!}
+{1721}{}{Médico! Meu braço se fodeu!}
+{1722}{}{Vai precisar tirar mais que meu braço para salvar o couro!}
+#
+# target hit in torso
+#
+{1730}{}{Ahhg! Tiro na barriga!}
+{1731}{}{Hnrgggg! Não... consigo... respirar...}
+{1732}{}{Minhas costelas doem. Já, já arranco as suas! É o justo!}
+{1733}{}{Você... vai... pagar... por... isso!}
+{1734}{}{*Uuuuf* Meu Deus, como odeio isso...}
+{1735}{}{Nggg! No plexo solar!}
+#
+# target hit in right leg
+#
+{1760}{}{Droga! Minha perna!}
+{1761}{}{Não preciso de duas pernas para te encher de porrada.}
+{1762}{}{Vou precisar de um stimpak para a perna...}
+{1763}{}{Urggg... a perna... já era...}
+#
+# target hit in left leg
+#
+{1770}{}{Droga! Minha perna!}
+{1771}{}{*Ergg* Vou mancar depois dessa...}
+{1772}{}{Vou precisar de um stimpak para a perna...}
+{1773}{}{Urggg... a perna... já era...}
+#
+# target hit in eyes
+#
+{1780}{}{Merda! Nos olhos não!}
+{1781}{}{Tentando estragar minha noção de profundidade, hein?}
+{1782}{}{Não... dá... pra ver... sangue... no... olho...}
+{1783}{}{Não preciso te ver, ainda sinto seu cheiro!}
+#
+# target hit in groin
+#
+{1790}{}{Tá achando o quê? Que isso é filme de ação barato?}
+{1791}{}{Minhas bolas!!! Vem cá que eu faço isso em você!}
+{1792}{}{Bom, lá se foram minhas bolas de aço.}
+{1793}{}{Um momento enquanto eu vomito em cima de mim.}
+{1794}{}{Ótimo. Vou brigar com alguém que tem fixação em bolas.}
+{1795}{}{Deixa eu deitar um segundo, depois vou aí te matar.}
+{1796}{}{Minhas bolas! Fazer o quê, nada de filhos para mim.}
+#
+############################################
+# 1800 Junkie
+############################################
+#
+# target hit in head
+#
+{1800}{}{Opa. Alguma coisa me acertou na cara.}
+{1801}{}{O que me acertou na cabeça?}
+{1802}{}{Ngggg}
+{1803}{}{Ainda bem que estou na onda do Jet, senão isso tinha doído.}
+{1804}{}{Aaaaai! Alguém me arruma um stimpak! Ou um Jet!}
+#
+# target hit in left arm
+#
+{1810}{}{Ei! Alguém acertou meu braço!}
+{1811}{}{Olha, meu braço é só para agulha. Para de atacar ele.}
+{1812}{}{Nggggg}
+{1813}{}{Aaaaai! Alguém me arruma um stimpak! Ou um Jet!}
+#
+# target hit in right arm
+#
+{1820}{}{Ei! Alguém acertou meu braço!}
+{1821}{}{Olha, meu braço é só para agulha. Para de atacar ele.}
+{1822}{}{Nggggg}
+{1823}{}{Aaaaai! Alguém me arruma um stimpak! Ou um Jet!}
+#
+# target hit in torso
+#
+{1830}{}{Meu baço!}
+{1831}{}{Ai! Aaai, meu maldito peito! Ai!}
+{1832}{}{Ei! Por que você me acertou no peito, otário?!}
+{1833}{}{Para de me acertar no peito!}
+{1834}{}{Opa. Meu peito. Você acertou. Massa.}
+{1835}{}{Nrgggg}
+{1836}{}{*hfff*}
+{1837}{}{Aaaaai! Alguém me arruma um stimpak! Ou um Jet!}
+#
+# target hit in right leg
+#
+{1860}{}{Ei! Alguém acertou minha perna!}
+{1861}{}{Ei! Eu ando com essa perna!}
+{1862}{}{Aaaaai! Alguém me arruma um stimpak! Ou um Jet!}
+#
+# target hit in left leg
+#
+{1870}{}{Ei! Alguém acertou minha perna!}
+{1871}{}{Ei! Eu ando com essa perna!}
+{1872}{}{Aaaaai! Alguém me arruma um stimpak! Ou um Jet!}
+#
+# target hit in eyes
+#
+{1880}{}{Isso não PARECEU uma agulha no olho...}
+{1881}{}{Ei! Eu enxergo com esse olho!}
+{1882}{}{Meus olhos! Meus olhos! Meus olhos doem!}
+#
+# target hit in groin
+#
+{1890}{}{Tô tão na onda do Jet que mal senti. Ah... não, peraí.}
+{1891}{}{*Hurrrkkkk*}
+{1892}{}{Vai me chutar na virilha, é?!}
+{1893}{}{Nghhhhh!}
+{1894}{}{Na virilha não! Na virilha não!}
+{1895}{}{Meus genitais! Meus pobres genitais!}
+{1896}{}{Com licença enquanto eu vomito por todo canto.}
+{1897}{}{Isso... doeu... PRA... CARAMBA.}
+{1898}{}{Tomara que minha virilha tenha ido para o céu das virilhas.}
+#
+####################################################################################
+#
+#                    Generic People
+#
+####################################################################################
+#
+#                     Notes
+#
+#                     00-19 Running Away
+#                     20-39 Moving in to Attack
+#                     40-59 Attacking
+#                     60-79 Target being Missed.
+#
+#                     2000 Wimpy Person
+#                     2100 Normal Person
+#                     2200 Tough Person
+#                     2300 Berserk Person
+#                     2400 Guard (Normal)
+#                     2500 Guard (Tough)
+#                     2600 Primitive
+#                     2700 Soldier
+#                     2800 Leader
+#                     2900 Raider (Khan)
+#                     3000 Robot
+#                     3100 Ghoul
+#                     3200 Junkie
+#
+####################################################################################
+#
+#
+############################################
+# 2000 Wimpy Person
+############################################
+#
+#  running away
+#
+{2000}{}{Piedade!}
+{2001}{}{Alguém me ajuda!}
+{2002}{}{Para, por favor!}
+{2003}{}{Socorro!}
+{2004}{}{Aaaaahhhh!}
+{2005}{}{Piedade!}
+#
+# moving in to attack
+#
+{2020}{}{Hum, hã, para!}
+{2021}{}{Não gosto da sua laia...}
+{2022}{}{Eu torcia para não chegar a isso...}
+{2023}{}{Acho que vou ter que me defender}
+{2024}{}{Acho que vou ter que me defender}
+{2025}{}{Eu torcia para não chegar a isso...}
+#
+# attacking
+#
+{2040}{}{Toma isto!}
+{2041}{}{Não devia ter começado isso!}
+{2042}{}{Você pediu!}
+{2043}{}{Que tal isso?}
+{2044}{}{}
+{2045}{}{Sua fera!}
+{2046}{}{Eu não quero fazer isso!}
+{2047}{}{}
+{2048}{}{Eu não queria essa briga, mas...}
+{2049}{}{Sua peste!}
+#
+# target being missed
+#
+{2060}{}{}
+{2061}{}{Errou!}
+{2062}{}{Uau, isso podia ter doído!}
+{2063}{}{Ufa! Continuo com vida!}
+{2064}{}{Ei! Isso podia ter doído!}
+{2065}{}{Ufa! Continuo com vida!}
+#
+############################################
+# 2100 Normal Person
+############################################
+#
+#  running away
+#
+{2100}{}{Ataca outra pessoa, por favor!}
+{2101}{}{Tenha piedade!}
+{2102}{}{Alguém me ajuda!}
+{2103}{}{Para, por favor!}
+{2104}{}{}
+{2105}{}{Não vou morrer por isso!}
+#
+# moving in to attack
+#
+{2120}{}{Espera só eu te pegar...}
+{2121}{}{}
+{2122}{}{Ei, você!}
+{2123}{}{Aqui não é lugar para você}
+{2124}{}{Ninguém vai tomar este lugar...}
+{2125}{}{Quem você pensa que é?}
+#
+# attacking
+#
+{2140}{}{Não devia ter feito isso}
+{2141}{}{A gente cuida dos nossos}
+{2142}{}{É isso que fazemos com praga!}
+{2143}{}{Sua aberração mutante!}
+{2144}{}{Sua peste!}
+{2145}{}{Vou te jogar para os cachorros}
+{2146}{}{Isso vai te ensinar!}
+{2147}{}{Beleza. Você pediu.}
+{2148}{}{Sua besta!}
+{2149}{}{Você merece o que vem aí!}
+#
+# target being missed
+#
+{2160}{}{Não sou tão ruim assim, sou?}
+{2161}{}{Já vi brahmin com mais cérebro que você}
+{2162}{}{Ufa!}
+{2163}{}{Não sou fácil de derrubar}
+{2164}{}{Graças aos deuses}
+{2165}{}{Você errou!}
+#
+############################################
+# 2200 Tough Person
+############################################
+#
+#  running away
+#
+{2200}{}{Isso não vale a pena!}
+{2201}{}{Tenho mais o que fazer}
+{2202}{}{Alguém me ajuda!}
+{2203}{}{Você levou a melhor... desta vez}
+{2204}{}{Você vai ter o que merece!}
+{2205}{}{Não vou morrer por isso!}
+#
+# moving in to attack
+#
+{2220}{}{É tarde demais para fugir}
+{2221}{}{Quem deixou você entrar aqui?}
+{2222}{}{Ei, você!}
+{2223}{}{A gente não gosta da sua laia por aqui!}
+{2224}{}{Ninguém vai tomar este lugar...}
+{2225}{}{Quem você pensa que é?}
+#
+# attacking
+#
+{2240}{}{Toma isto!}
+{2241}{}{Que tal isso?}
+{2242}{}{É isso que fazemos com praga!}
+{2243}{}{Essa é para você!}
+{2244}{}{Adeus!}
+{2245}{}{Vamos nessa!}
+{2246}{}{Escória encrenqueira!}
+{2247}{}{Vou te dar uma surra sem dó}
+{2248}{}{Sua besta!}
+{2249}{}{Você vai se arrepender de ter pisado aqui!}
+#
+# target being missed
+#
+{2260}{}{Você não é isso tudo que pensa}
+{2261}{}{Patético}
+{2262}{}{Isso aí é só bandidagem de quinta}
+{2263}{}{Você não tem nada de especial}
+{2264}{}{Eu não vou ser sua vítima}
+{2265}{}{Esse foi seu último erro}
+#
+############################################
+# 2300 Berserk Person
+############################################
+#
+#  running away
+#
+{2300}{}{Vou dar no pé}
+{2301}{}{Eu volto!}
+{2302}{}{Até mais, trouxa!}
+{2303}{}{Foi divertido, mas fui!}
+{2304}{}{Você vai pagar por isso, depois!}
+{2305}{}{Vamos repetir qualquer hora!}
+#
+# moving in to attack
+#
+{2320}{}{Vou te arrebentar!}
+{2321}{}{Carne fresca!}
+{2322}{}{Você acaba de ganhar o meu dia!}
+{2323}{}{Vou te fazer de capacho!}
+{2324}{}{Vou te arrebentar!}
+{2325}{}{Vou acertar as contas com você!}
+#
+# attacking
+#
+{2340}{}{Vou te pegar!}
+{2341}{}{Hora de brincar!}
+{2342}{}{Por favor, não implore. A morte deve ser digna.}
+{2343}{}{Espero que você não morra rápido demais}
+{2344}{}{Tem alguma última palavra?}
+{2345}{}{Toma isto!}
+{2346}{}{Morre! Morre! Morre! Morre! Morre!}
+{2347}{}{Morre!}
+{2348}{}{Vamos te abrir um pouquinho...}
+{2349}{}{Você vai virar ração de cachorro, amizade.}
+#
+# target being missed
+#
+{2360}{}{Nem passou perto de mim}
+{2361}{}{Você me mata de tédio}
+{2362}{}{Vem, trouxa. Luta comigo!}
+{2363}{}{Isso é o seu melhor?}
+{2364}{}{Você é uma negação!}
+{2365}{}{Vai ser mais fácil do que eu pensava}
+#
+############################################
+# 2400 Guard (Normal)
+############################################
+#
+#  running away
+#
+{2400}{}{Vou sumir daqui!}
+{2401}{}{Talvez isso não tenha sido boa ideia}
+{2402}{}{Ataca outra pessoa, tá!}
+{2403}{}{Ih!}
+{2404}{}{Não vou morrer por isso!}
+{2405}{}{Isso é demais para mim}
+#
+# moving in to attack
+#
+{2420}{}{Ei, você!}
+{2421}{}{Vou te ensinar bons modos}
+{2422}{}{A gente não gosta da sua laia por aqui!}
+{2423}{}{Você precisa aprender a ter respeito!}
+{2424}{}{Hora de fazer valer meu salário...}
+{2425}{}{Espera só eu te pegar...}
+{2426}{}{Por que você tinha que fazer isso?}
+{2427}{}{Sempre tem um idiota como você para estragar o turno}
+#
+# attacking
+#
+{2440}{}{Toma essa!}
+{2441}{}{Gostoso, né?}
+{2442}{}{Devia ter deixado quieto}
+{2443}{}{Que tal isso?}
+{2444}{}{Cadê sua mamãe agora?}
+{2445}{}{Toma tudo!}
+{2446}{}{Vamos ver se você aguenta mesmo...}
+{2447}{}{Trouxa}
+{2448}{}{Skag!}
+{2449}{}{Vou te tirar de circulação de vez}
+#
+# target being missed
+#
+{2460}{}{Foi a mamãe que te ensinou esse golpe?}
+{2461}{}{Você é uma negação total!}
+{2462}{}{Você não dá conta}
+{2463}{}{Esse foi seu último erro}
+{2464}{}{Amadorismo}
+{2465}{}{Aprendeu a brigar em boteco?}
+#
+############################################
+# 2500 Guard (Tough)
+############################################
+#
+#  running away
+#
+{2500}{}{Tenho que sair daqui!}
+{2501}{}{Eu volto...}
+{2502}{}{Você não vai me matar hoje!}
+{2503}{}{Até mais, trouxa!}
+{2504}{}{Você ainda vai me ver de novo!}
+{2505}{}{Você vai pagar por isso, depois!}
+#
+# moving in to attack
+#
+{2520}{}{Você já era!}
+{2521}{}{Carne fresca...}
+{2522}{}{Vou dançar no seu túmulo}
+{2523}{}{Pessoal! É tiro ao alvo!}
+{2524}{}{Se prepara, porra!}
+{2525}{}{Vou curtir isso...}
+#
+# attacking
+#
+{2540}{}{Toma tudo!!!}
+{2541}{}{Nem adianta gritar por piedade...}
+{2542}{}{Essa é a melhor parte...}
+{2543}{}{Quer mais disso!!! Hein?!}
+{2544}{}{Vou te jogar para os cachorros}
+{2545}{}{Não começa o que não consegue terminar}
+{2546}{}{Tomara que você não morra rápido demais}
+{2547}{}{Só um de nós sai daqui andando}
+{2548}{}{Morre!}
+{2549}{}{Eu como trouxas como você no café da manhã}
+{2550}{}{Vou te dar de comida para minha iguana de estimação}
+{2551}{}{A última coisa que você vai ver é meu sorrisão}
+{2552}{}{Este é meu trabalho favorito}
+#
+# target being missed
+#
+{2560}{}{Você é uma piada}
+{2561}{}{Isso é o seu melhor?}
+{2562}{}{Você está facilitando}
+{2563}{}{Simplesmente patético...}
+{2564}{}{Devagar demais!}
+{2565}{}{Que fracasso}
+#
+############################################
+# 2600 Primitive
+############################################
+#
+#  running away
+#
+{2600}{}{ Fujam do Ser Maligno!}
+{2601}{}{Os espíritos me mandam me salvar}
+{2602}{}{O inimigo usou magia poderosa. Corram! Alguém chame o Xamã!}
+{2603}{}{O espírito das trevas é forte neste aí. A morte anda sobre a terra!}
+{2604}{}{O ser das trevas está aqui!}
+{2605}{}{O ser das trevas quer nos punir. Corram! Minha alma foge e preciso ir atrás!}
+{2606}{}{ Aiiiiieeee!!}
+#
+# moving in to attack
+#
+{2620}{}{Que os ancestrais guiem meu braço!}
+{2621}{}{Sua força será minha.}
+{2622}{}{Grande será minha glória.}
+{2623}{}{Vou desonrar sua tribo.}
+{2624}{}{Aiá! Nabataluk!}
+{2625}{}{Que os espíritos me acompanhem!}
+{2626}{}{Venha, que nossas lâminas dancem.}
+{2627}{}{Que comece!}
+{2628}{}{U-Suthoooo!}
+{2629}{}{Os espíritos estão comigo!}
+#
+# attacking
+#
+{2640}{}{Seus ancestrais abandonaram você.}
+{2641}{}{Sua derrota vai me trazer grande honra. Minha magia desconhece a derrota!}
+{2642}{}{Desista agora e não comeremos seu coração.}
+{2643}{}{Você luta com bravura. Vou comer sua coragem. Os Xamãs vão cantar minha vitória.}
+{2644}{}{Vou me banhar no seu sangue!}
+{2645}{}{Não tenho medo de você!}
+{2646}{}{Trago paz a você, ser perdido.}
+{2647}{}{A glória em batalha compra a vida eterna! Eu te honro, criatura estranha.}
+{2648}{}{As brumas chamam você.}
+{2649}{}{Nossos ancestrais têm sede da sua alma.}
+{2650}{}{Minha lâmina tem sede }
+{2651}{}{Vamos beber do cálice da batalha!}
+#
+# target being missed
+#
+{2660}{}{ Seus olhos estão nublados de ódio.}
+{2661}{}{ Seus espíritos abandonaram você.}
+{2662}{}{ Nossa magia está funcionando!}
+{2663}{}{ Minha magia me torna invencível!}
+{2664}{}{ Sua força vital está enfraquecendo!}
+{2665}{}{ O medo é o assassino da mente }
+{2666}{}{ Meu canto de guerra está funcionando!}
+{2667}{}{ Nossas crianças sabem mais de batalha!}
+{2668}{}{ Você viveu em paz por tempo demais.}
+{2669}{}{ Toda a sua tribo é fraca assim?}
+#
+############################################
+# 2700 Soldier
+############################################
+#
+#  running away
+#
+{2700}{}{Reforços!}
+{2701}{}{Que me levem à corte marcial...}
+{2702}{}{Médico!}
+{2703}{}{Recuar! Recuar!}
+{2704}{}{Para trás! Para trás!}
+{2705}{}{Você pode ter vencido a batalha...}
+#
+# moving in to attack
+#
+{2720}{}{Vamos nessa!}
+{2721}{}{Uh-rá!}
+{2722}{}{Vou te ensinar bons modos}
+{2723}{}{Você já era!}
+{2724}{}{Atacar!}
+{2725}{}{Vamos enterrar esse fracasso!}
+{2726}{}{Armar e engatilhar!}
+{2727}{}{Deus que separe o que sobrar de você}
+#
+# attacking
+#
+{2740}{}{Toma isto!}
+{2741}{}{Agora te peguei!}
+{2742}{}{Agora você morre!}
+{2743}{}{Que tal isso?}
+{2744}{}{Para nós não é só um trabalho}
+{2745}{}{Não começa o que não consegue terminar}
+{2746}{}{É melhor rezar para os deuses!}
+{2747}{}{Você não vai chegar nem às 6 da manhã}
+{2748}{}{Gostou?}
+{2749}{}{Te vejo no Inferno}
+#
+# target being missed
+#
+{2760}{}{Vai treinar um pouco}
+{2761}{}{Isso é o seu melhor?}
+{2762}{}{Vem, fracasso. Briga comigo!}
+{2763}{}{Tenta mirar da próxima vez}
+{2764}{}{Civil...}
+{2765}{}{Da próxima vez, deixa para os profissionais}
+#
+############################################
+# 2800 Leader
+############################################
+#
+#  running away
+#
+{2800}{}{}
+{2801}{}{}
+{2802}{}{}
+{2803}{}{}
+{2804}{}{}
+{2805}{}{}
+#
+# moving in to attack
+#
+{2820}{}{}
+{2821}{}{}
+{2822}{}{}
+{2823}{}{}
+{2824}{}{}
+{2825}{}{}
+{2826}{}{}
+{2828}{}{}
+#
+# attacking
+#
+{2840}{}{}
+{2841}{}{}
+{2842}{}{}
+{2843}{}{}
+{2844}{}{}
+{2845}{}{}
+{2846}{}{}
+{2847}{}{}
+{2848}{}{}
+{2849}{}{}
+#
+# target being missed
+#
+{2860}{}{}
+{2861}{}{}
+{2862}{}{}
+{2863}{}{}
+{2864}{}{}
+{2865}{}{}
+#
+############################################
+# 2900 Raider
+############################################
+#
+#  running away
+#
+{2900}{}{Fujam! Fujam!}
+{2901}{}{Recuar!}
+{2902}{}{Reagrupar!}
+{2903}{}{Para trás!}
+{2904}{}{Retirada!}
+{2905}{}{Aaaaghhh!}
+#
+# moving in to attack
+#
+{2920}{}{Matem esse idiota!}
+{2921}{}{Carne fresca...}
+{2922}{}{Saquear!}
+{2923}{}{Esse é meu!}
+{2924}{}{Ahhhhhhh!}
+{2925}{}{Atacar!}
+#
+# attacking
+#
+{2940}{}{Aproveite os últimos segundos da sua vida}
+{2941}{}{Sangue! Sangue! Sangue!}
+{2942}{}{Seu coração é meu!}
+{2943}{}{RAAAAAAARRRR!!}
+{2944}{}{Suas armas serão meus troféus!}
+{2945}{}{Morte!}
+{2946}{}{Você é minha presa!}
+{2947}{}{Seus ossos vão branquear nos Ermos!}
+{2948}{}{Sangue e trevas!}
+{2949}{}{IAAAAAAAAAAAAH!}
+{2950}{}{Fura essa peste!}
+#
+# target being missed
+#
+{2960}{}{Esforço inútil!}
+{2961}{}{Você falhou!}
+{2962}{}{Meu sangue é mais forte que o seu!}
+{2963}{}{Eu vivo!!}
+{2964}{}{Seu corpo é fraco e lamentável!}
+#
+############################################
+# 3000 Robot
+############################################
+#
+#  running away
+#
+{3000}{}{Opção de recuo iniciada}
+{3001}{}{Plano tático: recuar}
+{3002}{}{Capacidade de combate mínima. Recuo aconselhado}
+{3003}{}{Análise tática concluída. Recuo recomendado.}
+{3004}{}{Baixando programa de fuga}
+{3005}{}{Sequência de recuo iniciada}
+#
+# moving in to attack
+#
+{3020}{}{Alvo adquirido!}
+{3021}{}{Exterminar! Exterminar!}
+{3022}{}{O humanoide não pode escapar}
+{3023}{}{Exterminar o intruso}
+{3024}{}{Sequência de combate iniciada}
+{3025}{}{Carregando programa de combate}
+#
+# attacking
+#
+{3040}{}{Sequência de combate iniciada}
+{3041}{}{Atacando o alvo}
+{3042}{}{Iniciando sequência de ataque}
+{3043}{}{O intruso deve ser destruído!}
+{3044}{}{Seleção de opções táticas concluída}
+{3045}{}{Iniciando ataque}
+{3046}{}{O alvo será destruído}
+{3047}{}{Sequência de extermínio do inimigo iniciada}
+{3048}{}{O alvo deve ser eliminado}
+{3049}{}{Seleção ofensiva concluída}
+#
+# target being missed
+#
+{3060}{}{Análise. Programa defensivo bem-sucedido}
+{3061}{}{Análise. Ofensiva do alvo desprezível.}
+{3062}{}{Ataque do alvo falhou. Calculando resposta}
+{3063}{}{Unidade não sofreu dano com o ataque}
+{3064}{}{Recalculando capacidade ofensiva do alvo}
+{3065}{}{Análise. O alvo errou na seleção tática. Unidade sem danos}
+#
+############################################
+# 3100 Ghoul
+############################################
+#
+#  running away
+#
+{3100}{}{Tenho que sair daqui!}
+{3101}{}{Eu volto...}
+{3102}{}{Você não vai me matar hoje!}
+{3103}{}{Até mais, normal!}
+{3104}{}{Você ainda vai ouvir falar de mim!}
+{3105}{}{Você vai pagar por isso, depois!}
+{3106}{}{Não vou morrer duas vezes.}
+{3107}{}{Pernas, não me falhem agora!}
+{3108}{}{Só estou executando um avanço para trás.}
+{3109}{}{Hã, hora de uma retirada tática.}
+{3110}{}{Saída pela esquerda.}
+{3111}{}{É mais tarde do que eu pensava.}
+{3112}{}{Tenho que correr. Até.}
+{3113}{}{Fugiiiindo!}
+{3114}{}{Preciso ir ali recolocar umas peças.}
+{3115}{}{Estes ossos velhos não aguentam mais isso.}
+{3116}{}{Não são os anos, é a quilometragem.}
+{3117}{}{Que mundo, que mundo....}
+{3118}{}{Acho que você aprendeu a lição, fui!}
+{3119}{}{Ei, para de recuar.}
+#
+# moving in to attack
+#
+{3120}{}{Você já era!}
+{3121}{}{Carne fresca...}
+{3122}{}{Carne, carne, carne... linguiça!}
+{3123}{}{Cérebros...}
+{3124}{}{Vou cavar sua cova...}
+{3125}{}{Espero conseguir manter sua cabeça inteira...}
+{3126}{}{Mais Cérebros....}
+{3127}{}{Mandem mais policiais!}
+{3128}{}{Mandem mais paramédicos!}
+{3129}{}{Umas peças frescas viriam a calhar.}
+{3130}{}{Vai sair um steak tartare.}
+{3131}{}{Vem pegar!}
+{3132}{}{A sopa já saiu?}
+{3133}{}{Cadê a carne?}
+{3134}{}{Hmm, eu adoro peles lisas.}
+{3135}{}{Você cruzou minha sombra... ou algo assim}
+{3136}{}{Eu sabia que tinha ouvido o sino do rango.}
+{3137}{}{Adivinha quem vem para o jantar.}
+{3138}{}{Peça é peça.}
+{3139}{}{Então você vai doar os próximos órgãos para mim, é?}
+#
+# attacking
+#
+{3140}{}{Chegou a sua vez!}
+{3141}{}{Nem adianta gritar por piedade...}
+{3142}{}{Vou curtir isso}
+{3143}{}{Uuuh, essa deve doer!}
+{3144}{}{Hora de fatiar & picar.}
+{3145}{}{Vou comer seu fígado!}
+{3146}{}{Tomara que você não morra rápido demais}
+{3147}{}{Hora do jantar!}
+{3148}{}{Morre!}
+{3149}{}{Eu como trouxas como você no café da manhã e no almoço}
+{3150}{}{Como algo tão lambuzado pode ser ruim?}
+{3151}{}{Deixa eu só provar um pouquinho!}
+{3152}{}{Dá um docinho pro papai, meu bem!}
+{3153}{}{Tenho uma coisinha para você!}
+{3154}{}{Fica quieto! Vai doer menos.}
+{3155}{}{Para de se sacudir, o chef está na cozinha!}
+{3156}{}{Adoro ver eles se contorcendo.}
+{3157}{}{Uma delícia & nutritivo!}
+{3158}{}{Você sangra bastante. Deve ser carne macia & suculenta.}
+{3159}{}{Aposto que isso é mais medo que empolgação.}
+#
+# target being missed
+#
+{3160}{}{Você não pode me ferir!}
+{3161}{}{E você acha que os *Necróticos* é que são lentos?}
+{3162}{}{Errou, normal!}
+{3163}{}{Errou, normal!}
+{3164}{}{Não dá para matar o que não se acerta!}
+{3165}{}{Devagar demais!}
+{3166}{}{Certo, agora vamos tentar em velocidade normal.}
+{3167}{}{Você estava mirando em mim mesmo?}
+{3168}{}{O que foi isso?}
+{3169}{}{Isto não é um jogo de mímica.}
+{3170}{}{Combate exige concentração total.}
+{3171}{}{Pena que sua primeira vez também vai ser a última.}
+{3172}{}{Tá olhando para mim?}
+{3173}{}{Quer tentar de novo quando souber o que está fazendo?}
+{3174}{}{Não, não, não, a *ponta* é que vem para *o meu* lado. Sacou?}
+{3175}{}{Você estava mirando em quê, ou nem estava mirando?}
+{3176}{}{Qual é o seu defeito de fábrica, cabeça de bagre?}
+{3177}{}{Você nunca fez isso antes, né?}
+{3178}{}{Agora é a minha vez!}
+{3179}{}{Esse foi mesmo o seu *melhor* tiro? Cara, você se ferrou.}
+#
+############################################
+# 3200 Junkie
+############################################
+#
+#  running away
+#
+{3200}{}{Opa. Vou MUITO sumir daqui.}
+{3201}{}{Eu volto... depois de mais uma dose.}
+{3202}{}{Sabia que devia ter tomado mais Anabol...}
+{3203}{}{Não dá para me picar depois de morrer...}
+{3204}{}{Aiiiiee! Não me machuca! Não me machuca!}
+{3205}{}{Esta alucinação ficou real demais para mim...}
+#
+# moving in to attack
+#
+{3220}{}{Toma isto!}
+{3221}{}{Torça para ter uns stimpaks... ou um Jet.}
+{3222}{}{Quem sabe eu vendo seu corpo em troca de um Jet...}
+{3223}{}{Vou... te... bater... quando... eu... te... pegar.}
+{3224}{}{Talvez te matar seja a dose que me falta...}
+{3225}{}{Vou te matar! Vou te matar! Vou te matar!}
+{3226}{}{Te matar vai deixar meu barato no ponto...}
+#
+# attacking
+#
+{3240}{}{Toma isto!}
+{3241}{}{Vou te matar! Vou te matar! Vou te matar!}
+{3242}{}{Quer um pouco disto?!}
+{3243}{}{Nrrrg}
+{3244}{}{Hiyaaaaaa}
+{3245}{}{Vou te matar devagar...}
+{3246}{}{Você vai cair feito puta de 2 tampas...}
+#
+# target being missed
+#
+{3260}{}{Passou perto, mas sem Jet.}
+{3261}{}{Estou tão louco que você nunca vai encostar em mim!}
+{3262}{}{Você está mirando em qual de mim?}
+{3263}{}{Opa. Quase me pegou.}
+{3264}{}{Eu sabia que o Jet ia me deixar mais veloz...}
+{3265}{}{Você luta muito mal para uma alucinação de narco.}
+#
+####################################################################################
+#
+#                   Area People
+#
+####################################################################################
+#
+#
+#                     4000  Arroyo
+#                     6000  The Den
+#                     8000  Modoc
+#                     10000  Klamath
+#                     12000  Vault City / Raiders
+#                     14000  Gecko
+#                     16000 Broken Hills
+#                     18000 New Reno
+#                     20000 Sierra Army Depot
+#                     22000 Redding
+#                     24000 NCR
+#                     26000 V13 / V15
+#                     28000 Military Base
+#                     30000 Navarro
+#                     32000 San Fransisco
+#                     34000 The Enclave
+#                     36000 Special (Encounters and Created)
+#
+#                     Note : Some of these people will just have run away, moving to attack, attacking, and getting
+#                                missed.  Others will also have cataloged hit locations.
+#
+####################################################################################
+#
+####################################################################################
+#
+# 4000 Arroyo
+#
+#                   4000 The Elder
+#                   4100 Hakunin
+#                   4200 Standing Fist
+#
+####################################################################################
+#
+#
+####################################################################################
+#
+# 12000 Vault City / Raiders
+#
+#                   12000 Raider Mercs
+#                   12100 Raider Captain
+#                   12200 Gangster
+#                   12300 Raider (Hit Locations)
+#
+####################################################################################
+#
+############################################
+# 12000 Raider Mercs
+############################################
+#
+#  running away
+#
+{12000}{}{Nem a pau eu fico nesta zona do caralho...}
+{12001}{}{Recuar!}
+{12002}{}{Hora de vazar logo daqui...}
+{12003}{}{Espalhem-se!}
+{12004}{}{Para trás!}
+{12005}{}{Vou esperar o Fallout 3 sair para pegar esses filhos da puta...}
+{12006}{}{O Bishop que enfie a porra do dinheiro dele...}
+#
+# moving in to attack
+#
+{12020}{}{Alvo adquirido!}
+{12021}{}{Alguém me dá cobertura!}
+{12022}{}{Hut hut hut hut hut hut}
+{12023}{}{Hut hut hut hut hut hut}
+{12024}{}{Hut hut hut hut hut hut}
+{12025}{}{Dá um beijo de adeus na sua bunda...}
+{12026}{}{Hora de apagar este filho da puta...}
+{12027}{}{Armar e engatilhar!}
+{12028}{}{Vamos detonar!}
+{12029}{}{Olha quem acaba de entrar na zona de fogo livre...}
+{12030}{}{Torça para ter trazido stimpacks, tribal...}
+{12031}{}{Contato!}
+{12032}{}{A área foi invadida!}
+{12033}{}{Temos um intruso, rapazes!}
+{12034}{}{Se mexam, rapazes, temos um intruso!}
+{12035}{}{Está entrando areia aí...}
+{12036}{}{Conforme o manual, pessoal, conforme o manual.}
+{12037}{}{Atenção aos detalhes, pessoal!}
+{12038}{}{Fogo de supressão! Mantenham a cabeça deles baixa!}
+#
+# attacking
+#
+{12040}{}{Acabem com eles!}
+{12041}{}{Sua sorte acabou, tribal...}
+{12042}{}{Vou enfiar a bota tão fundo no seu rabo que você vai sentir cheiro de graxa por uma semana.}
+{12043}{}{::Quero ser um ranger paraquedista...::}
+{12044}{}{Hora do golpe crítico!}
+{12045}{}{Quer um pouco disto?! VOCÊ QUER UM POUCO DISTO?!}
+{12046}{}{Hiyaaaaaa!!!}
+{12047}{}{Toma chumbo!}
+{12048}{}{Torça para ter trazido stimpacks, tribal...}
+{12049}{}{Dá um beijo de adeus na sua bunda...}
+#
+# target being missed
+#
+{12060}{}{Você briga que nem velho trepando!}
+{12061}{}{Há! Errou!}
+{12062}{}{Veloz demais para você...}
+{12063}{}{Você vai demorar muito para morrer...}
+{12064}{}{Desleixo...}
+{12065}{}{Sem força E sem velocidade, pelo visto.}
+#
+############################################
+# 12100 Raider Captain
+############################################
+#
+#  running away
+#
+{12100}{}{Tenho que sair daqui!}
+{12101}{}{Eu volto...}
+{12102}{}{Você não vai me matar hoje!}
+{12103}{}{Até mais, normal!}
+{12104}{}{Você ainda vai ouvir falar de mim!}
+{12105}{}{Você vai pagar por isso, depois!}
+#
+# moving in to attack
+#
+{12120}{}{Você já era!}
+{12121}{}{Carne fresca...}
+{12122}{}{Ah, o jantar chegou.}
+{12123}{}{Cérebros...}
+{12124}{}{Vou cavar sua cova...}
+{12125}{}{Espero conseguir manter sua cabeça inteira...}
+#
+# attacking
+#
+{12140}{}{Chegou a sua vez!}
+{12141}{}{Nem adianta gritar por piedade...}
+{12142}{}{Vou curtir isso}
+{12143}{}{Uuuh, essa deve doer!}
+{12144}{}{}
+{12145}{}{Vou comer seu fígado!}
+{12146}{}{Tomara que você não morra rápido demais}
+{12147}{}{Hora do jantar!}
+{12148}{}{Morre!}
+{12149}{}{Eu como trouxas como você no café da manhã e no almoço}
+#
+# target being missed
+#
+{12160}{}{Você não pode me ferir!}
+{12161}{}{}
+{12162}{}{Errou, normal!}
+{12163}{}{Errou, normal!}
+{12164}{}{Não dá para matar o que não se acerta!}
+{12165}{}{Devagar demais!}
+#
+############################################
+# 12200 Gangster (Combat Messages)
+############################################
+#
+#  running away
+#
+{12200}{}{Opa, essa merda está ficando pesada demais.}
+{12201}{}{Hora de ir chamar mais uns da turma...}
+{12202}{}{Na próxima eu te pego!}
+{12203}{}{Sorte sua que eu não tenho nenhum stimpack aqui...}
+{12204}{}{Hora de vazar logo daqui.}
+{12205}{}{Preciso achar uns stimpacks, depressa...}
+#
+# moving in to attack
+#
+{12220}{}{Vou te rolar feito dados.}
+{12221}{}{E eu aqui pensando que não ia matar ninguém hoje...}
+{12222}{}{Parece que Golgotha acaba de ganhar mais um morador...}
+{12223}{}{Pelo visto vai ser do jeito difícil...}
+{12224}{}{Vou arrancar seus dentes e fazer dados com eles.}
+{12225}{}{Parece que alguém está apostando a própria vida...}
+{12226}{}{Vou te matar, matar sua família e depois seu cachorro.}
+{12227}{}{Hora de botar o lixo para fora...}
+{12228}{}{Vou te partir feito ossinho da sorte...}
+#
+# attacking
+#
+{12240}{}{Vou chutar seu rabo com tanta força que você vai usar a bunda de chapéu.}
+{12241}{}{A Dona Sorte não está do seu lado hoje...}
+{12242}{}{Vou bater até você virar uma coisa feia.}
+{12243}{}{Hora de enfiar sua bunda numa cova.}
+{12244}{}{Vou arrancar seu coração no chute e pisotear.}
+{12245}{}{Queria ter tempo de botar sua cabeça num torno...}
+{12246}{}{Deixa eu mostrar o que a gente faz com lixo por aqui...}
+{12247}{}{Vou te bater tão forte que você vai achar que é terremoto...}
+{12248}{}{Chega desse monte de bosta...}
+{12249}{}{Manda um oi para os anjos por mim...}
+#
+# target being missed
+#
+{12260}{}{Golpes assim vão te mandar para o hospital...}
+{12261}{}{Você bate que nem uma vadia...}
+{12262}{}{Boa. Já já eu mostro como se faz.}
+{12263}{}{Além da falta de visão, falta de cérebro?}
+{12264}{}{Você está voando de Jet, é?}
+{12265}{}{Você não acertaria nem a parede de um cassino.}
+{12266}{}{Se você tentasse acertar o ar, errava.}
+#
+############################################
+# 12300 Raider (Hit Locations)
+############################################
+#
+# target hit in head
+#
+{12300}{}{Ngggg}
+{12301}{}{Minha... cabeça... ficando... tonta}
+{12302}{}{Ugnnn!}
+{12303}{}{Na cara não! Na cara não!}
+#
+# target hit in left arm
+#
+{12310}{}{Meu... braço... meu... lindo... braço.}
+{12311}{}{Médico! Meu braço se fodeu!}
+{12312}{}{*hffff*}
+#
+# target hit in right arm
+#
+{12320}{}{A mão da punheta! Você não tem vergonha?!}
+{12321}{}{Médico! Meu braço se fodeu!}
+{12322}{}{Pelo visto não vou mais poder polir minha arma com esta mão...}
+#
+# target hit in torso
+#
+{12330}{}{Meu baço!}
+{12331}{}{Hnrgggg}
+{12332}{}{*hff*}
+{12333}{}{Você... vai... pagar... por... isso!}
+{12334}{}{*Ooooof*}
+{12335}{}{Nggg! No plexo solar!}
+#
+# target hit in right leg
+#
+{12360}{}{Droga! Minha perna!}
+{12361}{}{*Ergg*}
+{12362}{}{Vou precisar de um stimpak para a perna...}
+{12363}{}{Urggg... a perna... já era...}
+#
+# target hit in left leg
+#
+{12370}{}{Droga! Minha perna!}
+{12371}{}{*Ergg*}
+{12372}{}{Vou precisar de um stimpak para a perna...}
+{12373}{}{Urggg... a perna... já era...}
+#
+# target hit in eyes
+#
+{12380}{}{Meu olho! Meu lindo olho!}
+{12381}{}{Tentando estragar minha noção de profundidade, hein?}
+{12382}{}{Não... dá... pra ver... sangue... no... olho...}
+#
+# target hit in groin
+#
+{12390}{}{Tá achando o quê? Que isso é filme de ação barato?}
+{12391}{}{Agora não vou mais poder gritar como quem tem um par de culhões.}
+{12392}{}{Bom, lá se foram minhas bolas de aço.}
+{12393}{}{Um momento enquanto eu vomito em cima de mim.}
+{12394}{}{Que ótimo. Um personagem jogador com fixação em bolas.}
+{12395}{}{Deixa eu deitar um segundo, depois vou aí te matar.}
+{12396}{}{No saco!}
+#
+####################################################################################
+#
+# 26000         V13/V15
+#
+#                    26000  Normal Khan
+#                    26100  Tough Khan
+#
+####################################################################################
+#
+############################################
+# 26000 Khan - Normal
+############################################
+#
+#  running away
+{26000}{}{Fujam! Fujam!}
+{26001}{}{Recuar!}
+{26002}{}{Reagrupar!}
+{26003}{}{Para trás!}
+{26004}{}{Retirada!}
+{26005}{}{Vou sumir daqui!}
+#
+# moving in to attack
+#
+{26020}{}{Matem esse idiota!}
+{26021}{}{Você já está com o pé na cova...}
+{26022}{}{Vou te foder!}
+{26023}{}{Esse é meu!}
+{26024}{}{Pra cima!}
+{26025}{}{Suas orelhas vão dar um belo troféu!}
+#
+# attacking
+#
+{26040}{}{Aproveite os últimos segundos da sua vida}
+{26041}{}{Sangue! Sangue! Sangue!}
+{26042}{}{Seu coração é meu!}
+{26043}{}{Adoro fazer isto com você!}
+{26044}{}{Suas armas serão meus troféus!}
+{26045}{}{Morte e desmembramento. Duas das minhas coisas favoritas!}
+{26046}{}{Você é minha presa!}
+{26047}{}{Seus ossos vão branquear nos Ermos!}
+{26048}{}{Sangue e trevas!}
+{26049}{}{Vou saquear seu cadáver!}
+{26050}{}{Fura essa peste!}
+#
+############################################
+# 26100 Khan - Tough
+############################################
+#
+#  running away
+#
+{26100}{}{Khans! Me deem cobertura!}
+{26101}{}{Recuar!}
+{26102}{}{Reagrupar!}
+{26103}{}{Para trás!}
+{26104}{}{Retirada!}
+{26105}{}{Dispersar e reagrupar!}
+#
+# moving in to attack
+#
+{26106}{}{Que comece o desafio!}
+{26107}{}{Vou usar você para treinar tiro ao alvo!}
+{26108}{}{Não há piedade para você!}
+{26109}{}{Esse é meu!}
+{26110}{}{Khans, ao ataque!}
+{26111}{}{É hora da festa!}
+{26111}{}{Alguém faça o favor de matar este desperdício de carne!}
+#
+# attacking
+#
+{26112}{}{Os Khans matam!}
+{26113}{}{Os Khans são a elite dos Ermos!}
+{26114}{}{Meu poder é supremo!}
+{26115}{}{Os Khans vão governar!}
+{26116}{}{Os Khans são invencíveis!}
+{26117}{}{Sem recuo! Sem rendição!}
+{26118}{}{Você é minha presa!}
+{26119}{}{Vou fazer um colar com seus dentes!}
+{26120}{}{Sangue e trevas!}
+{26121}{}{Os Khans são os fortes!}
+#
+# target being missed
+#
+{26122}{}{Belo estilo, mas eu estou aqui!}
+{26123}{}{Ninguém consegue me tocar!}
+{26124}{}{Nada me destrói!}
+{26125}{}{Meu sangue é mais forte que o seu!}
+{26126}{}{Quem sabe a gente para um tempo para você treinar uns tiros!}
+{26127}{}{Você não merece combater comigo!}
+{26128}{}{Por que eu perco meu tempo com gente da sua laia?}
+#
+####################################################################################
+#
+# 32000        San Fransisco
+#
+#                    32000  Shi Hit Location Messages
+#                    32100  The Dragon
+#                    32200  Lo Pan
+#                    32300  Chip
+#                    32400  Badger
+#                    32500  Ryan
+#                    32600  Shi Guards
+#                    32700  Elron Hit Locations
+#                    32800  Elron Guards
+#                    32900  Ron Cruz/Nikki Goldman
+#                    33000  OZ-9
+#                    33100  OZ-7
+#                    33200  Punk (Hit Locations)
+#
+####################################################################################
+#
+############################################
+# 32000 Shi Hit Locations
+############################################
+#
+# target hit in head
+#
+{32000}{}{Minha cara! Minha cara!}
+{32001}{}{Meu couro cabeludo!}
+{32002}{}{oooh... minhas orelhas...}
+#
+# target hit in left arm
+#
+{32010}{}{Ai, meu braço!}
+{32011}{}{Ai!}
+{32012}{}{Você quebrou meu braço!}
+#
+# target hit in right arm
+#
+{32020}{}{Ai, meu braço!
+{32021}{}{Buááá!}
+{32022}{}{Meu Deus! Meu braço!}
+#
+# target hit in torso
+#
+{32030}{}{AI!}
+{32031}{}{Acho que vou desmaiar...}
+{32032}{}{Ei! Meu baço!}
+{32033}{}{Uuuf!}
+{32034}{}{Isso doeu!}
+{32035}{}{Acho que você acertou meu fígado!}
+{32036}{}{Ahhh, que dor!}
+#
+# target hit in right leg
+#
+{32060}{}{Ai, minha perna}
+{32061}{}{Meu joelho!}
+{32062}{}{Bem na artéria!}
+#
+# target hit in left leg
+#
+{32070}{}{Ai, minha perna}
+{32071}{}{::pula... pula::}
+{32072}{}{Aaaarrrrggghhh!}
+#
+# target hit in eyes
+#
+{32080}{}{Não enxergo! Sua peste!}
+{32081}{}{Minha cara! Meus olhos! Arrrrgh!}
+{32082}{}{Cadê você? Socorro!}
+#
+# target hit in groin
+#
+{32090}{}{Uuuuuuu, minha virilha! Uuuuuu...}
+{32091}{}{Eu... eu... ai...}
+{32092}{}{::choraminga::}
+{32093}{}{::vomita::}
+{32094}{}{Não... consigo... respirar...}
+{32095}{}{A dor, a dor...}
+#
+############################################
+# 32100 The Dragon
+############################################
+#
+#  running away
+#
+{32100}{}{Seu kung fu é melhor que o meu!}
+{32101}{}{Grande é o seu poder. Adeus.}
+{32102}{}{Aieee! O mal triunfa!}
+{32103}{}{Ah, não...}
+{32104}{}{Eu falhei.}
+{32105}{}{A desonra caiu sobre mim.}
+#
+# moving in to attack
+#
+{32120}{}{Sofro por ter que atacar você.}
+{32121}{}{Aconselho você a fugir.}
+{32122}{}{Só a covardia usa armas.}
+{32123}{}{Fuja enquanto pode.}
+{32124}{}{Prepare-se, malfeitor.}
+{32125}{}{Corra, e eu não vou machucar você.}
+{32126}{}{Se você insiste em lutar...}
+{32128}{}{Você acha que pode me derrotar?}
+#
+# attacking
+#
+{32140}{}{Haiiiiiiii-YA!}
+{32141}{}{Chop-socky!}
+{32142}{}{rooOOOooo!}
+{32143}{}{Hai!
+{32144}{}{Huh!}
+{32145}{}{Hai oooOOo!}
+{32146}{}{Hai - ah!}
+{32147}{}{Me mostra o que sabe!}
+{32148}{}{CARNE à mongol!}
+{32149}{}{Um chute no olho!}
+#
+# target being missed
+#
+{32160}{}{Só a covardia usa armas.}
+{32161}{}{Tem medo de encarar alguém que sabe lutar?}
+{32162}{}{Seu kung fu não serve aqui.}
+{32163}{}{Renda-se!}
+{32164}{}{Você chama isso de luta?}
+{32165}{}{Você se mexe que nem um iaque prenhe.}
+#
+############################################
+# 32200 Lo Pan
+############################################
+#
+#  running away
+#
+{32200}{}{Estou atrás de uma garota de olhos verdes... tchau!}
+{32201}{}{Sim senhor... o cheque está no correio.}
+{32202}{}{Acho que tenho um compromisso...}
+{32203}{}{Tá, você venceu!}
+{32204}{}{Desisto!}
+{32205}{}{Seu kung-fu é mais forte que o meu!}
+#
+# moving in to attack
+#
+{32220}{}{Raio! Trovão! Matem todos por mim!}
+{32221}{}{Seus poderes são fracos!}
+{32222}{}{Seu kung fu não pode me ferir!}
+{32223}{}{Sou invencível!}
+{32224}{}{Fuja, verme!}
+{32225}{}{O trovão rola na sua direção!}
+{32226}{}{Flutuar como borboleta!}
+{32228}{}{Ferroar como abelha!}
+#
+# attacking
+#
+{32240}{}{Quem é Jack Burton?}
+{32241}{}{É pedir demais que você morra?!}
+{32242}{}{Você pagou o que devia, Jack?}
+{32243}{}{Tem um problema na sua cara.}
+{32244}{}{O cheque está no CORREIO!}
+{32245}{}{O Inferno aguarda você!}
+{32246}{}{Manda lembranças aos seus ancestrais por mim!}
+{32247}{}{Sou imortal!}
+{32248}{}{Chop-suey!}
+{32249}{}{Hai-YA!}
+#
+# target being missed
+#
+{32260}{}{Estou me sentindo meio invencível!}
+{32261}{}{Manda seu melhor golpe.}
+{32262}{}{Eu aguento.}
+{32263}{}{Você não sabe mesmo lutar, né?}
+{32264}{}{Você chama isso de luta?}
+{32265}{}{::boceja::}
+#
+############################################
+# 32300 Chip
+############################################
+#
+#  running away
+#
+{32300}{}{Tenho mulher e filhos!}
+{32301}{}{Nãão... é meu aniversário!}
+{32302}{}{Ai... meu baço...}
+{32303}{}{De volta para o hospital!}
+{32304}{}{Preciso... proteger... o buraco do baço...}
+{32305}{}{Ah, meu fígado dolorido.}
+#
+# moving in to attack
+#
+{32320}{}{Não me faça usar a faca da trapaça.}
+{32321}{}{Vou te dar uma surra daquelas...}
+{32322}{}{Você come pedacinhos de merda no café da manhã?}
+{32323}{}{Vou chutar a porra do seu rabo.}
+{32324}{}{Vou te cortar!}
+{32325}{}{Acho que é só o que tenho a dizer.}
+#
+# attacking
+#
+{32340}{}{Bum!}
+{32341}{}{Arrebentei seu rabo!}
+{32342}{}{ISSO!}
+{32343}{}{Isso, meu bem, isso!}
+{32344}{}{Quer um pouco disto?}
+{32345}{}{Não se mexe assim!}
+{32346}{}{Shagadélico, bay-by!}
+{32347}{}{Ah, isso é a sua cara?}
+{32348}{}{Sua cara é pura feiura, hein?}
+#
+# target being missed
+#
+{32360}{}{Errou meu baço! Ha ha!}
+{32361}{}{Você é uma BOSTA!}
+{32362}{}{Ha ha! Eu arraso!}
+{32363}{}{Me dá um beijo, doçura.}
+{32364}{}{Hora de remar, meu bem.}
+{32365}{}{Vou te cortar!}
+#
+############################################
+ # 32400 Badger
+############################################
+#
+#  running away
+#
+{32400}{}{A cara! Não bate na cara!}
+{32401}{}{Meu cabelo já era, sua fera!}
+{32402}{}{Sua peste! Vou te enrabar por isso!}
+{32403}{}{Preciso de uma arma maior!}
+{32404}{}{Waaaaaaaaaaa!!!}
+{32405}{}{AAGGH!! Você atirou na minha bunda!!}
+#
+# moving in to attack
+#
+{32420}{}{Você vai desejar que seu pai tivesse tirado antes!}
+{32421}{}{Olha... você tem cara de bunda!}
+{32422}{}{Vamos ver o que você tem, cara de queijo de pinto.}
+{32423}{}{Abaixa e segura os tornozelos!}
+{32424}{}{Por Shane!!}
+{32425}{}{Vou tentar fazer isso doer o máximo possível.}
+{32426}{}{Se importa se eu quebrar seus joelhos primeiro?}
+{32428}{}{Vem, menininha. Mostra o que sabe.}
+#
+# attacking
+#
+{32440}{}{Espero que não vá precisar desse braço...}
+{32441}{}{Caramba, isso deve doer, hein?}
+{32442}{}{Uf-da!}
+{32443}{}{Adoro cheiro de sangue pela manhã...}
+{32444}{}{Nossa, você sangra que é uma beleza, hein?}
+ {32445}{}{::::arroto!:::::}
+{32446}{}{Você quebrou o negócio da camisa, cara!!!!}
+{32447}{}{Lavagem de chumbo quente saindo!!}
+{32448}{}{Engole essa!!}
+#
+# target being missed
+#
+{32460}{}{Você atira pior que minha mãe!}
+{32461}{}{Caramba, você é uma bosta!}
+{32462}{}{Volta para L.A., sua galinha covarde!}
+{32463}{}{Quer que eu não me mexa para você?}
+{32464}{}{:::brapp:::}
+{32465}{}{Ah, essa foi boa...}
+#
+############################################
+# 32500 Ryan
+############################################
+#
+#  running away
+#
+{32500}{}{Caramba, eu queria era lamber!}
+{32501}{}{La la la ... socorro!}
+{32502}{}{Ha ha AI!}
+{32503}{}{TA! TA! Tá tá tá tá tá!}
+{32504}{}{Ay caramba!}
+{32505}{}{Socoooorro!}
+#
+# moving in to attack
+#
+{32520}{}{Você não vai querer nada disto!}
+{32521}{}{Vem pegar!}
+{32522}{}{Quer um pouco disto? Hein? Hein?}
+{32523}{}{Vem! Vou te currar!}
+{32524}{}{Você já MORREU.}
+{32525}{}{Você acaba de abrir um barril inteiro de porrada.}
+{32526}{}{Tenho um pouco para você, ah, tenho.}
+#
+# attacking
+#
+{32540}{}{Tem que passar por essa merda na marra.}
+{32541}{}{::canta::}
+{32542}{}{Euuu... sempre vou amar VOCÊÊÊÊ}
+{32543}{}{Será que a gente não pode se dar bem?}
+{32544}{}{Você já MORREU.}
+{32545}{}{Abaixa um segundinho...}
+{32546}{}{Tenho um presente para você.}
+{32547}{}{Quer um pedaço de mim?}
+{32548}{}{Ele chuta... é gol!}
+{32549}{}{Que tal um carinho?}
+#
+# target being missed
+#
+{32560}{}{Isso mesmo!}
+{32561}{}{Isso MESMO!}
+{32562}{}{Ha ha ha!}
+{32563}{}{Você não melhora nunca?}
+{32564}{}{Nisto aqui ninguém toca!}
+{32565}{}{Ai! Ha ha... brincadeira.}
+#
+############################################
+# 32600 Shi Guards
+############################################
+#
+#  running away
+#
+{32600}{}{Aiee!}
+{32601}{}{Próxima fileira, avançar!}
+{32602}{}{Para trás!}
+{32603}{}{Fujam! Fujam!}
+{32604}{}{Fuja!}
+#
+# moving in to attack
+#
+{32620}{}{Prepare-se para a desonra.}
+{32621}{}{Os pilares do céu tremem...}
+{32622}{}{... as flechas envenenadas caem...}
+{32623}{}{Aí vem o Expresso da Costeleta.}
+{32624}{}{Nós avisamos...}
+{32625}{}{Um ex-gaijin saindo!}
+{32626}{}{Adeus, defunto.}
+#
+# attacking
+#
+{32640}{}{Uma coisa para você...}
+{32641}{}{... uma coisa para sua mãe...}
+{32642}{}{...uma coisa para seu pai...}
+{32643}{}{...uma coisa para sua irmã....}
+{32644}{}{... e uma coisa para seus ancestrais!}
+{32645}{}{Saia!}
+{32646}{}{Morre!}
+{32647}{}{Adeus!}
+{32648}{}{Deixe-me desonrar você!}
+{32649}{}{Sua presença me ofende.}
+#
+# target being missed
+#
+{32660}{}{Está tudo nos reflexos.}
+{32661}{}{Gaijin idiota!}
+{32662}{}{::suspira:: Quando vamos lutar com alguém BOM?}
+{32663}{}{Isto não vai acabar nunca?}
+{32664}{}{Quando você vai começar a me acertar?}
+{32665}{}{Isso já está cansando...}
+#
+############################################
+# 32700 Elron Hit Locations
+############################################
+#
+# target hit in head
+#
+{32700}{}{Minha cara! Minha cara!}
+{32701}{}{Pai das Estrelas! Cure-me!}
+{32702}{}{Ai! Preciso de gelo na cabeça}
+#
+# target hit in left arm
+#
+{32710}{}{Ai, meu braço}
+{32711}{}{Ai!}
+{32712}{}{Você quebrou meu braço!}
+#
+# target hit in right arm
+#
+{32720}{}{Ai, meu braço}
+{32721}{}{Buááá!}
+{32722}{}{Por Elron! Meu braço!}
+#
+# target hit in torso
+#
+{32730}{}{Ai! Isso doeu mesmo!}
+{32731}{}{Acho que vou desmaiar}
+{32732}{}{Ui!}
+{32733}{}{Pai das Estrelas! Ajude-me!}
+{32734}{}{Isso doeu!}
+{32735}{}{Me deixa em paz!}
+{32736}{}{Ahhh, que dor!}
+#
+# target hit in right leg
+#
+{32760}{}{Ai, minha perna!}
+{32761}{}{Meu joelho!}
+{32762}{}{Ai!}
+#
+# target hit in left leg
+#
+{32770}{}{Ai, minha tíbia!}
+{32771}{}{Meu joelho!}
+{32772}{}{Aaaarrrrggghhh!}
+#
+# target hit in eyes
+#
+{32780}{}{Ai!! Meus olhos!}
+{32781}{}{Minha cara! Meus olhos! Arrrrgh!}
+{32782}{}{Meus olhos!}
+#
+# target hit in groin
+#
+{32790}{}{Uuuuuuu, minha virilha! Uuuuuu...}
+{32791}{}{Aaai... Arde!}
+{32792}{}{Urp!}
+{32793}{}{::ofega::}
+{32794}{}{Não... consigo... respirar...}
+{32795}{}{ainda bem... que eu já era... estéril...}
+#
+############################################
+# 32800 Elron Guards
+############################################
+#
+#  running away
+#
+{32800}{}{Pai das Estrelas! Ajude-nos!}
+{32801}{}{Meus anódinos!}
+{32802}{}{Quero viver para ver Quetzel!}
+{32803}{}{Iiik!}
+{32804}{}{Salvem nossas celebridades!}
+{32805}{}{OZ-9! Ajude-nos!}
+#
+# moving in to attack
+#
+{32820}{}{Vou "ajustar" você com tanta força...}
+{32821}{}{Vou ficar tão feliz quando deixarmos sua laia para trás...}
+{32822}{}{Pena que você não vai ver o futuro.}
+{32823}{}{Jamais desafie o Pai das Estrelas.}
+{32824}{}{Elron vai fulminar você!}
+{32825}{}{Somos a vingança do Pai das Estrelas!}
+{32826}{}{Morte aos não iniciados!}
+{32828}{}{Pense nisto como um zeta-scan diferente.}
+#
+# attacking
+#
+{32840}{}{Você tem energia suja!}
+{32841}{}{Pelo Pai das Estrelas!}
+{32842}{}{Por Elron!}
+{32843}{}{Por Quetzel!}
+{32844}{}{Por OZ-9!}
+{32845}{}{Morra, ser imundo!}
+{32846}{}{Não macule nosso santuário!}
+{32847}{}{Isto é por OZ-9!}
+#
+# target being missed
+#
+{32860}{}{Sua energia está desalinhada.}
+{32861}{}{Se você fosse um de nós, teria me acertado.}
+{32862}{}{Você tem energia suja.}
+{32863}{}{Não bata em quem crê de verdade!}
+{32864}{}{Isso vai reiniciar seus anódinos!}
+{32865}{}{Ser impuro!}
+#
+############################################
+# 32900 Ron Cruz/Nikki Goldman
+############################################
+#
+#  running away
+#
+{32900}{}{Faço cinema, sou uma estrela!}
+{32901}{}{Celebridade passando!}
+{32902}{}{Isso não está no roteiro!}
+{32903}{}{Pai das Estrelas! Socorro!}
+{32904}{}{Mas eu sou famoso!}
+#
+############################################
+# 33000 OZ-9
+############################################
+#
+#  running away
+#
+{33000}{}{Pai das Estrelas! Ajude-me!}
+{33001}{}{Não! Eu não!}
+{33002}{}{Por favor, mate outra pessoa!}
+{33003}{}{Não me mate! Eu sou OZ-9!}
+{33004}{}{Guardas! Socorro!}
+{33005}{}{Você não pode me matar! Tenho importância demais!}
+#
+# moving in to attack
+#
+{33020}{}{Você podia ter sido um de nós.}
+{33021}{}{Gente burra sempre se volta contra quem é melhor.}
+{33022}{}{Sua impureza reluz!}
+{33023}{}{Se ao menos você tivesse feito os juramentos...}
+{33024}{}{O Pai das Estrelas vai derrubar você.}
+{33025}{}{Você nunca vai ver o planeta Quetzel.}
+{33026}{}{Você trai a evolução da humanidade.}
+{33028}{}{Ser indigno e impuro.}
+#
+# attacking
+#
+{33040}{}{Meu toque vai purificar você!}
+{33041}{}{Vou fulminar você!}
+{33042}{}{Em nome de Elron!}
+{33043}{}{Pela glória do Pai das Estrelas!}
+{33044}{}{Sinta a ira de Elron!}
+{33045}{}{Isto vai otimizar você!}
+#
+# target being missed
+#
+{33060}{}{O Pai das Estrelas me salva!}
+{33061}{}{Elron me protege!}
+{33062}{}{Seus anódinos estão entupidos!}
+{33063}{}{Sua energia não presta.}
+{33064}{}{Você não sabe se concentrar?}
+#
+############################################
+# 33100 OZ-7
+############################################
+#
+#  running away
+#
+{33100}{}{Pai das Estrelas! Ajude-me!}
+{33101}{}{Eu preferia estar em Quetzel!}
+{33102}{}{Eu não! Não me mate!}
+{33103}{}{Eu só cumpro ordens!}
+{33104}{}{Não sou eu quem decide!}
+{33105}{}{Não sou eu quem você quer!}
+#
+# moving in to attack
+#
+{33120}{}{Eu preferia não fazer isto...}
+{33121}{}{Tem certeza de que não prefere desistir?}
+{33122}{}{A gente pode se entender, não pode?}
+{33123}{}{Se OZ-9 diz que você não presta, então não presta.}
+{33124}{}{Pela... hã... glória de Elron!}
+{33125}{}{Brigar faz mal para os anódinos...}
+{33126}{}{Não levo jeito para essa coisa de ameaçar.}
+{33128}{}{Peço desculpas se eu for machucar você.}
+#
+# attacking
+#
+{33140}{}{Cuidado!}
+{33141}{}{::aperta os olhos e ataca::}
+{33142}{}{Aí vem outro ataque...}
+{33143}{}{Se você simplesmente fugisse, eu não precisaria fazer isto.}
+{33144}{}{Vai! Sai daqui!}
+{33145}{}{Xô! Xô!}
+{33146}{}{Parem de brigar!}
+{33147}{}{Ooooolá, pessoal!}
+{33148}{}{Você cheira a flores.}
+{33149}{}{A gente pode se entender!}
+#
+# target being missed
+#
+{33160}{}{Por que você está tentando me machucar?}
+{33161}{}{O que foi que eu te fiz?}
+{33162}{}{A gente não precisa brigar, sabia?}
+{33163}{}{Não quero machucar você!}
+{33164}{}{Não quero que você me machuque!}
+{33165}{}{Dá para resolver isto como gente grande?}
+
+############################################
+# 33200 Punk Hit Locations
+############################################
+#
+# target hit in head
+#
+{33200}{}{Acho que você quebrou meu queixo!}
+{33201}{}{Minha maçã do rosto!}
+{33202}{}{Vai ficar uma cicatriz feia.}
+#
+# target hit in left arm
+#
+{33210}{}{A mão de escrever!}
+{33211}{}{Meu cotovelo!}
+{33212}{}{Ei! Olha lá!}
+#
+# target hit in right arm
+#
+{33220}{}{Ahhh! Aiee! Ahh!}
+{33221}{}{Buááá!}
+{33222}{}{Ai! Minha ulna!!}
+#
+# target hit in torso
+#
+{33230}{}{Acho que você acertou meu rim!}
+{33231}{}{Meu plexo solar!}
+{33232}{}{::arfando::}
+{33233}{}{Uuuf!}
+{33234}{}{Você não precisa fazer isto...}
+{33235}{}{Tá, essa doeu.}
+{33236}{}{Ohhh... aiiii}
+#
+# target hit in right leg
+#
+{33260}{}{Minha fíbula!}
+{33261}{}{Meu joelho!}
+{33262}{}{Ai!}
+#
+# target hit in left leg
+#
+{33270}{}{Oooh, meu fêmur!}
+{33271}{}{Meu joelho!}
+{33272}{}{Vou mancar depois dessa..}
+#
+# target hit in eyes
+#
+{33280}{}{Acho que você descolou minha retina!}
+{33281}{}{Meu humor aquoso! Meu humor vítreo!}
+{33282}{}{Não enxergo! Não enxergo!}
+#
+# target hit in groin
+#
+{33290}{}{Isso... isso... dói...}
+{33291}{}{Mamãe...}
+{33292}{}{::choraminga::}
+{33293}{}{Santa mãe de DEUS!}
+{33294}{}{Hmmm. Ai. Hmmm.}
+{33295}{}{Acho que agora vou entrar em choque.}
+#
+####################################################################################
+#
+# 36000        Special Encounters (Randoms)
+#
+#                   36000 Kaga (Hit Locations)
+#                   36100 Kaga (Combat Messages - Area 1)
+#                   36200 Kaga (Combat Messages - Area 2)
+#                   36300 Kaga (Combat Messages - Area 3)
+#                   36400 Kaga (Combat Messages - Area 4)
+#                   36500 Kaga (Combat Messages - Area 5)
+#                   36600 Super Mutant (Master Army) - Hit Locations
+#                   36700 Super Mutant (Master Army) - Combat Messages
+#                   36800 Bounty Hunters - Combat Messages
+#
+####################################################################################
+#
+############################################
+# 36000 Kaga (Hit Locations)
+############################################
+#
+# target hit in head
+#
+{36000}{}{Deus! Essa pegou na cabeça!}
+{36001}{}{Ai! Minha cabeça!}
+{36002}{}{Uf! A cabeça de Kaga está pegando fogo!}
+#
+# target hit in left arm
+#
+{36010}{}{Minha mão!}
+{36011}{}{Ai! Ainda bem que uso a mão direita}
+{36012}{}{Ai!!}
+#
+# target hit in right arm
+#
+{36020}{}{Ai, meu braço}
+{36021}{}{Você quebrou meu braço!}
+{36022}{}{Você vai se arrepender disso!}
+#
+# target hit in torso
+#
+{36030}{}{(Hunf!)}
+{36031}{}{Foi só de raspão!}
+{36032}{}{Grrr!}
+{36033}{}{Você vai se arrepender disso!}
+{36034}{}{Melhor você parar enquanto está ganhando!}
+{36035}{}{Bom tiro. Minha vez}
+#
+# target hit in right leg
+#
+{36060}{}{Ai, minha perna}
+{36061}{}{Você vai pagar por isso!}
+{36062}{}{Ah! MINHA PERNA!}
+#
+# target hit in left leg
+#
+{36070}{}{Minha perna!}
+{36071}{}{Unh! Mirando meio baixo, hein?}
+{36072}{}{Você não estava tentando acertar minha perna, estava!?!}
+#
+# target hit in eyes
+#
+{36080}{}{Sangue maldito nos meus olhos!}
+{36081}{}{Meu olho! Você vai pagar por isso!}
+{36082}{}{Desgraça!}
+#
+# target hit in groin
+#
+{36090}{}{Oooooo, pausa, preciso pegar uma coisa}
+{36091}{}{Ooo! Kaga precisa aprender esse golpe...}
+{36092}{}{Urg! Petey! Tudo bem aí embaixo?}
+{36093}{}{Isso... chiiiiado... doeu!}
+{36094}{}{Urp!}
+{36095}{}{Arf!}
+#
+############################################
+# 36100 Kaga (Combat Messages) Area 1
+# Check for pre attack floats See Kaga.doc
+############################################
+#
+#  running away
+#
+{36100}{}{Vamos nos encontrar de novo!}
+{36101}{}{Eu volto...}
+{36102}{}{Nunca me derrotaram antes!}
+{36103}{}{Vou dedicar minha vida a caçar você!}
+{36104}{}{Você ainda vai ouvir falar de mim!}
+{36105}{}{Você vai pagar por isso, depois!}
+#
+# moving in to attack
+#
+{36120}{}{O título de Alma Escolhida devia ser meu!}
+{36121}{}{Arroyo vai se arrepender de ter me expulsado}
+{36122}{}{Vou ter minha vingança contra VOCÊ!}
+{36123}{}{Kaga vai mandar você para a próxima vida}
+{36124}{}{Mais uma Alma Escolhida para matar!}
+#
+# attacking
+#
+{36140}{}{A mamãe não está aqui para ajudar você}
+{36141}{}{Vou curtir isso}
+{36142}{}{Oooo, essa deve doer!}
+{36143}{}{Vou levar sua cabeça para o Ancião}
+{36144}{}{Vou comer seu fígado!}
+{36145}{}{Tomara que você não morra tão depressa quanto o resto}
+{36146}{}{Mais uma Alma Escolhida para matar!}
+{36147}{}{Morre!}
+{36148}{}{Grita para mim}
+#
+# target being missed
+#
+{36160}{}{Você não pode me ferir!}
+{36161}{}{Os espíritos me protegem.}
+{36162}{}{Tomara que esse não tenha sido seu melhor tiro.}
+{36163}{}{Bwahaha. Kaga nem precisou se abaixar!}
+{36164}{}{Não dá para matar o que não se acerta!}
+{36165}{}{Devagar demais!}
+#
+############################################
+# 36200 Kaga (Combat Messages) Area 2
+# Check for pre attack floats See Kaga.doc
+############################################
+#
+#  running away
+#
+{36200}{}{Vamos nos encontrar de novo!}
+{36201}{}{Eu volto...}
+{36202}{}{Você não pode matar o Grande Kaga!}
+{36203}{}{Sorte sua! Kaga tem assunto em outro lugar}
+{36204}{}{Você e Kaga vão se encontrar de novo}
+{36205}{}{Você vai pagar por isso, depois!}
+#
+# moving in to attack
+#
+{36220}{}{Depois de matar você, vou queimar Arroyo até o chão!}
+{36221}{}{Todos devem me temer}
+{36222}{}{Kaga vai ficar com sua cabeça como troféu}
+{36223}{}{Renda-se, e dou a você uma morte rápida}
+#
+# attacking
+#
+{36240}{}{Sinta a ira de Kaga!}
+{36241}{}{Nem adianta gritar por piedade...}
+{36242}{}{Vou curtir isso}
+{36243}{}{Oooo, Kaga sentiu essa daqui}
+{36244}{}{Vou levar sua cabeça para o Ancião}
+{36245}{}{Vou arrancar seu coração com uma colher!}
+{36246}{}{Tomara que você não morra tão depressa quanto o resto}
+{36247}{}{Mais uma Alma Escolhida para matar!}
+{36248}{}{Morre!}
+{36249}{}{Grita para mim}
+#
+# target being missed
+#
+{36260}{}{Você não pode me ferir!}
+{36261}{}{Os espíritos me protegem.}
+{36262}{}{Tomara que esse não tenha sido seu melhor tiro.}
+{36263}{}{Bwahaha. Kaga nem precisou se abaixar!}
+{36264}{}{Não dá para matar o que não se acerta!}
+{36265}{}{Devagar demais!}
+#
+############################################
+# 36300 Kaga (Combat Messages) Area 3
+# Check for pre attack floats See Kaga.doc
+############################################
+#
+#  running away
+#
+{36300}{}{Isto está virando mau costume}
+{36301}{}{Kaga precisa treinar mais}
+{36302}{}{Eu volto. Blá-blá-blá vou matar você}
+{36303}{}{Sorte sua! Kaga tem assunto em outro lugar}
+{36304}{}{Você e Kaga vão se encontrar de novo}
+{36305}{}{Você vai pagar por isso, depois!}
+#
+# moving in to attack
+#
+{36320}{}{Kaga e a Alma Escolhida se encontram de novo}
+{36321}{}{Vamos acabar com isto}
+{36322}{}{Você vai se arrepender de ter ouvido o nome Kaga!}
+{36323}{}{Minhas habilidades aumentaram desde nosso último encontro}
+#
+# attacking
+#
+{36340}{}{Sinta a ira de Kaga!}
+{36341}{}{Vou curtir isso}
+{36342}{}{Oooo, Kaga sentiu essa daqui}
+{36343}{}{Vou levar sua cabeça para o Ancião}
+{36344}{}{Vou arrancar seu coração com uma colher!}
+{36345}{}{Tomara que você não morra tão depressa quanto o resto}
+{36346}{}{Mais uma Alma Escolhida para matar!}
+{36347}{}{Morre!}
+{36348}{}{Grita para mim}
+#
+# target being missed
+#
+{36360}{}{Você não pode me ferir!}
+{36361}{}{Os espíritos me protegem.}
+{36362}{}{Tomara que esse não tenha sido seu melhor tiro.}
+{36363}{}{Bwahaha. Kaga nem precisou se abaixar!}
+{36364}{}{Não dá para matar o que não se acerta!}
+{36365}{}{Devagar demais!}
+#
+############################################
+# 36400 Kaga (Combat Messages) Area 4
+# Check for pre attack floats See Kaga.doc
+############################################
+#
+#  running away
+#
+{36400}{}{Isto está virando mau costume}
+{36401}{}{Kaga precisa treinar mais}
+{36402}{}{Esta não é a última vez que você vê Kaga}
+{36403}{}{Sorte sua! Kaga tem assunto em outro lugar}
+{36404}{}{Você e Kaga vão se encontrar de novo}
+{36405}{}{Você vai pagar por isso, depois!}
+#
+# moving in to attack
+#
+{36420}{}{A Alma Escolhida nunca vai voltar para Arroyo!}
+{36421}{}{Kaga vai esmagar você!}
+{36422}{}{Kaga não teme ninguém!}
+{36423}{}{Deixe Kaga ensinar os golpes novos que aprendeu}
+#
+# attacking
+#
+{36440}{}{Sinta a ira de Kaga!}
+{36441}{}{Fique parado para Kaga fazer boa mira}
+{36442}{}{Vou curtir isso}
+{36443}{}{Oooo, Kaga sentiu essa daqui}
+{36444}{}{Vou levar sua cabeça para o Ancião}
+{36445}{}{Vou arrancar seu coração com uma colher!}
+{36446}{}{Tomara que você não morra tão depressa quanto o resto}
+{36447}{}{Mais uma Alma Escolhida para matar!}
+{36448}{}{Morre!}
+{36449}{}{Grita para mim}
+#
+# target being missed
+#
+{36460}{}{Você não pode me ferir!}
+{36461}{}{Os espíritos me protegem.}
+{36462}{}{Tomara que esse não tenha sido seu melhor tiro.}
+{36463}{}{Bwahaha. Kaga nem precisou se abaixar!}
+{36464}{}{Não dá para matar o que não se acerta!}
+{36465}{}{Devagar demais!}
+#
+############################################
+# 36500 Kaga (Combat Messages) Area 5
+# Check for pre attack floats See Kaga.doc
+############################################
+#
+#  running away
+#
+{36500}{}{}
+{36501}{}{}
+{36502}{}{}
+{36503}{}{}
+{36504}{}{}
+{36505}{}{}
+#
+# moving in to attack
+#
+{36520}{}{Kaga está pronto para você agora}
+{36521}{}{Você não é páreo para Kaga}
+{36522}{}{Kaga vai mandar você para a próxima vida}
+{36523}{}{Kaga vai sentir sua falta}
+#
+# attacking
+#
+{36540}{}{Sinta a ira de Kaga!}
+{36541}{}{Kaga vai ficar famoso por ter matado você}
+{36542}{}{Vou curtir isso}
+{36543}{}{Oooo, Kaga sentiu essa daqui}
+{36544}{}{Vou levar sua cabeça para o Ancião}
+{36545}{}{Acaba aqui, Alma Escolhida}
+{36546}{}{Kaga tem que matar você agora}
+{36547}{}{Morre!}
+{36548}{}{Grita para mim}
+#
+# target being missed
+#
+{36560}{}{Você não pode me ferir!}
+{36561}{}{Os espíritos me protegem.}
+{36562}{}{Tomara que esse não tenha sido seu melhor tiro.}
+{36563}{}{Bwahaha. Kaga nem precisou se abaixar!}
+{36564}{}{Não dá para matar o que não se acerta!}
+{36565}{}{Devagar demais!}
+#
+#
+############################################
+# 36600 Super Mutant (Master Army) - Hit Locations
+############################################
+#
+# target hit in head
+#
+{36600}{}{Ahhhgh! Minha cara!}
+{36601}{}{Minha cara! Você vai sofrer!}
+{36602}{}{Ahhhgh! Te faço em pedacinhos!}
+#
+# target hit in left arm
+#
+{36610}{}{Ahhhgh!}
+{36611}{}{Ai! Você quase machuca Escolhido!}
+{36612}{}{Ahhhgh! Quebro seu pescoço por isso!}
+#
+# target hit in right arm
+#
+{36620}{}{Ahhhgh!}
+{36621}{}{Ai! Você quase machuca Escolhido!}
+{36622}{}{Ahhhgh! Quebro seu pescoço por isso!}
+#
+# target hit in torso
+#
+{36630}{}{Uf!}
+{36631}{}{Grrr!}
+{36632}{}{Eu te mato por isso!}
+{36633}{}{Você não me machuca quando morrer!}
+{36634}{}{Eu rio do seu ataque fraco!}
+{36635}{}{Oh!}
+{36636}{}{Vou te mergulhar!}
+{36637}{}{Grrr! Você me dá raiva}
+{36638}{}{Agh!}
+{36639}{}{Vou devolver esta dor para você!}
+{36640}{}{Uf!}
+{36641}{}{Ui!}
+{36642}{}{Hmm, você pode dar trabalho}
+{36643}{}{Grrr! Mal posso esperar sua morte}
+{36644}{}{Você pode me ferir, mas não pode vencer!}
+{36645}{}{Ai! Não foi boa ideia me machucar}
+#
+# target hit in right leg
+#
+{36660}{}{Ahhhgh! Minha perna}
+{36661}{}{Você chama isso de dor? Eu rio!}
+{36662}{}{Ahhhgh! Quebro seu pescoço por isso!}
+#
+# target hit in left leg
+#
+{36670}{}{Ahhhgh! Minha perna}
+{36671}{}{Você chama isso de dor? Eu rio!}
+{36672}{}{Ahhhgh! Vou quebrar seu pescoço por isso!}
+#
+# target hit in eyes
+#
+{36680}{}{Ahhhgh! Humano miserável! Não enxergo!}
+{36681}{}{Ahhhgh! Dor! O que você fez!}
+{36682}{}{Ahhhgh! Vou te torturar muitos dias!}
+#
+# target hit in groin
+#
+{36690}{}{Isso é fraqueza humana!}
+{36691}{}{Você chama isso de dor? Eu rio!}
+{36692}{}{Humano tem cabeça oca!}
+{36693}{}{Por que me ataca aí?}
+{36694}{}{Vou te machucar por muitas horas}
+{36695}{}{Por que me ataca aí?}
+#
+############################################
+# 36600 Super Mutant (Master Army) - Combat Messages
+############################################
+#
+#  running away
+#
+{36700}{}{Fuja!}
+{36701}{}{Você não vai me matar!}
+{36702}{}{Eu volto!}
+{36703}{}{Meus amigos te pegam para mim!}
+{36704}{}{Você paga por isso -- depois!}
+{36705}{}{Somos os Escolhidos! Você morre depois!}
+#
+# moving in to attack
+#
+{36720}{}{Sua morte chega!}
+{36721}{}{Quem incomoda Escolhidos não incomoda mais ninguém!}
+{36722}{}{Armas humanas não podem me ferir!}
+{36723}{}{Você vai sofrer, sofrer muito!}
+{36724}{}{Quando luto, eu mato!}
+{36725}{}{Quem é burro a ponto de nos dar raiva?}
+{36726}{}{Vejo inimigos para destruir!}
+{36727}{}{Você vai sofrer, sofrer muito!}
+#
+# attacking
+#
+{36740}{}{Agora você morre}
+{36741}{}{Ninguém te salva agora!}
+{36742}{}{Me mostre sua dor!}
+{36743}{}{Agora você morre de morte ardente!}
+{36744}{}{Morra, humano idiota!}
+{36745}{}{Agora você morre gritando}
+{36746}{}{Sofra!}
+{36747}{}{Agora eu te esmago}
+{36748}{}{Você não pode lutar contra os Escolhidos!}
+{36749}{}{Sofra, humano!}
+#
+# target being missed
+#
+{36760}{}{Por que você resiste?}
+{36761}{}{Isso é o melhor que humanos fazem!}
+{36762}{}{Você não tem poder!}
+{36763}{}{Você me faz rir muito!}
+{36764}{}{Isso foi um ataque?}
+{36765}{}{Nós somos os Escolhidos!}
+#
+####################################################################################
+#
+#                    Party Members
+#
+####################################################################################
+#
+#                     Notes
+#
+#                     00-09 Hit in Head
+#                     10-19 Hit in Left Arm
+#                     20-29 Hit in Right Arm
+#                     30-59 Hit in Torso (Generic Non-Called Shot Hit)
+#                     60-69 Hit in Right Leg
+#                     70-79 Hit in Left Leg
+#                     80-89 Hit in Eyes
+#                     90-99 Hit in Groin
+#                     00-19 Running Away
+#                     20-39 Moving in to Attack
+#                     40-59 Attacking
+#                     60-79 Target being Missed
+#
+#                     40000 Sulik *
+#                     40400 Vic
+#                     40800 MacRae *
+#                     41200 Lenny *
+#                     41600 Marcus *
+#                     42000 Myron *
+#                     42400 Davin
+#                     42800 Miria
+#                     43200 Laddie
+#                     43600 Cyberdog
+#                     44000 Robo-Brain (Idiot/Chimp) *
+#                     44400 Robo-Brain (Human/Cybernetic) *
+#                     44800 Goris **
+#
+####################################################################################
+#
+############################################
+# 44800 Goris
+############################################
+#
+# target hit in head
+#
+{44800}{}{Tenho a cabeça dura, mas ainda assim doeu.}
+{44801}{}{Estou com uma dor de cabeça dos diabos.}
+{44802}{}{Umph. Na cabeça não!}
+{44803}{}{Também sei acertar cabeças, sabia?}
+{44804}{}{Arrrgh! Que tontura...}
+#
+# target hit in left arm
+#
+{44810}{}{Vou te matar com o outro braço.}
+{44811}{}{Não preciso dos dois braços para acabar com seu dia!}
+{44812}{}{Eu nem uso esse braço mesmo.}
+{44813}{}{Ai! Uma tipoia cairia bem aqui.}
+{44814}{}{Um braço já foi, falta o outro!}
+ #
+# target hit in right arm
+#
+{44820}{}{Ei, esse é meu braço de briga!}
+{44821}{}{Droga, como esse braço dói!}
+{44822}{}{Dou conta da sua laia com um braço só.}
+{44823}{}{Braço direito... arrgh!}
+{44824}{}{Você acerta meu braço. Eu arranco o seu!}
+#
+# target hit in torso
+#
+{44830}{}{Umph... não... consigo... respirar.}
+{44831}{}{Fiquei com umas costelas a menos depois dessa.}
+{44832}{}{Ai! Odeio tiro na barriga.}
+{44833}{}{Arrgghh! Dor no peito!}
+{44834}{}{Plexo solar... caramba, como dói!}
+{44835}{}{Isto é uma briga ou você só quer chamar minha atenção?}
+{44836}{}{Me avisa se era para doer. Eu choro por você.}
+{44837}{}{Foi a mamãe que te ensinou a brigar?}
+{44838}{}{Ah, que dor (boceja). Por favor, não me machuque mais.}
+{44839}{}{Você chama isso de golpe? Deixa eu mostrar como se faz!}
+{44840}{}{Vou chutar seu rabo por essa.}
+{44841}{}{Uau! Ardeu um pouquinho.}
+{44842}{}{Saí do Refúgio para isto!?}
+{44843}{}{Vou precisar de férias.}
+{44844}{}{Aiiiii! Isso dói!}
+{44845}{}{Isso nem doeu}
+{44846}{}{Cadê um stimpak quando se precisa?}
+{44847}{}{Assim que eu voltar a me mexer, você já era}
+{44848}{}{Sou imune à dor!}
+{44849}{}{Vou dançar o monster mash na sua cara!}
+#
+# target hit in right leg
+#
+{44860}{}{Que ótimo. Vou ser o único Destroçador lá em casa que manca.}
+{44861}{}{Ai! Minha perna...}
+{44862}{}{Você vai pagar com a perna pelo que fez com a minha.}
+{44863}{}{Vou sentir falta dessa perna...}
+{44864}{}{Não preciso de duas pernas para te matar.}
+#
+# target hit in left leg
+#
+{44870}{}{Que ótimo. Uma perna ruim.}
+{44871}{}{Droga! A perna...}
+{44872}{}{A perna não... já ando mal do jeito que está.}
+{44873}{}{Você aleija minha perna, eu aleijo a sua.}
+{44874}{}{Arrggh! Como dói esse joelho!}
+#
+# target hit in eyes
+#
+{44880}{}{Não enxergo!}
+{44881}{}{Os olhos não!}
+{44882}{}{Sangue... nos olhos... não enxergo.}
+{44883}{}{Não te vejo, mas sinto seu cheiro.}
+{44884}{}{Vou precisar de óculos depois dessa!}
+#
+# target hit in groin
+#
+{44890}{}{Na virilha é muita covardia!}
+{44891}{}{Nada de golpe... abaixo... da cintura!}
+{44892}{}{Isso é jogo sujo. Que tal eu te acertar no saco?}
+{44893}{}{ODEIO golpe na virilha! Unngh...}
+{44894}{}{Golpe no saco... ainda bem que não sou humano!}
+#
+#  running away
+#
+{44900}{}{Hora de vazar!}
+{44901}{}{Vou embora!}
+{44902}{}{Recuar!}
+{44903}{}{Para trás!}
+{44904}{}{Fui!}
+{44905}{}{Pés, não me falhem agora!}
+{44906}{}{Sai da frente, estou indo!}
+{44907}{}{Não estou recuando, isto é uma retirada estratégica.}
+{44908}{}{Chega dessa merda!}
+{44909}{}{Tenho que sair daqui!}
+#
+# moving in to attack
+#
+{44920}{}{Vem cá para eu te acertar!}
+{44921}{}{Agora ninguém tira você de mim!}
+{44922}{}{É você ou eu... e eu voto em você!}
+{44923}{}{O enterro é seu!}
+{44924}{}{Vem pegar!}
+{44925}{}{Prepare-se para o seu fim!}
+{44926}{}{Melhor dar adeus à sua bunda enquanto pode.}
+{44927}{}{Vou te pintar de vermelho!}
+{44928}{}{É hora da festa!}
+{44929}{}{Estou entrando!}
+{44930}{}{Te vejo na linha de frente!}
+{44931}{}{Hora de dar um toque em alguém!}
+{44932}{}{Avançar e aniquilar!}
+{44933}{}{Vou cair em cima de você que nem feiura em humano!}
+{44934}{}{Hora do corpo a corpo!}
+{44935}{}{Chegando bem pertinho.}
+{44936}{}{Durão chegando!}
+{44937}{}{Lá vou eu!}
+{44938}{}{Alvo travado e em rota!}
+{44939}{}{Vem tempestade aí!}
+#
+# attacking
+#
+{44940}{}{Vou te machucar... muito!}
+{44941}{}{Isto vai doer muito mais em você do que em mim!}
+{44942}{}{Faça com os outros antes que façam com você!}
+{44943}{}{Se alguma parte sua ainda não dói, é a próxima!}
+{44944}{}{Esporte de contato. Adoro!}
+{44945}{}{Me diz seu nome para eu avisar a família.}
+{44946}{}{Fui eu que botei a destruição no Destroçador!}
+{44947}{}{É melhor dar do que receber!}
+{44948}{}{Espero que você esteja gostando tanto quanto eu!}
+{44949}{}{Doeu? Se não, da próxima bato mais forte.}
+{44950}{}{Tem gente sangrando feio por aqui!}
+{44951}{}{Um stimpak não vai dar conta quando eu terminar.}
+{44952}{}{Espero que você tenha plano de saúde. Vai precisar.}
+{44953}{}{Rasga aqui, rasga ali, rasga rasga em todo canto...}
+{44954}{}{Não quero saber quem começou, eu vou terminar!}
+{44955}{}{Adoro o som de carne rasgando, você não?}
+{44956}{}{Só estou aquecendo, o melhor vem depois.}
+{44957}{}{Só afiando minhas garras.}
+{44958}{}{Opa! Espero que não precisasse disso!}
+{44959}{}{Se você cair e ficar aí, eu vou embora!}
+#
+# target being missed
+#
+{44960}{}{Dá para parar de se mexer para eu acertar?}
+{44961}{}{Óculos. Preciso ver isso de arranjar uns óculos.}
+{44962}{}{Não ri. Quando eu acertar, vai doer!}
+{44963}{}{Arrg! Grng! Ghrr! Thpt! (palavrões de Destroçador)}
+{44964}{}{Acho que não devo fazer carreira na pancadaria.}
+{44965}{}{Como é que eu erro um troço do seu tamanho!}
+{44966}{}{Assim que eu pegar a distância, você vai se ver comigo.}
+{44967}{}{Sua pestinha ágil, hein.}
+{44968}{}{Ainda bem que minha mãe não me viu fazer isso.}
+{44969}{}{Por que estou batendo ali se você está aqui?}
+{44970}{}{Que vergonha. Por favor, não conta para ninguém.}
+{44971}{}{Isso me deixa MUITO puto!}
+{44972}{}{Tá. Errei! Pode acontecer com qualquer um!}
+{44973}{}{Na próxima eu te pego.}
+{44974}{}{Que elegância, hein!}
+{44975}{}{Isso foi um belo exemplo de como errar o alvo!}
+{44976}{}{Estou começando a achar que não levo jeito para isto.}
+{44977}{}{Arrggh! Não acredito que errei!}
+{44978}{}{Abanei o ar nessa, abanei sim!}
+{44979}{}{Eu errei você ou o quê!}
+#

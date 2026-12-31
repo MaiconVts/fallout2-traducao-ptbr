@@ -1,0 +1,246 @@
+0. QUICK LOOK (NORMAL)
+{100}{}{Você vê um caça-níquel.}
+1. QUICK LOOK (HIGH-ROLLER)
+{101}{}{Você vê um caça-níquel reluzente.}
+
+0. LOOK (NORMAL)
+{150}{}{Você vê um caça-níquel. Você jura que ele está te olhando pelo canto do olho.}
+{151}{}{Você vê um caça-níquel. A armação brilhante e a alavanca dourada cintilam sedutoras sob as luzes de New Reno.}
+{152}{}{Você vê um caça-níquel reluzente. É para quem aposta alto... a aposta mínima é de }
+{153}{}{ fichas.}
+{154}{}{Você vê um caça-níquel reluzente.}
+
+2. FLOAT DIALOGUE (PLAYER = DRUNK OR HIGH) (WTG)
+{160}{}{*Vem jogar um pouquinho comigo, cowboy.*}
+{161}{}{*Olá, marujo.*}
+{162}{}{*Põe uma ficha, puxa a alavanca. Eu vou ser boazinha.*}
+{163}{}{*Tique... Taque... Tiiiiique...*}
+{164}{}{*Ei, coisa linda. Vem jogar um pouquinho comigo.*}
+{165}{}{*Olá, coisa linda.*}
+{166}{}{*Ora, mas você não é uma coisinha linda? Por que não vem jogar comigo?*}
+
+3. FLOAT DIALOGUE (NORMAL) (WTG)
+{175}{}{*Ding*}
+{176}{}{*Bing*}
+{177}{}{*Catchiiim*}
+{178}{}{*Zzzzzzz*}
+{179}{}{*Trim-lim-lim*}
+{180}{}{*Dinguiri-ding*}
+
+4. RETARD (WTG)
+{185}{}{Você vê uma estranha caixa de metal dourado com três olhos e um braço. É uma das coisas mais bonitas que você já viu.}
+{186}{}{Mim }
+{187}{}{ quem vucê}
+{188}{}{Mim saudade MÃE. }
+{189}{}{ saudade ARR-YO. Mim quer ir casa}
+{190}{}{Apertar a mão dela}
+{191}{}{vucê um mutante estranho}
+{192}{}{Louvado o Refúgio! Louvado o Refúgio!}
+{193}{}{Vucê é chip de água?}
+{194}{}{Sair andando, procurar outras coisas brilhantes}
+{195}{}{Sair.}
+
+5.  RETARD TALKS TO SLOT MACHINE (4, 5)
+{205}{}{A estranha e bonita caixa de metal dourado com três olhos e um braço não responde.}
+{206}{}{MIM }
+{207}{}{ ME RESPONDE}
+{208}{}{Apertar a mão dela}
+{209}{}{Mim filho de Habitante do Refúgio Vucê falar com mim AGORA}
+{210}{}{vucê um mutante estranho}
+{211}{}{Vucê é chip de água?}
+{212}{}{Sair andando, procurar outras coisas brilhantes}
+{213}{}{Sair.}
+
+6.  RETARD PULLS HANDLE (4, 5)
+{220}{}{Você agarra o braço dela e sacode calorosamente. Ao fazer isso, ouve-se um *bzzzzzzz,* e a caixa fala! "Por favor... insira... dinheiro."}
+{221}{}{Aiiiiii! Robô! Robô! Correeeee}
+{222}{}{Sair.}
+
+7.  NO MONEY (WTG, 9)
+{225}{}{Você não tem dinheiro suficiente para jogar no caça-níquel e amaldiçoa a própria pobreza. Quem sabe outra hora...}
+{226}{}{Sair.}
+
+8.  PLAY. . . ? (WTG, 14, 15)
+{230}{}{Você vê um caça-níquel. A armação brilhante e a alavanca dourada cintilam sedutoras sob as luzes de New Reno. A fenda das moedas te chama, e você sente o rosto corar de expectativa.}
+{231}{}{(Sua mão treme ao pegar as fichas. A máquina continua sussurrando para você.) *Vem, docinho... isso... vem agora... não me provoca...*}
+{232}{}{(Sua mão treme ao pegar as fichas. A máquina continua sussurrando para você.) *Vem, meu bem... isso... pega na alavanca... segura firme... vem agora...*}
+{233}{}{Você tem }
+{234}{}{ ficha no seu nome. Arriscar tudo?}
+{235}{}{Você tem }
+{236}{}{ fichas. Apostar }
+{237}{}{ ficha?}
+{238}{}{Apostar }
+{239}{}{ fichas?}
+{240}{}{Encerrar a noite.}
+{241}{}{Encerrar o dia.}
+
+9.  LOOOOOOSER (8)
+{245}{}{Os rolos giram e... não dá nada.}
+{246}{}{NADA. NADA! Você ouve a máquina rindo e perde a cabeça... os seguranças têm que arrancar você dela aos berros.}
+{247}{}{(A máquina dá uma risadinha.) *Já consegui o que queria dessa relação. Foi mal, meu bem. Cuidado pra porta do cassino não bater na sua bunda na saída. Ha ha ha ha ha ha.*}
+{248}{}{Agora restam }
+{249}{}{ fichas. Correr atrás do prejuízo e continuar jogando?}
+{250}{}{Restam }
+{251}{}{ ficha. Arriscar tudo?}
+{252}{}{Você está sem um tostão. Hora de encerrar a noite.}
+{253}{}{Você está sem um tostão. Hora de encerrar o dia.}
+{254}{}{Encerrar a noite.}
+{255}{}{Encerrar o dia.}
+
+10.  WIN x1 (8)
+{260}{}{Três adagas. Você empata.}
+{261}{}{(A máquina continua sussurrando para você.) *Vem, docinho... acontece com todo mundo pelo menos uma vez... tenta de novo... por favor...*}
+{262}{}{(A máquina continua sussurrando para você.) *Vem, meu bem... tenta de novo... pega na alavanca... segura firme... vem agora...*}
+{263}{}{Você ainda tem }
+{264}{}{ ficha. Continuar jogando?}
+{265}{}{Agora você ainda tem }
+{266}{}{ fichas. Continuar jogando?}
+{267}{}{Encerrar a noite.}
+{268}{}{Encerrar o dia.}
+
+11.  WIN x2 (8)
+{275}{}{Três balas! Você dobra o dinheiro!}
+{276}{}{(A máquina solta um suspiro de prazer.) *Isso, docinho... continua puxando a alavanca... mais rápido, mais forte, mais rápido... vem agora...*}
+{277}{}{(A máquina solta um gemido de prazer.) *Isso, meu bem... continua puxando a alavanca... mais rápido, mais forte, mais rápido... vem agora...*}
+{278}{}{Agora você tem }
+{279}{}{ fichas! Continuar jogando?}
+{280}{}{Encerrar a noite.}
+{281}{}{Encerrar o dia.}
+
+12.  WIN x3 (8)
+{290}{}{Três granadas! Caramba! Você triplica o dinheiro!}
+{291}{}{(A máquina dá gritinhos de prazer enquanto as fichas tilintam na bandeja.) *Aiiiiiiiii! Isso, docinho! Ai meu Deus, sim! Sim! Sim, de novo! Mais rápido! Mais forte! Tá esperando o quê?! De novo!*}
+{292}{}{(A máquina grunhe de prazer enquanto as fichas tilintam na bandeja.) *Annnnngh! Isso, meu bem! Quem é o seu paizinho?! Quem é o seu paizinho?!! Faz de novo! Puxa com mais força desta vez! Mais forte!*}
+{293}{}{Fazer a dancinha da vitória, rebolando e jogando os braços pro alto, depois respirar fundo e continuar jogando.}
+{294}{}{Vamos, granadas! Neném precisa de sapato novo! (Continuar jogando.)}
+{295}{}{Agora você tem }
+{296}{}{ fichas. Continuar jogando?}
+{297}{}{Encerrar a noite.}
+{298}{}{Encerrar o dia.}
+
+13. DRUNK, HIGH OR OTHERWISE FUCKED UP (WTG)
+{305}{}{(Você vê um caça-níquel. A armação brilhante e a alavanca dourada cintilam sedutoras sob as luzes de New Reno. A fenda das moedas te chama, e você sente o rosto corar de expectativa. Enquanto você encara a máquina, uma das três janelas pisca para você. Da fenda sai uma voz rouca.) *Ora, mas olha só! Olááá, docinho. Vai mostrar pra uma garota o que é diversão?*}
+{306}{}{(Você vê um caça-níquel. A armação forte e robusta e a alavanca dourada brilham como um deus do sol sob as luzes de New Reno. A fenda das moedas te chama sedutora, e você sente as coxas arderem de expectativa. Enquanto você encara a máquina, de repente uma voz masculina grave sussurra pela fenda.) *Nunca vi uma mulher bonita como você por aqui, moça. Quer arriscar a sorte?*}
+{307}{}{::Se beliscar::}
+{308}{}{Ahn... oi?}
+{309}{}{::Respirar fundo e sair andando.::}
+
+14. DRUNK CONVERSATION 1 (13)
+{315}{}{*Ainda estou aqui, moça bonita.* (O caça-níquel baixa a voz.) *Olha, vamos lá... quer fazer uma aposta?*}
+{316}{}{*Ainda tô aqui, docinho.* (O caça-níquel baixa a voz.) *Você é um homão, sabia? Vem agora... quer enfiar umas fichas nesta velha aqui?*}
+{317}{}{Queeeem É vucêê?}
+{318}{}{Claaaro quieu vô apossstá em vucê}
+{319}{}{Acho melhor eu ir embora antes que enfie em você alguma coisa de que me arrependa.}
+{320}{}{::Respirar fundo e sair andando.::}
+
+15. DRUNK 2 (14)
+{325}{}{*Sou o seu homem ideal.* (O caça-níquel te dá uma piscadela.) *Me dá umas fichas, e eu te dou prazer como homem NENHUM já deu.*}
+{326}{}{*Sou a sua mulher ideal, docinho. Só quero um pouquinho de atenção. Pode ajudar essa pobre velhinha aqui? Vai, só uma ficha ou duas?*}
+{327}{}{A gente não pode sssó converssá}
+{328}{}{Claaaro quieu vô apossstá em vucê}
+{329}{}{Acho melhor eu ir embora antes que enfie em você alguma coisa de que me arrependa.}
+{330}{}{::Respirar fundo e sair andando.::}
+
+16. DRUNK 3 (15)
+{335}{}{*Claro que pode, meu bem, claro que pode.* (O caça-níquel faz cara de compaixão.) *O que está afligindo essa cabecinha linda?*}
+{336}{}{*Claro que pode, docinho, claro que pode.* (O caça-níquel faz cara de compaixão.) *O que está te afligindo, bonitão?*}
+{337}{}{Mim saudade MÃE e saudade ARROYO e mim... num acha G.E.C.K. e... *snif*}
+{338}{}{Mim saudade MÃE e Arroyo foi ATACADO e mim... num sabe onde tão... e... *snif*}
+{339}{}{Mim precisa consertá navio grande... e mim num sabe COMO... e mi-mi-minha Mãe SUMIU e... *snif*}
+{340}{}{Terminei o jogo... i agora tô só andano por aí i... tô com medo de qui ACABÔ tudo i... *snif*}
+{341}{}{É qui o Fhallowt dois num dá suporte à minha placa 3D Fxxxx i eu gastei tanta *grana* nela i *snif*}
+{342}{}{Tentei fazê um bom persssonagem mas acho qui gastei os ponto tudo *errado*... i agora tô com um persssonagem de merrrda... i... *snif*}
+{343}{}{tô conversano cum um caça-níquel, tô bem na pior}
+{344}{}{::Respirar fundo e sair andando.::}
+
+17. DRUNK 4 (16)
+{350}{}{*Pronto, pronto... não esquenta mais essa cabecinha linda... deixa que eu cuido de tudo. Vem, encosta a cabeça em mim. Isso. Bota tudo pra fora.*}
+{351}{}{*Pronto, pronto... não se aflige mais, docinho... deixa que eu cuido de tudo. Vem, encosta essa cabeça bonita em mim. Isso. Bota tudo pra fora.*}
+{352}{}{Valeu, caça-níquel *snif* vucê é o melhó}
+{353}{}{Vucê é a ÚNICA pessoa LEGAL qui encontrei até agora todo mundo é tão maaau i tentô me MACHUCÁ i pegá minha grana i... *snif*}
+{354}{}{::Respirar fundo e sair andando.::}
+
+18. DRUNK 5 (17)
+{360}{}{(Você encosta a cabeça cansada na máquina.)}
+{361}{}{*Você vai ficar bem, meu bem? Não me sinto bem deixando você ir embora desse jeito, sem companhia.*}
+{362}{}{*Você vai ficar bem, docinho? Não me sinto bem deixando você ir embora desse jeito, sem companhia.*}
+{363}{}{Vô ficá bem... valeu por converssá comigo, caça-níquel eu te aaaamo}
+
+19. DRUNK 6 (18)
+{370}{}{(Uma lágrima parece se formar numa das janelas.)}
+{371}{}{*Você é a única heroína que a gente tem neste mundinho de desgraçados e ladrões, }
+{372}{}{. Se cuida, ouviu, meu bem?* (Vira o rosto.) *É melhor você ir antes que eu comece a perder a pose.*}
+{373}{}{*Você é o único herói que a gente tem neste mundinho de desgraçados e ladrões, }
+{374}{}{. Se... se... cuida, ouviu, docinho?* (Vira o rosto.) *É melhor você ir antes que eu caia no choro.*}
+{375}{}{Tchaaaau}
+
+20.  PLAY, HIGH-ROLLING MACHINE. . . ? (WTG, 14, 15, 21, 22, 23, 24)
+{380}{}{Você vê um caça-níquel para apostas altas - a aposta mínima é de }
+{381}{}{ fichas. A armação reluzente e a alavanca dourada cintilam sedutoras sob as luzes de New Reno. A fenda das moedas te chama, e você sente o rosto corar de expectativa.}
+{382}{}{(Sua mão treme ao pegar as fichas. A máquina continua sussurrando para você.) *Vem, docinho... isso... vem agora... não me provoca...*}
+{383}{}{(Sua mão treme ao pegar as fichas. A máquina continua sussurrando para você.) *Vem, meu bem... isso... pega na alavanca... segura firme... vem agora...*}
+{384}{}{Restam }
+{385}{}{ fichas. Arriscar tudo?}
+{386}{}{Você tem }
+{387}{}{ fichas. Apostar }
+{388}{}{ fichas?}
+{389}{}{Apostar }
+{390}{}{ fichas?}
+{391}{}{Encerrar a noite.}
+{392}{}{Encerrar o dia.}
+
+21.  LOOOOOOSER, HIGH-ROLLING (20)
+{400}{}{Os rolos giram e... não dá nada.}
+{401}{}{NADA. NADA! Você ouve a máquina rindo e perde a cabeça... os seguranças têm que arrancar você dela aos berros.)}
+{402}{}{(A máquina dá uma risadinha.) *Já consegui o que queria dessa relação. Foi mal, meu bem. Cuidado pra porta do cassino não bater na sua bunda na saída. Ha ha ha ha ha ha.*}
+{403}{}{Agora restam }
+{404}{}{ fichas. Correr atrás do prejuízo e continuar jogando?}
+{405}{}{Restam }
+{406}{}{ fichas. Arriscar tudo?}
+{407}{}{Você não tem mais como bancar o jogo. Hora de encerrar a noite.}
+{408}{}{Você não tem mais como bancar o jogo. Hora de encerrar o dia.}
+{409}{}{Encerrar a noite.}
+{410}{}{Encerrar o dia.}
+
+22.  WIN x1, HIGH-ROLLING (20)
+{415}{}{Três bombas... você empata.}
+{416}{}{(A máquina continua sussurrando para você.) *Vem, docinho... acontece com todo mundo pelo menos uma vez... tenta de novo... por favor...*}
+{417}{}{(A máquina continua sussurrando para você.) *Vem, meu bem... tenta de novo... pega na alavanca... segura firme... vem agora...*}
+{418}{}{Você ainda tem }
+{419}{}{ fichas. Continuar jogando?}
+{420}{}{Encerrar a noite.}
+{421}{}{Encerrar o dia.}
+
+23.  WIN x2, HIGH-ROLLING (20)
+{425}{}{Três ogivas nucleares! Você dobra o dinheiro!}
+{426}{}{(A máquina solta um suspiro de prazer.) *Isso, docinho... continua puxando a alavanca... mais rápido, mais forte, mais rápido... vem agora...*}
+{427}{}{(A máquina solta um gemido de prazer.) *Isso, meu bem... continua puxando a alavanca... mais rápido, mais forte, mais rápido... vem agora...*}
+{428}{}{Agora você tem }
+{429}{}{ fichas! Continuar jogando?}
+{430}{}{Encerrar a noite.}
+{431}{}{Encerrar o dia.}
+
+24.  WIN x3, HIGH-ROLLING (8)
+{435}{}{Três cogumelos atômicos! Você triplica o dinheiro!}
+{436}{}{(A máquina dá gritinhos de prazer enquanto as fichas tilintam na bandeja.) *Aiiiiiii! Isso, docinho! Ai meu Deus, sim! Sim! Sim, de novo! Mais rápido! Mais forte! Tá esperando o quê?! De novo!*}
+{437}{}{(A máquina grunhe de prazer enquanto as fichas tilintam na bandeja.) *Annnnngh! Isso, meu bem! Quem é o seu paizinho?! Quem é o seu paizinho?!! Faz de novo! Puxa com mais força desta vez! Mais forte!*}
+{438}{}{Fazer a dancinha da vitória, rebolando e jogando os braços pro alto, depois respirar fundo e continuar jogando.}
+{439}{}{Vamos, cogumelos atômicos! Neném precisa de sapato novo! (Continuar jogando.)}
+{440}{}{Agora você tem }
+{441}{}{ fichas. Continuar jogando?}
+{442}{}{Encerrar a noite.}
+{443}{}{Encerrar o dia.}
+
+# use gambling skill on table, the +1 is for high roller tables
+# critical failures
+{1000}{}{As chances não parecem lá muito certas.}
+{1001}{}{As chances parecem certas.}
+# failures
+{1005}{}{Não dá para avaliar as chances com certeza.}
+{1006}{}{As chances parecem mais ou menos certas.}
+# success
+{1010}{}{As chances parecem boas.}
+{1011}{}{As chances não parecem boas.}
+# critical success
+{1015}{}{As chances parecem boas.}
+{1016}{}{As chances não parecem boas.}

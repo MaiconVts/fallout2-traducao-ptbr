@@ -1,0 +1,929 @@
+{
+ "arquivo": "DIALOG/FCOZ7.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a cowled Hubologist. Somehow, this one seems different.",
+   "pt": "Você vê um hubologista encapuzado. De algum modo, este parece diferente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see AHS-7, the second in command.",
+   "pt": "Você vê AHS-7, o segundo no comando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a cowled Hubologist.",
+   "pt": "Você vê um hubologista encapuzado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Guards! An oppressive! Strike it down!",
+   "pt": "Guardas! Alguém opressor! Abatam!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You. State your business.",
+   "pt": "Você. Diga o que quer."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Aaagh! Nu! Nee!",
+   "pt": "Aaagh! Nu! Nii!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I have a letter for AHS-9 from the Enlightened One in NCR.",
+   "pt": "Tenho uma carta para AHS-9, da Iluminada na NRC."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm here to speak to Crocket about some armor.",
+   "pt": "Vim falar com o Crocket sobre uma armadura."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'd like to look around.",
+   "pt": "Eu queria dar uma olhada."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm interested in potentially joining your group.",
+   "pt": "Talvez eu queira entrar para o seu grupo."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I've come to kill you all.",
+   "pt": "Vim matar todos vocês."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Ah, poor child. Would you like to be aligned?",
+   "pt": "Ah, pobre criança. Gostaria de passar pelo alinhamento?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "'Es!",
+   "pt": "Xim!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No!",
+   "pt": "Não!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Poor child. Already aligned, yet unable to articulate. Go on in.",
+   "pt": "Pobre criança. Já passou pelo alinhamento, mas não consegue articular. Pode entrar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "'Ank yu!",
+   "pt": "Valeuu!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Go in and find Juan and Vikki. They can help you. Good luck, child.",
+   "pt": "Entre e procure o Juan e a Vikki. Eles podem ajudar. Boa sorte, criança."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "'Ank yu!",
+   "pt": "Valeuu!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "::his voice hardens:: Then I see no reason you should be admitted here. Good day.",
+   "pt": "::a voz dele endurece:: Então não vejo motivo para admitir você aqui. Passar bem."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "'Ey!",
+   "pt": "Ei!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Very well. Be quick, though - he's a busy, busy man.",
+   "pt": "Muito bem. Mas seja rápido - ele é um homem muito, muito ocupado."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "This is not a place that is open for random tours. Good day.",
+   "pt": "Este não é um lugar aberto a passeios. Passar bem."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Excellent! Go in, go in. Speak to Juan Cruz and Vikki Goldman - they're celebrities, you know, but they'll talk to YOU.",
+   "pt": "Excelente! Entre, entre. Fale com o Juan Cruz e a Vikki Goldman - são celebridades, sabe, mas vão falar com VOCÊ."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Who are they?",
+   "pt": "Quem são eles?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Ooh! Celebrities!",
+   "pt": "Uau! Celebridades!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I am AHS-7, the second in command of this facility.  Before you ask: AHS stands for Aligned Hub Seeker, which means that I have cleared seven levels of neurodynes from my spirit. This means that I am more enlightened and closer to the hub of the Great Wheel than you. And this means that you will tell me what you want here. Now.",
+   "pt": "Eu sou AHS-7, o segundo no comando desta instalação.  Antes que você pergunte: AHS significa Aligned Hub Seeker, Buscador Alinhado do Hub, o que quer dizer que eliminei sete níveis de neurodinas do meu espírito. Isso significa que sou mais iluminado e estou mais perto do cubo da Grande Roda do que você. E isso significa que você vai me dizer o que quer aqui. Agora."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I have a letter for AHS-9 from the Enlightened One in NCR.",
+   "pt": "Tenho uma carta para AHS-9, da Iluminada na NRC."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I'm here to speak to Crocket about some armor.",
+   "pt": "Vim falar com o Crocket sobre uma armadura."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'd like to look around.",
+   "pt": "Eu queria dar uma olhada."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'm interested in potentially joining your group.",
+   "pt": "Talvez eu queira entrar para o seu grupo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I've come to kill you all.",
+   "pt": "Vim matar todos vocês."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "They're stars from New Reno. They heard the truth behind our gospel and came to cleanse their neurodynes.",
+   "pt": "São estrelas de New Reno. Ouviram a verdade por trás do nosso evangelho e vieram limpar as neurodinas deles."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Where do I find them?",
+   "pt": "Onde os encontro?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Well, forget it. I'm out of here.",
+   "pt": "Bom, esquece. Vou embora daqui."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You can find them in the prayer room, showing all our new recruits and the raw meat just how rewarding it is to be a Hubologist.",
+   "pt": "Você vai achar os dois na sala de oração, mostrando a todos os nossos novos recrutas e à carne crua como é gratificante ser hubologista."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Well, let me at 'em!",
+   "pt": "Bom, deixa eu chegar neles!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I'll be the judge of that. Let's get the show on the road.",
+   "pt": "Isso eu é que vou julgar. Vamos botar o show na estrada."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Forget it. I'm out of here.",
+   "pt": "Esquece. Vou embora daqui."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "So now you've spoken to Juan and Vikki. Are you interested in joining our friends in the search for enlightenment to the Great Wheel?",
+   "pt": "Então agora você já falou com o Juan e a Vikki. Quer se juntar aos nossos amigos na busca pela iluminação rumo à Grande Roda?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Oh yes. Yes yes yes.",
+   "pt": "Ah, sim. Sim, sim, sim."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Not right now. Can I get back to  you?",
+   "pt": "Agora não. Posso responder depois?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I don't think it's my bag. Sorry.",
+   "pt": "Acho que não é a minha praia. Foi mal."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Hell no. Your crazy cult deserves to be torched down to the ground.",
+   "pt": "Nem a pau. A sua seita de malucos merece ser queimada até o chão."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "::he smiles:: You won't regret this. You may have the run of the compound. Oh... you're a person who knows how to use a weapon. Would you care to use yours in the service of the Great Wheel?",
+   "pt": "::ele sorri:: Você não vai se arrepender. Pode circular à vontade pelo complexo. Ah... você é alguém que sabe usar uma arma. Gostaria de usar a sua a serviço da Grande Roda?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Maybe later.",
+   "pt": "Talvez mais tarde."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Do not wait too long before returning with a reply. Your neurodynes will be filled with more and more pollution until we can begin the cleansing process.",
+   "pt": "Não demore demais para voltar com uma resposta. Suas neurodinas vão se encher de cada vez mais poluição até que possamos começar o processo de limpeza."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "I changed my mind. I'll join.",
+   "pt": "Mudei de ideia. Vou entrar."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You got it. Talk to you later.",
+   "pt": "Pode deixar. Falo com você depois."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You may leave this compound safely, traveler, but I would recommend not returning. If you do not travel with us, then you work against us - and I would hate to see you hurt.",
+   "pt": "Você pode deixar este complexo em segurança, viajante, mas eu recomendaria não voltar. Quem não viaja conosco trabalha contra nós - e eu detestaria ver você sofrer."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Thanks for the concern. See you.",
+   "pt": "Valeu pela preocupação. Até."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I don't think I'd be the one hurt. So long.",
+   "pt": "Não acho que seja eu quem vai sofrer. Até."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Torch us? TORCH US? GUARDS! KILL THE UNBELIEVER!",
+   "pt": "Queimar a gente? QUEIMAR A GENTE? GUARDAS! MATEM A CRIATURA INCRÉDULA!"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "So. You have now had time to reconsider your decision. Will you join us?",
+   "pt": "Então. Você já teve tempo de reconsiderar a sua decisão. Vai se juntar a nós?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I still need more time.",
+   "pt": "Ainda preciso de mais tempo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You do not have more time. Make your choice, meat.",
+   "pt": "Você não tem mais tempo. Faça a sua escolha, carne."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Fine, I'll join.",
+   "pt": "Tá, vou entrar."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Forget it. I don't like strong-arm tactics.",
+   "pt": "Esquece. Não gosto de táticas de intimidação."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "The oppressive Shi have been contesting our power and wreaking havoc among our brethren with their neurodyne-influencing ways. We believe that if their Emperor is killed, they will see the error of their ways. Will you kill the Emperor?",
+   "pt": "Os opressores Shi andam contestando o nosso poder e causando estragos entre os nossos irmãos com o seu jeito de influenciar neurodinas. Acreditamos que, se o Imperador deles for morto, vão enxergar o erro que cometem. Você vai matar o Imperador?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Yeah, I'll do it.",
+   "pt": "Tá, eu faço isso."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "No, the Shi have never done anything to me.",
+   "pt": "Não, os Shi nunca me fizeram nada."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Perhaps you will reconsider. Let me know if you do. Now, is there anything the Hub can provide for you, recruit?",
+   "pt": "Talvez você reconsidere. Avise se for o caso. Agora, há algo que o Hub possa lhe fornecer, recruta?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Yes, I have some questions.",
+   "pt": "Sim, tenho umas perguntas."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "No, not right now, thanks.",
+   "pt": "Não, agora não, valeu."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Have you thought on aiding us in our struggle against the oppresive Shi? The Star Father will bless you if you take part in our crusade.",
+   "pt": "Já pensou em nos ajudar na nossa luta contra os opressores Shi? O Pai das Estrelas vai abençoar você se participar da nossa cruzada."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I still am not sure I want to do it.",
+   "pt": "Ainda não sei se quero fazer isso."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I'll do it.",
+   "pt": "Eu faço."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Perhaps I can ease your troubled soul. What do you need?",
+   "pt": "Talvez eu possa aliviar a sua alma atribulada. Do que você precisa?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Where can I get fuel for the Poseidon tanker?",
+   "pt": "Onde consigo combustível para o petroleiro da Poseidon?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Where can I find the meaning of all the terms you use?",
+   "pt": "Onde encontro o significado de todos os termos que vocês usam?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "When does the ship take off?",
+   "pt": "Quando a nave decola?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Where is Crocket?",
+   "pt": "Onde está o Crocket?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Nothing, thanks. Bye.",
+   "pt": "Nada, valeu. Tchau."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Let us know when you have completed your task.",
+   "pt": "Avise quando tiver concluído a sua tarefa."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Will do. I have more questions.",
+   "pt": "Pode deixar. Tenho mais perguntas."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Sure thing. Bye.",
+   "pt": "Claro. Tchau."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Have you removed the Emperor's oppressive stain from this material existence?",
+   "pt": "Você já removeu a mancha opressora do Imperador desta existência material?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Not yet.",
+   "pt": "Ainda não."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Yes, AHS-7. He is dead.",
+   "pt": "Sim, AHS-7. Ele morreu."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "The de facto leader of the Tanker vagrants is a piece of anti-therapeutic raw meat named Badger. With his death, they will come to understand our position. Will you remove him?",
+   "pt": "O líder de fato dos vagabundos do petroleiro é um pedaço de carne crua antiterapêutica chamado Badger. Com a morte dele, vão acabar entendendo a nossa posição. Você vai removê-lo?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I'll do it.",
+   "pt": "Eu faço."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "He hasn't done me any harm. I'd rather not.",
+   "pt": "Ele não me fez mal nenhum. Prefiro não fazer."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "So... have you reconsidered whether you would remove this \"Badger\"?",
+   "pt": "Então... você reconsiderou se vai remover esse tal de \"Badger\"?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "I'll do it.",
+   "pt": "Eu faço."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I'd still rather not.",
+   "pt": "Ainda prefiro não fazer."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Have you removed this \"Badger\"?",
+   "pt": "Você já removeu esse tal de \"Badger\"?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Not yet.",
+   "pt": "Ainda não."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Yes. He's gone.",
+   "pt": "Sim. Já era."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "His people shall embrace the Hub! All will be well! You have performed a great service!",
+   "pt": "O povo dele há de abraçar o Hub! Tudo ficará bem! Você prestou um grande serviço!"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Thanks! I have more questions.",
+   "pt": "Valeu! Tenho mais perguntas."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "I do it all for the Wheel. Farewell.",
+   "pt": "Faço tudo pela Roda. Adeus."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Actually, now I'm going to kill you too.",
+   "pt": "Na verdade, agora vou matar você também."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Now that the ship is filled with fuel, we await only the word of AHS-9 the Great and Terrible to achieve liftoff.",
+   "pt": "Agora que a nave está cheia de combustível, só esperamos a palavra de AHS-9, o Grande e Terrível, para decolar."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Sure we will. I have some questions.",
+   "pt": "Claro que sim. Tenho umas perguntas."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Aside from the precious fuel we need to launch ourselves into the bosom of our starry brethren on the planet Quetzel, I can't think of a place. Perhaps the Shi?",
+   "pt": "Fora o precioso combustível de que precisamos para nos lançar ao seio dos nossos irmãos estelares no planeta Quetzel, não me ocorre nenhum lugar. Talvez os Shi?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Huh. I have more questions.",
+   "pt": "Hum. Tenho mais perguntas."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Yeah, maybe.",
+   "pt": "É, talvez."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I understand the Shi have a massive tank of fuel. Maybe you can steal it from them.",
+   "pt": "Pelo que sei, os Shi têm um tanque de combustível enorme. Talvez você possa roubar deles."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "That's an idea. I have more questions.",
+   "pt": "É uma ideia. Tenho mais perguntas."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Maybe. Thanks.",
+   "pt": "Talvez. Valeu."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Simply use the holodisc Juan and Vikki provided to you and check out the Glossary.",
+   "pt": "Basta usar o holodisco que o Juan e a Vikki lhe deram e consultar o Glossário."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Thanks. More questions?",
+   "pt": "Valeu. Mais perguntas?"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "When AHS-9 receives his vision from the Hub, we will leave, and join him in celestial glory!",
+   "pt": "Quando AHS-9 receber sua visão do Hub, partiremos e nos uniremos a ele na glória celestial!"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Yeah, praise the Wheel or whatever. I have more questions.",
+   "pt": "É, louvada seja a Roda, ou sei lá. Tenho mais perguntas."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Most informative. Thanks.",
+   "pt": "Muito esclarecedor. Valeu."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "He's usually in his lab, working on ways to perfect our bodies and our spirits.",
+   "pt": "Ele costuma ficar no laboratório, trabalhando em formas de aperfeiçoar os nossos corpos e espíritos."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Thanks. I wanted to ask something else.",
+   "pt": "Valeu. Eu queria perguntar outra coisa."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Before you can truly be one of us, we must perform an initial zeta scan - an alignment. Are you prepared for your scan?",
+   "pt": "Antes que você possa ser de fato um dos nossos, temos que fazer uma varredura zeta inicial - um alinhamento. Está tudo pronto para a sua varredura?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "No! No scan!",
+   "pt": "Não! Nada de varredura!"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Sure. Let's do it.",
+   "pt": "Claro. Vamos lá."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Without a scan, you cannot join us. Are you sure you wish to refuse?",
+   "pt": "Sem a varredura, você não pode se juntar a nós. Tem certeza de que quer recusar?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Absolutely sure. I don't want to be monkeyed with by your machines.",
+   "pt": "Certeza absoluta. Não quero as suas máquinas mexendo comigo."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Oh, all right. Scan me.",
+   "pt": "Ah, está bem. Pode fazer a varredura."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "We have eliminated some of your dirtiest neurodynes. You are now rated as AHS-1. Are you ready to join our noble cause?",
+   "pt": "Eliminamos algumas das suas neurodinas mais sujas. Agora a sua classificação é AHS-1. Quer se juntar à nossa nobre causa?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Oh yes.",
+   "pt": "Ah, sim."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Nope. Don't want to now.",
+   "pt": "Não. Agora não quero mais."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Lesson 1: Here we have eternity. Over here is where Quetzel is. [points at something] And here is where we are. [points at something] Now all we have to do is walk really far to get there.",
+   "pt": "Lição 1: Aqui temos a eternidade. Aqui é onde fica Quetzel. [aponta para alguma coisa] E aqui é onde nós estamos. [aponta para alguma coisa] Agora só precisamos andar muito para chegar lá."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Man, we're going to need a lot of shoes.",
+   "pt": "Cara, vamos precisar de muito sapato."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Can I still think about it?",
+   "pt": "Posso pensar mais um pouco?"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "You again? What?",
+   "pt": "Você de novo? O que foi?"
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Is there anything else you need me to do?",
+   "pt": "Você precisa que eu faça mais alguma coisa?"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "You are not wanted here. Please leave now.",
+   "pt": "A sua presença não é desejada aqui. Saia agora, por favor."
+  }
+ ]
+}

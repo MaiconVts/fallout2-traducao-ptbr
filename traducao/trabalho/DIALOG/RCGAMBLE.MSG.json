@@ -1,0 +1,383 @@
+{
+ "arquivo": "DIALOG/RCGAMBLE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a gambler.",
+   "pt": "Você vê um apostador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a gambler hoping to make some money.",
+   "pt": "Você vê um apostador na esperança de ganhar uma grana."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a nervously excited person gambling.",
+   "pt": "Você vê uma pessoa jogando, numa empolgação nervosa."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Come on, baby needs new shoes.",
+   "pt": "Vamos lá, o neném precisa de sapato novo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Yeah, that's the ticket!",
+   "pt": "É, é disso que eu tô falando!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Shit!",
+   "pt": "Merda!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Why me?",
+   "pt": "Por que eu?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Can anyone spare me some change?",
+   "pt": "Alguém me arruma um trocado?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I've got a sure thing this time.",
+   "pt": "Dessa vez é certeza."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "My system always works.",
+   "pt": "O meu sistema sempre funciona."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "This system stinks!",
+   "pt": "Esse sistema é uma droga!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "This game is rigged!",
+   "pt": "Esse jogo é marmelada!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm the luckiest person alive!",
+   "pt": "Sou a pessoa mais sortuda do mundo!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What did I do to deserve this?",
+   "pt": "O que eu fiz pra merecer isso?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Crap!",
+   "pt": "Que bosta!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Yeee-haaaawww!",
+   "pt": "Iiiiiá-ruuuuuu!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Yippeeee!",
+   "pt": "Iupiiiiii!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I've never seen anyone get that lucky before.",
+   "pt": "Nunca vi ninguém ter tanta sorte."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "That *seems* too good to be true.",
+   "pt": "Isso *parece* bom demais pra ser verdade."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You better not win again.",
+   "pt": "É melhor não ganhar de novo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What's the house limit?",
+   "pt": "Qual é o limite da casa?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "House rules really say that?",
+   "pt": "As regras da casa dizem isso mesmo?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Yeah, you betcha.",
+   "pt": "É, pode apostar."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Let it ride.",
+   "pt": "Deixa rolar."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'm going to double-up next time.",
+   "pt": "Na próxima eu dobro."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Go baby, go baby…",
+   "pt": "Vai, neném, vai, neném..."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "There goes my house.",
+   "pt": "Lá se vai a minha casa."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "There goes my land.",
+   "pt": "Lá se vão as minhas terras."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I just need a little more credit.",
+   "pt": "Só preciso de mais um crédito."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "My luck's about to change; I can feel it.",
+   "pt": "A minha sorte tá pra virar; tô sentindo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Where's my lucky gecko-foot when I need it?",
+   "pt": "Cadê o meu pé de lagartixa da sorte quando preciso dele?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Back off, bub.",
+   "pt": "Chega pra lá, chefia."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Hey, don't jinx me.",
+   "pt": "Ei, não me agoura."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Are you giving me the evil eye?",
+   "pt": "Tá me botando olho gordo?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Hey, you're good luck.",
+   "pt": "Ei, você dá sorte."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Can I pat your head for luck?",
+   "pt": "Posso fazer um cafuné na sua cabeça pra dar sorte?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Blow on these dice, will ya pal?",
+   "pt": "Sopra nesses dados, vai, chefia?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Play or blow.",
+   "pt": "Joga ou cai fora."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "This isn't a spectator sport, pal.",
+   "pt": "Isso não é esporte pra assistir, chefia."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I hope you don't change the odds.",
+   "pt": "Espero que você não mude as chances."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "This table's unlucky.",
+   "pt": "Essa mesa dá azar."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "This table's lucky.",
+   "pt": "Essa mesa dá sorte."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Just a few more bucks and I'm going to walk away. I mean it this time.",
+   "pt": "Só mais uns trocados e eu paro. Dessa vez é sério."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Don't crowd me here.",
+   "pt": "Não me aperta."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Did you see that?",
+   "pt": "Viu isso?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I just can't believe that luck.",
+   "pt": "Não dá pra acreditar numa sorte dessas."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Nice game, isn't it?",
+   "pt": "Que jogo bacana, hein?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I feel lucky today.",
+   "pt": "Hoje eu tô com sorte."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "This time's going to be different.",
+   "pt": "Dessa vez vai ser diferente."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Didn't know you folks were much for games of chance.",
+   "pt": "Não sabia que o seu povo era de jogo de azar."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "It's all skill, I tell ya.",
+   "pt": "É pura habilidade, eu garanto."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Stand back and watch it happen.",
+   "pt": "Se afasta e vê acontecer."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "We're going to break the bank here, I just know it.",
+   "pt": "A gente vai quebrar a banca, eu sei."
+  }
+ ]
+}

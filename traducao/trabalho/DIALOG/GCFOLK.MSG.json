@@ -1,0 +1,922 @@
+{
+ "arquivo": "DIALOG/GCFOLK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see someone whose skin has been very badly burnt.",
+   "pt": "Você vê alguém com a pele muito queimada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a ghoul citizen of Gecko.",
+   "pt": "Você vê um necrótico morador de Gecko."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see someone whose skin seems to have been burned with radiation. That much radiation looks\r\n as though it should have killed it, but it seems well enough.",
+   "pt": "Você vê alguém cuja pele parece ter sido queimada por radiação. Tanta radiação assim parece que deveria ter matado a criatura, mas ela aparenta estar bem."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "The person you see is glowing faintly. Its skin seems to be badly burnt.",
+   "pt": "A pessoa que você vê brilha de leve. A pele parece estar muito queimada."
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "You see a Glowing One citizen of Gecko.",
+   "pt": "Você vê um Resplandecente morador de Gecko."
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "You see someone who has been exposed to so much radiation that it is glowing faintly.\r\n That much radiation looks as though it should have killed it, but it seems well enough.",
+   "pt": "Você vê alguém que pegou tanta radiação que está brilhando de leve. Tanta radiação assim parece que deveria ter matado a criatura, mas ela aparenta estar bem."
+  },
+  {
+   "i": 6,
+   "n": 120,
+   "som": "",
+   "en": "Thank you for saving us from Vault City.",
+   "pt": "Valeu por salvar a gente de Vault City."
+  },
+  {
+   "i": 7,
+   "n": 121,
+   "som": "",
+   "en": "Those bigots in Vault City would have killed us if it wasn’t for you.",
+   "pt": "Aqueles fanáticos de Vault City teriam matado a gente, não fosse você."
+  },
+  {
+   "i": 8,
+   "n": 122,
+   "som": "",
+   "en": "You’re a hero.",
+   "pt": "Você salvou a pátria."
+  },
+  {
+   "i": 9,
+   "n": 123,
+   "som": "",
+   "en": "You can come over to my house for gecko stew anytime.",
+   "pt": "Pode aparecer lá em casa pra comer um ensopado de lagartixa quando quiser."
+  },
+  {
+   "i": 10,
+   "n": 124,
+   "som": "",
+   "en": "Thanks for repairing our reactor.",
+   "pt": "Valeu por consertar o nosso reator."
+  },
+  {
+   "i": 11,
+   "n": 125,
+   "som": "",
+   "en": "It feels colder now, but thanks for repairing the leak in our reactor.",
+   "pt": "Parece mais frio agora, mas valeu por consertar o vazamento do reator."
+  },
+  {
+   "i": 12,
+   "n": 126,
+   "som": "",
+   "en": "Thanks for dealing with those bigots in Vault City for us.",
+   "pt": "Valeu por resolver a parada com aqueles fanáticos de Vault City pra gente."
+  },
+  {
+   "i": 13,
+   "n": 127,
+   "som": "",
+   "en": "If you didn’t help us, Vault City would have destroyed us.",
+   "pt": "Se você não ajudasse, Vault City teria destruído a gente."
+  },
+  {
+   "i": 14,
+   "n": 128,
+   "som": "",
+   "en": "You’re our hero.",
+   "pt": "Você salvou a nossa pele."
+  },
+  {
+   "i": 15,
+   "n": 129,
+   "som": "",
+   "en": "Thanks again.",
+   "pt": "Valeu de novo."
+  },
+  {
+   "i": 16,
+   "n": 130,
+   "som": "",
+   "en": "Thanks for your help.",
+   "pt": "Valeu pela ajuda."
+  },
+  {
+   "i": 17,
+   "n": 131,
+   "som": "",
+   "en": "You’re the best. Thanks.",
+   "pt": "Você é demais. Valeu."
+  },
+  {
+   "i": 18,
+   "n": 132,
+   "som": "",
+   "en": "Pretty good, for a smoothskin.",
+   "pt": "Nada mau, pra uma pele lisa."
+  },
+  {
+   "i": 19,
+   "n": 140,
+   "som": "",
+   "en": "Hello there, my smoothskined friend.",
+   "pt": "Olá, minha amizade de pele lisa."
+  },
+  {
+   "i": 20,
+   "n": 141,
+   "som": "",
+   "en": "Welcome to Gecko.",
+   "pt": "Boas-vindas a Gecko."
+  },
+  {
+   "i": 21,
+   "n": 142,
+   "som": "",
+   "en": "Hello there, friend.",
+   "pt": "Olá, amizade."
+  },
+  {
+   "i": 22,
+   "n": 143,
+   "som": "",
+   "en": "You’re not like other smoothskins.",
+   "pt": "Você não é como as outras peles lisas."
+  },
+  {
+   "i": 23,
+   "n": 144,
+   "som": "",
+   "en": "See anything interesting out in the wastes?",
+   "pt": "Viu alguma coisa interessante lá nos Ermos?"
+  },
+  {
+   "i": 24,
+   "n": 145,
+   "som": "",
+   "en": "Hi there.",
+   "pt": "Oi."
+  },
+  {
+   "i": 25,
+   "n": 146,
+   "som": "",
+   "en": "Howdy, friend.",
+   "pt": "E aí, amizade."
+  },
+  {
+   "i": 26,
+   "n": 147,
+   "som": "",
+   "en": "Our atomic reactor makes me glow with pride.",
+   "pt": "O nosso reator atômico me faz brilhar de orgulho."
+  },
+  {
+   "i": 27,
+   "n": 148,
+   "som": "",
+   "en": "We’ve harnessed the power of the atom here.",
+   "pt": "Aqui a gente domou o poder do átomo."
+  },
+  {
+   "i": 28,
+   "n": 149,
+   "som": "",
+   "en": "Someday, others will be able to use our power.",
+   "pt": "Um dia, outros vão poder usar a nossa energia."
+  },
+  {
+   "i": 29,
+   "n": 150,
+   "som": "",
+   "en": "I’m glad not all smoothies are like the ones in Vault City. ",
+   "pt": "Que bom que nem toda pele lisa é igual às de Vault City. "
+  },
+  {
+   "i": 30,
+   "n": 151,
+   "som": "",
+   "en": "If Vault City people were like you, we wouldn’t have a problem with them.",
+   "pt": "Se o povo de Vault City fosse que nem você, a gente não ia ter problema com eles."
+  },
+  {
+   "i": 31,
+   "n": 160,
+   "som": "",
+   "en": "Hmmph, another cheating smoothskin.",
+   "pt": "Hunf, mais pele lisa trapaceando."
+  },
+  {
+   "i": 32,
+   "n": 161,
+   "som": "",
+   "en": "Heya, smoothy.",
+   "pt": "E aí, lisinho."
+  },
+  {
+   "i": 33,
+   "n": 162,
+   "som": "",
+   "en": "Hello there.",
+   "pt": "Olá."
+  },
+  {
+   "i": 34,
+   "n": 163,
+   "som": "",
+   "en": "What’s up?",
+   "pt": "E aí?"
+  },
+  {
+   "i": 35,
+   "n": 164,
+   "som": "",
+   "en": "Be nice while you’re in town.",
+   "pt": "Se comporta enquanto estiver na cidade."
+  },
+  {
+   "i": 36,
+   "n": 165,
+   "som": "",
+   "en": "Come far to get here?",
+   "pt": "Veio de longe?"
+  },
+  {
+   "i": 37,
+   "n": 166,
+   "som": "",
+   "en": "You look like you’re from Vault City.",
+   "pt": "Você tem cara de quem é de Vault City."
+  },
+  {
+   "i": 38,
+   "n": 167,
+   "som": "",
+   "en": "We’re tolerant here, but not stupid, Smoothy.",
+   "pt": "A gente é tolerante aqui, mas não é besta, lisinho."
+  },
+  {
+   "i": 39,
+   "n": 168,
+   "som": "",
+   "en": "Stay away from Vault City. Those guys are assholes.",
+   "pt": "Fica longe de Vault City. Aqueles caras são uns babacas."
+  },
+  {
+   "i": 40,
+   "n": 169,
+   "som": "",
+   "en": "Hello. Weather’s been really dry lately.",
+   "pt": "Olá. O tempo anda muito seco."
+  },
+  {
+   "i": 41,
+   "n": 180,
+   "som": "",
+   "en": "It sure has been dry lately.",
+   "pt": "Anda seco mesmo ultimamente."
+  },
+  {
+   "i": 42,
+   "n": 181,
+   "som": "",
+   "en": "Damn all these weeds.",
+   "pt": "Malditas ervas daninhas."
+  },
+  {
+   "i": 43,
+   "n": 182,
+   "som": "",
+   "en": "I think the atomic reactor makes the weeds worse.",
+   "pt": "Acho que o reator atômico piora o mato."
+  },
+  {
+   "i": 44,
+   "n": 183,
+   "som": "",
+   "en": "I’ve heard that some weeds are dangerous.",
+   "pt": "Ouvi dizer que tem erva perigosa."
+  },
+  {
+   "i": 45,
+   "n": 184,
+   "som": "",
+   "en": "I’ve heard that tribals know how to call rain.",
+   "pt": "Ouvi dizer que os tribais sabem chamar chuva."
+  },
+  {
+   "i": 46,
+   "n": 185,
+   "som": "",
+   "en": "Fine crop this year.",
+   "pt": "Boa safra este ano."
+  },
+  {
+   "i": 47,
+   "n": 186,
+   "som": "",
+   "en": "Corn’s growing as high as a deathclaw’s eye.",
+   "pt": "O milho tá crescendo até a altura do olho de um Destroçador."
+  },
+  {
+   "i": 48,
+   "n": 187,
+   "som": "",
+   "en": "Vegetables are good for you.",
+   "pt": "Verdura faz bem."
+  },
+  {
+   "i": 49,
+   "n": 188,
+   "som": "",
+   "en": "Almost ready to harvest.",
+   "pt": "Quase no ponto de colher."
+  },
+  {
+   "i": 50,
+   "n": 189,
+   "som": "",
+   "en": "Sure could use some more rain.",
+   "pt": "Um pouco mais de chuva ia cair bem."
+  },
+  {
+   "i": 51,
+   "n": 200,
+   "som": "",
+   "en": "Got to watch these brahmin.",
+   "pt": "Tem que ficar de olho nessas brahmin."
+  },
+  {
+   "i": 52,
+   "n": 201,
+   "som": "",
+   "en": "These brahmin are so cute. I’m not looking forward to killing them.",
+   "pt": "Essas brahmin são tão fofas. Não tô nada a fim de matar elas."
+  },
+  {
+   "i": 53,
+   "n": 202,
+   "som": "",
+   "en": "I am so bored.",
+   "pt": "Que tédio."
+  },
+  {
+   "i": 54,
+   "n": 203,
+   "som": "",
+   "en": "Moo, moo, moo?",
+   "pt": "Muu, muu, muu?"
+  },
+  {
+   "i": 55,
+   "n": 204,
+   "som": "",
+   "en": "I’ve been here too long.",
+   "pt": "Tô aqui há tempo demais."
+  },
+  {
+   "i": 56,
+   "n": 205,
+   "som": "",
+   "en": "Is that smell you or the brahmin?",
+   "pt": "Esse cheiro é seu ou das brahmin?"
+  },
+  {
+   "i": 57,
+   "n": 206,
+   "som": "",
+   "en": "They almost look as though they know what’s coming.",
+   "pt": "Até parece que elas sabem o que vem pela frente."
+  },
+  {
+   "i": 58,
+   "n": 207,
+   "som": "",
+   "en": "Someone tipped one last night.",
+   "pt": "Derrubaram uma delas ontem à noite."
+  },
+  {
+   "i": 59,
+   "n": 208,
+   "som": "",
+   "en": "Some of them are much cuter than others.",
+   "pt": "Umas são bem mais bonitinhas que as outras."
+  },
+  {
+   "i": 60,
+   "n": 209,
+   "som": "",
+   "en": "Hmm, I wonder why nobody rides them.",
+   "pt": "Hmm, por que será que ninguém monta nelas?"
+  },
+  {
+   "i": 61,
+   "n": 220,
+   "som": "",
+   "en": "Hey there, smoothskin.",
+   "pt": "E aí, pele lisa."
+  },
+  {
+   "i": 62,
+   "n": 221,
+   "som": "",
+   "en": "Buy us a drink, smoothskin.",
+   "pt": "Paga uma bebida pra gente, pele lisa."
+  },
+  {
+   "i": 63,
+   "n": 222,
+   "som": "",
+   "en": "Boy, am I thirsty.",
+   "pt": "Rapaz, que sede."
+  },
+  {
+   "i": 64,
+   "n": 223,
+   "som": "",
+   "en": "Too good to drink with us?",
+   "pt": "Não vai se rebaixar a beber com a gente?"
+  },
+  {
+   "i": 65,
+   "n": 224,
+   "som": "",
+   "en": "Where are my pals, Johnny Stroller and Jim Bean?",
+   "pt": "Cadê meus parças, Johnny Stroller e Jim Bean?"
+  },
+  {
+   "i": 66,
+   "n": 225,
+   "som": "",
+   "en": "I’ll have mine shaken, not stirred.",
+   "pt": "O meu é batido, não mexido."
+  },
+  {
+   "i": 67,
+   "n": 226,
+   "som": "",
+   "en": "Ask Wooz to tell you a story.",
+   "pt": "Pede pro Wooz te contar uma história."
+  },
+  {
+   "i": 68,
+   "n": 227,
+   "som": "",
+   "en": "Let’s sing a song.",
+   "pt": "Vamos cantar uma música."
+  },
+  {
+   "i": 69,
+   "n": 228,
+   "som": "",
+   "en": "…And then the heads do what? I just don’t understand Wooz.",
+   "pt": "...E aí as cabeças fazem o quê? Eu não entendo o Wooz."
+  },
+  {
+   "i": 70,
+   "n": 229,
+   "som": "",
+   "en": "What’s an apple?",
+   "pt": "O que é uma maçã?"
+  },
+  {
+   "i": 71,
+   "n": 240,
+   "som": "",
+   "en": "You’re pretty nice for a smoothskin.",
+   "pt": "Você é bem legal pra uma pele lisa."
+  },
+  {
+   "i": 72,
+   "n": 241,
+   "som": "",
+   "en": "Buy us another round, smoothy.",
+   "pt": "Paga mais uma rodada, lisinho."
+  },
+  {
+   "i": 73,
+   "n": 242,
+   "som": "",
+   "en": "./~ How dry I am, How dry I am…. ./~",
+   "pt": "./~ Que secura que eu tô, que secura que eu tô... ./~"
+  },
+  {
+   "i": 74,
+   "n": 243,
+   "som": "",
+   "en": "You’re okay in my book.",
+   "pt": "Você tem o meu respeito."
+  },
+  {
+   "i": 75,
+   "n": 244,
+   "som": "",
+   "en": "Hey, watch out for the rat.",
+   "pt": "Ei, cuidado com o rato."
+  },
+  {
+   "i": 76,
+   "n": 245,
+   "som": "",
+   "en": "I wonder why Skeeter never joins us?",
+   "pt": "Por que será que o Skeeter nunca vem com a gente?"
+  },
+  {
+   "i": 77,
+   "n": 246,
+   "som": "",
+   "en": "We’re trying to breed a new type of brahmin -— with only one head.",
+   "pt": "A gente tá tentando criar um novo tipo de brahmin -- com uma cabeça só."
+  },
+  {
+   "i": 78,
+   "n": 247,
+   "som": "",
+   "en": "Somebody ought to start making more clothes here.",
+   "pt": "Alguém tinha que começar a fazer mais roupa por aqui."
+  },
+  {
+   "i": 79,
+   "n": 248,
+   "som": "",
+   "en": "Ahh, beer is good.",
+   "pt": "Ahh, cerveja é bom."
+  },
+  {
+   "i": 80,
+   "n": 249,
+   "som": "",
+   "en": "This beer is great. It’s the water -— and a lot more.",
+   "pt": "Essa cerveja é demais. É a água -- e muito mais."
+  },
+  {
+   "i": 81,
+   "n": 260,
+   "som": "",
+   "en": "You’re the best smoothskin I’ve ever known.",
+   "pt": "Você é a melhor pele lisa que eu já conheci."
+  },
+  {
+   "i": 82,
+   "n": 261,
+   "som": "",
+   "en": "More glow-juice! More glow-juice!",
+   "pt": "Mais suco brilhante! Mais suco brilhante!"
+  },
+  {
+   "i": 83,
+   "n": 262,
+   "som": "",
+   "en": "Gives us another, eh smoothy?",
+   "pt": "Paga outra pra gente, hein, lisinho?"
+  },
+  {
+   "i": 84,
+   "n": 263,
+   "som": "",
+   "en": "Those poor muties in Broken Hills.",
+   "pt": "Coitados daqueles mutantes de Broken Hills."
+  },
+  {
+   "i": 85,
+   "n": 264,
+   "som": "",
+   "en": "I heard that geckos are like us. Changed by the radiation.",
+   "pt": "Ouvi dizer que as lagartixas são que nem a gente. Mudadas pela radiação."
+  },
+  {
+   "i": 86,
+   "n": 265,
+   "som": "",
+   "en": "We just cling to life here, like a little gecko on the wall.",
+   "pt": "A gente só se agarra à vida aqui, que nem uma lagartixa na parede."
+  },
+  {
+   "i": 87,
+   "n": 266,
+   "som": "",
+   "en": "I hear Skeeter’s building a giant robot.",
+   "pt": "Ouvi dizer que o Skeeter tá construindo um robô gigante."
+  },
+  {
+   "i": 88,
+   "n": 267,
+   "som": "",
+   "en": "I heard that Chester’s a spy for Vault City.",
+   "pt": "Ouvi dizer que o Chester é espião de Vault City."
+  },
+  {
+   "i": 89,
+   "n": 268,
+   "som": "",
+   "en": "I’d like to Renew into a smoothy.",
+   "pt": "Eu queria me Renovar e virar um lisinho."
+  },
+  {
+   "i": 90,
+   "n": 269,
+   "som": "",
+   "en": "I swear I’ve seen things fly over us at night.",
+   "pt": "Juro que já vi coisa voando por cima da gente de noite."
+  },
+  {
+   "i": 91,
+   "n": 280,
+   "som": "",
+   "en": "I love you, man.",
+   "pt": "Eu te amo, cara."
+  },
+  {
+   "i": 92,
+   "n": 281,
+   "som": "",
+   "en": "You’re the best.",
+   "pt": "Você é demais."
+  },
+  {
+   "i": 93,
+   "n": 282,
+   "som": "",
+   "en": "Nuke Vault City ‘til it glows!",
+   "pt": "Bomba atômica em Vault City até brilhar!"
+  },
+  {
+   "i": 94,
+   "n": 283,
+   "som": "",
+   "en": "./~99 syringes of Rad-away on the wall, 99 syringes…. ./~",
+   "pt": "./~ 99 seringas de RadAway no muro, 99 seringas... ./~"
+  },
+  {
+   "i": 95,
+   "n": 284,
+   "som": "",
+   "en": "./~ I’ve been working on the re-act-or, all the live-long day…. ./~",
+   "pt": "./~ Eu trabalho no re-a-tor, o santo dia inteiro... ./~"
+  },
+  {
+   "i": 96,
+   "n": 285,
+   "som": "",
+   "en": "Before you, I wouldn’t trust a smoothskin at all.",
+   "pt": "Antes de você, eu não confiava em pele lisa de jeito nenhum."
+  },
+  {
+   "i": 97,
+   "n": 286,
+   "som": "",
+   "en": "I guess some of you smoothies are okay after all.",
+   "pt": "Acho que alguns lisinhos até que prestam."
+  },
+  {
+   "i": 98,
+   "n": 287,
+   "som": "",
+   "en": "We ought to go get Chester to drink with us.",
+   "pt": "A gente devia chamar o Chester pra beber com a gente."
+  },
+  {
+   "i": 99,
+   "n": 288,
+   "som": "",
+   "en": "When I Renew, I want to turn out just like you.",
+   "pt": "Quando eu me Renovar, quero sair igualzinho a você."
+  },
+  {
+   "i": 100,
+   "n": 289,
+   "som": "",
+   "en": "Sure glad our reactor’s running.",
+   "pt": "Que bom que o nosso reator tá funcionando."
+  },
+  {
+   "i": 101,
+   "n": 290,
+   "som": "",
+   "en": "I must be drunk. Wooz is starting to make sense to me.",
+   "pt": "Devo estar bêbado. O Wooz tá começando a fazer sentido pra mim."
+  },
+  {
+   "i": 102,
+   "n": 291,
+   "som": "",
+   "en": "I think I saw an apple once…or was it a banana?",
+   "pt": "Acho que vi uma maçã uma vez... ou era uma banana?"
+  },
+  {
+   "i": 103,
+   "n": 300,
+   "som": "",
+   "en": "The reactor is working so good you can almost hear it hum.",
+   "pt": "O reator tá funcionando tão bem que dá quase pra ouvir ele zunindo."
+  },
+  {
+   "i": 104,
+   "n": 301,
+   "som": "",
+   "en": "Thanks for working things out with Vault City for us.",
+   "pt": "Valeu por acertar as coisas com Vault City pra gente."
+  },
+  {
+   "i": 105,
+   "n": 302,
+   "som": "",
+   "en": "We’re going to have so much power now.",
+   "pt": "A gente vai ter tanta energia agora."
+  },
+  {
+   "i": 106,
+   "n": 303,
+   "som": "",
+   "en": "Not much longer until we can trade power to Vault City.",
+   "pt": "Já já a gente vai poder vender energia pra Vault City."
+  },
+  {
+   "i": 107,
+   "n": 304,
+   "som": "",
+   "en": "Gosh, we’re going to need a lot of Copper from Redding now.",
+   "pt": "Caramba, agora a gente vai precisar de um monte de cobre de Redding."
+  },
+  {
+   "i": 108,
+   "n": 305,
+   "som": "",
+   "en": "The reactor is working great now. Thanks.",
+   "pt": "O reator tá funcionando que é uma beleza. Valeu."
+  },
+  {
+   "i": 109,
+   "n": 306,
+   "som": "",
+   "en": "You’re the best.",
+   "pt": "Você é demais."
+  },
+  {
+   "i": 110,
+   "n": 307,
+   "som": "",
+   "en": "Thanks for fixing up our atomic reactor.",
+   "pt": "Valeu por consertar o nosso reator atômico."
+  },
+  {
+   "i": 111,
+   "n": 308,
+   "som": "",
+   "en": "Reactor’s purring, just as nice as you please. Thanks.",
+   "pt": "O reator tá ronronando, bonitinho que só. Valeu."
+  },
+  {
+   "i": 112,
+   "n": 309,
+   "som": "",
+   "en": "You’re the best smoothskin I’ve ever known.",
+   "pt": "Você é a melhor pele lisa que eu já conheci."
+  },
+  {
+   "i": 113,
+   "n": 320,
+   "som": "",
+   "en": "Renew, comrade. Renew!",
+   "pt": "Renove-se, camarada. Renove-se!"
+  },
+  {
+   "i": 114,
+   "n": 321,
+   "som": "",
+   "en": "You are one of us.",
+   "pt": "Você é dos nossos."
+  },
+  {
+   "i": 115,
+   "n": 322,
+   "som": "",
+   "en": "Hello, comrade. Renewal is at hand.",
+   "pt": "Olá, camarada. A Renovação está próxima."
+  },
+  {
+   "i": 116,
+   "n": 323,
+   "som": "",
+   "en": "We will all be one soon.",
+   "pt": "Em breve todos seremos um."
+  },
+  {
+   "i": 117,
+   "n": 324,
+   "som": "",
+   "en": "He knows all. Worship his sleek fur.",
+   "pt": "Ele tudo sabe. Adorai o seu pelo sedoso."
+  },
+  {
+   "i": 118,
+   "n": 325,
+   "som": "",
+   "en": "Damn cultists. Get out of here.",
+   "pt": "Malditos fanáticos. Sumam daqui."
+  },
+  {
+   "i": 119,
+   "n": 326,
+   "som": "",
+   "en": "Renew this (makes hand gesture), asshole.",
+   "pt": "Renova isto aqui (faz um gesto), babaca."
+  },
+  {
+   "i": 120,
+   "n": 327,
+   "som": "",
+   "en": "I’ve got your Renewal right here, pal.",
+   "pt": "A sua Renovação tá bem aqui, parceiro."
+  },
+  {
+   "i": 121,
+   "n": 328,
+   "som": "",
+   "en": "Can’t turn around these days without stepping on another damn cultist.",
+   "pt": "Hoje em dia não dá nem pra se virar sem pisar em outro maldito fanático."
+  },
+  {
+   "i": 122,
+   "n": 329,
+   "som": "",
+   "en": "You’ll never catch me worshipping some damn oversized rat.",
+   "pt": "Nunca que você vai me ver adorando um maldito rato gigante."
+  },
+  {
+   "i": 123,
+   "n": 340,
+   "som": "",
+   "en": "You ought to go see Lenny about those wounds.",
+   "pt": "Você devia procurar o Lenny por causa desses ferimentos."
+  },
+  {
+   "i": 124,
+   "n": 341,
+   "som": "",
+   "en": "You look all banged up. Go see Lenny.",
+   "pt": "Você tá só o bagaço. Vai ver o Lenny."
+  },
+  {
+   "i": 125,
+   "n": 342,
+   "som": "",
+   "en": "You shouldn’t wrestle with a deathclaw. Go see Lenny.",
+   "pt": "Não se deve lutar corpo a corpo com um Destroçador. Vai ver o Lenny."
+  },
+  {
+   "i": 126,
+   "n": 343,
+   "som": "",
+   "en": "Lenny’s in Harold’s office. You should have him take a look at those wounds.",
+   "pt": "O Lenny tá no escritório do Harold. Pede pra ele dar uma olhada nesses ferimentos."
+  },
+  {
+   "i": 127,
+   "n": 344,
+   "som": "",
+   "en": "How’d you get all torn up like that?",
+   "pt": "Como foi que você se arrebentou desse jeito?"
+  },
+  {
+   "i": 128,
+   "n": 345,
+   "som": "",
+   "en": "Ouch. You should go see Lenny.",
+   "pt": "Ai. Você devia ir ver o Lenny."
+  },
+  {
+   "i": 129,
+   "n": 346,
+   "som": "",
+   "en": "Lenny’s in the settlement; go have him take a look at your injuries.",
+   "pt": "O Lenny tá no povoado; vai lá pedir pra ele olhar os seus machucados."
+  },
+  {
+   "i": 130,
+   "n": 347,
+   "som": "",
+   "en": "I’d sure hate to see the other guy.",
+   "pt": "Eu é que não queria ver como ficou o outro cara."
+  }
+ ]
+}

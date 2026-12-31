@@ -1,0 +1,930 @@
+# 0. QUICK LOOK
+{100}{}{Você vê o Myron! Myron, baby, Myron!}
+
+# 0. LOOK [FEMALE, CHR > 5] (WTG)
+{150}{}{Você vê um adolescente de cara pálida olhando para você com malícia. O cabelo é ensebado e ele cheira de leve a formol.}
+{151}{}{Você vê Myron. Ele está sacando você com o canto do olho.}
+
+# 1. LOOK, NORMAL (WTG)
+{200}{}{Você vê um adolescente de cara pálida. O cabelo é ensebado e ele cheira de leve a formol.}
+{201}{}{Você vê Myron. Ele olha em volta feito um furão.}
+{202}{}{Você vê Myron. Ele funga de vez em quando, como se estivesse resfriado.}
+{203}{}{Você vê Myron. Ele parece entediado.}
+{204}{}{Você vê Myron. Enquanto você observa, ele dá um bocejo enorme e esfrega os olhos.}
+
+# 2. OVERHEAD COMMENTS, PC = ARMED, SNEAK INTO MYRON'S  (WTG)
+{210}{}{Tirem a bunda da cadeira e venham pra cá! Temos um intruso!}
+
+# 3. OVERHEAD COMMENTS (WTG)
+{215}{}{Que diabo você quer?}
+{216}{}{Se veio atrás de Jet, não me faz perder tempo, só dá o fora.}
+{217}{}{Bem que eu senti um cheiro...}
+
+# 4. OVERHEAD COMMENTS [FEMALE, CHR > 5 OR FEMALE PORN STAR] (WTG)
+{225}{}{Oiiiii, gata.}
+{226}{}{Chega aqui e fala comigo um minutinho. Eu não mordo.}
+{227}{}{Não provoca. Vem cá.}
+{228}{}{Acho que o amoooor acabou de entrar.}
+{229}{}{Vem sempre aqui?}
+{230}{}{Hmmmm. Essas pernas vão até lá em cima?}
+
+# 5. COMPANIONS (BONE NOSE + MARCUS) (WTG)
+{235}{}{Que cheiro é esse? Cheiro de tribal.}
+{236}{}{Belo osso o do seu amigo aí. Très chic.}
+{237}{}{Esse tribal é seu escravo?}
+{238}{}{Seu amigo tribal tá compensando alguma coisa?}
+{239}{}{Como diabos essa coisa entrou aqui?}
+{240}{}{Que ótimo. Agora tão deixando mutante entrar.}
+{241}{}{Aquilo no ombro do seu mutante é um torno de bancada mesmo?}
+{242}{}{Esse mutante é seu escravo?}
+{243}{}{Seu amigo mutante feioso fica bravo fácil?}
+{244}{}{Que cheiro é esse? Cheiro de mutante.}
+
+# 6. COMPANIONS (LENNY) (WTG)
+{255}{}{Que fedor é esse? Parece que morreu alguma coisa.}
+{256}{}{Que ótimo. Agora tão deixando Necrótico entrar.}
+{257}{}{Você precisa arejar esse seu Necrótico. Ele tá com um cheiro bem passado.}
+{258}{}{Esse Necrótico é radioativo?}
+{259}{}{Esfrega um gambá no seu Necrótico pra melhorar o cheiro, tá?}
+
+# 7. IF MYRON IS A COMPANION (NORMAL) (WTG)
+{265}{}{A gente vai fazer alguma coisa ainda hoje?}
+{266}{}{Vamos botar mais mulher nesse grupinho de merda.}
+{267}{}{Dá pra ir pra algum lugar com mais mulher?}
+{268}{}{Você devia agradecer por eu estar junto pra apontar todos os seus erros idiotas.}
+
+# 8. I'M HURT (WTG)
+{375}{}{Ei, tô morrendo aqui! Me dá logo um Stimpak!}
+{376}{}{Esse sangue é meu?}
+{377}{}{Médico!}
+{378}{}{Aiiiiii. Porra! Aiiiii, isso dói!}
+{379}{}{Ai! Essa ardeu!}
+{380}{}{Aiiiiiiii aiiiii ai. Ai. Ai?}
+{381}{}{Aiiii. Bem que ALGUÉM podia cuidar desses ferimentos.}
+
+# 9. I'M BADLY HURT (WTG)
+{390}{}{Me dá a porra de um Stimpak antes que eu desmaie!}
+{391}{}{Me dá um maldito Stimpak! Tô entrando em choque!}
+{392}{}{Alguém me faz um curativo, rápido! Tô morrendo aqui!}
+
+# 10. I'M POISONED (WTG)
+{400}{}{Opa... tô me sentindo meio fraco...}
+{401}{}{Vejamos... náusea... palpitação... febre. Provavelmente veneno.}
+{402}{}{Ah... não... aguento... muito... mais... veneno... se espalhando...}
+{403}{}{Alguém pode, por favor, chupar esse veneno pra fora?}
+
+# 11. I'M IRRADIATED (WTG)
+{410}{}{Sou eu que tô brilhando? Me dá um Rad-X da próxima vez que a gente for brincar em zona radioativa, tá?}
+{411}{}{Preciso de RadAway antes que a radiação faça um RadAway nas minhas bolas.}
+{412}{}{Por que a gente não bebe a gosma radioativa da próxima vez? Pelo menos morre mais rápido!}
+{413}{}{Dava pra iluminar New Reno inteira com a radiação no meu corpo.}
+{414}{}{Tô brilhando mais que New Reno à meia-noite. Alguém tem RadAway?}
+{415}{}{Que ótimo. Um pouco de radiação e viro lanterna humana.}
+{416}{}{Alguém me deixa segurar o RadAway. Eu não vou usar tudo. Prometo.}
+
+# 12. I DON'T LIKE THIS PLACE (WTG)
+{425}{}{Por que a gente não volta pro primeiro nível da masmorra, onde ficam os kobolds?}
+{426}{}{Ainda bem que tantos anos jogando D&D me ensinaram umas coisas sobre coragem.}
+{427}{}{Passa o Anabol. Acho que já, já vou precisar.}
+{428}{}{Ótimo lugar. Ótimo pra visitar. Que tal uma visita curta?}
+{429}{}{Ah, isso é MUITO melhor do que estar num puteiro aconchegante.}
+{430}{}{A gente entra, sai e pronto, beleza?}
+{431}{}{Que tal visitar este lugar depois?}
+{432}{}{Que diabo a gente tá fazendo aqui?}
+{433}{}{Este lugar não ajuda muito o meu moral.}
+{434}{}{Eu voto em mandar o velho Nariz de Osso dar uma olhada na área. Sozinho.}
+{435}{}{Por que a gente não manda o velho Nariz de Osso fazer o reconhecimento?}
+
+# 13. I DON'T LIKE THIS PLACE (WTG)
+{445}{}{Por que a gente não manda o velho Marcus fazer o reconhecimento?}
+{446}{}{Eu voto em mandar o Marcus dar uma olhada na área. Sozinho.}
+{447}{}{Passa o Anabol. Acho que já, já vou precisar.}
+{448}{}{Por que a gente não volta pro primeiro nível da masmorra, onde ficam os kobolds?}
+{449}{}{Ainda bem que tantos anos jogando D&D me ensinaram umas coisas sobre coragem.}
+{450}{}{Ótimo lugar. Ótimo pra visitar. Que tal uma visita curta?}
+{451}{}{Ah, isso é MUITO melhor do que estar num puteiro aconchegante.}
+{452}{}{A gente entra, sai e pronto, beleza?}
+{453}{}{Que tal visitar este lugar depois?}
+{454}{}{Que diabo a gente tá fazendo aqui?}
+{455}{}{Este lugar não ajuda muito o meu moral.}
+{456}{}{Vamos mandar o velho Lenny dar uma olhada na área. Sozinho.}
+{457}{}{Por que a gente não manda o velho Lenny fazer o reconhecimento?}
+
+# 14. USE DRUGS ON MYRON (WTG)
+{465}{}{Ei, valeu. Eu tava precisando de um levanta-defunto.}
+{466}{}{Nada como um regime rigoroso de narco pra manter a mente afiada.}
+{467}{}{Isso não quer dizer que a gente tá casado, né?}
+{468}{}{Tem um baseado aí?}
+{469}{}{Deixa eu segurar os Stimpaks, tá?}
+{470}{}{Ahhhhhhhhh.}
+{471}{}{Ooooooohhh. Aaaaaaaah. Hmmmmmm.}
+{472}{}{Adoro quando você faz isso.}
+{473}{}{Narco me deixa todo pixelado.}
+
+# 15. USE JET ON MYRON (WTG)
+{485}{}{Ei, não usa essa merda em mim! Guarda pros viciados!}
+{486}{}{Olha, eu não quero viajar, e você também não. Enterra essa merda em algum lugar.}
+{487}{}{Por que você não dá essa merda pro velho Nariz de Osso?}
+
+# 16. USE JET ON MYRON W/MARCUS + LENNY (WTG)
+{495}{}{Por que você não dá essa merda pro velho Marcus?}
+{496}{}{Ei, não usa essa merda em mim! Guarda pros viciados!}
+{497}{}{Cara, eu não quero viajar, e você também não. Enterra essa merda em algum lugar.}
+{498}{}{Por que você não dá essa merda pro velho Lenny?}
+
+# 17. USE SCIENCE SKILL (WTG)
+{505}{}{Tá bom, tá bom. Já tô indo.}
+{506}{}{Pra trás, idiota. Eu resolvo.}
+{507}{}{Parece simples. Chega pra trás, tá?}
+{508}{}{Sem problema.}
+{509}{}{Hora do velho número dos "dedos mágicos"...}
+
+# 18. USE SCIENCE SKILL (SUCCESS) (WTG)
+{515}{}{Bingo!}
+{516}{}{Eureca!}
+{517}{}{Aí, caralho!}
+{518}{}{Myron ataca outra vez. A multidão vai à loucura!}
+{519}{}{Ei, achei uma coisa.}
+{520}{}{Tudo feito. Finito.}
+{521}{}{Mais fácil que andar de bicicleta. Ou montar na sua mãe! Ha-ha-ha-ha-ha!}
+{522}{}{Sim. Myron é... o Deus da Ciência.}
+{523}{}{Bip. Myron usou a perícia CIÊNCIA com sucesso.}
+
+# 19. USE SCIENCE SKILL (FAIL) (WTG)
+{530}{}{Nada.}
+{531}{}{Necas.}
+{532}{}{Não deu.}
+{533}{}{Merda! Tentei de tudo...}
+{534}{}{Não consigo fazer nada com isso.}
+{535}{}{Não descobri nada. Desta vez.}
+{536}{}{Talvez com uns Mentats eu desse conta... hmmmm. Mentats.}
+{537}{}{Minha perícia não é alta o bastante. Gasta uns pontos de perícia em mim que eu tento de novo. Ha-ha.}
+{538}{}{Não aprendi nada.}
+{539}{}{Não dá pra passar num teste de Ciência nessas condições.}
+{540}{}{Bip. Myron usou a perícia CIÊNCIA sem sucesso.}
+
+# 20. GET OUT OF MY WAY (WTG)
+{550}{}{Tá bom, tá bom! Para de empurrar!}
+{551}{}{É melhor parar de me empurrar, senão eu... bom, só para de me empurrar.}
+{552}{}{Ah, mil perdõõõões.}
+{553}{}{Tá bom. Mas da próxima vez, VOCÊ sai do MEU caminho.}
+{554}{}{Eu cheguei primeiro. Mas faz do seu jeito.}
+
+# 21. USE HEALING (WOUNDED) (WTG)
+{560}{}{Não precisa falar duas vezes.}
+{561}{}{Eu bem que queria uma cura bem feminina, sacou?}
+{562}{}{Ahhhhhhh. Ainda bem que Stimpak não vicia muito.}
+{563}{}{Ooooh, isso. Ainda bem que Stimpak não vicia muito.}
+
+# 22. USE HEALING (NOT WOUNDED) (WTG)
+{570}{}{Não injeta essa merda em mim. Tô bem, tá?}
+{571}{}{Para de bancar a minha mãe. Tô bem.}
+{572}{}{Ei, esquenta não. Tô bem. Mas me deixa segurar os Stimpaks mesmo assim.}
+
+# 23. WAITING (WTG)
+{580}{}{Ei, deixa eu andar com você de novo! Qual é!}
+{581}{}{Foi mal por ter sido tão babaca. Me dá outra chance.}
+{582}{}{Já tô de saco cheio de ficar esperando você.}
+{583}{}{Que tédio. Vai, deixa eu andar com você.}
+{584}{}{Devia ter trazido um livro.}
+{585}{}{Eu NÃO vou esperar você por muito mais tempo.}
+
+# 24. SPOUSE: FEMALE (WTG)
+{590}{}{Então... a Miria é mesmo sua esposa?}
+{591}{}{A Miria é bem bonitinha. Será que eu posso... bom, você sabe... que tal?}
+{592}{}{Sua esposa é um baaaaita mulherão.}
+{593}{}{Então... você e a Miria. É coisa séria entre vocês, ou...?}
+{594}{}{Então... você e a Miria. Vocês dois são livres pra sair com outras pessoas, ou...?}
+{595}{}{Quer trocar de esposa? Pode ficar com a minha assim que eu arrumar uma.}
+
+# 25. WAITING TO JOIN, 2 (WTG)
+{600}{}{Vamos nessa?}
+
+# 26. VAULT CITY (WTG)
+{605}{}{Que diabo a gente tá fazendo AQUI?}
+{606}{}{Todo mundo nesta cidade precisa de uma lavagem intestinal.}
+{607}{}{Estar em Vault City me deixa... contrariado.}
+{608}{}{O que Vault City tem que me dá vontade de cagar?}
+{609}{}{Quando é que a gente volta pra Reno?}
+
+# 101. STANDARD PARTY OPTIONS (WTG)
+{615}{myn102b}{Então finalmente caiu em si, hein? Eu sabia. Você precisa de mim.}
+{616}{myn102a}{Então finalmente caiu em si, hein, gata? Eu sabia. Tá bom, eu volto a andar com você.}
+{617}{myn103a}{Tá, que foi? Não tá vendo que tô pensando?}
+{618}{myn103b}{Então finalmente criou juízo, gata? Finalmente sacou que eu sou o único pra você?}
+{619}{}{Você não está com uma cara boa, Myron. Trate de se curar.}
+{620}{}{Espere aqui até eu, hã, voltar.}
+{621}{}{Guarde essa arma antes que você se machuque.}
+{622}{}{Fique perto de mim.}
+{623}{}{Vamos manter uma certa distância, Myron.}
+{624}{}{Se afaste um pouco, Myron. É melhor para nós dois.}
+{625}{}{Tenho umas perguntas...}
+{626}{}{Agora não, Myron. Tenho umas perguntas...}
+{627}{}{Certo, então. Anda logo e vamos.}
+{628}{}{Não, continue esperando aqui. Eu volto. Prometo.}
+{629}{}{Então vou deixar você voltar a não fazer nada.}
+{630}{}{Myron, o "único" pra você é a sua própria mão.}
+
+# 105. Gologatha
+{640}{myn105_b}{Tá em algum lugar em Golgotha... eu aviso quando vir.}
+{641}{}{Certo, Myron.}
+
+# 106. I HAD SOME QUESTIONS . . . (101, 108, 109, 112-131, 133-137, 143, 145-149, 151-154, 1001, 1003, 1004, 1005, 1006)
+{645}{myn106}{Fala. O que tá pegando?}
+{646}{}{Me fale do Jet.}
+{647}{}{Você consegue fabricar algum narco?}
+{648}{}{Você não parece estar em boa forma, Myron. Tente se remendar.}
+{650}{}{Onde era aquele esconderijo dos Mordino de que você falou?}
+
+# 107. TELL ME ABOUT JET (106, 244)
+{655}{myn107a}{Ah, meu viciozinho mais refinado. O que tem ele?}
+{656}{myn107b}{A gente já falou disso. Não tô aqui pra ser sua memória.}
+{657}{myn107c}{A gente já falou disso. Olha, posso ser seu escravo do amor, gata, mas sua memória eu não vou ser.}
+{658}{}{Como você criou o Jet?}
+{659}{}{Tem alguma cura para ele?}
+{660}{}{Pode me fazer um pouco de Jet?}
+{661}{}{Você vira cadáver se não responder. Como você criou o Jet?}
+{662}{}{Para de enrolação, Myron. Existe alguma cura para o Jet?}
+{664}{}{Prefiro furar um furúnculo com a língua a ter você de escravo sexual, Myron.}
+{665}{}{Myron, "escravo do amor" é a última coisa que me passa pela cabeça quando penso em você.}
+{666}{}{Na verdade, eu pensava em usar você mais como boneco de treino do que como escravo do amor.}
+{667}{}{Prefiro beijar o Sulik a ter você de escravo do amor. Hã... sem ofensa, Sulik.}
+{668}{}{Prefiro beijar o Marcus a ter você de escravo do amor. Hã... sem ofensa, Marcus.}
+{669}{}{Deixa pra lá, Myron.}
+
+# 108. HOW DID YOU DEVELOP IT? (107, 129, 137, 236)
+{680}{myn108}{Hã, no meu laboratório. Próxima pergunta?}
+{681}{}{COMO você desenvolveu o Jet, espertinho?}
+{682}{}{Esquece. Outro assunto...}
+{683}{}{Já vi onde isso vai dar. Deixa pra lá, Myron.}
+
+# 109. HOW DID YOU DEVELOP IT, SMART GUY, 1? (108)
+{690}{myn109}{Ah, meu Cristo. Bom... quando topei com a família Mordino, lá atrás, eles plantavam cacto peiote e tentavam vender pros turistas como a "experiência Reno". Pura lorota.}
+{691}{}{Continue.}
+{692}{}{Esquece. Tenho outras perguntas...}
+{693}{}{Esquece que eu toquei nisso.}
+
+# 110. HOW DID YOU DEVELOP IT, SMART GUY, 2? (109)
+{700}{myn110}{Quer dizer, peiote? Qual é. Não tem nem metade da força de, sei lá, um LSD das antigas.}
+{701}{}{Hã, e o Jet...?}
+
+# 112. HOW DID YOU DEVELOP IT, SMART GUY, 3? (111)
+{710}{myn112}{Fora que a viagem do peiote é longa demais. O lucro tá no giro rápido e no vício pesado. Tipo, hã, os barbitúricos antes da Grande Guerra, saca?}
+{711}{}{Espero que isso leve a algum lugar.}
+{712}{}{Se você diz.}
+{713}{}{Barbitúricos... tipo cocaína das antigas, anfetamina, essas coisas?}
+{714}{}{Você quer dizer barbitúricos... tipo cocaína das antigas, anfetamina, essas coisas?}
+{716}{}{Deixa pra lá, Myron. Não tenho tempo pra sua ladainha.}
+
+# 113a.
+{725}{myn113a}{Isso. Posso terminar? }
+{5725}{}{Tá, tá. Qual era o problema de fazer barbitúricos?}
+
+# 113b. CONTINUE 1 . . . (112)
+{726}{myn113b}{O problema é que, no clima novo, não dá pra cultivar a maioria das plantinhas das melhores drogas.}
+{727}{}{Você só gosta de ouvir a própria voz, né?}
+{728}{}{Estou acompanhando.}
+{729}{}{Por "plantinhas" você quer dizer pés de coca, papoula de ópio, esse tipo de coisa.}
+
+# 114A.
+{740}{myn114a}{Não dava pra plantar coca nem papoula de ópio, e olha que a gente tentou, então concluímos que a melhor aposta era cogumelo. }
+{741}{myn114b}{Isso, Sherlock. E a gente tentou, então concluímos que a melhor aposta era cogumelo. }
+{5741}{}{Por quê?}
+
+# 114B. CONTINUE 2 . . . (113)
+{742}{myn114c}{Dá pra cultivar se usar bastante bosta de brahmin como adubo.}
+{743}{}{Por falar em bastante bosta... Continue.}
+{744}{}{Certo...}
+
+# 115. CONTINUE 3 . . . (114)
+{755}{myn115}{Fora que alucinógeno tem custo baixo, então comecei a testar derivados de dietilamida do ácido lisérgico e psilocibina. Mesmo assim...}
+{756}{}{Mesmo assim...?}
+
+# 116. CONTINUE 4 . . . (115)
+{765}{myn116}{Mesmo assim, eu queria muito bolar uma pancada forte que não dependesse de extrato de plantinha. Cara, que idiota eu fui, porque a resposta ERAM os extratos, ou, mais exatamente, aquilo EM QUE eles cresciam.}
+{766}{}{Você nem liga para o que eu digo, né? Só adora contar a sua história.}
+{767}{}{Como assim?}
+
+# 117. CONTINUE 5. . . (116)
+{775}{myn117}{É que o velho Jesus Mordino queria um troço que viciasse rápido os mineiros de Redding E fizesse eles trabalharem mais. Aí eu falei "moleza", né?}
+{776}{}{O que era aquilo sobre Redding?}
+{777}{}{O que era mesmo aquilo sobre Redding?}
+{778}{}{Certo. Continue.}
+{779}{}{É, moleza.}
+
+# 118. CONTINUE 6 . . . (117, 120)
+{790}{myn118}{Bom, não foi muito difícil bolar um bom estimulante. Uma amostra daquele extrato de proteína de antes da guerra, estraga ele e pimba: uma anfetamina decente.}
+{791}{}{Me explique de novo sobre Redding.}
+{792}{}{Hã, "extrato de proteína"?}
+
+# 119. EXPLAIN TO ME ABOUT REDDING AGAIN (117, 118)
+{800}{myn119}{Redding? Cidade cheia de garimpeiro. O Mordino quer controlar tudo. Aí ele me vem com aquela voz chiada e fala: "Myron, Myron, me faz um troço que me dê Redding."}
+{801}{}{E você diz...}
+
+# 120. EXPLAIN TO ME ABOUT REDDING AGAIN (119)
+{810}{myn120}{E eu digo: "beleza, qual é o prazo?" E ele, claro: "ontem". Chefão do crime. Quer tudo na pressa e nas coxas. Pelo menos não têm departamento de marketing.}
+{811}{}{Entendi. Volte a falar da produção do Jet.}
+
+# 121. PROTEIN 1? (118)
+{820}{myn121}{Antes da Grande Guerra, umas empresas de carne tavam testando um extrato de proteína barato pra produzir comida, mas tiveram que largar. Uma bacteriazinha de pele contamina o negócio e já era.}
+{821}{}{Já era? Como?}
+
+# 122. PROTEIN 2? (121)
+{830}{myn122}{A versão contaminada agia como anfetamina quando ingerida. Um efeitinho colateral. Nem pergunta. É, hã, técnico.}
+{831}{}{Então... você deu um jeito de conseguir esse extrato de proteína?}
+
+# 123. PROTEIN 3? (122)
+{840}{myn123}{Nem precisei. Quando fizeram a cagada, contaminaram toneladas daquela merda. E em vez de jogar fora, deram pros rebanhos de brahmin pra tentar recuperar o prejuízo.}
+{841}{}{Hã, certo...}
+{842}{}{É bom isso levar a algum lugar, Myron.}
+{843}{}{Então você usava bosta de brahmin para adubar os cogumelos, só que a contaminação da proteína de antes da guerra dá a qualquer cogumelo cultivado nessa bosta... uns ingredientes a mais?}
+
+# 124A. PROTEIN? (123)
+{850}{myn124a}{Quase...}
+{5851}{}{Sim...?}
+
+# 124B. PROTEIN? (123)
+{851}{myn124b}{Olha só, a gente começou a testar a bosta de brahmin como adubo pros cogumelos, só que saca essa: aí a gente reparou que os escravos que trabalhavam nos tanques de adubo tavam ficando chapados com os vapores...}
+{853}{}{Então os vapores já bastavam para produzir o efeito?}
+
+# 125A. PROTEIN? (124)
+{860}{myn125a}{Issooo...}
+{5861}{}{Bem que eu imaginei.}
+
+# 125B. PROTEIN? (124)
+{861}{myn125b}{Enchendo os tanques com toneladas de bosta de brahmin, descobrimos que os vapores dão um barato mais que suficiente. Eureca. Literalmente. Claro, a gente teve que testar pra acertar a mistura...}
+{862}{}{Hã, quantos testes?}
+{863}{}{Quantos testes, exatamente?}
+{865}{}{Deixa pra lá, Myron.}
+{866}{}{Isso parece um monte de merda... literalmente. Pelo jeito, você não sabe nada de fabricar narco. "Vapor de bosta de brahmin"? Faça-me o favor. Já ouvi o bastante.}
+
+# 126. TESTING? (125)
+{870}{myn126}{Hmmm... uns cem escravos? A maioria infarto, hemorragia cerebral, surto psicótico... esse tipo de coisa.}
+{871}{}{Você ficou louco? Matou cem seres humanos só para testar narco?!}
+{872}{}{Era de se esperar... Jet pode ser um negócio bem forte. Pelo menos ninguém importante morreu. Mesmo assim, é difícil acreditar que você matou tanta gente...}
+{873}{}{Entendi. Olha, tenho outras perguntas...}
+
+# 127. YOU KILLED A HUNDRED HUMAN BEINGS . . . (126)
+{880}{myn127}{Bom, não foi de propósito. Quer dizer, escravo é caro. Mas a gente recuperou a grana nos primeiros meses, então a família Mordino nem ficou muito puta comigo.}
+{881}{}{Acho que você e eu vamos nos entender, Myron. Os fins justificam os meios. Aliás, tenho outras perguntas...}
+{882}{}{Myron, você é mais baixo que a sombra de uma cobra. Matar gente para testar narco... é a coisa mais fria que já ouvi.}
+{883}{}{Myron, você matou mais de cem seres humanos para testar narco? Lobotomizaram a sua consciência quando você era criança?}
+{884}{}{Nem me fale. O preço dos escravos não para de subir. Se gente se reproduzisse mais rápido... Enfim, tenho outras perguntas...}
+{885}{}{Eu... entendo. Olha, tenho outras perguntas...}
+{886}{}{Acho que já ouvi o bastante.}
+{887}{}{Ah, bom, ENTÃO está tudo bem. Já ouvi o bastante. Estou indo embora.}
+
+# 128. OBJECTION . . . (127)
+{890}{myn128}{Tá ficando de bronca comigo por causa de um bando de escravo? Ei, a gente tinha que garantir que o Jet não ia matar os nossos clientes.}
+{891}{}{Você tem razão, Myron. Tenho outras perguntas...}
+{893}{}{Ah, bom, ENTÃO está tudo bem. Parabéns, Myron. Você chegou ao ponto mais baixo possível para um ser humano. Estou indo embora.}
+{894}{}{Faz sentido. Talvez a gente converse depois.}
+
+# 129. IS THERE A CURE? (107, 137, 236)
+{900}{myn129a}{Que gracinha. Uma cura. Claro. Você para de uma vez, na marra. Só que eu garanti que, com o Jet, essa opção seja diiiifícil pra caramba.}
+{901}{myn129b}{Gata, olha. Isso é vício em droga, não é DST. A única cura é parar de uma vez, na marra, heh heh, e com o Jet essa é uma opção diiiifícil pra caramba.}
+{902}{}{Como você criou o Jet?}
+{903}{}{Myron, você é um cara bem esperto. Encare como um desafio. Do que se precisaria para criar uma cura para o Jet?}
+
+# 130. YOU'RE PRETTY SMART . . . (129)
+{910}{myn130}{Ah, puta que pariu, não dá pra fazer, tá? É a porra de uma droga, não uma infecção bacteriana.}
+{911}{}{É basicamente uma metanfetamina que vicia demais, certo? Não daria para usar um depressor do sistema nervoso para quebrar a dependência?}
+{913}{}{Deixa pra lá, Myron. Esquece que perguntei.}
+
+# 131. IT'S BASICALLY A HIGHLY ADDICTIVE . . . (130)
+{920}{myn131}{Boa tentativa, mas nada feito. Jet não se bloqueia fácil assim. Entrou no organismo, não sai mais.}
+{921}{}{E se usasse algum tipo de bloqueador de endorfina? Isso reprimiria o vício químico e psicológico, não?}
+{924}{}{Então deixa pra lá.}
+
+# 132. WHAT ABOUT AN ENDORPHINE BLOCKER 1 . . . ? (131)
+{930}{myn132}{Je-sus Cris-to. Essa deve ser a coisa mais burra que... hmmmm...}
+{931}{}{E então?}
+
+# 133. WHAT ABOUT AN ENDORPHINE BLOCKER 2 . . . ? (132)
+{940}{myn133}{Bom... talvez funcionasse, mas tenho quase certeza de que o Jet ia atravessar essa merda fácil. E p-p-por que diabo a gente tá falando disso?! O-onde é que você ia arrumar bloqueador de endorfina, hein?}
+{941}{}{Me diga você, Myron. Você é um cara brilhante.}
+
+# 134. YOU TELL ME . . . (133)
+{950}{myn134}{Talvez em Vault City. Eles têm um depósito médico bem bom. Muita base antiga de antes do holocausto também estocava isso pra evitar vício em droga de combate.}
+{951}{}{Por que não tentamos Vault City?}
+{952}{}{Bases de antes do holocausto? Onde?}
+{954}{}{Certo. Talvez eu ache em algum lugar.}
+
+# 135. VAULT CITY? (134, 136)
+{960}{myn135}{Ha! É mais fácil você convencer um Escorpião Radioativo a entregar a própria cauda do que Vault City abrir mão de alguma coisa.}
+{961}{}{E essas bases de antes do holocausto? Onde ficam?}
+{962}{}{É, talvez. Olha, tenho outras perguntas...}
+{963}{}{Não custa tentar.}
+
+# 136. PRE-HOLOCAUST BASES? (134, 135)
+{970}{myn136}{Eu tenho cara de cartógrafo? Se quer vasculhar o deserto atrás delas, vai fundo.}
+{971}{}{E Vault City?}
+{973}{}{Valeu por nada, Myron.}
+{974}{}{Acho que vou fazer isso mesmo.}
+
+# 137. PUT-DOWN (107)
+{980}{myn137}{Uuuh... com uma sacada dessas, cê vai cair na real e ficar comigo, gata. Vai ver.}
+{981}{}{Que seja. Como você criou o Jet?}
+{983}{}{É, vamos ver. Pode me fazer um pouco de Jet?}
+{985}{}{Esquece que perguntei qualquer coisa, Myron.}
+
+# 139. BUZZ-OFF, MYRON (1002)
+{990}{myn139}{C-c-cê tá falando sério, porra? Opa, opa, ei, ei... me deixa por perto que eu te faço um favor. Hein? Q-que que cê me diz?}
+{991}{}{Que tipo de favor?}
+{992}{}{Nada de favores. Agora cai fora, sua praga irritante.}
+{993}{}{Nada de favores. Agora espere aqui, sua praga irritante.}
+{994}{}{Esquece o que eu disse. Pode ficar.}
+
+# 140. YOU CAN STAY (139, 1002)
+{1005}{myn140}{Rá! Ah, entãããão o que foi isso, tipo humor tribal? É, há-há-há. Engraçado pra caralho.}
+{1006}{}{É, nós tribais somos famosos por isso. Vamos andando.}
+
+# 141. OKAY, I'LL WAIT/I'LL LEAVE (139)
+{1010}{myn141}{Tá! Tá! Eu espero aqui. Ufa! Cê podia me mostrar um pouco mais de respeito, sabia? Eu sou o MYRON.}
+
+# 142. WHAT KIND OF FAVOR . . . (139)
+{1020}{myn142a}{Ouvi falar de um prédio secreto com um monte de vegetação esquisita em volta. Se eu estiver junto, posso apontar no mapa.}
+{1021}{myn142b}{Pode ser que eu conheça um dos esconderijinhos do Mordino em Golgotha, ali fora de Reno. Um monte de ficha. Um monte de droga. É só me manter por perto.}
+{1022}{myn142c}{Eu... eu carrego mais tralha sua! Sem chiadeira quando pedir pra fazer droga! Só me deixa ficar, tá?}
+{1023}{}{Certo. Pode ficar.}
+{1026}{}{Esquece, Myron. Espere aqui até eu voltar.}
+
+# 143. I NEED SOME DRUGS (106, 145-149, 151-154)
+{1035}{myn143a}{"Se eu sei fazer droga?" Eu sou o Myron. Do que cê precisa?}
+{1036}{myn143b}{Ei, não se cansa, hein? Do que cê precisa?}
+{1037}{}{Um antídoto para veneno de Escorpião Radioativo.}
+{1038}{}{Um pouco de Jet.}
+{1039}{}{Alguns Stimpaks.}
+{1040}{}{Você consegue fazer Super Stimpaks?}
+{1041}{}{Nada. Tenho outras perguntas...}
+{1042}{}{Deixa pra lá.}
+
+# 145. I NEED SOME RAD-SCORPION ANTIDOTE (NO TAILS) (143)
+{1050}{myn145a}{Hmm, vou precisar primeiro de umas bolsas de veneno de Escorpião Radioativo. Irônico, né?}
+{1051}{myn145b}{Ah, bom, eu adoraaaria, gata, mas preciso de caudas de Escorpião Radioativo. Que pena.}
+{1052}{}{Você consegue fazer outros narcos?}
+{1053}{}{Então esquece. Tenho umas perguntas...}
+
+# 146. I NEED SOME RAD-SCORPION ANTIDOTE (TAILS) (143)
+{1060}{myn146a}{Hmmm, não deve ser muito difícil. Quantos frascos de antídoto cê quer?}
+{1061}{myn146b}{Ah, pelo amor de Deus. Já pensou que era mais fácil simplesmente ficar longe dos malditos escorpiões, gênio? Quantos cê quer desta vez?!}
+{1062}{myn146c}{Tudo por você, gata. Hi-há! Quantos cê quer?}
+{1063}{}{Só um.}
+{1065}{}{Três é o número da sorte.}
+{1066}{}{Faça antídoto com todas as caudas que temos. Elas não servem para muito mais.}
+{1067}{}{Esquece. Você consegue fazer outros narcos?}
+{1068}{}{Nenhum; mudei de ideia. Tenho umas perguntas...}
+
+# 147. FINISHED RAD-SCORPION ANTIDOTE (TAILS) (146)
+{1081}{myn147a}{Pronto. Toma aí.}
+{1082}{myn147b}{Pronto. Acabou. Chega dessa merda, tá? Da próxima, vai atrás de um curandeiro caipira qualquer.}
+{1083}{myn147c}{Pronto. Toma aí, gata.}
+{1085}{}{Valeu. Olha, tenho umas perguntas...}
+{1086}{}{Valeu, Myron. Você é gente fina.}
+
+# 148. MAKE JET (107, 129, 137, 143, 145)
+{1095}{myn148}{Foi mal, não tenho a "matéria-prima" que preciso... e também não tô a fim de ir buscar.}
+{1097}{}{Então esquece. Tenho outras perguntas...}
+{1098}{}{Certo. Valeu mesmo, Myron.}
+
+# 149. MAKE STIM-PACKS (143)
+{1105}{myn149a}{Mamão com açúcar. Quantos cê quer?}
+{1106}{myn149b}{Ei, gênio. Já passou pela sua cabeça que era mais fácil ficar longe de encrenca, hein? Tá, quantos?}
+{1107}{myn149c}{É só dizer quanto e onde cê quer, gata.}
+{1111}{}{Faça o máximo de Stimpaks que der com o que estamos carregando.}
+{1113}{}{Você consegue fazer Super Stimpaks?}
+{1114}{}{Esquece. Tenho umas perguntas...}
+
+# 151. CAN'T MAKE STIM-PACKS (143)
+{1125}{myn151}{Foi mal, a gente não tem o que eu preciso pra preparar um Stimpak. Vejamos: cê vai precisar de raiz de xander... flor de broc... e uma seringa vazia.}
+{1126}{}{Você consegue fazer outros narcos?}
+{1127}{}{Se você consegue fazer Stimpaks, não daria para fazer uns Super Stimpaks?}
+{1128}{}{Certo, então. Tenho umas perguntas...}
+
+# 152. CAN'T MAKE SUPER STIM-PACKS (143, 151)
+{1135}{myn152}{Claro que eu consigo... só que a gente não tem o que eu preciso. Um pouco daquela fruta mutante, pro ácido cítrico... um golinho de Nuka-Cola... e um Stimpak normal.}
+
+# 153. MAKE SUPER STIM-PACKS (143, 151)
+{1145}{myn153a}{Repete comigo: o Myron é um gênio. Quantos cê quer?}
+{1146}{myn153b}{Que tal. Ficar. Longe. De. Encrenca? Deixa pra lá, pelo visto é um conceito difícil demais. Quantos desta vez?}
+{1147}{myn153c}{O Myron é o seu homem, gata. Quantos?}
+{1149}{}{Me dê dois.}
+{1151}{}{Faça o máximo de Stimpaks que der com o que estamos carregando.}
+
+# 201. INTRO (WTG)
+{1170}{myn201a}{Quem é você e como diabo entrou aqui? Ca-cadê aqueles guardas imbecis?}
+{1171}{myn201b}{Ora, ora, oiiiiii, gata. O que o Myron pode fazer com, ah, hã, por você?}
+{1172}{}{Bom. Nã-não.}
+{1173}{}{Oiiiiiii Mané. Mim }
+{1174}{}{Bom. Morto.}
+{1175}{}{Gente fraca que olha porta para de respirar quando mim machuca eles}
+{1176}{}{Tchau-tchau}
+{1177}{}{Seus guardas estão ocupados demais estando mortos para vigiar a porta.}
+{1178}{}{Usei este crachá. A Marjorie me mandou.}
+{1179}{}{Quem é você?}
+{1180}{}{Você é o Myron?}
+{1181}{}{Calma aí, garanhão. Segura esses hormônios. Quem é você?}
+{1182}{}{Calma aí, garanhão. Segura esses hormônios. Você é o Myron?}
+{1183}{}{Desculpa. Parece que entrei na sala errada.}
+
+# 202. BADGE (201)
+{1195}{myn202}{Então. Quem é você? Desembucha, ou eu mando os guardas arrancarem na PORRADA.}
+{1196}{}{Seus guardas estão mortos demais para fazer qualquer coisa. Mais alguma pergunta, seu merdinha?}
+{1197}{}{Quem é você?}
+{1198}{}{Você é o Myron?}
+{1199}{}{Acho que vou dar um passeio para fora daqui. Prazer em conhecer.}
+
+# 203. RETARD THREATENS (201)
+{1205}{myn203}{Que ótimo. Um dos nanicos mentais lá de cima. Olha, não tenho muita coisa aqui, mas cê pode, po-po-pode levar o que quiser.}
+{1206}{}{QUER VOCÊ MORTO}
+{1207}{}{Quer tudo. Agora.}
+{1208}{}{Quem você? Você AMIGO de }
+{6208}{}{?}
+{1209}{}{Tchauuuuu}
+
+# 204. GIVE ME EVERTHING (203, 210, 212, 214)
+{1215}{myn204}{Claro! Com certeza! Hã, toma aqui. Tá tudo aí. Agora, hã, cê volta pra sua baia, tá?}
+{1216}{}{Nã-não. Matar.}
+{1217}{}{Quem você? Você AMIGO de }
+{6218}{}{ vai}
+
+# 205. HOO YOO? YOU FRIEND OF [x]? (203, 204)
+{1225}{myn205}{Com certeza absoluta, caralho! Heh, pode apostar! Eu e você vamos ser os melhores amigos, tá?}
+{1226}{}{Mentira? }
+{6226}{}{ MATAR}
+{1227}{}{Amigo dá tudo }
+
+# 207. HELL-OOOOO MORON, ME [x] (201)
+{1235}{myn207}{Claro que é. Senta aí na cama. Posso te servir uma bebida, quem sabe um pouquinho de... Jet?}
+{1236}{}{Sentar. Beber.}
+{1237}{}{Você amigo?}
+
+# 208. OKAY ME HAVE SOME OF THOSE ME GUESS ME HAVE RUFF DAY (207, 210)
+{1245}{myn208}{Excelente... toma aqui. Uma bebidinha, pra te ajudar a re-la-xar, sacou?}
+{1246}{}{Beber}
+{1247}{}{Você amigo de }
+{6247}{}{?}
+
+# 209. [x] HAVE TO GO NOW . . . (207, 208)
+{1255}{myn209}{Hã, ei, ei, ei! Peraí! Fica, toma um drinque primeiro! A gente conversa, vira amigo. Cê QUER que a gente seja amigo, né?}
+{6256}{}{ beber}
+{6257}{}{ amigo?}
+
+# 210. YOU BE [x]'S FRIEND (207, 208, 209)
+{1265}{myn210}{Tenho ceeerteza de que vamos ser amigos.}
+{1266}{}{Quer amigo.}
+{1267}{}{Amigo. Dá tudo. Sem dodói.}
+
+# 211. TAKE DRINK (208, 209)
+{1275}{myn211}{Agora é só relaxar, docinho...}
+{1276}{}{Tá bonzzzzzzz Zznnzznn Zzznnnzzzz}
+
+# 212. TAKE DRINK (CON RESISTANT) (208, 209)
+{1285}{myn212}{Hmmmm. Cê deve ter a resistência de um brahmin. Cai fora daqui, gata.}
+{6287}{}{ vai.}
+
+# 213. ME SEE NO ASS JACKALS (201)
+{1295}{myn213}{Esses guardas não valem as fichas que pagam pra eles... bom, meu amigo retardado, já fomos apresentados, então por que cê não DÁ O FORA DAQUI AGORA, PORRA!}
+{1296}{}{AI OUVIDO. MATAR.}
+{1297}{}{Não amigo?}
+{6298}{}{ vai, }
+
+# 214. YOU FRIEND? (210, 212, 213)
+{1305}{myn214a}{Tá, pode apostar, parceiro. }
+{1306}{myn214b}{Tá, pode apostar, querida. }
+{1307}{myn214c}{Eu e você, amigos pra todo o sempre. Ou até a próxima injeção. AGORA DÁ O FORA DAQUI, PORRA!}
+{1308}{}{NÃO AMIGO. MATAR.}
+{1309}{}{Amigo dá tudo. Sem dodói.}
+
+# 215. YOU'RE GUARDS ARE TOO DEAD TO BE WATCHING DOOR (201, 202)
+{1325}{myn215a}{Puta que PARIU! Eu falei pro Jesus que aqueles dois imbecis não sabiam vigiar nem uma pedra! Então, hã, cê apagou eles, hein? Vai me matar também?}
+{1326}{myn215b}{Opa. Gostosa e mortal! Então cê apagou eles, hein? Vai me matar também?}
+{1327}{}{Estou pensando. Você tem algo para me convencer do contrário... moleque?}
+{1328}{}{Só se você fizer alguma idiotice. Quem é você?}
+{1329}{}{Só se você fizer alguma idiotice. Você é o Myron?}
+{1330}{}{É, por que não? Não matei ninguém desde que essa conversa começou. }
+{1331}{}{Agora não. Talvez depois. }
+
+# 216. I'M THINKING ABOUT IT . . . (215)
+{1345}{myn216a}{Claro, parceiro. }
+{1346}{myn216b}{Claro, dona. }
+{1347}{myn216c}{Pode apostar, gata. }
+{1348}{myn216d}{Po-posso te dar droga. Tá a fim de viajar?}
+{1349}{}{Na verdade, quero tudo o que você tem. Passa pra cá e eu deixo você viver.}
+{1350}{}{Claro. Me dê todos os narcos que você tiver.}
+{1351}{}{Não quero nada agora. Talvez depois.}
+
+# 217. GIVE ME EVERYTHING (216)
+{1365}{myn217}{Tá bom, tá bom. Toma aí. Agora cê me deixa em paz?}
+{1366}{}{Não. Quem é você?}
+{1367}{}{Não. Você é o Myron?}
+{1368}{}{Claro. Por enquanto... mas pode ser que eu volte.}
+
+# 218. WHO ARE YOU? (SMART) (201, 202, 215)
+{1375}{myn218a}{Ta-talvez. Q-quem diabo é você?}
+{1376}{myn218b}{Diz aí, cê é uma das putas novas do Mordino ou só uma grande fã do Myron? Uuh, essas pernas têm nome, gata?}
+{1377}{myn218c}{Quem diabo é você?}
+{1378}{myn218d}{Sou alguém que tava procurando alguém como você, gata. E você é...?}
+{1379}{}{.}
+{6379}{}{Eu sou }
+{1380}{}{Só estou de passagem.}
+{1381}{}{Sou alguém que está na sala errada. Até.}
+
+# 219. I'M [x]/I'M JUST A TRAVELER PASSING THROUGH (218)
+{1395}{myn219a}{É mesmo? E o que cê tá fazendo aqui? Hein? Achou que ia arrancar droga de graça do Myron?}
+{1396}{myn219b}{Que seja, gata. Quer uma droguinha pra quebrar o gelo, ou a gente já parte pra dancinha no colchão?}
+{1397}{}{Até toparia, mas não tenho dez segundos sobrando agora. De que narcos você está falando?}
+{1398}{}{Narcos? Tipo o quê?}
+{1399}{}{Com certeza estou na sala errada. Com licença.}
+
+# 220. DRUGS? LIKE WHAT? (219)
+{1405}{myn220a}{Ei, burro! Jet, filho da puta, Jet! Cê tá falando com o fabricante. O criador. O... Deus dele.}
+{1406}{myn220b}{Cê é burra? Jet, sua vadia, Jet! Cê tá falando com o fabricante. O criador. O... Deus dele.}
+{1407}{myn220c}{Já ouviu falar de Jet, gata? Pois cê tá falando com o fabricante. O criador. O... Deus dele.}
+{1408}{}{Mentira. Você não criou o Jet.}
+{1409}{}{Você criou o Jet?}
+{1410}{}{Você criou o Jet? Não pode ser! Esse troço está rendendo uma FORTUNA nas ruas!}
+{1411}{}{Grande coisa. Vou embora.}
+{1412}{}{Sua mãe deve ter orgulho. Até, moleque.}
+{1413}{}{Sério? Interessante. Tenho que ir agora.}
+
+# 221. BULLSHIT. YOU DIDN'T MAKE JET. (220)
+{1425}{myn221a}{Criei o Jet, sim! O quê, cê acha que este laboratório é de enfeite?}
+{1426}{myn221b}{Foi mal te desmentir, gata, mas olha em volta. Este laboratório não é só de enfeite.}
+{1427}{}{Certo. TALVEZ você tenha criado o Jet.}
+{1428}{}{Por que você criou o Jet?}
+{1430}{}{Sua mãe deve ter orgulho. Vou embora.}
+
+# 222. ALL RIGHT. MAYBE YOU DID MAKE JET. (220, 221)
+{1445}{myn222}{Pode crer que criei! Eu faço a parada que todo mundo quer, e sempre quer mais.}
+
+# 223. WHY DID YOU MAKE JET? (221, 222)
+{1455}{myn223}{"Por quê?" Porque eu podia. A família Mordino precisava de um produto, o Myron faz um produto, os Mordino fazem o Myron feliz... pelo menos tão feliz quanto eles conseguem. Um belo circulozinho de amor, hein?}
+{1456}{}{Como você fez o Jet?}
+{1457}{}{"Tão feliz quanto eles conseguem"? Você é feliz aqui?}
+{1458}{}{Que tal eu sugerir um novo círculo? Os Mordino não reconhecem talento nem quando está na cara deles. Eu reconheço.}
+{1459}{}{É, ótimo. Tenho que ir agora.}
+
+# 224. HOW DID YOU MAKE JET? (223)
+{1465}{myn224a}{Ha, cê não ia entender. Tá MUITO acima do seu nível.}
+{1466}{myn224b}{Não esquenta essa cabecinha linda com isso, gata. Posso dar outra coisa pra sua cabeça se ocupar.}
+{1467}{}{Você é feliz aqui?}
+{1468}{}{É, acho que não dá para esperar que um idiota como eu entenda o processo de fabricação de um híbrido de alucinógeno e anfetamina como o Jet, né?}
+{1469}{}{É, acho que não dá para esperar que uma tonta como eu entenda o processo de fabricação de um híbrido de alucinógeno e anfetamina como o Jet, né?}
+{1472}{}{Acho que você ficaria surpreso com o quanto eu sei sobre o seu híbrido amador de alucinógeno e anfetamina. Não me convence que uma criança como você não tenha só TROPEÇADO nele, Myron.}
+{1473}{}{Bom, valeu pelo esforço, Myron. Tenho que ir agora.}
+
+# 225. YOU HAPPY HERE? (223, 224, 246)
+{1485}{myn225}{É, basicamente. Eles me dão puta, grana, droga. Meu próprio laboratório. A liberdade criativa que preciso pra fazer mágica, mas, bom... não, nah, é um trampo bom.}
+{1486}{}{Mas o quê? Eles tratam você direito?}
+{1487}{}{Bom saber, Myron. Tenho que ir agora.}
+
+# 226. WELL WHAT? (225)
+{1495}{myn226}{Bom, é que os Mordino não mostram pro Myron o R-E-S-P-E-I-T-O, sacou? Eu falo o que eles deviam fazer, eles falam "cala a boca, Myron" ou "volta pro laboratório, Myron". Desgraçados.}
+{1496}{}{Talvez eu possa ajudar. Quer largar esta cidade? Viaje comigo, e os Mordino vão acordar rapidinho para o quanto você vale.}
+{1497}{}{Você é valioso demais para ficar aqui, Myron. Devia ir embora.}
+{1498}{}{Que pena, Myron. Tenho que ir agora.}
+
+# 227. WELL WHAT 2 (226)
+{1505}{myn227}{Eles esqueceram que EU sou o motivo de eles mandarem em Reno E o motivo de Redding estar mamando na teta deles daqui a uns meses. A maioria dos Mordino tem mais pelo na bunda do que neurônio, tá ligado?}
+{1506}{}{Hã, eu disse que talvez eu possa ajudar...}
+{1507}{}{Você com certeza é valioso demais para ficar aqui, Myron... devia ir embora, como eu ia dizendo.}
+{1509}{}{Estou começando a entender por que eles não ouvem você.}
+{1510}{}{Pode crer, Myron. Tenho que ir agora.}
+
+# 228. WELL WHAT 3 (227)
+{1515}{myn228}{E outra coisa: os Mordino não conseguem enfiar na cabeça que eu não tô a fim de purificar o Jet. Ele faz o que tem que fazer. Eu quero criar droga NOVA, não requentar droga velha, saca?}
+{1516}{}{Posso ajudar você. Por que não larga esta cidade e viaja comigo? Aí os Mordino vão acordar para o quanto você vale.}
+{1517}{}{Você tem toda a razão. É valioso demais para ficar aqui, Myron! Devia ir embora!}
+{1518}{}{O que era aquilo que você estava dizendo sobre Redding?}
+
+# 229. MAYBE I CAN HELP YOU . . . (228, 231)
+{1525}{myn229a}{Hmm... o menino-prodígio deles indo embora da cidade. Ha. Isso ia acordar eles. É. }
+{6525}{}{Ia mesmo. Eu faria eles verem o que realmente perderam.}
+
+# 229B. MAYBE I CAN HELP YOU . . . (228, 231)
+{1526}{myn229e}{Gostei disso.}
+{1527}{myn229d}{Gosto do jeito que cê pensa, gata.}
+{1528}{myn229c}{Então, pra onde a gente vai?}
+{1529}{myn229b}{Então, pra onde a gente vai, gata?}
+{1530}{}{É só me seguir.}
+{1531}{}{Então venha comigo.}
+{1532}{}{Calma aí. Ainda não disse que sim. O que você sabe fazer, Myron? Não posso levar qualquer um comigo. Tenho meus critérios.}
+{1533}{}{Para começar, no que você é bom, Myron?}
+{1534}{}{Para lugar nenhum ainda. Aliás, tenho mais umas perguntas...}
+{1535}{}{Para lugar nenhum ainda, Myron. Mas eu volto para buscar você.}
+
+# 230. JUST FOLLOW ME. (FULL UP) (229, 247)
+{1545}{myn230a}{Nah, cê tá com o bonde cheio. Por que não larga o tribal? Parece que ele leva a sério demais esse negócio de ser cabeça de osso.}
+{1546}{myn230b}{Nah, cê tá com o bonde cheio. E o Myron não anda com escória mutante. Ah-heh, sem ofensa, grandão.}
+{1547}{myn230c}{Hã, nah, cê tá com o bonde cheio. E, hã, o Myron não anda com Necrótico. Nunca se sabe quando vão deixar cair um pedaço no seu sapato.}
+{1548}{myn230d}{Nah, não quero andar com outra família. Os Mordino já bastaram. Se livra de um pouco de bagagem e depois vem falar comigo.}
+{1549}{myn230e}{Tá, sei. Nem mosca ia atrás de você, nem se cê rolasse na merda. Hã, esquece.}
+{1550}{}{Certo, então. Bom, tenho outras perguntas...}
+{1551}{}{Que atitude esclarecida. Vou pensar no assunto, Myron.}
+{1552}{}{Não, ele vale pelo menos dois de você. Até, moleque.}
+{1553}{}{Moleque, o seu ego acabou de passar um cheque que o seu corpo não pode cobrir. Prepare-se para morrer.}
+{1554}{}{Iam mesmo! Cê vai ver.}
+{1555}{}{Azar o seu, Myron. Até.}
+
+# 231. FAST TALK: I SUGGEST A NEW CIRCLE (223)
+{1565}{myn231}{É? Tô ouvindo...}
+{1566}{}{Talvez a gente possa se ajudar. Um homem com as suas habilidades me seria útil. Por que não larga esta cidade e viaja comigo um tempo? Aí os Mordino vão acordar para o quanto você vale.}
+{1567}{}{Ah, esquece o que eu disse. Aliás, tenho outras perguntas...}
+{1568}{}{Esquece. Não ia dar certo mesmo.}
+
+# 232. JUST FOLLOW ME. (FREE SLOT) (229, 231, 247)
+{1575}{myn232a}{Tá bom. }
+{1576}{myn232b}{Tá bom, gata. }
+{1577}{myn232c}{Por que não, porra? Bora vazar dessa espelunca.}
+{1578}{}{Fomos.}
+{1579}{}{São 106 milhas até Arroyo, temos uma Célula de Fusão cheia, meio pacote de RadAway, é meia-noite e estou usando um macacão do Refúgio 13 com 50 anos. Pé na estrada.}
+
+# 233. WHAT CAN YOU DO? (229, 247)
+{1585}{myn233}{Ah! O quê, cê precisa do currículo do Myron? Eu sou o cara da ciência. Sei tudo, vejo tudo. Sem falar que faço a droga que cê precisar. Com a matéria-prima certa.}
+{1586}{}{Certo, então, você passou na entrevista. A parte dos narcos ajudou. Venha comigo.}
+{1587}{}{Vou pensar. Tenho mais umas perguntas para você...}
+{1588}{}{Bom, vou pensar... é que, bom, sem ofensa, mas o pessoal da ciência tem a péssima fama de ser quase inútil em combate.}
+{1589}{}{Preciso pensar. Eu volto.}
+
+# 234. WHAT WAS THAT ABOUT REDDING 1. . . ? (227, 228)
+{1595}{myn119}{Redding? Cidade cheia de garimpeiro. O Mordino quer controlar tudo. Aí ele me vem com aquela voz chiada e fala: "Myron, Myron, me faz um troço que me dê Redding."}
+{1596}{}{E você diz...}
+{1597}{}{Hmmm. Tenho outras perguntas...}
+
+# 235. WHAT WAS THAT ABOUT REDDING 2. . . ? (234)
+{1605}{myn120}{E eu digo: "beleza, qual é o prazo?" E ele, claro: "ontem". Chefão do crime. Quer tudo na pressa e nas coxas. Pelo menos não têm departamento de marketing.}
+
+# 236. I GUESS AN IDIOT . . . (224)
+{1615}{myn236a}{É. Por quê? Vai tentar provar que tô errado, parceiro? }
+{1616}{myn236b}{É. Por quê? Vai tentar provar que tô errado, dona? }
+{1617}{myn236c}{É? Mas ei, não fica toda na defensiva comigo, gata. Cê não foi feita pra pensar, sacou? }
+{5616}{}{Vou sim. Pode testar.}
+{5617}{}{Acho que posso ensinar uma coisinha ou duas a você.}
+
+# 236B. I GUESS AN IDIOT . . . (224)
+{1618}{myn236d}{Eu já esqueci mais sobre pesquisa farmacêutica do que cê vai aprender na vida.}
+{1619}{}{Existe alguma cura para o Jet?}
+{1620}{}{Tudo bem. Então como você fez o Jet?}
+{1621}{}{Antes, me responda uma coisa: como você fez um híbrido de alucinógeno e anfetamina? O Jet parece ter umas propriedades... únicas.}
+{1623}{}{Esquece. Tenho outras perguntas...}
+{1624}{}{Esquece isso. Estou caindo fora.}
+{1625}{}{Vai se ferrar, seu merdinha arrogante. Estou caindo fora.}
+
+# 237. I GUESS AN IDIOT . . . (224)
+{1635}{myn237}{Amador? Ama-amador?! O Jet é pura genialidade, e não esquece disso! E eu não tropecei nele, eu FIZ.}
+{1636}{}{Não acredito em você. Me mostre o processo.}
+{1637}{}{Que seja, moleque. Vou embora.}
+
+# 238. FIRST OFF, ANSWER ME THIS ABOUT THE HYBRID . . . (236, 237)
+{1645}{myn238}{Três palavras: bosta de brahmin.}
+{1646}{}{É nisso que você cultiva o alucinógeno?}
+{1647}{}{Você usa bosta de brahmin como adubo para cultivar a safra do Jet, certo? O que tem isso?}
+{1648}{}{Não quer me contar? Tudo bem. Então tenho outras perguntas...}
+{1649}{}{Certo, então. Já vi onde isso vai dar. Deixa pra lá.}
+
+# 239. THAT WHAT YOU USE TO GROW THE SHIT IN . . . (238)
+{1655}{myn239a}{Muito bem. E é só isso que cê vai aprender, parceiro. Quer saber? Descobre sozinho.}
+{1656}{myn239b}{Muito bem. E é só isso que cê vai aprender, dona. Quer saber? Descobre sozinha.}
+{1657}{myn239c}{Muito bem, gata. Mas é só isso que cê vai aprender, então não esquenta essa cabecinha linda. Chega de papo: por que eu e você não, hã, heh...}
+{1658}{}{Então a bosta de brahmin tem alguma propriedade química que estimula o sistema nervoso humano?}
+{1659}{}{Talvez eu descubra mesmo. Tenho outras perguntas...}
+{1660}{}{...conversamos mais um pouco? Excelente! Tenho umas perguntas...}
+{1661}{}{Tudo bem. Tenho que ir.}
+{1662}{}{Hã, por que eu e você não conversamos depois? Boa ideia. Até mais.}
+
+# 240. SO THE BRAHMIN SHIT HAS SOME CHEMICAL PROPERTIES . . . (239)
+{1675}{myn240}{Cê faz pergunta pra caralho, hein? A resposta é: é, talvez... aliás, on-onde foi que cê aprendeu tudo isso? Cê é de Vault City ou coisa assim?}
+{1676}{}{Respondendo à sua pergunta: é... TALVEZ. Onde VOCÊ aprendeu tudo isso?}
+{1677}{}{Não exatamente. Eu vou pegando essas coisas. É bem fácil, na verdade.}
+{1678}{}{Não. Olha, tenho outras perguntas...}
+{1679}{}{Vault City. Onde fica isso?}
+{1680}{}{Vou deixar você na dúvida. Você já me contou tudo o que eu precisava saber.}
+
+# 241. TO ANSWER YOUR QUESTION, MAYBE  (240)
+{1685}{myn241a}{É, continua aí de gracinha, espertalhão. Eu te dou um baile de oxidação. Eu nasci pra isso. Autodidata. Nada daquela marra de merda de Vault City, de "sou mais puro que você", sacou?}
+{1686}{myn241b}{Heh, hã, ha! Cê é afiada, gata... cabelo negro de corvo, dentes, garras... hmmm-hmmm. E aí, cê aprendeu essas paradas em Vault City ou o quê?}
+{1687}{}{Não aprendi em Vault City. Eu vou pegando essas coisas. É bem fácil, na verdade.}
+{1689}{}{Tenho outras perguntas...}
+
+# 244. QUESTION NODE (108-110, 112-131, 133-137, 143, 145-149, 151-154, 229-231, 233-243, 245-247)
+{1695}{myn244}{Que que cê queria saber?}
+{1696}{}{Me fale deste lugar.}
+{1697}{}{Me fale da família Mordino.}
+{1699}{}{Vou indo.}
+
+# 245. TELL ME ABOUT THIS PLACE (244)
+{1705}{myn245a}{Os Stables? A gente testa tipos novos de Jet aqui. Que que tem?}
+{1706}{myn245b}{Os Stables? Hã, a gente testa tipos novos de Jet aqui. Que que tem, gata?}
+
+# 246. TELL ME ABOUT THE MORDINO FAMILY (244)
+{1715}{myn246}{São os meus patrocinadores. Eles são de boa... eu acho.}
+{1716}{}{Mas o quê? Não tratam você bem?}
+
+# 247. MYRON AGAIN (WTG)
+{1725}{myn247}{Você de novo. Então... vamos nessa?}
+{1726}{}{Claro, Myron. Vamos sair daqui.}
+{1727}{}{Calma aí. Ainda não disse que sim. O que você sabe fazer, Myron? Não posso levar qualquer um comigo. Tenho meus critérios.}
+{1728}{}{Para começar, que habilidades você tem, Myron?}
+{1729}{}{Não, não exatamente. Tenho umas perguntas...}
+{1730}{}{Agora não. Por que você não sossega aí um tempo?}
+
+# 248. GOT A JUMPSUIT . . . (232)
+{1735}{}{Você é meio esquisito... gosto disso.}
+{1736}{}{Você é meio esquisito... gosto disso.}
+
+# 1001. HEALING (101, 1001, 1003, 1004, 1005, 1006)
+{1745}{myrn104a}{Para de bancar a minha mãe.}
+{1746}{myn104b}{Aiii! Dói! Tá doen... ah, tá. Não. Não, até que tô bem. Só arde um pouco.}
+{1747}{myn104c}{Tô morrendo aqui! Me, me dá um Stimpak. Ou dois. Ou três.}
+{1748}{myn104d}{É... você...? Não... enxergo... perdendo... os sentidos. [tosse, tosse] Me... ajuda...}
+{1749}{}{Hmmmm. Cure-se de novo.}
+{1753}{}{Fique um pouco mais longe, Myron.}
+{1756}{}{Então deixa pra lá. Vamos.}
+{1757}{}{Aguenta firme, Myron. Temos muito chão pela frente.}
+
+# 1002. WAIT FOR ME HERE. (101, 1001, 1003, 1004, 1005, 1006)
+{1765}{myn138}{Hã, como é que é? Esperar você aqui? Tá de brincadeira? Diz que é brincadeira.}
+{1766}{}{Fique. Aqui. Até. Eu. Voltar. Entendeu?}
+{1767}{}{Eu volto. Não esquenta.}
+
+# 1003. PUT WEAPON AWAY (101, 1001, 1003, 1004, 1005, 1006)
+{1775}{myn1003a}{Ah, qual é... tá, que seja. Mas ainda quero testar aquela técnica nova de rajada que ando treinando.}
+{1776}{myn1003b}{Hã, esta arma? Ah... foi mal, gata. É que ela parece que... salta pra fora toda hora, sabe?}
+{1781}{}{Talvez seja melhor você recuar um pouco, Myron.}
+{1784}{}{Não enquanto estiver andando comigo, não vai. Agora vamos.}
+{1785}{}{Ouvi dizer que ela também dispara antes da hora. Agora vamos.}
+
+# 1004. STAY CLOSE (101, 1001, 1003, 1005, 1006)
+{1795}{myn1004a}{Hã... tá bom. Cê não tá dando em cima de mim, né?}
+{1796}{myn1004b}{Como quiser, delícia. Rrrrrau.}
+{1802}{}{Na verdade, fique bem longe de mim, Myron. É melhor para nós dois.}
+{1804}{}{Quando eu bater em você, você vai saber. Agora vamos.}
+{1805}{}{Calma, Myron. Vamos.}
+
+# 1005. STAY MEDIUM (101, 1001, 1003, 1004, 1006)
+{1815}{myn1005a}{Bom... tá. Mas ouvi dizer que é sempre quem tá no meio que se ferra primeiro.}
+{1816}{myn1005b}{Tá, eu fico de olho na sua bunda... é... hã, retaguarda, com todo o cuidado.}
+{1820}{}{Na verdade, esquece: fique perto de mim.}
+{1822}{}{Se afaste ainda mais, Myron. É melhor para nós dois.}
+{1824}{}{Conto com isso. Agora vamos.}
+{1825}{}{Ótiiiimo. Vamos.}
+
+# 1006. STAY LONG (101, 1001, 1003, 1004, 1005)
+{1835}{myn1006a}{Tá, eu fico de olho nas coisas aqui atrás. Me dá uma boa posição pra treinar minha técnica de rajada.}
+{1836}{myn1006b}{Qu... eu tô com cecê ou coisa assim?! Credo.}
+{1841}{}{Chegue um pouco mais perto, Myron.}
+{1844}{}{Que seja. Agora vamos.}
+{1845}{}{Se fosse só o seu cecê, eu aguentava. Vamos.}
+
+# 1100. REJOIN (101, 1001)
+{1860}{myn232a}{Tá bom.}
+{1863}{}{Moleque, o seu ego acabou de passar um cheque que o seu corpo não pode cobrir. Prepare-se para morrer.}
+{1866}{}{Vamos.}
+
+# dude floats
+{1870}{}{Mim sentir esquisito agora.}
+
+# misc messages
+{1875}{}{Você convenceu Myron de que pode existir uma cura.}
+{1880}{}{É o túmulo onde o Big Jesus escondeu as fichas extras.}
+{1885}{}{Você convenceu Myron a sair dos Stables.}
+
+# 309. GET OUT OF MY WAY (WTG)
+{1957}{}{Tá bom, tá bom! Para de empurrar!}
+{1958}{}{Ei, dá um tempo. Não fui eu que programei a minha IA.}
+{1959}{}{Ah, mil perdõõõões.}
+{1960}{}{Tá bom. Mas da próxima vez, VOCÊ sai do MEU caminho.}
+{1961}{}{Eu cheguei primeiro. Mas faz do SEU jeito.}
+
+# 306. I NEEDED SOME TIME TO MYSELF (WTG)
+{2091}{}{Tem umas fichas pra dividir? Preciso salvar umas mulheres da virgindade.}
+
+# 242. I PICK IT UP PRETTY EASY (240, 241, 243)
+{2675}{myn242a}{Fácil, é? Eu sou o melhor. Duas vezes melhor que qualquer um daqueles fiscais de pinto de Vault City.}
+{2676}{myn242b}{Ah, é, nisso cê tem razão. Mais fácil de aprender do que aqueles fiscais de pinto de Vault City querem que a gente acredite.}
+{2678}{}{Deixa disso, Senhor Insegurança. Tenho outras perguntas...}
+{2679}{}{Que domínio maravilhoso da língua você tem. Até depois, Myron.}
+
+# 243. VAULT CITY (240, 241, 242)
+{2685}{myn243}{Uma cidade a nordeste. Um bando de humanos "geneticamente puros". Têm o nariz tão empinado que se afogam quando chove.}
+{2686}{}{Bom, não aprendi em Vault City. Eu vou pegando essas coisas. É bem fácil, na verdade.}
+{2687}{}{Interessante. Tenho outras perguntas...}
+{2688}{}{Que domínio maravilhoso da língua você tem. Até depois, Myron.}
+
+# NEW PARTY STUFF
+{2004}{myn324}{Do que diabo cê tá falando?}
+{2001}{myn321}{Que merda.}
+{2033}{myn353}{Sei lá.}
+{2023}{myn343}{Prefiro lamber as bolas do Marcus.}
+{2024}{myn344}{Prefiro lamber as bolas enrugadas do Lenny.}
+{2025}{myn345}{Prefiro deixar aquele cão ciborgue arrancar os meus testículos com os dentes.}
+
+{3000}{}{Myron, acho que precisamos conversar sobre... distância.}
+{3001}{}{Vamos falar um instante sobre o seu equipamento.}
+{3002}{}{Esquece que toquei no assunto. Mantenha a mesma distância.}
+{3003}{}{Preciso que você tire essa armadura que está usando.}
+{3004}{}{Com que armas você tem prática, Myron? Alguma?}
+{3005}{}{Deixa pra lá, eu queria outra coisa de você.}
+
+{3025}{}{Que seja.}

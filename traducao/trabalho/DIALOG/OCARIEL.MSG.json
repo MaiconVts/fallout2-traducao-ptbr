@@ -1,0 +1,572 @@
+{
+ "arquivo": "DIALOG/OCARIEL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a short, slender woman wearing a blue velvet sun dress.",
+   "pt": "Você vê uma mulher baixa e esguia usando um vestido de verão de veludo azul."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Ariel, the widow.",
+   "pt": "Você vê Ariel, a viúva."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a short, slender woman wearing a blue velvet sun dress.  She appears to be sad.",
+   "pt": "Você vê uma mulher baixa e esguia usando um vestido de verão de veludo azul.  Ela parece triste."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello, I'm Ariel. I don't think I've seen you here before. Who are you?",
+   "pt": "Olá, eu sou a Ariel. Acho que ainda não tinha te visto por aqui. Quem é você?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Me ",
+   "pt": "Mim "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uh... you look sad. Why?",
+   "pt": "Ahn... você parece triste. Por quê?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Mim ir agora."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hello, Ariel, my name is ",
+   "pt": "Olá, Ariel, meu nome é "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hi. You're looking rather down. What's up?",
+   "pt": "Oi. Você parece bem pra baixo. O que foi?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You don't need to know my name, but I need some information from you.",
+   "pt": "Você não precisa saber o meu nome, mas eu preciso de umas informações suas."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Sorry. I don't have time for this.",
+   "pt": "Desculpa. Não tenho tempo pra isso."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "It's a pleasure to meet you. What can I help you with?",
+   "pt": "É um prazer te conhecer. Em que posso ajudar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Answer questions?",
+   "pt": "Responder perguntas?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Nothing. Bye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "You can't possibly be of any help to me. Bye.",
+   "pt": "Você não tem a menor condição de me ajudar. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'd like to ask you some questions.",
+   "pt": "Eu queria te fazer umas perguntas."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm sorry to intrude on your solitude, but could you answer some questions?",
+   "pt": "Desculpa interromper a sua solidão, mas você poderia responder umas perguntas?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm just having some personal problems. It's nothing, really.",
+   "pt": "É só um problema pessoal meu. Não é nada, sério."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You talk, me listen. It help.",
+   "pt": "Você falar, mim ouvir. Ajudar."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Ok. No talk problem. Answer question?",
+   "pt": "Tá. Sem falar problema. Responder pergunta?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm a good listener, Ariel, and talking about whatever is bothering you may just help.",
+   "pt": "Eu sei ouvir, Ariel, e falar do que está te incomodando talvez ajude."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Ok. Let's forget the problems for now. Can you answer some questions?",
+   "pt": "Tá. Vamos esquecer os problemas por enquanto. Pode responder umas perguntas?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Everybody's got problems, woman. Learn to deal with them.",
+   "pt": "Todo mundo tem problema, mulher. Aprende a lidar com eles."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Forgive me, but I don't have the time for someone with your attitude. Good-day.",
+   "pt": "Me desculpe, mas não tenho tempo pra gente com essa sua atitude. Passar bem."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What do you want to know?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You prisoner?",
+   "pt": "Você prisioneira?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "D'claws treat you ok?",
+   "pt": "Destroçador tratar você bem?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Want leave?",
+   "pt": "Querer sair?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "So why sad?",
+   "pt": "Então por que triste?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "How you come here?",
+   "pt": "Como você vir aqui?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Got go now.",
+   "pt": "Ter que ir agora."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Are you a prisoner here?",
+   "pt": "Você é prisioneira aqui?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Are you treated all right by the deathclaws?",
+   "pt": "Os destroçadores te tratam bem?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Would you like to leave the vault?",
+   "pt": "Você gostaria de sair do refúgio?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "So tell me, Ariel: Why are you so sad?",
+   "pt": "Então me conta, Ariel: por que você está tão triste?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "How did you come to be here at the vault?",
+   "pt": "Como você veio parar aqui no refúgio?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I must be going now.",
+   "pt": "Preciso ir agora."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "No, I can leave anytime I want. The deathclaws have made that very clear to me. They don't hold\r\n anyone here against their will, as far as I know.",
+   "pt": "Não, posso ir embora quando quiser. Os destroçadores deixaram isso bem claro pra mim. Até onde sei, eles não seguram ninguém aqui contra a vontade."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Uh, okay.",
+   "pt": "Ahn, tá."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Got it. Me go.",
+   "pt": "Entendi. Mim ir."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendo."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I think you're lying, bitch.",
+   "pt": "Acho que você tá mentindo, vadia."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I see. If you don't mind, I need to ask you about a few more things.",
+   "pt": "Entendo. Se não se importar, preciso te perguntar mais umas coisas."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Yes. They provide me with food, water, shelter, and protection. I feel very safe here, and\r\n that's more than I could ask for.",
+   "pt": "Sim. Eles me dão comida, água, abrigo e proteção. Eu me sinto muito segura aqui, e isso é mais do que eu poderia pedir."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Okay. Got go then.",
+   "pt": "Tá. Ter que ir então."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Good. Ask more.",
+   "pt": "Bom. Perguntar mais."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "All right. I need to ask you more.",
+   "pt": "Certo. Preciso te perguntar mais."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Okay. On to some other stuff, then.",
+   "pt": "Tá. Vamos pra outros assuntos, então."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Great. A lizard lover.",
+   "pt": "Ótimo. Alguém que adora lagarto."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I've considered it, but I would have to say no. I feel safer here than anywhere else I've ever\r\n lived. I do get lonely for the company of other people like myself, but hopefully others will come to\r\n live here in the future and satisfy that need.",
+   "pt": "Já pensei nisso, mas teria que dizer que não. Eu me sinto mais segura aqui do que em qualquer outro lugar onde já morei. Sinto falta da companhia de outras pessoas como eu, mas espero que outras venham morar aqui no futuro e preencham essa falta."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Me go. Wavy bye bye.",
+   "pt": "Mim ir. Tchauzinho."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Tell more.",
+   "pt": "Falar mais."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Fine, you can rot here for all I care.",
+   "pt": "Tá, por mim você pode apodrecer aqui."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Okay. I guess I'll go now.",
+   "pt": "Tá. Acho que vou indo agora."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You've been very helpful, but I must trouble you for more.",
+   "pt": "Você ajudou muito, mas preciso incomodar mais um pouco."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "My husband recently died. I miss him and I'm having problems adjusting. That's all.",
+   "pt": "Meu marido morreu há pouco tempo. Sinto falta dele e está difícil me acostumar. É só isso."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Sorry, how happen?",
+   "pt": "Triste, como acontecer?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Ooops. Got go, hear elder calling.",
+   "pt": "Ops. Ter que ir, ouvir anciã chamar."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I'm sorry to hear that. How did it happen?",
+   "pt": "Sinto muito. Como aconteceu?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Tough break. I'll be seeing ya.",
+   "pt": "Que azar. A gente se vê."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Shit happens, people die. Usually when I'm around.",
+   "pt": "Merda acontece, gente morre. Geralmente quando eu tô por perto."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I've already told you about the raid. That's when it happened.",
+   "pt": "Já te contei do ataque. Foi quando aconteceu."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "My husband and I were travelling with a caravan on its way to the New California Republic. We\r\n wanted to start a new life for ourselves and our daughter, Sandy. Unfortunately, the caravan was\r\n attacked by raiders one night. They were incredibly brutal. They killed everyone: men, women, and\r\n children. Rand, my husband, died trying to defend Sandy and me. We were to die next when a miracle\r\n occurred. ",
+   "pt": "Meu marido e eu viajávamos com uma caravana a caminho da República da Nova Califórnia. Queríamos começar uma vida nova pra nós e pra nossa filha, Sandy. Infelizmente, a caravana foi atacada por invasores numa noite. Eles eram de uma brutalidade inacreditável. Mataram todo mundo: homens, mulheres e crianças. Rand, meu marido, morreu tentando defender a Sandy e a mim. Nós íamos ser as próximas a morrer quando aconteceu um milagre. "
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Uh... wow.",
+   "pt": "Ahn... uau."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Glad you, little one, both okay.",
+   "pt": "Mim feliz você e pequena bem."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Me outta here. Bye.",
+   "pt": "Mim vazar daqui. Tchau."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Wow. What a story.",
+   "pt": "Uau. Que história."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "What a crock of sh... I'm outta here.",
+   "pt": "Que monte de mer... Tô indo."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Thank goodness that you and your daughter are safe.",
+   "pt": "Graças a Deus que você e a sua filha estão a salvo."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Hello again. How are you?",
+   "pt": "Olá de novo. Como vai?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Go away, you bastard! I want nothing to do with you.",
+   "pt": "Vai embora, desgraçado! Não quero nada com você."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Go away, bitch! I have nothing to say to you.",
+   "pt": "Vai embora, desgraçada! Não tenho nada pra falar com você."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": ". Yes, I'm new here.",
+   "pt": ". Sim, acabei de chegar aqui."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I was holding Sandy behind me, trying to keep her from the monster that had shot Rand. He stood\r\n next to my husband's body and laughed at me as he aimed his gun at my head. Suddenly, this huge claw\r\n came out of the darkness, grabbed him from behind and... well, thank goodness that Sandy didn't see\r\n what happened next. Anyway, the raiders were being wiped out by this group of deathclaws. The one that\r\n saved Sandy and me stood near us and talked to me. He kept reassuring me that I was safe, and that he\r\n was sorry that he couldn't have gotten there sooner to help us. Afterwards, the deathclaws brought us\r\n here.",
+   "pt": "Eu segurava a Sandy atrás de mim, tentando protegê-la do monstro que tinha atirado no Rand. Ele estava de pé ao lado do corpo do meu marido e ria de mim enquanto apontava a arma pra minha cabeça. De repente, uma garra enorme saiu da escuridão, agarrou ele por trás e... bom, graças a Deus a Sandy não viu o que veio depois. Enfim, os invasores estavam sendo exterminados por um grupo de destroçadores. O que salvou a Sandy e a mim ficou perto de nós e falou comigo. Ele não parava de me garantir que eu estava a salvo, e que sentia muito por não ter conseguido chegar antes pra nos ajudar. Depois, os destroçadores nos trouxeram pra cá."
+  }
+ ]
+}

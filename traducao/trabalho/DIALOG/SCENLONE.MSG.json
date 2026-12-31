@@ -1,0 +1,845 @@
+{
+ "arquivo": "DIALOG/SCENLONE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a striking woman in a long robe.",
+   "pt": "Você vê uma mulher impressionante de túnica longa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's the Enlightened One.",
+   "pt": "É a Iluminada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Her fixed stare and expression of mindless bliss would be disturbing were she not so tranquil.",
+   "pt": "O olhar fixo e a expressão de êxtase vazio seriam perturbadores, se ela não fosse tão serena."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Greetings, child. Are you one of the Enlightened?",
+   "pt": "Saudações, criança. Você está entre os Iluminados?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "<Drool>",
+   "pt": "<Baba>"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Sure, why not?",
+   "pt": "Claro, por que não?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Well, I am the Chosen One.",
+   "pt": "Bom, eu sou a Alma Escolhida."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Uh, I really don't know what you're talking about.",
+   "pt": "Hã, não sei mesmo do que você está falando."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "So you're the itch Merk wants scratched!",
+   "pt": "Então é você a coceira que o Merk quer que cocem!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I just want to be alone.",
+   "pt": "Só quero ficar sem ninguém por perto."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hello? Anybody there?",
+   "pt": "Olá? Tem alguém aí?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Guh.",
+   "pt": "Guh."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No-body here.",
+   "pt": "Nin-guém aqui."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Oh dear, a Level One. Still trapped in primitive state. Perhaps a zeta-scan alignment would help. Would you like that?",
+   "pt": "Ai, céus, um Nível Um. Ainda em estado primitivo. Talvez um alinhamento por zeta-scan ajude. Gostaria de um?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Zay-ta!",
+   "pt": "Zé-ta!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "No!",
+   "pt": "Não!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Please don't mock the Church of Hubology. It's oppressives like you who make things hard for the rest of us. Oh, dear. I'm all turbulent!",
+   "pt": "Por favor, não zombe da Igreja da Hubologia. São os opressivos como você que dificultam as coisas pra todos nós. Ai, céus. Estou em turbulência!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Chosen One? Don't you mean AHS-One? Just what text are you working from?",
+   "pt": "Alma Escolhida? Não quer dizer AHS-Um? Afinal, por qual texto você está se guiando?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "It's simple. I am the Chosen One because that is what must be.",
+   "pt": "É simples. Sou a Alma Escolhida porque é o que tem de ser."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "AHS one?",
+   "pt": "AHS um?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "That's what my Elder says I am.",
+   "pt": "É o que a minha Anciã diz que sou."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What are you talking about?",
+   "pt": "Do que você está falando?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Can we just get to the part where you sprinkle holy water on me or something?",
+   "pt": "Dá pra ir logo pra parte em que você joga água benta em mim ou coisa assim?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Oh. Well, are you seeking true understanding and spiritual peace? We can help.",
+   "pt": "Ah. Bem, você busca a verdadeira compreensão e a paz espiritual? Podemos ajudar."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "No, I'm looking for a GECK.",
+   "pt": "Não, estou procurando um G.E.C.K."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Help? How?",
+   "pt": "Ajudar? Como?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "A rocket launcher gives me all the spiritual peace I need, lady.",
+   "pt": "Um lança-foguetes me dá toda a paz espiritual de que preciso, dona."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "\"True understand\" this! (rude hand gesture with the middle finger)",
+   "pt": "\"Verdadeira compreensão\" é isto aqui! (gesto grosseiro com o dedo do meio)"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Merk? What's he want?",
+   "pt": "Merk? O que ele quer?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Simple. He wants you dead. Say bye-bye.",
+   "pt": "Simples. Quer te ver sem vida. Dá tchauzinho."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I don't know what you did, but he's put a contract out on you.",
+   "pt": "Não sei o que você fez, mas ele encomendou a sua morte."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Wonderful, brother. So what level are you?",
+   "pt": "Maravilha, irmão. E qual é o seu nível?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I asked you first.",
+   "pt": "Perguntei primeiro."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What level are you?",
+   "pt": "Qual é o seu nível?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Oh. I assumed you could see my aura. I'm sorry.",
+   "pt": "Ah. Presumi que você conseguisse ver a minha aura. Me desculpe."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Oh. I assumed you could see my aura. I'm sorry.",
+   "pt": "Ah. Presumi que você conseguisse ver a minha aura. Me desculpe."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": " ",
+   "pt": ""
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Why, I'm at Transcendency, of course.",
+   "pt": "Ora, estou na Transcendência, claro."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Uhhh...isn't it really impolite to go talking about levels?",
+   "pt": "Hãã... não é muito falta de educação ficar falando de níveis?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Honestly! I don't know what they expect me to accomplish surrounded by such rim meat!",
+   "pt": "Francamente! Não sei o que esperam que eu realize no meio dessa gentalha da borda!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Ah, such enthusiasm. Come with me.",
+   "pt": "Ah, quanto entusiasmo. Venha comigo."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "\"Lost are those who will not seek the Hub.\" If you should ever change your mind, you are always welcome.",
+   "pt": "\"Perdidos estão os que não buscam o Hub.\" Se um dia mudar de ideia, sempre haverá lugar pra você."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Do not shout! Now I've got a neurodyne to align!",
+   "pt": "Não grite! Agora tenho um neurodino pra alinhar!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Predestination? What about free will? By your belief, nothing you do has any meaning since it's all determined in advance. It's like you're just a pawn in a game.",
+   "pt": "Predestinação? E o livre-arbítrio? Pela sua crença, nada do que você faz tem sentido, já que tudo está determinado de antemão. É como se você fosse só uma peça num jogo."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You misunderstand. Only my potential as the Chosen One is pre-determined. My choices and my actions determine the fulfillment of that potential.",
+   "pt": "Você entendeu mal. Só o meu potencial como Alma Escolhida é predeterminado. Minhas escolhas e minhas ações determinam a realização desse potencial."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Of course the universe is deterministic! After all, we've been put here for some purpose that's already known to our creator.",
+   "pt": "Claro que o universo é determinista! Afinal, fomos postos aqui para algum propósito que o nosso criador já conhece."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Nonsense. There is no organizing force determining our fates. In fact there's no 'higher power' behind anything. The universe is just chance. I am the Chosen One because others have declared it. That's all.",
+   "pt": "Bobagem. Não existe força organizadora nenhuma determinando o nosso destino. Aliás, não há \"poder superior\" por trás de nada. O universo é puro acaso. Sou a Alma Escolhida porque outros declararam que sou. Só isso."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Aligned Hub Seeker. You are obviously not Enlightened.",
+   "pt": "Buscador do Hub Alinhado. É óbvio que você não alcançou a Iluminação."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "A primitive belief - but you show signs of great promise.  We can show you the higher path. Would you like to know more?",
+   "pt": "Uma crença primitiva, mas você dá sinais de grande potencial. Podemos te mostrar o caminho superior. Gostaria de saber mais?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I can't help you with that. However, our scientists in San Francisco might know something. Perhaps you should travel there.",
+   "pt": "Não posso ajudar com isso. No entanto, nossos cientistas em San Francisco talvez saibam de algo. Talvez você deva viajar até lá."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "By purging you of the negative psychic energy that keeps you in an oppressive state. Only then can you be Enlightened!",
+   "pt": "Purgando a energia psíquica negativa que mantém você em estado opressivo. Só então poderá alcançar a Iluminação!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Neurodynes are the psychic centers of the body. They become polluted by the spiritual remnants of the people who died in the War. Their psi-energies imprint into our neurodynes at birth and hold us in an oppressive state. Alignment erases these imprints.",
+   "pt": "Os neurodinos são os centros psíquicos do corpo. Eles se poluem com os resíduos espirituais das pessoas que morreram na Guerra. As energias psi delas se imprimem nos nossos neurodinos no nascimento e nos mantêm em estado opressivo. O alinhamento apaga essas impressões."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "As long as your brain chemistry is affected by negative psychic energy, your true spiritual potential is oppressed. Worse still, oppressives can transmit this energy unless they are very, very strong-willed.",
+   "pt": "Enquanto a química do seu cérebro for afetada por energia psíquica negativa, seu verdadeiro potencial espiritual está oprimido. Pior ainda, os opressivos podem transmitir essa energia, a não ser que tenham uma vontade muito, muito forte."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Enlightenment happens when all your neurodynes are aligned. Then you become an AHS, Aligned Hub Seeker, which is the goal of all Hubonites.",
+   "pt": "A Iluminação acontece quando todos os seus neurodinos estão alinhados. Então você se torna um AHS, Buscador do Hub Alinhado, que é a meta de todos os hubonitas."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Neurodynes?",
+   "pt": "Neurodinos?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Enlightened?",
+   "pt": "Iluminação?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Oppressive state?",
+   "pt": "Estado opressivo?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "So how's this purging work? Is it painful?",
+   "pt": "E como é essa purgação? Dói?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "It's not painful. You just undergo a zeta-scan. I can do one now, if you like.",
+   "pt": "Não dói. Você só passa por um zeta-scan. Posso fazer um agora, se quiser."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "No way!",
+   "pt": "Nem a pau!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "The Church of Hubology exists to free mankind from the chains that have kept his full spiritual potential in shackles.",
+   "pt": "A Igreja da Hubologia existe para libertar a humanidade das correntes que mantêm seu pleno potencial espiritual agrilhoado."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "How do you do that?",
+   "pt": "Como vocês fazem isso?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Oh yeah, like \"Let my psyche go,\" right?",
+   "pt": "Ah, sim, tipo \"Deixa a minha psique ir\", né?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "That is not an ability that I possess. Is there something else that I can help you with? An alignment perhaps?",
+   "pt": "Essa não é uma habilidade que eu possua. Há mais alguma coisa em que eu possa ajudar? Um alinhamento, talvez?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I'll take the alignment.",
+   "pt": "Aceito o alinhamento."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I need some information. Vault 13 - what do you know about it?",
+   "pt": "Preciso de uma informação. Refúgio 13: o que você sabe sobre ele?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "How have things been going?",
+   "pt": "Como têm andado as coisas?"
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Forget about it. No hard feelings. That's all.",
+   "pt": "Esquece. Sem ressentimentos. É só isso."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": " ",
+   "pt": ""
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Yes!",
+   "pt": "Sim!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": " ",
+   "pt": ""
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Transcendency?  Honestly, how do they expect me to spread the word out here when they don't even keep me up-to-date on the latest doctrine!?",
+   "pt": "Transcendência? Francamente, como esperam que eu espalhe a palavra aqui fora se nem me mantêm a par da doutrina mais recente!?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "(Continue)",
+   "pt": "(Continuar)"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Were you asleep during indoctrination? Hmmph - you are not one of the Enlightened!",
+   "pt": "Você dormiu durante a doutrinação? Hunf! Você não está entre os Iluminados!"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "So you're saying there's some higher power who creates us with a purpose and then just abandons us? I can't believe any being would be so callous. Come, embrace the Church of Hubology. Let us show you the true way.",
+   "pt": "Então você está dizendo que existe um poder superior que nos cria com um propósito e depois simplesmente nos abandona? Não consigo acreditar que algum ser seja tão insensível. Venha, abrace a Igreja da Hubologia. Deixe-nos mostrar o caminho verdadeiro."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "What true way?",
+   "pt": "Que caminho verdadeiro?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Without control of your own life, though, what's the point? Nothing you do has any value. Did you choose to get up this morning? No, you're just a puppet by your own philosophy. Now, we at the church of Hubology have a true answer.",
+   "pt": "Mas, sem controle sobre a própria vida, qual é o sentido? Nada do que você faz tem valor. Foi você quem escolheu levantar hoje de manhã? Não, pela sua própria filosofia você não passa de um fantoche. Já nós, da Igreja da Hubologia, temos uma resposta verdadeira."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Which is?",
+   "pt": "Que é?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Sure you do.",
+   "pt": "Claro que têm."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Oh, what a sad and empty philosophy that is! Even if it were true, the only course for you is to seek to develop yourself. It is the only thing you have any control over. The Church of Hubology can help.",
+   "pt": "Ah, que filosofia mais triste e vazia! Mesmo que fosse verdade, o único rumo pra você seria buscar se desenvolver. É a única coisa sobre a qual você tem algum controle. A Igreja da Hubologia pode ajudar."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "How?",
+   "pt": "Como?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Oh, get out of my face.",
+   "pt": "Ah, sai da minha frente."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Vault 13? Our scientists have been searching for it somewhere to the west. That is all I know. Are you sure you don't want an alignment?",
+   "pt": "Refúgio 13? Nossos cientistas andam procurando por ele em algum lugar a oeste. É tudo que sei. Tem certeza que não quer um alinhamento?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Sure, why not.",
+   "pt": "Claro, por que não."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "No thanks. I'm fine.",
+   "pt": "Não, valeu. Tô bem."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I tell you, spreading the word of Hubology out here is harder than you can imagine! AHS-9 just doesn't understand the difficulty. In fact, I've written it all down. Say, would you be willing to deliver it to AHS-9 in San Francisco? I can't promise any reward, but I know AHS-9 will appreciate it.",
+   "pt": "Vou te contar, espalhar a palavra da Hubologia aqui fora é mais difícil do que você imagina! A AHS-9 simplesmente não entende a dificuldade. Aliás, escrevi tudo. Será que você toparia entregar à AHS-9 em San Francisco? Não posso prometer recompensa, mas sei que a AHS-9 vai agradecer."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Sure, why not?",
+   "pt": "Claro, por que não?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "No thanks. I don't get involved.",
+   "pt": "Não, valeu. Não me envolvo."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Excellent. Here is the letter. Now, can I do anything else for you? A zeta-scan?",
+   "pt": "Excelente. Aqui está a carta. Posso fazer mais alguma coisa por você? Um zeta-scan?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "A scan? Why not.",
+   "pt": "Um scan? Por que não."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "You've already done enough. Bye.",
+   "pt": "Você já fez o bastante. Tchau."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Then I've spoken too much already. Goodbye",
+   "pt": "Então já falei demais. Adeus"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Greetings again. How can the Church of Hubology help you?",
+   "pt": "Saudações de novo. Em que a Igreja da Hubologia pode ajudar?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "<Drool>",
+   "pt": "<Baba>"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "So you're the itch Merk wants scratched!",
+   "pt": "Então é você a coceira que o Merk quer que cocem!"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Uh, I really don't know what you're talking about.",
+   "pt": "Hã, não sei mesmo do que você está falando."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "What does the church do?",
+   "pt": "O que a igreja faz?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Oops. Wrong door.",
+   "pt": "Opa. Porta errada."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Killing me will serve no purpose. I'm not a threat to Merk, I simply irritate him because of my beliefs. I hope you'll refuse to honor the contract.",
+   "pt": "Me matar não vai servir de nada. Não sou ameaça pro Merk, só o irrito por causa das minhas crenças. Espero que você se recuse a cumprir o contrato."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Yeah, you seem harmless.",
+   "pt": "É, você parece inofensiva."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Forget it. You're one dead Hubologist.",
+   "pt": "Pode esquecer. Pra você, hubologista, é o fim da linha."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "I don't have time for idiots. Please go away.",
+   "pt": "Não tenho tempo pra idiotas. Por favor, vá embora."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Out, apostate!",
+   "pt": "Fora, apóstata!"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "There is nothing you can say to gain favor in the Church of Hubology, blasphemer.",
+   "pt": "Não há nada que você possa dizer pra ganhar favor na Igreja da Hubologia, blasfêmia em pessoa."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Close your eyes. This won't hurt a bit.",
+   "pt": "Feche os olhos. Não vai doer nada."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "There. We erased a few nasty imprints! You are now an AHS-1. Now, if you'll excuse me, I have to tend my church.",
+   "pt": "Pronto. Apagamos umas impressões bem feias! Agora você é AHS-1. Se me der licença, preciso cuidar da minha igreja."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Greetings, fellow seeker. There is nothing more I can do for you. You must continue your journey as an AHS-1 on your own.",
+   "pt": "Saudações, alma buscadora. Não há mais nada que eu possa fazer por você. Você deve continuar sua jornada como AHS-1 por conta própria."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "The church is closed. Come back tomorrow.",
+   "pt": "A igreja está fechada. Volte amanhã."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "I would love to help you, but even an AHS-4 must sleep. Come back in daylight.",
+   "pt": "Eu adoraria ajudar, mas até uma AHS-4 precisa dormir. Volte quando for dia."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Intruder! Do you plan to desecrate this place? Out!",
+   "pt": "Invasão! Você pretende profanar este lugar? Fora!"
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Wonderful, sister. So what level are you?",
+   "pt": "Maravilha, irmã. E qual é o seu nível?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": " ",
+   "pt": ""
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "experience for taking care of the Hubologist for Merk.",
+   "pt": "de experiência por cuidar da hubologista para o Merk."
+  }
+ ]
+}

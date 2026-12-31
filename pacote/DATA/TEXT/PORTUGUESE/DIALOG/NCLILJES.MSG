@@ -1,0 +1,455 @@
+# 0. QUICK LOOK
+
+# 0. LOOK
+{150}{}{Você vê um jovem queimado de sol, vestido de couro preto e correntes. O rosto é marcado por cicatrizes de acne.}
+{151}{}{Você vê Lil' Jesus Mordino.}
+{152}{}{Você vê Lil' Jesus Mordino. Ele está vestido quase todo de couro preto e brincando com uma das suas facas.}
+
+# 1. FLOAT [ENCLAVE DESTROYED] (WTG)
+{200}{}{E aí! }
+{201}{}{Do caralho, }
+{202}{}{::Faz sinal de joinha::}
+{203}{}{::Assobia::}
+
+# 2. FLOAT [POWER ARMOR] (WTG)
+{220}{}{Como é que você mija com esse troço?}
+
+# 3. FLOAT/CLICK [MADE MAN, SAME FAM, ARMED (WTG)
+{230}{}{Bela máquina essa sua, }
+
+# 4. FLOAT/CLICK [MADE MAN, SAME FAMILY, SNEAK] (WTG)
+{240}{}{Que que cê tá se esgueirando, hein, }
+
+# 5. FLOAT [MADE MAN: MORDINO] (WTG)
+{250}{}{Qualé, }
+{5250}{}{?}
+{251}{}{Eeeei... }
+{252}{}{Caralho, que calor.}
+{253}{}{Eeeei! Que que cê anda fazendo, }
+{254}{}{Bom te ver, }
+{255}{}{Ei! Vem ver a minha faca nova, }
+{256}{}{Que merda o meu Pai te mandou fazer agora, }
+{257}{}{A gente vai sair hoje, }
+{258}{}{Minha faca tá precisando de sangue dos Bishops...}
+{259}{}{Vou retalhar tanto Salvatore que vão me chamar de "açougueiro"...}
+
+# 7. FLOAT [MADE MAN, NOT SAME FAMILY] (WTG)
+{270}{}{Ô! Cabrón! Tá procurando o Anjo da Morte? Vaza!}
+{271}{}{Tu tem uns cojones pra entrar aqui, }
+{272}{}{Hijo de puta...}
+{273}{}{Você }
+{274}{}{Se ainda estiver aqui quando eu acabar a minha bebida, vou talhar o meu nome na tua cara.}
+{275}{}{::Começa a brincar com a faca de um jeito ameaçador.::}
+{276}{}{Procurando a tua hermana, }
+{277}{}{Que por... você! Você, que que cê tá fazendo aqui?}
+{278}{}{Ô! Puta! Tá procurando o Anjo da Morte? Vaza!}
+{279}{}{Pensei que te mantinham trancada no canil, puta.}
+{280}{}{Se não veio beijar a minha bunda, }
+{281}{}{Hija de puta...}
+
+# 9. FLOAT/CLICK [MALE, ARMED, RESPECTFUL] (WTG)
+{300}{}{Ô! Hombre, não pode andar com isso aqui dentro.}
+{301}{}{Ô! Mano, guarda esse troço antes de deixar o pessoal nervoso.}
+
+# 10. FLOAT/CLICK [FEMALE, ARMED, RESPECTFUL] (WTG)
+{310}{}{Ô! Chica, não pode andar com isso aqui dentro.}
+{311}{}{Ô! Chica, guarda esse troço antes de deixar o pessoal nervoso.}
+
+# 11. FLOAT/CLICK [MALE, SNEAK, PRIZEFIGHTER] (WTG)
+{320}{}{Que diabo cê tá se esgueirando, }
+
+#12. FLOAT/CLICK [FEMALE, SNEAK, PRIZEFIGHTER] (WTG)
+{330}{}{Se esgueirando por quê, chica? Com um gancho de direita desses, devia andar de cabeça erguida.}
+
+# 13. FLOAT [MALE, PRIZEFIGHTER] (WTG)
+{340}{}{Onde cê aprendeu a lutar, }
+{341}{}{Cê tem os cojones de um Mordino.}
+{342}{}{A última luta foi coisa de epopeia, hombre.}
+{343}{}{Voa como uma borboleta, pica como uma abelha. É isso aí, é você, }
+{344}{}{Sabe, os Mordinos podiam usar um músculo que nem você, }
+{345}{}{Apostei em você, o dinheiro mais bem investido da minha vida. Você tava soltando gancho que nem se fosse de graça.}
+{346}{}{Te vi lutar no ringue, }
+{347}{}{Quanto cê puxa no supino, }
+{348}{}{Onde cê treina, hein?}
+{349}{}{Cuidado com o Masticator. Ele gosta de comer orelha.}
+{350}{}{Eu te pagava uma bebida se não tivesse torrado toda a grana apostando no teu adversário.}
+{351}{}{De onde cê é, pra lutar assim? Cê é bom. Quer dizer, BOM mesmo.}
+{352}{}{Onde cê aprendeu a lutar, chica? Cê é feroz. Cê tem os MOVIMENTOS.}
+{353}{}{A última luta foi coisa de epopeia da porra, chica.}
+{354}{}{Onde cê treina, hein? Precisa de alguém pra fazer apoio?}
+
+# 15. FLOAT/CLICK [ARMED, PORN STAR, FEMALE] (WTG)
+{370}{}{Ei, ei, ei! Chica, quer que eu guarde essa arma pra você?}
+{371}{}{Que foi, quer que eu te reviste toda e tudo? Vai, pendura esse ferro no ombro antes que eu tenha que pegar pesado.}
+
+# 16. FLOAT [MALE, SNEAK, PORN STAR] (WTG)
+
+# 17. FLOAT/CLICK [SNEAK, PORN STAR, FEMALE] (WTG)
+{390}{}{Com um corpo desses, não tem como passar de fininho pelo Lil' Jesus, chica.}
+
+# 18. FLOAT [PORN STAR] (WTG)
+{400}{}{Teu filme não foi ruim, mas é claro que cê precisa de umas dicas minhas. ::Ri::}
+{401}{}{Ei, }
+{402}{}{Tô pronto, tô disponível, me bota num filme, beleza? A gente tá falando de bilheteria, }
+{403}{}{Eu sou o amante latino supremo. Não existe amante latino que nem eu.}
+{404}{}{Fala de mim pros Irmãos, }
+{405}{}{Fala bem de mim pros irmãos, beleza?}
+{406}{}{Cê tá fazendo a coisa certa, se chegando nos Mordinos. A gente vai longe.}
+{407}{}{Precisa de narco? Birita? Umas fichas? Eu arrumo pra você. Tenho co-ne-xões, sacou?}
+{408}{}{Então que tal eu e você fazendo um filme? Vou te tratar bem, chica. Te mostro o que um amante latino sabe fazer.}
+{409}{}{Por que não passa aqui depois do trabalho?}
+{410}{}{Cê tem alguma amiga?}
+{411}{}{Precisa de Jet? Eu arrumo pra você, chica.}
+{412}{}{Chica, não tem nada que eu não faria por você... vai. Me dá um beijiiinho.}
+
+# 20. FLOAT/CLICK [ARMED, SLAVER] (WTG)
+{425}{}{Não fica exibindo ferro por aqui, amigo. Guarda isso.}
+
+# 21. FLOAT/CLICK [SNEAK, SLAVER] (WTG)
+{435}{}{Não precisa se esgueirar, escravagista, falô? Cê tá entre amigos.}
+
+# 22. FLOAT/CLICK [ARMED, NO REP] (WTG)
+{445}{}{Ô! Cê é burro ou o quê? Guarda esse troço antes que eu tenha que te machucar.}
+{446}{}{Tá querendo uma lobotomia de beco? Guarda esse troço.}
+{447}{}{Ô, chica! Cê é burra ou o quê? Guarda esse troço antes que eu tenha que te machucar.}
+
+# 24. FLOAT/CLICK [SNEAK, MALE, NO REP] (WTG)
+{455}{}{Que diabo cê tá se esgueirando? Quer levar tiro?}
+
+# 25. FLOAT/CLICK [SNEAK, FEMALE, NO REP] (WTG)
+{460}{}{Se esgueirando por quê, chica? Quer levar tiro?}
+
+# 26. FLOAT/CLICK [COMPANION: ROBOBRAIN] (WTG)
+{465}{}{Tira essa lata de lixo com rodinha daqui.}
+{466}{}{Robô não entra aqui. Vaza.}
+{467}{}{Esse robô vai virar sucata se ficar.}
+
+# 27. FLOAT/CLICK [COMPANION: MARCUS] (WTG)
+{475}{}{Bem que EU senti cheiro de mutante. Tira ele daqui antes que a gente fique bravo.}
+{476}{}{Cê é fã de mutante? O lugar dele é LÁ FORA. Senão.}
+{477}{}{Se esse mutante ficar por aqui, vai virar alvo de tiro.}
+
+# 28. FLOAT/CLICK [COMPANION: LENNY] (WTG)
+{485}{}{Bem que EU senti cheiro de coisa podre. Tira esse teu necrótico daqui.}
+{486}{}{Tira esse necrótico fedorento daqui. Agora.}
+{487}{}{Se esse necrótico não sair daqui em um minuto, vai ficar mais morto do que já tá.}
+
+# 29. IF KNIFE (WTG)
+{495}{}{Ei, você. Chega aqui e me deixa ver essa faca.}
+{496}{}{Faca bonita.}
+{497}{}{Posso ver essa faca um segundinho?}
+
+# 30. INTRO (WTG)
+{505}{}{Hã? }
+{506}{}{Quer alguma coisa, amigo?}
+{507}{}{Quer alguma coisa, chica?}
+{508}{}{Huu uuh?}
+{511}{}{Sair andando}
+{512}{}{Quem é você?}
+{513}{}{Desculpe. Achei que era outra pessoa.}
+
+# 31. SECOND TIME, NORMAL (WTG)
+{522}{}{Hein...? Você de novo? Que que cê quer agora?}
+{523}{}{Eeeeei... qualé, chegado? Tá pensando em alguma coisa?}
+{524}{}{Mim debaixo de onde}
+{525}{}{A-mi-go?}
+{526}{}{Tchiiii-ca Tchiiic-aaaah}
+{529}{}{Eu tinha umas perguntas...}
+{530}{}{Deixa pra lá. Desculpe incomodar.}
+
+# 32. PRIZEFIGHTER (WTG)
+{540}{}{}
+{541}{}{}
+{542}{}{Ei, ei, ei! Você é }
+{544}{}{Bota fogo bota fogo}
+{547}{}{Valeu, Lil' Jesus. Ei, eu tinha umas perguntas pra você...}
+{548}{}{Valeu pelo elogio. Só estava de passagem; tenho que ir.}
+{549}{}{É, não preciso que você me diga isso. Só se cuida.}
+
+# 33. MADE MAN (SAME) (WTG)
+{560}{}{Eeeeei! Como é que vai, }
+{562}{}{Já tão te atendendo, ou tenho que chamar uma das putas pra te arrumar? Há!}
+{563}{}{Já tão te atendendo, ou tenho que chamar uma das garçonetes pra te arrumar? Há!}
+{567}{}{Não, tudo bem. Olha, eu tinha umas perguntas pra você, Jesus...}
+{568}{}{Não, tudo certo, valeu. A gente se vê.}
+
+# 34. SLAVER (WTG)
+{582}{}{Hein? Tá querendo negociar, escravagista? Tem mercadoria pra descarregar?}
+{583}{}{Mim descarregar! Mim descarregar!}
+{586}{}{Claro. É com você que eu falo?}
+{587}{}{Agora não. Mas eu tinha umas perguntas pra você...}
+{588}{}{Agora não. Talvez mais tarde.}
+
+# 35. RETARD (30, 31, 32, 33, 34, 36, 63)
+{600}{}{Heh. Cê andou agachado no sol tempo demais. Cai fora.}
+{601}{}{É... certo. Se cuida, amigo. A gente se vê.}
+{602}{}{É... certo. Se cuida, chica. A gente se vê.}
+{603}{}{Heh. Talvez seja melhor voltar lá fora e se agachar no sol, tribal. Areja o ambiente aqui.}
+{604}{}{Toooo-bem}
+
+# 36. SECOND TIME (WTG)
+{620}{}{Some daqui.}
+{621}{}{Aparece por aqui de novo, e te encho de tanto chumbo que nem o Superman vai conseguir enxergar através de você.}
+{622}{}{::Brinca com a faca de um jeito ameaçador::}
+{623}{}{::Cospe aos seus pés::}
+{624}{}{Cê tem cara de quem não sabe quando tá pra morrer.}
+{625}{}{Vaza antes que eu te apague.}
+{626}{}{Aparece por aqui de novo, e eu te estripo.}
+
+# 37. QUESTION NODE (31, 32, 33, 34, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 50, 51, 52, 54, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65)
+{640}{}{(Limpa as unhas com a faca.) Pergunta... TODO MUNDO tem pergunta...}
+{641}{}{(Palita os dentes com a unha suja.) Fala.}
+{642}{}{Tá pensando em alguma coisa?}
+{643}{}{O que era aquilo que você tava dizendo sobre a Família Mordino?}
+{1643}{}{Quem é essa Família Mordino de que você falou?}
+{644}{}{Estou procurando trabalho.}
+{645}{}{O que tem pra fazer em New Reno pra relaxar?}
+{646}{}{Sabe alguma coisa sobre a overdose de Jet do Richard Wright?}
+{647}{}{Pode me ensinar a lutar com faca?}
+{648}{}{Deixa pra lá. A gente se vê.}
+
+# 38. WHO ARE YOU? (30, 31, 32, 33, 34, 36, 63, 64, 65)
+{660}{}{Eu? Se precisa perguntar... heh. Meu nome é Jesus. Jesus Mordino. Igual ao meu Pai, ele é o BIG Jesus, chefe da família Mordino INTEIRA aqui em Reno. Então a maioria me chama de Lil' Jesus. Evita confusão, sabe?}
+{661}{}{Família Mordino? Quem são?}
+{662}{}{Ouvi falar da sua família. Dizem que vocês são uma força a ser respeitada.}
+{663}{}{Estou procurando trabalho. A Família Mordino está contratando?}
+{665}{}{Sabe o que tem pra fazer em New Reno pra relaxar?}
+{666}{}{Entendi. Olha, eu tinha umas perguntas...}
+
+# 39. FAMILY MORDINO? WHO'S THAT? (37, 38)
+{680}{}{Nós, os Mordinos, vamos mandar em New Reno... e em Redding também. Você vai ver.}
+{681}{}{Família MORDINO? Andou tomando Jet demais, mano? Nós, os Mordinos, mandamos em New Reno... e em Redding também.}
+{682}{}{Família MORDINO? Andou tomando Jet demais, chica? Nós, os Mordinos, mandamos em New Reno... e em Redding também.}
+{683}{}{Parece que a família Mordino é o lado certo pra se juntar... pode me arrumar isso?}
+{684}{}{O que quer dizer com Redding?}
+{685}{}{Redding? Onde é isso?}
+{686}{}{Parece que os Mordinos têm um futuro brilhante. Olha, eu tinha umas perguntas...}
+{687}{}{Vocês, Mordinos, falam grosso, mas têm cojones pequenos. O que tem a dizer disso, LITTLE Jesus?}
+
+# 40. REDDING? WHERE'S THAT? (39)
+{700}{}{Pro noroeste, mano. }
+{701}{}{Pro noroeste, chica. }
+{702}{}{Se nunca foi lá, não tá perdendo nada. Um bando de mineiro sem pescoço que gosta de VOAR, tá ligado?}
+{703}{}{Não muito. O que você quer dizer?}
+{704}{}{São um bando de viciados em narcos?}
+{705}{}{Saquei. Eu tinha outras perguntas...}
+{706}{}{Tenho que ir. Até mais, Jesus.}
+
+# 41. WHAT DO YOU MEAN ABOUT REDDING? (39)
+{720}{}{Um bando de mineiro sem pescoço, cavando na terra, mas gostam de VOAR, tá ligado?}
+
+# 42. NOT REALLY. WHAT DO YOU MEAN? (40, 41)
+{740}{}{Esses sem-pescoço cavam atrás de ouro, sacou, mas o que NÓS damos pra eles é melhor que ouro, tá ligado? Eles dão TODO o ouro que cavam só por um TIQUINHO de Jet. Todo mundo feliz.}
+{742}{}{Parece mesmo. Olha, eu tinha outras perguntas...}
+
+# 43. THEY'RE A BUNCHA DRUG ADDICTS? (40, 41, 42)
+{760}{}{Bom, quando provaram o Jet pela primeira vez, viraram. Ninguém para numa dose só.}
+{761}{}{De onde vem o Jet?}
+{762}{}{Saquei. Olha, eu tinha outras perguntas...}
+
+# 44. WHERE DOES THE JET COME FROM? (43)
+{780}{}{O Jet? Vem DAQUI. Vê só, a gente não cava atrás de ouro, a gente FABRICA: ouro líquido. Jet. Vale uma fortuna pros mineiros, custa quase nada pra fazer. A gente manda pra Redding, eles injetam, voam, mandam ouro pra gente. Simples assim.}
+{781}{}{Há quanto tempo isso acontece? Se o Jet viciasse tanto assim, parece que vocês já estariam mandando em todo o Norte da Califórnia.}
+
+# 45. HOW LONG HAS IT BEEN GOING ON? (44)
+{800}{}{Nisso cê tá certo... vê só, a gente nem sempre TEVE Jet. Mas topou com um moleque que deu uma olhada nos narcos de merda que a gente vendia e disse que fazia 'melhor'. E fez. Agora trabalha pra gente. Simples assim.}
+{801}{}{Quem é esse garoto e onde ele está?}
+
+# 46. WHO IS THIS KID? (45)
+{820}{}{O nome do moleque é Myron. Quanto a onde ele TÁ, isso cê não precisa saber.}
+{821}{}{O nome do moleque é Myron. A gente instalou ele nos Stables, ao norte da cidade, testando narco novo. Pode ir lá ver ele se quiser, mas vive ocupado... com os narcos ou com as mulheres.}
+{822}{}{Por que não deixa de bobagem e me conta assim mesmo?}
+{823}{}{Entendi. Eu tinha outras perguntas...}
+{824}{}{Myron, é? Tudo bem então, Jesus. Valeu pela conversa.}
+
+# 48. RELAX? (36, 37, 38)
+{840}{}{O Desperado é o lugar, mano. A gente tem o Jet, os jogos, a ação... e todas as putas que cê precisar aqui na porta, molhadinhas e dispostas. Paraíso, mano. Pa-ra-í-so.}
+{841}{}{O Desperado é o lugar, chica. A gente tem o Jet, os jogos e a ação. Cê não precisa ir pra lugar nenhum.}
+{842}{}{Então... cê quer re-laxar, chica? Heh... então que tal eu e você partir pra um amorzinho gostoso?}
+{843}{}{Tentador, mas não tenho dez segundos pro seu amorzinho agora, Little Jesus.}
+{844}{}{Fico lisonjeada, mas não, obrigada. Olha, eu tinha outras perguntas...}
+{846}{}{Estou procurando trabalho. Sabe de algum lugar que esteja contratando?}
+{847}{}{Valeu pela dica.}
+{848}{}{Por que não começa sem mim? Tenho que ir.}
+
+# 49. I AIN'T GOT 10 SECONDS FOR YOU RIGHT NOW . . . [BAD RESPONSE] (48, 52)
+{860}{}{Hein? Do que cê tá falan...? (Cai a ficha.) Sua PUTA do caralho! É melhor tirar essa bunda de vagabunda daqui antes que eu te retalhe em tantos pedaços que nem tua mãe vai te reconhecer.}
+{861}{}{Hein? Do que cê tá falan...? (Cai a ficha.) É melhor tirar essa bunda daqui, mano, antes que eu pegue a minha faca e te faça um segundo sorriso no pescoço.}
+{862}{}{Tenta pra ver o que acontece, LITTLE Jesus.}
+{863}{}{Tenta, e eu boto tanta cicatriz na sua cara que vai parecer um quebra-cabeça.}
+{864}{}{Calma... eu só estava brincando com você.}
+{865}{}{Relaxa. Eu tinha outras perguntas...}
+{867}{}{Estou indo. Foi ótimo conversar com alguém tão culto quanto você.}
+
+# 50. I AIN'T GOT 10 SECONDS FOR YOU RIGHT NOW . . . [GOOD RESPONSE] (48, 52)
+{880}{}{Há! Cê é gente boa, chica. Cê é gente boa. O Lil' Jesus vai ficar de olho em você... não que eu consiga evitar. Que que eu posso fazer por você?}
+{881}{}{A primeira coisa que pode fazer por mim é guardar os olhos pra você, LITTLE Jesus. Eu prefiro transar com uma pedra antes de encostar nessa paisagem cheia de cratera que você chama de cara.}
+{882}{}{Estou procurando trabalho. Sabe de alguém que esteja contratando?}
+{883}{}{Eu tinha outras perguntas...}
+{884}{}{Na verdade, tenho que ir. Foi bom falar com você, Jesus.}
+
+# 51. I'M LOOKING FOR A JOB . . . [GOOD RESPONSE] (37, 38, 39, 48)
+{890}{}{(Mede você de cima a baixo e assente.) A gente sempre tá atrás de sangue novo... principalmente sangue novo disposto a derramar sangue, tá ligado? Sobe lá, fala com o meu Pai, diz que eu te mandei, e quem sabe a gente faz negócio.}
+{891}{}{(Mede você de cima a baixo e balança a cabeça.) A gente não contrata chica... a não ser pra certas posições. Tenta o Pai lá em cima, diz que eu te mandei. Quem sabe cê faz algum negócio.}
+{892}{}{Pode ser. Olha, eu tinha outras perguntas...}
+{893}{}{Vou lá falar com ele, então. Até mais, Jesus.}
+
+# 52. I'M LOOKING FOR A JOB . . . [BAD RESPONSE] (37, 38, 39, 48)
+{900}{}{Sei não. Cê não me parece muito forte... talvez devesse tentar em outro lugar, mano.}
+{901}{}{Que nada... minha cabeça deu branco. A nossa família não tá contratando, e as outras preferem te matar a te ouvir. Cê deu azar, mano.}
+{902}{}{Que nada... não sei de lugar nenhum contratando. Cê pode tentar achar um cafetão, TALVEZ ganhar uma grana cobrando aluguel pela tua bunda, sabe?}
+{903}{}{NÓS não tamo contratando, mas com um corpo desses, cê pode tentar o estúdio dos Corsican Bros, subindo a rua. (Sorri.) Mas se tá atrás de umas fichas rápidas, meu quarto fica lá em cima...}
+{904}{}{Tudo bem, então. Eu tinha outras perguntas...}
+{905}{}{Ahn, vou passar. Eu tinha outras perguntas...}
+{906}{}{Melhor não, valeu. Mas eu tinha outras perguntas pra você...}
+{907}{}{Ah, aposto que SERIA rápido mesmo. Não, valeu.}
+{908}{}{Deixa pra lá, então. Valeu mesmo assim.}
+{909}{}{Não, valeu. É melhor eu ir.}
+
+# 53. CALM DOWN. I WAS JUST KIDDING (X)
+{920}{}{Ah, então isso resolve tudo, é? (Cospe aos seus pés.) Some daqui antes que eu te retalhe.}
+{921}{}{Tenta só pra ver o que acontece... LITTLE Jesus.}
+{922}{}{Calma, Jesus... olha, eu tinha mais umas perguntas...}
+{923}{}{Estou indo.}
+{924}{}{Cê cuspiu no meu sapato? Seu merda! Vou te ensinar uma lição de respeito, filho da puta.}
+
+# 54. I WANNA DEAL WITH SLAVES (34)
+{930}{}{Não, comigo não... sobe lá e fala com o meu Pai. É com ele que você quer falar.}
+{931}{}{E você é...?}
+{932}{}{Tudo bem, então. Antes de ir, eu tinha umas perguntas...}
+{933}{}{Valeu.}
+
+# 55. YOU'RE A REAL HUMANITARIAN/STANDARD BAD RESPONSE? (39, 46, 57, 62, 65)
+{940}{}{Vai se FODER. Some do cassino da minha família antes que eu talhe minhas iniciais no teu cadáver.}
+{942}{}{Não me ameace, Jesus.}
+{943}{}{Espera aí - eu tinha outras perguntas...}
+{944}{}{Calma, Jesus. Estou indo.}
+
+# 56. WHAT ABOUT RICHARD? (36, 37, 38)
+{950}{}{Aquele moleque mijão dos Wrights? Há! Cê quer empurrar essa merda pra cima de mim? Deu azar; não tô triste que o filho da puta morreu, mas não tive NADA a ver com isso.}
+{951}{}{Ah, é? Bom, os Mordinos são os maiores fornecedores de Jet de New Reno. Isso faz de vocês os primeiros a levar a culpa.}
+{952}{}{Não acredito em você. Acho que É você o responsável. Você e o resto dos Mordinos.}
+{953}{}{Quem você acha que pode ter sido?}
+{954}{}{Certo... olha, eu tinha outras perguntas...}
+{955}{}{Tudo bem então. Só perguntei.}
+
+# 57. OH, YEAH? YOU'RE GONNA TAKE THE BLAME (56)
+{965}{}{(Aperta os olhos.) Olha aqui, eu não tive NADA a ver com a morte daquele moleque. Não sei o que te contaram, mas se eu tivesse matado o moleque, tinha retalhado ele, não feito ele se estourar de Jet, sacou?}
+{966}{}{Tá, e daí se a gente levar a culpa? Não quer dizer que a gente FEZ. O merdinha tomou demais. Não tô triste que morreu. E se o velho Wright começar a arrumar briga, a gente enterra ele do lado do filho noiado.}
+{967}{}{Você é um verdadeiro humanitário, Jesus.}
+{968}{}{Que atitude ÓTIMA, Jesus.}
+{969}{}{Sabe quem vendeu pro Richard o Jet que o matou?}
+{970}{}{Bom, isso com certeza esclarece tudo pra mim. Eu tinha outras perguntas...}
+{971}{}{Valeu pela informação, Jesus. Você ajudou muito.}
+
+# 58. ANY IDEA WHO MIGHT'VE SOLD IT TO HIM (56, 57)
+{980}{}{É, o Renesco... o "Rocketman". Vende tanto Jet que te manda pra lua. Fica no lado oeste, no território dos Salvatores. Não vai nada com a cara dos Wrights, e os narcos dele não são PUROS, tá ligado?}
+{981}{}{Ele não pode ser o único traficante numa cidade deste tamanho.}
+{982}{}{West Side, é? Talvez eu passe lá. Mas eu tinha outras perguntas...}
+{983}{}{Tudo bem. Vou conferir. Valeu, Jesus.}
+
+# 59. IS HE THE ONLY DEALER IN TOWN? (58)
+{990}{}{Não, tem outros, mas foi o Renesco que fez.}
+{991}{}{Por que diz isso?}
+{992}{}{Quem são os outros traficantes?}
+{993}{}{É, você já disse isso. Olha, eu tinha outras perguntas...}
+{994}{}{Tudo bem, Jesus. Valeu pela informação.}
+
+# 60. WHAT MAKES YOU SAY THAT? (59, 61)
+{1000}{}{PORQUE ele é um branquelo meio cego, ruim que só o cão, que vende PARADA PODRE, é por isso, porra. Vai falar com ele, vê o que ele diz do moleque Wright, e AÍ cê vai ver que eu tô certo.}
+{1001}{}{Que outros traficantes existem?}
+{1002}{}{Talvez eu faça isso. Olha, eu tinha outras perguntas...}
+{1003}{}{Tudo bem então, Jesus. Vou conferir esse Renesco.}
+
+# 61. WHAT OTHER DEALERS ARE THERE? (59, 60)
+{1010}{}{Tem o Jules, na entrada da cidade, vende mais pra recém-chegado... e o Jagged Jimmy J, lá na 2nd Street, perto da academia... não tem como errar aquele moleque porque ele se cortou na cara uma noite doidão de Jet... tá tão feio que a cara inteira é só cicatriz.}
+{1011}{}{Ouvi dizer que você também vende narco, Jesus. Como é que o SEU nome não estava nessa lista?}
+{1012}{}{Por que acha que o Renesco é o responsável?}
+{1013}{}{Interessante. Eu tinha outras perguntas...}
+{1014}{}{Renesco, Jules e Jagged Jimmy J. Entendi. Valeu pela informação.}
+
+# 62. HOW COME YOUR NAME AIN'T COME UP? (61)
+{1020}{}{PORQUE, filho da puta, eu NÃO SOU traficante. }
+{1021}{}{PORQUE eu NÃO SOU traficante, VADIA. }
+{1022}{}{Posso vender Jet de vez em quando, mas eu sou o Lil' Jesus MORDINO, não um moleque pé-rapado empurrando Jet, que precisa atender dez freguês por dia pra ter o que comer. Então vai se FODER.}
+{1023}{}{Cuidado com a língua comigo, Jesus.}
+{1024}{}{Calma, calma, só curiosidade... olha, eu tinha outras perguntas...}
+{1025}{}{Tudo bem, então. Valeu pela informação.}
+
+# 63. GOT A KNIFE (WTG)
+{1030}{}{(Lil' Jesus olha a faca na sua mão e balança a cabeça.) }
+{1031}{}{(O homem olha a faca na sua mão e balança a cabeça.) }
+{1032}{}{*Tsssss.* Cê não sabe SEGURAR uma faca, mano? }
+{1033}{}{*Tsssss.* Cê não sabe SEGURAR uma faca, chica? }
+{1034}{}{Ó, assim... (Ajeita a sua pegada.) Cê precisa de umas aulas.}
+{1035}{}{(Olhar faca. Olhar homem feio. Olhar faca.) Você encostar em }
+{1036}{}{Kagagoogoo}
+{1038}{}{Sério? Pode me ensinar?}
+{1040}{}{Na verdade, eu tinha umas perguntas pra você, Jesus...}
+{1041}{}{Quem sabe outra hora, valeu.}
+
+# 64. CAN YOU TEACH ME? (37, 63)
+{1050}{}{Hmmmmm...}
+{1051}{}{Sei não, mano... tipo, não tenho muito tempo livre, e luta de faca é uma ARTE, sabe?}
+{1052}{}{Sei não, chica... tipo, não tenho muito tempo livre, e luta de faca é uma ARTE, sabe?}
+{1053}{}{Sei não, chica... tipo, eu ATÉ posso abrir uma exceção pra uma mulher como você, mas não tenho muito tempo livre... e luta de faca é uma ARTE, sabe?}
+{1054}{}{Te dou cem fichas.}
+{1055}{}{Te dou duzentas fichas.}
+{1056}{}{Fazer amor também é uma arte pra mim. Quer trocar de estilo?}
+{1058}{}{Na verdade, eu tinha umas perguntas...}
+{1059}{}{Outra hora então... quando eu tiver fichas suficientes pra te fazer mudar de ideia.}
+{1060}{}{Quem sabe outra hora então, valeu.}
+
+# 65. CAN YOU TEACH ME? (63)
+{1070}{}{Hmmmmm. 200, e negócio fechado.}
+{1071}{}{Que nada... eu tava pensando em OUTRA coisa, sabe? (Os olhos dele descem pelo seu corpo, e ele lambe os lábios rachados.)}
+{1072}{}{Diz que você quer dizer 200 fichas. POR FAVOR, diz que quer dizer 200 fichas.}
+{1073}{}{Ah, você estava pensando em sexo? Bom, continue pensando, porque não vai rolar.}
+{1074}{}{Ahn, certo. Vamos lá. Tudo por um pouco mais de habilidade com faca.}
+{1075}{}{Tudo bem. Aqui está o dinheiro.}
+{1076}{}{Deixa pra lá. Ahn, quem é você, afinal?}
+{1077}{}{Esquece. Eu tinha outras perguntas...}
+{1079}{}{Quem sabe outra hora, valeu. Preciso MESMO ir.}
+
+# 66. CAN YOU TEACH ME? (65)
+{1090}{}{Hmmmm... tá bom, beleza, eu topo. Cê parece ter os cojones pra coisa. Olha só, a primeira coisa que cê tem que fazer é...}
+{1091}{}{Hmmmm... tá bom, beleza, eu topo. Cê parece ter os cojones pra coisa... sem ofensa. Olha só, a primeira coisa que cê tem que fazer é...}
+{1092}{}{(Sorri, exibindo os restos podres dos dentes.) Tá bom, beleza, eu topo. Tem um tempinho AGORA, chica? Então vamos ao que interessa...}
+{1093}{}{Tudo bem...}
+
+# post-knife training
+{2000}{}{Lil' Jesus te mostra uns truques brutais de luta com faca. Você ganhou mais habilidade com facas.}
+{2001}{}{Ao custo da sua dignidade, você ganhou mais habilidade com facas. Você também quer desesperadamente um banho.}
+
+# END LINES
+{5200}{}{! Mandou bem chutando a bunda do Enclave!}
+{5201}{}{, mandou bem ensinando praqueles fodidos burros do Enclave como as coisas se fazem no CENTRÃO.}
+{5230}{}{.}
+{5240}{}{? Os Mordinos andam de cabeça erguida.}
+{5251}{}{! Que pasa?}
+{5253}{}{?}
+{5254}{}{. Onde cê andava?}
+{5255}{}{.}
+{5256}{}{?}
+{5257}{}{. Vai colar com a gente?}
+{5271}{}{. Larga eles e anda, senão.}
+{5273}{}{s que se meterem com a gente vão virar comida de verme. Fora daqui!}
+{5276}{}{? Ela acabou de beijar a minha bunda. Agora é melhor você vazar também.}
+{5280}{}{, é melhor ir embora.}
+{5320}{}{? Com um gancho de direita desses, devia andar de cabeça erguida.}
+{5340}{}{? Cê é feroz. Cê tem os MOVIMENTOS, hombre.}
+{5343}{}{.}
+{5344}{}{. Se as outras famílias te virem chegando, se borram na hora.}
+{5346}{}{. Cê tava *destruindo* aquele cara.}
+{5347}{}{?}
+{5380}{}{? Vai, cabeça erguida.}
+{5401}{}{! Que pasa? Vai me apresentar pros Irmãos, ou o quê?}
+{5402}{}{, bilheteria!}
+{5404}{}{...vai. Eu *consigo* fazer.}
+{5542}{}{! O lutadorzão! Cara, cê é bom!}
+{5543}{}{! A lutadora chica porreta! Cê é boa, chica!}
+{5560}{}{? }
+# these three are related
+{6035}{}{, na mão Não ENCOSTA }
+{7035}{}{, na mão }
+{8035}{}{ NÃO GOSTA}

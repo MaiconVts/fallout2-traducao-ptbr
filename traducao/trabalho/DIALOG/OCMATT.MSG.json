@@ -1,0 +1,397 @@
+{
+ "arquivo": "DIALOG/OCMATT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a tall, slender man.",
+   "pt": "Você vê um homem alto e esguio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Matt.",
+   "pt": "Você vê Matt."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a tall, slender man with short hair and a wild look in his eye. You can feel him staring\r\n back at you.",
+   "pt": "Você vê um homem alto e esguio, de cabelo curto e olhar alucinado. Dá para sentir que ele encara você de volta."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Is there something that I can help you with, stranger?",
+   "pt": "Posso ajudar você em alguma coisa, visitante?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Me ask questions?",
+   "pt": "Mim fazer pergunta?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "No, wavy.",
+   "pt": "Não, mim não ser visita."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yes, I'd like to ask you some questions.",
+   "pt": "Sim, eu queria fazer umas perguntas."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "No, I'll be leaving.",
+   "pt": "Não, já vou indo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Who you?",
+   "pt": "Quem você?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You prisoner?",
+   "pt": "Você prisioneiro?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Mim ir agora."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Are you a prisoner here.",
+   "pt": "Você é prisioneiro aqui?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'll be leaving now.",
+   "pt": "Já vou indo."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "My name is Matt. Does it matter?",
+   "pt": "O meu nome é Matt. Faz diferença?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Guess not.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Humph. Me go.",
+   "pt": "Humpf. Mim ir."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Okay, I'll just leave.",
+   "pt": "Tá bom, vou embora."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Not really.",
+   "pt": "Na verdade, não."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Yes, as a matter of fact I am. I stumbled upon this place and got myself captured by the deathclaws.\r\nThey give me freedom of movement within the lower levels of the vault, but I can never go to level 1 where the exit is.",
+   "pt": "Sim, na verdade sou. Topei com este lugar e acabei capturado pelos Destroçadores. Eles me deixam andar livre pelos níveis inferiores do Refúgio, mas nunca posso ir ao nível 1, onde fica a saída."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Me outta here.",
+   "pt": "Mim cair fora."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I'll be going now.",
+   "pt": "Já vou indo."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Because, unlike the rest of the sheep who live here, I recognize them as a threat to humanity.\r\n They know that if I get out of here I will see to it that they are wiped off the face of the earth!\r\n Look: They can think for themselves, they can learn, they can read and even write if they dip a claw\r\n in ink. They are fast, tough, perceptive, and deadly. If their numbers grow large enough, they will be\r\n the greatest threat that the human race could ever face. Think about it. They need to be eliminated!",
+   "pt": "Porque, diferente do resto do rebanho que mora aqui, eu os reconheço como uma ameaça à humanidade. Eles sabem que, se eu sair daqui, vou dar um jeito de varrê-los da face da terra! Olha: eles pensam por conta própria, aprendem, sabem ler e até escrever, se mergulharem a garra na tinta. São rápidos, resistentes, perceptivos e mortais. Se ficarem numerosos o bastante, vão ser a maior ameaça que a raça humana poderia enfrentar. Pense bem. Eles precisam ser eliminados!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Hmm. You make sense.",
+   "pt": "Hmm. Você falar coisa certa."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Me think you wrong.",
+   "pt": "Mim achar você errado."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I realize that they are a potential threat, but I trust them.",
+   "pt": "Sei que eles são uma ameaça em potencial, mas confio neles."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You do have a point. What should we do?",
+   "pt": "Você tem razão num ponto. O que devemos fazer?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Alone I don't stand a chance, but together we can fight our way out of here. How about it?",
+   "pt": "Sozinho eu não tenho chance, mas juntos podemos abrir caminho na briga pra fora daqui. Que tal?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Arrgh! You're a fool to trust them. If you change your mind come back and get me.",
+   "pt": "Argh! Você é idiota de confiar neles. Se mudar de ideia, volte pra me buscar."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Have you changed your mind? Will you help me get out of here?",
+   "pt": "Mudou de ideia? Vai me ajudar a sair daqui?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You seem to have bought yourself a shit storm!",
+   "pt": "Parece que você arrumou uma tempestade de merda!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Me not here about escape. Me here because someone break computer. You do?",
+   "pt": "Mim não vir por fuga. Mim vir porque alguém quebrar computador. Você fazer?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I'm not here to talk about escape plans. Someone sabotaged the mainframe computer interface. Know anything about that?",
+   "pt": "Não vim falar de planos de fuga. Alguém sabotou a interface do computador central. Sabe alguma coisa sobre isso?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You seem to have bought yourself a shit storm!",
+   "pt": "Parece que você arrumou uma tempestade de merda!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Yeah. I destroyed the voice module and then I disabled all keyboard input.",
+   "pt": "É. Destruí o módulo de voz e depois desativei toda a entrada pelo teclado."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "With the mainframe offline the vault will eventually shut down. Without food or water the deathclaws will be forced to begin raiding human lands for their needs. Eventually they will be discovered and their threat to humanity can be dealt with.",
+   "pt": "Com o computador central fora do ar, o Refúgio uma hora vai desligar. Sem comida nem água, os Destroçadores vão ser forçados a atacar as terras humanas pra conseguir o que precisam. Uma hora vão ser descobertos, e aí vão poder dar um jeito na ameaça que eles são pra humanidade."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Others here. They need food, water. You no care about them?",
+   "pt": "Ter outros aqui. Eles precisar comida, água. Você não ligar pra eles?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "What about the others who live here. Aren't you concerned with their fate?",
+   "pt": "E os outros que moram aqui? Você não se preocupa com o destino deles?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Not in the least. They are simply casualties of war.",
+   "pt": "Nem um pouco. São só baixas de guerra."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Mim ir agora."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Me think me shoot you now.",
+   "pt": "Mim achar que mim atirar você agora."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Good job.",
+   "pt": "Bom trabalho."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I see. I'll be going now.",
+   "pt": "Entendo. Já vou indo."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I think I'll shoot you now. You are obviously dangerous.",
+   "pt": "Acho que vou atirar em você agora. É óbvio que você é um perigo."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Good job!",
+   "pt": "Bom trabalho!"
+  }
+ ]
+}

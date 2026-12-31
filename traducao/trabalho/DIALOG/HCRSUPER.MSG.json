@@ -1,0 +1,383 @@
+{
+ "arquivo": "DIALOG/HCRSUPER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a weird mutant thing with splotchy skin and a ghastly smile.",
+   "pt": "Você vê uma coisa mutante esquisita, de pele manchada e sorriso medonho."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the refinery supervisor.",
+   "pt": "Você vê o supervisor da refinaria."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a ghoul. Its skin looks like it’s ready to slough off the creature. It also looks like it’s readily accepted by the other townsfolk.",
+   "pt": "Você vê um necrótico. A pele parece prestes a se soltar do corpo. Também parece que o resto da cidade o aceita sem problema."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You’re not supposed to be here! ",
+   "pt": "Você não devia estar aqui! "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Da yagga! Eep oop op!",
+   "pt": "Da iaga! Ip up op!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Dunno.",
+   "pt": "Sei não."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I have some ore to be refined.",
+   "pt": "Tenho um minério pra refinar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I want some uranium.",
+   "pt": "Quero um pouco de urânio."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Forget it. Bye.",
+   "pt": "Esquece. Tchau."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Look son, I’m sorry that you’ve got no mind. But you can’t be here. Run along now.",
+   "pt": "Olha, criança, sinto muito que não tenha juízo. Mas você não pode ficar aqui. Vai andando."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "-done-",
+   "pt": "-pronto-"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You can’t be here. It’s dangerous. Run along now.",
+   "pt": "Você não pode ficar aqui. É perigoso. Vai andando."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "-done-",
+   "pt": "-pronto-"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Great. That’ll be $1000, no haggling. You might think that’s pricey, but it’s a steal considering what you’ll get for the finished product.",
+   "pt": "Ótimo. São $1000, sem pechincha. Pode parecer caro, mas é uma pechincha considerando o que você vai receber pelo produto acabado."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "It’s a deal.",
+   "pt": "Fechado."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "$1000? That’s ridiculous. Forget it.",
+   "pt": "$1000? Que absurdo. Esquece."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I’m the supervisor of this refinery. What do you want?",
+   "pt": "Sou o supervisor desta refinaria. O que você quer?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I want some ore refined.",
+   "pt": "Quero refinar um minério."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I want some uranium.",
+   "pt": "Quero um pouco de urânio."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "This is the refinery of Broken Hills. This is where we purify the ore dug from the mine. What do you want?",
+   "pt": "Esta é a refinaria de Broken Hills. É aqui que purificamos o minério tirado da mina. O que você quer?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I want some ore refined.",
+   "pt": "Quero refinar um minério."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I want some uranium.",
+   "pt": "Quero um pouco de urânio."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You don’t have enough money. Come on back when you do.",
+   "pt": "Você não tem dinheiro suficiente. Volta quando tiver."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "-done-",
+   "pt": "-pronto-"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "All right. Give us a day and we’ll have it ready for you.",
+   "pt": "Tudo bem. Dê um dia pra gente que deixamos pronto."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Great. Bye.",
+   "pt": "Ótimo. Tchau."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Good luck getting it refined any place else. The process is dangerous – only a professional should do it. You want it or not?",
+   "pt": "Boa sorte pra refinar isso em outro lugar. O processo é perigoso... só um profissional deve fazer. Quer ou não quer?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Fine. You don’t have any business here. Please leave so we can get our jobs done.",
+   "pt": "Tá. Então você não tem nada pra fazer aqui. Saia, por favor, pra gente poder trabalhar."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "That’s ridiculous. We’re not giving you any.",
+   "pt": "Que absurdo. Não vamos te dar nada."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Then die.",
+   "pt": "Então morra."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Fine. Bye.",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Hey! Get away from there or you’ll suffer the consequences!",
+   "pt": "Ei! Sai daí, senão vai arcar com as consequências!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Get out of my refinery. Now.",
+   "pt": "Saia da minha refinaria. Agora."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "We’re still working on it. Give us time. This isn’t instantaneous.",
+   "pt": "Ainda estamos trabalhando nisso. Dê um tempo. Não é instantâneo."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I want to ask you something.",
+   "pt": "Quero te perguntar uma coisa."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Fine. Bye.",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "It’s done. Before you take it, listen. Our town really needs this ore. If you donate it to the town, I’ll refund your money. What do you say?",
+   "pt": "Está pronto. Antes de levar, escute. A nossa cidade precisa muito deste minério. Se você doar pra cidade, devolvo o seu dinheiro. O que me diz?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No way.",
+   "pt": "De jeito nenhum."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Fine. Be that way. Here’s your ore. Now get out of my refinery.",
+   "pt": "Tá. Que seja assim. Aqui está o seu minério. Agora saia da minha refinaria."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Thanks! Here’s your money back.",
+   "pt": "Obrigado! Aqui está o seu dinheiro de volta."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  }
+ ]
+}

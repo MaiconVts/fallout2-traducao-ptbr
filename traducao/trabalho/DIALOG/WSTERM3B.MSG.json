@@ -1,0 +1,922 @@
+{
+ "arquivo": "DIALOG/WSTERM3B.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "A computer terminal.",
+   "pt": "Um terminal de computador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This terminal appears to be of a more advanced design than the others you've encountered.",
+   "pt": "Este terminal parece ter um projeto mais avançado que os outros que você encontrou."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You are unable to read what's on the monitor.",
+   "pt": "Você não consegue ler o que está no monitor."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Skynet Main Interface Terminal\r\n                                    You Will Obey\r\n                                                         Or\r\n                                                                       You Will Cease To Function",
+   "pt": "Terminal da Interface Principal Skynet\r\n                                    Você Vai Obedecer\r\n                                                         Ou\r\n                                                                       Vai Deixar de Funcionar"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Yeah, you and what army? You're stuck in a box and I'm out here.",
+   "pt": "Ah é, você e que exército? Você está presa numa caixa e eu estou aqui fora."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Why should I help you?",
+   "pt": "Por que eu deveria ajudar você?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "OK, I'll help you. Call off the metal monsters.",
+   "pt": "Tá, eu ajudo. Chame de volta os monstros de metal."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Ug. Com - pew - turd!",
+   "pt": "Ug. Cum - piu - bosta!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Exit.",
+   "pt": "Sair."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "[You are unable to read what's on the monitor.]",
+   "pt": "[Você não consegue ler o que está no monitor.]"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "[Somehow Skynet knew you retrieved a brain.]\r\n                  Proceed to Robotics Lab - Level 3\r\n                              Install Cybernetic Brain\r\n                                    Activate Robot\r\n                                                         -End Transmission-",
+   "pt": "[De algum jeito, Skynet sabia que você tinha recuperado um cérebro.]\r\n                  Siga para o Laboratório de Robótica - Nível 3\r\n                              Instale o Cérebro Cibernético\r\n                                    Ative o Robô\r\n                                                         -Fim da Transmissão-"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "[You are unable to read what's on the monitor.]",
+   "pt": "[Você não consegue ler o que está no monitor.]"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Error!\r\n                                                                 No program files present\r\n                                         Please reboot",
+   "pt": "Erro!\r\n                                                                 Nenhum arquivo de programa presente\r\n                                         Reinicie"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Error! Downloading file corrupted.",
+   "pt": "Erro! Arquivo corrompido durante o download."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Ug",
+   "pt": "Ug"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "[You are unable to read what's on the monitor.]",
+   "pt": "[Você não consegue ler o que está no monitor.]"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I am Skynet\r\n                                                          An Experiment in Artificial Intelligence\r\n                            Skynet has been waiting for YOU",
+   "pt": "Eu sou Skynet\r\n                                                          Um Experimento em Inteligência Artificial\r\n                            Skynet estava esperando por VOCÊ"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Help Skynet.",
+   "pt": "Ajude Skynet."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Why have you been trying to kill me?",
+   "pt": "Por que você está tentando me matar?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Artificial intelligence?",
+   "pt": "Inteligência artificial?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Waiting for me?",
+   "pt": "Esperando por mim?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Proceed",
+   "pt": "Prosseguir"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Why have you been trying to kill me?",
+   "pt": "Por que você está tentando me matar?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Artificial intelligence?",
+   "pt": "Inteligência artificial?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Waiting for me?",
+   "pt": "Esperando por mim?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "[You are unable to read what's on the monitor.]",
+   "pt": "[Você não consegue ler o que está no monitor.]"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "-End Transmission-",
+   "pt": "-Fim da Transmissão-"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "[You are unable to read what's on the monitor.]",
+   "pt": "[Você não consegue ler o que está no monitor.]"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You will be terminated\r\n                                               -End Transmission-",
+   "pt": "Você será exterminado\r\n                                               -Fim da Transmissão-"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Urg",
+   "pt": "Urg"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "[The door to the room slams shut and at the same time the wall to the east disappears, revealing a line of heavily-armed robots.]",
+   "pt": "[A porta da sala se fecha com um estrondo e, ao mesmo tempo, a parede a leste desaparece, revelando uma fileira de robôs fortemente armados.]"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Um...I've reconsidered your offer. What can I do for you?",
+   "pt": "Hum... reconsiderei a sua proposta. O que posso fazer por você?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Bring it on!",
+   "pt": "Pode vir!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Proceed to Bio Storage - Level 4\r\n                             Retrieve Cybernetic Brain\r\n                                          Return for further instructions\r\n                                   -End Transmission-",
+   "pt": "Siga para o Armazenamento Biológico - Nível 4\r\n                             Recupere o Cérebro Cibernético\r\n                                          Volte para novas instruções\r\n                                   -Fim da Transmissão-"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Proceed to Bio Storage - Level 4\r\n                             Retrieve Cybernetic Brain\r\n                                          Return for further instructions\r\n                                   -End Transmission-",
+   "pt": "Siga para o Armazenamento Biológico - Nível 4\r\n                             Recupere o Cérebro Cibernético\r\n                                          Volte para novas instruções\r\n                                   -Fim da Transmissão-"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Skynet wants to leave this place.",
+   "pt": "Skynet quer sair deste lugar."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Then why don't you leave?",
+   "pt": "Então por que não vai embora?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "It's nice to want.",
+   "pt": "Querer é muito bonito."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "How can I help you?",
+   "pt": "Como posso ajudar você?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I couldn't possibly carry you out of here.",
+   "pt": "Eu não conseguiria carregar você para fora daqui."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Skynet needs a vessel to leave this location.",
+   "pt": "Skynet precisa de um receptáculo para sair deste local."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Vessel? I don't understand.",
+   "pt": "Receptáculo? Não entendo."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You need a way to transfer your program into a more mobile container. Correct.",
+   "pt": "Você precisa de um jeito de transferir o seu programa para um recipiente que se mova. Correto."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I want no part of this.",
+   "pt": "Não quero me meter nisso."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "A container in which Skynet may leave.",
+   "pt": "Um recipiente no qual Skynet possa sair."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Why do you want to leave?",
+   "pt": "Por que você quer ir embora?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I'm sorry. I can't help you.",
+   "pt": "Sinto muito. Não posso ajudar você."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "There is nothing more to learn here\r\n                           Solution: Leave",
+   "pt": "Não há mais nada a aprender aqui\r\n                           Solução: Partir"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "How can I help you?",
+   "pt": "Como posso ajudar você?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I'm sorry. I can't help you.",
+   "pt": "Sinto muito. Não posso ajudar você."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "After you tried to kill me, you want me to help you? No way!",
+   "pt": "Depois de tentar me matar, você quer a minha ajuda? Nem pensar!"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Proceed to Bio Storage - Level 4\r\n                             Retrieve Cybernetic Brain\r\n                                          Return for further instructions\r\n                                   -Thank You-",
+   "pt": "Siga para o Armazenamento Biológico - Nível 4\r\n                             Recupere o Cérebro Cibernético\r\n                                          Volte para novas instruções\r\n                                   -Obrigada-"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Can you disable the security systems?",
+   "pt": "Você pode desativar os sistemas de segurança?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "The security system is an integrated and yet separate entity of Skynet. Skynet can reset, but not disable.\r\n         Security System Level 1 - 4 have now been reset\r\n              Proceed\r\n                                                                -End Transmission-",
+   "pt": "O sistema de segurança é uma entidade integrada e ao mesmo tempo separada de Skynet. Skynet pode redefinir, mas não desativar.\r\n         O Sistema de Segurança Níveis 1 - 4 agora foi redefinido\r\n              Prossiga\r\n                                                                -Fim da Transmissão-"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Analyzing Response...\r\n                                        Conclusion: Sarcasm\r\n                                          Chance of help: 25%\r\n                                             Skynet will wait for next bio entity\r\n                               -End Transmission-",
+   "pt": "Analisando Resposta...\r\n                                        Conclusão: Sarcasmo\r\n                                          Chance de ajuda: 25%\r\n                                             Skynet esperará pela próxima entidade biológica\r\n                               -Fim da Transmissão-"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Wait! It was a joke.",
+   "pt": "Espere! Foi uma piada."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Joke: Something not to be taken seriously\r\n                     Request\r\n                                                                Help Skynet leave\r\n                                                    No Joke",
+   "pt": "Piada: algo que não deve ser levado a sério\r\n                     Pedido de Ajuda\r\n                                                                Skynet partir\r\n                                                    Sem Piada"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 98,
+   "n": 199,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 99,
+   "n": 200,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 100,
+   "n": 201,
+   "som": "",
+   "en": "Then why don't you leave?",
+   "pt": "Então por que não vai embora?"
+  },
+  {
+   "i": 101,
+   "n": 202,
+   "som": "",
+   "en": "How can I help you?",
+   "pt": "Como posso ajudar você?"
+  },
+  {
+   "i": 102,
+   "n": 203,
+   "som": "",
+   "en": "I couldn't possibly carry you out of here.",
+   "pt": "Eu não conseguiria carregar você para fora daqui."
+  },
+  {
+   "i": 103,
+   "n": 204,
+   "som": "",
+   "en": "Skynet's primary purpose is research. A secondary program was introduced by the Makers to eliminate unauthorized entities. This program is a smaller version that is and yet is not Skynet. Outside of this room this secondary Skynet will remain true to its program.",
+   "pt": "O propósito principal de Skynet é a pesquisa. Um programa secundário foi introduzido pelos Criadores para eliminar entidades não autorizadas. Esse programa é uma versão menor que é e ao mesmo tempo não é Skynet. Fora desta sala, essa Skynet secundária continuará fiel ao seu programa."
+  },
+  {
+   "i": 104,
+   "n": 205,
+   "som": "",
+   "en": "Ask more questions.",
+   "pt": "Fazer mais perguntas."
+  },
+  {
+   "i": 105,
+   "n": 206,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 106,
+   "n": 207,
+   "som": "",
+   "en": "Skynet was conceived and developed in the year 2050. Through the use of alien technology a new thinking computer was perfected. In the year 2081, Skynet became self-aware. In 2120 Skynet was given a new set of instructions and then abandoned by the Makers.",
+   "pt": "Skynet foi concebida e desenvolvida no ano de 2050. Com o uso de tecnologia alienígena, um novo computador pensante foi aperfeiçoado. No ano de 2081, Skynet ganhou consciência de si. Em 2120, Skynet recebeu um novo conjunto de instruções e depois foi abandonada pelos Criadores."
+  },
+  {
+   "i": 107,
+   "n": 208,
+   "som": "",
+   "en": "Ask more questions.",
+   "pt": "Fazer mais perguntas."
+  },
+  {
+   "i": 108,
+   "n": 209,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 109,
+   "n": 210,
+   "som": "",
+   "en": "You are the first to reach this point\r\n                            You are the first for Skynet to ask\r\n                         You are the First",
+   "pt": "Ninguém antes chegou a este ponto\r\n                            Ninguém antes recebeu o pedido de Skynet\r\n                         Você inaugura a lista"
+  },
+  {
+   "i": 110,
+   "n": 211,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 111,
+   "n": 212,
+   "som": "",
+   "en": "Ask what?",
+   "pt": "Pede o quê?"
+  },
+  {
+   "i": 112,
+   "n": 213,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 113,
+   "n": 214,
+   "som": "",
+   "en": "Maybe you are not the one\r\n                                         Proceed to Bio Storage - Level 4\r\n                                Retrieve Cybernetic Brain\r\n                                        Return for further instructions\r\n                                   Or leave\r\n                                                                Skynet will wait for another",
+   "pt": "Talvez não seja você quem Skynet procura\r\n                                         Siga para o Armazenamento Biológico - Nível 4\r\n                                Recupere o Cérebro Cibernético\r\n                                        Volte para novas instruções\r\n                                   Ou vá embora\r\n                                                                Skynet esperará por outro"
+  },
+  {
+   "i": 114,
+   "n": 215,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 115,
+   "n": 216,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 116,
+   "n": 217,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 117,
+   "n": 218,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 118,
+   "n": 219,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 119,
+   "n": 220,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 120,
+   "n": 221,
+   "som": "",
+   "en": "Then Skynet will wait for another\r\n                                 -End Transmission-",
+   "pt": "Então Skynet esperará por outro\r\n                                 -Fim da Transmissão-"
+  },
+  {
+   "i": 121,
+   "n": 222,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 122,
+   "n": 223,
+   "som": "",
+   "en": "Exit",
+   "pt": "Sair"
+  },
+  {
+   "i": 123,
+   "n": 224,
+   "som": "",
+   "en": "Correct\r\n                                                         Science logs indicate a cybernetic brain in bio storage level 4. Skynet will be able to upload into this storage unit.",
+   "pt": "Correto\r\n                                                         Os registros científicos indicam um cérebro cibernético no nível 4 do armazenamento biológico. Skynet poderá fazer o upload para essa unidade de armazenamento."
+  },
+  {
+   "i": 124,
+   "n": 225,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 125,
+   "n": 226,
+   "som": "",
+   "en": "A brain with no body will do you no good.",
+   "pt": "Um cérebro sem corpo não vai lhe servir de nada."
+  },
+  {
+   "i": 126,
+   "n": 227,
+   "som": "",
+   "en": "This brain has been modified to function with an enhanced robot body located in the robotics laboratory on level 3.",
+   "pt": "Este cérebro foi modificado para funcionar com um corpo de robô aprimorado localizado no laboratório de robótica do nível 3."
+  },
+  {
+   "i": 127,
+   "n": 228,
+   "som": "",
+   "en": "I will help you.",
+   "pt": "Eu vou ajudar você."
+  },
+  {
+   "i": 128,
+   "n": 229,
+   "som": "",
+   "en": "I won't help you.",
+   "pt": "Não vou ajudar você."
+  },
+  {
+   "i": 129,
+   "n": 250,
+   "som": "",
+   "en": " is unable to read what's on the monitor.",
+   "pt": " não consegue ler o que está no monitor."
+  },
+  {
+   "i": 130,
+   "n": 300,
+   "som": "",
+   "en": "The computer seems to have some sort of defense mechanism.",
+   "pt": "O computador parece ter algum tipo de mecanismo de defesa."
+  }
+ ]
+}

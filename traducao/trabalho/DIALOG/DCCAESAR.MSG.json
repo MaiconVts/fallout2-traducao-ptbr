@@ -1,0 +1,1055 @@
+{
+ "arquivo": "DIALOG/DCCAESAR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a member of the Slaver's Guild.",
+   "pt": "Você vê um membro da Guilda dos Escravagistas."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see Metzger, head of the Slaver's Guild.",
+   "pt": "Você vê Metzger, chefe da Guilda dos Escravagistas."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "[TALK]",
+   "pt": "[Falar]"
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "Guards! Attack!",
+   "pt": "Guardas! Ataquem!"
+  },
+  {
+   "i": 4,
+   "n": 153,
+   "som": "",
+   "en": "[done]",
+   "pt": "[Fim]"
+  },
+  {
+   "i": 5,
+   "n": 154,
+   "som": "",
+   "en": "Come back in the morning damn it! I do my business during the day.",
+   "pt": "Volta de manhã, porra! Eu faço negócio de dia."
+  },
+  {
+   "i": 6,
+   "n": 155,
+   "som": "",
+   "en": "[done]",
+   "pt": "[Fim]"
+  },
+  {
+   "i": 7,
+   "n": 156,
+   "som": "",
+   "en": "What is it now? You're really starting to piss me off.",
+   "pt": "O que é agora? Você está começando a me encher o saco de verdade."
+  },
+  {
+   "i": 8,
+   "n": 157,
+   "som": "",
+   "en": "I would like to apologize.",
+   "pt": "Quero pedir desculpas."
+  },
+  {
+   "i": 9,
+   "n": 158,
+   "som": "",
+   "en": "Sorry, I was chemmed earlier. I didn’t mean anything.",
+   "pt": "Desculpa, eu tinha tomado narco. Não quis dizer nada."
+  },
+  {
+   "i": 10,
+   "n": 159,
+   "som": "",
+   "en": "Whoa, what's your problem?",
+   "pt": "Uou, qual é o seu problema?"
+  },
+  {
+   "i": 11,
+   "n": 160,
+   "som": "",
+   "en": "I wanted to ask you a question.",
+   "pt": "Quero fazer uma pergunta."
+  },
+  {
+   "i": 12,
+   "n": 161,
+   "som": "",
+   "en": "Apparently I have. Good bye.",
+   "pt": "Pelo visto, sim. Tchau."
+  },
+  {
+   "i": 13,
+   "n": 162,
+   "som": "",
+   "en": "Wah.",
+   "pt": "Buá."
+  },
+  {
+   "i": 14,
+   "n": 163,
+   "som": "",
+   "en": "Well, it’s too late for that. Get out.",
+   "pt": "Bom, agora é tarde. Sai."
+  },
+  {
+   "i": 15,
+   "n": 164,
+   "som": "",
+   "en": "Please, please, please; I’m sorry.",
+   "pt": "Por favor, por favor, por favor; me desculpa."
+  },
+  {
+   "i": 16,
+   "n": 165,
+   "som": "",
+   "en": "Oh well, I tried.",
+   "pt": "Bom, eu tentei."
+  },
+  {
+   "i": 17,
+   "n": 166,
+   "som": "",
+   "en": "Screw you, then!",
+   "pt": "Então vai se foder!"
+  },
+  {
+   "i": 18,
+   "n": 167,
+   "som": "",
+   "en": "Alright, alright. Apology accepted.",
+   "pt": "Tá, tá. Desculpa aceita."
+  },
+  {
+   "i": 19,
+   "n": 168,
+   "som": "",
+   "en": "Whew. Can I ask you some questions?",
+   "pt": "Ufa. Posso fazer umas perguntas?"
+  },
+  {
+   "i": 20,
+   "n": 169,
+   "som": "",
+   "en": "I’m glad we straightened that out. See you later.",
+   "pt": "Que bom que a gente resolveu isso. Até mais."
+  },
+  {
+   "i": 21,
+   "n": 170,
+   "som": "",
+   "en": "Hello. It’s good to see you.",
+   "pt": "Olá. Que bom te ver."
+  },
+  {
+   "i": 22,
+   "n": 171,
+   "som": "",
+   "en": "Hi Metzger. We need to talk.",
+   "pt": "Oi, Metzger. Precisamos conversar."
+  },
+  {
+   "i": 23,
+   "n": 172,
+   "som": "",
+   "en": "You too. Bye.",
+   "pt": "Igualmente. Tchau."
+  },
+  {
+   "i": 24,
+   "n": 173,
+   "som": "",
+   "en": "Blurp.",
+   "pt": "Blurp."
+  },
+  {
+   "i": 25,
+   "n": 174,
+   "som": "",
+   "en": "I am Metzger, Head of the Slaver’s Guild. Whatcha need?",
+   "pt": "Sou Metzger, Chefe da Guilda dos Escravagistas. O que você quer?"
+  },
+  {
+   "i": 26,
+   "n": 175,
+   "som": "",
+   "en": "Yes, I have some questions.",
+   "pt": "Sim, tenho umas perguntas."
+  },
+  {
+   "i": 27,
+   "n": 176,
+   "som": "",
+   "en": "No thanks. I’ll just go now.",
+   "pt": "Não, valeu. Vou indo."
+  },
+  {
+   "i": 28,
+   "n": 177,
+   "som": "",
+   "en": "Swavuh???",
+   "pt": "Suavuh???"
+  },
+  {
+   "i": 29,
+   "n": 178,
+   "som": "",
+   "en": "Please leave. Now.",
+   "pt": "Sai, por favor. Agora."
+  },
+  {
+   "i": 30,
+   "n": 179,
+   "som": "",
+   "en": "Or what?",
+   "pt": "Senão o quê?"
+  },
+  {
+   "i": 31,
+   "n": 180,
+   "som": "",
+   "en": "Alright. But I’ll be back!",
+   "pt": "Tá. Mas eu vou voltar!"
+  },
+  {
+   "i": 32,
+   "n": 181,
+   "som": "",
+   "en": "OK. Bye.",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 33,
+   "n": 182,
+   "som": "",
+   "en": "What would you like to know?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 34,
+   "n": 183,
+   "som": "",
+   "en": "About Trader Vic...",
+   "pt": "Sobre o Vic, o comerciante..."
+  },
+  {
+   "i": 35,
+   "n": 184,
+   "som": "",
+   "en": "Can I join the Slaver’s Guild?",
+   "pt": "Posso entrar pra Guilda dos Escravagistas?"
+  },
+  {
+   "i": 36,
+   "n": 185,
+   "som": "",
+   "en": "I’d like to sell my husband into slavery.",
+   "pt": "Quero vender meu marido como escravo."
+  },
+  {
+   "i": 37,
+   "n": 186,
+   "som": "",
+   "en": "I’d like to sell my wife. How much?",
+   "pt": "Quero vender minha mulher. Quanto?"
+  },
+  {
+   "i": 38,
+   "n": 187,
+   "som": "",
+   "en": "I’d like to sell one of my friends here.",
+   "pt": "Quero vender um dos meus amigos aqui."
+  },
+  {
+   "i": 39,
+   "n": 188,
+   "som": "",
+   "en": "Tell me about the guild.",
+   "pt": "Fale sobre a guilda."
+  },
+  {
+   "i": 40,
+   "n": 189,
+   "som": "",
+   "en": "What cities buy your slaves?",
+   "pt": "Que cidades compram os seus escravos?"
+  },
+  {
+   "i": 41,
+   "n": 190,
+   "som": "",
+   "en": "I’d like to buy a slave.",
+   "pt": "Quero comprar um escravo."
+  },
+  {
+   "i": 42,
+   "n": 191,
+   "som": "",
+   "en": "I’m looking for Vault 13. Have you heard of it?",
+   "pt": "Estou procurando o Refúgio 13. Já ouviu falar?"
+  },
+  {
+   "i": 43,
+   "n": 192,
+   "som": "",
+   "en": "Metzger? That's a strange name.",
+   "pt": "Metzger? Que nome esquisito."
+  },
+  {
+   "i": 44,
+   "n": 193,
+   "som": "",
+   "en": "Nothing. I have to go.",
+   "pt": "Nada. Tenho que ir."
+  },
+  {
+   "i": 45,
+   "n": 195,
+   "som": "",
+   "en": "It's from an old language, prewar or something.",
+   "pt": "Vem de uma língua antiga, de antes da guerra ou algo assim."
+  },
+  {
+   "i": 46,
+   "n": 196,
+   "som": "",
+   "en": "Metzger means butcher. Fitting, don't you think?",
+   "pt": "Metzger quer dizer açougueiro. Cai bem, não acha?"
+  },
+  {
+   "i": 47,
+   "n": 197,
+   "som": "",
+   "en": "That was my great grandfather's name. He can from somewhere far to\r\n the east. Across a large body of water.",
+   "pt": "Era o nome do meu bisavô. Ele veio de algum lugar bem longe no leste. Do outro lado de um grande mar."
+  },
+  {
+   "i": 48,
+   "n": 198,
+   "som": "",
+   "en": "I read some book about a Metzger. He was a president, or something.",
+   "pt": "Li um livro sobre um tal Metzger. Era um presidente, ou coisa assim."
+  },
+  {
+   "i": 49,
+   "n": 199,
+   "som": "",
+   "en": "Look who's talking trible.",
+   "pt": "Olha só quem fala, gente de tribo."
+  },
+  {
+   "i": 50,
+   "n": 200,
+   "som": "",
+   "en": "It's Germen, German, Garmen, or something. Ancient language, from a\r\n long time ago.",
+   "pt": "É germão, germânio, gerneco, uma coisa assim. Língua antiga, de muito tempo atrás."
+  },
+  {
+   "i": 51,
+   "n": 201,
+   "som": "",
+   "en": "Et tu, Brutus?",
+   "pt": "Até tu, Brutus?"
+  },
+  {
+   "i": 52,
+   "n": 202,
+   "som": "",
+   "en": "I see. I still have a question, though.",
+   "pt": "Entendi. Mas ainda tenho uma pergunta."
+  },
+  {
+   "i": 53,
+   "n": 203,
+   "som": "",
+   "en": "That is the dumbest thing I have ever heard.",
+   "pt": "Essa é a coisa mais idiota que eu já ouvi."
+  },
+  {
+   "i": 54,
+   "n": 204,
+   "som": "",
+   "en": "Fascinating. Gotta go.",
+   "pt": "Fascinante. Tenho que ir."
+  },
+  {
+   "i": 55,
+   "n": 205,
+   "som": "",
+   "en": "Our mission is provide a steady and high-quality labor force to\r\n handle the ever-growing demands of the larger cities. Would you like to join?",
+   "pt": "Nossa missão é fornecer mão de obra estável e de alta qualidade para atender à demanda cada vez maior das grandes cidades. Quer entrar?"
+  },
+  {
+   "i": 56,
+   "n": 206,
+   "som": "",
+   "en": "Sure. Sounds great.",
+   "pt": "Claro. Parece ótimo."
+  },
+  {
+   "i": 57,
+   "n": 207,
+   "som": "",
+   "en": "No way.",
+   "pt": "Nem pensar."
+  },
+  {
+   "i": 58,
+   "n": 208,
+   "som": "",
+   "en": "I’ll get back to you on that. What cities buy your slaves?",
+   "pt": "Depois eu te respondo. Que cidades compram os seus escravos?"
+  },
+  {
+   "i": 59,
+   "n": 209,
+   "som": "",
+   "en": "Sorry, that's private guild information.",
+   "pt": "Foi mal, isso é informação sigilosa da guilda."
+  },
+  {
+   "i": 60,
+   "n": 210,
+   "som": "",
+   "en": "OK. Sign me up!",
+   "pt": "Tá. Pode me inscrever!"
+  },
+  {
+   "i": 61,
+   "n": 211,
+   "som": "",
+   "en": "No! You guys are sick people!",
+   "pt": "Não! Vocês são uns doentes!"
+  },
+  {
+   "i": 62,
+   "n": 212,
+   "som": "",
+   "en": "I’ll consider that. I have more questions.",
+   "pt": "Vou pensar. Tenho mais perguntas."
+  },
+  {
+   "i": 63,
+   "n": 213,
+   "som": "",
+   "en": "Hmm, I’ll come back later.",
+   "pt": "Hmm, volto mais tarde."
+  },
+  {
+   "i": 64,
+   "n": 214,
+   "som": "",
+   "en": "We will need to brand a small marking on your forehead to show to all\r\n your allegiance with the slavers guild. Are you ready?",
+   "pt": "Vamos ter que marcar um sinalzinho na sua testa, pra mostrar a todos a sua lealdade à guilda dos escravagistas. Vai encarar?"
+  },
+  {
+   "i": 65,
+   "n": 215,
+   "som": "",
+   "en": "Sounds great! Do it!",
+   "pt": "Parece ótimo! Faz!"
+  },
+  {
+   "i": 66,
+   "n": 216,
+   "som": "",
+   "en": "I’ve changed my mind. Can I ask another question?",
+   "pt": "Mudei de ideia. Posso fazer outra pergunta?"
+  },
+  {
+   "i": 67,
+   "n": 217,
+   "som": "",
+   "en": "I don’t have time right now. I have to go.",
+   "pt": "Não tenho tempo agora. Tenho que ir."
+  },
+  {
+   "i": 68,
+   "n": 218,
+   "som": "",
+   "en": "Welcome to the guild!",
+   "pt": "Boas-vindas à guilda!"
+  },
+  {
+   "i": 69,
+   "n": 219,
+   "som": "",
+   "en": "Great, I have questions!",
+   "pt": "Ótimo, tenho perguntas!"
+  },
+  {
+   "i": 70,
+   "n": 220,
+   "som": "",
+   "en": "OK, thanks. I’ll be back.",
+   "pt": "Tá, valeu. Eu volto."
+  },
+  {
+   "i": 71,
+   "n": 221,
+   "som": "",
+   "en": "Vault 13? No. Wait... I think Vic's from Vault City. Maybe that's it.",
+   "pt": "Refúgio 13? Não. Espera... Acho que o Vic é de Vault City. Talvez seja isso."
+  },
+  {
+   "i": 72,
+   "n": 222,
+   "som": "",
+   "en": "Yes, where is it?",
+   "pt": "Sim, onde fica?"
+  },
+  {
+   "i": 73,
+   "n": 223,
+   "som": "",
+   "en": "No. I have another question though.",
+   "pt": "Não. Mas tenho outra pergunta."
+  },
+  {
+   "i": 74,
+   "n": 224,
+   "som": "",
+   "en": "No, never mind.",
+   "pt": "Não, deixa pra lá."
+  },
+  {
+   "i": 75,
+   "n": 225,
+   "som": "",
+   "en": "We sell most of our slaves to Vault City and New Reno. New Reno is\r\n south east of here and most of the Den trades with it.",
+   "pt": "A gente vende a maioria dos escravos pra Vault City e New Reno. New Reno fica a sudeste daqui e quase todo o Den negocia com ela."
+  },
+  {
+   "i": 76,
+   "n": 226,
+   "som": "",
+   "en": "Where is Vault City?",
+   "pt": "Onde fica Vault City?"
+  },
+  {
+   "i": 77,
+   "n": 227,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho mais perguntas."
+  },
+  {
+   "i": 78,
+   "n": 228,
+   "som": "",
+   "en": "Thanks, gotta go.",
+   "pt": "Valeu, tenho que ir."
+  },
+  {
+   "i": 79,
+   "n": 229,
+   "som": "",
+   "en": "Vault City is east of here, and a little south. Vic's from there.",
+   "pt": "Vault City fica a leste daqui, um pouco ao sul. O Vic é de lá."
+  },
+  {
+   "i": 80,
+   "n": 230,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho mais perguntas."
+  },
+  {
+   "i": 81,
+   "n": 231,
+   "som": "",
+   "en": "Thanks; gotta go.",
+   "pt": "Valeu; tenho que ir."
+  },
+  {
+   "i": 82,
+   "n": 232,
+   "som": "",
+   "en": "Hmm, looks like a healthy slave. I’ll give you ",
+   "pt": "Hmm, parece escravo saudável. Te dou "
+  },
+  {
+   "i": 83,
+   "n": 233,
+   "som": "",
+   "en": " coins.",
+   "pt": " moedas."
+  },
+  {
+   "i": 84,
+   "n": 234,
+   "som": "",
+   "en": "OK! It’s a deal.",
+   "pt": "Tá! Fechado."
+  },
+  {
+   "i": 85,
+   "n": 235,
+   "som": "",
+   "en": "Uh, never mind.",
+   "pt": "Hã, deixa pra lá."
+  },
+  {
+   "i": 86,
+   "n": 236,
+   "som": "",
+   "en": "No way! I want double!",
+   "pt": "Nem pensar! Quero o dobro!"
+  },
+  {
+   "i": 87,
+   "n": 237,
+   "som": "",
+   "en": "You drive a hard bargain. Here is your money!",
+   "pt": "Você não dá moleza, hein? Aqui está o seu dinheiro!"
+  },
+  {
+   "i": 88,
+   "n": 238,
+   "som": "",
+   "en": "Thanks. I have some more questions.",
+   "pt": "Valeu. Tenho mais umas perguntas."
+  },
+  {
+   "i": 89,
+   "n": 239,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 90,
+   "n": 240,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 91,
+   "n": 241,
+   "som": "",
+   "en": "Yes, I have a question.",
+   "pt": "Sim, tenho uma pergunta."
+  },
+  {
+   "i": 92,
+   "n": 242,
+   "som": "",
+   "en": "Nope. Bye.",
+   "pt": "Não. Tchau."
+  },
+  {
+   "i": 93,
+   "n": 243,
+   "som": "",
+   "en": "Which \"friend\" are you selling?",
+   "pt": "Qual \"amizade\" você vai vender?"
+  },
+  {
+   "i": 94,
+   "n": 244,
+   "som": "",
+   "en": "Um, never mind.",
+   "pt": "Hum, deixa pra lá."
+  },
+  {
+   "i": 95,
+   "n": 245,
+   "som": "",
+   "en": "Interesting. I’ll give you ",
+   "pt": "Interessante. Te dou "
+  },
+  {
+   "i": 96,
+   "n": 246,
+   "som": "",
+   "en": " coins.",
+   "pt": " moedas."
+  },
+  {
+   "i": 97,
+   "n": 247,
+   "som": "",
+   "en": "Sold!",
+   "pt": "Vendido!"
+  },
+  {
+   "i": 98,
+   "n": 248,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 99,
+   "n": 249,
+   "som": "",
+   "en": "I want more money than that!",
+   "pt": "Quero mais dinheiro que isso!"
+  },
+  {
+   "i": 100,
+   "n": 250,
+   "som": "",
+   "en": "Alright, I’ll give you ",
+   "pt": "Tá bom, te dou "
+  },
+  {
+   "i": 101,
+   "n": 251,
+   "som": "",
+   "en": " but no more!",
+   "pt": " moedas, e nem uma a mais!"
+  },
+  {
+   "i": 102,
+   "n": 252,
+   "som": "",
+   "en": "Sold!",
+   "pt": "Vendido!"
+  },
+  {
+   "i": 103,
+   "n": 253,
+   "som": "",
+   "en": "Not good enough.",
+   "pt": "Não é o bastante."
+  },
+  {
+   "i": 104,
+   "n": 254,
+   "som": "",
+   "en": "That’s way too little. I’m leaving.",
+   "pt": "Isso é pouco demais. Estou indo."
+  },
+  {
+   "i": 105,
+   "n": 255,
+   "som": "",
+   "en": "What do you want with Vic? He's my property now. He shouldn't have fucked with me.",
+   "pt": "O que você quer com o Vic? Agora ele é propriedade minha. Não devia ter se metido comigo."
+  },
+  {
+   "i": 106,
+   "n": 256,
+   "som": "",
+   "en": "I’d like to buy him.",
+   "pt": "Quero comprá-lo."
+  },
+  {
+   "i": 107,
+   "n": 257,
+   "som": "",
+   "en": "Why are you keeping him here?",
+   "pt": "Por que você o mantém aqui?"
+  },
+  {
+   "i": 108,
+   "n": 258,
+   "som": "",
+   "en": "Nothing. Never mind.",
+   "pt": "Nada. Deixa pra lá."
+  },
+  {
+   "i": 109,
+   "n": 259,
+   "som": "",
+   "en": "He is not for sale, yet.",
+   "pt": "Ele não está à venda, por enquanto."
+  },
+  {
+   "i": 110,
+   "n": 260,
+   "som": "",
+   "en": "Why not?",
+   "pt": "Por que não?"
+  },
+  {
+   "i": 111,
+   "n": 261,
+   "som": "",
+   "en": "Oh, okay.",
+   "pt": "Ah, tá."
+  },
+  {
+   "i": 112,
+   "n": 262,
+   "som": "",
+   "en": "He will cost $2000.",
+   "pt": "Ele vai custar $2000."
+  },
+  {
+   "i": 113,
+   "n": 263,
+   "som": "",
+   "en": "Here is your money.",
+   "pt": "Aqui está o dinheiro."
+  },
+  {
+   "i": 114,
+   "n": 264,
+   "som": "",
+   "en": "That's a lot. Maybe later.",
+   "pt": "É muito. Talvez depois."
+  },
+  {
+   "i": 115,
+   "n": 265,
+   "som": "",
+   "en": "The cost is $1000.",
+   "pt": "O preço é $1000."
+  },
+  {
+   "i": 116,
+   "n": 266,
+   "som": "",
+   "en": "Here is your money.",
+   "pt": "Aqui está o dinheiro."
+  },
+  {
+   "i": 117,
+   "n": 267,
+   "som": "",
+   "en": "Don't have that much yet. Bye.",
+   "pt": "Ainda não tenho tudo isso. Tchau."
+  },
+  {
+   "i": 118,
+   "n": 268,
+   "som": "",
+   "en": "Our radio is broken and he's in charge of fixing it.",
+   "pt": "Nosso rádio quebrou e é ele que está encarregado de consertar."
+  },
+  {
+   "i": 119,
+   "n": 269,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendo."
+  },
+  {
+   "i": 120,
+   "n": 270,
+   "som": "",
+   "en": "You haven’t got the money!",
+   "pt": "Você não tem o dinheiro!"
+  },
+  {
+   "i": 121,
+   "n": 271,
+   "som": "",
+   "en": "Too bad for me. Can I ask you a question?",
+   "pt": "Azar o meu. Posso fazer uma pergunta?"
+  },
+  {
+   "i": 122,
+   "n": 272,
+   "som": "",
+   "en": "Sorry, I’ll come back.",
+   "pt": "Foi mal, eu volto depois."
+  },
+  {
+   "i": 123,
+   "n": 307,
+   "som": "",
+   "en": "How dare you return after abandoning your brothers during a Slave Run! Guards! Attack!",
+   "pt": "Como ousa voltar depois de abandonar seus companheiros numa Caçada de Escravos! Guardas! Ataquem!"
+  },
+  {
+   "i": 124,
+   "n": 308,
+   "som": "",
+   "en": "[done]",
+   "pt": "[Fim]"
+  },
+  {
+   "i": 125,
+   "n": 309,
+   "som": "",
+   "en": "Excellent! It may take a few days for you to travel there and back. Are you ready to leave now?",
+   "pt": "Excelente! Pode levar uns dias pra ir e voltar. Dá pra partir agora?"
+  },
+  {
+   "i": 126,
+   "n": 310,
+   "som": "",
+   "en": "No. I’ll come back.",
+   "pt": "Não. Volto depois."
+  },
+  {
+   "i": 127,
+   "n": 311,
+   "som": "",
+   "en": "Yes, I’m ready. Let’s go.",
+   "pt": "Sim, vamos nessa."
+  },
+  {
+   "i": 128,
+   "n": 312,
+   "som": "",
+   "en": "Ah, you are back from the Slave run. Let’s see how you did...",
+   "pt": "Ah, você voltou da caçada de escravos. Vamos ver como se saiu..."
+  },
+  {
+   "i": 129,
+   "n": 313,
+   "som": "",
+   "en": "[more]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 130,
+   "n": 314,
+   "som": "",
+   "en": "[more]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 131,
+   "n": 315,
+   "som": "",
+   "en": "You killed potential slaves! A dead man brings us no income! Only kill the ones that are a threat,\r\n the others are of no threat.",
+   "pt": "Você matou escravos em potencial! Defunto não dá lucro! Só mate os que forem ameaça, os outros não representam perigo."
+  },
+  {
+   "i": 132,
+   "n": 316,
+   "som": "",
+   "en": "[more]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 133,
+   "n": 317,
+   "som": "",
+   "en": "You returned no slaves at all! What the hell is wrong with you? We're trying to make money here,\r\n not lose it.",
+   "pt": "Você não trouxe escravo nenhum! Qual é o seu problema? A gente está tentando ganhar dinheiro, não perder."
+  },
+  {
+   "i": 134,
+   "n": 318,
+   "som": "",
+   "en": "[more]",
+   "pt": "[Mais]"
+  },
+  {
+   "i": 135,
+   "n": 319,
+   "som": "",
+   "en": "Overall, you did well this Run. Keep up the good work and I might keep you around a while.",
+   "pt": "No geral, você mandou bem nessa corrida. Continue assim e talvez eu te mantenha por um tempo."
+  },
+  {
+   "i": 136,
+   "n": 320,
+   "som": "",
+   "en": "Thank you. I will.",
+   "pt": "Valeu. Vou continuar."
+  },
+  {
+   "i": 137,
+   "n": 321,
+   "som": "",
+   "en": "I don’t know if I like this too much.",
+   "pt": "Não sei se gosto muito disso."
+  },
+  {
+   "i": 138,
+   "n": 322,
+   "som": "",
+   "en": "You need to improve your enslavement technique.",
+   "pt": "Você precisa melhorar sua técnica de captura."
+  },
+  {
+   "i": 139,
+   "n": 323,
+   "som": "",
+   "en": "I will try.",
+   "pt": "Vou tentar."
+  },
+  {
+   "i": 140,
+   "n": 324,
+   "som": "",
+   "en": "I apologize for my poor performance.",
+   "pt": "Peço desculpas pelo desempenho fraco."
+  },
+  {
+   "i": 141,
+   "n": 325,
+   "som": "",
+   "en": "I think I’m good enough.",
+   "pt": "Acho que mando bem o bastante."
+  },
+  {
+   "i": 142,
+   "n": 326,
+   "som": "",
+   "en": "Damn it! You did terribly in this Run. Are you trying to ruin me? Be more careful next time.\r\n You don't need to kill them all! Just kill off the hostile ones. Leave the unarmed ones for collection.",
+   "pt": "Porra! Você mandou muito mal nessa corrida. Quer me arruinar? Tome mais cuidado da próxima vez. Não precisa matar todo mundo! Só acabe com os hostis. Deixe os desarmados pra gente recolher."
+  },
+  {
+   "i": 143,
+   "n": 327,
+   "som": "",
+   "en": "I’m sorry, Metzger.",
+   "pt": "Desculpa, Metzger."
+  },
+  {
+   "i": 144,
+   "n": 328,
+   "som": "",
+   "en": "Hey, it’s tough work to be a Slaver!",
+   "pt": "Ei, ser escravagista é trabalho duro!"
+  },
+  {
+   "i": 145,
+   "n": 329,
+   "som": "",
+   "en": "I’d like to see you do better.",
+   "pt": "Quero ver você fazer melhor."
+  },
+  {
+   "i": 146,
+   "n": 330,
+   "som": "",
+   "en": "I'd like to go on a slave run.",
+   "pt": "Quero participar de uma caçada de escravos."
+  },
+  {
+   "i": 147,
+   "n": 331,
+   "som": "",
+   "en": "Damn it! I hate losing any guildmember on a Run. Try to watch each others back!",
+   "pt": "Porra! Odeio perder gente da guilda numa corrida. Tentem cobrir as costas uns dos outros!"
+  },
+  {
+   "i": 148,
+   "n": 332,
+   "som": "",
+   "en": "Overall, you did well this Run. Here is $",
+   "pt": "No geral, você mandou bem nessa corrida. Aqui estão $"
+  },
+  {
+   "i": 149,
+   "n": 333,
+   "som": "",
+   "en": " as an incentive for you to keep up the good work.",
+   "pt": " de incentivo pra continuar com o bom trabalho."
+  }
+ ]
+}

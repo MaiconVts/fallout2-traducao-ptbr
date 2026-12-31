@@ -1,0 +1,263 @@
+#############################################################
+#  Message File: Door.msg                                   #
+#                                                           #
+#  Note: Characters within curly braces (like line 100)     #
+#        will be read in as a message string. Caution       #
+#        should be used when making comments. All comments  #
+#        should be prepended with a pound symbol for        #
+#        visual ease. This does not comment out the line    #
+#        though.                                            #
+#                                                           #
+#  Purpose: This message file contains the information      #
+#           concerning doors in a locked state, trapped     #
+#           state, locked and trapped state.                #
+#                                                           #
+#  Log: Please note any changes that have been made to this #
+#       file and comment which lines have changed.          #
+#                                                           #
+#  Created: September 26, 1997                              #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for description of the door. The #
+#  first lines, line 100-1, are for the look_at_proc. The   #
+#  remainder until the next block are for description_proc  #
+#  based one skill and perception success.                  #
+#############################################################
+
+# look_at_proc
+{100}{}{Você vê um caixote de madeira.}
+{101}{}{Você vê um armário de metal.}
+{212}{}{Você vê uma geladeira.}
+
+# description_proc
+
+# Perception Check Critical Success
+{102}{}{Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e uma armadilha altamente explosiva no batente, que talvez dê pra forçar.}
+{103}{}{Você vê um recipiente robusto com uma fechadura e uma armadilha altamente explosiva no batente, que talvez dê pra forçar.}
+{104}{}{Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com uma armadilha altamente explosiva no batente, que talvez dê pra forçar.}
+{105}{}{Você vê um recipiente robusto com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente, que talvez dê pra forçar.}
+
+{106}{}{Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e uma armadilha no batente, que talvez dê pra forçar.}
+{107}{}{Você vê um recipiente robusto com uma fechadura e uma armadilha no batente, que talvez dê pra forçar.}
+{108}{}{Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com uma armadilha no batente, que talvez dê pra forçar.}
+{109}{}{Você vê um recipiente robusto com uma fechadura velha e enferrujada e uma armadilha no batente, que talvez dê pra forçar.}
+
+{110}{}{Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e um fio cortado no batente, que talvez dê pra forçar.}
+{111}{}{Você vê um recipiente robusto com uma fechadura e um fio rompido no batente, que talvez dê pra forçar.}
+{112}{}{Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com um fio rompido no batente, que talvez dê pra forçar.}
+{113}{}{Você vê um recipiente robusto com uma fechadura velha e enferrujada e um fio cortado no batente, que talvez dê pra forçar.}
+
+{114}{}{Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas), que talvez dê pra forçar.}
+{115}{}{Você vê um recipiente robusto com uma fechadura, que talvez dê pra forçar.}
+{116}{}{Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente, que talvez dê pra forçar.}
+{117}{}{Você vê um recipiente robusto com uma fechadura velha e enferrujada, que talvez dê pra forçar.}
+
+# Perception Check Success
+
+{118}{}{Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e uma armadilha altamente explosiva no batente.}
+{119}{}{Você vê um recipiente robusto com uma fechadura e uma armadilha altamente explosiva no batente.}
+{120}{}{Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com uma armadilha altamente explosiva no batente.}
+{121}{}{Você vê um recipiente robusto com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente.}
+
+{122}{}{Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e uma armadilha no batente.}
+{123}{}{Você vê um recipiente robusto com uma fechadura e uma armadilha no batente.}
+{124}{}{Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com uma armadilha no batente.}
+{125}{}{Você vê um recipiente robusto com uma fechadura velha e enferrujada e uma armadilha no batente.}
+
+{126}{}{Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e um fio cortado no batente.}
+{127}{}{Você vê um recipiente robusto com uma fechadura e um fio rompido no batente.}
+{128}{}{Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com um fio rompido no batente.}
+{129}{}{Você vê um recipiente robusto com uma fechadura velha e enferrujada e um fio cortado no batente.}
+
+{130}{}{Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas).}
+{131}{}{Você vê um recipiente robusto com uma fechadura.}
+{132}{}{Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente.}
+{133}{}{Você vê um recipiente robusto com uma fechadura velha e enferrujada.}
+
+# Perception Check Critical Failure
+
+{134}{}{Você vê um recipiente danificado com uma fechadura (que dá pra abrir com gazuas) e uma armadilha altamente explosiva no batente.}
+{135}{}{Você vê um recipiente danificado com uma fechadura e uma armadilha altamente explosiva no batente.}
+{136}{}{Você vê um recipiente danificado sem nenhum mecanismo de tranca aparente e com uma armadilha altamente explosiva no batente.}
+{137}{}{Você vê um recipiente danificado com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente.}
+
+{138}{}{Você vê um recipiente danificado com uma fechadura (que dá pra abrir com gazuas) e uma armadilha no batente.}
+{139}{}{Você vê um recipiente danificado com uma fechadura e uma armadilha no batente.}
+{140}{}{Você vê um recipiente danificado sem nenhum mecanismo de tranca aparente e com uma armadilha no batente.}
+{141}{}{Você vê um recipiente danificado com uma fechadura velha e enferrujada e uma armadilha no batente.}
+
+{142}{}{Você vê um recipiente danificado com uma fechadura (que dá pra abrir com gazuas) e um fio cortado no batente.}
+{143}{}{Você vê um recipiente danificado com uma fechadura e um fio rompido no batente.}
+{144}{}{Você vê um recipiente danificado sem nenhum mecanismo de tranca aparente e com um fio rompido no batente.}
+{145}{}{Você vê um recipiente danificado com uma fechadura velha e enferrujada e um fio cortado no batente.}
+
+{146}{}{Você vê um recipiente danificado com uma fechadura (que dá pra abrir com gazuas).}
+{147}{}{Você vê um recipiente danificado com uma fechadura.}
+{148}{}{Você vê um recipiente danificado sem nenhum mecanismo de tranca aparente.}
+{149}{}{Você vê um recipiente danificado com uma fechadura velha e enferrujada.}
+
+# Perception Check Failure
+
+{150}{}{Você vê um recipiente velho com uma fechadura (que dá pra abrir com gazuas) e uma armadilha altamente explosiva no batente.}
+{151}{}{Você vê um recipiente velho com uma fechadura e uma armadilha altamente explosiva no batente.}
+{152}{}{Você vê um recipiente velho sem nenhum mecanismo de tranca aparente e com uma armadilha altamente explosiva no batente.}
+{153}{}{Você vê um recipiente velho com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente.}
+
+{154}{}{Você vê um recipiente velho com uma fechadura (que dá pra abrir com gazuas) e uma armadilha no batente.}
+{155}{}{Você vê um recipiente velho com uma fechadura e uma armadilha no batente.}
+{156}{}{Você vê um recipiente velho sem nenhum mecanismo de tranca aparente e com uma armadilha no batente.}
+{157}{}{Você vê um recipiente velho com uma fechadura velha e enferrujada e uma armadilha no batente.}
+
+{158}{}{Você vê um recipiente velho com uma fechadura (que dá pra abrir com gazuas) e um fio cortado no batente.}
+{159}{}{Você vê um recipiente velho com uma fechadura e um fio rompido no batente.}
+{160}{}{Você vê um recipiente velho sem nenhum mecanismo de tranca aparente e com um fio rompido no batente.}
+{161}{}{Você vê um recipiente velho com uma fechadura velha e enferrujada e um fio cortado no batente.}
+
+{162}{}{Você vê um recipiente velho com uma fechadura (que dá pra abrir com gazuas).}
+{163}{}{Você vê um recipiente velho com uma fechadura.}
+{164}{}{Você vê um recipiente velho sem nenhum mecanismo de tranca aparente.}
+{165}{}{Você vê um recipiente velho com uma fechadura velha e enferrujada.}
+
+#############################################################
+#  The following lines are for damage done to the player or #
+#  critter who tried to open the door, or failed a traps    #
+#  roll.                                                    #
+#############################################################
+
+# The following sets of lines are to be translated as:
+# You set off the trap and were hit for [x] points of damage.
+# NPC sets of the trap and was hit for [x] points of damage.
+
+# Player sets off the trap
+{166}{}{Você disparou a armadilha e levou }
+{167}{}{ pontos de dano.}
+
+# NPC sets off the trap
+{168}{}{ dispara a armadilha e leva }
+{169}{}{ pontos de dano.}
+
+#############################################################
+#  The following lines are for when the player uses skills  #
+#  on the door.                                             #
+#############################################################
+
+# Player uses a skill on the door
+# Unlock Door
+{170}{}{Você arromba com destreza a fechadura do recipiente.}
+{171}{}{Sua falta de habilidade emperrou a fechadura deste recipiente.}
+{172}{}{Você não consegue arrombar a fechadura deste recipiente.}
+
+# Lock Door
+{189}{}{Você tranca o recipiente com destreza.}
+{190}{}{Você não consegue trancar o recipiente.}
+
+# Find Trap on the Door
+{194}{}{Você encontra uma armadilha no recipiente.}
+{195}{}{Você não encontra nenhuma armadilha no recipiente.}
+
+# Disarm the Trap on the Door
+{196}{}{Você desarma a armadilha com habilidade.}
+{198}{}{Você não consegue desarmar a armadilha.}
+
+# NPC uses a skill on the door
+# The following lines are prepended by the NPC's name
+
+# Unlock Door
+{173}{}{ arromba com destreza a fechadura do recipiente.}
+{174}{}{, sem habilidade, emperrou a fechadura deste recipiente.}
+{175}{}{ não conseguiu arrombar a fechadura deste recipiente.}
+
+# Lock Door
+{191}{}{ tranca o recipiente com destreza.}
+{192}{}{ não conseguiu trancar o recipiente.}
+
+# Find Trap on the Door
+{199}{}{ encontra uma armadilha no recipiente.}
+{200}{}{ não encontra nenhuma armadilha no recipiente.}
+
+# Disarm the Trap on the Door
+{201}{}{ desarma a armadilha com habilidade.}
+{202}{}{ não consegue desarmar a armadilha.}
+
+# Using a key on the door.
+{400}{}{Você destranca o recipiente.}
+
+#############################################################
+#  The following lines are for when the player tries to     #
+#  use items on the door which are not lockpicks.           #
+#############################################################
+
+# Player uses an item on the door
+{176}{}{Você arrebenta a fechadura do recipiente.}
+{177}{}{Você machuca as costas tentando arrebentar a fechadura e sofre um ponto de dano.}
+
+# The following set of lines is to be translated as:
+# You strain your back while trying to bust the lock and
+# take [x] points of damage.
+
+{178}{}{Você machuca as costas tentando arrebentar a fechadura e sofre }
+{179}{}{ pontos de dano.}
+{180}{}{Falta a você força para arrebentar a fechadura.}
+
+# NPC uses an item on the door
+# The following lines are prepended by the NPC's name
+{181}{}{ arrebenta a fechadura do recipiente.}
+{182}{}{ machuca as costas tentando arrebentar a fechadura e sofre um ponto de dano.}
+
+# The following line set of lines is to be translated as:
+# NPC strains his back while trying to bust the lock and
+# takes [x] points of damage
+
+{183}{}{ machuca as costas tentando arrebentar a fechadura e sofre }
+{184}{}{ pontos de dano.}
+
+{185}{}{ não tem força para arrebentar a fechadura.}
+{186}{}{ machuca as costas tentando arrebentar a fechadura e sofre um ponto de dano.}
+
+# The following line set of lines is to be translated as:
+# NPC strains her back while trying to bust the lock and
+# takes [x] points of damage
+
+{187}{}{ machuca as costas tentando arrebentar a fechadura e sofre }
+{188}{}{ pontos de dano.}
+
+#############################################################
+#  Damage done to the door due to explosives.               #
+#############################################################
+
+{193}{}{Os explosivos não fazem nem um arranhão no recipiente.}
+
+#############################################################
+#  Reporting Door Status should it be used.                 #
+#############################################################
+
+{203}{}{O recipiente parece estar trancado.}
+{204}{}{Você nota uma armadilha no recipiente.}
+
+# NPC finds trap
+# The following line is to be translated as:
+# NPC notices a trap in the door jam.
+
+{205}{}{ nota uma armadilha travando o recipiente.}
+
+#############################################################
+#  Setting traps on a door and whether the door is open or  #
+#  closed to set the trap.                                  #
+#############################################################
+
+# Player tries to set a trap on an open door
+{206}{}{Você não pode colocar uma armadilha neste recipiente, porque ele está aberto.}
+
+# NPC tries to set a trap on an open door
+{207}{}{ não pode colocar uma armadilha neste recipiente, porque ele está aberto.}
+
+# Player tries to set a trap on a closed door
+{208}{}{Você arma uma armadilha no recipiente com habilidade.}
+{209}{}{Você não consegue armar direito a armadilha no recipiente.}
+
+# NPC tries to set a trap on a closed door
+{210}{}{ arma uma armadilha no recipiente com habilidade.}
+{211}{}{ não consegue armar direito a armadilha no recipiente.}

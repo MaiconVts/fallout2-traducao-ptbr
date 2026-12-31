@@ -1,0 +1,516 @@
+{
+ "arquivo": "DIALOG/CCDRILL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a guard. ",
+   "pt": "Você vê um guarda. "
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the gate guard.",
+   "pt": "Você vê o guarda do portão."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a guard wearing power armor of an unusual design. There is an insignia on the breastplate that you are unfamiliar with.",
+   "pt": "Você vê um guarda usando uma Armadura Potente de modelo incomum. Há no peitoral uma insígnia que você não conhece."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "sgnt1a",
+   "en": "Welcome to Camp Navarro... a civilian! How in the hell did a civilian get on this base! I’ll have someone’s ass for dinner! Get this civilian off government property.",
+   "pt": "Boas-vindas a Camp Navarro... gente civil! Como diabos entrou gente civil nesta base! Vou comer o fígado de alguém no jantar! Tirem essa figura civil da propriedade do governo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "sgnt1b",
+   "en": "Welcome to Camp Navarro... civilians! How the hell did civilians get on this base! I’ll have someone’s ass for dinner! Get these civilians off government property.",
+   "pt": "Boas-vindas a Camp Navarro... civis! Como diabos esses civis entraram nesta base! Vou comer o fígado de alguém no jantar! Tirem esses civis da propriedade do governo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Wait. I...",
+   "pt": "Espere. Eu..."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "sgnt2a",
+   "en": "Well I’ll be damned. I had you escorted off this base and here you are again. I don’t think you’re a civilian after all. More than likely you’re a spy! Sound the alarm and execute this maggot!",
+   "pt": "Ora, que o diabo me carregue. Mandei escoltarem você pra fora desta base e olha você aqui outra vez. Acho que de civil você não tem nada. O mais provável é que esteja fazendo espionagem! Soem o alarme e executem esse verme!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "sgnt2b",
+   "en": "Well I’ll be damned. I had the bunch of you escorted off this base and here you are again. I don’t think you’re civilians after all. More than likely you’re all spies! Sound the alarm and execute these maggots!",
+   "pt": "Ora, que o diabo me carregue. Mandei escoltarem o bando todo pra fora desta base e olha vocês aqui outra vez. Acho que de civis vocês não têm nada. O mais provável é que seja tudo espião! Soem o alarme e executem esses vermes!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "sgnt3",
+   "en": "Welcome to Camp Navarro. So, you’re the replacement. What's your name, private?",
+   "pt": "Boas-vindas a Camp Navarro. Então chegou a reposição. Qual é o seu nome, recruta?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Uh... me ",
+   "pt": "Ahn... mim "
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I’m ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "sgnt4",
+   "en": "Oh, lovely. They’ve sent me a mo-ron. Listen closely. You will stand guard at the hangar. This is your duty post. You will go there now and stay on guard until told otherwise. Now move it, soldier!",
+   "pt": "Ah, que beleza. Me mandaram uma anta im-be-cil. Escute bem. Você vai montar guarda no hangar. Esse é o seu posto. Vai pra lá agora e fica de guarda até receber outra ordem. Agora mexa-se, soldado!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Me go.",
+   "pt": "Eu ir."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "sgnt5",
+   "en": "What was that? Did you forget something, maggot?",
+   "pt": "Como é que é? Não está esquecendo nada, verme?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "My name is ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "sgnt6",
+   "en": "I am not a Sir. I work for a living, you mo-ron. You will call me Sergeant or Sergeant Dornan. Do you understand me! ",
+   "pt": "Não me chame de senhor. Eu trabalho pra ganhar a vida, sua anta im-be-cil. Você vai me chamar de Sargento ou de Sargento Dornan. Está me entendendo! "
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Yes, Sergeant!",
+   "pt": "Sim, Sargento!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Sure, Sarge. Whatever.",
+   "pt": "Claro, Sargentão. Tanto faz."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "sgnt7",
+   "en": "Outstanding. Proceed on the double to the hangar where you will stand guard duty. You will do a fine job. Do you understand?",
+   "pt": "Excelente. Siga em passo acelerado até o hangar, onde vai tirar serviço de guarda. Você vai fazer um ótimo trabalho. Entendeu?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What am I guarding there, Sergeant?",
+   "pt": "O que eu vou guardar lá, Sargento?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Yes, Sergeant!",
+   "pt": "Sim, Sargento!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "sgnt8",
+   "en": "You mo-ron, you are not to question my orders! When I say jump, you jump! When I say fight, you fight! When I tell you to die for your country, then you will certainly die! Have I made myself clear?",
+   "pt": "Sua anta im-be-cil, você não questiona as minhas ordens! Quando eu disser pule, você pula! Quando eu disser lute, você luta! Quando eu mandar morrer pelo seu país, aí você vai morrer, sem falta! Fui claro?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Yes, Sergeant!",
+   "pt": "Sim, Sargento!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "sgnt9",
+   "en": "Welcome to Camp Navarro. So, you’re the new replacement... You are out of uniform, soldier! Where is your power armor?",
+   "pt": "Boas-vindas a Camp Navarro. Então chegou a nova reposição... Você está sem uniforme, soldado! Cadê a sua Armadura Potente?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Uh... me not have.",
+   "pt": "Ahn... eu não ter."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "The base didn’t issue me any. They said it would be issued here.",
+   "pt": "A base não me entregou nenhuma. Disseram que iam entregar aqui."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Uh... I wasn’t issued any armor.",
+   "pt": "Hã... não me entregaram armadura nenhuma."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "It so happens that you’re wearing it... I’ll just take it off your dead body!",
+   "pt": "Por acaso, quem está com ela é você... É só eu tirar do seu cadáver!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "sgnt10",
+   "en": "Don’t have any? You expect me to believe that, maggot? The truth is you lost an expensive piece of army-issue equipment. That suit is going to come out of your pay, and you will remain in this mans army until you are five hundred and ten years old, which is the number of years it will take for you to pay for a Mark II Powered Combat Armor you have lost! Report to the armory and have a new suit issued to you, then report back to me, private! Dismissed!",
+   "pt": "Não tem? E espera que eu acredite nisso, verme? A verdade é que você perdeu um equipamento caríssimo do exército. Essa armadura vai sair do seu soldo, e você vai ficar neste exército até completar quinhentos e dez anos de idade, que é o número de anos que vai levar pra pagar a Armadura Potente de Combate Mark Dois que você perdeu! Apresente-se no arsenal, pegue uma armadura nova e depois se apresente a mim, recruta! Dispensado!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Okay. Me go get suit.",
+   "pt": "Tá. Eu ir pegar roupa."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Yes, Sergeant!",
+   "pt": "Sim, Sargento!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "sgnt11",
+   "en": "Those paper-shuffling jackasses! How the hell do they expect me to run this unit if they keep shortchanging me on supplies! Double-time it over to the armory and get your issue, then report back to me. Dismissed!",
+   "pt": "Aqueles asnos empurradores de papel! Como diabos querem que eu comande esta unidade se vivem me passando a perna nos suprimentos! Corra até o arsenal, pegue o seu equipamento e depois se apresente a mim. Dispensado!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yes, Sergeant!",
+   "pt": "Sim, Sargento!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "sgnt12",
+   "en": "If I like you, you can call me Sarge. But guess what? I don’t like you! Do you understand?",
+   "pt": "Se eu gostar de você, pode me chamar de Sargentão. Mas adivinha só? Eu não gosto de você! Entendeu?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Yes, Sergeant!",
+   "pt": "Sim, Sargento!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "sgnt13",
+   "en": "Excellent! You’re in uniform now so I’m going to give you a rare opportunity. We are going to start over as if I never met your sorry ass. Would you like that, soldier?",
+   "pt": "Excelente! Agora que está de uniforme, vou lhe dar uma oportunidade rara. Vamos começar do zero, como se eu nunca tivesse posto os olhos nessa sua carcaça lamentável. Gostaria disso, soldado?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Yes, uh... Sargent!",
+   "pt": "Sim, ahn... Sargente!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "No! Me not care anymore. Me kick you ass.",
+   "pt": "Não! Eu não ligar mais. Eu chutar bunda de você."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yes, Sergeant!",
+   "pt": "Sim, Sargento!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I don’t particularly care now that I’m wearing this nice armor. I’m going to kick your ass.",
+   "pt": "Não faço muita questão, agora que estou usando esta bela armadura. Vou chutar a sua bunda."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "sgnt14a",
+   "en": "Soldier, you are still out of uniform. I gave you a direct order to report to supplies and get your issue. Now, get out of my face and don’t come back until you look like a soldier!",
+   "pt": "Soldado, você continua sem uniforme. Dei uma ordem direta pra se apresentar no setor de suprimentos e pegar o seu equipamento. Agora suma da minha frente e não volte enquanto não estiver com cara de soldado!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "sgnt14b",
+   "en": "This is the second time you have come to me out of uniform, Soldier. There will not be a third!",
+   "pt": "É a segunda vez que você me aparece sem uniforme, soldado. Não vai haver uma terceira!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Okay! Okay! Me going.",
+   "pt": "Tá! Tá! Eu ir."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Screw this. Me tired of crap.",
+   "pt": "Que se dane. Eu cansar de merda."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yes, Sergeant! I’m on my way.",
+   "pt": "Sim, Sargento! Já estou indo."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Fuck it. I’m not cut out for this.",
+   "pt": "Foda-se. Não nasci pra isso."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "sgnt15a",
+   "en": "Trooper, what are you doing here? Get back to your guard post!",
+   "pt": "Soldado, o que está fazendo aqui? Volte pro seu posto de guarda!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "sgnt15b",
+   "en": "Mo-ron. If I see you away from your post again, it will be the sorriest day of your short life!",
+   "pt": "Im-be-cil. Se eu te pegar fora do posto outra vez, vai ser o dia mais desgraçado da sua curta vida!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "sgnt15c",
+   "en": "You are a danger to us all. That will end now.",
+   "pt": "Você é um perigo pra todos nós. Isso acaba agora."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "sgnt16",
+   "en": "This base is on alert and I don’t recognize you. Show me your papers, soldier.",
+   "pt": "A base está em alerta e eu não estou reconhecendo você. Mostre os seus documentos, soldado."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Me not have papers with on me.",
+   "pt": "Eu não ter documento comigo."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Me no need papers!",
+   "pt": "Eu não precisar documento!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I don’t have my papers with me. They’re in my footlocker.",
+   "pt": "Não estou com os meus documentos. Estão no meu baú."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Papers? I’ve got your papers right here!",
+   "pt": "Documentos? Os seus documentos estão bem aqui, ó!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "sgnt17",
+   "en": "Wrong answer, maggot. You are to carry your papers with you at all times and you should know that!",
+   "pt": "Resposta errada, verme. Você tem que andar com os documentos o tempo todo, e devia saber disso!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Oops.",
+   "pt": "Ops."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Stay alert, soldier!",
+   "pt": "Fique alerta, soldado!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Good. You’re on the ball. Stay that way!",
+   "pt": "Bom. Você está ligado. Continue assim!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Nothing to report, I see. Stay at your post.",
+   "pt": "Nada a relatar, pelo visto. Continue no seu posto."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "If I catch any of you sleeping I’ll make sure you sleep forever!",
+   "pt": "Se eu pegar alguém dormindo, vou garantir que durma pra sempre!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Good! You found your duty station!",
+   "pt": "Bom! Você achou o seu posto de serviço!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Stay at your post until you’re relieved, soldier!",
+   "pt": "Fique no posto até alguém vir render você, soldado!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "At your duty post and awake. Excellent!",
+   "pt": "No posto e de olho aberto. Excelente!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Stay awake, stay alert, stay alive!",
+   "pt": "Olho aberto, atenção redobrada e couro inteiro!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Alert! Intruders on the base!",
+   "pt": "Alerta! Intrusos na base!"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Guards! Intruders!",
+   "pt": "Guardas! Intrusos!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Who the hell let these bastards through? Guards!",
+   "pt": "Quem diabos deixou esses desgraçados passarem? Guardas!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Alert! Spies in the complex!",
+   "pt": "Alerta! Espiões no complexo!"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Where the hell is that screw-up private?!",
+   "pt": "Onde diabos se meteu aquela praga de recruta?!"
+  },
+  {
+   "i": 70,
+   "n": 200,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 71,
+   "n": 201,
+   "som": "",
+   "en": ", Sir!",
+   "pt": ", senhor!"
+  },
+  {
+   "i": 72,
+   "n": 300,
+   "som": "",
+   "en": "I told you not to come back here out of uniform!",
+   "pt": "Eu falei pra não voltar aqui sem uniforme!"
+  }
+ ]
+}

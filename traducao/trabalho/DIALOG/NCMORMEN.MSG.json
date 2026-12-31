@@ -1,0 +1,1363 @@
+{
+ "arquivo": "DIALOG/NCMORMEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of Mordino's men.",
+   "pt": "Você vê um dos homens do Mordino."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Ramirez.",
+   "pt": "Você vê Ramirez."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "You see a sunburned man with a lot of stubble and flaking skin. He's glancing around nervously.",
+   "pt": "Você vê um homem queimado de sol, com a barba por fazer e a pele descascando. Ele olha em volta, nervoso."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "You see one of Mordino's men.",
+   "pt": "Você vê um dos homens do Mordino."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "You see one of Mordino's men. He looks a little jumpy.",
+   "pt": "Você vê um dos homens do Mordino. Ele parece um pouco agitado."
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "You see one of Mordino's men. He looks nervous.",
+   "pt": "Você vê um dos homens do Mordino. Ele parece nervoso."
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "You see one of Mordino's men. He looks like he hasn't slept in a while.",
+   "pt": "Você vê um dos homens do Mordino. Ele parece que não dorme há um tempo."
+  },
+  {
+   "i": 7,
+   "n": 160,
+   "som": "",
+   "en": "You see a shifty-looking man with spiky black hair. He is glancing around nervously.",
+   "pt": "Você vê um homem de ar suspeito, com o cabelo preto espetado. Ele olha em volta, nervoso."
+  },
+  {
+   "i": 8,
+   "n": 200,
+   "som": "",
+   "en": "Yo! ",
+   "pt": "E aí! "
+  },
+  {
+   "i": 9,
+   "n": 201,
+   "som": "",
+   "en": "Fuckin'-A, ",
+   "pt": "Caralho, "
+  },
+  {
+   "i": 10,
+   "n": 202,
+   "som": "",
+   "en": "::Gives you thumbs up sign::",
+   "pt": "::Faz sinal de joinha pra você::"
+  },
+  {
+   "i": 11,
+   "n": 203,
+   "som": "",
+   "en": "::Whistles::",
+   "pt": "::Assobia::"
+  },
+  {
+   "i": 12,
+   "n": 205,
+   "som": "",
+   "en": "How do you take a piss with that thing on?",
+   "pt": "Como é que cê mija com esse troço?"
+  },
+  {
+   "i": 13,
+   "n": 210,
+   "som": "",
+   "en": "Nice piece you got there, ",
+   "pt": "Belo trabuco aí, "
+  },
+  {
+   "i": 14,
+   "n": 215,
+   "som": "",
+   "en": "What you creeping around for, eh, ",
+   "pt": "Que que cê tá rondando aqui, hein, "
+  },
+  {
+   "i": 15,
+   "n": 220,
+   "som": "",
+   "en": "Got any Jet on you, homes?",
+   "pt": "Tem Jet aí, parça?"
+  },
+  {
+   "i": 16,
+   "n": 221,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 17,
+   "n": 222,
+   "som": "",
+   "en": "Sure could use a drink. Damn…",
+   "pt": "Bem que eu queria um trago. Porra..."
+  },
+  {
+   "i": 18,
+   "n": 223,
+   "som": "",
+   "en": "Sheee-it, it's hot.",
+   "pt": "Puta meeerda, que calor."
+  },
+  {
+   "i": 19,
+   "n": 224,
+   "som": "",
+   "en": "Any news from the top, eh, ",
+   "pt": "Alguma notícia lá de cima, hein, "
+  },
+  {
+   "i": 20,
+   "n": 230,
+   "som": "",
+   "en": "Yo! Cabron! You looking for th' Angel o' Death? Beat it!",
+   "pt": "Ei! Cabrón! Tá procurando o Anjo da Morte? Cai fora!"
+  },
+  {
+   "i": 21,
+   "n": 231,
+   "som": "",
+   "en": "What the fu…you! You, what're you doing here?",
+   "pt": "Que por... você! Você, que que cê tá fazendo aqui?"
+  },
+  {
+   "i": 22,
+   "n": 232,
+   "som": "",
+   "en": "Yo! Puta! You looking for th' Angel o' Death? Beat it!",
+   "pt": "Ei! Puta! Tá procurando o Anjo da Morte? Cai fora!"
+  },
+  {
+   "i": 23,
+   "n": 235,
+   "som": "",
+   "en": "Yo! Sorry hombre, you can't be carrying that around in here.",
+   "pt": "Ei! Foi mal, hombre, não dá pra andar com isso aqui dentro."
+  },
+  {
+   "i": 24,
+   "n": 236,
+   "som": "",
+   "en": "Yo! Homes, put that thing away 'fore you start making people nervous.",
+   "pt": "Ei! Parça, guarda esse troço antes que comece a deixar o povo nervoso."
+  },
+  {
+   "i": 25,
+   "n": 240,
+   "som": "",
+   "en": "Yo! Chica, you can't be carrying that around in here.",
+   "pt": "Ei! Chica, não dá pra andar com isso aqui dentro."
+  },
+  {
+   "i": 26,
+   "n": 241,
+   "som": "",
+   "en": "Yo! Chica, put that thing away 'fore you start making people nervous.",
+   "pt": "Ei! Chica, guarda esse troço antes que comece a deixar o povo nervoso."
+  },
+  {
+   "i": 27,
+   "n": 245,
+   "som": "",
+   "en": "What the hell you sneaking around for, ",
+   "pt": "Que diabo cê tá se esgueirando aqui, "
+  },
+  {
+   "i": 28,
+   "n": 250,
+   "som": "",
+   "en": "What you sneaking around for, chica? With that right hook you got, you should walk tall.",
+   "pt": "Que que cê tá se esgueirando, chica? Com esse gancho de direita, cê devia andar de cabeça erguida."
+  },
+  {
+   "i": 29,
+   "n": 255,
+   "som": "",
+   "en": "Where you learn to fight, ",
+   "pt": "Onde cê aprendeu a lutar, "
+  },
+  {
+   "i": 30,
+   "n": 256,
+   "som": "",
+   "en": "You got the cojones of a Mordino.",
+   "pt": "Cê tem os cojones de um Mordino."
+  },
+  {
+   "i": 31,
+   "n": 257,
+   "som": "",
+   "en": "Last fight was something out of an epic, hombre.",
+   "pt": "A última luta foi coisa de epopeia, hombre."
+  },
+  {
+   "i": 32,
+   "n": 258,
+   "som": "",
+   "en": "Watch out for the Masticator. He likes to eat ears.",
+   "pt": "Cuidado com o Masticator. Ele gosta de comer orelha."
+  },
+  {
+   "i": 33,
+   "n": 259,
+   "som": "",
+   "en": "Fly like a butterfly, sting like a bee. Thaz you, right there, ",
+   "pt": "Voa que nem borboleta, ferroa que nem abelha. Esse é você, bem aí, "
+  },
+  {
+   "i": 34,
+   "n": 260,
+   "som": "",
+   "en": "I used to fight in the ring, but I hurt my arm, so I don't fight no more, y'know?",
+   "pt": "Eu lutava no ringue, mas machuquei o braço, aí não luto mais, sacou?"
+  },
+  {
+   "i": 35,
+   "n": 261,
+   "som": "",
+   "en": "Y'know, the Mordinos could use some muscle like you, ",
+   "pt": "Sabe, os Mordinos bem que podiam usar um músculo que nem o teu, "
+  },
+  {
+   "i": 36,
+   "n": 262,
+   "som": "",
+   "en": "Where you from, you fight like that? You're good. I mean, GOOD.",
+   "pt": "De onde cê é, pra lutar assim? Cê é bom. Tipo, BOM mesmo."
+  },
+  {
+   "i": 37,
+   "n": 263,
+   "som": "",
+   "en": "You should talk to Lil' Jesus about a job, ",
+   "pt": "Cê devia falar com o Lil' Jesus sobre um serviço, "
+  },
+  {
+   "i": 38,
+   "n": 264,
+   "som": "",
+   "en": "Bet on you, best money I ever placed. You were throwing down like nobody's business.",
+   "pt": "Apostei em você, o melhor dinheiro que já botei. Cê descia a porrada como ninguém."
+  },
+  {
+   "i": 39,
+   "n": 265,
+   "som": "",
+   "en": "Saw you fight in the ring, ",
+   "pt": "Te vi lutar no ringue, "
+  },
+  {
+   "i": 40,
+   "n": 266,
+   "som": "",
+   "en": "How much you bench, ",
+   "pt": "Quanto cê pega no supino, "
+  },
+  {
+   "i": 41,
+   "n": 267,
+   "som": "",
+   "en": "Where you work out, eh?",
+   "pt": "Onde cê malha, hein?"
+  },
+  {
+   "i": 42,
+   "n": 268,
+   "som": "",
+   "en": "I'd get you a drink if I hadn't blown all my money betting on your opponent.",
+   "pt": "Eu te pagava uma bebida se não tivesse torrado todo o meu dinheiro apostando no teu adversário."
+  },
+  {
+   "i": 43,
+   "n": 269,
+   "som": "",
+   "en": "Where you learn to fight, chica? You're vicious. You got the MOVES.",
+   "pt": "Onde cê aprendeu a lutar, chica? Cê é cruel. Cê tem as MANHAS."
+  },
+  {
+   "i": 44,
+   "n": 270,
+   "som": "",
+   "en": "You got the spirit to be a Mordino.",
+   "pt": "Cê tem o espírito pra ser um Mordino."
+  },
+  {
+   "i": 45,
+   "n": 271,
+   "som": "",
+   "en": "Last fight was something out of an epic, chica.",
+   "pt": "A última luta foi coisa de epopeia, chica."
+  },
+  {
+   "i": 46,
+   "n": 272,
+   "som": "",
+   "en": "Where you work out, eh? Need a spotter?",
+   "pt": "Onde cê malha, hein? Precisa de um ajudante no supino?"
+  },
+  {
+   "i": 47,
+   "n": 273,
+   "som": "",
+   "en": "Watch out for the Masticator. He likes to eat ears…he's one sick fella.",
+   "pt": "Cuidado com o Masticator. Ele gosta de comer orelha... é um cara bem doente."
+  },
+  {
+   "i": 48,
+   "n": 280,
+   "som": "",
+   "en": "Hey, hey, hey! Chica, you need to me to put that weapon away for you?",
+   "pt": "Ei, ei, ei! Chica, precisa que eu guarde essa arma pra você?"
+  },
+  {
+   "i": 49,
+   "n": 281,
+   "som": "",
+   "en": "What, you want me to strip search you and all? C'mon, shoulder that iron 'fore I have to get rough.",
+   "pt": "Que foi, quer que eu te reviste pelada e tudo? Vamo, pendura esse ferro antes que eu tenha que engrossar."
+  },
+  {
+   "i": 50,
+   "n": 285,
+   "som": "",
+   "en": "What the hell you sneaking around for, ",
+   "pt": "Que diabo cê tá se esgueirando aqui, "
+  },
+  {
+   "i": 51,
+   "n": 290,
+   "som": "",
+   "en": "No way you're sneaking by a Mordino with a bod like that, chica.",
+   "pt": "Cê não vai passar escondida por um Mordino com um corpo desses, chica."
+  },
+  {
+   "i": 52,
+   "n": 295,
+   "som": "",
+   "en": "Your film wasn't bad, but you obviously need a few pointers from me.",
+   "pt": "Teu filme não foi ruim, mas é claro que cê precisa de umas dicas minhas."
+  },
+  {
+   "i": 53,
+   "n": 296,
+   "som": "",
+   "en": "Give a good word to the brothers for me, allright?",
+   "pt": "Dá uma moral pra mim com os Irmãos, beleza?"
+  },
+  {
+   "i": 54,
+   "n": 297,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 55,
+   "n": 298,
+   "som": "",
+   "en": "I'm ready, I'm available, you put me in a movie, okay? We're talking box office, ",
+   "pt": "Tô pronto, tô disponível, cê me bota num filme, beleza? Tamo falando de bilheteria, "
+  },
+  {
+   "i": 56,
+   "n": 299,
+   "som": "",
+   "en": "I am the ultimate Latin lover. There is no Latin lover like me.",
+   "pt": "Eu sou o amante latino supremo. Não tem amante latino como eu."
+  },
+  {
+   "i": 57,
+   "n": 300,
+   "som": "",
+   "en": "Talk to the Brothers about me, ",
+   "pt": "Fala de mim pros Irmãos, "
+  },
+  {
+   "i": 58,
+   "n": 301,
+   "som": "",
+   "en": "I hear Tommy the Balls wants to give you a private screening.",
+   "pt": "Ouvi dizer que o Tommy the Balls quer te dar uma sessão privada."
+  },
+  {
+   "i": 59,
+   "n": 302,
+   "som": "",
+   "en": "So how about you and me doing a film? I'll treat you right, chica. I show you what a Latin lover can do.",
+   "pt": "Então que tal eu e você fazendo um filme? Vou te tratar direito, chica. Te mostro o que um amante latino sabe fazer."
+  },
+  {
+   "i": 60,
+   "n": 303,
+   "som": "",
+   "en": "Why don't you stop by after work?",
+   "pt": "Por que cê não passa aqui depois do expediente?"
+  },
+  {
+   "i": 61,
+   "n": 304,
+   "som": "",
+   "en": "You got any friends?",
+   "pt": "Cê tem alguma amiga?"
+  },
+  {
+   "i": 62,
+   "n": 305,
+   "som": "",
+   "en": "You are doin' the right thing, brushing up with the Mordinos. We're going places.",
+   "pt": "Cê tá fazendo a coisa certa, se enturmando com os Mordinos. A gente vai longe."
+  },
+  {
+   "i": 63,
+   "n": 306,
+   "som": "",
+   "en": "You need some Jet? I can set you up, chica.",
+   "pt": "Precisa de Jet? Eu te arrumo, chica."
+  },
+  {
+   "i": 64,
+   "n": 307,
+   "som": "",
+   "en": "Chica, there ain't nothing I wouldn't do for you…c'mon, now. Give me a leetle kiss.",
+   "pt": "Chica, não tem nada que eu não faria por você... vamo, vai. Me dá um beijiiinho."
+  },
+  {
+   "i": 65,
+   "n": 308,
+   "som": "",
+   "en": "Need some chems? Hootch? Some chips? I can set you up. I'm co-nnected, see?",
+   "pt": "Precisa de narco? Birita? Umas fichas? Eu arrumo. Sou co-nectado, sacou?"
+  },
+  {
+   "i": 66,
+   "n": 315,
+   "som": "",
+   "en": "Don't be showing iron around here, friend. Put that away.",
+   "pt": "Não fica mostrando ferro por aqui, colega. Guarda isso."
+  },
+  {
+   "i": 67,
+   "n": 320,
+   "som": "",
+   "en": "Don't be sneakin' around, slaver, all right? You're among friends.",
+   "pt": "Não fica se esgueirando, escravagista, beleza? Cê tá entre amigos."
+  },
+  {
+   "i": 68,
+   "n": 325,
+   "som": "",
+   "en": "Yo! You dumb or something? Put that thing away before I haveta hurt you.",
+   "pt": "Ei! Cê é burro ou o quê? Guarda esse troço antes que eu tenha que te machucar."
+  },
+  {
+   "i": 69,
+   "n": 326,
+   "som": "",
+   "en": "You lookin' for a backalley lobotomy? Put that thing away.",
+   "pt": "Tá procurando uma lobotomia de beco? Guarda esse troço."
+  },
+  {
+   "i": 70,
+   "n": 327,
+   "som": "",
+   "en": "Yo, chica! You dumb or something? Put that thing away before I haveta hurt you.",
+   "pt": "Ei, chica! Cê é burra ou o quê? Guarda esse troço antes que eu tenha que te machucar."
+  },
+  {
+   "i": 71,
+   "n": 330,
+   "som": "",
+   "en": "What the hell you sneaking around for? You looking to get shot?",
+   "pt": "Que diabo cê tá se esgueirando aqui? Quer levar tiro?"
+  },
+  {
+   "i": 72,
+   "n": 335,
+   "som": "",
+   "en": "What you sneaking around for, chica? You looking to get shot?",
+   "pt": "Que que cê tá se esgueirando, chica? Quer levar tiro?"
+  },
+  {
+   "i": 73,
+   "n": 340,
+   "som": "",
+   "en": "Get that rolling trash can outta here.",
+   "pt": "Tira essa lata de lixo com rodas daqui."
+  },
+  {
+   "i": 74,
+   "n": 341,
+   "som": "",
+   "en": "No bots allowed in here. Beat it.",
+   "pt": "Aqui não entra robô. Cai fora."
+  },
+  {
+   "i": 75,
+   "n": 342,
+   "som": "",
+   "en": "That robot's gonna be scrap if it stays.",
+   "pt": "Esse robô vai virar sucata se ficar."
+  },
+  {
+   "i": 76,
+   "n": 345,
+   "som": "",
+   "en": "I THOUGHT I smelled mutant. Get him outta here 'fore we get mad.",
+   "pt": "BEM que eu senti cheiro de mutante. Tira ele daqui antes que a gente se irrite."
+  },
+  {
+   "i": 77,
+   "n": 346,
+   "som": "",
+   "en": "You a mutant lover? His place is OUTSIDE. Or else.",
+   "pt": "Cê é amante de mutante? O lugar dele é LÁ FORA. Senão..."
+  },
+  {
+   "i": 78,
+   "n": 347,
+   "som": "",
+   "en": "That mutant looking to become target practice? Stick around and he'll get his wish.",
+   "pt": "Esse mutante tá querendo virar alvo de treino? Se ficar por aí, vai conseguir o que quer."
+  },
+  {
+   "i": 79,
+   "n": 350,
+   "som": "",
+   "en": "I THOUGHT I smelled something rotting. Get that ghoul boy o' yours outta here.",
+   "pt": "BEM que eu senti cheiro de coisa podre. Tira esse teu necrótico daqui."
+  },
+  {
+   "i": 80,
+   "n": 351,
+   "som": "",
+   "en": "Get that stinky ghoul outta here. Now.",
+   "pt": "Tira esse necrótico fedorento daqui. Agora."
+  },
+  {
+   "i": 81,
+   "n": 352,
+   "som": "",
+   "en": "That ghoul ain't outta here in a minute, he's gonna be deader than he already is.",
+   "pt": "Se esse necrótico não sair daqui num minuto, vai ficar mais morto do que já tá."
+  },
+  {
+   "i": 82,
+   "n": 355,
+   "som": "",
+   "en": "I auditioned for the part of one of the major NPCs, but I only got this bit NPC part. I hope I don't get typecast.",
+   "pt": "Fiz teste pro papel de um dos NPCs principais, mas só consegui esse papelzinho de NPC. Tomara que não me rotulem."
+  },
+  {
+   "i": 83,
+   "n": 356,
+   "som": "",
+   "en": "New Reno was designed by Chris Avellone and scripted by Tom French. They're a coupla sick fellas.",
+   "pt": "New Reno foi projetada pelo Chris Avellone e roteirizada pelo Tom French. São uns caras bem doentes."
+  },
+  {
+   "i": 84,
+   "n": 357,
+   "som": "",
+   "en": "Yo! ",
+   "pt": "E aí! "
+  },
+  {
+   "i": 85,
+   "n": 358,
+   "som": "",
+   "en": "Fuckin'-A, ",
+   "pt": "Caralho, "
+  },
+  {
+   "i": 86,
+   "n": 359,
+   "som": "",
+   "en": "Heard the Corsican Brothers are lookin' for you.",
+   "pt": "Ouvi dizer que os Corsican Brothers tão te procurando."
+  },
+  {
+   "i": 87,
+   "n": 360,
+   "som": "",
+   "en": "I thought the President was just a legend.",
+   "pt": "Eu achava que o Presidente era só lenda."
+  },
+  {
+   "i": 88,
+   "n": 361,
+   "som": "",
+   "en": "You look like you've been through hell and back. Relax a little. You deserve it.",
+   "pt": "Cê tá com cara de quem foi pro inferno e voltou. Relaxa um pouco. Cê merece."
+  },
+  {
+   "i": 89,
+   "n": 362,
+   "som": "",
+   "en": "Man, those Enclave bastards are lucky they didn't mess with the Mordinos.",
+   "pt": "Mano, aqueles filhos da puta do Enclave têm sorte de não terem mexido com os Mordinos."
+  },
+  {
+   "i": 90,
+   "n": 370,
+   "som": "",
+   "en": "Got any Jet on you, homes?",
+   "pt": "Tem Jet aí, parça?"
+  },
+  {
+   "i": 91,
+   "n": 371,
+   "som": "",
+   "en": "How's it hanging? Hangs like a hammer, man, thaz all.",
+   "pt": "Como é que tá pendurado? Pendurado que nem martelo, mano, é isso."
+  },
+  {
+   "i": 92,
+   "n": 372,
+   "som": "",
+   "en": "Heh? ::Spits:: Whazzup, ",
+   "pt": "Hein? ::Cospe:: E aí, "
+  },
+  {
+   "i": 93,
+   "n": 373,
+   "som": "",
+   "en": "Good t'see you, ",
+   "pt": "Bom te ver, "
+  },
+  {
+   "i": 94,
+   "n": 374,
+   "som": "",
+   "en": "Sure could use a drink. Damn…",
+   "pt": "Bem que eu queria um trago. Porra..."
+  },
+  {
+   "i": 95,
+   "n": 375,
+   "som": "",
+   "en": "Y'know, same old, same old. How's with you, ",
+   "pt": "Sabe como é, o de sempre, o de sempre. E contigo, "
+  },
+  {
+   "i": 96,
+   "n": 376,
+   "som": "",
+   "en": "Sheee-it, it's hot.",
+   "pt": "Puta meeerda, que calor."
+  },
+  {
+   "i": 97,
+   "n": 377,
+   "som": "",
+   "en": "Big Man Mordino doing all right? Tell him I'm looking out for him, eh, ",
+   "pt": "O Big Man Mordino tá bem? Fala pra ele que tô de olho por ele, hein, "
+  },
+  {
+   "i": 98,
+   "n": 378,
+   "som": "",
+   "en": "Plugged a scorp last night. Nearly stung me, it did.",
+   "pt": "Passei fogo num escorpião ontem à noite. Quase me ferroou, o bicho."
+  },
+  {
+   "i": 99,
+   "n": 379,
+   "som": "",
+   "en": "Bishops mess with us, they gonna be worm food, right?",
+   "pt": "Os Bishops mexem com a gente, vão virar comida de verme, né?"
+  },
+  {
+   "i": 100,
+   "n": 380,
+   "som": "",
+   "en": "Any news from the top, eh, ",
+   "pt": "Alguma notícia lá de cima, hein, "
+  },
+  {
+   "i": 101,
+   "n": 381,
+   "som": "",
+   "en": "When we gonna whack some Bishops, eh? My gun's getting rusty.",
+   "pt": "Quando é que a gente vai apagar uns Bishops, hein? Meu berro tá enferrujando."
+  },
+  {
+   "i": 102,
+   "n": 382,
+   "som": "",
+   "en": "Them Salvatores walk 'round like they own Reno. They need to be taken back to school, you know?",
+   "pt": "Aqueles Salvatores andam por aí como se Reno fosse deles. Precisam levar uma lição, sacou?"
+  },
+  {
+   "i": 103,
+   "n": 383,
+   "som": "",
+   "en": "I hear Tommy the Balls is in town. Better lay low.",
+   "pt": "Ouvi dizer que o Tommy the Balls tá na cidade. Melhor ficar na moita."
+  },
+  {
+   "i": 104,
+   "n": 384,
+   "som": "",
+   "en": "You got any Jet on you, chica? I'm dyin' over here.",
+   "pt": "Tem Jet aí, chica? Tô morrendo aqui."
+  },
+  {
+   "i": 105,
+   "n": 400,
+   "som": "",
+   "en": "You got some cojones coming around here. I suggest you lose 'em and walk.",
+   "pt": "Cê tem uns cojones, aparecendo por aqui. Sugiro que perca eles e vá andando."
+  },
+  {
+   "i": 106,
+   "n": 401,
+   "som": "",
+   "en": "Your mother shoulda been in a kennel, from the looks of you.",
+   "pt": "Pela tua cara, tua mãe devia estar num canil."
+  },
+  {
+   "i": 107,
+   "n": 402,
+   "som": "",
+   "en": "You look like a man who don't know when he's about to die.",
+   "pt": "Cê tá com cara de homem que não sabe quando vai morrer."
+  },
+  {
+   "i": 108,
+   "n": 403,
+   "som": "",
+   "en": "Hijo de puta…",
+   "pt": "Hijo de puta..."
+  },
+  {
+   "i": 109,
+   "n": 404,
+   "som": "",
+   "en": "You talking to me? You talking to me?",
+   "pt": "Tá falando comigo? Tá falando comigo?"
+  },
+  {
+   "i": 110,
+   "n": 405,
+   "som": "",
+   "en": "Talk to me again, and I'll fill you so full o' lead even Superman couldn't see through you.",
+   "pt": "Fala comigo de novo, e eu te encho de tanto chumbo que nem o Superman vai enxergar através de você."
+  },
+  {
+   "i": 111,
+   "n": 406,
+   "som": "",
+   "en": "::Spits at your feet::",
+   "pt": "::Cospe nos seus pés::"
+  },
+  {
+   "i": 112,
+   "n": 407,
+   "som": "",
+   "en": "You think you can just walk up and talk to a Mordino, chat it up? Beat it.",
+   "pt": "Cê acha que pode chegar e falar com um Mordino, bater papo? Cai fora."
+  },
+  {
+   "i": 113,
+   "n": 408,
+   "som": "",
+   "en": "Talk to me again, and I'll kill your family, your dog, then you. Twice.",
+   "pt": "Fala comigo de novo, e eu mato tua família, teu cachorro, depois você. Duas vezes."
+  },
+  {
+   "i": 114,
+   "n": 409,
+   "som": "",
+   "en": "::Spits at your feet::",
+   "pt": "::Cospe nos seus pés::"
+  },
+  {
+   "i": 115,
+   "n": 410,
+   "som": "",
+   "en": "You think you can just walk up and talk to a Mordino, chat it up? Beat it.",
+   "pt": "Cê acha que pode chegar e falar com um Mordino, bater papo? Cai fora."
+  },
+  {
+   "i": 116,
+   "n": 411,
+   "som": "",
+   "en": "Talk to me again, puta, and I'll fill you so full o' lead even Superman couldn't see through you.",
+   "pt": "Fala comigo de novo, puta, e eu te encho de tanto chumbo que nem o Superman vai enxergar através de você."
+  },
+  {
+   "i": 117,
+   "n": 412,
+   "som": "",
+   "en": "Ain't you better be getting back to your kennel, puta?",
+   "pt": "Não era melhor voltar pro teu canil, puta?"
+  },
+  {
+   "i": 118,
+   "n": 413,
+   "som": "",
+   "en": "You must be the stupidest puta in all th'world to even talk to me.",
+   "pt": "Cê deve ser a puta mais burra do mundo inteiro só de falar comigo."
+  },
+  {
+   "i": 119,
+   "n": 414,
+   "som": "",
+   "en": "Hija de puta…",
+   "pt": "Hija de puta..."
+  },
+  {
+   "i": 120,
+   "n": 420,
+   "som": "",
+   "en": "Naw, I ain't the guy to talk to about slaves…you should talk to Lil' Jesus.",
+   "pt": "Naum, não sou o cara pra falar de escravo... cê devia falar com o Lil' Jesus."
+  },
+  {
+   "i": 121,
+   "n": 421,
+   "som": "",
+   "en": "When are you going be bringing down some good-looking slaves? Sorry crop last season, slaver. Shabby.",
+   "pt": "Quando é que cê vai trazer uns escravos bonitos pra cá? Safra fraca na última temporada, escravagista. Meia-boca."
+  },
+  {
+   "i": 122,
+   "n": 422,
+   "som": "",
+   "en": "Mordinos don't need no slaves to get it on. Course if you got any you need to unload…",
+   "pt": "Mordino não precisa de escravo pra se dar bem. Claro, se cê tiver algum pra desovar..."
+  },
+  {
+   "i": 123,
+   "n": 423,
+   "som": "",
+   "en": "I ain't the person to talk to about dealing with slaves.",
+   "pt": "Não sou a pessoa certa pra falar de negócio de escravo."
+  },
+  {
+   "i": 124,
+   "n": 424,
+   "som": "",
+   "en": "You're doin' the right thing, brushing up with the Mordinos. We're going places.",
+   "pt": "Cê tá fazendo a coisa certa, se enturmando com os Mordinos. A gente vai longe."
+  },
+  {
+   "i": 125,
+   "n": 425,
+   "som": "",
+   "en": "How's things at the Den, eh?",
+   "pt": "Como tão as coisas no Den, hein?"
+  },
+  {
+   "i": 126,
+   "n": 430,
+   "som": "",
+   "en": "Looking for work, eh? Talk to Lil' Jesus.",
+   "pt": "Procurando serviço, hein? Fala com o Lil' Jesus."
+  },
+  {
+   "i": 127,
+   "n": 435,
+   "som": "",
+   "en": "Look, I ain't your compadre, so don't be talking to me no more.",
+   "pt": "Olha, não sou teu compadre, então não fala mais comigo."
+  },
+  {
+   "i": 128,
+   "n": 436,
+   "som": "",
+   "en": "Mordinos ain't got no friends except Mordinos. Blow, tribal.",
+   "pt": "Mordino não tem amigo, só Mordino. Vaza, tribal."
+  },
+  {
+   "i": 129,
+   "n": 437,
+   "som": "",
+   "en": "Blow, tribal.",
+   "pt": "Vaza, tribal."
+  },
+  {
+   "i": 130,
+   "n": 438,
+   "som": "",
+   "en": "I ain't got TIME for you right now.",
+   "pt": "Não tenho TEMPO pra você agora."
+  },
+  {
+   "i": 131,
+   "n": 439,
+   "som": "",
+   "en": "Get outta here.",
+   "pt": "Some daqui."
+  },
+  {
+   "i": 132,
+   "n": 440,
+   "som": "",
+   "en": "Tribal trash…",
+   "pt": "Lixo tribal..."
+  },
+  {
+   "i": 133,
+   "n": 441,
+   "som": "",
+   "en": "What the hell YOU want, tribal?",
+   "pt": "Que diabo VOCÊ quer, tribal?"
+  },
+  {
+   "i": 134,
+   "n": 442,
+   "som": "",
+   "en": "I ain't got TIME for you right now.",
+   "pt": "Não tenho TEMPO pra você agora."
+  },
+  {
+   "i": 135,
+   "n": 443,
+   "som": "",
+   "en": "Get.",
+   "pt": "Vaza."
+  },
+  {
+   "i": 136,
+   "n": 444,
+   "som": "",
+   "en": "Tribal trash…",
+   "pt": "Lixo tribal..."
+  },
+  {
+   "i": 137,
+   "n": 445,
+   "som": "",
+   "en": "I ain't gonna give you any Jet no matter how much you beg. Git.",
+   "pt": "Não vou te dar Jet nenhum, por mais que cê implore. Some."
+  },
+  {
+   "i": 138,
+   "n": 446,
+   "som": "",
+   "en": "Look, I AIN'T your brother, so don't be talking to me no more.",
+   "pt": "Olha, NÃO sou teu irmão, então não fala mais comigo."
+  },
+  {
+   "i": 139,
+   "n": 447,
+   "som": "",
+   "en": "Look, I need a whore, I'll go buy one. Now git, chica.",
+   "pt": "Olha, se eu precisar de puta, eu compro uma. Agora vaza, chica."
+  },
+  {
+   "i": 140,
+   "n": 448,
+   "som": "",
+   "en": "Mordinos ain't got no friends except Mordinos. Blow, puta.",
+   "pt": "Mordino não tem amigo, só Mordino. Vaza, puta."
+  },
+  {
+   "i": 141,
+   "n": 449,
+   "som": "",
+   "en": "Blow, puta.",
+   "pt": "Vaza, puta."
+  },
+  {
+   "i": 142,
+   "n": 460,
+   "som": "",
+   "en": "(Looks up as you approach, sneers.) You lookin' for trouble, homes?",
+   "pt": "(Levanta os olhos quando você chega e faz cara de desprezo.) Tá procurando encrenca, parça?"
+  },
+  {
+   "i": 143,
+   "n": 461,
+   "som": "",
+   "en": "(Looks up as you approach, sneers.) You lookin' for trouble, chica?",
+   "pt": "(Levanta os olhos quando você chega e faz cara de desprezo.) Tá procurando encrenca, chica?"
+  },
+  {
+   "i": 144,
+   "n": 462,
+   "som": "",
+   "en": "You Ramirez? Big Jesus gave me this package to give to you.",
+   "pt": "Você é o Ramirez? O Big Jesus me deu este pacote pra entregar a você."
+  },
+  {
+   "i": 145,
+   "n": 463,
+   "som": "",
+   "en": "No trouble. I'll be going.",
+   "pt": "Encrenca nenhuma. Já vou indo."
+  },
+  {
+   "i": 146,
+   "n": 470,
+   "som": "",
+   "en": "(Takes box.) 'Bout time. We runnin' almost outta Jet. (Sniffs, coughs slightly.) Can't imagine where it all\r\n goes...eh?",
+   "pt": "(Pega a caixa.) Já era hora. A gente tá quase sem Jet. (Funga e tosse de leve.) Não dá pra imaginar onde vai parar tudo... hein?"
+  },
+  {
+   "i": 147,
+   "n": 471,
+   "som": "",
+   "en": "Yeah, well, you take care now --",
+   "pt": "É, bom, se cuida --"
+  },
+  {
+   "i": 148,
+   "n": 472,
+   "som": "",
+   "en": "Judging by your Jet cough and the way you're rubbing your nose, I am at a loss to say where all the Jet delivered here goes.",
+   "pt": "A julgar pela tua tosse de Jet e pelo jeito que cê esfrega o nariz, não faço ideia de onde vai parar todo o Jet entregue aqui."
+  },
+  {
+   "i": 149,
+   "n": 473,
+   "som": "",
+   "en": "Big J, see, he takes care of us, eh? Just last week, I caught three slaves who was dumb enough to run.\r\n So I gets a reward, see? Heh. And you ain't get sheee-it. You jest bend and fetch. Me, I'm a GUARD.",
+   "pt": "O Big J, sacou, ele cuida da gente, hein? Semana passada mesmo, peguei três escravos que foram burros de fugir. Aí ganhei uma recompensa, sacou? Heh. E você não ganha porra nenhuma. Cê só abaixa e busca. Eu, eu sou um GUARDA."
+  },
+  {
+   "i": 150,
+   "n": 474,
+   "som": "",
+   "en": "Yeah, great. You take care, now.",
+   "pt": "É, ótimo. Se cuida."
+  },
+  {
+   "i": 151,
+   "n": 475,
+   "som": "",
+   "en": "I wonder if Big Jesus realizes how those three slaves might have escaped under the NOSES of such perceptive, Jet-reliant\r\n guards such as yourself.",
+   "pt": "Fico pensando se o Big Jesus percebe como aqueles três escravos podem ter fugido bem debaixo do NARIZ de guardas tão atentos e dependentes de Jet como você."
+  },
+  {
+   "i": 152,
+   "n": 476,
+   "som": "",
+   "en": "Ramirez...be careful what you say to me, all right? Don't let your mouth get your ass into trouble.",
+   "pt": "Ramirez... cuidado com o que cê fala pra mim, beleza? Não deixa a tua boca meter a tua bunda em encrenca."
+  },
+  {
+   "i": 153,
+   "n": 480,
+   "som": "",
+   "en": "(Blinks.) Eh...? What you say?",
+   "pt": "(Pisca.) Hein...? Que que cê disse?"
+  },
+  {
+   "i": 154,
+   "n": 481,
+   "som": "",
+   "en": "Nothing you'd understand or I'd care to repeat right now. You take care, okay?",
+   "pt": "Nada que você entenderia ou que eu queira repetir agora. Se cuida, tá?"
+  },
+  {
+   "i": 155,
+   "n": 482,
+   "som": "",
+   "en": "I said, \"I wonder if Big Jesus realizes how those slaves might have escaped under the NOSES of such\r\n perceptive, Jet-reliant guards such as yourself.\"",
+   "pt": "Eu disse: \"Fico pensando se o Big Jesus percebe como aqueles escravos podem ter fugido debaixo do NARIZ de guardas tão atentos e dependentes de Jet como você.\""
+  },
+  {
+   "i": 156,
+   "n": 490,
+   "som": "",
+   "en": "(Blinks, smiles in confusion.) Eh? Yeah, yeah. I'm sharp, see...per-septive...I'm a GUARD, right?",
+   "pt": "(Pisca e sorri, confuso.) Hein? É, é. Sou esperto, sacou... pers-picaz... sou um GUARDA, né?"
+  },
+  {
+   "i": 157,
+   "n": 491,
+   "som": "",
+   "en": "Yeah, you mentioned that before. If I were you, Ramirez, I'd do all humanity a favor and take that entire box\r\n of Jet all at once. See you.",
+   "pt": "É, você já tinha dito. Se eu fosse você, Ramirez, fazia um favor pra toda a humanidade e tomava essa caixa inteira de Jet de uma vez. Até."
+  },
+  {
+   "i": 158,
+   "n": 492,
+   "som": "",
+   "en": "Boy, am I glad someone had the wisdom to give you all automatic weapons. Makes me feel safe. Later, Ramirez.",
+   "pt": "Cara, que bom que alguém teve a sabedoria de dar arma automática pra vocês. Me sinto em segurança. Até mais, Ramirez."
+  },
+  {
+   "i": 159,
+   "n": 493,
+   "som": "",
+   "en": "(Blinks.) Eh...? What you say?",
+   "pt": "(Pisca.) Hein...? Que que cê disse?"
+  },
+  {
+   "i": 160,
+   "n": 494,
+   "som": "",
+   "en": "Forget it. Go squat on a firearm and pull the trigger, all right?",
+   "pt": "Esquece. Vai sentar numa arma e puxar o gatilho, beleza?"
+  },
+  {
+   "i": 161,
+   "n": 495,
+   "som": "",
+   "en": "Nothing. If I were you, Ramirez, I'd do all humanity a favor and take that entire box of Jet all at once. See you.",
+   "pt": "Nada. Se eu fosse você, Ramirez, fazia um favor pra toda a humanidade e tomava essa caixa inteira de Jet de uma vez. Até."
+  },
+  {
+   "i": 162,
+   "n": 496,
+   "som": "",
+   "en": "(Walk away.)",
+   "pt": "(Sair andando.)"
+  },
+  {
+   "i": 163,
+   "n": 500,
+   "som": "",
+   "en": "(As you turn away, Ramirez grunts.) Hey! This box's been opened! ",
+   "pt": "(Quando você vira as costas, Ramirez grunhe.) Ei! Essa caixa foi aberta! "
+  },
+  {
+   "i": 164,
+   "n": 501,
+   "som": "",
+   "en": "You skimmin', homes? ",
+   "pt": "Tá tirando uma casquinha, parça? "
+  },
+  {
+   "i": 165,
+   "n": 502,
+   "som": "",
+   "en": "You skimmin', chica? ",
+   "pt": "Tá tirando uma casquinha, chica? "
+  },
+  {
+   "i": 166,
+   "n": 503,
+   "som": "",
+   "en": "No one messes with Ramirez, you hear me?!",
+   "pt": "Ninguém mexe com o Ramirez, tá me ouvindo?!"
+  },
+  {
+   "i": 167,
+   "n": 504,
+   "som": "",
+   "en": "Yeah, I hear you. But not for much longer.",
+   "pt": "É, ouvi. Mas não por muito tempo."
+  },
+  {
+   "i": 168,
+   "n": 505,
+   "som": "",
+   "en": "Those are piss-poor last words, Ramirez.",
+   "pt": "Que merda de últimas palavras, Ramirez."
+  },
+  {
+   "i": 169,
+   "n": 600,
+   "som": "",
+   "en": "You delivered Big Jesus's package to Ramirez.",
+   "pt": "Você entregou o pacote do Big Jesus ao Ramirez."
+  },
+  {
+   "i": 170,
+   "n": 1200,
+   "som": "",
+   "en": "! Way to kick the Enclave's ass!",
+   "pt": "! Mandou bem chutando a bunda do Enclave!"
+  },
+  {
+   "i": 171,
+   "n": 1201,
+   "som": "",
+   "en": ", way to teach them Enclave bastards how things are done DOWNTOWN.",
+   "pt": ", mandou bem ensinando pra esses filhos da puta do Enclave como se faz as coisas em DOWNTOWN."
+  },
+  {
+   "i": 172,
+   "n": 1210,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 173,
+   "n": 1215,
+   "som": "",
+   "en": "? Mordinos walk proud.",
+   "pt": "? Mordino anda de cabeça erguida."
+  },
+  {
+   "i": 174,
+   "n": 1221,
+   "som": "",
+   "en": "! Que pasa?",
+   "pt": "! Que pasa?"
+  },
+  {
+   "i": 175,
+   "n": 1224,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 176,
+   "n": 1245,
+   "som": "",
+   "en": "? With that right hook you got, you should walk tall.",
+   "pt": "? Com esse gancho de direita, cê devia andar de cabeça erguida."
+  },
+  {
+   "i": 177,
+   "n": 1255,
+   "som": "",
+   "en": "? You're vicious. You got the MOVES, homes.",
+   "pt": "? Cê é cruel. Cê tem as MANHAS, parça."
+  },
+  {
+   "i": 178,
+   "n": 1259,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 179,
+   "n": 1261,
+   "som": "",
+   "en": ". Other families see you coming, they'd cave in a sec.",
+   "pt": ". As outras famílias te veem chegando, arregam num segundo."
+  },
+  {
+   "i": 180,
+   "n": 1263,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 181,
+   "n": 1265,
+   "som": "",
+   "en": ". You were WASTING that guy.",
+   "pt": ". Cê tava ARREGAÇANDO aquele cara."
+  },
+  {
+   "i": 182,
+   "n": 1266,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 183,
+   "n": 1285,
+   "som": "",
+   "en": "? C'mon, walk tall.",
+   "pt": "? Vamo, de cabeça erguida."
+  },
+  {
+   "i": 184,
+   "n": 1297,
+   "som": "",
+   "en": "! Que pasa? You gonna set me up with the Brothers, or what?",
+   "pt": "! Que pasa? Vai me arrumar com os Irmãos, ou o quê?"
+  },
+  {
+   "i": 185,
+   "n": 1298,
+   "som": "",
+   "en": ", box office!",
+   "pt": ", bilheteria!"
+  },
+  {
+   "i": 186,
+   "n": 1300,
+   "som": "",
+   "en": "… c'mon. I can DO it.",
+   "pt": "... vai. Eu CONSIGO."
+  },
+  {
+   "i": 187,
+   "n": 1357,
+   "som": "",
+   "en": "! Way to kick the Enclave's ass!",
+   "pt": "! Mandou bem chutando a bunda do Enclave!"
+  },
+  {
+   "i": 188,
+   "n": 1358,
+   "som": "",
+   "en": ", way to teach them Enclave bastards how things are done DOWNTOWN.",
+   "pt": ", mandou bem ensinando pra esses filhos da puta do Enclave como se faz as coisas em DOWNTOWN."
+  },
+  {
+   "i": 189,
+   "n": 1372,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 190,
+   "n": 1373,
+   "som": "",
+   "en": ". Where you been?",
+   "pt": ". Por onde cê andou?"
+  },
+  {
+   "i": 191,
+   "n": 1375,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 192,
+   "n": 1377,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 193,
+   "n": 1380,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  }
+ ]
+}

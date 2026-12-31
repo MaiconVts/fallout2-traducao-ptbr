@@ -1,0 +1,171 @@
+# 0. Look
+{100}{}{Você vê um escravagista.}
+
+{150}{}{Ele parece estar bem atento à porta ao lado dele.}
+
+# 1. Self Initiated Floats
+{200}{}{Ei! Tira a mão.}
+{201}{}{Agora chega!}
+
+# 2. Open Door 1 - Self Initiated Floats
+{210}{}{Algum problema?}
+{211}{}{Treinando?}
+{212}{}{Hmmm.}
+
+# 3. Open Door 2 - Self Initiated Floats (From 9, 16)
+{220}{}{Prontinho.}
+
+# 4. Starting Node (From Where to go)
+{230}{}{E aí, como vão as coisas?}
+{231}{}{Ei, você entrou pro grupo, né? Massa. Tomara que a gente faça umas incursões junto.}
+{232}{}{Então, sobre o que você quer falar?}
+{233}{}{Então, quem está aí dentro?}
+{234}{}{Sobre o Vic...}
+{235}{}{Bem, valeu.}
+{236}{}{Tenho que ir.}
+{237}{}{Wuk?}
+{238}{}{Meko veek?}
+{239}{}{Ugruk.}
+{240}{}{Ruru!}
+
+# 5. Who's that? & About Vic… (From 4)
+{250}{}{O nome dele é Vic. Um comerciante que quebrou alguma coisa do meu chefe, ou algo assim. Sei lá.}
+{251}{}{O nome dele é Vic. Um comerciante que quebrou alguma coisa do chefe, ou algo assim. Sei lá.}
+{252}{}{Ah, ele? É, um comerciante aí. Acho que quebrou alguma coisa, mas não tenho certeza. Por quê? Você conhece ele?}
+{253}{}{Ah, ele? É, um comerciante aí. Acho que quebrou alguma coisa, mas não tenho certeza. Por quê? Você conhece ele?}
+{254}{}{Que é?}
+{255}{}{Por que você está vigiando ele?}
+{256}{}{Quem é o seu chefe?}
+{257}{}{Posso ver ele?}
+{258}{}{Bom, tenho bastante prática em consertar coisas. Quem sabe eu posso ajudar?}
+{259}{}{Bom, tenho bastante conhecimento de ciências, quem sabe eu posso ajudar?}
+{260}{}{A porta está trancada. Pode abrir?}
+{261}{}{Valeu.}
+
+# 6. Guard Will let PC see Vic. (From 18)
+{275}{}{Valeu pela grana. Só vou deixar você falar com ele. Sem gracinha. Ele não sai daquela sala sem o ok do Metzger.}
+{276}{}{Olha, só vou deixar você falar com ele, tá? Sem gracinha. Ele não sai daquela sala sem o ok do Metzger.}
+{277}{}{Certo.}
+
+# 7. Why guarding Vic (From 5)
+{285}{}{Pra ninguém encher o saco dele enquanto ele faz um serviço pro chefe, mas principalmente pra ele não fugir.}
+{286}{}{Só pra garantir que ele não fuja, acho. Ele deu um jeito de consertar aquele rádio.}
+{287}{}{Quem é o seu chefe?}
+{288}{}{Posso ver ele?}
+{289}{}{Posso ver ele?}
+{290}{}{Certo, valeu.}
+
+# 8. Can I see him - Slaver (From 7)
+{295}{}{Ah, claro. Não foi isso que eu quis dizer, pode ver, agora que você é escravagista e tal.}
+{296}{}{Ah, claro. Acho que sim. Ele não está ocupado e não vai a lugar nenhum, então mal não faz.}
+{297}{}{Bom, então pode abrir a porta?}
+{298}{}{Certo, valeu.}
+
+# 9. Unlock door, Okay to see (From 5, 8)
+{305}{}{Claro. Não sabia que você queria falar com ele agora, foi mal. Achei que era só curiosidade ou coisa assim.}
+{306}{}{Valeu.}
+
+# 10. Who's your boss? (From 5, 7, 18)
+{310}{}{Hã? Você tem o costume de sair entrando em lugar que não conhece? Isto aqui é a Guilda dos Escravagistas.}
+{311}{}{Ah, então o nome do seu chefe deve ser...}
+{312}{}{Ah, é aqui que eu estou? Achei que estava no Kansas.}
+{313}{}{Certo, valeu.}
+
+# 11. Kansas (From 10)
+{320}{}{Onde? Não, nunca ouvi falar. Aqui é o Den. Não sei desse lugar aí, mas eu não saio muito. Foi mal.}
+{321}{}{Mané.}
+{322}{}{Ahn, certo. Valeu.}
+
+# 12. Don't know Boss? (From 10)
+{330}{}{Porra, cara. O Metzger é o mestre dos escravagistas. Ele manda em tudo por aqui.}
+{331}{}{Porra, dona. Este é o último lugar onde uma dama como você ia querer estar. O Metzger é o mestre dos escravagistas.}
+{332}{}{Ah, onde fica o escritório dele?}
+{333}{}{Certo, tchau.}
+
+# 13. Where's his office? (From 12)
+{340}{}{Logo ali, pela porta dos fundos.}
+{341}{}{Valeu.}
+
+# 14. Dumb Exit (From 4, 15, 20)
+{350}{}{Desculpa, não entendi.}
+{351}{}{Hmpf.}
+
+# 15. Dumb Vic ? (From 4)
+{360}{}{Foi mal, o Vic não recebe visita.}
+{361}{}{É, aquele é o Vic.}
+{362}{}{Seve?}
+{363}{}{Surek?}
+{364}{}{Gaw.}
+
+# 16. Dumb Can See Vic (From 15)
+{370}{}{Claro, pode ver ele.}
+{371}{}{Claro, pode ver ele. Deixa eu destrancar pra você.}
+{372}{}{Tank.}
+
+# 17. Repair or Science skills (From 5)
+{380}{}{Ah, é? Com certeza o chefe ia agradecer. Contanto que ele fique paradinho. A gente não quer ele fugindo de novo.}
+{381}{}{Valeu.}
+
+# 18. Can I see Vic? (From 5, 7)
+{390}{}{Não, foi mal. Ele está ocupado fazendo um serviço pro chefe.}
+{391}{}{Foi mal, não posso. Ordem direta do chefe.}
+{392}{}{E aí, trouxe a minha grana?}
+{393}{}{Só preciso fazer umas perguntas pra ele.}
+{394}{}{Ah, qual é. Só deixa eu falar com ele rapidinho.}
+{395}{}{Trouxe. Toma.}
+{396}{}{Não. Volto depois.}
+{397}{}{Quem é o seu chefe?}
+{398}{}{Deixa pra lá. Tchau.}
+
+# 19. See Vic is Never (From )
+{410}{}{Para de me encher. Vai falar com o Metzger. Ele é o chefe.}
+{411}{}{Me deixa em paz! Qual é o seu problema?}
+{412}{}{Eu falei pra falar com o Metzger!}
+{413}{}{Tá, beleza! Pode falar com ele, mas é só isso! Ele não põe o pé pra fora daquela sala. Entendeu? Agora some daqui!}
+{414}{}{Certo.}
+{415}{}{Valeu!}
+
+# 20. Wuk? (From 4)
+{430}{}{É, fala com o Metzger. Com certeza ele tem algum serviço. Acho que ele disse que precisava de mais um homem.}
+{431}{}{É, fala com o Metzger. Com certeza ele tem algum serviço. Ele disse que precisava de mais um homem... mas com certeza você serve.}
+{432}{}{Fala com o Metzger.}
+{433}{}{Ruru?}
+{434}{}{Ahn?}
+{435}{}{Ah.}
+
+# 21. Hostile (From Where to go)
+{450}{}{Peguem ele, rapazes.}
+{451}{}{Peguem ela, rapazes.}
+
+# 22. Just a few questions. (From 18)
+{460}{}{Ele está ocupado.}
+{461}{}{Por favor, ele não vai sair da sala. Prometo.}
+{462}{}{Será que a gente não se acerta... com dinheiro, quem sabe?}
+{463}{}{Certo, tchau.}
+
+# 23. Bribe 1 (From 22)
+{470}{}{Bom, ahn... Sei lá. Acho que não faz mal só você falar com ele. $300 e eu deixo entrar.}
+{471}{}{Tá doido. É caro demais!}
+{472}{}{Vai se ferrar, camarada!}
+{473}{}{Claro.}
+{474}{}{Foi mal, não tenho essa grana.}
+
+# 24. Fine. (From 22)
+{480}{}{Beleza, tô nem aí.}
+{481}{}{Certo.}
+{482}{}{Beleza.}
+
+# 25. No. (From 23)
+{490}{}{Não, foi mal.}
+{491}{}{Eu disse não. Agora some. Você tem que falar com o Metzger.}
+{492}{}{Certo.}
+
+# 26. Vic Free (From Where to go)
+{500}{}{Pena que você não entrou pro grupo.}
+{501}{}{Você devia entrar pra guilda.}
+{502}{}{Só fazendo meu papel de guarda.}
+{503}{}{Tomara que o Vic te renda alguma coisa.}
+{504}{}{Melhor o Vic estar dando duro pra você.}
+{505}{}{Quem sabe a gente se cruza numa incursão.}
+{506}{}{Como vão as coisas?}
+{507}{}{Oi de novo.}

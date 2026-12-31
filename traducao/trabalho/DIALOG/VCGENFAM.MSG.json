@@ -1,0 +1,495 @@
+{
+ "arquivo": "DIALOG/VCGENFAM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Citizen in a bright blue jumpsuit. It looks like the Vault Dweller's suit, but there is no number on the back.",
+   "pt": "Você vê alguém com cidadania, de macacão azul vivo. Parece o traje do Habitante do Refúgio, mas não há número nas costas."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a Vault City Citizen.",
+   "pt": "Você vê alguém com cidadania de Vault City."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a Citizen in a bright blue jumpsuit. It looks like the Vault Dweller's suit, but there is no number on the back.",
+   "pt": "Você vê alguém com cidadania, de macacão azul vivo. Parece o traje do Habitante do Refúgio, mas não há número nas costas."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "::claps::",
+   "pt": "::palmas::"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "It's the hero! Look!",
+   "pt": "É a lenda! Olha!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "My word! It's the hero, here, in Vault City!",
+   "pt": "Ora essa! É a lenda, aqui, em Vault City!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Good day, Captain.",
+   "pt": "Bom dia, Comandante."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Vault City prevails, Captain.",
+   "pt": "Vault City prevalece, Comandante."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Will you be staying for dinner, Captain?",
+   "pt": "Vai ficar pra jantar, Comandante?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Good day, Citizen.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Vault City prevails, Citizen.",
+   "pt": "Vault City prevalece."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Will you be staying for dinner?",
+   "pt": "Vai ficar pra jantar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "A mutant! Guards! Guards!",
+   "pt": "Um mutante! Guardas! Guardas!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "A ghoul! Guards! Guards!",
+   "pt": "Um necrótico! Guardas! Guardas!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Please wipe your feet before entering the house.",
+   "pt": "Por favor, limpe os pés antes de entrar na casa."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm sorry, did we invite you in?",
+   "pt": "Com licença, a gente te convidou pra entrar?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You Outsiders could stand to learn some manners.",
+   "pt": "Vocês de fora bem que podiam aprender bons modos."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Typical of an Outsider, barging in here...",
+   "pt": "Típico de gente de fora, ir entrando assim..."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I have heard of your brave deeds. You have done a great service for Vault City... and the world.",
+   "pt": "Ouvi falar dos seus feitos de bravura. Você prestou um grande serviço a Vault City... e ao mundo."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Your battle against the Enclave impressed even the First Citizen.",
+   "pt": "A sua batalha contra o Enclave impressionou até a Primeira Cidadã."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I heard you traveled as far south as San... Fran... Cisco. Is that true?",
+   "pt": "Ouvi dizer que você viajou até San... Fran... Cisco, lá no sul. É verdade?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Maybe Vault City *should* welcome Outsiders.",
+   "pt": "Talvez Vault City *devesse* acolher gente de fora."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Was it true? Was the old world government still waging the war?",
+   "pt": "Era verdade? O governo do velho mundo continuava travando a guerra?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You should catalog your travels in the Vault City computer so others may read about them.",
+   "pt": "Você devia catalogar as suas viagens no computador de Vault City pra que outros possam ler."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You are welcome to stay as long as you wish, hero.",
+   "pt": "Fique o tempo que quiser, pois foi você quem nos salvou."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You should catalog your heroic exploits against the Enclave into a nice, tidy list.",
+   "pt": "Você devia catalogar as suas façanhas heroicas contra o Enclave numa listinha bem arrumada."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "*Yawn*... hrmnnn? Yes? What is it?",
+   "pt": "*Bocejo*... hrmnnn? Sim? O que é?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "It's a little late for visitors.",
+   "pt": "Está um pouco tarde pra visitas."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "MOST Citizens would be asleep at this hour.",
+   "pt": "A MAIORIA dos Cidadãos estaria dormindo a esta hora."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Sleeping? No, not anymore.",
+   "pt": "Dormindo? Não, não mais."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Please... come back in the morning. I have a long day of making lists tomorrow.",
+   "pt": "Por favor... volte de manhã. Tenho um longo dia de fazer listas amanhã."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Good day, Captain.",
+   "pt": "Bom dia, Comandante."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Vault City prevails, Captain.",
+   "pt": "Vault City prevalece, Comandante."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Will you be staying for dinner, Captain? Our Servant is making a delicious goulash.",
+   "pt": "Vai ficar pra jantar, Comandante? Nosso Serviçal está fazendo um gulache delicioso."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Would you like some donuts, Captain?",
+   "pt": "Aceita uns donuts, Comandante?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Anything wrong, Captain?",
+   "pt": "Algum problema, Comandante?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I hope none of those filthy Outsiders are giving you trouble, Captain.",
+   "pt": "Espero que essa gentalha imunda de fora não esteja lhe dando trabalho, Comandante."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Want some food to take to your guards, Captain?",
+   "pt": "Quer levar um pouco de comida pra sua guarda, Comandante?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Good day, Citizen.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Vault City prevails, Citizen.",
+   "pt": "Vault City prevalece."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "As a Citizen, it is part of our civic duty to make and maintain lists.",
+   "pt": "Como Cidadãos, faz parte do nosso dever cívico fazer e manter listas."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Please stay for dinner, Citizen. Our Servant is making a delicious goulash.",
+   "pt": "Por favor, fique pra jantar. Nosso Serviçal está fazendo um gulache delicioso."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I spent most of the day making that list for the Proconsul, then checking it. I love making lists.",
+   "pt": "Passei a maior parte do dia fazendo aquela lista pro Procônsul e depois conferindo. Adoro fazer listas."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I work in the List Office. Most of us do. We here at Vault City *love* making lists.",
+   "pt": "Trabalho na Repartição de Listas. A maioria de nós trabalha. Aqui em Vault City a gente *adora* fazer listas."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I spent most of the day today updating that list for the List Office. It was good, honest, productive work.",
+   "pt": "Passei a maior parte do dia de hoje atualizando aquela lista pra Repartição de Listas. Foi um trabalho bom, honesto e produtivo."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I heard you actually traveled the outside world. How did you survive among those filthy Outsiders?",
+   "pt": "Ouvi dizer que você viajou mesmo pelo mundo lá fora. Como sobreviveu no meio dessa gente imunda de fora?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Oh! You're the new Citizen. Welcome to Vault City.",
+   "pt": "Ah! Você é quem acabou de ganhar cidadania. Boas-vindas a Vault City."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Do you need a place to stay while you're in town?",
+   "pt": "Precisa de um lugar pra ficar enquanto está na cidade?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "The Council has our interests at heart.",
+   "pt": "O Conselho zela pelos nossos interesses."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "We must take care to keep our beautiful city clean.",
+   "pt": "Precisamos cuidar de manter limpa a nossa bela cidade."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Each family gets a room in the communal house.",
+   "pt": "Cada família ganha um quarto na casa comunal."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "The city provides us with everything we need.",
+   "pt": "A cidade nos fornece tudo de que precisamos."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "The Servants? Oh, we use them for menial tasks.",
+   "pt": "Os Serviçais? Ah, nós os usamos pra tarefas braçais."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Hmmmm. I need to get a Servant to hose out the store room...",
+   "pt": "Hmmmm. Preciso arranjar um Serviçal pra lavar a despensa com a mangueira..."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "A Servant should be over later to weed the garden...",
+   "pt": "Um Serviçal deve passar mais tarde pra capinar o jardim..."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "That Council meeting yesterday was very productive. We made *lots* of lists. We here at Vault City love to make lists.",
+   "pt": "Aquela reunião do Conselho ontem foi muito produtiva. Fizemos *muitas* listas. Aqui em Vault City adoramos fazer listas."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Pardon me, can I help you?",
+   "pt": "Com licença, posso ajudar?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "It's polite to ask before entering someone's house.",
+   "pt": "É de bom tom pedir antes de entrar na casa dos outros."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Please wipe your feet before entering the house.",
+   "pt": "Por favor, limpe os pés antes de entrar na casa."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I'm sorry, did we invite you in?",
+   "pt": "Com licença, a gente te convidou pra entrar?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Can I help you?",
+   "pt": "Posso ajudar?"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "You Outsiders could stand to learn some manners.",
+   "pt": "Vocês de fora bem que podiam aprender bons modos."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "The city provides us with everything we need.",
+   "pt": "A cidade nos fornece tudo de que precisamos."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "The Servants? Oh, we use them for menial tasks.",
+   "pt": "Os Serviçais? Ah, nós os usamos pra tarefas braçais."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Hmmmm. I need to get a Servant to hose out the store room...",
+   "pt": "Hmmmm. Preciso arranjar um Serviçal pra lavar a despensa com a mangueira..."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "A Servant should be over later to weed the garden...",
+   "pt": "Um Serviçal deve passar mais tarde pra capinar o jardim..."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Yes, I can smell...er, see, that you're an Outsider.",
+   "pt": "Sim, dá pra sentir pelo cheiro... ãh, ver, que você é de fora."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You're an Outsider? How quaint.",
+   "pt": "Você é de fora? Que pitoresco."
+  }
+ ]
+}

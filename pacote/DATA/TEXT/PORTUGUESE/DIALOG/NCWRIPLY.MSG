@@ -1,0 +1,294 @@
+# 0. QUICK LOOK
+{100}{}{Você vê um dos filhos do Wright.}
+
+# 0. LOOK [ENCLAVE_DESTROYED = TRUE] (WTG)
+{150}{}{Você vê uma criança pequena de cabelo preto com uma panela na cabeça. Ela aponta o dedo para agentes imaginários do Enclave e faz barulhos de BUM.}
+{151}{}{Você vê um dos filhos do Wright com uma panela na cabeça.}
+{152}{}{Você vê um dos filhos do Wright com uma panela na cabeça. Ele aponta o dedo para agentes imaginários do Enclave e faz barulhos de BUM.}
+
+# 1. LOOK (NORMAL) (WTG)
+{200}{}{Você vê uma criança pequena de cabelo preto com uma panela na cabeça.}
+{201}{}{Você vê um dos filhos do Wright com uma panela na cabeça. Ele faz barulhos de *bzzzz* como uma vespa.}
+
+# 2. FLOAT [ENCLAVE_DESTROYED = TRUE] (WTG)
+{210}{}{Olha eu, sou descendente do Habitante do Refúgio! Louvado seja o Refúgio!}
+{211}{}{Quero ir na missão do Refúgio 13!}
+{212}{}{Pum pum! Morram, caras de bunda do Enclave!}
+{213}{}{Cuidado, lá vem o Enclave!}
+{214}{}{Pou! Pou! Toma essa, babacas do Enclave!}
+{215}{}{Você SEMPRE é o Habitante do Refúgio!}
+{216}{}{Quer matar todo mundo com um vírus, é? Toma essa, Sr. Presidente!}
+{217}{}{Come essa, Sr. Prezidente!}
+{218}{}{Quero ser o Habitante do Refúgio na próxima partida!}
+{219}{}{Nã-não! Você errou, puxa-saco de presidente!}
+{220}{}{Nã-não! Te peguei! Te peguei!}
+{221}{}{Acabei de explodir o Enclave! Buuuuum!}
+{222}{}{Depressa! Todo mundo pro petroleiro!}
+{223}{}{Comam essa, caras de bunda do Enclave!}
+{224}{}{Te matei de morte matada, puxa-saco do Enclave!}
+{225}{}{Os fiduma puta do Enclave vão provar meu metal.}
+{226}{}{Eu tava com a minha armadura potente reforçada! A bala ricocheteou!}
+{227}{}{Morre, cara de Enclave!}
+{228}{}{Aiiiiiiii... me acertaram...}
+
+# 3. FLOAT [WRIGHT CHILDREN PLAYING, NORMAL] (WTG)
+{240}{}{Olha eu, sou o inseto de metal! Bzzzzzz}
+{241}{}{Pum pum!}
+{242}{}{Cuidado, lá vem o inseto de metal!}
+{243}{}{Toma essa!}
+{244}{}{Você é sempre o inseto de metal!}
+{245}{}{Bang bang!}
+{246}{}{Quero ser o inseto de metal na próxima partida!}
+{247}{}{Nã-não! Você errou!}
+{248}{}{Nã-não! Te peguei! Te peguei!}
+{249}{}{Bzzzzzzz}
+{250}{}{Te matei de morte matada!}
+{251}{}{Zuuuummm}
+{252}{}{Os fiduma puta vão provar meu metal.}
+{253}{}{Meu campo de força tava ligado!}
+{254}{}{Morre, cara de Salvatore!}
+{255}{}{Aiiiiiiii... me acertaram...}
+
+# 4. CLICK [ENCLAVE_DESTROYED = TRUE] (WTG)
+{270}{}{Tenho saudade do Dogmeat do Fallout 1.}
+{271}{}{Será que vai ter um Fallout 3? Quero ser o herói desse!}
+{272}{}{Fallout 2 foi um oferecimento da letra Z.}
+{273}{}{O Enclave pode beijar meu traseiro de sete anos. Que babacas.}
+{274}{}{O pessoal do Enclave era uns baita babacas, né? Ai, ai.}
+{275}{}{Você teve medo quando conheceu o Presidente? Ele tinha presas e garras grandes?}
+{276}{}{Queria ter podido te ajudar a destruir o Enclave. Eu... não ia ter medo. Nã-não.}
+{277}{}{Ei! }
+{5277}{}{! Conta pra gente a história do Enclave! Por favooor?}
+{278}{}{}
+{5278}{}{! Ebaaaaa!}
+{279}{}{Brigado por salvar a gente, }
+{5279}{}{!}
+{280}{}{Quero salvar o mundo que nem você quando eu crescer.}
+{281}{}{Posso fazer coisa de herói que nem você quando eu crescer?}
+{282}{}{Quero ser }
+{5282}{}{ quando eu crescer.}
+
+# 5. CLICK [POWER ARMOR] (WTG)
+{300}{}{Aiiiii! É uma das pessoas de metal! Corre!}
+{301}{}{É uma das pessoas de metal! Acharam a gente! Corre!}
+{302}{}{Desculpa! Desculpa! Não manda o seu inseto de metal em cima da gente! Por favor!}
+
+# 6. CLICK [SLAVER OR BAD REP] (WTG)
+{310}{}{É melhor correr antes que meu pai te veja.}
+{311}{}{É melhor correr antes que meus irmãos te vejam.}
+{312}{}{Você é do mal. É melhor ir embora antes que eu te dedure.}
+
+# 7. INTRO (WTG)
+{320}{}{(A criança para de fazer *bzzzz* e levanta a panela para te olhar.)}
+{321}{}{Pode }
+{5321}{}{ brincar tambééém?}
+{322}{}{Discupa. Achei que você era panela Tchaaau}
+{323}{}{Por que você tá com uma panela na cabeça?}
+{324}{}{Do que você tá brincando?}
+{325}{}{Cadê os seus pais?}
+{326}{}{(Deixar ele brincar.)}
+
+# 8. CAN [X] PLAY TOO? (7)
+{330}{}{Bom... tá. (Te olha de cima a baixo.) Mas quem é o inseto de metal nesta partida sou EU!}
+{331}{}{Tá-tá pessoinha abelha}
+{332}{}{ de boa com isso.}
+{333}{}{Qui incesto?}
+{334}{}{Não! }
+{5334}{}{ querer ser incesto!}
+{335}{}{Uuuuh... o que é aquilo ali?}
+
+# 9. OKEE DOKEE/X CAN DO THAT/[X] OKAY WITH THAT (8)
+{340}{}{(O homenzinho deixa a panela cair sobre a cabeça e volta a fazer *bzzzz* por aí.)}
+{341}{}{Correr junto com ele um tempo, fazendo barulhos de *bzzzz*.}
+{342}{}{Sair arrastando os pés}
+{343}{}{(Sair.)}
+
+# 10. WHAT INCEST? (8)
+{350}{}{INSETO, buu-ro! A gente VIU um quando tava lá no deserto! Era do tamanho... (Respira fundo.) ...do tamanho de uma CASA! I tinha PESSOAS de metal dentro.}
+{351}{}{Nã-não}
+{352}{}{Não me chama de buu-ro}
+{353}{}{Não grita. }
+{5353}{}{ não gostar de grito.}
+{354}{}{Você mentir pra }
+{5354}{}{. Você ZOAR }
+{6354}{}{. }
+{7354}{}{ não gostar.}
+{355}{}{ já matar muita pessoinha barulhenta que nem você... talvez você próximo?}
+{356}{}{Sair andando.}
+
+# 11. NUH-UH 1 (10)
+{360}{}{A-RRÃ. A gente viu.}
+{362}{}{Ahn-ahn-ahn-ahn}
+{363}{}{Ãhã-ãhã-ãhã-ãhã}
+{364}{}{Sair andando e fazer "ãhhh" pra outra pessoa.}
+
+# 12. NUH-UH 2 (11)
+{370}{}{Ãhã! Vou te mostrar! Uma turma nossa vai lá quando ficar BEM escuro. }
+{371}{}{Ãhã! Vou te mostrar! Uma turma nossa vai lá hoje de noite. }
+{372}{}{Quer ir? (A pessoinha aperta os olhos pra você.) Mas tem que ficar muuuuito quietinho. Muuuuito quietinho.}
+{373}{}{Tá-tá (Ir atrás dele.)}
+{374}{}{Tá-tá, mim ir cuntig... uuuuh, aquela areia ali?}
+
+# 13. DON'T SHOUT. X NO LIKE SHOUT. (10, 13, 21)
+{380}{}{Não gosto de você. Você é um cabeção burro! (Mostra a língua.) Some daqui, cabeção burro!}
+{381}{}{NÃO ME CHAMA DE BUU-RO! VOCÊ É BUU-RO! VOCÊ É BUU-RO!}
+{382}{}{Não gritar! Não gritar com }
+{5382}{}{! }
+{6382}{}{ ESMAGAR!}
+{383}{}{Engolir o choro e sair correndo}
+{384}{}{Tá bom... desta vez. Pega leve no Jet, criança.}
+
+# 14. UH-UH-UH-UH/HUH-HUH-HUH-HUH (11)
+{390}{}{(Aperta os olhos para você.) Você parece minha mãe e meu pai quando vão pra cama.}
+{391}{}{Onde vucê ver incesto? Mim querer ver tamém}
+
+# 15. YOU LIE TO [X]. YOU MAKE FUN OF [X]. [X] NOT LIKE. (10)
+{400}{}{Não tô mentindo, seu burro! Uma turma nossa vai lá quando ficar BEM escuro. }
+{401}{}{Não tô mentindo, seu burro! Uma turma nossa vai lá hoje de noite. }
+{403}{}{NÃO me chama de buu-ro, BUU-RO}
+{404}{}{Ãhã (Ir atrás dele.)}
+{405}{}{Tá-tá, mim querer i... uuuuh, aquela areia ali?}
+
+# 16. WHERE HE SEE INCEST? I WANNA SEE IT TOO (14)
+{410}{}{Uma turma nossa vai lá quando ficar BEM escuro. }
+{411}{}{Uma turma nossa vai lá hoje de noite. }
+{412}{}{Quer ir? (Aperta os olhos pra você.) Mas tem que ficar muuuuito quietinho. Muuuuito quietinho.}
+
+# 17. WHY DO YOU HAVE A POT ON YOUR HEAD? (7, 32)
+{420}{}{Não é panela, seu BURRO! É meu capacete!}
+{421}{}{Opa, desculpa aí, temível guerreiro de elmo.}
+{422}{}{Me chama de burro DE NOVO, pestinha, e vamos ver o quanto esse 'capacete' te protege de um rombo na cabeça.}
+{423}{}{(Deixar ele brincar com o 'capacete'.)}
+
+# 18. WHOA, SORRY THERE, FEARSOME HELMED WARRIOR. (17)
+{430}{}{(Te olha desconfiado.) Que é que você quer?}
+{432}{}{Só queria saber de que você tá brincando. Parece divertido!}
+{433}{}{Ahn... cadê os seus pais?}
+{434}{}{Nada.}
+
+# 19. CALL ME STUPID AGAIN . . . / NO SHOUT! NO SHOUT AT X! X SMASH! (10, 13, 17)
+{440}{}{(O homenzinho fica branco, dá um passo atrás, vira e sai correndo, aos berros.)}
+{441}{}{(A criança fica branca, dá um passo atrás, vira e sai correndo, aos berros.)}
+{442}{}{Hi hi... corre, homenzinhooo! CORRE!}
+{443}{}{Molequinho...}
+
+# 20. WHAT ARE YOU PLAYING? (7, 18, 32)
+{450}{}{Insetos de metal i soldados. }
+{451}{}{(Olha o seu equipamento e vê uma das suas pistolas.) Posso brincar com a sua arma?}
+{452}{}{Não, não... é perigoso demais pra brincar, moleque.}
+{453}{}{Não. Você vai arrancar o próprio olho.}
+{454}{}{Ora, claro que pode, seu cabeça de panela. Toma aqui. (Dar a ele uma pistola descarregada.)}
+{455}{}{Ora, claro que pode, seu cabeça de panela. Toma aqui. (Dar a ele uma pistola carregada.)}
+{456}{}{"Insetos de metal"?}
+{457}{}{Ah, tá. Era só curiosidade.}
+{458}{}{Nãããão... acho melhor eu ir embora.}
+
+# 21. NO, TOO DANGEROUS. NO GUN FOR YOU (20, 21)
+{470}{}{(Te olha feio.) Ah, vai, eu sei usar arma dessas! Sou da Família Wright! Deixa eu ver! Por favooor?}
+{471}{}{Olha: nas mãos erradas, uma arma é uma ferramenta letal. Bom, quer dizer, ela é SEMPRE uma ferramenta letal, mas nas mãos erradas... é, ahn... letal... pera, deixa eu começar de novo.}
+{472}{}{Olha, se a sua família confiasse em você com uma arma, já tinha te dado uma. Esquece.}
+{473}{}{Não me importa se você é da Família Durona, você não vai pegar essa arma.}
+{474}{}{Bom, tá certo. (Dar a ele uma pistola descarregada.)}
+{475}{}{Bom, tá certo. (Dar a ele uma pistola carregada.)}
+{476}{}{Esquece. Vai brincar com os seus amigos.}
+
+# 22. METAL INSECTS? TELL ME ABOUT THE METAL INSECTS. (28)
+{485}{}{É, insetos de metal! A gente VIU um quando tava lá no deserto! Era do tamanho... (Respira fundo.) ...do tamanho de uma CASA! I tinha PESSOAS de metal dentro.}
+{486}{}{Sério! Uau! Onde você viu?}
+{487}{}{Você tá mentindo!}
+{488}{}{Não acredito em você. Você tá mentindo.}
+{489}{}{É melhor pegar leve no Jet, criança. Esse troço vai te matar. Até.}
+{490}{}{Sério? Que incrível. Talvez eu tenha que ir lá um dia ver com meus próprios olhos. Tchau.}
+
+# 23. REALLY? WOW! WHERE DID YOU SEE IT? DON'T TRUST (22)
+{500}{}{No deserto. (Aperta os olhos, desconfiado.) Mas acho que já não tá mais lá.}
+{501}{}{Tem certeza de que não quer me mostrar mesmo assim?}
+{502}{}{Pode me mostrar onde você viu, mesmo assim?}
+{503}{}{Ah, tá. Até mais, então.}
+
+# 24. REALLY? WOW! WHERE DID YOU SEE IT? TRUST (22)
+{510}{}{No deserto. (Olha em volta e começa a sussurrar.) Uma turma nossa vai lá quando ficar BEM escuro. }
+{511}{}{No deserto. (Olha em volta e começa a sussurrar.) Uma turma nossa vai lá hoje de noite. }
+{513}{}{Eu sempre faço barulho na hora de ir. Mas só desta vez...}
+{514}{}{Vou ficar em silêncio. Vai na frente, MacDuff.}
+{515}{}{Ahn, acho que você não vai mais ver esse 'inseto de metal'. Na verdade era um helicóptero.}
+{516}{}{Hoje não, valeu pelo convite. Amanhã acordo cedo.}
+
+# 25. IT WAS A HELICOPTER (24, 27)
+{530}{}{Hã? (Franze a testa e ajeita a panela na cabeça.) Que que é um he-lico-pro?}
+{531}{}{É uma... máquina voadora. Dá pra levar gente e coisas dentro.}
+{532}{}{Um helicóptero é... acho que a comparação mais próxima que você conhece é 'automóvel'. Um helicóptero é como um automóvel que consegue sair do chão e pairar usando hélices que giram na vertical. O motor do helicóptero gira as hélices tão rápido que ele se mantém no ar. Não é incrível?}
+{533}{}{Deixa pra lá. Só não saia mais andando por aí fora da cidade. Você pode acabar morrendo.}
+
+# 26. YOU'RE LYING! DON'T TRUST (22)
+{540}{}{NÃO tô mentindo! A gente VIU no deserto! (Te encara emburrado.)}
+{541}{}{Hmmm. Talvez você ESTEJA falando a verdade. Pode me mostrar onde você viu?}
+{542}{}{Tá, acredito em você. Vai me mostrar onde você viu?}
+{543}{}{Tá, tá. Deixa pra lá. Volta pra sua brincadeira.}
+
+# 27. YOU'RE LYING! TRUST (22)
+{550}{}{NÃO tô mentindo! A gente VIU no deserto! Posso PROVAR! (Te olha feio.) Uma turma nossa vai lá quando escurecer um pouco mais. }
+{551}{}{NÃO tô mentindo! A gente VIU no deserto! Posso PROVAR! (Te olha feio.) Uma turma nossa vai lá hoje de noite. }
+{552}{}{Vem junto, que eu te mostro. (Faz cara de deboche.) Se não tiver com MEDO.}
+{556}{}{Não, valeu. Volta pra sua brincadeira.}
+
+# 28. SURE CAN./GIVE PISTOL (20, 21)
+{560}{}{(Você tira a sua pior arma da mochila e dá para a criança. Ela sorri e a ergue, admirando.) MINHA arma! Legal! }
+{561}{}{E eu sei onde arranjar munição pra ela também!}
+{562}{}{Ahn, não pode ficar com ela. É só emprestada...}
+{563}{}{É, toda sua. Agora me conta desses insetos de metal...}
+{564}{}{Arma engatilhada, criança. Olha... por que você não vai mostrar a arma pro seu papai? Não esquece de balançar bastante e puxar aquele gatilhinho ali embaixo.}
+{565}{}{Com certeza. Aproveita. Até mais.}
+
+# 29. UH, YOU CAN'T KEEP IT. (28)
+{570}{}{Deu e tomou, deu e tomou! É minha! Você me deu! A arma é minha!}
+{571}{}{Me devolve, pestinha!}
+{572}{}{Não, é minha. Tive que machucar muita gente por essa arma. Me devolve, por favoooor?}
+{573}{}{Ah, que inferno. Este mundo pós-holocausto não tem como piorar. Vai lá brincar com ela.}
+
+# 30. GIVE IT BACK, YOU LITTLE SHIT/NO, IT'S MINE. CAN I PLEEEEASE HAVE IT BACK? (29)
+{580}{}{Nã-não! (Sai correndo com a sua arma.)}
+{581}{}{Volta aqui, pestinha!}
+
+# 31. WHY DON'T YOU GO POINT IT AT DADDY? (28)
+{590}{}{Tá! (Sai correndo.)}
+{591}{}{Bom, ESTA pequena maldade pode demorar um tempo pra dar fruto... melhor sair da área e voltar depois.}
+{592}{}{(Sair calmamente das redondezas, assobiando com cara de inocente.)}
+
+# 32. WHERE ARE YOUR PARENTS? (7, 18)
+{600}{}{(Dá de ombros.) O papai tá em casa, a mamãe tá na igreja.}
+{603}{}{Então tá. Só curiosidade. Valeu.}
+
+# 33. LEAVE HIM AND LET HIM PLAY./WANDER OFF. (27)
+{610}{}{(A criança deixa a panela cair sobre a cabeça e volta a fazer *bzzzz* por aí.)}
+
+# 34. SHRUG. (24, 25, 27)
+{620}{}{(A criança dá de ombros. Deixa a panela cair sobre a cabeça e volta a fazer *bzzzz* por aí.)}
+
+# 35. "VIGOROUS" NO (23, 26)
+{630}{}{(Balança a cabeça. Deixa a panela cair sobre a cabeça e volta a fazer *bzzzz* por aí.)}
+{631}{}{Ahn, tá.}
+{632}{}{Seu molequinho... quero ver eu te salvar quando estiver salvando o mundo...}
+
+# 36. GO OUT INTO DESERT (12, 15, 16, 24, 27)
+{640}{}{Espera só escurecer um pouco mais...}
+{641}{}{Espera só ficar escuro...}
+{642}{}{...aí você segue as crianças até o deserto.}
+
+# 37. SCREAMING
+{700}{}{SAI DE PERTO DE MIM!}
+{701}{}{Ahhh...}
+{702}{}{Socorro, socorro...}
+{703}{}{PESSOA MALVADA! SAI DAQUI!}
+{704}{}{SAI DE PERTO DE MIM!}
+
+# 38. THANKS
+{710}{}{Ei, valeu pela arma maneira, moço.}
+{711}{}{Já te falei que amo a arma nova que você me deu?}
+{711}{}{Ei, valeu pela arma maneira, moça.}
+
+# 39. LOST GUN
+{720}{}{Algum de vocês, babacas, pegou a arma que esse cara me deu?}
+{721}{}{Pra onde foi minha arma?}
+{722}{}{Sei que você me deu uma arma, o que foi que eu fiz com ela?}
+{723}{}{Algum de vocês, babacas, pegou a arma que essa moça me deu?}

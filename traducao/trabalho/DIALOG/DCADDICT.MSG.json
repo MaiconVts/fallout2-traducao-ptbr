@@ -1,0 +1,747 @@
+{
+ "arquivo": "DIALOG/DCADDICT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a reliant.",
+   "pt": "Você vê um dependente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This person is heavily chemmed.",
+   "pt": "Essa pessoa está muito chapada."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He looks like he's high on chems.",
+   "pt": "Ele parece estar doidão de narcos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "She looks like she's high on chems.",
+   "pt": "Ela parece estar doidona de narcos."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "He's looking pretty bad. You suspect it's withdrawal from some kind of chem.",
+   "pt": "Ele está com uma cara péssima. Você desconfia que é abstinência de algum narco."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "She's seen better days. She looks like she's going through withdrawal.",
+   "pt": "Ela já viu dias melhores. Parece estar passando por abstinência."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This reliant looks like the living dead.",
+   "pt": "Esse dependente parece um morto-vivo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You think this reliant just threw up.",
+   "pt": "Você acha que esse dependente acabou de vomitar."
+  },
+  {
+   "i": 8,
+   "n": 150,
+   "som": "",
+   "en": "The lights are hurting me!",
+   "pt": "As luzes estão me machucando!"
+  },
+  {
+   "i": 9,
+   "n": 151,
+   "som": "",
+   "en": "Monsters everywhere!",
+   "pt": "Monstros por todo lado!"
+  },
+  {
+   "i": 10,
+   "n": 152,
+   "som": "",
+   "en": "That felt weird.",
+   "pt": "Que sensação estranha."
+  },
+  {
+   "i": 11,
+   "n": 153,
+   "som": "",
+   "en": "Am I bleeding?",
+   "pt": "Estou sangrando?"
+  },
+  {
+   "i": 12,
+   "n": 154,
+   "som": "",
+   "en": "It doesn't normally seem this real.",
+   "pt": "Normalmente não parece tão real assim."
+  },
+  {
+   "i": 13,
+   "n": 155,
+   "som": "",
+   "en": "Stop it, man!",
+   "pt": "Para com isso, cara!"
+  },
+  {
+   "i": 14,
+   "n": 156,
+   "som": "",
+   "en": "Will no one help me?",
+   "pt": "Ninguém vai me ajudar?"
+  },
+  {
+   "i": 15,
+   "n": 157,
+   "som": "",
+   "en": "Help!",
+   "pt": "Socorro!"
+  },
+  {
+   "i": 16,
+   "n": 158,
+   "som": "",
+   "en": "Get away!",
+   "pt": "Sai fora!"
+  },
+  {
+   "i": 17,
+   "n": 159,
+   "som": "",
+   "en": "My head hurts enough as it is!",
+   "pt": "Minha cabeça já dói o bastante!"
+  },
+  {
+   "i": 18,
+   "n": 160,
+   "som": "",
+   "en": "Leave me alone.",
+   "pt": "Me deixa em paz."
+  },
+  {
+   "i": 19,
+   "n": 200,
+   "som": "",
+   "en": "Wow, you've got a weird dark glow.",
+   "pt": "Uau, você tem um brilho escuro esquisito."
+  },
+  {
+   "i": 20,
+   "n": 201,
+   "som": "",
+   "en": "My, you're a big pup.",
+   "pt": "Nossa, que filhote enorme você é."
+  },
+  {
+   "i": 21,
+   "n": 202,
+   "som": "",
+   "en": "Don't tell them what we know is not there.",
+   "pt": "Não conte pra eles que o que a gente sabe não está lá."
+  },
+  {
+   "i": 22,
+   "n": 203,
+   "som": "",
+   "en": "Ahhh…",
+   "pt": "Ahhh..."
+  },
+  {
+   "i": 23,
+   "n": 204,
+   "som": "",
+   "en": "Can you see me?",
+   "pt": "Você consegue me ver?"
+  },
+  {
+   "i": 24,
+   "n": 205,
+   "som": "",
+   "en": "Be vewy, vewy quiet. I'm hunting wabbits.",
+   "pt": "Fiquem muuuito, muuuito quietinhos. Estou caçando coelhinhos."
+  },
+  {
+   "i": 25,
+   "n": 206,
+   "som": "",
+   "en": "How did you get way up here?",
+   "pt": "Como é que você subiu tão alto?"
+  },
+  {
+   "i": 26,
+   "n": 207,
+   "som": "",
+   "en": "Shhh, I'm hiding.",
+   "pt": "Psiu, estou me escondendo."
+  },
+  {
+   "i": 27,
+   "n": 208,
+   "som": "",
+   "en": "I'm running faster than a wolf!",
+   "pt": "Estou correndo mais rápido que um lobo!"
+  },
+  {
+   "i": 28,
+   "n": 209,
+   "som": "",
+   "en": "I feel so alive!",
+   "pt": "Sinto tanta vida em mim!"
+  },
+  {
+   "i": 29,
+   "n": 210,
+   "som": "",
+   "en": "It's coursing through my veins…",
+   "pt": "Está correndo nas minhas veias..."
+  },
+  {
+   "i": 30,
+   "n": 211,
+   "som": "",
+   "en": "Right there, baby.",
+   "pt": "Bem aí, benzinho."
+  },
+  {
+   "i": 31,
+   "n": 212,
+   "som": "",
+   "en": "Oooohhh, can you feel the power?",
+   "pt": "Uuuuuh, está sentindo o poder?"
+  },
+  {
+   "i": 32,
+   "n": 213,
+   "som": "",
+   "en": "Wow, you're glowing…",
+   "pt": "Uau, você está brilhando..."
+  },
+  {
+   "i": 33,
+   "n": 214,
+   "som": "",
+   "en": "I love you, man!",
+   "pt": "Te amo, cara!"
+  },
+  {
+   "i": 34,
+   "n": 215,
+   "som": "",
+   "en": "Life's been so good to me. Has it been good to you?",
+   "pt": "A vida tem sido tão boa comigo. Tem sido boa contigo?"
+  },
+  {
+   "i": 35,
+   "n": 216,
+   "som": "",
+   "en": "The little ones fly at night.",
+   "pt": "Os pequeninos voam à noite."
+  },
+  {
+   "i": 36,
+   "n": 217,
+   "som": "",
+   "en": "Say hello to my little friend.",
+   "pt": "Diga oi pro meu amiguinho."
+  },
+  {
+   "i": 37,
+   "n": 218,
+   "som": "",
+   "en": "Boy, I'm sleepy…",
+   "pt": "Nossa, que sono..."
+  },
+  {
+   "i": 38,
+   "n": 219,
+   "som": "",
+   "en": "Have you seen my dog?",
+   "pt": "Você viu o meu cachorro?"
+  },
+  {
+   "i": 39,
+   "n": 220,
+   "som": "",
+   "en": "Shhh, they're right behind you…",
+   "pt": "Psiu, eles estão bem atrás de você..."
+  },
+  {
+   "i": 40,
+   "n": 221,
+   "som": "",
+   "en": "Mine!",
+   "pt": "Meu!"
+  },
+  {
+   "i": 41,
+   "n": 222,
+   "som": "",
+   "en": "Oooh, my head.",
+   "pt": "Uuuh, minha cabeça."
+  },
+  {
+   "i": 42,
+   "n": 223,
+   "som": "",
+   "en": "I ache all over.",
+   "pt": "Dói tudo."
+  },
+  {
+   "i": 43,
+   "n": 224,
+   "som": "",
+   "en": "I'm starting to get the shakes.",
+   "pt": "Estou começando a tremer."
+  },
+  {
+   "i": 44,
+   "n": 225,
+   "som": "",
+   "en": "Oh, I need some more.",
+   "pt": "Ah, preciso de mais."
+  },
+  {
+   "i": 45,
+   "n": 226,
+   "som": "",
+   "en": "I need a fix.",
+   "pt": "Preciso de uma dose."
+  },
+  {
+   "i": 46,
+   "n": 227,
+   "som": "",
+   "en": "I can't wait, I need it now.",
+   "pt": "Não aguento esperar, preciso agora."
+  },
+  {
+   "i": 47,
+   "n": 228,
+   "som": "",
+   "en": "You take my shit?",
+   "pt": "Você pegou meu bagulho?"
+  },
+  {
+   "i": 48,
+   "n": 229,
+   "som": "",
+   "en": "Ah, leave me alone.",
+   "pt": "Ah, me deixa em paz."
+  },
+  {
+   "i": 49,
+   "n": 230,
+   "som": "",
+   "en": "I got the shakes bad, man.",
+   "pt": "Estou tremendo pra caramba, cara."
+  },
+  {
+   "i": 50,
+   "n": 231,
+   "som": "",
+   "en": "I hate this part.",
+   "pt": "Odeio essa parte."
+  },
+  {
+   "i": 51,
+   "n": 232,
+   "som": "",
+   "en": "I just want to die.",
+   "pt": "Só quero morrer."
+  },
+  {
+   "i": 52,
+   "n": 233,
+   "som": "",
+   "en": "I need some more bad.",
+   "pt": "Preciso muito de mais."
+  },
+  {
+   "i": 53,
+   "n": 234,
+   "som": "",
+   "en": "I can't take this much longer.",
+   "pt": "Não aguento isso muito mais."
+  },
+  {
+   "i": 54,
+   "n": 235,
+   "som": "",
+   "en": "I think I have a fever.",
+   "pt": "Acho que estou com febre."
+  },
+  {
+   "i": 55,
+   "n": 236,
+   "som": "",
+   "en": "I think I'm going to puke.",
+   "pt": "Acho que vou vomitar."
+  },
+  {
+   "i": 56,
+   "n": 237,
+   "som": "",
+   "en": "Maybe if I just sleep…",
+   "pt": "Talvez se eu só dormir..."
+  },
+  {
+   "i": 57,
+   "n": 238,
+   "som": "",
+   "en": "I got the shakes bad, lady.",
+   "pt": "Estou tremendo pra caramba, moça."
+  },
+  {
+   "i": 58,
+   "n": 300,
+   "som": "",
+   "en": "Is that blood?",
+   "pt": "Isso é sangue?"
+  },
+  {
+   "i": 59,
+   "n": 301,
+   "som": "",
+   "en": "Whoa! Am I beeding? I can can't feel a thing!",
+   "pt": "Uou! Estou sangrando? Não não sinto nada!"
+  },
+  {
+   "i": 60,
+   "n": 302,
+   "som": "",
+   "en": "It tingles.",
+   "pt": "Formiga."
+  },
+  {
+   "i": 61,
+   "n": 303,
+   "som": "",
+   "en": "Who did that?",
+   "pt": "Quem fez isso?"
+  },
+  {
+   "i": 62,
+   "n": 304,
+   "som": "",
+   "en": "What's going on?",
+   "pt": "O que está acontecendo?"
+  },
+  {
+   "i": 63,
+   "n": 305,
+   "som": "",
+   "en": "I'm bleeding… I think.",
+   "pt": "Estou sangrando... eu acho."
+  },
+  {
+   "i": 64,
+   "n": 306,
+   "som": "",
+   "en": "Oh, the pain.",
+   "pt": "Ah, que dor."
+  },
+  {
+   "i": 65,
+   "n": 307,
+   "som": "",
+   "en": "Now I really need a fix.",
+   "pt": "Agora preciso mesmo de uma dose."
+  },
+  {
+   "i": 66,
+   "n": 308,
+   "som": "",
+   "en": "Just let me die.",
+   "pt": "Me deixa morrer."
+  },
+  {
+   "i": 67,
+   "n": 350,
+   "som": "",
+   "en": "Ahhhh…",
+   "pt": "Ahhhh..."
+  },
+  {
+   "i": 68,
+   "n": 351,
+   "som": "",
+   "en": "I'm floating…",
+   "pt": "Estou flutuando..."
+  },
+  {
+   "i": 69,
+   "n": 352,
+   "som": "",
+   "en": "I have the power!",
+   "pt": "Eu tenho o poder!"
+  },
+  {
+   "i": 70,
+   "n": 353,
+   "som": "",
+   "en": "Hello, Mr. Flower.",
+   "pt": "Olá, Senhor Flor."
+  },
+  {
+   "i": 71,
+   "n": 354,
+   "som": "",
+   "en": "All the colors…",
+   "pt": "Tantas cores..."
+  },
+  {
+   "i": 72,
+   "n": 355,
+   "som": "",
+   "en": "More longer friend see that sky?",
+   "pt": "Mais comprido amigo ver aquele céu?"
+  },
+  {
+   "i": 73,
+   "n": 356,
+   "som": "",
+   "en": "They aren't listening…",
+   "pt": "Eles não estão ouvindo..."
+  },
+  {
+   "i": 74,
+   "n": 357,
+   "som": "",
+   "en": "Where am I?",
+   "pt": "Onde estou?"
+  },
+  {
+   "i": 75,
+   "n": 358,
+   "som": "",
+   "en": "There it is!",
+   "pt": "Lá está!"
+  },
+  {
+   "i": 76,
+   "n": 359,
+   "som": "",
+   "en": "Whoa, no! Stop! Wait! Okay, go ahead.",
+   "pt": "Uou, não! Para! Espera! Tá, pode ir."
+  },
+  {
+   "i": 77,
+   "n": 360,
+   "som": "",
+   "en": "There, there… ahh…",
+   "pt": "Isso, isso... ahh..."
+  },
+  {
+   "i": 78,
+   "n": 361,
+   "som": "",
+   "en": "Yea, baby!",
+   "pt": "É isso aí, benzinho!"
+  },
+  {
+   "i": 79,
+   "n": 362,
+   "som": "",
+   "en": "What was that?",
+   "pt": "O que foi isso?"
+  },
+  {
+   "i": 80,
+   "n": 363,
+   "som": "",
+   "en": "Sasha? Where are you Sasha?",
+   "pt": "Sasha? Cadê você, Sasha?"
+  },
+  {
+   "i": 81,
+   "n": 364,
+   "som": "",
+   "en": "The colors are fading!",
+   "pt": "As cores estão sumindo!"
+  },
+  {
+   "i": 82,
+   "n": 365,
+   "som": "",
+   "en": "Mom?",
+   "pt": "Mãe?"
+  },
+  {
+   "i": 83,
+   "n": 366,
+   "som": "",
+   "en": "Hey! Get away from me! Oh…",
+   "pt": "Ei! Sai de perto de mim! Ah..."
+  },
+  {
+   "i": 84,
+   "n": 367,
+   "som": "",
+   "en": "Don't you do that!",
+   "pt": "Não faz isso!"
+  },
+  {
+   "i": 85,
+   "n": 368,
+   "som": "",
+   "en": "I can't see… again.",
+   "pt": "Não consigo ver... de novo."
+  },
+  {
+   "i": 86,
+   "n": 369,
+   "som": "",
+   "en": "Need…",
+   "pt": "Preciso..."
+  },
+  {
+   "i": 87,
+   "n": 370,
+   "som": "",
+   "en": "Get more…",
+   "pt": "Arrumar mais..."
+  },
+  {
+   "i": 88,
+   "n": 371,
+   "som": "",
+   "en": "There? No.",
+   "pt": "Ali? Não."
+  },
+  {
+   "i": 89,
+   "n": 372,
+   "som": "",
+   "en": "No. Can't find it.",
+   "pt": "Não. Não acho."
+  },
+  {
+   "i": 90,
+   "n": 373,
+   "som": "",
+   "en": "Make it stop!",
+   "pt": "Faz parar!"
+  },
+  {
+   "i": 91,
+   "n": 374,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ugh."
+  },
+  {
+   "i": 92,
+   "n": 375,
+   "som": "",
+   "en": "Oh, the pain.",
+   "pt": "Ah, que dor."
+  },
+  {
+   "i": 93,
+   "n": 376,
+   "som": "",
+   "en": "<cough> <cough> <cough>",
+   "pt": "<cof> <cof> <cof>"
+  },
+  {
+   "i": 94,
+   "n": 377,
+   "som": "",
+   "en": "Ooh, my head!",
+   "pt": "Uuh, minha cabeça!"
+  },
+  {
+   "i": 95,
+   "n": 378,
+   "som": "",
+   "en": "Where'd I put my stash?",
+   "pt": "Onde foi que eu guardei meu estoque?"
+  },
+  {
+   "i": 96,
+   "n": 400,
+   "som": "",
+   "en": "A demon!",
+   "pt": "Um demônio!"
+  },
+  {
+   "i": 97,
+   "n": 401,
+   "som": "",
+   "en": "The enemy is upon us!",
+   "pt": "O inimigo está chegando!"
+  },
+  {
+   "i": 98,
+   "n": 402,
+   "som": "",
+   "en": "You murderer! You killed by son!",
+   "pt": "Monstro! Você matou meu filho!"
+  },
+  {
+   "i": 99,
+   "n": 403,
+   "som": "",
+   "en": "A monster! Kill it!",
+   "pt": "Um monstro! Matem!"
+  },
+  {
+   "i": 100,
+   "n": 404,
+   "som": "",
+   "en": "Ah! Pargasraka!",
+   "pt": "Ah! Pargasraka!"
+  },
+  {
+   "i": 101,
+   "n": 405,
+   "som": "",
+   "en": "Feet fom chin rat going! Ahhh!",
+   "pt": "Pés do queixo rato indo! Ahhh!"
+  },
+  {
+   "i": 102,
+   "n": 406,
+   "som": "",
+   "en": "You won't take it from me!",
+   "pt": "Você não vai tirar de mim!"
+  },
+  {
+   "i": 103,
+   "n": 407,
+   "som": "",
+   "en": "Give it back!",
+   "pt": "Devolve!"
+  },
+  {
+   "i": 104,
+   "n": 408,
+   "som": "",
+   "en": "No!!!",
+   "pt": "Não!!!"
+  },
+  {
+   "i": 105,
+   "n": 409,
+   "som": "",
+   "en": "My family!",
+   "pt": "Minha família!"
+  }
+ ]
+}

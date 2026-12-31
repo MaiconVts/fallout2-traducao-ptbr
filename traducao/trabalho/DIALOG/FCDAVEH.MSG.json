@@ -1,0 +1,712 @@
+{
+ "arquivo": "DIALOG/FCDAVEH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a sandy-haired man.",
+   "pt": "Você vê um homem de cabelo cor de areia."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Dave H.",
+   "pt": "Você vê Dave H."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a sandy-haired man with a hopeful glint to his eye.",
+   "pt": "Você vê um homem de cabelo cor de areia com um brilho de esperança no olhar."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Why do you want to hurt us?",
+   "pt": "Por que você quer nos machucar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Greetings, enlightened one.",
+   "pt": "Saudações, criatura iluminada."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I'm going to move on Vikki... umm... soon.",
+   "pt": "Vou dar em cima da Vikki... hum... em breve."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "How can I help you?",
+   "pt": "Em que posso ajudar você?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Da... oooh...",
+   "pt": "Da... uuuh..."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I talked to Vikki. She and Juan made fun of you and said you're not a real man.",
+   "pt": "Falei com a Vikki. Ela e o Juan zombaram de você e disseram que você não é homem de verdade."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I talked to Vikki. She said you're hot and she wants you sometime.",
+   "pt": "Falei com a Vikki. Ela disse que você é um gato e que quer você qualquer hora dessas."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You want me to talk Vikki up for you?",
+   "pt": "Você quer que eu fale bem de você pra Vikki?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "In no way. Thanks.",
+   "pt": "De jeito nenhum. Valeu."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Ummm... oookay. Whatever. Say, what's that over there?\r\n[as you turn to look, he whips back to what he was doing and ignores you]",
+   "pt": "Hummm... táááá. Que seja. Ei, o que é aquilo ali? [quando você se vira para olhar, ele volta correndo ao que estava fazendo e ignora você]"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm Dave Handy. I'm down from Canada.",
+   "pt": "Eu sou Dave Handy. Vim lá do Canadá."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "So, what do you do here?",
+   "pt": "E então, o que você faz aqui?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "What brought you down?",
+   "pt": "O que trouxe você pra cá?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I show these guys how to move their data and I answer stupid questions all day long.",
+   "pt": "Eu mostro pra esse pessoal como mover os dados e respondo perguntas idiotas o dia inteiro."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Would you be able to hack into the Shi database?",
+   "pt": "Você conseguiria invadir o banco de dados dos Shi?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What sort of stupid questions?",
+   "pt": "Que tipo de perguntas idiotas?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Well, I have other questions for you.",
+   "pt": "Bom, tenho outras perguntas pra você."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Sounds great. Bye.",
+   "pt": "Parece ótimo. Tchau."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Promise not to laugh.",
+   "pt": "Prometa que não vai rir."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "No, forget it.",
+   "pt": "Não, deixa pra lá."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "The Hub recruiter, Vikki Goldman. I saw one of her movies up in Canada, and I just knew that she'd fall in love with me. It hasn't happened yet, but I'm working on it.",
+   "pt": "A recrutadora dos hubologistas, Vikki Goldman. Vi um filme dela lá no Canadá e tive certeza de que ela ia se apaixonar por mim. Ainda não aconteceu, mas estou trabalhando nisso."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I'll keep it under my hat. I have some more questions.",
+   "pt": "Fica entre nós. Tenho mais umas perguntas."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Ha ha! What a schlepp you are! She's a porn star, buddy. She doesn't want you.",
+   "pt": "Ha ha! Que trouxa você é! Ela é atriz pornô, parceiro. Não quer você."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You realize that she'll just act interested in you to make sure you stay a good Hubologist, right?",
+   "pt": "Você percebe que ela só vai fingir interesse pra garantir que você continue sendo um bom hubologista, né?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Well, yeah... but it's worth it in case something happens!",
+   "pt": "Bom, é... mas vale a pena, vai que acontece alguma coisa!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "If you say so... if you say so. I have more questions.",
+   "pt": "Se você diz... se você diz. Tenho mais perguntas."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Whatever. See you.",
+   "pt": "Que seja. Até mais."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "::he sits in stunned silence for a moment::\r\n::pain crosses his face::\r\nOh well.\r\n::he turns his head away::",
+   "pt": "::ele fica um instante num silêncio atordoado:: ::a dor atravessa o rosto dele:: Paciência. ::ele vira a cara::"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'll bet you want to get back at her.",
+   "pt": "Aposto que você quer dar o troco nela."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Sorry. I have more questions.",
+   "pt": "Sinto muito. Tenho mais perguntas."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Having delivered that news... so long!",
+   "pt": "Dada a notícia... até mais!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You bet I do. What do you need?",
+   "pt": "Pode apostar que quero. Do que você precisa?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I need the vertibird plans from your computer.",
+   "pt": "Preciso das plantas do Vertibird que estão no seu computador."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I need you to format the Hubologist hard drive.",
+   "pt": "Preciso que você formate o disco rígido dos hubologistas."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I want you to hack into the Shi databases and get some fuel channeled to the Poseidon tanker.",
+   "pt": "Quero que você invada os bancos de dados dos Shi e mande combustível para o petroleiro da Poseidon."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I want you to reroute the fuel from the spaceship into the Poseidon tanker.",
+   "pt": "Quero que você desvie o combustível da nave espacial para o petroleiro da Poseidon."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Nothing. So long.",
+   "pt": "Nada. Até mais."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "There you go. Now get out of here. I'm going to format the computer and leave.",
+   "pt": "Pronto. Agora saia daqui. Vou formatar o computador e ir embora."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I need the vertibird plans from your computer.",
+   "pt": "Preciso das plantas do Vertibird que estão no seu computador."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I want you to hack into the Shi databases and get some fuel channeled to the Poseidon tanker.",
+   "pt": "Quero que você invada os bancos de dados dos Shi e mande combustível para o petroleiro da Poseidon."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I want you to reroute the fuel from the spaceship into the Poseidon tanker.",
+   "pt": "Quero que você desvie o combustível da nave espacial para o petroleiro da Poseidon."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Well, I was really just kidding. She didn't actually say that.",
+   "pt": "Bom, na verdade eu só estava brincando. Ela não disse isso de verdade."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Good luck. See ya!",
+   "pt": "Boa sorte. Até mais!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "There. Teach these bastards to use and reject me. Goodbye.",
+   "pt": "Pronto. Pra esses desgraçados aprenderem a me usar e me rejeitar. Adeus."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Well, I was really just kidding. She didn't actually say that.",
+   "pt": "Bom, na verdade eu só estava brincando. Ela não disse isso de verdade."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "She didn't say that. Oh good.",
+   "pt": "Ela não disse isso. Ah, que bom."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "So, I've done all this harm for nothing. I'm going to kill you now.",
+   "pt": "Então causei todo esse estrago por nada. Agora eu vou matar você."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Try it.",
+   "pt": "Pode tentar."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "She did? Really? Wow. ::a beatific smile slowly crosses his face:: Thanks! What can I do for you?",
+   "pt": "Disse? Sério? Uau. ::um sorriso beatífico se abre devagar no rosto dele:: Obrigado! O que posso fazer por você?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I need the vertibird plans from your computer.",
+   "pt": "Preciso das plantas do Vertibird que estão no seu computador."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I need you to format the Hubologist hard drive.",
+   "pt": "Preciso que você formate o disco rígido dos hubologistas."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I want you to hack into the Shi databases and get some fuel channeled to the Poseidon tanker.",
+   "pt": "Quero que você invada os bancos de dados dos Shi e mande combustível para o petroleiro da Poseidon."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I want you to reroute the fuel from the spaceship into the Poseidon tanker.",
+   "pt": "Quero que você desvie o combustível da nave espacial para o petroleiro da Poseidon."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Ahh, nothing. Go on and have some fun.",
+   "pt": "Ah, nada. Vá lá se divertir."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "There you go. Anything else?",
+   "pt": "Pronto. Mais alguma coisa?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I need the vertibird plans from your computer.",
+   "pt": "Preciso das plantas do Vertibird que estão no seu computador."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I need you to format the Hubologist hard drive.",
+   "pt": "Preciso que você formate o disco rígido dos hubologistas."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I want you to reroute the fuel from the spaceship into the Poseidon tanker.",
+   "pt": "Quero que você desvie o combustível da nave espacial para o petroleiro da Poseidon."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I want you to hack into the Shi databases and get some fuel channeled to the Poseidon tanker.",
+   "pt": "Quero que você invada os bancos de dados dos Shi e mande combustível para o petroleiro da Poseidon."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Nope. So long!",
+   "pt": "Não. Até mais!"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Format the hard drive? Are you kidding? No way! I can't do that!",
+   "pt": "Formatar o disco rígido? Tá brincando? De jeito nenhum! Não posso fazer isso!"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "It's just a routine cleaning. I've backed up everything else already.",
+   "pt": "É só uma limpeza de rotina. Já fiz cópia de todo o resto."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Oh, all right. I have more questions.",
+   "pt": "Ah, tudo bem. Tenho mais perguntas."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Oh, all right. Bye.",
+   "pt": "Ah, tudo bem. Tchau."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Oh. Well, if you've backed everything up, I'll do it. ::he taps at the keyboard:: There you go.",
+   "pt": "Ah. Bom, se você já copiou tudo, eu faço. ::ele digita no teclado:: Prontinho."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Thanks! So long!",
+   "pt": "Valeu! Até mais!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I just played you like a sucker. So long!",
+   "pt": "Acabei de fazer você de trouxa. Até mais!"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I'll check that myself. I don't think it's safe to format the mainframe just yet.",
+   "pt": "Eu mesmo vou conferir isso. Acho que ainda não é seguro formatar o computador central."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "All right. I have more questions.",
+   "pt": "Tudo bem. Tenho mais perguntas."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "All right. Bye.",
+   "pt": "Tudo bem. Tchau."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "No, no... I'd be too embarrassed.",
+   "pt": "Não, não... eu ficaria com muita vergonha."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Fine, fine. I have more questions.",
+   "pt": "Tá, tá. Tenho mais perguntas."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Fine, fine.",
+   "pt": "Tá, tá."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I should be able to. But only if you have a specific task in mind.",
+   "pt": "Devo conseguir. Mas só se você tiver uma tarefa específica em mente."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Divert fuel into the Poseidon tanker.",
+   "pt": "Desviar combustível para o petroleiro da Poseidon."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Can't think of anything specific right now. I'll let you know.",
+   "pt": "Não consigo pensar em nada específico agora. Depois eu aviso."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Oh, like:",
+   "pt": "Ah, tipo:"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "\"Does my terminal have 3D-card support?\"",
+   "pt": "\"O meu terminal tem suporte a placa 3D?\""
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "\"Why can't I get multiuser hookup?\"",
+   "pt": "\"Por que não consigo conexão multiusuário?\""
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "\"I think we ought to change the interface, even though this one works perfectly well!\"",
+   "pt": "\"Acho que a gente devia mudar a interface, mesmo esta funcionando perfeitamente bem!\""
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "\"Why can't I use a sword or a chainsaw on my monitor?\"",
+   "pt": "\"Por que não posso usar uma espada ou uma motosserra no meu monitor?\""
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "\"I should be able to have two guns. Why can't I use two guns?\"",
+   "pt": "\"Eu devia poder ter duas armas. Por que não posso usar duas armas?\""
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "\"The interface on my terminal is slow and clunky. I think it's your fault\".",
+   "pt": "\"A interface do meu terminal é lerda e travada. Acho que a culpa é sua\"."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Like that.",
+   "pt": "Desse tipo."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "I see. Those people sound like they're lots of fun. I have more questions.",
+   "pt": "Entendi. Essa gente parece muito divertida. Tenho mais perguntas."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "I see. Well, so long.",
+   "pt": "Entendi. Bom, até mais."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "I could do that. But I'd need a good reason to do it, and I just don't have that. Sorry. Anything else?",
+   "pt": "Eu poderia fazer isso. Mas precisaria de um bom motivo, e simplesmente não tenho. Sinto muito. Mais alguma coisa?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Yes, I have more questions.",
+   "pt": "Sim, tenho mais perguntas."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "No, I guess not.",
+   "pt": "Não, acho que não."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Sorry, their system hasn't been responding for a while. There's no way for me to get into it.",
+   "pt": "Sinto muito, o sistema deles não responde há um tempo. Não tenho como entrar."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "I'm going to move on Vikki... umm... soon. What can I help you with?",
+   "pt": "Vou dar em cima da Vikki... hum... em breve. Em que posso ajudar você?"
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "arquivo": "DIALOG/ECHOMEST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a lean, tan looking man.",
+   "pt": "Você vê um homem magro e bronzeado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a farmer.",
+   "pt": "Você vê um fazendeiro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You notice he has a farmer's tan.",
+   "pt": "Você nota que ele tem bronzeado de quem trabalha na roça."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You arrived just in the nick of time. If you hadn't gotten here when you did...Well, let's just\r\n be thankful that you came when you did. We don't have much, but I'd like you to accept this as a\r\n reward for helping us. [He hands you something.]",
+   "pt": "Você chegou bem na hora H. Se não tivesse chegado nesse momento... Bom, vamos só agradecer que você veio. A gente não tem muito, mas quero que aceite isto como recompensa por nos ajudar. [Ele lhe entrega alguma coisa.]"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Ug",
+   "pt": "Ug"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Thanks again for helping us.",
+   "pt": "Valeu de novo por nos ajudar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You just keep your hands where I can see them. We've been plagued by bandits lately, and I\r\n think you just might be one of them. What do you want?",
+   "pt": "Deixe as mãos onde eu possa ver. Os bandidos têm infernizado a gente ultimamente, e acho que você bem pode ser um deles. O que você quer?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I just wanted to trade for supplies.",
+   "pt": "Eu só queria trocar umas coisas por suprimentos."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm just passing through. I'll be on my way.",
+   "pt": "Só estou de passagem. Já vou indo."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Well, I guess there's no harm in that. Here's what I got to trade.",
+   "pt": "Bom, acho que mal não faz. Olha o que eu tenho pra trocar."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "[Barter]",
+   "pt": "[Negociar]"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "OK, now git!",
+   "pt": "Certo, agora cai fora!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "[Barter]",
+   "pt": "[Negociar]"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I said git!",
+   "pt": "Eu disse cai fora!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "[He relaxes a bit.] You're too stupid to be a bandit. Do you need supplies?",
+   "pt": "[Ele relaxa um pouco.] Você não tem cabeça pra ser bandido. Precisa de suprimentos?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Uh huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Eh eh.",
+   "pt": "Ã-ã."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Well then, we got no business. You just keep moving, then.",
+   "pt": "Então a gente não tem o que tratar. Pode seguir viagem."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "[END]",
+   "pt": "[FIM]"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Leave my farm!",
+   "pt": "Saia da minha fazenda!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Nobody is going to take my home from me.",
+   "pt": "Ninguém vai tomar a minha casa."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Filthy bandits.",
+   "pt": "Bandidos imundos."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Get off my land.",
+   "pt": "Fora das minhas terras."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Can't trust anyone these days.",
+   "pt": "Não dá pra confiar em ninguém hoje em dia."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Damn bandits.",
+   "pt": "Malditos bandidos."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I've worked too hard to give up now.",
+   "pt": "Trabalhei duro demais pra desistir agora."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Maybe I'll farm elsewhere.",
+   "pt": "Quem sabe eu vá plantar em outro lugar."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'm just a poor farmer.",
+   "pt": "Só vivo da roça e não tenho quase nada."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Please, don't burn my farm down.",
+   "pt": "Por favor, não queimem a minha fazenda."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I didn't like farming anyway.",
+   "pt": "Eu nem gostava de roça mesmo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I'll be back.",
+   "pt": "Eu volto."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Take my wife - please...",
+   "pt": "Levem a minha mulher... por favor..."
+  }
+ ]
+}

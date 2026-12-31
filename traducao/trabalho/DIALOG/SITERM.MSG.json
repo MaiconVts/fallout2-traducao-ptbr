@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/SITERM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a terminal.",
+   "pt": "Você vê um terminal."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This is a computer terminal. It is often used to control other objects.",
+   "pt": "É um terminal de computador. Costuma ser usado pra controlar outros objetos."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "This terminal appears to control the doors on this cell block.",
+   "pt": "Este terminal parece controlar as portas deste bloco de celas."
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": "Invalid code sequence.",
+   "pt": "Sequência de código inválida."
+  },
+  {
+   "i": 4,
+   "n": 202,
+   "som": "",
+   "en": "The doors are now open.",
+   "pt": "As portas agora estão abertas."
+  },
+  {
+   "i": 5,
+   "n": 203,
+   "som": "",
+   "en": "The doors are now closed.",
+   "pt": "As portas agora estão fechadas."
+  },
+  {
+   "i": 6,
+   "n": 204,
+   "som": "",
+   "en": "Interesting idea, but it didn't work.",
+   "pt": "Ideia interessante, mas não funcionou."
+  },
+  {
+   "i": 7,
+   "n": 205,
+   "som": "",
+   "en": "Hmmm, these computer thingies are complicated.",
+   "pt": "Hmmm, essas geringonças de computador são complicadas."
+  }
+ ]
+}

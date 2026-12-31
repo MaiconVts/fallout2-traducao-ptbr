@@ -1,0 +1,509 @@
+{
+ "arquivo": "DIALOG/QCGENPRS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a glum person in a vault suit.",
+   "pt": "Você vê uma pessoa abatida com um Traje de Refúgio."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a prisoner from Vault 13.",
+   "pt": "Você vê um prisioneiro do Refúgio 13."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a very pale person wearing a Vault 13 vault suit.",
+   "pt": "Você vê uma pessoa muito pálida com um Traje do Refúgio 13."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a member of your tribe.",
+   "pt": "Você vê um membro da sua tribo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a fellow tribemember.",
+   "pt": "Você vê alguém da sua tribo."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see a member of your tribe, they don't look well.",
+   "pt": "Você vê um membro da sua tribo, que não parece bem."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This place is too rusty to be a vault.",
+   "pt": "Este lugar tem ferrugem demais pra ser um Refúgio."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I think I can hear the ocean. ",
+   "pt": "Acho que estou ouvindo o mar. "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Have you talked to Martin Frobisher?",
+   "pt": "Você já falou com Martin Frobisher?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You should talk to Martin.",
+   "pt": "Você devia falar com o Martin."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Martin's our spokesman, you should talk to him.",
+   "pt": "O Martin é o nosso porta-voz, você devia falar com ele."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Mr. Frobisher is in the first cell.",
+   "pt": "O senhor Frobisher está na primeira cela."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "They don't even have any entertainment tapes here.",
+   "pt": "Não têm nem fitas de entretenimento aqui."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I demand to talk to someone about the food quality.",
+   "pt": "Exijo falar com alguém sobre a qualidade da comida."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Great, now they threaten us with strange savages.",
+   "pt": "Ótimo, agora nos ameaçam com selvagens estranhos."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Did you escape?",
+   "pt": "Você escapou?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "How did you get out?",
+   "pt": "Como você saiu?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "You sound like the Chosen One.",
+   "pt": "Você fala como a Alma Escolhida."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Are you- are you the Chosen One?",
+   "pt": "Você é... você é a Alma Escolhida?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You should talk to the Elder.",
+   "pt": "Você devia falar com a Anciã."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "The Elder said you would save us!",
+   "pt": "A Anciã disse que você nos salvaria!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Have you talked to the Elder yet?",
+   "pt": "Já falou com a Anciã?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "The Elder's in the first cell. You should talk to her.",
+   "pt": "A Anciã está na primeira cela. Você devia falar com ela."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Talk to the Elder.",
+   "pt": "Fale com a Anciã."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Free us!",
+   "pt": "Liberte a gente!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Get us out of here.",
+   "pt": "Tire a gente daqui."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I can't take these walls anymore.",
+   "pt": "Não aguento mais estas paredes."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I yearn to feel the wind on my face once more.",
+   "pt": "Anseio por sentir o vento no rosto outra vez."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Free us, Chosen One!",
+   "pt": "Liberte a gente, Alma Escolhida!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "The Chosen One is here!",
+   "pt": "A Alma Escolhida está aqui!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Set us free!",
+   "pt": "Solte a gente!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Do what the Elder told you to.",
+   "pt": "Faça o que a Anciã mandou."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Get us out before the evil spirits come back again!",
+   "pt": "Tire a gente daqui antes que os espíritos malignos voltem!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Please help us, Chosen.",
+   "pt": "Por favor, nos ajude, Alma Escolhida."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Thank the gods, the Chosen One has come at last.",
+   "pt": "Graças aos deuses, a Alma Escolhida chegou enfim."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Help us ",
+   "pt": "Ajude a gente "
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Free us ",
+   "pt": "Liberte a gente "
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You're here, ",
+   "pt": "Você está aqui, "
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "You know what to do, so go do it!",
+   "pt": "Você sabe o que fazer, então vá fazer!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Get going!",
+   "pt": "Vá!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Get us out of here.",
+   "pt": "Tire a gente daqui."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Shut off the power!",
+   "pt": "Desligue a energia!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Free us.",
+   "pt": "Liberte a gente."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Go, get us out of here!",
+   "pt": "Vá, tire a gente daqui!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Please help us!",
+   "pt": "Por favor, nos ajude!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You're our only hope!",
+   "pt": "Você é a nossa única esperança!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Please, I can't take this much longer.",
+   "pt": "Por favor, não aguento isso por muito mais tempo."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I don't want any more medicine. No, no. Nooooooo!",
+   "pt": "Não quero mais remédio. Não, não. Nãããããão!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Spirits protect us!",
+   "pt": "Que os espíritos nos protejam!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Where are the spirits when you need them?",
+   "pt": "Onde estão os espíritos quando a gente precisa deles?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Help us!",
+   "pt": "Socorro!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Free us!",
+   "pt": "Liberte a gente!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I want to go home.",
+   "pt": "Quero ir pra casa."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "First drought and now this.",
+   "pt": "Primeiro a seca, e agora isso."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "No more needles, no more!",
+   "pt": "Chega de agulhas, chega!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I can't take it! The walls are closing in on me!",
+   "pt": "Não aguento! As paredes estão se fechando em cima de mim!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "(Sob, sob)",
+   "pt": "(Snif, snif)"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Let my people go!",
+   "pt": "Deixe o meu povo ir!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Elder guide us.",
+   "pt": "Que a Anciã nos guie."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "How did we offend these evil spirits?",
+   "pt": "Como foi que ofendemos esses espíritos malignos?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I don't much care for this.",
+   "pt": "Não estou gostando muito disso."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Where's Martin?",
+   "pt": "Cadê o Martin?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "This isn't a vault at all.",
+   "pt": "Isto não é um Refúgio coisa nenhuma."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Get us out of here!",
+   "pt": "Tire a gente daqui!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Hello? Hello!",
+   "pt": "Alô? Alô!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "I insist upon being freed.",
+   "pt": "Insisto em ser libertado."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm a United States citizen and I demand to see who's in charge.",
+   "pt": "Sou um cidadão dos Estados Unidos e exijo falar com quem manda aqui."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Let me out.",
+   "pt": "Me deixem sair."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "This is so boring.",
+   "pt": "Que tédio."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "No more medicine. I can't take it anymore.",
+   "pt": "Chega de remédio. Não aguento mais."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "They can't keep us here forever.",
+   "pt": "Não podem manter a gente aqui pra sempre."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "The war isn't over?",
+   "pt": "A guerra não acabou?"
+  }
+ ]
+}

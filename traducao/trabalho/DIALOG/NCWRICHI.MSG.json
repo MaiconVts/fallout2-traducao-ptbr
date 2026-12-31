@@ -1,0 +1,1510 @@
+{
+ "arquivo": "DIALOG/NCWRICHI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of the Wright children. ",
+   "pt": "Você vê um dos filhos do Wright. "
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a black-haired little boy.",
+   "pt": "Você vê um menininho de cabelo preto."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see a black-haired little girl. Her hair is cropped short, so much so that you almost mistook her for a boy.",
+   "pt": "Você vê uma menininha de cabelo preto. O cabelo é cortado tão curto que você quase a tomou por um menino."
+  },
+  {
+   "i": 3,
+   "n": 155,
+   "som": "",
+   "en": "He sticks his tongue out at you.",
+   "pt": "Ele mostra a língua para você."
+  },
+  {
+   "i": 4,
+   "n": 156,
+   "som": "",
+   "en": "He is glaring at you sullenly.",
+   "pt": "Ele te encara emburrado."
+  },
+  {
+   "i": 5,
+   "n": 157,
+   "som": "",
+   "en": "She sticks her tongue out at you.",
+   "pt": "Ela mostra a língua para você."
+  },
+  {
+   "i": 6,
+   "n": 158,
+   "som": "",
+   "en": "Her black hair is cropped short so that she can conveniently use the male child character model.",
+   "pt": "O cabelo preto é cortado curto para que ela possa usar, por conveniência, o modelo de personagem de menino."
+  },
+  {
+   "i": 7,
+   "n": 159,
+   "som": "",
+   "en": "She is glaring at you sullenly.",
+   "pt": "Ela te encara emburrada."
+  },
+  {
+   "i": 8,
+   "n": 175,
+   "som": "",
+   "en": "Fallout 2 was brought to you by the letter Z.",
+   "pt": "Fallout 2 foi um oferecimento da letra Z."
+  },
+  {
+   "i": 9,
+   "n": 176,
+   "som": "",
+   "en": "Hey! ",
+   "pt": "Ei! "
+  },
+  {
+   "i": 10,
+   "n": 177,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 11,
+   "n": 178,
+   "som": "",
+   "en": "Thanks fer savin us, ",
+   "pt": "Brigado por salvar a gente, "
+  },
+  {
+   "i": 12,
+   "n": 179,
+   "som": "",
+   "en": "I wanna save th'world just like you when I grow up.",
+   "pt": "Quero salvar o mundo que nem você quando eu crescer."
+  },
+  {
+   "i": 13,
+   "n": 180,
+   "som": "",
+   "en": "Can I be a hero like you when I grow up?",
+   "pt": "Posso fazer coisa de herói que nem você quando eu crescer?"
+  },
+  {
+   "i": 14,
+   "n": 181,
+   "som": "",
+   "en": "I wanna be ",
+   "pt": "Quero ser "
+  },
+  {
+   "i": 15,
+   "n": 190,
+   "som": "",
+   "en": "Are you a ROBOT?",
+   "pt": "Você é um ROBÔ?"
+  },
+  {
+   "i": 16,
+   "n": 191,
+   "som": "",
+   "en": "How do you go pee-pee in that thing?",
+   "pt": "Como é que faz xixi dentro dessa coisa?"
+  },
+  {
+   "i": 17,
+   "n": 192,
+   "som": "",
+   "en": "Can I ride around on your shoulders? Pleeease?",
+   "pt": "Posso andar nos seus ombros? Por favooor?"
+  },
+  {
+   "i": 18,
+   "n": 193,
+   "som": "",
+   "en": "Will you come play with us? Pleeease?",
+   "pt": "Vem brincar com a gente? Por favooor?"
+  },
+  {
+   "i": 19,
+   "n": 200,
+   "som": "",
+   "en": "You better run 'fore my Daddy sees you.",
+   "pt": "É melhor correr antes que meu pai te veja."
+  },
+  {
+   "i": 20,
+   "n": 201,
+   "som": "",
+   "en": "You better run 'fore my brothers see you.",
+   "pt": "É melhor correr antes que meus irmãos te vejam."
+  },
+  {
+   "i": 21,
+   "n": 202,
+   "som": "",
+   "en": "Yer a bad person. You better leave 'fore I tell on you.",
+   "pt": "Você é do mal. É melhor ir embora antes que eu te dedure."
+  },
+  {
+   "i": 22,
+   "n": 210,
+   "som": "",
+   "en": "I see you! I see you!",
+   "pt": "Tô te vendo! Tô te vendo!"
+  },
+  {
+   "i": 23,
+   "n": 211,
+   "som": "",
+   "en": "Are you playin' hide and go seek? Can I play, too?",
+   "pt": "Tá brincando de esconde-esconde? Posso brincar também?"
+  },
+  {
+   "i": 24,
+   "n": 215,
+   "som": "",
+   "en": "Look at the robot! Look at the robot!",
+   "pt": "Olha o robô! Olha o robô!"
+  },
+  {
+   "i": 25,
+   "n": 216,
+   "som": "",
+   "en": "Is that a reeeal brain inside that robot?",
+   "pt": "É um cérebro de verdaaade dentro desse robô?"
+  },
+  {
+   "i": 26,
+   "n": 217,
+   "som": "",
+   "en": "Oooooooh. Look at the robot!",
+   "pt": "Uuuuuuh. Olha o robô!"
+  },
+  {
+   "i": 27,
+   "n": 218,
+   "som": "",
+   "en": "Look at the mutant! Look at the mutant!",
+   "pt": "Olha o mutante! Olha o mutante!"
+  },
+  {
+   "i": 28,
+   "n": 219,
+   "som": "",
+   "en": "Mutant, stoopant, mutant, stoopant",
+   "pt": "Mutante, burrante, mutante, burrante"
+  },
+  {
+   "i": 29,
+   "n": 220,
+   "som": "",
+   "en": "Is that a reeeal mutant? He's fugly.",
+   "pt": "É um mutante de verdaaade? Ele é feioso."
+  },
+  {
+   "i": 30,
+   "n": 221,
+   "som": "",
+   "en": "Oooooooh. Look at the mutant!",
+   "pt": "Uuuuuuh. Olha o mutante!"
+  },
+  {
+   "i": 31,
+   "n": 222,
+   "som": "",
+   "en": "That mutant's BIG. Bigger than Daddy.",
+   "pt": "Esse mutante é GRANDE. Maior que o papai."
+  },
+  {
+   "i": 32,
+   "n": 230,
+   "som": "",
+   "en": "Ghoul! Look, itz a ghoul!",
+   "pt": "Necrótico! Olha, é um necrótico!"
+  },
+  {
+   "i": 33,
+   "n": 231,
+   "som": "",
+   "en": "Ewwwwwww! Ghoul! Ghoul!",
+   "pt": "Eeeeca! Necrótico! Necrótico!"
+  },
+  {
+   "i": 34,
+   "n": 232,
+   "som": "",
+   "en": "Ghoul-eee ghoul-eee ghoul-eee!",
+   "pt": "Necrótico-óti necrótico-óti necrótico-óti!"
+  },
+  {
+   "i": 35,
+   "n": 233,
+   "som": "",
+   "en": "Look at the metal doggie!",
+   "pt": "Olha o cachorrinho de metal!"
+  },
+  {
+   "i": 36,
+   "n": 234,
+   "som": "",
+   "en": "Doggie! Here, doggie!",
+   "pt": "Cachorrinho! Vem, cachorrinho!"
+  },
+  {
+   "i": 37,
+   "n": 235,
+   "som": "",
+   "en": "I want a doggie, too!",
+   "pt": "Eu também quero um cachorrinho!"
+  },
+  {
+   "i": 38,
+   "n": 290,
+   "som": "",
+   "en": "I wanna save th'world just like you when I grow up.",
+   "pt": "Quero salvar o mundo que nem você quando eu crescer."
+  },
+  {
+   "i": 39,
+   "n": 291,
+   "som": "",
+   "en": "Can I be a hero like you when I grow up?",
+   "pt": "Posso fazer coisa de herói que nem você quando eu crescer?"
+  },
+  {
+   "i": 40,
+   "n": 292,
+   "som": "",
+   "en": "I wanna be you when I grow up.",
+   "pt": "Quero ser você quando eu crescer."
+  },
+  {
+   "i": 41,
+   "n": 293,
+   "som": "",
+   "en": "Why you wanna be me? Me DUMB",
+   "pt": "Por que vucê quer ser mim? Mim não ter CABEÇA"
+  },
+  {
+   "i": 42,
+   "n": 294,
+   "som": "",
+   "en": "Me once wear girl head like hat.",
+   "pt": "Mim uma vez usar cabeça de menina que nem chapéu."
+  },
+  {
+   "i": 43,
+   "n": 295,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando à toa"
+  },
+  {
+   "i": 44,
+   "n": 296,
+   "som": "",
+   "en": "Heh-heh. Why thank you, little one. But take a tip from ",
+   "pt": "He-he. Ora, valeu pelo elogio, criança. Mas escuta uma dica de "
+  },
+  {
+   "i": 45,
+   "n": 297,
+   "som": "",
+   "en": "Follow your dreams. You can achieve your goals. I'm living proof.",
+   "pt": "Siga seus sonhos. Você pode alcançar seus objetivos. Eu sou a prova viva."
+  },
+  {
+   "i": 46,
+   "n": 298,
+   "som": "",
+   "en": "Sure you can. Say, I was sorry to hear about your brother, Richie. Do you know what happened to him?",
+   "pt": "Claro que pode. Olha, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?"
+  },
+  {
+   "i": 47,
+   "n": 299,
+   "som": "",
+   "en": "I once drove through three states wearing this one little girl's head like a hat.",
+   "pt": "Uma vez atravessei três estados usando a cabeça dessa menininha como chapéu."
+  },
+  {
+   "i": 48,
+   "n": 300,
+   "som": "",
+   "en": "(Let him go back to playing.)",
+   "pt": "(Deixar ele voltar a brincar.)"
+  },
+  {
+   "i": 49,
+   "n": 301,
+   "som": "",
+   "en": "(Let her go back to playing.)",
+   "pt": "(Deixar ela voltar a brincar.)"
+  },
+  {
+   "i": 50,
+   "n": 310,
+   "som": "",
+   "en": "Uh-uh! Yer SMART! Yer a HERO and yer BRAVE and I wanna be YOU when I grow up. Thanks fer savin' us, ",
+   "pt": "Nã-não! Você tem CABEÇA! Você faz coisa de HERÓI e tem CORAGEM e eu quero ser VOCÊ quando crescer. Brigado por salvar a gente, "
+  },
+  {
+   "i": 51,
+   "n": 311,
+   "som": "",
+   "en": "Thankzzz little pershun. You make ",
+   "pt": "Obrigaaado, pessoinha. Vucê fazer "
+  },
+  {
+   "i": 52,
+   "n": 315,
+   "som": "",
+   "en": "Okay, ",
+   "pt": "Tá, "
+  },
+  {
+   "i": 53,
+   "n": 316,
+   "som": "",
+   "en": "You take care now, you hear, little one? I've got some more hero things to do.",
+   "pt": "Se cuida, ouviu, criança? Tenho mais umas coisas de herói pra fazer."
+  },
+  {
+   "i": 54,
+   "n": 320,
+   "som": "",
+   "en": "(The kid stops you.) Um… ",
+   "pt": "(A criança te faz parar.) Ãh... "
+  },
+  {
+   "i": 55,
+   "n": 321,
+   "som": "",
+   "en": "Uh…no. I promise.",
+   "pt": "Ahn... não. Prometo."
+  },
+  {
+   "i": 56,
+   "n": 322,
+   "som": "",
+   "en": "Uh…not as far as you know.",
+   "pt": "Ahn... não que você saiba."
+  },
+  {
+   "i": 57,
+   "n": 323,
+   "som": "",
+   "en": "Don't worry, little one. I'll come back and visit you as a different character.",
+   "pt": "Não se preocupe, criança. Eu volto pra te visitar como outro personagem."
+  },
+  {
+   "i": 58,
+   "n": 324,
+   "som": "",
+   "en": "Don't worry, little one. You won't feel a thing.",
+   "pt": "Não se preocupe, criança. Você não vai sentir nada."
+  },
+  {
+   "i": 59,
+   "n": 330,
+   "som": "",
+   "en": "Will we dream?",
+   "pt": "Será que vamos sonhar?"
+  },
+  {
+   "i": 60,
+   "n": 331,
+   "som": "",
+   "en": "Uh…sure. Sure you will.",
+   "pt": "Ahn... claro. Claro que vai."
+  },
+  {
+   "i": 61,
+   "n": 332,
+   "som": "",
+   "en": "Beats me. I don't seem to dream, so you probably don't either. Life's a bitch, huh?",
+   "pt": "Sei lá. Eu não pareço sonhar, então você provavelmente também não. A vida é uma merda, né?"
+  },
+  {
+   "i": 62,
+   "n": 341,
+   "som": "",
+   "en": "Watz a rowboat?",
+   "pt": "Qui qui é barco a remo?"
+  },
+  {
+   "i": 63,
+   "n": 344,
+   "som": "",
+   "en": "Heh-heh. Aren't you cute. No, I'm not a robot, little one.",
+   "pt": "He-he. Que gracinha. Não, não sou um robô, criança."
+  },
+  {
+   "i": 64,
+   "n": 345,
+   "som": "",
+   "en": "No, no, I'm a regular person under this armor. By the way, I was sorry to hear about your brother, Richie.\r\n Do you know what happened to him?",
+   "pt": "Não, não, sou uma pessoa normal debaixo desta armadura. Aliás, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?"
+  },
+  {
+   "i": 65,
+   "n": 355,
+   "som": "",
+   "en": "Yer DUMB.",
+   "pt": "Você é uma ANTA."
+  },
+  {
+   "i": 66,
+   "n": 356,
+   "som": "",
+   "en": "SO ARE YOU",
+   "pt": "VOCÊ É QUE É"
+  },
+  {
+   "i": 67,
+   "n": 357,
+   "som": "",
+   "en": "Same to you, cept more of it",
+   "pt": "Igualmente, só que em dobro"
+  },
+  {
+   "i": 68,
+   "n": 358,
+   "som": "",
+   "en": "Yer dumb-errrr",
+   "pt": "Você é uma anta maioooor"
+  },
+  {
+   "i": 69,
+   "n": 359,
+   "som": "",
+   "en": "He who smelt it dealt it",
+   "pt": "Quem sentiu primeiro foi quem soltou"
+  },
+  {
+   "i": 70,
+   "n": 360,
+   "som": "",
+   "en": "Takes one t'know one!",
+   "pt": "Só quem é reconhece!"
+  },
+  {
+   "i": 71,
+   "n": 361,
+   "som": "",
+   "en": "Run away crying",
+   "pt": "Sair correndo chorando"
+  },
+  {
+   "i": 72,
+   "n": 370,
+   "som": "",
+   "en": "Yer the dumbest. Yer dumbest!",
+   "pt": "Você é a maior anta. A maior anta!"
+  },
+  {
+   "i": 73,
+   "n": 395,
+   "som": "",
+   "en": "Nuh-uh, DUMBHEAD! (The kid runs off, his laughter ringing cruelly in your ears.)",
+   "pt": "Nã-não, CABEÇA OCA! (A criança sai correndo, e a risada dela ressoa cruel nos seus ouvidos.)"
+  },
+  {
+   "i": 74,
+   "n": 396,
+   "som": "",
+   "en": "Me no want to talk to you ANYWAY... *snfff*... me... *snfff*... have a PARTY...\r\n with *snfff* CAKE and ICE CREAM... and YOU cant come [Leave.]",
+   "pt": "Mim não quer falar com vucê MESMO... *snnff*... mim... *snnff*... fazer FESTA... com *snnff* BOLO e SORVETE... e VUCÊ não pode ir [Sair.]"
+  },
+  {
+   "i": 75,
+   "n": 405,
+   "som": "",
+   "en": "(The kid blinks, opens his mouth, then closes it. A tear wells up and turns into a full sob.)",
+   "pt": "(A criança pisca, abre a boca e fecha. Uma lágrima se forma e vira um choro aos soluços.)"
+  },
+  {
+   "i": 76,
+   "n": 406,
+   "som": "",
+   "en": "Hee hee ME win",
+   "pt": "Hi hi MIM ganhar"
+  },
+  {
+   "i": 77,
+   "n": 410,
+   "som": "",
+   "en": "Oh. (Thinks for a moment, then squints at you.) Why ARENCHA a robot?",
+   "pt": "Ah. (Pensa um instante e aperta os olhos pra você.) Então por que você NUM é um robô?"
+  },
+  {
+   "i": 78,
+   "n": 411,
+   "som": "",
+   "en": "Uh… because… well, robots and people have different… uh, parts.",
+   "pt": "Ahn... porque... bom, robôs e pessoas têm, ahn, peças diferentes."
+  },
+  {
+   "i": 79,
+   "n": 412,
+   "som": "",
+   "en": "I have to be going.",
+   "pt": "Preciso ir."
+  },
+  {
+   "i": 80,
+   "n": 425,
+   "som": "",
+   "en": "Oh, yeah? (Seems suspicious.) Like what?",
+   "pt": "Ah, é? (Parece desconfiar.) Tipo o quê?"
+  },
+  {
+   "i": 81,
+   "n": 426,
+   "som": "",
+   "en": "Uh…well…say, kid, didn't your Mommy and Daddy explain this to you?",
+   "pt": "Ahn... bom... ô, criança, o papai e a mamãe não te explicaram isso?"
+  },
+  {
+   "i": 82,
+   "n": 427,
+   "som": "",
+   "en": "Uh…well! Look at the time! I must be going.",
+   "pt": "Ahn... bom! Olha a hora! Tenho que ir."
+  },
+  {
+   "i": 83,
+   "n": 435,
+   "som": "",
+   "en": "Explain what?",
+   "pt": "Explicar o quê?"
+  },
+  {
+   "i": 84,
+   "n": 436,
+   "som": "",
+   "en": "Uh…well…robots…have oil inside. Humans…well, humans…bleed.",
+   "pt": "Ahn... bom... robôs... têm óleo por dentro. Humanos... bom, humanos... sangram."
+  },
+  {
+   "i": 85,
+   "n": 445,
+   "som": "",
+   "en": "Mommy an' my big sisters bleed every month or so. Then they get really mean. I wish they were robots.",
+   "pt": "A mamãe e minhas irmãs grandes sangram todo mês, mais ou menos. Aí elas ficam muito bravas. Queria que elas fossem robôs."
+  },
+  {
+   "i": 86,
+   "n": 446,
+   "som": "",
+   "en": "Uh…yeah. Great, kid. Look, I have to be going - don't tell yer Mom I was talking to you.",
+   "pt": "Ahn... é. Ótimo, criança. Olha, tenho que ir - não conta pra sua mãe que eu falei com você."
+  },
+  {
+   "i": 87,
+   "n": 456,
+   "som": "",
+   "en": "I just pee but haveta get used to th'smell",
+   "pt": "Eu só faço xixi mas tem que acostumar com o cheiro"
+  },
+  {
+   "i": 88,
+   "n": 459,
+   "som": "",
+   "en": "Heh-heh. Actually, I just urinate in the armor, and it recycles everything. Isn't that interesting?\r\n Do you know what 'recycling' means, little one?",
+   "pt": "He-he. Na verdade, eu só urino dentro da armadura, e ela recicla tudo. Não é interessante? Você sabe o que quer dizer 'reciclar', criança?"
+  },
+  {
+   "i": 89,
+   "n": 460,
+   "som": "",
+   "en": "Not comfortably, that's for sure. Say, I was sorry to hear about your brother, Richie.\r\n Do you know what happened to him?",
+   "pt": "Não com conforto, isso é certo. Olha, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?"
+  },
+  {
+   "i": 90,
+   "n": 475,
+   "som": "",
+   "en": "That's GROSS.",
+   "pt": "Que NOJO."
+  },
+  {
+   "i": 91,
+   "n": 476,
+   "som": "",
+   "en": "Yes! Recycling means you drink pee!",
+   "pt": "Sim! Reciclar quer dizer que você bebe xixi!"
+  },
+  {
+   "i": 92,
+   "n": 477,
+   "som": "",
+   "en": "YER gross, pee-pee FACE",
+   "pt": "NOJENTO é você, CARA de xixi"
+  },
+  {
+   "i": 93,
+   "n": 479,
+   "som": "",
+   "en": "Uh, heh…heh. No actually, it means…",
+   "pt": "Ahn, he... he. Não, na verdade quer dizer..."
+  },
+  {
+   "i": 94,
+   "n": 485,
+   "som": "",
+   "en": "You drink pee-pee! You drink pee-pee!",
+   "pt": "Você bebe xixi! Você bebe xixi!"
+  },
+  {
+   "i": 95,
+   "n": 486,
+   "som": "",
+   "en": "Uh, heh…heh…keep your voice down, little one…recycling doesn't mean that I drink p…well, not EXACTLY…look…",
+   "pt": "Ahn, he... he... fala baixo, criança... reciclar não quer dizer que eu bebo x... bom, não EXATAMENTE... olha..."
+  },
+  {
+   "i": 96,
+   "n": 487,
+   "som": "",
+   "en": "Let the little shit go back to playing.",
+   "pt": "Deixar o pestinha voltar a brincar."
+  },
+  {
+   "i": 97,
+   "n": 488,
+   "som": "",
+   "en": "(Leave.)",
+   "pt": "(Sair.)"
+  },
+  {
+   "i": 98,
+   "n": 495,
+   "som": "",
+   "en": "Is that a REAL robot?",
+   "pt": "Isso é um robô DE VERDADE?"
+  },
+  {
+   "i": 99,
+   "n": 499,
+   "som": "",
+   "en": "The Robobrain? Why, yes it is.",
+   "pt": "O Robocérebro? Ora, é sim."
+  },
+  {
+   "i": 100,
+   "n": 500,
+   "som": "",
+   "en": "It THINKS it is. Don't even get me started.",
+   "pt": "Ele PENSA que é. Nem me fale."
+  },
+  {
+   "i": 101,
+   "n": 501,
+   "som": "",
+   "en": "Yeah, but don't bother it. I think it wants to destroy the human race.",
+   "pt": "É, mas não mexe com ele. Acho que ele quer destruir a raça humana."
+  },
+  {
+   "i": 102,
+   "n": 502,
+   "som": "",
+   "en": "Yes, it is. Say, I was sorry to hear about your brother, Richie. Do you know what happened to him?",
+   "pt": "É, sim. Olha, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?"
+  },
+  {
+   "i": 103,
+   "n": 515,
+   "som": "",
+   "en": "Are YOU a robot, too?",
+   "pt": "VOCÊ é um robô também?"
+  },
+  {
+   "i": 104,
+   "n": 525,
+   "som": "",
+   "en": "Is that a REAL mutant?",
+   "pt": "Isso é um mutante DE VERDADE?"
+  },
+  {
+   "i": 105,
+   "n": 526,
+   "som": "",
+   "en": "Mootant?",
+   "pt": "Mutanti?"
+  },
+  {
+   "i": 106,
+   "n": 529,
+   "som": "",
+   "en": "Why, yes it is. His name is Marcus. Don't worry, he doesn't bite.",
+   "pt": "Ora, é sim. O nome dele é Marcus. Não se preocupe, ele não morde."
+  },
+  {
+   "i": 107,
+   "n": 530,
+   "som": "",
+   "en": "Why, yes it IS a mutant. Gosh, I sure hope he isn't hungry for little children.",
+   "pt": "Ora, É um mutante, sim. Puxa, espero que ele não esteja com fome de criancinha."
+  },
+  {
+   "i": 108,
+   "n": 531,
+   "som": "",
+   "en": "Why, yes. A very HUNGRY mutant. And it's right about snack time, too. How convenient.",
+   "pt": "Ora, é sim. Um mutante com muita FOME. E está bem na hora do lanche. Que conveniente."
+  },
+  {
+   "i": 109,
+   "n": 532,
+   "som": "",
+   "en": "Yes, he is. Say, I was sorry to hear about your brother, Richie. Do you know what happened to him?",
+   "pt": "É, sim. Olha, sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?"
+  },
+  {
+   "i": 110,
+   "n": 540,
+   "som": "",
+   "en": "The kid stops and looks at you.",
+   "pt": "A criança para e olha para você."
+  },
+  {
+   "i": 111,
+   "n": 541,
+   "som": "",
+   "en": "Helloooo",
+   "pt": "Olááá"
+  },
+  {
+   "i": 112,
+   "n": 544,
+   "som": "",
+   "en": "Hello, little man.",
+   "pt": "Olá, homenzinho."
+  },
+  {
+   "i": 113,
+   "n": 545,
+   "som": "",
+   "en": "Hello there, little girl.",
+   "pt": "Olá, menininha."
+  },
+  {
+   "i": 114,
+   "n": 546,
+   "som": "",
+   "en": "I was sorry to hear about your brother, Richie. Do you know what happened to him?",
+   "pt": "Sinto muito pelo seu irmão, o Richie. Você sabe o que aconteceu com ele?"
+  },
+  {
+   "i": 115,
+   "n": 555,
+   "som": "",
+   "en": "Are you sick?",
+   "pt": "Você tem doença?"
+  },
+  {
+   "i": 116,
+   "n": 556,
+   "som": "",
+   "en": "Why do you ask?",
+   "pt": "Por que a pergunta?"
+  },
+  {
+   "i": 117,
+   "n": 560,
+   "som": "",
+   "en": "You LOOK sick.",
+   "pt": "Você PARECE ter doença."
+  },
+  {
+   "i": 118,
+   "n": 561,
+   "som": "",
+   "en": "I am sick.",
+   "pt": "Eu tenho doença."
+  },
+  {
+   "i": 119,
+   "n": 565,
+   "som": "",
+   "en": "Do you take medicine?",
+   "pt": "Você toma remédio?"
+  },
+  {
+   "i": 120,
+   "n": 566,
+   "som": "",
+   "en": "There is no medicine for what I have.",
+   "pt": "Não existe remédio pro que eu tenho."
+  },
+  {
+   "i": 121,
+   "n": 570,
+   "som": "",
+   "en": "Wanna sing?",
+   "pt": "Quer cantar?"
+  },
+  {
+   "i": 122,
+   "n": 571,
+   "som": "",
+   "en": "Sing?",
+   "pt": "Cantar?"
+  },
+  {
+   "i": 123,
+   "n": 575,
+   "som": "",
+   "en": "Do you know 'He's Got the Whole World in His Hands?'",
+   "pt": "Você conhece 'Ele Tem o Mundo Todo nas Mãos'?"
+  },
+  {
+   "i": 124,
+   "n": 576,
+   "som": "",
+   "en": "Yes, I do.",
+   "pt": "Conheço, sim."
+  },
+  {
+   "i": 125,
+   "n": 580,
+   "som": "",
+   "en": "::Sings:: 'He's got the whole world in his hands. He's got the whole wide world in his hands.' Come on.",
+   "pt": "::Canta:: 'Ele tem o mundo todo nas mãos. Ele tem o mundo inteiro nas mãos.' Vamos."
+  },
+  {
+   "i": 126,
+   "n": 581,
+   "som": "",
+   "en": "::Sing:: He's got the whole world in his hands. He's got the whole wide world in his hands.",
+   "pt": "::Canta:: Ele tem o mundo todo nas mãos. Ele tem o mundo inteiro nas mãos."
+  },
+  {
+   "i": 127,
+   "n": 585,
+   "som": "",
+   "en": "::Singing Together:: He's got the whole world in his hands. ::Singing winds down:: He's got the whole world in his hands.",
+   "pt": "::Cantando juntos:: Ele tem o mundo todo nas mãos. ::A cantoria vai sumindo:: Ele tem o mundo todo nas mãos."
+  },
+  {
+   "i": 128,
+   "n": 586,
+   "som": "",
+   "en": "Thank you for singing with me. I might be back later…if I need a hat.",
+   "pt": "Valeu por cantar comigo. Talvez eu volte mais tarde... se precisar de um chapéu."
+  },
+  {
+   "i": 129,
+   "n": 590,
+   "som": "",
+   "en": "(The kid blinks at you.)",
+   "pt": "(A criança pisca para você.)"
+  },
+  {
+   "i": 130,
+   "n": 591,
+   "som": "",
+   "en": "All right, then. Talk to you later.",
+   "pt": "Então tá. A gente se fala depois."
+  },
+  {
+   "i": 131,
+   "n": 595,
+   "som": "",
+   "en": "(The child runs off.)",
+   "pt": "(A criança sai correndo.)"
+  },
+  {
+   "i": 132,
+   "n": 648,
+   "som": "",
+   "en": "Oh.",
+   "pt": "Ah."
+  },
+  {
+   "i": 133,
+   "n": 650,
+   "som": "",
+   "en": "Really? What else?",
+   "pt": "Sério? O que mais?"
+  },
+  {
+   "i": 134,
+   "n": 665,
+   "som": "",
+   "en": "Is that a REAL ghoul?",
+   "pt": "Isso é um necrótico DE VERDADE?"
+  },
+  {
+   "i": 135,
+   "n": 666,
+   "som": "",
+   "en": "Gool?",
+   "pt": "Necóti?"
+  },
+  {
+   "i": 136,
+   "n": 669,
+   "som": "",
+   "en": "Why, yes it is. His name is Lenny. Don't worry, he doesn't bite.",
+   "pt": "Ora, é sim. O nome dele é Lenny. Não se preocupe, ele não morde."
+  },
+  {
+   "i": 137,
+   "n": 670,
+   "som": "",
+   "en": "Why, yes it IS a ghoul. Gosh, I sure hope he isn't hungry for little children.",
+   "pt": "Ora, É um necrótico, sim. Puxa, espero que ele não esteja com fome de criancinha."
+  },
+  {
+   "i": 138,
+   "n": 671,
+   "som": "",
+   "en": "Why, yes. A very HUNGRY ghoul. And it's right about snack time, too. How convenient.",
+   "pt": "Ora, é sim. Um necrótico com muita FOME. E está bem na hora do lanche. Que conveniente."
+  },
+  {
+   "i": 139,
+   "n": 685,
+   "som": "",
+   "en": "Hello, Mar-cus mutant. Yer awful big. Hee-hee... and yer fidget animation is funny.",
+   "pt": "Oi, mutante Mar-cus. Você é bem grandão. Hi-hi... e sua animação de ficar parado é engraçada."
+  },
+  {
+   "i": 140,
+   "n": 686,
+   "som": "",
+   "en": "Hello, Len-ee ghoul. Phew... yer reeally smelly.",
+   "pt": "Oi, necrótico Len-ee. Eca... você é muuuito fedido."
+  },
+  {
+   "i": 141,
+   "n": 687,
+   "som": "",
+   "en": "It sure is, isn't it? So… what's up, kid?",
+   "pt": "É mesmo, né? E aí... o que foi, criança?"
+  },
+  {
+   "i": 142,
+   "n": 688,
+   "som": "",
+   "en": "He sure is, isn't he? So… what's up kid?",
+   "pt": "É mesmo, não é? E aí, o que foi, criança?"
+  },
+  {
+   "i": 143,
+   "n": 689,
+   "som": "",
+   "en": "Well, gotta go. See you later.",
+   "pt": "Bom, tenho que ir. Até mais."
+  },
+  {
+   "i": 144,
+   "n": 695,
+   "som": "",
+   "en": "(The kid turns pale, then runs away, screaming.)",
+   "pt": "(A criança fica pálida e sai correndo, aos gritos.)"
+  },
+  {
+   "i": 145,
+   "n": 696,
+   "som": "",
+   "en": "Heh heh heh heh. \"Izzat a REAL mutant?\" Teach her not to ask questions.",
+   "pt": "He he he he. \"Isso é um mutante DE VERDADE?\" Isso ensina a não ficar fazendo pergunta."
+  },
+  {
+   "i": 146,
+   "n": 697,
+   "som": "",
+   "en": "\"Hungry\" mutant! Sheesh. Everyone knows that mutants don't eat hum - uh, why're you looking at me like that, Marcus?",
+   "pt": "Mutante com \"fome\"! Ai, ai. Todo mundo sabe que mutante não come hum - ahn, por que você tá me olhando assim, Marcus?"
+  },
+  {
+   "i": 147,
+   "n": 698,
+   "som": "",
+   "en": "Heh heh heh heh. \"Izzat a REAL ghoul?\" Teach her not to ask questions.",
+   "pt": "He he he he. \"Isso é um necrótico DE VERDADE?\" Isso ensina a não ficar fazendo pergunta."
+  },
+  {
+   "i": 148,
+   "n": 699,
+   "som": "",
+   "en": "\"Hungry\" ghoul! Sheesh. Everyone knows that ghouls don't eat hum - uh, why're you looking at me like that, Lenny?",
+   "pt": "Necrótico com \"fome\"! Ai, ai. Todo mundo sabe que necrótico não come hum - ahn, por que você tá me olhando assim, Lenny?"
+  },
+  {
+   "i": 149,
+   "n": 710,
+   "som": "",
+   "en": "Uh-uh. Daddy's real mad about it cuz he doesn't know who killed Richie. He says if he ever catches us\r\n doing Jet, he'll give us a whippin'.",
+   "pt": "Nã-não. O papai tá muito bravo porque não sabe quem matou o Richie. Disse que se pegar a gente usando Jet, vai dar uma surra."
+  },
+  {
+   "i": 150,
+   "n": 711,
+   "som": "",
+   "en": "Do you know WHO might have given Richie the Jet that killed him?",
+   "pt": "Você sabe QUEM pode ter dado pro Richie o Jet que matou ele?"
+  },
+  {
+   "i": 151,
+   "n": 712,
+   "som": "",
+   "en": "Do you know WHERE Richie got that Jet that killed him?",
+   "pt": "Você sabe ONDE o Richie arranjou aquele Jet que matou ele?"
+  },
+  {
+   "i": 152,
+   "n": 713,
+   "som": "",
+   "en": "Let the child go back to playing.",
+   "pt": "Deixar a criança voltar a brincar."
+  },
+  {
+   "i": 153,
+   "n": 720,
+   "som": "",
+   "en": "Uh-uh.",
+   "pt": "Nã-não."
+  },
+  {
+   "i": 154,
+   "n": 730,
+   "som": "",
+   "en": "Uh-uh. He was hangin' out a lot on th' West side of town, around Commercial Row, and Dad told us not ta go over there.",
+   "pt": "Nã-não. Ele andava muito no West Side, lá pela Commercial Row, e o papai falou pra gente não ir lá."
+  },
+  {
+   "i": 155,
+   "n": 800,
+   "som": "",
+   "en": "*Shhh* I'm supposed to be sleeping.",
+   "pt": "*Xiiiu* Eu devia tá dormindo."
+  },
+  {
+   "i": 156,
+   "n": 801,
+   "som": "",
+   "en": "I need to get some sleep. I've got a big game of metal insect warrior tomorrow.",
+   "pt": "Preciso dormir um pouco. Amanhã tem jogão de guerreiro-inseto de metal."
+  },
+  {
+   "i": 157,
+   "n": 802,
+   "som": "",
+   "en": "If daddy finds out I'm not asleep, he'll be really, really mad.",
+   "pt": "Se o papai descobrir que não tô dormindo, vai ficar muito, muito bravo."
+  },
+  {
+   "i": 158,
+   "n": 900,
+   "som": "",
+   "en": "My ding-a-ling, my ding-a-ling.",
+   "pt": "Meu din-din, meu din-din."
+  },
+  {
+   "i": 159,
+   "n": 901,
+   "som": "",
+   "en": "::Holds up fake gun:: Reach for the skies, varmit!",
+   "pt": "::Aponta uma arma de brinquedo:: Mãos ao alto, verme!"
+  },
+  {
+   "i": 160,
+   "n": 902,
+   "som": "",
+   "en": "One good turn deserves another, between your legs hangs your mother.",
+   "pt": "Uma boa ação puxa outra, entre as suas pernas balança a sua mãe."
+  },
+  {
+   "i": 161,
+   "n": 903,
+   "som": "",
+   "en": "I wanna be a pimp when I grow up.",
+   "pt": "Quero ser cafetão quando eu crescer."
+  },
+  {
+   "i": 162,
+   "n": 904,
+   "som": "",
+   "en": "I'm gonna rule New Reno when I grow up, just like Daddy.",
+   "pt": "Eu vou mandar em New Reno quando crescer, que nem o papai."
+  },
+  {
+   "i": 163,
+   "n": 905,
+   "som": "",
+   "en": "I want a doggie. Daddy says he'll get me a bitch when I'm older.",
+   "pt": "Quero um cachorro. O papai disse que me arranja uma cadela quando eu for maior."
+  },
+  {
+   "i": 164,
+   "n": 906,
+   "som": "",
+   "en": "I wish Dad was as cool as Tommy the Balls.",
+   "pt": "Queria que o papai fosse tão legal quanto o Tommy the Balls."
+  },
+  {
+   "i": 165,
+   "n": 907,
+   "som": "",
+   "en": "I have a penis.",
+   "pt": "Eu tenho pênis."
+  },
+  {
+   "i": 166,
+   "n": 908,
+   "som": "",
+   "en": "::Shriek::",
+   "pt": "::Grito agudo::"
+  },
+  {
+   "i": 167,
+   "n": 909,
+   "som": "",
+   "en": "::Sticks out tongue::",
+   "pt": "::Mostra a língua::"
+  },
+  {
+   "i": 168,
+   "n": 910,
+   "som": "",
+   "en": "Daddy calls Mommy a baby factory.",
+   "pt": "O papai chama a mamãe de fábrica de bebês."
+  },
+  {
+   "i": 169,
+   "n": 911,
+   "som": "",
+   "en": "Daddy said he'd whip us if he ever caught us taking Jet.",
+   "pt": "O papai disse que ia dar uma surra se pegasse a gente tomando Jet."
+  },
+  {
+   "i": 170,
+   "n": 912,
+   "som": "",
+   "en": "Daddy says we got to be careful when we go outside.",
+   "pt": "O papai diz que a gente tem que tomar cuidado quando sai."
+  },
+  {
+   "i": 171,
+   "n": 913,
+   "som": "",
+   "en": "Daddy'll whip us if we sneak out again.",
+   "pt": "O papai vai dar uma surra se a gente fugir de novo."
+  },
+  {
+   "i": 172,
+   "n": 914,
+   "som": "",
+   "en": "Daddy's been really mad since my brother Richie died.",
+   "pt": "O papai tá muito bravo desde que meu irmão Richie morreu."
+  },
+  {
+   "i": 173,
+   "n": 915,
+   "som": "",
+   "en": "Daddy's doin' bizness again.",
+   "pt": "O papai tá fazendo negócios de novo."
+  },
+  {
+   "i": 174,
+   "n": 916,
+   "som": "",
+   "en": "Father Tully is funny when he can't walk straight.",
+   "pt": "O Padre Tully fica engraçado quando não consegue andar reto."
+  },
+  {
+   "i": 175,
+   "n": 917,
+   "som": "",
+   "en": "He's got the whole world in his hands…he's got the whole world in his hands…",
+   "pt": "Ele tem o mundo todo nas mãos... ele tem o mundo todo nas mãos..."
+  },
+  {
+   "i": 176,
+   "n": 918,
+   "som": "",
+   "en": "I made a poo poo.",
+   "pt": "Fiz cocô."
+  },
+  {
+   "i": 177,
+   "n": 919,
+   "som": "",
+   "en": "I miss my brother, Richie. He died cuz he took too much Jet.",
+   "pt": "Tenho saudade do meu irmão, o Richie. Ele morreu porque tomou Jet demais."
+  },
+  {
+   "i": 178,
+   "n": 920,
+   "som": "",
+   "en": "I never see Christopher any more.",
+   "pt": "Nunca mais vejo o Christopher."
+  },
+  {
+   "i": 179,
+   "n": 921,
+   "som": "",
+   "en": "I saw Mikey kissing Mareee Mor-dino.",
+   "pt": "Vi o Mikey beijando a Mareee Mor-dino."
+  },
+  {
+   "i": 180,
+   "n": 922,
+   "som": "",
+   "en": "I saw Mommy and Daddy dancing on top of each other.",
+   "pt": "Vi a mamãe e o papai dançando um em cima do outro."
+  },
+  {
+   "i": 181,
+   "n": 923,
+   "som": "",
+   "en": "I wish Christopher would play with me.",
+   "pt": "Queria que o Christopher brincasse comigo."
+  },
+  {
+   "i": 182,
+   "n": 924,
+   "som": "",
+   "en": "Kyle drinks his own pee!",
+   "pt": "O Kyle bebe o próprio xixi!"
+  },
+  {
+   "i": 183,
+   "n": 925,
+   "som": "",
+   "en": "Kyle's got the squirts.",
+   "pt": "O Kyle tá com caganeira."
+  },
+  {
+   "i": 184,
+   "n": 926,
+   "som": "",
+   "en": "Land rover, land rover, send Kyle on over.",
+   "pt": "Land rover, land rover, manda o Kyle pra cá."
+  },
+  {
+   "i": 185,
+   "n": 927,
+   "som": "",
+   "en": "Look at me! Look at me!",
+   "pt": "Olha eu! Olha eu!"
+  },
+  {
+   "i": 186,
+   "n": 928,
+   "som": "",
+   "en": "Mikey and Mareee sitting in a tree, K-I-S-S-I-N-G.",
+   "pt": "O Mikey e a Mareee em cima do pé de pau, se B-E-I-J-A-N-D-O."
+  },
+  {
+   "i": 187,
+   "n": 929,
+   "som": "",
+   "en": "Milicent's a big meanie.",
+   "pt": "A Milicent é muito malvada."
+  },
+  {
+   "i": 188,
+   "n": 930,
+   "som": "",
+   "en": "Milk, milk, lemonade. Around the corner, fudge is made.",
+   "pt": "Leite, leite, limonada. Lá na esquina tem cocada."
+  },
+  {
+   "i": 189,
+   "n": 931,
+   "som": "",
+   "en": "Mommy and Daddy were talking to God again last night in bed.",
+   "pt": "A mamãe e o papai estavam falando com Deus de novo ontem de noite na cama."
+  },
+  {
+   "i": 190,
+   "n": 932,
+   "som": "",
+   "en": "Mommy was cryin' the other day. I think it's cuz what happened to my brother Richie.",
+   "pt": "A mamãe tava chorando outro dia. Acho que é por causa do que aconteceu com meu irmão Richie."
+  },
+  {
+   "i": 191,
+   "n": 933,
+   "som": "",
+   "en": "Mommy's been really sad since my brother Richie died.",
+   "pt": "A mamãe tá muito triste desde que meu irmão Richie morreu."
+  },
+  {
+   "i": 192,
+   "n": 934,
+   "som": "",
+   "en": "Mommy's down by the church again.",
+   "pt": "A mamãe tá lá na igreja de novo."
+  },
+  {
+   "i": 193,
+   "n": 935,
+   "som": "",
+   "en": "Our family is the best.",
+   "pt": "A nossa família é a melhor."
+  },
+  {
+   "i": 194,
+   "n": 936,
+   "som": "",
+   "en": "Phfttttt",
+   "pt": "Pffffttttt"
+  },
+  {
+   "i": 195,
+   "n": 937,
+   "som": "",
+   "en": "Poopy-head! Poopy-head!",
+   "pt": "Cabeça de cocô! Cabeça de cocô!"
+  },
+  {
+   "i": 196,
+   "n": 938,
+   "som": "",
+   "en": "Uncle Nick says cussing isn't necessary. Uncle Nick needs to get out more.",
+   "pt": "O tio Nick diz que não precisa falar palavrão. O tio Nick precisa sair mais."
+  },
+  {
+   "i": 197,
+   "n": 939,
+   "som": "",
+   "en": "Wanna play tribals and slavers?",
+   "pt": "Quer brincar de tribais e escravagistas?"
+  },
+  {
+   "i": 198,
+   "n": 940,
+   "som": "",
+   "en": "We have seventeen brothers and sisters.",
+   "pt": "Somos dezessete irmãos e irmãs."
+  },
+  {
+   "i": 199,
+   "n": 941,
+   "som": "",
+   "en": "Wheeeeeeee",
+   "pt": "Iuuuuupiiii"
+  },
+  {
+   "i": 200,
+   "n": 942,
+   "som": "",
+   "en": "Yer it!",
+   "pt": "Tá com você!"
+  },
+  {
+   "i": 201,
+   "n": 943,
+   "som": "",
+   "en": "You got cooties!",
+   "pt": "Você tá com piolho!"
+  },
+  {
+   "i": 202,
+   "n": 944,
+   "som": "",
+   "en": "You look like a radscorpion!",
+   "pt": "Você parece um escorpião radioativo!"
+  },
+  {
+   "i": 203,
+   "n": 945,
+   "som": "",
+   "en": "I'm gonna ask Daddy if I can be a whore when I grow up. He says that he really needs one.",
+   "pt": "Vou pedir pro papai se posso ser puta quando crescer. Ele diz que tá precisando muito de uma."
+  },
+  {
+   "i": 204,
+   "n": 946,
+   "som": "",
+   "en": "I wanna be a whore when I grow up. Daddy says we need more of them.",
+   "pt": "Quero ser puta quando crescer. O papai diz que a gente precisa de mais."
+  },
+  {
+   "i": 205,
+   "n": 947,
+   "som": "",
+   "en": "I have a vagina.",
+   "pt": "Eu tenho vagina."
+  },
+  {
+   "i": 206,
+   "n": 1176,
+   "som": "",
+   "en": "! Tell us the Enclave story! Pleeeease?",
+   "pt": "! Conta pra gente a história do Enclave! Por favooor?"
+  },
+  {
+   "i": 207,
+   "n": 1177,
+   "som": "",
+   "en": "! Yaaaaay!",
+   "pt": "! Ebaaaaa!"
+  },
+  {
+   "i": 208,
+   "n": 1178,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  },
+  {
+   "i": 209,
+   "n": 1181,
+   "som": "",
+   "en": " when I grow up.",
+   "pt": " quando eu crescer."
+  },
+  {
+   "i": 210,
+   "n": 1296,
+   "som": "",
+   "en": ": You can be ANYTHING you want when you grow up.",
+   "pt": ": Você pode ser QUALQUER COISA que quiser quando crescer."
+  },
+  {
+   "i": 211,
+   "n": 1310,
+   "som": "",
+   "en": ". I'll NEVER fergit you.",
+   "pt": ". Nunca vou te ESQUECER."
+  },
+  {
+   "i": 212,
+   "n": 1311,
+   "som": "",
+   "en": " feel better. Me glad me saved u",
+   "pt": " sentir melhor. Mim feliz mim salvar vucê"
+  },
+  {
+   "i": 213,
+   "n": 1315,
+   "som": "",
+   "en": ". I won't fergit it, I promise, if I live ta be a hunderd.",
+   "pt": ". Não vou esquecer, prometo, nem que eu viva até os cem anos."
+  },
+  {
+   "i": 214,
+   "n": 1320,
+   "som": "",
+   "en": "? Are you gonna delete us from yer hard drive now that you finished the game?",
+   "pt": "? Você vai apagar a gente do seu HD agora que terminou o jogo?"
+  }
+ ]
+}

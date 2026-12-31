@@ -1,0 +1,362 @@
+{
+ "arquivo": "DIALOG/SCSALBOB.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an old grubby man with stringy hair.",
+   "pt": "Você vê um velho encardido de cabelo ensebado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's the guy they call Saltbeef Bob",
+   "pt": "É o sujeito que chamam de Saltbeef Bob"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He's got about three teeth and a face criss-crossed with the little veins of a drunkard. He smells bad too.",
+   "pt": "Tem uns três dentes e o rosto riscado de veiazinhas de cachaceiro. E ainda fede."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Howdy, stranger!",
+   "pt": "Opa, visitante!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Gruh?",
+   "pt": "Grã?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Name's Bob. Saltbeef Bob, yep. How about you?",
+   "pt": "O nome é Bob. Saltbeef Bob, ié. E o seu?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What'd you say your name was again, stranger? I'm Saltbeef Bob.",
+   "pt": "Como é que você disse que se chamava mesmo, visitante? Eu sou Saltbeef Bob."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "[Player name]",
+   "pt": "[Nome do jogador]"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Saltbeef? What kind of name is that?",
+   "pt": "Saltbeef? Que raio de nome é esse?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "That's a right fine name, yep. Say, you wouldn't have a drink on ya, pardner?",
+   "pt": "É um nome bonito dimais, ié. Me diz, não teria um golinho aí com você, gente boa?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Get away from me, you stinking bum!",
+   "pt": "Sai de perto de mim, seu vagabundo fedorento!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Well, there warn't no need to be rude about it. Just wanted a little sip, see. Steady my nerves...",
+   "pt": "Ora, num precisava ser grosso desse jeito. Só queria um golinho, sabe. Pra acalmar os nervos..."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hoo-wee! Sounds like you got yerself some mighty fine hooch there! Say, hows about sharing a little? Just a little sip.",
+   "pt": "Uhuu! Parece que você tem aí uma pinga das boas! Me diz, que tal dividir um tiquinho? Só um golinho."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Drink! Good!",
+   "pt": "Bebida! Bom!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Grrrg!",
+   "pt": "Grrrg!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Easy, pardner! Can't blame a man fer asking, can ya? I'll just leave you be then.",
+   "pt": "Calma, gente boa! Num pode culpar um homem por pedir, pode? Vou te deixar em paz, então."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "(Gulp, gulp, gulp) Aaaahhhh! That's right fine of you, stranger! Fine person, indeed. Kind a man should have as his pardner. (Gulp)\r\n\r\nDid I ever tell you about the time I made my big strike?",
+   "pt": "(Glup, glup, glup) Aaaahhhh! Que bondade a sua, visitante! Gente fina, de verdade. O tipo que um homem devia ter de parceria. (Glup) Eu já te contei da vez que tirei a sorte grande?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "No?",
+   "pt": "Não?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hey, quit drinking all my booze!",
+   "pt": "Ei, para de beber a minha pinga toda!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Rahhhg!",
+   "pt": "Raaahg!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "It was back in '78 and me and Bessie - best 'bot a man ever had - we was u-ra-ni-um prospecting west o' here. We hadn't turned up a rad's worth o' beans when all of a sudden five - no, I'm sure it was ten - deathclaws jumped us.",
+   "pt": "Foi lá em 78, eu e a Bessie, o melhor robô que um homem já teve, a gente tava garimpando u-râ-ni-o a oeste daqui. Num tinha achado nem um rad que prestasse quando de repente cinco, não, tenho certeza que foram dez, Destroçadores pularam em cima da gente."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "They fought like hellcats. I fired so much I melted down my rifle barrel and was going at 'em knife to claw when old Bessie finally fused her last circuit board. Well, I tried to save her, but it warn't no use. Finally had to cut and run, keeping 'em off with rocks all the way.",
+   "pt": "Eles brigavam que nem gato do inferno. Atirei tanto que derreti o cano do fuzil e fui pra cima deles na faca contra garra, até que a velha Bessie queimou a última placa de circuito. Bom, tentei salvar ela, mas num teve jeito. No fim tive que sair correndo, segurando eles na pedrada o caminho todo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Well, things looked bad when I stumbled into this cave. Thought I was a goner fer sure. Figured it was their lair - but I had me my torch so I went inside. Hoo-wee, it was a deep cave. And that's when I saw it.",
+   "pt": "Bom, a coisa tava feia quando topei com essa caverna. Achei que tava frito na certa. Pensei que era o covil deles, mas eu tinha a minha tocha, então entrei. Uhuu, era uma caverna funda. E foi aí que eu vi."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "It was a great big door, like them kinds you see in the old video flics. Big and made o' steel. An on it was carved a great, big 13!",
+   "pt": "Era uma porta enorme, que nem aquelas que se vê nas fitas de vídeo antigas. Grandona e feita de aço. E nela tava gravado um 13 bem grandão!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I knew I'd found it, the mother lode, the Vault 13. I sat right down and made me a map. Damn near died getting out o' there, past them deathclaws and then the sun o' the desert and no water.",
+   "pt": "Eu soube que tinha achado, o veio-mãe, o Refúgio 13. Sentei ali mesmo e fiz um mapa. Quase morri pra sair de lá, passando pelos Destroçadores e depois o sol do deserto e nada de água."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "By the time I staggered into Shady Sands, I was mostly dead. Took me to the doc and fixed me up, but that doc stole my map. I knows it and that's all I gots to say.",
+   "pt": "Quando cheguei cambaleando em Shady Sands, eu tava quase morto. Me levaram pro médico e me remendaram, mas aquele médico roubou o meu mapa. Eu sei e é só isso que tenho pra dizer."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "(Continue)",
+   "pt": "(Continuar)"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Tarnation, it's a good and honest name, is what it is! The boys let me do some cooking around here and if you weren't such a tinhorn you'd know that and know to respect yer elders.",
+   "pt": "Raios, é um nome bom e honrado, é isso que é! Os rapazes me deixam cozinhar um pouco por aqui, e se você num fosse tão verde, ia saber disso e ia saber respeitar os mais velhos."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Sorry, old-timer didn't mean to rile you.",
+   "pt": "Foi mal, vovô, não quis te irritar."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Well bite me, old timer!",
+   "pt": "Ah, vai se catar, coroa!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Rile me? Rile me! You ain't seen me riled yet! Now jes' git outta my sight before you gets me really upset! Gwan! Git!",
+   "pt": "Me irritar? Me irritar! Você ainda num me viu irritado! Agora some da minha vista antes que me deixe brabo de verdade! Anda! Vaza!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Well bite me, too! Now yer talking. Don't take no lip from nobody, pardner!\r\n\r\nSay, you got any hooch on ya? Just a little sip?",
+   "pt": "Vai se catar também! Agora você tá falando a minha língua. Num leva desaforo de ninguém, gente boa! Me diz, tem alguma pinga aí com você? Só um golinho?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Get away from me you, stinking bum!",
+   "pt": "Sai de perto de mim, seu vagabundo fedorento!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Hee, hee, hee! It's mine now, pardner. You'll jes' have to find yer own!",
+   "pt": "Hi, hi, hi! Agora é minha, gente boa. Você vai ter que achar a sua!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Boss let's me stay here. I run this stable! Do a little cleaning, keep a square camp.",
+   "pt": "O chefe me deixa ficar aqui. Sou eu que cuido deste estábulo! Faço uma limpezinha, deixo o acampamento em ordem."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Saltbeef? What kind of name is that?",
+   "pt": "Saltbeef? Que raio de nome é esse?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Pleased to meet you. I'm",
+   "pt": "Muito prazer. Eu sou"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Hell and thunder, you again? Git yer scrawny ass outta my sight!",
+   "pt": "Inferno e trovão, você de novo? Tira essa bunda magra da minha vista!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Bite me!",
+   "pt": "Vai se catar!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You're a fiesty one, old timer",
+   "pt": "Você é um velho esquentado, hein"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Damn right I am! You don't have a little drink on you, do you now? Fer an old man.",
+   "pt": "Pode apostar que sou! Num teria um golinho aí com você, teria? Pra um velho."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Get away from me you stinking bum!",
+   "pt": "Sai de perto de mim, seu vagabundo fedorento!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  }
+ ]
+}

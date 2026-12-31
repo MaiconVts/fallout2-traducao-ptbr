@@ -1,0 +1,397 @@
+{
+ "arquivo": "DIALOG/SCDUPPO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a red-faced, friendly looking man.",
+   "pt": "Você vê um homem corado, de ar simpático."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's Duppo. He runs the Stockmen's Association.",
+   "pt": "É o Duppo. Ele comanda a Associação dos Criadores."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He's a stocky fellow and with constantly flushed face and shock of thin blond hair. He walks with a slight limp.",
+   "pt": "É um sujeito atarracado, de rosto sempre vermelho e um tufo de cabelo loiro ralo. Anda mancando um pouco."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Greetings, stranger. Don't know you from these parts, so that means you're not a rancher. You come looking for work or are you here to buy?",
+   "pt": "Saudações, visitante. Não te conheço destas bandas, então quer dizer que você não é rancheiro. Veio atrás de serviço ou veio comprar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What'll it be, stranger?",
+   "pt": "O que vai ser, visitante?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Work.",
+   "pt": "Serviço."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Buy.",
+   "pt": "Comprar."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Well, my name's Duppo. Ranch supplies and hiring hall, all done right here. Gotta say, you don't look like a brahmin puncher. How are you with a gun?",
+   "pt": "Bom, meu nome é Duppo. Suprimentos de rancho e central de contratação, tudo feito aqui mesmo. Vou te dizer, você não tem cara de quem toca brahmin. Como você é com uma arma?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Still looking for some guards, if you're interested.",
+   "pt": "Ainda estou procurando uns guardas, se tiver interesse."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Heh. Kill.",
+   "pt": "Heh. Matar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Good enough.",
+   "pt": "Tá valendo."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm not into violence.",
+   "pt": "Não sou de violência."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Well, here's my stock. Make sure to look at all my tables for more inventory. If you  don't like what I got, get your ass to that shyster Buster. Of course, he'll rob you blind.",
+   "pt": "Bom, este é o meu estoque. Não deixe de olhar todas as mesas pra ver mais mercadoria. Se não gostar do que eu tenho, leva essa bunda até aquele trambiqueiro do Buster. Claro que ele vai te depenar."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Well, sounds like you'll do. We're looking for guards for a brahmin drive up to Redding. Pay's $2000 minus any stock lost before you get there. If you're interested, be at the gate to Westin's place tomorrow. If you don't show, you don't go. Deal?",
+   "pt": "Bom, parece que você serve. Estamos procurando guardas pra uma tocada de brahmin até Redding. O pagamento é $2000, menos o que se perder de gado antes de chegar. Se tiver interesse, esteja no portão da propriedade do Westin amanhã. Quem não aparece, não vai. Fechado?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Me come.",
+   "pt": "Mim ir."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No like. Me no do.",
+   "pt": "Não gostar. Mim não fazer."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Sounds good.",
+   "pt": "Por mim, tá ótimo."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Nah, I don't want to go to Redding.",
+   "pt": "Não, não quero ir pra Redding."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Well, then there's no work for you here. Countryside's a rough place. No place for weaklings, stranger. ",
+   "pt": "Bom, então não tem serviço pra você aqui. O interior é um lugar bruto. Não é lugar pra gente fraca, visitante. "
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Good enough. Anything else, stranger?",
+   "pt": "Tá bom assim. Mais alguma coisa, visitante?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Buy.",
+   "pt": "Comprar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Work.",
+   "pt": "Serviço."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Wes-tin?",
+   "pt": "Wes-tin?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I'm looking for Roger Westin. Ever hear of him?",
+   "pt": "Estou procurando Roger Westin. Já ouviu falar?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Where can I find Frank Carlson?",
+   "pt": "Onde eu acho Frank Carlson?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Carl-son?",
+   "pt": "Carl-son?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You mean Roger Weston? West of town.",
+   "pt": "Você quer dizer Roger Weston? A oeste da cidade."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "One of the stockholders in this place.  West of town. I don't think he's looking for ranch hands, if that's what you're thinking.",
+   "pt": "Um dos acionistas daqui. A oeste da cidade. Não acho que ele esteja atrás de peão, se é isso que você está pensando."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "He's the vice-president; I know that much. Otherwise, can't tell you anything, really. Spends all his time at the Presidential House. Hardly ever comes out, especially now what with all the trouble we've been having.",
+   "pt": "É o vice-presidente; disso eu sei. Fora isso, não sei te dizer nada, pra falar a verdade. Passa o tempo todo na Casa Presidencial. Quase nunca sai, ainda mais agora, com toda essa confusão."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Carlson. Big chief man. Lives in big house. That all.",
+   "pt": "Carlson. Grande homem chefe. Morar casa grande. Só isso."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Sorry - cattle drive season's over. Come back in a few months.",
+   "pt": "Foi mal, a temporada de tocar gado acabou. Volta daqui a uns meses."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Yeah, yeah... Is there any other way to make a quick buck in town?",
+   "pt": "Tá, tá... Tem algum outro jeito de fazer um dinheiro rápido na cidade?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "There might be somthing like that. Let's just say the officials wouldn't want to know about an opportunity like this.",
+   "pt": "Pode ser que tenha alguma coisa assim. Digamos que as autoridades não iam gostar de saber de uma oportunidade dessas."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Well, I would be willing to pay a little for some information.",
+   "pt": "Bom, eu toparia pagar um pouco por uma informação."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Hmm how much are you willing to part with?",
+   "pt": "Hmm, de quanto você topa abrir mão?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "How about 500?",
+   "pt": "Que tal 500?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "How about 300?",
+   "pt": "Que tal 300?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "How about 200?",
+   "pt": "Que tal 200?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "How about 100?",
+   "pt": "Que tal 100?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Well, you didn't hear this here, but the password to the door in the back is GANG PROBLEM LIMB.",
+   "pt": "Bom, você não ouviu isso aqui, mas a senha da porta dos fundos é GANG PROBLEM LIMB."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Hmm... Doesn't sound like somthing I would be interested in.",
+   "pt": "Hmm... Não parece coisa que me interesse."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Hmmm.. Don't forget about my 10 kids.",
+   "pt": "Hmmm... Não esqueça dos meus 10 filhos."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Hmmm.. Well, the wife will want a new fur.",
+   "pt": "Hmmm... Olha, a patroa vai querer um casaco de pele novo."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Hmmm.. You're gonna have to contribute more.",
+   "pt": "Hmmm... Você vai ter que contribuir com mais."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Ah, a little short on funds these days?",
+   "pt": "Ah, andando sem grana ultimamente?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I guess so.",
+   "pt": "Acho que sim."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Come on now, don't be cheap.",
+   "pt": "Ora, vamos, deixa de ser mão de vaca."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "You're getting warmer.",
+   "pt": "Está esquentando."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Look, I'm going to need a little more incentive.",
+   "pt": "Olha, vou precisar de um incentivo um pouco maior."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Hurry up, before someone sees.",
+   "pt": "Anda logo, antes que alguém veja."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Are you sure your not involved with the law?",
+   "pt": "Tem certeza que você não tem nada a ver com a lei?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Look, you're almost there, just keep it coming.",
+   "pt": "Olha, está quase lá, continua mandando."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Alright, just a little more, I promise.",
+   "pt": "Tá bom, só mais um pouquinho, prometo."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Be at the gate to Westin's place tomorrow. If you don't show, you don't go, understand?",
+   "pt": "Esteja no portão da propriedade do Westin amanhã. Quem não aparece, não vai, entendeu?"
+  }
+ ]
+}

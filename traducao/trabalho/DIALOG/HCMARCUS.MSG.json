@@ -1,0 +1,2308 @@
+{
+ "arquivo": "DIALOG/HCMARCUS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a burly old mutant.",
+   "pt": "Você vê um mutante velho e parrudo."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Marcus the Mutant, sheriff of Broken Hills.",
+   "pt": "Você vê Marcus, o Mutante, xerife de Broken Hills."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a burly old mutant with a weary cast to his face. He still looks vigorous and tough.",
+   "pt": "Você vê um mutante velho e parrudo, com ar cansado no rosto. Ele ainda parece vigoroso e durão."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "mcs1a",
+   "en": "Well, what the hell. I haven’t seen one of those outfits for a long, long time. Takes me back.",
+   "pt": "Ora, mas que diabo. Faz muito, muito tempo que eu não vejo uma roupa dessas. Me traz lembranças."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "mcs1b",
+   "en": "What do you want, human?",
+   "pt": "O que você quer, humano?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "mcs1c",
+   "en": "Something else you wanted?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uggie.",
+   "pt": "Fei."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What’s the story with this place?",
+   "pt": "Qual é a história deste lugar?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Why aren’t you mutants attacking me?",
+   "pt": "Por que vocês, mutantes, não estão me atacando?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What’s the news?",
+   "pt": "Quais são as novidades?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I have something I wanted to tell you.",
+   "pt": "Tenho uma coisa para contar."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You wanna travel with me?",
+   "pt": "Quer viajar comigo?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "mcs3",
+   "en": "Yeah, I’m a ugly mutant. I also run this place. You got a problem with that?",
+   "pt": "É, eu sou um mutante feio. Também mando neste lugar. Algum problema com isso?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Uh!",
+   "pt": "Ã-hã!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Nuh.",
+   "pt": "Nã."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "mcs4",
+   "en": "You wanna fight me?",
+   "pt": "Quer brigar comigo?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Uh!",
+   "pt": "Ã-hã!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Nuh.",
+   "pt": "Nã."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "mcs5",
+   "en": "Take your best shot, human.",
+   "pt": "Manda o seu melhor golpe, humano."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "mcs6a",
+   "en": "Good.",
+   "pt": "Ótimo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "mcs6b",
+   "en": "Keep your nose clean and you won’t get into trouble.",
+   "pt": "Fica na linha que você não arruma encrenca."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Uh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "mcs7",
+   "en": "I’m Marcus. Helped build the place. Now I’m sheriff.",
+   "pt": "Meu nome é Marcus. Ajudei a construir o lugar. Agora sou o xerife."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You helped build this place? That must have been a long time ago…",
+   "pt": "Você ajudou a construir este lugar? Isso deve ter sido há muito tempo..."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Bullshit. How could you have been around that long?",
+   "pt": "Papo furado. Como você poderia estar vivo há tanto tempo?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "mcs8",
+   "en": "Long story. Want it short or the whole thing?",
+   "pt": "É uma longa história. Quer a versão curta ou a história toda?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Give me the short version.",
+   "pt": "Quero a versão curta."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Hell, I’m not too busy. Let’s hear it all.",
+   "pt": "Ora, não tenho tanta pressa. Quero ouvir tudo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Neither. I have more questions.",
+   "pt": "Nenhuma das duas. Tenho outras perguntas."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Neither. See ya.",
+   "pt": "Nenhuma das duas. Até."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "mcs9",
+   "en": "Right. Me and a human named Jacob built this place around that old bank about 60 years ago. Anyone’s welcome here, long as they keep the peace.",
+   "pt": "Certo. Eu e um humano chamado Jacob construímos este lugar em volta daquele banco velho, faz uns sessenta anos. Qualquer um é bem-vindo aqui, desde que não perturbe a paz."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Great. I have more questions.",
+   "pt": "Ótimo. Tenho outras perguntas."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Fair enough. Bye.",
+   "pt": "Muito justo. Tchau."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "mcs10",
+   "en": "Right...After the Master and the vats were destroyed, I wandered a bit. No place to go. One day got attacked by this fool wearin’ power armor.",
+   "pt": "Certo... Depois que o Mestre e os Tanques foram destruídos, eu andei por aí um tempo. Não tinha pra onde ir. Um dia, um idiota de Armadura Potente me atacou."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Really?",
+   "pt": "Sério?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "mcs11",
+   "en": "That was Jacob, from the Brotherhood of Steel. He’d sworn some oath to destroy muties. We tussled for a while – probably a day or two. After a while, we just started laughing. What was the point?",
+   "pt": "Era o Jacob, da Irmandade do Aço. Tinha feito um juramento qualquer de acabar com os mutantes. A gente se atracou por um bom tempo, acho que um dia ou dois. Até que a gente simplesmente começou a rir. Qual era o sentido daquilo?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Then what?",
+   "pt": "E depois?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "mcs12",
+   "en": "We became friends. Headed off together. Then other people started following us. Guess they figured if they weren’t safe with a mutie and a Steel Knight, safe just wasn’t going to happen. ",
+   "pt": "Viramos amigos. Pegamos a estrada juntos. Aí outras pessoas começaram a seguir a gente. Acho que pensaram que, se não ficassem em segurança com um mutante e um Cavaleiro do Aço, não iam ficar seguras nunca. "
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "So you set up here. Why?",
+   "pt": "Então vocês se instalaram aqui. Por quê?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "mcs13",
+   "en": "Uranium mine. I knew there was one around from old maps. Now anybody’s welcome here – ‘long as they act right. Others might not think much of us, but nobody’s more free than we are. There ya go.",
+   "pt": "Mina de urânio. Eu sabia, por uns mapas antigos, que tinha uma por aqui. Hoje qualquer um é bem-vindo, desde que se comporte. Os outros podem não dar muita coisa por nós, mas ninguém é mais livre do que a gente. É isso aí."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Wait… you were friends with a guy from the Brotherhood?",
+   "pt": "Espera... você era amigo de um cara da Irmandade?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "What, you’re not killing humans anymore?",
+   "pt": "O quê, vocês não matam mais humanos?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Thanks. There I go. Bye.",
+   "pt": "Valeu. E lá vou eu. Tchau."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "mcs14",
+   "en": "Oh, what sinkhole are you from? Muties and normals made peace a long time ago.",
+   "pt": "Ah, de que buraco você saiu? Mutantes e normais fizeram as pazes faz muito tempo."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I’m from a village founded by the original Vault Dweller.",
+   "pt": "Sou de uma aldeia fundada pelo Habitante do Refúgio original."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "From a village to the north west.",
+   "pt": "De uma aldeia a noroeste."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Oh. My mistake. Well, thanks. Bye.",
+   "pt": "Ah. Engano meu. Bom, valeu. Tchau."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "mcs15a",
+   "en": "What’s news… what’s news…",
+   "pt": "Novidades... novidades..."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "mcs15b",
+   "en": "Well, gettin’ kind of worried about one of our caravan guys. Chad. He might be skimming. You up to checking him out for me?",
+   "pt": "Bom, ando meio preocupado com um dos nossos caras da caravana. O Chad. Pode ser que ele esteja desviando dinheiro. Topa investigar o sujeito pra mim?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "What’s in it for me?",
+   "pt": "O que eu ganho com isso?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Sure. I’ll do it.",
+   "pt": "Claro. Deixa comigo."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I’m a little busy.",
+   "pt": "Estou meio sem tempo."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "You have anything else?",
+   "pt": "Tem mais alguma coisa?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "mcs16",
+   "en": "My undying gratitude.  Right?",
+   "pt": "A minha gratidão eterna. Certo?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Good enough for me.",
+   "pt": "Para mim está ótimo."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "No good. I want something.",
+   "pt": "Nada feito. Quero alguma coisa em troca."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "How ‘bout more questions while I think it over.",
+   "pt": "Que tal mais umas perguntas enquanto penso no assunto?"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Let me think about it. Bye.",
+   "pt": "Vou pensar no assunto. Tchau."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "mcs17",
+   "en": "That ain’t good enough for you? Then get out.",
+   "pt": "Isso não tá bom pra você? Então cai fora."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "mcs18",
+   "en": "Got a little trouble with the mine. If you’re interested in helping fix it, go talk to Zaius, the mine foreman.",
+   "pt": "Tô com um probleminha na mina. Se quiser ajudar a resolver, vai falar com o Zaius, o capataz da mina."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Where can I find him?",
+   "pt": "Onde posso encontrar ele?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "You got anything else?",
+   "pt": "Tem mais alguma coisa?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho outras perguntas."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Maybe later. Bye.",
+   "pt": "Quem sabe mais tarde. Tchau."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "mcs19",
+   "en": "Usually at the mine. Sometimes the saloon.",
+   "pt": "Geralmente na mina. Às vezes no saloon."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Got anything else?",
+   "pt": "Tem mais alguma coisa?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho outras perguntas."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "mcs20",
+   "en": "Somebody busted two lunatics out of the jail in the Bank. Find ‘em. Tell me and I’ll stuff ‘em back in.",
+   "pt": "Alguém tirou dois lunáticos da cadeia, lá no Banco. Ache os dois. Me avise que eu soco eles lá dentro de novo."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Got anything else?",
+   "pt": "Tem mais alguma coisa?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho outras perguntas."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "mcs21",
+   "en": "What exactly do you want? Okay. We’ve got some folks missing. No idea what’s happened. Find ‘em, get $500.",
+   "pt": "O que você quer, exatamente? Tá bom. Tem um pessoal nosso desaparecido. Ninguém faz ideia do que aconteceu. Ache essa gente e leve $500."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I’ll do it for free.",
+   "pt": "Faço de graça."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "$500? Sounds good.",
+   "pt": "$500? Está ótimo."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "I don’t have time.",
+   "pt": "Não tenho tempo."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho outras perguntas."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "mcs22",
+   "en": "Great. Let me know when you’ve found something, right?",
+   "pt": "Ótimo. Me avise quando achar alguma coisa, certo?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Sure. I have more questions.",
+   "pt": "Claro. Tenho outras perguntas."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Will do. Bye.",
+   "pt": "Pode deixar. Tchau."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "mcs23",
+   "en": "Yeah? What?",
+   "pt": "É? O que foi?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "You wanted me to find those missing people. I’ve found some tunnels below the city. They might be there.",
+   "pt": "Você queria que eu achasse os desaparecidos. Descobri uns túneis debaixo da cidade. Talvez eles estejam lá."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I’ve found those missing people. They’re in tunnels beneath the city.",
+   "pt": "Achei os desaparecidos. Estão em uns túneis debaixo da cidade."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Those two escaped convicts? They’re in cahoots with Jacob and Aileen. They're hiding out around Jacob's Pharmacy.",
+   "pt": "Sabe os dois presos que fugiram? Estão mancomunados com Jacob e Aileen. Estão escondidos perto da Farmácia do Jacob."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Jacob and Aileen asked me to break two people out of jail. I think they’ve got a plan how to do it.",
+   "pt": "Jacob e Aileen me pediram para tirar duas pessoas da cadeia. Acho que eles têm um plano para fazer isso."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Jacob and Aileen want me to blow up the mine. Thought you might want to know.",
+   "pt": "Jacob e Aileen querem que eu exploda a mina. Achei que você gostaria de saber."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "A scientist from NCR wants to try an experimental chem that’ll wipe out mutants. Be careful of what you eat and drink.",
+   "pt": "Um cientista da NRC quer testar um narco experimental que vai exterminar os mutantes. Cuidado com o que você come e bebe."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Chad took $6000 from the rep in Gecko. The rep was complaining about the price… said it’d been going up.",
+   "pt": "Chad pegou $6000 do representante em Gecko. O representante estava reclamando do preço... disse que não parava de subir."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Chad kept about $1000 from the last uranium shipment for himself. He's planning on bailing outta town.",
+   "pt": "Chad ficou com uns $1000 do último carregamento de urânio. Ele está planejando se mandar da cidade."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Nothing. Forget it.",
+   "pt": "Nada. Deixa pra lá."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "mcs24",
+   "en": "Tunnels under the city? Guess it’s not that surprising with the mines around. You’ll keep looking around for those folks, right? ",
+   "pt": "Túneis debaixo da cidade? Acho que não é tão surpreendente, com as minas por perto. Você vai continuar procurando aquele pessoal, certo? "
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Right.",
+   "pt": "Certo."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "mcs25a",
+   "en": "They’re dead? Damn… I’ll tell the families myself. ",
+   "pt": "Estão mortos? Droga... Eu mesmo vou contar pras famílias. "
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "mcs25b",
+   "en": "Here’s your reward. $500. Thanks for your time.",
+   "pt": "Aqui está a sua recompensa. $500. Obrigado pelo seu tempo."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "mcs25c",
+   "en": "Oh, hey, I know you said you’d do this for free, but take this as our thanks.",
+   "pt": "Ah, ei, eu sei que você disse que ia fazer isso de graça, mas aceite isto como o nosso agradecimento."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "mcs26",
+   "en": "Right. Me and my deputies will take it from here...And, thanks. I don’t forget things like this.",
+   "pt": "Certo. Eu e os meus ajudantes cuidamos disso daqui pra frente... E obrigado. Eu não esqueço esse tipo de coisa."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "No prob. Bye.",
+   "pt": "Sem problema. Tchau."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "mcs27",
+   "en": "What is it people got against mutants? We'll be on the lookout. Thanks. The town owes you. And I never forget things like this.",
+   "pt": "O que é que esse povo tem contra mutantes? Vamos ficar de olho. Obrigado. A cidade te deve essa. E eu nunca esqueço esse tipo de coisa."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "My pleasure. Bye.",
+   "pt": "O prazer foi meu. Tchau."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "mcs28",
+   "en": "Keep your eye on him, will you? I want to catch him red-handed.",
+   "pt": "Fique de olho nele, tá bem? Quero pegar ele com a mão na massa."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "mcs29",
+   "en": "Well, in that case, we’d better be sure to stop him. Want to come along?",
+   "pt": "Bom, nesse caso, é melhor a gente dar um jeito de impedir ele. Quer vir junto?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "mcs30",
+   "en": "You want me to come along with you? Ah, what the hell, I’m too old to settle down. We goin’ now?",
+   "pt": "Você quer que eu vá com você? Ah, que se dane, tô velho demais pra sossegar. A gente vai agora?"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "No, not right now.",
+   "pt": "Não, agora não."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "mcs31",
+   "en": "Ah, there’s too much going on right now. When things calm down, then I just might.",
+   "pt": "Ah, tem coisa demais acontecendo agora. Quando a poeira baixar, aí pode ser que eu vá."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Sure. I got more questions.",
+   "pt": "Claro. Tenho outras perguntas."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "mcs32",
+   "en": "Damn right. Best friend I ever had.",
+   "pt": "Pode apostar. O melhor amigo que eu já tive."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Yeah, right, you would’ve dipped him just like everyone else.",
+   "pt": "Ah, tá, você teria mergulhado ele nos Tanques como fez com todo mundo."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "mcs33",
+   "en": "Hell, yes, I would've. What a great mutant he would’ve been.",
+   "pt": "Ora, se não teria. Que baita mutante ele ia dar."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "I don't think he'd be happy to hear you say that.",
+   "pt": "Acho que ele não ia gostar de ouvir você dizer isso."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "mcs34",
+   "en": "(laughs) We had this argument all the time. (sigh) I miss that hard-head.",
+   "pt": "[risos] A gente tinha essa discussão o tempo todo. [suspiro] Sinto falta daquele cabeça-dura."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "What about the Master’s hatred for humans?",
+   "pt": "E o ódio do Mestre pelos humanos?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "I still think it’s a rotten fate.",
+   "pt": "Ainda acho que é um destino horrível."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "mcs35",
+   "en": "You’re talking a long time ago. The world’s moved on. You want to hear ancient history?",
+   "pt": "Você tá falando de muito tempo atrás. O mundo seguiu em frente. Quer ouvir história antiga?"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Definitely.",
+   "pt": "Com certeza."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Not right now. I’d like to ask some other questions, though.",
+   "pt": "Agora não. Mas quero fazer outras perguntas."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Not right now. I’ll talk to you later.",
+   "pt": "Agora não. Falo com você depois."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "mcs36",
+   "en": "Right. Well, never really HATED humans. We just had a better way. These new governments, they think they've got all the answers.  Blah, blah. Been there, seen that, got the scars.",
+   "pt": "Certo. Olha, a gente nunca ODIOU de verdade os humanos. Só tinha um caminho melhor. Esses governos novos acham que têm todas as respostas. Blá, blá. Já passei por isso, já vi isso, e ganhei as cicatrizes."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "So what was the better way?",
+   "pt": "E qual era o caminho melhor?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "mcs37",
+   "en": "The Master wanted to elevate everyone to his level, so we wouldn’t fight each other anymore. He was convinced we wouldn’t do it by ourselves – couldn’t. We had to be forced to evolve.",
+   "pt": "O Mestre queria elevar todo mundo ao nível dele, pra gente não brigar mais uns com os outros. Ele tinha certeza de que a gente não ia fazer isso por conta própria. Não ia conseguir. A gente tinha que ser forçado a evoluir."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Do you agree?",
+   "pt": "Você concorda?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "mcs38",
+   "en": "While Jacob was alive, I thought the Master was wrong. But it seems that while some men can heed the call and rise above it all, most just run away.",
+   "pt": "Enquanto o Jacob tava vivo, eu achava que o Mestre tava errado. Mas parece que, enquanto uns conseguem atender ao chamado e se elevar acima de tudo, a maioria só foge."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "So you think the Master was right?",
+   "pt": "Então você acha que o Mestre estava certo?"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "mcs38a",
+   "en": "Jacob heard the call and embraced it. So did the Vault Dweller. But no matter how many rise above, the masses will always destroy them, right?",
+   "pt": "O Jacob ouviu o chamado e abraçou ele. O Habitante do Refúgio também. Mas não importa quantos se elevem, a massa sempre vai destruir eles, certo?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Maybe.",
+   "pt": "Talvez."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "mcs39",
+   "en": "The Master just wanted everyone to see clearly. The Vault Dweller ended that dream.",
+   "pt": "O Mestre só queria que todo mundo enxergasse com clareza. O Habitante do Refúgio acabou com esse sonho."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "Sounds like you admired and hated the Vault Dweller at the same time.",
+   "pt": "Parece que você admirava e odiava o Habitante do Refúgio ao mesmo tempo."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "You were a human. How can you justify what the Master did to you?",
+   "pt": "Você era humano. Como pode justificar o que o Mestre fez com você?"
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "So you think the Master’s plan was right?",
+   "pt": "Então você acha que o plano do Mestre estava certo?"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "I’m descended from the original Vault Dweller, you know.",
+   "pt": "Eu descendo do Habitante do Refúgio original, sabia?"
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "mcs40",
+   "en": "You’re right. If all humans fought for what they believed in like that, we wouldn’t have needed the Master’s plan in the first place.",
+   "pt": "Você tem razão. Se todos os humanos lutassem desse jeito por aquilo em que acreditam, a gente nem teria precisado do plano do Mestre."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "The Master wanted to enslave humanity!",
+   "pt": "O Mestre queria escravizar a humanidade!"
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "Interesting spin. I gotta go.",
+   "pt": "Jeito interessante de ver as coisas. Preciso ir."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "mcs41",
+   "en": "Don't forget, I knew the folks involved. They were the best humanity had to offer. Your people are going to tell the story a different way, right?",
+   "pt": "Não se esqueça, eu conheci os envolvidos. Eles eram o melhor que a humanidade tinha pra oferecer. O seu povo vai contar a história de outro jeito, certo?"
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "Err… maybe. Umm, I have more questions.",
+   "pt": "Ahn... talvez. Hum, tenho outras perguntas."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "Wrong!",
+   "pt": "Errado!"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "mcs42",
+   "en": "The \"original Vault Dweller\"? You mean the one who killed the Master and destroyed the vats?",
+   "pt": "O \"Habitante do Refúgio original\"? Você tá falando de quem matou o Mestre e destruiu os Tanques?"
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "Ummm… yes.",
+   "pt": "Hum... sim."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "Damn right. Gonna do something about it, mutie?",
+   "pt": "Isso mesmo. Vai fazer alguma coisa a respeito, seu mutante?"
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "Nooo… this is someone else. I don’t know what you’re talking about.",
+   "pt": "Nããão... é outra pessoa. Não sei do que você está falando."
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "mcs43",
+   "en": "Not a problem. Like I said, that was a long time ago.",
+   "pt": "Sem problema. Como eu disse, isso foi há muito tempo."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "I’m not afraid of you.",
+   "pt": "Não tenho medo de você."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "Why did you hate humans back then?",
+   "pt": "Por que vocês odiavam os humanos naquela época?"
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "mcs44",
+   "en": "No reason to be, unless you cross me or someone in my town. Be civilized, that’s all I ask.",
+   "pt": "Nem tem motivo pra ter, a não ser que você se meta comigo ou com alguém da minha cidade. Aja como gente civilizada, é só o que eu peço."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "I’ll keep it in mind. I have more questions.",
+   "pt": "Vou me lembrar disso. Tenho outras perguntas."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "I’ll keep it in mind. Bye.",
+   "pt": "Vou me lembrar disso. Tchau."
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "mcs45",
+   "en": "Lemme make this clear: Nothing’s going to happen here unless you start it. Just stay civilized while you’re in my town.",
+   "pt": "Vou deixar bem claro: nada vai acontecer aqui, a não ser que você comece. É só se comportar como gente civilizada enquanto estiver na minha cidade."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "Yeah, right. I have more questions.",
+   "pt": "Ah, tá. Tenho outras perguntas."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "Yeah, right. Bye.",
+   "pt": "Ah, tá. Tchau."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "mcs46",
+   "en": "My memories of being a human aren't as clear as they once were, but I remember pettiness, hatred, jealousy... I prefer being a mutant.",
+   "pt": "Minhas lembranças de quando eu era humano já não são tão claras como antes, mas eu lembro da mesquinharia, do ódio, da inveja... Prefiro ser mutante."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "So you think the Master’s plan was right?",
+   "pt": "Então você acha que o plano do Mestre estava certo?"
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "Huh. You’re a lot uglier this way. Bye.",
+   "pt": "Hã. Assim você é bem mais feio. Tchau."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "Then you’re fine. Bye.",
+   "pt": "Então para você está tudo certo. Tchau."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "mcs47",
+   "en": "It was flawed. We should have only taken the best. Look around. Most mutants didn't have the mind or will to withstand the strain. (sigh) If only we had chosen better…",
+   "pt": "Tinha falhas. A gente devia ter pegado só os melhores. Olha em volta. A maioria dos mutantes não tinha cabeça nem força de vontade pra aguentar o tranco. [suspiro] Se a gente tivesse escolhido melhor..."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "So you would have dipped Jacob? Or the Vault Dweller?",
+   "pt": "Então você teria mergulhado o Jacob? Ou o Habitante do Refúgio?"
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "Yeah, that’s a tragedy. Well, see ya later!",
+   "pt": "É, uma tragédia. Bom, até mais!"
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "mcs48",
+   "en": "You ever get back there, tell them the war’s over. It's been over a long time.",
+   "pt": "Se um dia você voltar pra lá, diga a eles que a guerra acabou. Já acabou faz muito tempo."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "Ummm. Okay. I have more questions.",
+   "pt": "Hum. Está bem. Tenho outras perguntas."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "Sure thing. Bye.",
+   "pt": "Pode deixar. Tchau."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "mcs49alt",
+   "en": "Thanks for your help. Could’ve been trouble. We took their weapons cache and disabled their bombs.",
+   "pt": "Obrigado pela ajuda. Podia ter dado encrenca. A gente pegou o estoque de armas deles e desarmou as bombas."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "Great! I have some questions...",
+   "pt": "Ótimo! Tenho umas perguntas..."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "Hey, I found something out.",
+   "pt": "Ei, descobri uma coisa."
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "Didn’t learn anything.",
+   "pt": "Não descobri nada."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "mcs103a",
+   "en": "Too many people. I’ve done my traveling with a horde.",
+   "pt": "É gente demais. Já viajei o que tinha que viajar no meio de uma horda."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "mcs103b",
+   "en": "I thought you were one of the good ones. I ain’t coming with you.",
+   "pt": "Achei que você fosse gente boa. Não vou com você."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "mcs103c",
+   "en": "I’m not coming with you right now. Sorry. [He looks you up and down distastefully.]",
+   "pt": "Não vou com você agora. Sinto muito. [Ele te olha de cima a baixo com desgosto.]"
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "All right. ",
+   "pt": "Tudo bem. "
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "That scares the living crap outta me.",
+   "pt": "Isso me deixa cagando de medo."
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "",
+   "en": "Ain’t much in the wasteland frightens me… that does.",
+   "pt": "Pouca coisa nos Ermos me assusta... isso assusta."
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "You must be as stupid as you look if you’re gonna fight me.",
+   "pt": "Se vai brigar comigo, você deve ser tão burro quanto parece."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "Kickin’ some ass… again.",
+   "pt": "Chutando uns traseiros... de novo."
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "It’s almost too easy.",
+   "pt": "Está quase fácil demais."
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "Don’t you have some friends who can help ya even this out?",
+   "pt": "Você não tem uns amigos para ajudar a equilibrar as coisas?"
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "Had enough?",
+   "pt": "Já chega?"
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "",
+   "en": "Got it. Just so you know.",
+   "pt": "Entendi. Só pra você saber."
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "",
+   "en": "Humph. Something wasn’t right.",
+   "pt": "Humpf. Tinha alguma coisa errada."
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "mcs109",
+   "en": "You want me back now?",
+   "pt": "Me quer de volta agora?"
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Está bem."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "Not  just yet. Goodbye.",
+   "pt": "Ainda não. Adeus."
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "mcs110",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "",
+   "en": "How are you feeling?",
+   "pt": "Como você está se sentindo?"
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "",
+   "en": "Heal yourself.",
+   "pt": "Trate dos seus ferimentos."
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "",
+   "en": "I need you to wait here until I come back.",
+   "pt": "Preciso que você espere aqui até eu voltar."
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "",
+   "en": "That’s it for now.",
+   "pt": "Por enquanto é só."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "mcs111a",
+   "en": "I’m all set.",
+   "pt": "Tô pronto."
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "mcs111b",
+   "en": "Got nothing that’ll slow us down.",
+   "pt": "Não tenho nada que vá atrasar a gente."
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "mcs111c",
+   "en": "You got anything to help?",
+   "pt": "Tem alguma coisa aí que ajude?"
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "mcs111d",
+   "en": "Maybe you should have a look at this.",
+   "pt": "Talvez você deva dar uma olhada nisto."
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "",
+   "en": "Use your skills to heal yourself.",
+   "pt": "Use suas perícias para se curar."
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "",
+   "en": "OK",
+   "pt": "OK"
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "mcs160",
+   "en": "I'll just stay here and tighten the vises on my shoulder.",
+   "pt": "Vou só ficar aqui apertando as presilhas do meu ombro."
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "",
+   "en": "OK",
+   "pt": "OK"
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "",
+   "en": "North.",
+   "pt": "Norte."
+  },
+  {
+   "i": 208,
+   "n": 308,
+   "som": "",
+   "en": "Northwest.",
+   "pt": "Noroeste."
+  },
+  {
+   "i": 209,
+   "n": 309,
+   "som": "",
+   "en": "West.",
+   "pt": "Oeste."
+  },
+  {
+   "i": 210,
+   "n": 310,
+   "som": "",
+   "en": "Southwest.",
+   "pt": "Sudoeste."
+  },
+  {
+   "i": 211,
+   "n": 311,
+   "som": "",
+   "en": "South.",
+   "pt": "Sul."
+  },
+  {
+   "i": 212,
+   "n": 312,
+   "som": "",
+   "en": "Southeast.",
+   "pt": "Sudeste."
+  },
+  {
+   "i": 213,
+   "n": 313,
+   "som": "",
+   "en": "East.",
+   "pt": "Leste."
+  },
+  {
+   "i": 214,
+   "n": 314,
+   "som": "",
+   "en": "Northeast.",
+   "pt": "Nordeste."
+  },
+  {
+   "i": 215,
+   "n": 315,
+   "som": "",
+   "en": "Don’t ask me. I don’t know. ",
+   "pt": "Não pergunte para mim. Não sei. "
+  },
+  {
+   "i": 216,
+   "n": 316,
+   "som": "",
+   "en": "Yep.",
+   "pt": "É."
+  },
+  {
+   "i": 217,
+   "n": 317,
+   "som": "",
+   "en": "Right.",
+   "pt": "Certo."
+  },
+  {
+   "i": 218,
+   "n": 318,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 219,
+   "n": 319,
+   "som": "",
+   "en": "Why’re you talking to me like this?",
+   "pt": "Por que está falando assim comigo?"
+  },
+  {
+   "i": 220,
+   "n": 320,
+   "som": "",
+   "en": "Not very nice.",
+   "pt": "Não é muito legal."
+  },
+  {
+   "i": 221,
+   "n": 321,
+   "som": "",
+   "en": "Thanks. ",
+   "pt": "Valeu. "
+  },
+  {
+   "i": 222,
+   "n": 322,
+   "som": "",
+   "en": "This is good.",
+   "pt": "Isso é bom."
+  },
+  {
+   "i": 223,
+   "n": 323,
+   "som": "",
+   "en": "This ain’t good.",
+   "pt": "Isso não é nada bom."
+  },
+  {
+   "i": 224,
+   "n": 324,
+   "som": "",
+   "en": "I like this. A lot. ",
+   "pt": "Gostei disso. Muito. "
+  },
+  {
+   "i": 225,
+   "n": 325,
+   "som": "",
+   "en": "I have a bad feeling about this.",
+   "pt": "Estou com um mau pressentimento."
+  },
+  {
+   "i": 226,
+   "n": 326,
+   "som": "",
+   "en": "These people are nuts.",
+   "pt": "Esse povo é pirado."
+  },
+  {
+   "i": 227,
+   "n": 327,
+   "som": "",
+   "en": "Didn’t learn anything.",
+   "pt": "Não descobri nada."
+  },
+  {
+   "i": 228,
+   "n": 328,
+   "som": "",
+   "en": "Learned something.",
+   "pt": "Descobri uma coisa."
+  },
+  {
+   "i": 229,
+   "n": 329,
+   "som": "",
+   "en": "Is anyone here sane?",
+   "pt": "Tem alguém são por aqui?"
+  },
+  {
+   "i": 230,
+   "n": 330,
+   "som": "",
+   "en": "Gotta be another way.",
+   "pt": "Tem que haver outro jeito."
+  },
+  {
+   "i": 231,
+   "n": 331,
+   "som": "",
+   "en": "Follow me.",
+   "pt": "Venha comigo."
+  },
+  {
+   "i": 232,
+   "n": 332,
+   "som": "",
+   "en": "Try this.",
+   "pt": "Tente isto."
+  },
+  {
+   "i": 233,
+   "n": 333,
+   "som": "",
+   "en": "Come here.",
+   "pt": "Venha cá."
+  },
+  {
+   "i": 234,
+   "n": 334,
+   "som": "",
+   "en": "Found something you might want to see.",
+   "pt": "Achei uma coisa que você talvez queira ver."
+  },
+  {
+   "i": 235,
+   "n": 335,
+   "som": "",
+   "en": "Far as I can tell, it’s safe to camp here.",
+   "pt": "Até onde dá para ver, é seguro acampar aqui."
+  },
+  {
+   "i": 236,
+   "n": 336,
+   "som": "",
+   "en": "Ain’t safe to camp here.",
+   "pt": "Não é seguro acampar aqui."
+  },
+  {
+   "i": 237,
+   "n": 337,
+   "som": "",
+   "en": "We can rest here.",
+   "pt": "Podemos descansar aqui."
+  },
+  {
+   "i": 238,
+   "n": 338,
+   "som": "",
+   "en": "I got lucky.",
+   "pt": "Dei sorte."
+  },
+  {
+   "i": 239,
+   "n": 339,
+   "som": "",
+   "en": "Fix this, would you?",
+   "pt": "Conserte isto, pode ser?"
+  },
+  {
+   "i": 240,
+   "n": 340,
+   "som": "",
+   "en": "Turn this on.",
+   "pt": "Ligue isto."
+  },
+  {
+   "i": 241,
+   "n": 341,
+   "som": "",
+   "en": "This thing needs to be unlocked.",
+   "pt": "Este troço precisa ser destrancado."
+  },
+  {
+   "i": 242,
+   "n": 342,
+   "som": "",
+   "en": "You gonna open this?",
+   "pt": "Vai abrir isto?"
+  },
+  {
+   "i": 243,
+   "n": 343,
+   "som": "",
+   "en": "Might want to come back here later.",
+   "pt": "Talvez seja bom voltar aqui mais tarde."
+  },
+  {
+   "i": 244,
+   "n": 344,
+   "som": "",
+   "en": "I don’t understand.",
+   "pt": "Não entendo."
+  },
+  {
+   "i": 245,
+   "n": 345,
+   "som": "",
+   "en": "I dunno.",
+   "pt": "Sei lá."
+  },
+  {
+   "i": 246,
+   "n": 346,
+   "som": "",
+   "en": "Ow.",
+   "pt": "Ai."
+  },
+  {
+   "i": 247,
+   "n": 347,
+   "som": "",
+   "en": "That really hurts.",
+   "pt": "Isso dói pra valer."
+  },
+  {
+   "i": 248,
+   "n": 348,
+   "som": "",
+   "en": "That can’t feel good…",
+   "pt": "Isso não deve ter sido nada bom..."
+  },
+  {
+   "i": 249,
+   "n": 349,
+   "som": "",
+   "en": "Uh... when you said 'I hope she doesn't get pregnant' in the Cat's Paw in New Reno,\r\n what did you mean?",
+   "pt": "Ahn... quando você disse \"tomara que ela não engravide\" no Cat's Paw, em New Reno, o que quis dizer?"
+  },
+  {
+   "i": 250,
+   "n": 350,
+   "som": "mcs113",
+   "en": "Didn't your parents explain this to you?",
+   "pt": "Os seus pais não te explicaram isso?"
+  },
+  {
+   "i": 251,
+   "n": 351,
+   "som": "",
+   "en": "No, I mean, I thought all you mutants were sterile.",
+   "pt": "Não, quer dizer, eu achava que vocês, mutantes, eram todos estéreis."
+  },
+  {
+   "i": 252,
+   "n": 352,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 253,
+   "n": 353,
+   "som": "mcs114",
+   "en": "What? Where the hell did you hear that?",
+   "pt": "O quê? Onde diabos você ouviu isso?"
+  },
+  {
+   "i": 254,
+   "n": 354,
+   "som": "",
+   "en": "So... you AREN'T sterile?",
+   "pt": "Então... você NÃO é estéril?"
+  },
+  {
+   "i": 255,
+   "n": 355,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 256,
+   "n": 356,
+   "som": "mcs116",
+   "en": "Nope. Well, not now. It takes a few years after bein' dipped to get the juices flowing again. Why?",
+   "pt": "Não. Bom, agora não. Depois do mergulho, leva uns anos pros fluidos voltarem a correr. Por quê?"
+  },
+  {
+   "i": 257,
+   "n": 357,
+   "som": "",
+   "en": "Oh. Uh. Never mind.",
+   "pt": "Ah. Hã. Deixa pra lá."
+  },
+  {
+   "i": 258,
+   "n": 360,
+   "som": "",
+   "en": "You have exposed the conspiracy against the mutants of Broken Hills.",
+   "pt": "Você revelou a conspiração contra os mutantes de Broken Hills."
+  },
+  {
+   "i": 259,
+   "n": 361,
+   "som": "",
+   "en": "Marcus agreed to join your party.",
+   "pt": "Marcus concordou em se juntar ao seu grupo."
+  },
+  {
+   "i": 260,
+   "n": 400,
+   "som": "",
+   "en": "About the missing people...",
+   "pt": "Sobre os desaparecidos..."
+  },
+  {
+   "i": 261,
+   "n": 410,
+   "som": "",
+   "en": "About Jacob and Aileen...",
+   "pt": "Sobre Jacob e Aileen..."
+  },
+  {
+   "i": 262,
+   "n": 420,
+   "som": "",
+   "en": "About Chad...",
+   "pt": "Sobre Chad..."
+  },
+  {
+   "i": 263,
+   "n": 430,
+   "som": "",
+   "en": "About the escaped convicts...",
+   "pt": "Sobre os presos que fugiram..."
+  },
+  {
+   "i": 264,
+   "n": 440,
+   "som": "",
+   "en": "About a scientist from NCR...",
+   "pt": "Sobre um cientista da NRC..."
+  },
+  {
+   "i": 265,
+   "n": 500,
+   "som": "",
+   "en": "You've got a lot of nerve showing your face here again.",
+   "pt": "Você tem muita cara de pau de aparecer aqui de novo."
+  },
+  {
+   "i": 266,
+   "n": 501,
+   "som": "",
+   "en": "Never mind. Could I ask you something?",
+   "pt": "Deixa pra lá. Posso perguntar uma coisa?"
+  },
+  {
+   "i": 267,
+   "n": 502,
+   "som": "",
+   "en": "Never mind. Bye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 268,
+   "n": 600,
+   "som": "",
+   "en": "I don't feel so good, boss.",
+   "pt": "Não estou me sentindo muito bem, chefe."
+  },
+  {
+   "i": 269,
+   "n": 601,
+   "som": "",
+   "en": "Don't do that.",
+   "pt": "Não faça isso."
+  },
+  {
+   "i": 270,
+   "n": 602,
+   "som": "",
+   "en": "Don't you think this place is a little creepy?",
+   "pt": "Você não acha este lugar meio sinistro?"
+  },
+  {
+   "i": 271,
+   "n": 603,
+   "som": "",
+   "en": "Hope you got hip waders... we're about walk into some heavy shit.",
+   "pt": "Espero que você tenha botas de cano bem alto... vamos entrar num mar de merda."
+  },
+  {
+   "i": 272,
+   "n": 604,
+   "som": "",
+   "en": "I don't much like the looks of this place.",
+   "pt": "Não estou gostando nada da cara deste lugar."
+  },
+  {
+   "i": 273,
+   "n": 605,
+   "som": "",
+   "en": "This broken bone can only grind so much before I pass out, boss.",
+   "pt": "Este osso quebrado não aguenta ranger muito mais antes de eu apagar, chefe."
+  },
+  {
+   "i": 274,
+   "n": 606,
+   "som": "",
+   "en": "Ahh, humanity.",
+   "pt": "Ahh, a humanidade."
+  },
+  {
+   "i": 275,
+   "n": 607,
+   "som": "",
+   "en": "Now this is a fine example of why the Master was right.",
+   "pt": "Taí um belo exemplo de por que o Mestre tinha razão."
+  },
+  {
+   "i": 276,
+   "n": 608,
+   "som": "",
+   "en": "And you thought mutants were diseased.",
+   "pt": "E vocês achando que os mutantes é que eram doentes."
+  },
+  {
+   "i": 277,
+   "n": 609,
+   "som": "",
+   "en": "Careful here, boss. These guys look tough.",
+   "pt": "Cuidado aqui, chefe. Esses caras parecem barra-pesada."
+  },
+  {
+   "i": 278,
+   "n": 610,
+   "som": "",
+   "en": "Man... you humans never cease to amaze me.",
+   "pt": "Cara... vocês, humanos, nunca param de me surpreender."
+  },
+  {
+   "i": 279,
+   "n": 611,
+   "som": "",
+   "en": "Hope you know where we're going...",
+   "pt": "Espero que você saiba para onde estamos indo..."
+  },
+  {
+   "i": 280,
+   "n": 612,
+   "som": "",
+   "en": "Let's kick their asses, boss.",
+   "pt": "Vamos arrebentar esses caras, chefe."
+  },
+  {
+   "i": 281,
+   "n": 613,
+   "som": "",
+   "en": "It's assholes like these that make me mad.",
+   "pt": "São uns cuzões como esses que me tiram do sério."
+  },
+  {
+   "i": 282,
+   "n": 614,
+   "som": "",
+   "en": "Ahh, home again.",
+   "pt": "Ahh, de volta ao lar."
+  },
+  {
+   "i": 283,
+   "n": 615,
+   "som": "",
+   "en": "Don't forget... I helped build this place. Be good.",
+   "pt": "Não se esqueça... ajudei a construir este lugar. Comporte-se."
+  },
+  {
+   "i": 284,
+   "n": 616,
+   "som": "",
+   "en": "Nice to see the 'ol homestead again.",
+   "pt": "É bom rever o velho lar."
+  },
+  {
+   "i": 285,
+   "n": 617,
+   "som": "",
+   "en": "I always hated this place.",
+   "pt": "Sempre odiei este lugar."
+  },
+  {
+   "i": 286,
+   "n": 618,
+   "som": "",
+   "en": "When do we leave?",
+   "pt": "Quando a gente vai embora?"
+  },
+  {
+   "i": 287,
+   "n": 619,
+   "som": "",
+   "en": "Let's get out of here.",
+   "pt": "Vamos cair fora daqui."
+  },
+  {
+   "i": 288,
+   "n": 620,
+   "som": "",
+   "en": "Don't think I'm wanted here, chief.",
+   "pt": "Acho que não me querem aqui, chefia."
+  },
+  {
+   "i": 289,
+   "n": 621,
+   "som": "",
+   "en": "So this is where it all started, eh?",
+   "pt": "Então foi aqui que tudo começou, hein?"
+  },
+  {
+   "i": 290,
+   "n": 622,
+   "som": "",
+   "en": "Let's have some healing over here, huh?",
+   "pt": "Que tal um pouco de cura por aqui, hein?"
+  },
+  {
+   "i": 291,
+   "n": 623,
+   "som": "",
+   "en": "Wanna play fetch, dog?",
+   "pt": "Quer brincar de buscar, cachorro?"
+  },
+  {
+   "i": 292,
+   "n": 624,
+   "som": "",
+   "en": "Roll over, dog! Play dead!",
+   "pt": "Rola, cachorro! Finge de morto!"
+  },
+  {
+   "i": 293,
+   "n": 625,
+   "som": "",
+   "en": "Hey dog! Sic 'em!",
+   "pt": "Ei, cachorro! Pega!"
+  },
+  {
+   "i": 294,
+   "n": 626,
+   "som": "",
+   "en": "Hey Lenny! You ever go to Broken Hills?",
+   "pt": "Ei, Lenny! Você já foi a Broken Hills?"
+  },
+  {
+   "i": 295,
+   "n": 627,
+   "som": "",
+   "en": "Lenny! Let's get somethin' to drink!",
+   "pt": "Lenny! Vamos beber alguma coisa!"
+  },
+  {
+   "i": 296,
+   "n": 628,
+   "som": "",
+   "en": "Nice to have another evolved human in the group, Lenny.",
+   "pt": "É bom ter mais um humano evoluído no grupo, Lenny."
+  },
+  {
+   "i": 297,
+   "n": 629,
+   "som": "",
+   "en": "Hey Myron! Wanna wreslte?",
+   "pt": "Ei, Myron! Quer lutar?"
+  },
+  {
+   "i": 298,
+   "n": 630,
+   "som": "",
+   "en": "Don't worry, little Myron. I'll watch out for you.",
+   "pt": "Não se preocupe, Myronzinho. Eu cuido de você."
+  },
+  {
+   "i": 299,
+   "n": 631,
+   "som": "",
+   "en": "Check out the big brain on Myron!",
+   "pt": "Olha só o cerebrão do Myron!"
+  },
+  {
+   "i": 300,
+   "n": 632,
+   "som": "",
+   "en": "Phwheew!!! Did someone just cut a muffin?",
+   "pt": "Fiuuu!!! Alguém acabou de soltar um pum?"
+  },
+  {
+   "i": 301,
+   "n": 633,
+   "som": "",
+   "en": "[whistle] Daisy, daisy... [sing]",
+   "pt": "[assobio] Daisy, daisy... [canta]"
+  },
+  {
+   "i": 302,
+   "n": 634,
+   "som": "",
+   "en": "Man, I've got one hell of a wedgie.",
+   "pt": "Cara, minha cueca entrou toda na bunda."
+  },
+  {
+   "i": 303,
+   "n": 635,
+   "som": "",
+   "en": "At my age, it's nice to slow down every once in a while.",
+   "pt": "Na minha idade, é bom ir mais devagar de vez em quando."
+  },
+  {
+   "i": 304,
+   "n": 636,
+   "som": "",
+   "en": "Just watching the clouds...",
+   "pt": "Só olhando as nuvens..."
+  },
+  {
+   "i": 305,
+   "n": 637,
+   "som": "",
+   "en": "Zzzzzzzzz.",
+   "pt": "Zzzzzzzzz."
+  },
+  {
+   "i": 306,
+   "n": 638,
+   "som": "",
+   "en": "Thanks, boss.",
+   "pt": "Valeu, chefe."
+  },
+  {
+   "i": 307,
+   "n": 639,
+   "som": "",
+   "en": "Uh... thanks, friend.",
+   "pt": "Ahn... valeu, amizade."
+  },
+  {
+   "i": 308,
+   "n": 640,
+   "som": "",
+   "en": "Err... thanks. I guess.",
+   "pt": "Hum... valeu. Eu acho."
+  },
+  {
+   "i": 309,
+   "n": 641,
+   "som": "",
+   "en": "Thanks. I was thirsty.",
+   "pt": "Valeu. Eu estava com sede."
+  },
+  {
+   "i": 310,
+   "n": 642,
+   "som": "",
+   "en": "Whoa...I feel a little funny.",
+   "pt": "Opa... Estou me sentindo meio esquisito."
+  },
+  {
+   "i": 311,
+   "n": 643,
+   "som": "",
+   "en": "I guess Francis was right about Jacob. That murderous bastard won't cause any more trouble in this town.",
+   "pt": "Acho que Francis tinha razão sobre Jacob. Aquele desgraçado assassino não vai mais causar problema nesta cidade."
+  },
+  {
+   "i": 312,
+   "n": 644,
+   "som": "",
+   "en": "You have received a scoped hunting rifle.",
+   "pt": "Você recebeu um fuzil de caça com mira telescópica."
+  },
+  {
+   "i": 313,
+   "n": 1100,
+   "som": "mcs43alt",
+   "en": "Not a problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 314,
+   "n": 3000,
+   "som": "",
+   "en": "Let's head out.",
+   "pt": "Vamos nessa."
+  },
+  {
+   "i": 315,
+   "n": 3100,
+   "som": "",
+   "en": "Forget I asked then, asshole.",
+   "pt": "Então esquece que eu perguntei, babaca."
+  },
+  {
+   "i": 316,
+   "n": 3200,
+   "som": "",
+   "en": "Never mind then. Your loss.",
+   "pt": "Então deixa pra lá. Azar o seu."
+  },
+  {
+   "i": 317,
+   "n": 3300,
+   "som": "",
+   "en": "Darn. Maybe later then.",
+   "pt": "Que pena. Quem sabe mais tarde."
+  },
+  {
+   "i": 318,
+   "n": 9999,
+   "som": "",
+   "en": "I wanted to ask you some questions...",
+   "pt": "Eu queria fazer umas perguntas..."
+  },
+  {
+   "i": 319,
+   "n": 10001,
+   "som": "",
+   "en": "Take some more stims and heal yourself.",
+   "pt": "Tome mais uns Stimpaks e se cure."
+  },
+  {
+   "i": 320,
+   "n": 10002,
+   "som": "",
+   "en": "Marcus, I need you to wait here until I come back.",
+   "pt": "Marcus, preciso que você espere aqui até eu voltar."
+  },
+  {
+   "i": 321,
+   "n": 10003,
+   "som": "",
+   "en": "Put your weapon away.",
+   "pt": "Guarde a sua arma."
+  },
+  {
+   "i": 322,
+   "n": 10004,
+   "som": "",
+   "en": "Stay close to me.",
+   "pt": "Fique perto de mim."
+  },
+  {
+   "i": 323,
+   "n": 10005,
+   "som": "",
+   "en": "Don't get too far away.",
+   "pt": "Não se afaste muito."
+  },
+  {
+   "i": 324,
+   "n": 10006,
+   "som": "",
+   "en": "We should spread out a bit.",
+   "pt": "A gente devia se espalhar um pouco."
+  },
+  {
+   "i": 325,
+   "n": 10100,
+   "som": "",
+   "en": "C'mon, Marcus. Time to head out.",
+   "pt": "Vamos, Marcus. Hora de partir."
+  },
+  {
+   "i": 326,
+   "n": 10007,
+   "som": "",
+   "en": "Let's head out then.",
+   "pt": "Então vamos nessa."
+  },
+  {
+   "i": 327,
+   "n": 20000,
+   "som": "mcs81b",
+   "en": "Right.",
+   "pt": "Certo."
+  },
+  {
+   "i": 328,
+   "n": 20001,
+   "som": "",
+   "en": "Heh. I can use just about any big gun, like rocket launchers or miniguns,\r\n and the big energy weapons. I ain't bad with my fists, and I'm a hell of a shot with grenades. I don't\r\n wear armor. They just don't make it my size.",
+   "pt": "Heh. Sei usar quase qualquer arma pesada, tipo lança-foguetes ou Miniguns, e as armas de energia grandes. Não sou ruim com os punhos, e sou bom pra cacete com granadas. Não uso armadura. Não fazem do meu tamanho."
+  }
+ ]
+}

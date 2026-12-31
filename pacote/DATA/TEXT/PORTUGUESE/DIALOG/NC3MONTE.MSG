@@ -1,0 +1,339 @@
+# 0. LOOK (WTG)
+{100}{}{Você vê o Three-Card Monte.}
+
+# 0. LOOK (WTG)
+{150}{}{Você vê um velho magricela com o rosto queimado de sol. É tão magro que parece feito de gravetos.}
+{000}{}{Você vê o Three-Card Monte. Ele sonda a rua, avista você e faz um aceno de cabeça.}
+{000}{}{Você vê o Three-Card Monte. Ele sonda a rua, avista você e faz um aceno de cabeça.}
+
+# 1. FLOAT (MONTE_BEATEN] (WTG)
+{200}{}{Não entendo como perdi...}
+{000}{}{Segue andando... o Monte não está atendendo hoje.}
+{000}{}{Será que escondi a carta errada na mão?}
+{000}{}{Como é que aquela gente tonta de tribo acertava a carta toda hora?}
+
+# 3. FLOAT [FALLOUT2 = ENCLAVE_DESTROYED] (WTG)
+{205}{}{Eeeei! Fera! Tu é de boa, tu é de boa.}
+{000}{}{::Faz um joinha para você::}
+{000}{}{::Sorri e acena com a cabeça::}
+{000}{}{Mandou bem, fera. Mandou bem.}
+
+# 4. FLOAT [NO CARDS] (WTG)
+{215}{}{Cadê as porcarias das minhas cartas? Eu ACABEI de estar com elas.}
+{000}{}{Malditos gnomos das chaves de carro, agora estão atrás das minhas cartas.}
+
+# 5. FLOAT [GENERIC] (WTG)
+{220}{}{Ô, parceiro, esquece os cassinos. Vem jogar com o Monte.}
+{000}{}{Quer tentar a sorte, parceiro? As melhores chances de New Reno! Chega mais...}
+{000}{}{Você aí, parceiro. Tem cara de sortudo, chega mais.}
+{000}{}{Alguém quer jogar? Dinheiro de graça, dinheiro de graça.}
+{000}{}{Chega mais e joga. Outro dia mesmo um cara ganhou 50 fichas de mim, moleza.}
+{000}{}{Moleza, é só achar a Rainha, a Rainha vermelha, e você ganha. Fácil assim.}
+{000}{}{Você tem alergia a dinheiro fácil? Então vem cá.}
+{000}{}{Todo mundo está ganhando hoje... quer ser a próxima pessoa?}
+{000}{}{Os cassinos depenam você, roubam até as calças... O Monte trata bem, dá uma chance justa.}
+{000}{}{Quer tentar a sorte, moça? As melhores chances de New Reno! Chega mais...}
+{000}{}{Você tem alergia a dinheiro fácil, moça? Então vem cá.}
+{000}{}{Você aí, moça. Tem cara de sortuda, chega mais.}
+{000}{}{Ô, moça, esquece os cassinos. Vem jogar com o Monte.}
+
+# 7. PLAYING CARDS GONE (WTG)
+{230}{}{O Monte não está aberto pra jogo hoje, parceiro; minhas malditas cartas sumiram.}
+
+# 8. INTRO (WTG)
+{231}{}{(O velho sorri, e a pele em volta dos olhos enruga.) Quer jogar, parceiro?}
+{000}{}{(O velho sorri, e a pele em volta dos olhos enruga.) Quer jogar, moça?}
+{000}{}{(O velho sorri, e a pele em volta dos olhos enruga.) Quer jogar, fera?}
+{000}{}{(Monte sorri, e a pele em volta dos olhos enruga.) Quer jogar, parceiro?}
+{000}{}{(Monte sorri, e a pele em volta dos olhos enruga.) Quer jogar, moça?}
+{000}{}{(Monte sorri, e a pele em volta dos olhos enruga.) Quer jogar, fera?}
+{000}{}{Three-Card Monte é o nome, e o jogo é igual ao nome. Bota 20 fichas na mesa que a gente começa.}
+{000}{}{Você trapacêro. Você não jogá limpo}
+{000}{}{Tá bom toma ficha eu não sei quanto é 20 entoces toma um punhado}
+{000}{}{Ahn, eu fico honrado mas eu não qué começá agora... tchauuuu}
+{000}{}{Sair cambaleando}
+{000}{}{Não vou jogar com um trapaceiro como você.}
+{000}{}{Ahn, começar o quê?}
+{000}{}{Conheço o jogo. Toma 20 fichas. Vamos jogar.}
+{000}{}{Three-Card Monte, é? Você põe três cartas viradas pra baixo, embaralha, e eu escolho uma. Se for a certa, e não vai ser, porque você a escondeu na mão enquanto embaralhava, eu ganho. Não, valeu, parceiro.}
+{000}{}{Three-Card Monte, é? Você põe três cartas viradas pra baixo, embaralha, e eu escolho uma. Se for a certa, e não vai ser, porque você a escondeu na mão enquanto embaralhava, eu ganho. Não, valeu, parceiro.}
+{000}{}{Hoje não, valeu.}
+
+# 9. UH, GET DOWN TO WHAT? (8)
+{250}{}{Começar o quê? O jogo, claro!}
+{000}{}{Olha... (mostra três cartas) ...uma delas é uma rainha. Eu viro todas pra baixo, embaralho, e você escolhe qual é a rainha. Se acertar, ganha.}
+{000}{}{Simples assim, parceiro.}
+{000}{}{Simples assim, moça.}
+{000}{}{Não vou jogar com um trapaceiro como você.}
+{000}{}{Pode explicar as regras de novo?}
+{000}{}{Parece bem simples. Vamos jogar. Toma 20 fichas.}
+{000}{}{Hoje não, valeu.}
+
+# 10.  PLAYING, BASIC CHEATING (8, 9, 11)
+{260}{}{(Você entrega o dinheiro. Monte faz que sim, mostra as cartas, depois bate elas no chão e embaralha por alguns segundos.)}
+{000}{}{Então... qual é a rainha, parceiro?}
+{000}{}{Então... qual é a rainha, moça?}
+{000}{}{(Você acha que é a da esquerda.)}
+{000}{}{(Você acha que é a do meio.)}
+{000}{}{(Você acha que é a da direita.)}
+{000}{}{(Você não sabe. As cartas se mexeram rápido demais.)}
+{000}{}{Esquerdinha da sorte}
+{000}{}{Meiuquinha da estrada}
+{000}{}{Direitinha apertadinha}
+{000}{}{A da esquerda.}
+{000}{}{A da direita.}
+{000}{}{A do meio.}
+
+# 11.  PLAYING, LOST (10, 12, 15)
+{280}{}{(Monte vira a carta. É o dois de espadas.)}
+{000}{}{Foi mal, parceiro, não foi desta vez, mas passou PERTO.}
+{000}{}{Foi mal, moça, não foi desta vez, mas passou PERTO.}
+{000}{}{Mas você leva jeito, viu. Quer tentar de novo?}
+{000}{}{Você trapacêro. Você não jogá limpo}
+{000}{}{Tá bom toma ficha eu não sei quanto é 20 entoces toma um punhado}
+{000}{}{Nã-nã Eu não GOSTÁ de jogo TCHAAAU}
+{000}{}{Não vou jogar com um trapaceiro como você.}
+{000}{}{Claro. Toma 20 fichas.}
+{000}{}{Não, valeu.}
+
+# 12.  PLAYING, NOTICE MONTE CHEATING (8, 9, 11, 14)
+{300}{}{(Você entrega o dinheiro. Monte faz que sim, mostra as cartas e as coloca no chão. Enquanto faz isso, esconde uma carta na mão, tão rápido que você quase não vê. Depois embaralha por alguns segundos.)}
+{000}{}{Então... qual é a rainha, parceiro?}
+{000}{}{Então... qual é a rainha, moça?}
+{000}{}{Você botá na manguinha você não jogá limpo}
+{000}{}{Esquerdinha da sorte}
+{000}{}{Meiuquinha da estrada}
+{000}{}{Direitinha apertadinha}
+{000}{}{Seu maldito TRAPACEIRO. Vi você esconder a carta na mão. Devolve meu dinheiro antes que eu mate você aqui no meio da rua.}
+{000}{}{A que está na sua manga.}
+{000}{}{A da esquerda.}
+{000}{}{A da direita.}
+{000}{}{A do meio.}
+
+# 13. YOU GODDAMN CHEATER . . . (8, 9, 11, 12, 15)
+{320}{}{O QUE foi que você disse, parceiro?}
+{000}{}{O QUE foi que você disse, moça?}
+{000}{}{Está me acusando de trapacear?}
+{000}{}{Nã-não. Eu SABÊ que você trapacêa}
+{000}{}{Nã-nã! Nã-nã! Num fica bravo. Eu indo.}
+{000}{}{Sim.}
+{000}{}{Dane-se. Fica com o dinheiro, tô fora.}
+
+# 14. YES (13)
+{330}{}{Olha, não tenho tempo pra mau perdedor. Você paga, você arrisca. Se quer JOGAR, tudo bem, mas se só vai choramingar quando perder, então some!}
+{000}{}{EU QUEBRÁ VOCÊ}
+{000}{}{Nã-nã! Nã-nã! Num fica bravo. Eu indo.}
+{000}{}{Já chega. Você já era.}
+{000}{}{Tá bom, tá bom. Foi mal. Toma 20 fichas. Vamos jogar de novo.}
+{000}{}{Vai se danar. Fica com o dinheiro, tô fora.}
+
+# 15. PLAYING, SWITCH BUT NOT COMPLETE, MONTE CHEATING (8, 9)
+{340}{}{(Você entrega o dinheiro. Monte faz que sim, bate as cartas no chão e embaralha por alguns segundos.)}
+{000}{}{Então... qual é a rainha, parceiro?}
+{000}{}{Então... qual é a rainha, moça?}
+{000}{}{(Monte está usando o baralho normal! Você precisa roubar o outro baralho dele para completar a troca.)}
+{000}{}{Você botá na manguinha você não jogá limpo}
+{000}{}{Ahn... Esquerdinha da sorte}
+{000}{}{Ahn... Meiuquinha da estrada}
+{000}{}{Ahn... Direitinha apertadinha}
+{000}{}{Seu maldito TRAPACEIRO. Vi você esconder a carta na mão. Devolve meu dinheiro antes que eu mate você aqui no meio da rua.}
+{000}{}{A que está na sua manga.}
+{000}{}{Ahn, a da esquerda.}
+{000}{}{Ahn, a da direita.}
+{000}{}{Ahn, a do meio.}
+
+# 16. PLAYING, CHEATED MONTE (8, 9, 17)
+{360}{}{(Você entrega o dinheiro. Monte faz que sim, mostra as cartas, depois bate elas no chão e embaralha por alguns segundos.)}
+{000}{}{(Você entrega o dinheiro. Monte parece desconfortável.) Ahn... tá bom... (Monte põe as cartas no chão e embaralha.)}
+{000}{}{Então... qual é a rainha, parceiro?}
+{000}{}{Então... qual é a rainha, moça?}
+{000}{}{(Monte está usando o baralho marcado. Qualquer escolha está certa.)}
+{000}{}{Esquerdinha! Esquerdinha!}
+{000}{}{Direitinha! Direitinha!}
+{000}{}{Meinho! Meinho!}
+{000}{}{Ah, sei lá... a da esquerda.}
+{000}{}{Hmmmm... talvez a da direita?}
+{000}{}{Puxa, não tenho certeza... acho que é a do meio.}
+
+# 17. PLAYING, WON (16)
+{375}{}{(Monte vira a carta. É a rainha de copas. Ele parece paralisado de choque.) Ahn...? Heh. Eh...}
+{000}{}{acho que você ganhou, parceiro.}
+{000}{}{acho que você ganhou, moça.}
+{000}{}{(Ele entrega o dinheiro de má vontade.)}
+{000}{}{De novo! De novo!}
+{000}{}{Valeu eu indo agora}
+{000}{}{E aí, vamos jogar de novo ou o quê? Vamos, Monte. Estou só ESQUENTANDO.}
+{000}{}{Bom, valeu, Monte. A gente se vê.}
+
+# 18. PLAYING, DON'T HAVE ANY MORE CASH (16)
+{385}{}{(Monte vira a carta. É a rainha de copas. Ele parece chocado.) Ahn...? Heh... ahn...}
+{000}{}{acho que você ganhou, parceiro.}
+{000}{}{acho que você ganhou, moça.}
+{000}{}{Mas isso me deixou liso... (Olha para você sem ânimo) Posso fazer mais alguma coisa por você?}
+{000}{}{Nadica. Eu só queria um XP a mais. Tchau. Tchau.}
+{000}{}{O que você TEM?}
+{000}{}{Por que não me dá umas informações?}
+{000}{}{Esquece, Monte. Por hoje ficamos quites.}
+
+# 19. WHAT HAVE YOU *GOT?* (18)
+{400}{}{(Parece sofrer.) Eh... bom, eu tenho uma coisa... mas vale MUITO mais do que você ganhou... mesmo assim...}
+{000}{}{E aí? O que é?}
+{000}{}{Se isso vale mais pra você do que morrer em Golgotha por ter dado calote numa dívida, problema seu. Se eu fosse você, pensava nisso.}
+
+# 20. WHY DON'T YOU GIVE ME SOME INFO? (18, 44)
+{405}{}{Eh... hmnnn... depende do que você quer saber.}
+{000}{}{Sabe quem apagou o filho do Wright? Fez ele ter uma overdose de Jet?}
+{000}{}{Sabe onde posso achar um cara chamado Pretty Boy Lloyd?}
+{000}{}{Sabe onde está o meu carro, Monte?}
+{000}{}{Tem alguma coisa que acha que eu deveria saber?}
+{000}{}{Deixa pra lá, Monte. Estamos quites. A gente se vê.}
+
+# 21. O.D. ON JET (20)
+{415}{}{Eh... bom... olha, você não ouviu de mim, mas eu apostaria no Renesco, aquele babaca que toca a farmácia do lado oeste. Não sei com certeza se ele vendeu PRO garoto, mas sabe de alguma coisa. É só isso que vou dizer.}
+{000}{}{Tudo bem então, Monte. Estamos quites.}
+
+# 22. PRETTY BOY (20)
+{420}{}{Eh... bom... (parece travar uma luta interna) ...olha, você não ouviu de mim, mas no seu lugar eu dava uma olhada no porão do Desperado.}
+{000}{}{Tudo bem então, Monte. Estamos quites.}
+
+# 23. KNOW WHERE MY CAR IS? (20)
+{425}{}{(Aperta os olhos e se inclina) Eu perguntaria ao velho Jules, na entrada da cidade. Nada passa por ele... e se PASSOU, é porque ele tinha o dedo nisso, sacou?}
+{000}{}{Tudo bem então, Monte. Estamos quites.}
+
+# 24. GOT ANYTHING YOU THINK I SHOULD KNOW? (20)
+{430}{}{Bom... sabe aquele tal de Eldridge que toca a New Reno Arms? Ele diz que faz melhorias em armas, mas nunca o vejo trabalhando. Talvez valha a pena dar uma olhada na loja dele... mas você não ouviu de mim.}
+{000}{}{Tudo bem então, Monte. Estamos quites.}
+
+# 25. MONTE_BEATEN (WTG)
+{435}{}{(Monte franze a testa ao ver você.) Olha, não vou fazer jogo nenhum hoje, tá? Vaza.}
+{000}{}{Posso comprar aquela carta que você me mostrou antes?}
+{000}{}{Eu queria umas informações...}
+{000}{}{Tá bom, Monte. Vou embora... por enquanto.}
+
+# 26.  CAN I BUY THAT CARD? (25, 27)
+{440}{}{Não. Não largo isso. Ponto final. É uma relíquia pré-guerra AUTÊNTICA... um pedacinho de história. De JEITO nenhum.}
+{000}{}{Vai me fazer OUTRA oferta? Olha, eu já falei que não vendo.}
+{000}{}{Que tal mil fichas? Estou com elas aqui. São suas em troca da carta.}
+{000}{}{Nem por 750 fichas?}
+{000}{}{Que tal 500 fichas?}
+{000}{}{250 fichas está bom?}
+{000}{}{Tá bom. Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 27.  NOPE. (26)
+{450}{}{É surdez? Essa quantia nem chega a me interessar.}
+{000}{}{E se eu sugerir outra quantia...?}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 28.  OKAY. (26)
+{460}{}{Bom, não é TÃO preciosa assim pra mim. É sua, parceiro. (Ele olha para a direita e para a esquerda, se abaixa e tira a bota. Torce o salto e puxa uma carta de baralho de dentro.) Aqui está. Cuida bem dela.}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Valeu, Monte. Sempre um prazer.}
+
+# 29.  WHY DON'T YOU GIVE ME SOME INFO? (25, 26, 27, 28, 30, 31, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43)
+{465}{}{(Franze a testa) Se vou falar, depende do que você quer saber. E não vai sair barato.}
+{000}{}{Sabe quem apagou o filho do Wright? Fez ele ter uma overdose de Jet?}
+{000}{}{Sabe onde posso achar um cara chamado Pretty Boy Lloyd?}
+{000}{}{Sabe onde está o meu carro, Monte?}
+{000}{}{Tem alguma coisa que acha que eu deveria saber?}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 30.  O.D. ON JET, BUYING INFO (29, 31, 42)
+{475}{}{Nem que me mandem pra Golgotha eu TOCO nesse assunto. Se manda.}
+{000}{}{Olha, esse assunto é só problema. Deixa quieto, tá?}
+{000}{}{Vai me fazer outra oferta? Olha, eu já falei que NÃO vou falar disso.}
+{000}{}{Mil fichas mudam sua opinião? Estou com elas aqui.}
+{000}{}{Nem por 750 fichas?}
+{000}{}{Que tal 500 fichas?}
+{000}{}{250 fichas está bom?}
+{000}{}{Ahn... Gologtha?}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 31.  O.D. ON JET, NO DEAL (30)
+{490}{}{(Balança a cabeça.) De jeito nenhum. Falar disso pode matar alguém, a começar por mim. Esquece.}
+{000}{}{E se eu lhe oferecer isto...}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 32.  O.D. ON JET, BOUGHT INFO (30)
+{495}{}{Eh... bom... é muita ficha. (Lambe os beiços. Parece travar uma luta interna... mas a luta dura pouco.) Olha, você não ouviu de mim...}
+{000}{}{Entendido. Continue.}
+
+# 33.  LLOYD, BUYING INFO (29, 34)
+{500}{}{(Com desdém) Talvez eu tenha ouvido alguma coisa, talvez não. Diga um preço.}
+{000}{}{Tá bom... diga um preço.}
+{000}{}{Que tal mil fichas? Estou com elas aqui.}
+{000}{}{Nem por 750 fichas?}
+{000}{}{Que tal 500 fichas?}
+{000}{}{250 fichas está bom?}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 34. PRETTY BOY, NOPE (33)
+{510}{}{Há! Com isso aí você não compra nem um balde de mijo. Esquece.}
+{000}{}{E se eu lhe oferecer isto...}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 35. PRETTY BOY, SURE (33)
+{515}{}{Aaaaí tá bom. (Sorri com malícia.) Olha, você não ouviu de mim, mas no seu lugar eu dava uma olhada no porão do Desperado, na Virgin Street. Tem muito "rato" por lá, se é que me entende.}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Entendi. Valeu.}
+
+# 36. KNOW WHERE MY CAR IS? (29, 37)
+{520}{}{(Dá de ombros) Talvez eu saiba alguma coisa sobre isso, talvez não. Diga um preço que talvez eu tenha o que dizer.}
+{000}{}{Tá bom... diga um preço.}
+{000}{}{Que tal mil fichas? Estou com elas aqui.}
+{000}{}{Nem por 750 fichas?}
+{000}{}{Que tal 500 fichas?}
+{000}{}{250 fichas está bom?}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 37. KNOW WHERE MY CAR IS? NO (36)
+{530}{}{(Aperta os olhos e se inclina) Por essa quantia, eu não sei de nada.}
+{000}{}{E se eu lhe oferecer isto...}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 38. KNOW WHERE MY CAR IS? YES (36)
+{535}{}{Aí tá bom... (aperta os olhos e se inclina) ...eu perguntaria ao velho Jules, na entrada da cidade. Nada passa por ele... e se PASSOU, é porque ele tinha o dedo nisso, sacou?}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Tudo bem então, Monte. Valeu.}
+
+# 39. GOT ANYTHING YOU THINK I SHOULD KNOW? (29)
+{540}{}{(Dá de ombros) Eu ouço coisas, eu vejo coisas. Por 200 fichas, quem sabe você aproveita a minha experiência, sacou?}
+{000}{}{Toma 200 fichas.}
+{000}{}{Dou 150.}
+{000}{}{100 fichas ou nada.}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 40. GOT ANYTHING YOU THINK I SHOULD KNOW? NOPE (39)
+{550}{}{É surdez? Eu DISSE 200 fichas, e é pra valer.}
+{000}{}{Tá bom. Toma 200 fichas.}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Deixa pra lá então, Monte. Tô indo.}
+
+# 41. GOT ANYTHING YOU THINK I SHOULD KNOW? YES (39, 40)
+{555}{}{Feito. (Monte se inclina) Bom, sabe aquele cara, o Eldridge, que toca a New Reno Arms? Ele DIZ que faz melhorias em armas, mas nunca o vejo trabalhando. Talvez você queira dar uma olhada na loja dele... mas você não ouviu de mim.}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Entendido. Valeu, Monte.}
+
+# 42. GOLGOTHA (30)
+{560}{}{Boneyard ao sul da cidade. Fede que sobe aos céus, fede mesmo.}
+{000}{}{Ah... entendo. Agora, sobre o filho do Wright...}
+{000}{}{Esquece o filho do Wright. Eu tinha outras perguntas...}
+{000}{}{Tudo bem então, Monte. Valeu.}
+
+# 43.  O.D. ON JET, BOUGHT INFO 2 (32)
+{565}{}{Eu apostaria no Renesco, aquele velho babaca que toca a farmácia do lado oeste. Não sei com certeza se ele vendeu PRO garoto, mas sabe de ALGUMA COISA. (Olha em volta) É só isso que vou dizer.}
+{000}{}{Eu tinha outras perguntas...}
+{000}{}{Tudo bem então, Monte. Valeu.}
+
+# 44. WHY DON'T YOU GIVE ME THAT CARD? (19)
+{570}{}{(Ele olha em volta, se abaixa e tira a bota. Torce o salto e puxa uma carta... na carta há um homem com um chapéu estranho, empunhando um porrete.) Interessa? É uma relíquia pré-guerra autêntica.}
+{000}{}{Não, já tenho coisas demais no inventário... Prefiro umas informações.}
+{000}{}{Ahn, claro. Por que não? Assim acertamos as contas.}

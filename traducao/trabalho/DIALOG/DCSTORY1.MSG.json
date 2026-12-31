@@ -1,0 +1,439 @@
+{
+ "arquivo": "DIALOG/DCSTORY1.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see bar patron.",
+   "pt": "Você vê uma freguesa do bar."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Leanne.",
+   "pt": "Você vê Leanne."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "She's very beautiful, but seems to be lost in thought.",
+   "pt": "Ela é muito bonita, mas parece perdida em pensamentos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Stop it!",
+   "pt": "Para com isso!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Why are you doing this?",
+   "pt": "Por que você está fazendo isso?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Leave me alone!",
+   "pt": "Me deixa em paz!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Please stop!",
+   "pt": "Para, por favor!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You murderer!",
+   "pt": "Monstro!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "How could you do that to Becky!",
+   "pt": "Como você pôde fazer isso com a Becky!"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What did she do to you?",
+   "pt": "O que ela te fez?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You'll rot in hell.",
+   "pt": "Você vai apodrecer no inferno."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Sorry, all out of stories.",
+   "pt": "Desculpa, acabaram as histórias."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Thanks for the drink.",
+   "pt": "Valeu pela bebida."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Pleasure talking to you.",
+   "pt": "Foi um prazer conversar com você."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Thanks for listening.",
+   "pt": "Obrigada por ouvir."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Nice to see you again.",
+   "pt": "Bom te ver de novo."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Safe travels.",
+   "pt": "Boa viagem."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Why hello! Nice to see a new face around here. My name's Leanne. How are you, care to sit down?",
+   "pt": "Ora, olá! Bom ver uma cara nova por aqui. Meu nome é Leanne. Como vai? Quer se sentar?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Hello again. Doing well, I hope?",
+   "pt": "Olá de novo. Passando bem, espero?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "So, tell me what you know about the Master.",
+   "pt": "Então, me conte o que você sabe sobre o Mestre."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Great. How are things with you?",
+   "pt": "Ótimo. E como vão as coisas com você?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Pretty good.",
+   "pt": "Muito bem."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Can't talk right now. Bye.",
+   "pt": "Não posso falar agora. Tchau."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Igsby?",
+   "pt": "Igsby?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Bgy.",
+   "pt": "Bgy."
+  },
+  {
+   "i": 25,
+   "n": 131,
+   "som": "",
+   "en": "Oh, I'm sorry. I don't understand. Perhaps you shouldn't drink so much.",
+   "pt": "Ah, desculpa. Não entendi. Talvez você não devesse beber tanto."
+  },
+  {
+   "i": 26,
+   "n": 132,
+   "som": "",
+   "en": "Ugra.",
+   "pt": "Ugra."
+  },
+  {
+   "i": 27,
+   "n": 133,
+   "som": "",
+   "en": "Fegi.",
+   "pt": "Fegi."
+  },
+  {
+   "i": 28,
+   "n": 134,
+   "som": "",
+   "en": "Oh, very good. Thanks for asking. Becky has such an interesting family history. Do you have one yourself?",
+   "pt": "Ah, muito bem. Obrigada por perguntar. A história da família da Becky é tão interessante. Você também tem uma?"
+  },
+  {
+   "i": 29,
+   "n": 135,
+   "som": "",
+   "en": "Still doing good, thanks. Now where were we? I think you were talking about your family history?",
+   "pt": "Continuo bem, obrigada. Onde estávamos? Acho que você falava da história da sua família."
+  },
+  {
+   "i": 30,
+   "n": 136,
+   "som": "",
+   "en": "Yes. I am the Chosen One. My ancestor saved the world from one called the Master.",
+   "pt": "Sim. Sou a Alma Escolhida. Meu antepassado salvou o mundo de um tal de Mestre."
+  },
+  {
+   "i": 31,
+   "n": 137,
+   "som": "",
+   "en": "Yeah. My ancestor supposedly saved the world from someone called the 'Master.'",
+   "pt": "É. Dizem que o meu antepassado salvou o mundo de um sujeito chamado \"Mestre\"."
+  },
+  {
+   "i": 32,
+   "n": 138,
+   "som": "",
+   "en": "I've got to go.",
+   "pt": "Tenho que ir."
+  },
+  {
+   "i": 33,
+   "n": 139,
+   "som": "",
+   "en": "Uh, okay. Nice to meet you Chosen One... Actually. I've heard something about a master before...",
+   "pt": "Hã, tá. Prazer em conhecer você, Alma Escolhida... Aliás, já ouvi alguma coisa sobre um mestre antes..."
+  },
+  {
+   "i": 34,
+   "n": 140,
+   "som": "",
+   "en": "How interesting. That reminds me of a story I heard a long time ago. Something about a master.",
+   "pt": "Que interessante. Isso me lembra uma história que ouvi há muito tempo. Alguma coisa sobre um mestre."
+  },
+  {
+   "i": 35,
+   "n": 141,
+   "som": "",
+   "en": "Really? What was it?",
+   "pt": "Sério? Qual era?"
+  },
+  {
+   "i": 36,
+   "n": 142,
+   "som": "",
+   "en": "Tell me.",
+   "pt": "Conte."
+  },
+  {
+   "i": 37,
+   "n": 143,
+   "som": "",
+   "en": "Oh, okay. Bye.",
+   "pt": "Ah, tá. Tchau."
+  },
+  {
+   "i": 38,
+   "n": 144,
+   "som": "",
+   "en": "Well this might take a bit. Be a gentleman and buy me a drink, wouldn't you please? Not whiskey though, Nuka-Cola please.",
+   "pt": "Bom, isso pode demorar um pouco. Seja um cavalheiro e me pague uma bebida, sim? Uísque não, uma Nuka-Cola, por favor."
+  },
+  {
+   "i": 39,
+   "n": 145,
+   "som": "",
+   "en": "Well this might take a bit. Be a doll and buy me a drink, wouldn't you please? Not whiskey though, Nuka-Cola please.",
+   "pt": "Bom, isso pode demorar um pouco. Seja um amor e me pague uma bebida, sim? Uísque não, uma Nuka-Cola, por favor."
+  },
+  {
+   "i": 40,
+   "n": 146,
+   "som": "",
+   "en": "Shall we get started? I remember it quite well now.",
+   "pt": "Vamos começar? Agora me lembro bem."
+  },
+  {
+   "i": 41,
+   "n": 147,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 42,
+   "n": 148,
+   "som": "",
+   "en": "Sorry, I can't spare $5 right now.",
+   "pt": "Desculpa, não dá pra gastar $5 agora."
+  },
+  {
+   "i": 43,
+   "n": 149,
+   "som": "",
+   "en": "Thanks. Now let's see... I remember my mom telling me about this huge migration that happened 70... or was it 80 years ago...",
+   "pt": "Obrigada. Vamos ver... Lembro da minha mãe me contando sobre uma migração enorme que aconteceu há 70... ou foi há 80 anos..."
+  },
+  {
+   "i": 44,
+   "n": 150,
+   "som": "",
+   "en": "Please, go on.",
+   "pt": "Continue, por favor."
+  },
+  {
+   "i": 45,
+   "n": 151,
+   "som": "",
+   "en": "Really big mutants with weapons as tall as you and me came from the south. Mom said it looked like a big migration of some sort.",
+   "pt": "Uns mutantes enormes, com armas do tamanho de você e de mim, vieram do sul. Minha mãe dizia que parecia uma grande migração."
+  },
+  {
+   "i": 46,
+   "n": 152,
+   "som": "",
+   "en": "How many?",
+   "pt": "Quantos?"
+  },
+  {
+   "i": 47,
+   "n": 153,
+   "som": "",
+   "en": "Don't know, but there were multiple groups of them. Some would continue north, others headed east. No one knew where they were going.",
+   "pt": "Não sei, mas eram vários grupos. Uns seguiam para o norte, outros para o leste. Ninguém sabia aonde iam."
+  },
+  {
+   "i": 48,
+   "n": 154,
+   "som": "",
+   "en": "Go on.",
+   "pt": "Continue."
+  },
+  {
+   "i": 49,
+   "n": 155,
+   "som": "",
+   "en": "They were quite upset and seemed to be fleeing from something.",
+   "pt": "Eles estavam muito perturbados e pareciam estar fugindo de alguma coisa."
+  },
+  {
+   "i": 50,
+   "n": 156,
+   "som": "",
+   "en": "Really?",
+   "pt": "Sério?"
+  },
+  {
+   "i": 51,
+   "n": 157,
+   "som": "",
+   "en": "Yeah, there were also others in dirty, tattered purple robes... they kept babbling about how the Master was dead...",
+   "pt": "É, também havia outros com umas túnicas roxas sujas e rasgadas... não paravam de balbuciar que o Mestre tinha morrido..."
+  },
+  {
+   "i": 52,
+   "n": 158,
+   "som": "",
+   "en": "Interesting.",
+   "pt": "Interessante."
+  },
+  {
+   "i": 53,
+   "n": 159,
+   "som": "",
+   "en": "Some of them even committed suicide right here in town!",
+   "pt": "Alguns até se mataram bem aqui na cidade!"
+  },
+  {
+   "i": 54,
+   "n": 160,
+   "som": "",
+   "en": "So?",
+   "pt": "E daí?"
+  },
+  {
+   "i": 55,
+   "n": 161,
+   "som": "",
+   "en": "Well don't you see. They were talking about the Master, the one your ancestor killed.",
+   "pt": "Ora, não percebe? Eles falavam do Mestre, o que o seu antepassado matou."
+  },
+  {
+   "i": 56,
+   "n": 162,
+   "som": "",
+   "en": "Thanks for the story.",
+   "pt": "Valeu pela história."
+  },
+  {
+   "i": 57,
+   "n": 163,
+   "som": "",
+   "en": "Well, it's getting late. Bye.",
+   "pt": "Bom, está ficando tarde. Tchau."
+  },
+  {
+   "i": 58,
+   "n": 164,
+   "som": "",
+   "en": "My pleasure. Bye.",
+   "pt": "Foi um prazer. Tchau."
+  },
+  {
+   "i": 59,
+   "n": 165,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 60,
+   "n": 166,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 61,
+   "n": 167,
+   "som": "",
+   "en": "Leanne told you her story about the Master.",
+   "pt": "Leanne contou a você a história dela sobre o Mestre."
+  }
+ ]
+}

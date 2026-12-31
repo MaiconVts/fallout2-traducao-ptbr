@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/MIWALSFE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a wall safe.",
+   "pt": "Você vê um cofre na parede."
+  },
+  {
+   "i": 1,
+   "n": 110,
+   "som": "",
+   "en": "The safe is locked.",
+   "pt": "O cofre está trancado."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": " successfully unlocks the wall safe.",
+   "pt": " destranca o cofre da parede."
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": " successfully locks the wall safe.",
+   "pt": " tranca o cofre da parede."
+  },
+  {
+   "i": 4,
+   "n": 210,
+   "som": "",
+   "en": " fails to lock the wall safe.",
+   "pt": " não consegue trancar o cofre da parede."
+  },
+  {
+   "i": 5,
+   "n": 211,
+   "som": "",
+   "en": " fails to unlock the wall safe.",
+   "pt": " não consegue destrancar o cofre da parede."
+  }
+ ]
+}

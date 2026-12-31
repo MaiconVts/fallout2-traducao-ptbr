@@ -1,0 +1,446 @@
+{
+ "arquivo": "DIALOG/OCJOSEPH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a short man carrying a book in his hands.",
+   "pt": "Você vê um homem baixo carregando um livro nas mãos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Joseph, the herbalist.",
+   "pt": "Você vê Joseph, o herbalista."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a short man with a book called \"Herbs and Their Medicinal Uses.\"",
+   "pt": "Você vê um homem baixo com um livro chamado \"Ervas e Seus Usos Medicinais\"."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello, I'm Joseph the herbalist. What can I help you with?",
+   "pt": "Olá, eu sou Joseph, o herbalista. Em que posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Got owie. You fix?",
+   "pt": "Ter dodói. Você consertar?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Feel icky. You fix?",
+   "pt": "Sentir ruim. Você consertar?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Me gimp, you fix?",
+   "pt": "Mim mancar, você consertar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Got questions. Okay?",
+   "pt": "Ter pergunta. Tá?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sorry, me go.",
+   "pt": "Desculpa, mim ir."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm injured. Can you help me?",
+   "pt": "Estou com ferimentos. Pode me ajudar?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I feel ill. Can you help me?",
+   "pt": "Não estou me sentindo bem. Pode me ajudar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm crippled. Can you help me?",
+   "pt": "Estou com um membro aleijado. Pode me ajudar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I wanted to ask you some questions.",
+   "pt": "Eu queria fazer umas perguntas."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Just saying hello.",
+   "pt": "Só passando pra dar um oi."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Why, certainly. Hmmm. You'll need to take some of this. I'll apply this balm to the wound.\r\n Now just lie back and rest for a couple of hours.",
+   "pt": "Claro, com certeza. Hmmm. Você vai precisar de um pouco disto. Vou passar este bálsamo na ferida. Agora deite e descanse por umas duas horas."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Me thank. Bye.",
+   "pt": "Mim agradecer. Tchau."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Thanks, Doc. I feel much better.",
+   "pt": "Valeu, doutor. Estou me sentindo bem melhor."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Why, certainly. Hmmm. This will take a while, so you'll have to stay here overnight. You'll\r\n need to take this, drink this -- all of it, I know it tastes foul. Now, just lie back and I'll wake\r\n you in the morning.",
+   "pt": "Claro, com certeza. Hmmm. Isso vai demorar um pouco, então você vai ter que passar a noite aqui. Vai precisar tomar isto e beber isto -- tudo, sei que o gosto é horrível. Agora deite, e eu acordo você de manhã."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Me feel good. Bye.",
+   "pt": "Mim sentir bom. Tchau."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Thanks. That did the trick.",
+   "pt": "Valeu. Resolveu o problema."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm sorry, but I'm not a medical doctor and I can't perform surgery. I would suggest that you\r\n go to one of the bigger cities and see a surgeon. Try the New California Republic. It's east of here.",
+   "pt": "Sinto muito, mas não sou médico e não posso fazer cirurgia. Sugiro que vá a uma das cidades maiores e procure um cirurgião. Tente a Nova República da Califórnia. Fica a leste daqui."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Okay. Bye.",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "All right. Thanks anyway.",
+   "pt": "Tudo bem. Valeu mesmo assim."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What would you like to know?",
+   "pt": "O que você gostaria de saber?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You prisoner?",
+   "pt": "Você prisioneiro?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You leave here when want?",
+   "pt": "Você sair daqui quando querer?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What you know about D'claws?",
+   "pt": "Que você saber de Destroçador?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "How you be here?",
+   "pt": "Como você estar aqui?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Mim ir agora."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Are you a prisoner here?",
+   "pt": "Você é um prisioneiro aqui?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Can you leave here if you want?",
+   "pt": "Você pode sair daqui quando quiser?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "What can you tell me about the deathclaws?",
+   "pt": "O que pode me contar sobre os Destroçadores?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "How did you come to be here in the first place?",
+   "pt": "Como você veio parar aqui?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Thanks for the information. I'll be heading out now.",
+   "pt": "Valeu pela informação. Já vou indo."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "No, I'm not a prisoner. I stay because I'm needed here. I've learned to accept the fact that\r\n some of my patients are deathclaws.",
+   "pt": "Não, não sou prisioneiro. Fico porque precisam de mim aqui. Aprendi a aceitar o fato de que alguns dos meus pacientes são Destroçadores."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Okay. Need know more.",
+   "pt": "Tá. Precisar saber mais."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "That's very commendable of you.",
+   "pt": "Isso é muito louvável da sua parte."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendo."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "That's a decision that I can't agree with, but it's your life.",
+   "pt": "É uma decisão com a qual não posso concordar, mas a vida é sua."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Yes I can, and often do. I have to collect my herbs from time to time, and I've never been\r\n stopped. I used to wonder if the deathclaws were secretly following me and whether or not they would\r\n stop me if I tried to leave. So one day I put the theory to test.",
+   "pt": "Sim, posso, e saio com frequência. Preciso colher as minhas ervas de tempos em tempos, e nunca me impediram. Eu me perguntava se os Destroçadores me seguiam escondidos e se me impediriam caso eu tentasse ir embora. Então um dia pus a teoria à prova."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Me got it. Go now.",
+   "pt": "Mim entender. Ir agora."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Need ask more.",
+   "pt": "Precisar perguntar mais."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You took a foolish chance and you're lucky it paid off.",
+   "pt": "Você correu um risco idiota e teve sorte de dar certo."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Good idea. I'm glad to see it worked.",
+   "pt": "Boa ideia. Que bom que funcionou."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Well, let's see... Deathclaws appear to be mutated Jackson's Chameleons, the horned variety.\r\n There are a lot of similarities still present, but an even greater number of differences. The mutation\r\n factor is quite high. This species is highly intelligent, about the equivalent of an eight-year-old,\r\n with some individuals reaching human normal level. Their learning capacity is very high and they are\r\n capable of abstract thought and reasoning.",
+   "pt": "Bom, vejamos... Os Destroçadores parecem ser camaleões-de-jackson mutantes, a variedade com chifres. Ainda há muitas semelhanças, mas um número ainda maior de diferenças. O fator de mutação é bem alto. A espécie é muito inteligente, mais ou menos como uma criança de oito anos, e alguns indivíduos chegam ao nível de um humano normal. A capacidade de aprendizado é muito alta e eles conseguem pensar e raciocinar de forma abstrata."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Uh... what you said.",
+   "pt": "Ahn... o que você disse."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Got go now.",
+   "pt": "Ter que ir agora."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Aham."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Wow, I'm impressed with your knowledge.",
+   "pt": "Nossa, o seu conhecimento impressiona."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Sounds like a bunch of hogwash to me.",
+   "pt": "Pra mim isso é um monte de bobagem."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I was gathering some herbs one night when a voice called to me out of the darkness. 'I have been\r\n watching you,' it said, 'and I know that you are a healer. Are you dedicated to your art enough to heal\r\n someone foreign to you? Someone whom many would consider an enemy?'",
+   "pt": "Uma noite eu estava colhendo ervas quando uma voz me chamou da escuridão. \"Eu venho observando você\", ela disse, \"e sei que você é um curandeiro. Você se dedica à sua arte o bastante para curar alguém estranho a você? Alguém que muitos considerariam um inimigo?\""
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Ugh.",
+   "pt": "Argh."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Thanks. Me be leave now.",
+   "pt": "Valeu. Mim ir embora agora."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "What a waste to be here when you could be helping others.",
+   "pt": "Que desperdício ficar aqui quando você podia estar ajudando outras pessoas."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You are truly a dedicated man who deserves recognition.",
+   "pt": "Você é um homem de verdadeira dedicação e merece reconhecimento."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Interesting.",
+   "pt": "Interessante."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I'll not help someone like you. Go away.",
+   "pt": "Não vou ajudar alguém como você. Vá embora."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I traveled to another town and stayed there a week or so before returning. When I got back, I was\r\n warmly welcomed. Gruthar, the pack leader, came to me privately and personally thanked me for coming\r\n back. No, I am definitely here because I want to be.",
+   "pt": "Viajei até outra cidade e fiquei lá uma semana, mais ou menos, antes de voltar. Quando voltei, me receberam calorosamente. Gruthar, o líder da matilha, veio falar comigo em particular e me agradeceu pessoalmente por ter voltado. Não, com toda a certeza eu estou aqui porque quero."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Although they do not have vocal chords, the deathclaws seem to mimic human speech much the same\r\n as a parrot does. I have yet to discover the exact mechanism behind this, so I am unable to say more at\r\n this time. Socially, they are pack animals with a very rigid code of ethics. They are led by an 'alpha\r\n male' who rules with the mutual consent of the pack. They appear to be extremely loyal to the pack as a\r\n whole, treating it as a family unit rather than having individual families as humans do.",
+   "pt": "Embora não tenham cordas vocais, os Destroçadores parecem imitar a fala humana mais ou menos como um papagaio. Ainda não descobri o mecanismo exato por trás disso, então não posso dizer mais nada por enquanto. Socialmente, são animais de matilha com um código de ética muito rígido. São liderados por um \"macho alfa\", que governa com o consentimento mútuo da matilha. Parecem ser extremamente leais à matilha como um todo, tratando-a como uma unidade familiar, em vez de terem famílias individuais como os humanos."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Their sense of right and wrong is very well defined. They do follow a code of ethics that is\r\n enforced by the pack as a whole. Violence is never used as a solution to a problem among the pack as\r\n far as I can see. There have been no 'capital crimes' committed here, so I can't say how those are\r\n handled. Hmmm. That's about all I can think of for now. I hope this helps you.",
+   "pt": "A noção que eles têm de certo e errado é muito bem definida. Seguem de fato um código de ética que é imposto pela matilha como um todo. Pelo que vejo, a violência nunca é usada como solução para um problema dentro da matilha. Nunca houve \"crimes capitais\" aqui, então não sei dizer como lidam com eles. Hmmm. É mais ou menos tudo em que consigo pensar por enquanto. Espero que isso ajude."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "I answered that I respected all life and would do my best to heal the injured, regardless of who\r\n or what they were. I thought it was some thief or raider who had gotten himself hurt and needed\r\n a doctor. You can't begin to imagine my surprise when a couple of deathclaws stepped out of the\r\n night with an injured companion. Somebody had shot him up real good. I told them I couldn't work on him\r\n where we were, so they blindfolded me and brought me here. I've been here from that day forward.",
+   "pt": "Respondi que respeitava toda forma de vida e que faria o possível para curar os feridos, fossem quem ou o que fossem. Achei que era algum ladrão ou Invasor que tinha se machucado e precisava de médico. Você não imagina a minha surpresa quando dois Destroçadores saíram da noite com um companheiro ferido. Alguém tinha enchido ele de tiro. Eu disse que não dava pra tratá-lo ali onde estávamos, então me vendaram e me trouxeram pra cá. Estou aqui desde aquele dia."
+  }
+ ]
+}

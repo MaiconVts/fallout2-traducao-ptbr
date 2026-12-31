@@ -1,0 +1,999 @@
+{
+ "arquivo": "DIALOG/NCBISGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of Bishop's bodyguards.",
+   "pt": "Você vê um dos guarda-costas do Bishop."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a rugged-looking man dressed in leather armor. Numerous scars and gunshot wounds\r\n cover his body.",
+   "pt": "Você vê um homem de aparência dura vestido com armadura de couro. Inúmeras cicatrizes e ferimentos de bala cobrem o corpo dele."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see one of Bishop's bodyguards. He is scanning the area and fingering his weapon.",
+   "pt": "Você vê um dos guarda-costas do Bishop. Ele varre a área com os olhos e alisa a arma."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "Hey! ",
+   "pt": "Ei! "
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "! Way to kick the Enclave's ass!",
+   "pt": "! Mandou bem chutando a bunda do Enclave!"
+  },
+  {
+   "i": 5,
+   "n": 205,
+   "som": "",
+   "en": "How the hell do you go to the bathroom with that thing on?",
+   "pt": "Como diabos você vai ao banheiro com essa coisa no corpo?"
+  },
+  {
+   "i": 6,
+   "n": 210,
+   "som": "",
+   "en": "Bishop expecting you, ",
+   "pt": "O Bishop está esperando você, "
+  },
+  {
+   "i": 7,
+   "n": 211,
+   "som": "",
+   "en": "? Go on up. Just don't be waving that weapon around him.",
+   "pt": "? Sobe lá. Só não fica sacudindo essa arma perto dele."
+  },
+  {
+   "i": 8,
+   "n": 215,
+   "som": "",
+   "en": "Uh, look… Bishop's expecting you, right, ",
+   "pt": "Ahn, olha... o Bishop está esperando você, né, "
+  },
+  {
+   "i": 9,
+   "n": 216,
+   "som": "",
+   "en": "? Go on up. Turn off the sneak, though.",
+   "pt": "? Sobe lá. Mas desliga o modo furtivo."
+  },
+  {
+   "i": 10,
+   "n": 221,
+   "som": "",
+   "en": "? Go on up.",
+   "pt": "? Sobe lá."
+  },
+  {
+   "i": 11,
+   "n": 225,
+   "som": "",
+   "en": "You just walked into the WRONG place, dipshit.",
+   "pt": "Você acabou de entrar no lugar ERRADO, seu merda."
+  },
+  {
+   "i": 12,
+   "n": 226,
+   "som": "",
+   "en": "Well, look at the brass balls on this son of a bitch... get, boy, before we gun you down.",
+   "pt": "Olha só a cara de pau desse filho da puta... vaza, moleque, antes que a gente encha você de bala."
+  },
+  {
+   "i": 13,
+   "n": 227,
+   "som": "",
+   "en": "This guy's asking for trouble…",
+   "pt": "Esse cara está pedindo encrenca..."
+  },
+  {
+   "i": 14,
+   "n": 228,
+   "som": "",
+   "en": "You better leave, ",
+   "pt": "É melhor você ir embora, "
+  },
+  {
+   "i": 15,
+   "n": 229,
+   "som": "",
+   "en": "Well, if it isn't ",
+   "pt": "Ora, se não é "
+  },
+  {
+   "i": 16,
+   "n": 230,
+   "som": "",
+   "en": "I hear the ",
+   "pt": "Ouvi dizer que a família "
+  },
+  {
+   "i": 17,
+   "n": 231,
+   "som": "",
+   "en": "Didn't think members of family ",
+   "pt": "Não achei que os membros da família "
+  },
+  {
+   "i": 18,
+   "n": 232,
+   "som": "",
+   "en": "You just walked into the WRONG place, bitch.",
+   "pt": "Você acabou de entrar no lugar ERRADO, vadia."
+  },
+  {
+   "i": 19,
+   "n": 233,
+   "som": "",
+   "en": "Well, look at the swagger on this bitch...",
+   "pt": "Olha só a marra dessa vadia..."
+  },
+  {
+   "i": 20,
+   "n": 234,
+   "som": "",
+   "en": "Get, girl. Before we gun you down.",
+   "pt": "Vaza, garota. Antes que a gente encha você de bala."
+  },
+  {
+   "i": 21,
+   "n": 235,
+   "som": "",
+   "en": "This bitch's asking for trouble…",
+   "pt": "Essa vadia está pedindo encrenca..."
+  },
+  {
+   "i": 22,
+   "n": 236,
+   "som": "",
+   "en": "I hear the ",
+   "pt": "Ouvi dizer que a família "
+  },
+  {
+   "i": 23,
+   "n": 245,
+   "som": "",
+   "en": "Yo, champ. No weapons in here, 'kay?",
+   "pt": "E aí, campeão. Arma aqui não, falou?"
+  },
+  {
+   "i": 24,
+   "n": 246,
+   "som": "",
+   "en": "Yo, champ! Put that weapon away.",
+   "pt": "E aí, campeão! Guarda essa arma."
+  },
+  {
+   "i": 25,
+   "n": 247,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 26,
+   "n": 255,
+   "som": "",
+   "en": "What are you sneaking around for?",
+   "pt": "Pra que está se esgueirando por aí?"
+  },
+  {
+   "i": 27,
+   "n": 256,
+   "som": "",
+   "en": "Are you trying to avoid your fans?",
+   "pt": "Está tentando fugir dos fãs?"
+  },
+  {
+   "i": 28,
+   "n": 257,
+   "som": "",
+   "en": "Uh, why all the secrecy?",
+   "pt": "Ahn, pra que tanto segredo?"
+  },
+  {
+   "i": 29,
+   "n": 265,
+   "som": "",
+   "en": "Yo, ",
+   "pt": "E aí, "
+  },
+  {
+   "i": 30,
+   "n": 266,
+   "som": "",
+   "en": "Yo, ",
+   "pt": "E aí, "
+  },
+  {
+   "i": 31,
+   "n": 275,
+   "som": "",
+   "en": "Yo, lover-boy. No weapons in here, 'kay?",
+   "pt": "E aí, garanhão. Arma aqui não, falou?"
+  },
+  {
+   "i": 32,
+   "n": 276,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 33,
+   "n": 277,
+   "som": "",
+   "en": "Yo, ",
+   "pt": "E aí, "
+  },
+  {
+   "i": 34,
+   "n": 278,
+   "som": "",
+   "en": "Honey, you can't be carryin' weapons in here. Heh-heh... You're deadly enough as it is.",
+   "pt": "Amor, você não pode andar armada aqui. He-he... Você já é perigosa demais do jeito que está."
+  },
+  {
+   "i": 35,
+   "n": 279,
+   "som": "",
+   "en": "Hey, ",
+   "pt": "Ei, "
+  },
+  {
+   "i": 36,
+   "n": 285,
+   "som": "",
+   "en": "Honey, with a body like that, you won't be able to sneak anywhere.",
+   "pt": "Amor, com um corpo desses, você não vai conseguir se esgueirar em lugar nenhum."
+  },
+  {
+   "i": 37,
+   "n": 290,
+   "som": "",
+   "en": "Love the films, ",
+   "pt": "Adoro os filmes, "
+  },
+  {
+   "i": 38,
+   "n": 291,
+   "som": "",
+   "en": "Loved you in Great Balls for Hire.",
+   "pt": "Adorei você em Great Balls for Hire."
+  },
+  {
+   "i": 39,
+   "n": 292,
+   "som": "",
+   "en": "Loved you in Good Will Humping.",
+   "pt": "Adorei você em Good Will Humping."
+  },
+  {
+   "i": 40,
+   "n": 293,
+   "som": "",
+   "en": "I'm a big fan of your work in Pokeahotass.",
+   "pt": "Sou muito fã do seu trabalho em Pokeahotass."
+  },
+  {
+   "i": 41,
+   "n": 294,
+   "som": "",
+   "en": "::whistles::",
+   "pt": "::assobia::"
+  },
+  {
+   "i": 42,
+   "n": 300,
+   "som": "",
+   "en": "You looking to fill a grave in Golgotha, slaver? Put that thing away.",
+   "pt": "Está querendo encher uma cova em Golgotha, escravagista? Guarda essa coisa."
+  },
+  {
+   "i": 43,
+   "n": 301,
+   "som": "",
+   "en": "Put that weapon away, slaver, or I'll use you for target practice.",
+   "pt": "Guarda essa arma, escravagista, senão uso você de alvo."
+  },
+  {
+   "i": 44,
+   "n": 302,
+   "som": "",
+   "en": "Slaver, you better secure that weapon right NOW.",
+   "pt": "Escravagista, é melhor você guardar essa arma AGORA."
+  },
+  {
+   "i": 45,
+   "n": 305,
+   "som": "",
+   "en": "You looking to fill a grave in Golgotha, slaver? Stop sneaking around.",
+   "pt": "Está querendo encher uma cova em Golgotha, escravagista? Para de se esgueirar."
+  },
+  {
+   "i": 46,
+   "n": 306,
+   "som": "",
+   "en": "Stop sneaking around, slaver, or I'll use you for target practice.",
+   "pt": "Para de se esgueirar, escravagista, senão uso você de alvo."
+  },
+  {
+   "i": 47,
+   "n": 307,
+   "som": "",
+   "en": "Maybe you better go back to ninja school, slaver - now stop sneaking around.",
+   "pt": "Talvez seja melhor voltar pra escola de ninja, escravagista. Agora para de se esgueirar."
+  },
+  {
+   "i": 48,
+   "n": 308,
+   "som": "",
+   "en": "Slaver, you better stop that sneaking around shit right NOW.",
+   "pt": "Escravagista, é melhor parar com essa merda de se esgueirar AGORA."
+  },
+  {
+   "i": 49,
+   "n": 315,
+   "som": "",
+   "en": "You looking to fill a grave in Golgotha, tribal? Put that thing away.",
+   "pt": "Está querendo encher uma cova em Golgotha, tribal? Guarda essa coisa."
+  },
+  {
+   "i": 50,
+   "n": 316,
+   "som": "",
+   "en": "Put that weapon away, tribal, or I'll use you for target practice.",
+   "pt": "Guarda essa arma, tribal, senão uso você de alvo."
+  },
+  {
+   "i": 51,
+   "n": 317,
+   "som": "",
+   "en": "Tribal, you better secure that weapon right NOW.",
+   "pt": "Tribal, é melhor você guardar essa arma AGORA."
+  },
+  {
+   "i": 52,
+   "n": 325,
+   "som": "",
+   "en": "You looking to fill a grave in Golgotha, tribal? Stop sneaking around.",
+   "pt": "Está querendo encher uma cova em Golgotha, tribal? Para de se esgueirar."
+  },
+  {
+   "i": 53,
+   "n": 326,
+   "som": "",
+   "en": "Stop sneaking around, tribal, or I'll use you for target practice.",
+   "pt": "Para de se esgueirar, tribal, senão uso você de alvo."
+  },
+  {
+   "i": 54,
+   "n": 327,
+   "som": "",
+   "en": "Maybe you better go back to ninja school, tribal - now stop sneaking around.",
+   "pt": "Talvez seja melhor voltar pra escola de ninja, tribal. Agora para de se esgueirar."
+  },
+  {
+   "i": 55,
+   "n": 328,
+   "som": "",
+   "en": "Tribal, you better stop that sneaking around shit right NOW.",
+   "pt": "Tribal, é melhor parar com essa merda de se esgueirar AGORA."
+  },
+  {
+   "i": 56,
+   "n": 335,
+   "som": "",
+   "en": "Get that robot outta here. Now.",
+   "pt": "Tira esse robô daqui. Agora."
+  },
+  {
+   "i": 57,
+   "n": 336,
+   "som": "",
+   "en": "Get that robot outta here before we turn it into a trashcan fire.",
+   "pt": "Tira esse robô daqui antes que a gente transforme ele em fogueira de lata de lixo."
+  },
+  {
+   "i": 58,
+   "n": 337,
+   "som": "",
+   "en": "That robot's gonna be spare parts if it stays.",
+   "pt": "Se esse robô ficar, vai virar sucata de peça."
+  },
+  {
+   "i": 59,
+   "n": 345,
+   "som": "",
+   "en": "I *thought* I smelled mutant. You better get his yellow ass outta here. Now.",
+   "pt": "Bem que eu *achei* que senti cheiro de mutante. Tira essa bunda amarela daqui. Agora."
+  },
+  {
+   "i": 60,
+   "n": 346,
+   "som": "",
+   "en": "You and your mutant friend looking to get shot? Beat it.",
+   "pt": "Você e o seu amigo mutante estão querendo levar tiro? Some."
+  },
+  {
+   "i": 61,
+   "n": 347,
+   "som": "",
+   "en": "That mutant better get outta here right now, or we'll be mounting his head on a wall.",
+   "pt": "É melhor esse mutante sumir daqui agora mesmo, senão a gente vai pendurar a cabeça dele na parede."
+  },
+  {
+   "i": 62,
+   "n": 355,
+   "som": "",
+   "en": "I *thought* I smelled something rotting. Get that ghoul outta here.",
+   "pt": "Bem que eu *achei* que senti cheiro de coisa podre. Tira esse necrótico daqui."
+  },
+  {
+   "i": 63,
+   "n": 356,
+   "som": "",
+   "en": "Get that stinky ghoul outta here. Now.",
+   "pt": "Tira esse necrótico fedido daqui. Agora."
+  },
+  {
+   "i": 64,
+   "n": 357,
+   "som": "",
+   "en": "That ghoul ain't outta here in a minute, he's gonna be deader than he already is.",
+   "pt": "Se esse necrótico não sumir daqui em um minuto, vai ficar mais morto do que já está."
+  },
+  {
+   "i": 65,
+   "n": 365,
+   "som": "",
+   "en": "Catch the fight last night?",
+   "pt": "Viu a luta ontem à noite?"
+  },
+  {
+   "i": 66,
+   "n": 366,
+   "som": "",
+   "en": "I'm hitting the bar after work.",
+   "pt": "Vou pro bar depois do serviço."
+  },
+  {
+   "i": 67,
+   "n": 370,
+   "som": "",
+   "en": "You can go up if you want. Bishop got whacked, so you can use the pool, too.",
+   "pt": "Pode subir se quiser. O Bishop foi apagado, então dá pra usar a piscina também."
+  },
+  {
+   "i": 68,
+   "n": 375,
+   "som": "",
+   "en": "What d'you want, pal? Make it quick.",
+   "pt": "O que você quer, parceiro? Fala rápido."
+  },
+  {
+   "i": 69,
+   "n": 376,
+   "som": "",
+   "en": "What d'you want, hon? Make it quick.",
+   "pt": "O que você quer, amor? Fala rápido."
+  },
+  {
+   "i": 70,
+   "n": 377,
+   "som": "",
+   "en": "You again. What the hell d'you want now?",
+   "pt": "Você de novo. Que diabos quer agora?"
+  },
+  {
+   "i": 71,
+   "n": 378,
+   "som": "",
+   "en": "Me want world peace",
+   "pt": "Eu querê paz mundial"
+  },
+  {
+   "i": 72,
+   "n": 379,
+   "som": "",
+   "en": "Me want to go up stairs",
+   "pt": "Eu quer subí a escada"
+  },
+  {
+   "i": 73,
+   "n": 380,
+   "som": "",
+   "en": "Hoo Yoo",
+   "pt": "Ô Ocê"
+  },
+  {
+   "i": 74,
+   "n": 381,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 75,
+   "n": 382,
+   "som": "",
+   "en": "What's up those stairs?",
+   "pt": "O que tem lá em cima?"
+  },
+  {
+   "i": 76,
+   "n": 383,
+   "som": "",
+   "en": "I'm here to see Mr. Bishop.",
+   "pt": "Vim falar com o Sr. Bishop."
+  },
+  {
+   "i": 77,
+   "n": 384,
+   "som": "",
+   "en": "I'm here to see Mr. Bishop. I have a suitcase for him from Mr. Moore.",
+   "pt": "Vim falar com o Sr. Bishop. Tenho uma maleta pra ele, do Sr. Moore."
+  },
+  {
+   "i": 78,
+   "n": 385,
+   "som": "",
+   "en": "Sorry, I seem to have taken a wrong turn. I'll be going now.",
+   "pt": "Desculpa, acho que virei no lugar errado. Já vou indo."
+  },
+  {
+   "i": 79,
+   "n": 390,
+   "som": "",
+   "en": "You got some business upstairs, pal?",
+   "pt": "Você tem algum assunto lá em cima, parceiro?"
+  },
+  {
+   "i": 80,
+   "n": 391,
+   "som": "",
+   "en": "You got some business upstairs, honey?",
+   "pt": "Você tem algum assunto lá em cima, amor?"
+  },
+  {
+   "i": 81,
+   "n": 405,
+   "som": "",
+   "en": "Boy, you are one stupid son of a bitch, aren'tcha? ",
+   "pt": "Cara, você é um filho da puta burro mesmo, né? "
+  },
+  {
+   "i": 82,
+   "n": 406,
+   "som": "",
+   "en": "Boy, you are one stupid bitch, aren'tcha? ",
+   "pt": "Menina, você é uma puta burra mesmo, né? "
+  },
+  {
+   "i": 83,
+   "n": 407,
+   "som": "",
+   "en": "Look, get out of here before we beat the rest of your brains outta you.",
+   "pt": "Olha, some daqui antes que a gente arranque de porrada o resto do seu cérebro."
+  },
+  {
+   "i": 84,
+   "n": 408,
+   "som": "",
+   "en": "ME WANT WORLD PEACE ME WANT WORLD PEACE",
+   "pt": "EU QUERÊ PAZ MUNDIAL EU QUERÊ PAZ MUNDIAL"
+  },
+  {
+   "i": 85,
+   "n": 409,
+   "som": "",
+   "en": "ME SAY ME WANT TO GO UP STAIRS",
+   "pt": "EU DIZÊ EU QUERÊ SUBÍ ESCADA"
+  },
+  {
+   "i": 86,
+   "n": 410,
+   "som": "",
+   "en": "HOO YOO",
+   "pt": "Ô OCÊ"
+  },
+  {
+   "i": 87,
+   "n": 411,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sair se arrastando"
+  },
+  {
+   "i": 88,
+   "n": 412,
+   "som": "",
+   "en": "Let me pass.",
+   "pt": "Me deixem passar."
+  },
+  {
+   "i": 89,
+   "n": 414,
+   "som": "",
+   "en": "All right. I'm leaving.",
+   "pt": "Tá bom. Estou indo."
+  },
+  {
+   "i": 90,
+   "n": 420,
+   "som": "",
+   "en": "Dipshit, you just earned yourself a ticket to a world of hurt.",
+   "pt": "Seu merda, você acabou de ganhar uma passagem pro mundo da dor."
+  },
+  {
+   "i": 91,
+   "n": 421,
+   "som": "",
+   "en": "Bitch, you just earned yourself a ticket to a world of hurt.",
+   "pt": "Vadia, você acabou de ganhar uma passagem pro mundo da dor."
+  },
+  {
+   "i": 92,
+   "n": 422,
+   "som": "",
+   "en": "YOO ONE WHO GET HURT",
+   "pt": "OCÊ É QUEM VAI MACHUCÁ"
+  },
+  {
+   "i": 93,
+   "n": 423,
+   "som": "",
+   "en": " only want to be left ALONE but WORLD hurt ",
+   "pt": " só quer ficá EM PAZ mas MUNDO machuca "
+  },
+  {
+   "i": 94,
+   "n": 424,
+   "som": "",
+   "en": " so ",
+   "pt": " então "
+  },
+  {
+   "i": 95,
+   "n": 425,
+   "som": "",
+   "en": " SMASH PUNY HUMANS",
+   "pt": " ESMAGÁ HUMANOS FRACOTES"
+  },
+  {
+   "i": 96,
+   "n": 426,
+   "som": "",
+   "en": "Scream and dive for cover",
+   "pt": "Gritar e mergulhar atrás de cobertura"
+  },
+  {
+   "i": 97,
+   "n": 427,
+   "som": "",
+   "en": "Go silent, brace yourself, and get ready to do some damage.",
+   "pt": "Ficar em silêncio, se preparar e se aprontar pra causar um estrago."
+  },
+  {
+   "i": 98,
+   "n": 428,
+   "som": "",
+   "en": "You want some of THIS, boys?! YOU WANT SOME?! Then come GET some, you pathetic SONS OF\r\n BIT --",
+   "pt": "Querem um pouco DISTO, rapazes?! VOCÊS QUEREM?! Então venham PEGAR, seus patéticos FILHOS DA P--"
+  },
+  {
+   "i": 99,
+   "n": 435,
+   "som": "",
+   "en": "If you don't know, then you don't NEED to know. Now blow.",
+   "pt": "Se não sabe, não PRECISA saber. Agora se manda."
+  },
+  {
+   "i": 100,
+   "n": 445,
+   "som": "",
+   "en": "Well, that's too damn bad, cuz Bishop took the road to the sky not too long ago. Now beat it.",
+   "pt": "Bom, que pena, porque o Bishop pegou a estrada pro céu não faz muito tempo. Agora some."
+  },
+  {
+   "i": 101,
+   "n": 446,
+   "som": "",
+   "en": "You deaf? John Friggin' Bishop is friggin' DEAD, awright? Now get outta here before you join him.",
+   "pt": "Você é surdo? O maldito John Bishop MORREU, tá? Agora cai fora daqui antes que vá fazer companhia pra ele."
+  },
+  {
+   "i": 102,
+   "n": 447,
+   "som": "",
+   "en": "Look, I need to go upstairs, just for a second.",
+   "pt": "Olha, preciso subir, só um segundinho."
+  },
+  {
+   "i": 103,
+   "n": 448,
+   "som": "",
+   "en": "Okay, I'm leaving.",
+   "pt": "Tá, estou indo."
+  },
+  {
+   "i": 104,
+   "n": 455,
+   "som": "",
+   "en": "No, I know Mr. Bishop's schedule, and you ain't on it.",
+   "pt": "Não, eu conheço a agenda do Sr. Bishop, e você não está nela."
+  },
+  {
+   "i": 105,
+   "n": 456,
+   "som": "",
+   "en": "He's expecting me. Tell him I'm here.",
+   "pt": "Ele está me esperando. Diga que cheguei."
+  },
+  {
+   "i": 106,
+   "n": 458,
+   "som": "",
+   "en": "All right then. Goodbye.",
+   "pt": "Tá bom então. Adeus."
+  },
+  {
+   "i": 107,
+   "n": 465,
+   "som": "",
+   "en": "Awright, pal. What's yer name? I'll check with the boss.",
+   "pt": "Tá, parceiro. Qual é o seu nome? Vou conferir com o chefe."
+  },
+  {
+   "i": 108,
+   "n": 466,
+   "som": "",
+   "en": "Awright, hon. What's yer name? I'll check with the boss.",
+   "pt": "Tá, amor. Qual é o seu nome? Vou conferir com o chefe."
+  },
+  {
+   "i": 109,
+   "n": 467,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 110,
+   "n": 468,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 111,
+   "n": 469,
+   "som": "",
+   "en": "You don't need my name. Just let me see him.",
+   "pt": "Não precisa do meu nome. Só me deixe ver o homem."
+  },
+  {
+   "i": 112,
+   "n": 471,
+   "som": "",
+   "en": "Forget it. You don't need to check…I'll be going.",
+   "pt": "Esquece. Não precisa conferir... vou indo."
+  },
+  {
+   "i": 113,
+   "n": 475,
+   "som": "",
+   "en": "(The guard steps away for a moment, opens a panel one of the walls and whispers something. He waits for a minute, listens, then turns back to you.) ",
+   "pt": "(O guarda se afasta um instante, abre um painel numa das paredes e sussurra algo. Espera um minuto, escuta e volta para você.) "
+  },
+  {
+   "i": 114,
+   "n": 476,
+   "som": "",
+   "en": "He doesn't know you. Piss off, pal. You're wasting our time.",
+   "pt": "Ele não conhece você. Vaza, parceiro. Está gastando nosso tempo."
+  },
+  {
+   "i": 115,
+   "n": 477,
+   "som": "",
+   "en": "He doesn't know you. Piss off, hon. You're wasting our time.",
+   "pt": "Ele não conhece você. Vaza, amor. Está gastando nosso tempo."
+  },
+  {
+   "i": 116,
+   "n": 478,
+   "som": "",
+   "en": "Let me see him. Now.",
+   "pt": "Me deixe vê-lo. Agora."
+  },
+  {
+   "i": 117,
+   "n": 479,
+   "som": "",
+   "en": "Tell him I have a suitcase for him... from Mr. Moore.",
+   "pt": "Diga que tenho uma maleta pra ele... do Sr. Moore."
+  },
+  {
+   "i": 118,
+   "n": 480,
+   "som": "",
+   "en": "Forget it then.",
+   "pt": "Então esquece."
+  },
+  {
+   "i": 119,
+   "n": 490,
+   "som": "",
+   "en": "(The guard steps away for a moment, opens a panel one of the walls and whispers something.\r\n He waits for a minute, listens, then turns back to you and shrugs.) He says you can head on up.",
+   "pt": "(O guarda se afasta um instante, abre um painel numa das paredes e sussurra algo. Espera um minuto, escuta, volta para você e dá de ombros.) Ele disse que pode subir."
+  },
+  {
+   "i": 120,
+   "n": 491,
+   "som": "",
+   "en": "All right.",
+   "pt": "Certo."
+  },
+  {
+   "i": 121,
+   "n": 495,
+   "som": "",
+   "en": "Yo, ",
+   "pt": "E aí, "
+  },
+  {
+   "i": 122,
+   "n": 496,
+   "som": "",
+   "en": "! ",
+   "pt": "! "
+  },
+  {
+   "i": 123,
+   "n": 497,
+   "som": "",
+   "en": "Mr. Bishop 'xpecting you?",
+   "pt": "O Sr. Bishop está te esperando?"
+  },
+  {
+   "i": 124,
+   "n": 498,
+   "som": "",
+   "en": "Yes. Can I head on up? We have business to discuss.",
+   "pt": "Sim. Posso subir? Temos negócios a tratar."
+  },
+  {
+   "i": 125,
+   "n": 499,
+   "som": "",
+   "en": "No, not right now. Take care, guys.",
+   "pt": "Não, agora não. Se cuidem, pessoal."
+  },
+  {
+   "i": 126,
+   "n": 505,
+   "som": "",
+   "en": "Sure, go on up, ",
+   "pt": "Claro, pode subir, "
+  },
+  {
+   "i": 127,
+   "n": 506,
+   "som": "",
+   "en": ". ",
+   "pt": ". "
+  },
+  {
+   "i": 128,
+   "n": 507,
+   "som": "",
+   "en": "Next time, don't even sweat asking…just head on up.",
+   "pt": "Da próxima, nem precisa perguntar... é só subir."
+  },
+  {
+   "i": 129,
+   "n": 508,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 130,
+   "n": 1228,
+   "som": "",
+   "en": ". Now.",
+   "pt": ". Agora."
+  },
+  {
+   "i": 131,
+   "n": 1229,
+   "som": "",
+   "en": ". Ain't your family gonna be missing you?",
+   "pt": ". A sua família não vai sentir sua falta?"
+  },
+  {
+   "i": 132,
+   "n": 1230,
+   "som": "",
+   "en": " family is a bunch of pussies. What you think about that?",
+   "pt": " é um bando de frouxos. O que acha disso?"
+  },
+  {
+   "i": 133,
+   "n": 1231,
+   "som": "",
+   "en": " had time to do much more than kiss their bosses' ass.",
+   "pt": " tivessem tempo pra fazer muito mais que puxar o saco dos chefes."
+  },
+  {
+   "i": 134,
+   "n": 1236,
+   "som": "",
+   "en": " family is a bunch of pussies. Now I see it's true.",
+   "pt": " é um bando de frouxos. Agora vejo que é verdade."
+  },
+  {
+   "i": 135,
+   "n": 1247,
+   "som": "",
+   "en": "! You can't be showing weapons in here, awright?",
+   "pt": "! Não pode ficar mostrando arma aqui, falou?"
+  },
+  {
+   "i": 136,
+   "n": 1265,
+   "som": "",
+   "en": ". You taking care of yourself?",
+   "pt": ". Está se cuidando?"
+  },
+  {
+   "i": 137,
+   "n": 1266,
+   "som": "",
+   "en": ". What's up?",
+   "pt": ". E aí?"
+  },
+  {
+   "i": 138,
+   "n": 1276,
+   "som": "",
+   "en": "! You can't be showing weapons in here, awright?",
+   "pt": "! Não pode ficar mostrando arma aqui, falou?"
+  },
+  {
+   "i": 139,
+   "n": 1277,
+   "som": "",
+   "en": "! Put that weapon away.",
+   "pt": "! Guarda essa arma."
+  },
+  {
+   "i": 140,
+   "n": 1279,
+   "som": "",
+   "en": "! You can show your tits, but you can't show weapons in here, awright?",
+   "pt": "! Pode mostrar os peitos, mas não pode mostrar arma aqui, falou?"
+  },
+  {
+   "i": 141,
+   "n": 1290,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/WIRETSCN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Access granted for Level ",
+   "pt": "Acesso concedido ao Nível "
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Access Denied",
+   "pt": "Acesso Negado"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Unknown retina pattern.",
+   "pt": "Padrão de retina desconhecido."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Security breach on Level ",
+   "pt": "Violação de segurança no Nível "
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Access granted for Level 4.",
+   "pt": "Acesso concedido ao Nível 4."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Security breach on Level 4.",
+   "pt": "Violação de segurança no Nível 4."
+  }
+ ]
+}

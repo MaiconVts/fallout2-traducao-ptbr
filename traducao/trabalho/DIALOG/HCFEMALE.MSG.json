@@ -1,0 +1,635 @@
+{
+ "arquivo": "DIALOG/HCFEMALE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a female human.",
+   "pt": "Você vê uma humana."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a female townsperson.",
+   "pt": "Você vê uma moradora da cidade."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a female townsperson. Though her clothing is not fine, she seems proud of herself.",
+   "pt": "Você vê uma moradora da cidade. Embora a roupa dela não seja fina, ela parece ter orgulho de si."
+  },
+  {
+   "i": 3,
+   "n": 147,
+   "som": "",
+   "en": "Is nowhere safe now?",
+   "pt": "Não há mais lugar seguro?"
+  },
+  {
+   "i": 4,
+   "n": 148,
+   "som": "",
+   "en": "When did thuggery become so common?",
+   "pt": "Quando foi que a bandidagem ficou tão comum?"
+  },
+  {
+   "i": 5,
+   "n": 149,
+   "som": "",
+   "en": "I’m thinking about moving… it’s not safe here anymore.",
+   "pt": "Estou pensando em me mudar... aqui já não é mais seguro."
+  },
+  {
+   "i": 6,
+   "n": 150,
+   "som": "",
+   "en": "I heard Franc and Manson are real mutie-haters.",
+   "pt": "Ouvi dizer que Franc e Manson odeiam mutantes de verdade."
+  },
+  {
+   "i": 7,
+   "n": 151,
+   "som": "",
+   "en": "I’m glad they got out… I wonder where they are now.",
+   "pt": "Que bom que saíram... queria saber onde estão agora."
+  },
+  {
+   "i": 8,
+   "n": 152,
+   "som": "",
+   "en": "Franc and Manson are poison. This town will never be the same until they’re caught again.",
+   "pt": "Franc e Manson são veneno. Esta cidade não vai ser a mesma até serem presos de novo."
+  },
+  {
+   "i": 9,
+   "n": 153,
+   "som": "",
+   "en": "Who would kill those guards? That’s inhuman.",
+   "pt": "Quem mataria aqueles guardas? Isso é desumano."
+  },
+  {
+   "i": 10,
+   "n": 154,
+   "som": "",
+   "en": "I can’t believe that this town used to be so peaceful.",
+   "pt": "Não acredito que esta cidade costumava ser tão pacífica."
+  },
+  {
+   "i": 11,
+   "n": 155,
+   "som": "",
+   "en": "How did you manage to convince the guards to let those two bastards out?",
+   "pt": "Como você conseguiu convencer os guardas a soltar aqueles dois desgraçados?"
+  },
+  {
+   "i": 12,
+   "n": 156,
+   "som": "",
+   "en": "Thanks for letting out Franc and Manson. They weren’t causing any real trouble.",
+   "pt": "Obrigada por soltar Franc e Manson. Não estavam causando problema de verdade."
+  },
+  {
+   "i": 13,
+   "n": 157,
+   "som": "",
+   "en": "Where are Franc and Manson now? They really should be back in jail.",
+   "pt": "Onde estão Franc e Manson agora? Eles deviam mesmo voltar pra cadeia."
+  },
+  {
+   "i": 14,
+   "n": 158,
+   "som": "",
+   "en": "Some of my best friends are mutants and ghouls…",
+   "pt": "Alguns dos meus melhores amigos são mutantes e necróticos..."
+  },
+  {
+   "i": 15,
+   "n": 159,
+   "som": "",
+   "en": "I wish we had some more lightbulbs.",
+   "pt": "Queria que a gente tivesse mais lâmpadas."
+  },
+  {
+   "i": 16,
+   "n": 160,
+   "som": "",
+   "en": "What’s that smell?",
+   "pt": "Que cheiro é esse?"
+  },
+  {
+   "i": 17,
+   "n": 161,
+   "som": "",
+   "en": "I’m worried that NCR might try to suck us in.",
+   "pt": "Tenho medo de que a NRC tente nos engolir."
+  },
+  {
+   "i": 18,
+   "n": 162,
+   "som": "",
+   "en": "Do you think New Reno would be a good place to live?",
+   "pt": "Acha que New Reno seria um bom lugar pra morar?"
+  },
+  {
+   "i": 19,
+   "n": 163,
+   "som": "",
+   "en": "I don’t have anything against mutants, but they’re so funny looking.",
+   "pt": "Não tenho nada contra os mutantes, mas eles têm uma cara tão engraçada."
+  },
+  {
+   "i": 20,
+   "n": 164,
+   "som": "",
+   "en": "I’d tell you \"nice work,\" but you’d probably turn me in.",
+   "pt": "Eu diria \"bom trabalho\", mas você provavelmente ia me entregar."
+  },
+  {
+   "i": 21,
+   "n": 165,
+   "som": "",
+   "en": "Jacob and Aileen were mutie-haters, huh? They seemed so nice.",
+   "pt": "Jacob e Aileen odiavam mutantes, é? Pareciam tão gente boa."
+  },
+  {
+   "i": 22,
+   "n": 166,
+   "som": "",
+   "en": "Come on… Aileen?",
+   "pt": "Ah, vá... a Aileen?"
+  },
+  {
+   "i": 23,
+   "n": 167,
+   "som": "",
+   "en": "I can’t believe that human/mutant relations have sunk so low.",
+   "pt": "Não acredito que as relações entre humanos e mutantes caíram tanto."
+  },
+  {
+   "i": 24,
+   "n": 168,
+   "som": "",
+   "en": "Marcus must be pissed at the humans now.",
+   "pt": "O Marcus deve estar puto com os humanos agora."
+  },
+  {
+   "i": 25,
+   "n": 169,
+   "som": "",
+   "en": "I think all us humans better just relax and breathe easy for a while.",
+   "pt": "Acho que é melhor nós, humanos, relaxarmos e respirarmos tranquilos por um tempo."
+  },
+  {
+   "i": 26,
+   "n": 170,
+   "som": "",
+   "en": "I heard the mutants are getting together to destroy the humans!",
+   "pt": "Ouvi dizer que os mutantes estão se juntando pra destruir os humanos!"
+  },
+  {
+   "i": 27,
+   "n": 171,
+   "som": "",
+   "en": "What do the ghouls think about all this?",
+   "pt": "O que os necróticos acham disso tudo?"
+  },
+  {
+   "i": 28,
+   "n": 172,
+   "som": "",
+   "en": "The mine… destroyed… our homes are worthless now. ",
+   "pt": "A mina... destruída... as nossas casas não valem mais nada. "
+  },
+  {
+   "i": 29,
+   "n": 173,
+   "som": "",
+   "en": "We’re ruined.",
+   "pt": "Estamos arruinados."
+  },
+  {
+   "i": 30,
+   "n": 174,
+   "som": "",
+   "en": "This is the end of Broken Hills.",
+   "pt": "É o fim de Broken Hills."
+  },
+  {
+   "i": 31,
+   "n": 175,
+   "som": "",
+   "en": "I’m gonna head for NCR.",
+   "pt": "Vou me mandar pra NRC."
+  },
+  {
+   "i": 32,
+   "n": 176,
+   "som": "",
+   "en": "Who would do such a thing?",
+   "pt": "Quem faria uma coisa dessas?"
+  },
+  {
+   "i": 33,
+   "n": 177,
+   "som": "",
+   "en": "My god… the mine…",
+   "pt": "Meu Deus... a mina..."
+  },
+  {
+   "i": 34,
+   "n": 178,
+   "som": "",
+   "en": "Where’s the justice in the world?",
+   "pt": "Onde está a justiça no mundo?"
+  },
+  {
+   "i": 35,
+   "n": 179,
+   "som": "",
+   "en": "I guess I’ll just kill myself. Without the mine, I can’t support myself.",
+   "pt": "Acho que vou simplesmente me matar. Sem a mina, não tenho como me sustentar."
+  },
+  {
+   "i": 36,
+   "n": 180,
+   "som": "",
+   "en": "Oh, baby… life is hard.",
+   "pt": "Ai, amor... a vida é dura."
+  },
+  {
+   "i": 37,
+   "n": 181,
+   "som": "",
+   "en": "Wow… I never knew anyone strong enough to beat Francis.",
+   "pt": "Uau... eu nunca soube de alguém forte o bastante pra ganhar do Francis."
+  },
+  {
+   "i": 38,
+   "n": 182,
+   "som": "",
+   "en": "You’re so strong!",
+   "pt": "Que força a sua!"
+  },
+  {
+   "i": 39,
+   "n": 183,
+   "som": "",
+   "en": "You’re real tough, huh?",
+   "pt": "Que valentia, hein?"
+  },
+  {
+   "i": 40,
+   "n": 184,
+   "som": "",
+   "en": "Sometimes I feel like a magic 8-ball. I just spout random sayings and walk away.",
+   "pt": "Às vezes me sinto uma bola mágica 8. Solto uma frase qualquer e saio andando."
+  },
+  {
+   "i": 41,
+   "n": 185,
+   "som": "",
+   "en": "Have you ever wrestled a deathclaw?",
+   "pt": "Você já lutou com um destroçador?"
+  },
+  {
+   "i": 42,
+   "n": 186,
+   "som": "",
+   "en": "Are you as smart as you are strong?",
+   "pt": "Você tem tanta inteligência quanto força?"
+  },
+  {
+   "i": 43,
+   "n": 187,
+   "som": "",
+   "en": "Francis sure seems happy lately.",
+   "pt": "O Francis anda bem feliz ultimamente."
+  },
+  {
+   "i": 44,
+   "n": 188,
+   "som": "",
+   "en": "Francis has quite a glow. Did he get laid?",
+   "pt": "O Francis está radiante. Será que se deu bem?"
+  },
+  {
+   "i": 45,
+   "n": 189,
+   "som": "",
+   "en": "Hey there, gimp!",
+   "pt": "E aí, brinquedinho!"
+  },
+  {
+   "i": 46,
+   "n": 190,
+   "som": "",
+   "en": "Still walking straight?",
+   "pt": "Ainda andando direito?"
+  },
+  {
+   "i": 47,
+   "n": 191,
+   "som": "",
+   "en": "Did Francis hurt you?",
+   "pt": "O Francis te machucou?"
+  },
+  {
+   "i": 48,
+   "n": 192,
+   "som": "",
+   "en": "You got a little stain, there.",
+   "pt": "Tem uma manchinha aí."
+  },
+  {
+   "i": 49,
+   "n": 193,
+   "som": "",
+   "en": "How could you be stupid enough to wrestle Francis for those odds?",
+   "pt": "Como alguém pode ser tão idiota a ponto de disputar queda de braço com o Francis nessas condições?"
+  },
+  {
+   "i": 50,
+   "n": 194,
+   "som": "",
+   "en": "I hope you enjoyed it as much as Francis did.",
+   "pt": "Espero que você tenha gostado tanto quanto o Francis."
+  },
+  {
+   "i": 51,
+   "n": 195,
+   "som": "",
+   "en": "Those poor people.",
+   "pt": "Aquela pobre gente."
+  },
+  {
+   "i": 52,
+   "n": 196,
+   "som": "",
+   "en": "Who fell down Jacob’s ladder?",
+   "pt": "Quem caiu da escada do Jacob?"
+  },
+  {
+   "i": 53,
+   "n": 197,
+   "som": "",
+   "en": "(see other floats from 1)",
+   "pt": "(ver outras falas flutuantes do 1)"
+  },
+  {
+   "i": 54,
+   "n": 198,
+   "som": "",
+   "en": "Glad to have you in town.",
+   "pt": "Que bom ter você na cidade."
+  },
+  {
+   "i": 55,
+   "n": 199,
+   "som": "",
+   "en": "Gonna stick around for a while?",
+   "pt": "Vai ficar por aqui um tempo?"
+  },
+  {
+   "i": 56,
+   "n": 200,
+   "som": "",
+   "en": "I hope you like it here!",
+   "pt": "Espero que goste daqui!"
+  },
+  {
+   "i": 57,
+   "n": 201,
+   "som": "",
+   "en": "You’re doing a fine job. Ever consider being sheriff?",
+   "pt": "Você está fazendo um ótimo trabalho. Já pensou em ser xerife?"
+  },
+  {
+   "i": 58,
+   "n": 202,
+   "som": "",
+   "en": "Town seems so much nicer, lately.",
+   "pt": "A cidade parece tão mais agradável ultimamente."
+  },
+  {
+   "i": 59,
+   "n": 203,
+   "som": "",
+   "en": "I think things are finally starting to go our way.",
+   "pt": "Acho que as coisas finalmente estão começando a dar certo pra gente."
+  },
+  {
+   "i": 60,
+   "n": 204,
+   "som": "",
+   "en": "Get away from me, scumbag.",
+   "pt": "Sai de perto de mim, escória."
+  },
+  {
+   "i": 61,
+   "n": 205,
+   "som": "",
+   "en": "I don’t associate with your kind.",
+   "pt": "Não me misturo com gente da sua laia."
+  },
+  {
+   "i": 62,
+   "n": 206,
+   "som": "",
+   "en": "Who let you in?",
+   "pt": "Quem deixou você entrar?"
+  },
+  {
+   "i": 63,
+   "n": 207,
+   "som": "",
+   "en": "I don’t know why they don’t run you out of town.",
+   "pt": "Não sei por que não te expulsam da cidade."
+  },
+  {
+   "i": 64,
+   "n": 208,
+   "som": "",
+   "en": "Please leave me alone.",
+   "pt": "Por favor, me deixe em paz."
+  },
+  {
+   "i": 65,
+   "n": 209,
+   "som": "",
+   "en": "Don't bother me.",
+   "pt": "Não me incomode."
+  },
+  {
+   "i": 66,
+   "n": 210,
+   "som": "",
+   "en": "I can't help you. Go away.",
+   "pt": "Não posso te ajudar. Vá embora."
+  },
+  {
+   "i": 67,
+   "n": 211,
+   "som": "",
+   "en": "Die in the desert, jerk.",
+   "pt": "Morra no deserto, babaca."
+  },
+  {
+   "i": 68,
+   "n": 212,
+   "som": "",
+   "en": "Go away.",
+   "pt": "Vá embora."
+  },
+  {
+   "i": 69,
+   "n": 213,
+   "som": "",
+   "en": "Help me!",
+   "pt": "Socorro!"
+  },
+  {
+   "i": 70,
+   "n": 214,
+   "som": "",
+   "en": "He's over here!",
+   "pt": "A criatura está aqui!"
+  },
+  {
+   "i": 71,
+   "n": 215,
+   "som": "",
+   "en": "Aaaaaaaaaaaaah!",
+   "pt": "Aaaaaaaaaaaaah!"
+  },
+  {
+   "i": 72,
+   "n": 216,
+   "som": "",
+   "en": "Traitor!",
+   "pt": "Traição!"
+  },
+  {
+   "i": 73,
+   "n": 217,
+   "som": "",
+   "en": "Scumbag!",
+   "pt": "Escória!"
+  },
+  {
+   "i": 74,
+   "n": 218,
+   "som": "",
+   "en": "Leave me alone!",
+   "pt": "Me deixa em paz!"
+  },
+  {
+   "i": 75,
+   "n": 219,
+   "som": "",
+   "en": "No! No! No!",
+   "pt": "Não! Não! Não!"
+  },
+  {
+   "i": 76,
+   "n": 220,
+   "som": "",
+   "en": "Don't touch me!",
+   "pt": "Não me toque!"
+  },
+  {
+   "i": 77,
+   "n": 221,
+   "som": "",
+   "en": "Don't hurt me!",
+   "pt": "Não me machuque!"
+  },
+  {
+   "i": 78,
+   "n": 250,
+   "som": "",
+   "en": "Those poor people.",
+   "pt": "Aquela pobre gente."
+  },
+  {
+   "i": 79,
+   "n": 251,
+   "som": "",
+   "en": "Who fell down Jacob’s ladder?",
+   "pt": "Quem caiu da escada do Jacob?"
+  },
+  {
+   "i": 80,
+   "n": 252,
+   "som": "",
+   "en": "Well, look what the desert dragged in.",
+   "pt": "Olha só o que o deserto arrastou pra cá."
+  },
+  {
+   "i": 81,
+   "n": 253,
+   "som": "",
+   "en": "Some of my best friends are mutants and ghouls…",
+   "pt": "Alguns dos meus melhores amigos são mutantes e necróticos..."
+  },
+  {
+   "i": 82,
+   "n": 254,
+   "som": "",
+   "en": "I wish we had some more lightbulbs.",
+   "pt": "Queria que a gente tivesse mais lâmpadas."
+  },
+  {
+   "i": 83,
+   "n": 255,
+   "som": "",
+   "en": "What’s that smell?",
+   "pt": "Que cheiro é esse?"
+  },
+  {
+   "i": 84,
+   "n": 256,
+   "som": "",
+   "en": "I’m worried that NCR might try to suck us in.",
+   "pt": "Tenho medo de que a NRC tente nos engolir."
+  },
+  {
+   "i": 85,
+   "n": 257,
+   "som": "",
+   "en": "Do you think New Reno would be a good place to live?",
+   "pt": "Acha que New Reno seria um bom lugar pra morar?"
+  },
+  {
+   "i": 86,
+   "n": 258,
+   "som": "",
+   "en": "I don’t have anything against mutants, but they’re so funny looking.",
+   "pt": "Não tenho nada contra os mutantes, mas eles têm uma cara tão engraçada."
+  },
+  {
+   "i": 87,
+   "n": 259,
+   "som": "",
+   "en": "Life is hard. Phil’s rotgut shouldn’t be.",
+   "pt": "A vida é dura. A birita do Phil não devia ser."
+  },
+  {
+   "i": 88,
+   "n": 260,
+   "som": "",
+   "en": "I can’t believe that son of a bitch.",
+   "pt": "Não acredito naquele filho da puta."
+  },
+  {
+   "i": 89,
+   "n": 261,
+   "som": "",
+   "en": "My cat’s breath smells like cat food.",
+   "pt": "O hálito do meu gato cheira a comida de gato."
+  }
+ ]
+}

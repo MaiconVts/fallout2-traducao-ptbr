@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/ZSDRVCAR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This car doesn't appear to be functional. Still, it looks to be in better shape than the other cars\r\n in the area. Maybe this one can be fixed.",
+   "pt": "Este carro não parece estar funcionando. Mesmo assim, parece em melhor estado que os outros carros da área. Talvez dê para consertar este."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Currently, this car doesn't appear to be functional, it needs a fuel cell controller.",
+   "pt": "No momento, este carro não parece funcionar, ele precisa de um controlador de célula de combustível."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "You successfully repair the car with the fuel cell controller.",
+   "pt": "Você conserta o carro com o controlador de célula de combustível."
+  },
+  {
+   "i": 3,
+   "n": 210,
+   "som": "",
+   "en": "You fail to repair the car. You fail to repair the car with the fuel cell controller.",
+   "pt": "Você não consegue consertar o carro. Você não consegue consertar o carro com o controlador de célula de combustível."
+  },
+  {
+   "i": 4,
+   "n": 300,
+   "som": "",
+   "en": "You fail to repair the car. Maybe with the fuel cell controller that Smitty was talking\r\n about it could be repaired.",
+   "pt": "Você não consegue consertar o carro. Talvez dê para consertar com o controlador de célula de combustível de que o Smitty falou."
+  },
+  {
+   "i": 5,
+   "n": 400,
+   "som": "",
+   "en": "It would be too noisy to pop open the hood and work on the car.",
+   "pt": "Ia fazer barulho demais abrir o capô e mexer no carro."
+  }
+ ]
+}

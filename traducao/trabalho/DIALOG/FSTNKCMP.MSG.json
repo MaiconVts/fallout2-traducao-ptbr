@@ -1,0 +1,166 @@
+{
+ "arquivo": "DIALOG/FSTNKCMP.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a PoseidoNet Computer.",
+   "pt": "Você vê um computador PoseidoNet."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a PoseidoNet Computer.",
+   "pt": "Você vê um computador PoseidoNet."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a PoseidoNet Computer.",
+   "pt": "Você vê um computador PoseidoNet."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "::beep:: Terminal malfunctioning. Require NavComp installation. ::beep::",
+   "pt": "::bip:: Terminal com defeito. Requer instalação do NavComp. ::bip::"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Welcome to PoseidoNet. This terminal is limited to transmission between one tanker - PMV Valdez - and docking rig. Command?",
+   "pt": "Boas-vindas ao PoseidoNet. Este terminal é limitado à transmissão entre um petroleiro - PMV Valdez - e a plataforma de atracação. Comando?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Go.",
+   "pt": "Ir."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Check status.",
+   "pt": "Verificar status."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Log Off",
+   "pt": "Encerrar sessão"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "-Fuel Tanks: Empty- -Cargo Hold: Empty- -Navigation Computer: Non Functional- -Mooring Lines: Attached-",
+   "pt": "-Tanques de Combustível: Vazios- -Porão de Carga: Vazio- -Computador de Navegação: Não Funcional- -Cabos de Amarração: Presos-"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "-back-",
+   "pt": "-voltar-"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Log Off.",
+   "pt": "Encerrar sessão."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "-Fuel Tanks: Full- -Cargo Hold: Empty- -Navigation Computer: Non Functional- -Mooring Lines: Attached-",
+   "pt": "-Tanques de Combustível: Cheios- -Porão de Carga: Vazio- -Computador de Navegação: Não Funcional- -Cabos de Amarração: Presos-"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "-back-",
+   "pt": "-voltar-"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Log Off",
+   "pt": "Encerrar sessão"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "ERROR: Fuel Tanks Empty.",
+   "pt": "ERRO: Tanques de Combustível Vazios."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "ERROR: Navagational Computer non Functional.",
+   "pt": "ERRO: Computador de Navegação não Funcional."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "-Fuel Tanks: Empty- -Cargo Hold: Empty- -Navigation Computer: Functional- -Mooring Lines: Attached-",
+   "pt": "-Tanques de Combustível: Vazios- -Porão de Carga: Vazio- -Computador de Navegação: Funcional- -Cabos de Amarração: Presos-"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "-Fuel Tanks: Full- -Cargo Hold: Empty- -Navigation Computer: Functional- -Mooring Lines: Attached-",
+   "pt": "-Tanques de Combustível: Cheios- -Porão de Carga: Vazio- -Computador de Navegação: Funcional- -Cabos de Amarração: Presos-"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "You see a PoseidoNet Navagational Computer.",
+   "pt": "Você vê um computador de navegação PoseidoNet."
+  },
+  {
+   "i": 20,
+   "n": 129,
+   "som": "",
+   "en": "[You run through the casting-off sequence quickly, and the ship rockets away from the rig.]",
+   "pt": "[Você passa depressa pela sequência de desatracação, e o navio se afasta da plataforma como um foguete.]"
+  },
+  {
+   "i": 21,
+   "n": 130,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 22,
+   "n": 131,
+   "som": "",
+   "en": "Navagational computer on-line.",
+   "pt": "Computador de navegação on-line."
+  }
+ ]
+}

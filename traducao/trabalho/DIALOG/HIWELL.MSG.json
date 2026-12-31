@@ -1,0 +1,467 @@
+{
+ "arquivo": "DIALOG/HIWELL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the Broken Hills town well.",
+   "pt": "Você vê o poço da cidade de Broken Hills."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "The town well is built with cracked and loose bricks. A dank, musty odor emantes from below.",
+   "pt": "O poço da cidade é feito de tijolos rachados e soltos. Um cheiro úmido e mofado sobe lá de baixo."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "Remembering what Typhon said about hiding the treasure somewhere \"indispensible\" and \"that\r\n wasn't likely to be torn down or plowed over\", you make a thorough check of the old well. A few feet\r\n down on the inside, you notice one brick jutting out substantially from the rest of the wall.",
+   "pt": "Lembrando o que o Typhon disse sobre esconder o tesouro num lugar \"indispensável\" e \"que dificilmente seria derrubado ou passado o arado\", você examina o velho poço minuciosamente. Alguns metros abaixo, por dentro, você nota um tijolo bem mais saliente que o resto da parede."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Goodeee! Trezhur!",
+   "pt": "Obaaa! Tisouro!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Cha-ching! I'm gonna be stinkin' rich!",
+   "pt": "Ka-tching! Eu vou ficar podre de rico!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Gently pulling the loose brick from the wall, you gaze into the darkness looking for the booty you have earned.",
+   "pt": "Puxando com cuidado o tijolo solto da parede, você espia a escuridão à procura do prêmio que conquistou."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Where munneee?",
+   "pt": "Cadê dinheeero?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hmm... can't quite see down there.",
+   "pt": "Hmm... não dá pra ver direito lá embaixo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You heave the useless brick into the well, hoping to free up your hands.",
+   "pt": "Você joga o tijolo inútil no poço, para ficar com as mãos livres."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Huunngh! Get munneee!",
+   "pt": "Huunngh! Pegá dinheeero!"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Hunnngh! All right. Time to get the cash!",
+   "pt": "Hunnngh! Certo. Hora de pegar a grana!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Suddenly, from out of the hole in the well's wall, a sizeable bag with a rope attached to it plunges into the\r\n darkness of the well. In your haste to retrieve the treasure, you failed to notice that the brick you discarded was\r\n attached by a rope to the very loot you were seeking.",
+   "pt": "De repente, do buraco na parede do poço, um saco enorme com uma corda amarrada despenca na escuridão. Na pressa de pegar o tesouro, você não percebeu que o tijolo descartado estava preso por uma corda justamente ao prêmio que procurava."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Poopie!",
+   "pt": "Cocô!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Crap! This sucks!",
+   "pt": "Droga! Que porcaria!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yes, it does suck. It looks like you'll need to figure out a way to get the treasure out of the well. You're much too big\r\n to make it down the well without getting stuck. Looks like you'll need some help.",
+   "pt": "Sim, é uma porcaria. Parece que você vai ter que dar um jeito de tirar o tesouro do poço. Seu corpo é grande demais para descer sem ficar entalado. Parece que você vai precisar de ajuda."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Too big go down well.",
+   "pt": "Grande demais pra descê poço."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "It's no good. I can't get down the well. I'm too big.",
+   "pt": "Não adianta. Não consigo descer no poço. Meu corpo é grande demais."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Uh...friend, this isn't...uh...quite what I had in mind.",
+   "pt": "Ahn... parceiro, isso não é... ahn... bem o que eu tinha em mente."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "GO, shortee!",
+   "pt": "VAI, baxinho!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Short guy nice. Like short guy.",
+   "pt": "Baxinho legal. Gostá baxinho."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Keep goin', Short Round.",
+   "pt": "Continua, Baixinho."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You're doing great! Just a little further.",
+   "pt": "Você está indo muito bem! Só mais um pouco."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "All right, all right. I'm going.... Auugghh... It stinks down here! OK. Almost there... YES!",
+   "pt": "Tá bom, tá bom. Estou indo... Aaargh... Como fede aqui embaixo! Certo. Quase lá... ISSO!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Got muneee?!",
+   "pt": "Pegô dinheeero?!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You got it?!",
+   "pt": "Pegou?!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Yep, it's right here! My GOD! This sack is HUGE! That old man wasn't kidding. There must be a load of cash in here!",
+   "pt": "Sim, está bem aqui! Meu DEUS! Este saco é ENORME! Aquele velho não estava brincando. Deve ter uma montanha de dinheiro aqui dentro!"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "GIMMEEE!!!",
+   "pt": "DÁÁÁ!!!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Tie the sack to the rope! I'll pull it up!",
+   "pt": "Amarra o saco na corda! Eu puxo pra cima!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Yeah, right! So you can go running off with my share? I don't think so! Just give me a second to check it out.",
+   "pt": "Até parece! Pra você sair correndo com a minha parte? Acho que não! Só me dá um segundo pra conferir."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "OK.",
+   "pt": "OK."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Whatever. You're not going anywhere.",
+   "pt": "Tanto faz. Você não vai a lugar nenhum."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I'm opening the sack. It's... it's beautiful! It's so shiny! It's...it's.... Uh oh...",
+   "pt": "Estou abrindo o saco. É... é lindo! É tão brilhante! É... é... Ih, caramba..."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Uh oh?",
+   "pt": "Ih, caramba?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "'Uh oh'? You said 'Uh oh'. Why did you say 'Uh oh'?",
+   "pt": "\"Ih, caramba\"? Você disse \"Ih, caramba\". Por que você disse \"Ih, caramba\"?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Uh... never mind! [snicker]... Check it out.",
+   "pt": "Ahn... deixa pra lá! [risadinha]... Dá uma olhada."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "[Micky ties the sack to the rope, and you haul it up. It's pretty heavy. Maybe Micky's wrong.]",
+   "pt": "[O Micky amarra o saco na corda e você o puxa. É bem pesado. Talvez o Micky esteja errado.]"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Lookee, lookee!",
+   "pt": "Ói só, ói só!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Let's see what we've got here.",
+   "pt": "Vamos ver o que temos aqui."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "[You gingerly open the sack, relishing the adrenaline rush. The fabric of the sack parts to reveal.....]",
+   "pt": "[Você abre o saco com cuidado, saboreando a adrenalina. O tecido se abre e revela.....]"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yah, Yah?",
+   "pt": "É, é?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "What is it?",
+   "pt": "O que é?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "10000 bottlecaps.",
+   "pt": "10000 tampas de garrafa."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "CAPS?!",
+   "pt": "TAMPAS?!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Freakin' bottlecaps?!",
+   "pt": "Malditas tampas de garrafa?!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "That's a pisser, ain't it kid? Well, better luck next time. Get me out of here!",
+   "pt": "Que sacanagem, hein, garoto? Bom, mais sorte da próxima vez. Me tira daqui!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Old ghoul make funnee joke! Ha Ha!",
+   "pt": "Necrótico velho fazê piada engraçada! Ha Ha!"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "That bastard old ghoul tricked me! He just wanted me to waste my time running around so he could laugh at me!",
+   "pt": "Aquele maldito necrótico velho me enganou! Ele só queria que eu perdesse tempo correndo por aí pra poder rir da minha cara!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Uh... friend? A little help here?",
+   "pt": "Ahn... parceiro? Uma ajudinha aqui?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "He knew I'd spend hours... no, DAYS, running all over creation to find that crap he wanted just so he could have a good giggle!",
+   "pt": "Ele sabia que eu ia passar horas... não, DIAS, correndo pra todo canto pra achar aquela tralha que ele queria, só pra poder dar uma boa risada!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Uh... look. There's a large multi-legged thing down here that I'd like to get away from. Could ya hurry up?",
+   "pt": "Ahn... olha. Tem um bicho grande de muitas pernas aqui embaixo do qual eu gostaria de me afastar. Dá pra andar logo?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Typhon should have known that caps were useless these days. Shouldn't he?",
+   "pt": "O Typhon devia saber que tampas não valem mais nada hoje em dia. Não devia?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Oh my GOD! It's crawling on me! HELP!",
+   "pt": "Meu DEUS! Está subindo em mim! SOCORRO!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Y'know, it's really kind of sweet when you think about it. He really thought he was helping me out. Maybe I\r\n shouldn't be so hard on the old guy. ::sigh:: So much for the treasure. I've guess I've got places to go.",
+   "pt": "Sabe, pensando bem, é até bonito. Ele achava mesmo que estava me ajudando. Talvez eu não deva ser tão duro com o velho. ::suspiro:: Lá se vai o tesouro. Acho que tenho lugares pra ir."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "::Whimper...::",
+   "pt": "::Choramingo...::"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "No care bout well no more.",
+   "pt": "Não ligá mais pra poço."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Hmmmm... I keep having this feeling that I've forgotten something about the well. Oh well, no time to waste.",
+   "pt": "Hmmmm... Fico com a sensação de que esqueci alguma coisa sobre o poço. Bom, não há tempo a perder."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Could someone help me out here?",
+   "pt": "Alguém pode me ajudar aqui?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "HELP!!!",
+   "pt": "SOCORRO!!!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Ooooh! Moss! I'm hungry!",
+   "pt": "Ooooh! Musgo! Estou com fome!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "It's crawling on me! Oh God!",
+   "pt": "Está subindo em mim! Meu Deus!"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "I'm gonna get you for this!",
+   "pt": "Você me paga por essa!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Oh my god! Morlocks!",
+   "pt": "Meu Deus! Morlocks!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "[whistle] When I'm a little scared, I [shudder] sing this merry song... [whistle]",
+   "pt": "[assobio] Quando eu fico com um pouco de medo, eu [arrepio] canto esta musiquinha alegre... [assobio]"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "So...mad...right...now!",
+   "pt": "Quanta... raiva... agora... mesmo!"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "I suppose a secret passage would be too much to ask for.",
+   "pt": "Acho que uma passagem secreta seria pedir demais."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "What's going on up there?",
+   "pt": "O que está acontecendo aí em cima?"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+# 0. Look
+{100}{}{Você vê um escravagista.}
+{000}{}{Você vê um escravagista chamado Aidan.}
+
+{150}{}{Ele parece capaz de se virar muito bem numa briga.}
+
+# 1. First Time - Self Initiated (From Where to go)
+{200}{}{Ah, carne fresca.... Boas-vindas à Guilda dos Escravagistas. Meu nome é Aidan. Veio a negócios? É bom que sim.}
+{201}{}{O que exatamente a guilda de vocês faz?}
+{202}{}{Guilda dos Escravagistas?}
+{203}{}{Guida di quê?}
+{204}{}{Aruk kun sung?}
+
+# 2. Yes, join (From 4)
+{215}{}{[Aidan te olha de cima a baixo.] Bom, você tem cara de quem vai se encaixar direitinho, parceiro, mas vai ter que falar com o Metzger, claro. É só passar por aquela porta dos fundos.}
+{216}{}{[Aidan te olha de cima a baixo.] Você não tem cara de quem aguenta o tranco, camarada, mas quem sou eu pra julgar? Tem que falar com o Metzger. Ele fica depois da porta dos fundos.}
+{217}{}{Eu disse pra falar com o Metzger. Você não ouve nem fala, ou é só uma anta mesmo, caralho?}
+{218}{}{Quem é Metzger?}
+{219}{}{Então tenho outra pergunta.}
+{220}{}{Valeu, vou falar.}
+{221}{}{Medguer}
+{222}{}{Hã... tá.}
+
+# 3. Hostile, Start Combat. (From Where to go)
+{230}{}{Agora você morre.}
+
+# 4. (From Where to go, 1-2, 6, 10-11, 16-18)
+{240}{}{Tá de sacanagem! A gente captura e vende escravos. É pra isso que você veio, né? Tá atrás de ação?}
+{241}{}{Tá de sacanagem! A gente captura e vende escravos. Se não veio pra isso, o que quer?} # Intentional errors, please do not change.
+{242}{}{Então você entrou pro bando. Vai ser interessante. Se gosta de ação, escolheu o ramo certo. Se não gosta, não vai durar muito.}
+{243}{}{Nunca pensei que ia ver essa tatuagem numa mulher. Mas ficou boa. Me admira o Metzger... foda-se. E aí, o que você precisa?}
+{244}{}{O que você quer? Se perdeu ou coisa assim?}
+{245}{}{Olá de novo, mocinha. Do que precisa?}
+{246}{}{O quê?}
+{247}{}{Quero entrar pra guilda.}
+{248}{}{Onde vocês arrumam os escravos?}
+{249}{}{Quero comprar uns escravos.}
+{250}{}{Você conhece um homem chamado Vic?}
+{251}{}{Estou procurando um comerciante.}
+{252}{}{Já ouviu falar do Refúgio 13?}
+{253}{}{Tchau.}
+{254}{}{Trabalho.}
+{255}{}{Comida.}
+{256}{}{Matar.}
+{257}{}{Ug.}
+
+# 5. Dumb Kill (From 4)
+{270}{}{Ah, temos aí uma alma sanguinária. Bom... Fale com o chefe. Talvez a gente tenha um lugar pra você. Passe pela porta dos fundos.}
+{271}{}{O Metzger nunca teve uma vaca escravagista, mas se você é tão sanguinária assim, veja com ele. É só passar por aquela porta.}
+{272}{}{Okke.}
+{273}{}{Ãh.}
+{274}{}{Kruk}
+
+# 6. Buy slaves (From 4)
+{280}{}{Fale com o Metzger sobre isso. Ele não costuma vender pro público. Já tem as mãos cheias com... clientes maiores.}
+{281}{}{Quem é Metzger?}
+{282}{}{Posso perguntar outra coisa então?}
+{283}{}{Tá, tchau.}
+{284}{}{E o Vic?}
+
+# 7. Dumb Exit (From 1, 4)
+{290}{}{Não me diga. Some!}
+{291}{}{Vaca burra.}
+{292}{}{Uuk?}
+{293}{}{Humpf.}
+
+# 8. What about buying Vic (From 6, 19)
+{300}{}{Difícil. Aquele imbecil do Vic deixou o Metzger puto por causa de um rádio ou coisa assim. Duvido que ele venda o sujeito. Você vai ter que falar com ele.}
+{301}{}{Bom, ouvi dizer que ele finalmente consertou o rádio. Pergunte ao Metzger. Ele já não serve pra muita coisa, não é mercadoria de primeira.}
+{302}{}{Quem é Metzger?}
+{303}{}{Onde está o Metzger?}
+{304}{}{Tá, valeu. Tchau.}
+
+# 9. Where's Metzger (From 8)
+{310}{}{Está na sala dos fundos, depois daquela porta ali.}
+{311}{}{Tá brincando comigo? Ele está logo ali atrás. É só passar por aquela porta.}
+{312}{}{Tá.}
+{313}{}{Valeu.}
+
+# 10. Who's Metzger? (From 2, 8, 16)
+{320}{}{Porra, você não conhece o Metzger? Que é que você veio fazer nesta cidade, se não foi ver ele? Ele é o chefe da Guilda dos Escravagistas.}
+{321}{}{Quantas vezes tenho que repetir? Ele é o senhor dos escravos. Manda nas coisas nesta cidade.}
+{322}{}{Posso perguntar outra coisa?}
+{323}{}{Tá, valeu.}
+
+# 11. Where do you get slaves from? (From 4)
+{330}{}{Não vou falar disso. O Metzger me enforca. Além do mais, a gente não quer concorrência de fora.}
+{331}{}{Já disse. Não vou falar sobre isso.}
+{332}{}{Fale antes que eu abra um buraco na sua cabeça.}
+{333}{}{Entendi. Outra pergunta?}
+{334}{}{Tá, tchau.}
+
+# 12. Threatened life (From 11)
+{340}{}{Escuta aqui, seu merdinha, não ouse ameaçar a mim nem a ninguém da guilda, ou você morre. Entendeu? Morre.}
+{341}{}{Escuta aqui, sua vadiazinha. Não ouse ameaçar a mim nem a ninguém da guilda, ou você morre. Entendeu? Morre.}
+{342}{}{Agora, jovem Jet-i, você vai morrer.}
+{343}{}{Vai se foder.}
+{344}{}{Desculpa, por favor, não me machuque.}
+{345}{}{É, sei. Desta vez eu deixo você viver.}
+
+# 13. Threaten back (From 12)
+{350}{}{Ah, é? Talvez eu deva abrir um buraco na sua cabeça aqui e agora. O que acha, valentia em pessoa?}
+{351}{}{Pode tentar a sorte.}
+{352}{}{Não me faça rir.}
+{353}{}{Eu só estava brincando, cara.}
+{354}{}{Desculpa. Eu só queria te impressionar.}
+
+# 14. Run along (From 12, 13)
+{360}{}{Vaza, antes que eu mude de ideia.}
+{361}{}{Tá.}
+
+# 15. Food? (From 4)
+{370}{}{O quê? Ah, você deve estar procurando a Mamãe. Errou por um prédio.  Ela fica no prédio logo ao sul. S-u-l. Pra lá. [Aidan aponta pra fora da porta.]}
+{371}{}{Hã? Ãh... Ah.}
+
+# 16. Yes, join - Female (From 4)
+{380}{}{Você até que tem cara de quem se encaixa, mas o Metzger nunca contratou mulher. Não sei por quê, mas duvido que vá começar agora.}
+{381}{}{Você não tem o tipo. Porra, o Metzger nunca contratou mulher. Não sei por quê, mas duvido que comece agora.} # Error intentional, please do not remove.
+{382}{}{Eu disse pra falar com o Metzger.}
+{383}{}{Quem é Metzger?}
+{384}{}{Outra pergunta.}
+{385}{}{Valeu, vou falar.}
+{386}{}{Medguer}
+{387}{}{Hã... tá.}
+
+# 17. Vault 13? (From 4)
+{400}{}{Não, mas eu veria com o chefe. Ele já deve ter rodado por tudo que é canto, porra.}
+{401}{}{Outra pergunta.}
+{402}{}{Tá, valeu. Tchau.}
+
+# 18. Vic/Merchant? (From 4)
+{410}{}{Comerciante? Ah, deve ser o Vic, o cara que vende as tralhas velhas de Refúgio. Ele tá fodido. O Metzger tá bem puto com ele.}
+{411}{}{É, o Vic... o tal do comerciante, né? O que vende as tralhas velhas de Refúgio. Ele tá fodido. O Metzger tá bem puto com ele.}
+{412}{}{Quantas vezes vai me perguntar isso? O Metzger tá com ele.}
+{413}{}{Quem é Metzger?}
+{414}{}{Posso fazer outra pergunta?}
+{415}{}{Ele está à venda?}
+{416}{}{Tá, valeu.}
+
+# 19. Float Greeting (From WTG)
+{430}{}{Aí, rapaziada, olha quem voltou.}
+{431}{}{Corre, é um escravagista! Ah, eu me mato de rir.}
+{432}{}{Voltando pra mais ação?}
+{433}{}{Você sabe o caminho.}
+{434}{}{Pode entrar.}
+{435}{}{Ele está te esperando.}
+{436}{}{E agora?}
+{437}{}{Conheço essa cara feia.}
+{438}{}{Como vão as coisas?}
+{439}{}{Você voltou. Vai entrar pro bando?}

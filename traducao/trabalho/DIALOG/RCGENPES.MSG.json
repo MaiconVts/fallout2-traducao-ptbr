@@ -1,0 +1,915 @@
+{
+ "arquivo": "DIALOG/RCGENPES.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a Redding Townsperson.",
+   "pt": "Você vê um habitante de Redding."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This man looks as though he lives here.",
+   "pt": "Esse homem parece morar aqui."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a mineworker.",
+   "pt": "Você vê um trabalhador de mina."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a farmer from Redding.",
+   "pt": "Você vê um fazendeiro de Redding."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a local man.",
+   "pt": "Você vê um homem do lugar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You see a woman from Redding.",
+   "pt": "Você vê uma mulher de Redding."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This woman looks as though she lives here.",
+   "pt": "Essa mulher parece morar aqui."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You see a local woman.",
+   "pt": "Você vê uma mulher do lugar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You see a woman who probably works in the mines.",
+   "pt": "Você vê uma mulher que deve trabalhar nas minas."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You see a farm-woman.",
+   "pt": "Você vê uma fazendeira."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What are you looking at?",
+   "pt": "Tá olhando o quê?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Welcome to the big city.",
+   "pt": "Boas-vindas à cidade grande."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Been in Redding long?",
+   "pt": "Faz tempo que tá em Redding?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "First time in Redding, huh?",
+   "pt": "Primeira vez em Redding, é?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "We don't want any trouble here.",
+   "pt": "A gente não quer encrenca aqui."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I've been looking at you, too.",
+   "pt": "Eu também tô de olho em você."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Howdy, stranger.",
+   "pt": "Opa, visitante."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What's up?",
+   "pt": "E aí?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "How're you doing?",
+   "pt": "Como vai?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Good day to you.",
+   "pt": "Bom dia pra você."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Yup.",
+   "pt": "Aham."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Heya.",
+   "pt": "E aí."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You see a man with a cool drink in his hand.",
+   "pt": "Você vê um homem com uma bebida gelada na mão."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You see a man ordering a beer.",
+   "pt": "Você vê um homem pedindo uma cerveja."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "This guy's already had too much to drink.",
+   "pt": "Esse cara já bebeu demais."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You see a tippler.",
+   "pt": "Você vê um beberrão."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "This gentleman looks very happy.",
+   "pt": "Esse cavalheiro parece muito feliz."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You see a woman with a cool drink in her hand.",
+   "pt": "Você vê uma mulher com uma bebida gelada na mão."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "You see a woman ordering a beer.",
+   "pt": "Você vê uma mulher pedindo uma cerveja."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "This gal's already had too much to drink.",
+   "pt": "Essa moça já bebeu demais."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "You see a tippler.",
+   "pt": "Você vê uma beberrona."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "This woman looks intoxicated.",
+   "pt": "Essa mulher parece embriagada."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Hello, stranger.",
+   "pt": "Olá, visitante."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hello there.",
+   "pt": "Olá."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Hmmm.",
+   "pt": "Hmmm."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Urp.",
+   "pt": "Urp."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Glug-glug-glug.",
+   "pt": "Glub-glub-glub."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Thanks, stranger.",
+   "pt": "Valeu, visitante."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Not bad for a tribal, I say.",
+   "pt": "Nada mau pra um tribal, eu diria."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I needed that.",
+   "pt": "Tava precisando disso."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Mmm-hmmm.",
+   "pt": "Mmm-hmmm."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "You're my best friend.",
+   "pt": "Te adoro, de verdade."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "What a pal.",
+   "pt": "Que pessoa boa."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You're the best.",
+   "pt": "Você é demais."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Tribals are people, too.",
+   "pt": "Tribal também é gente."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Nothing like friends, is there?",
+   "pt": "Nada como os amigos, né?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I think I'd like to sing…",
+   "pt": "Acho que quero cantar..."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I take back most of what I said about you earlier.",
+   "pt": "Retiro quase tudo o que falei de você antes."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "What a friend.",
+   "pt": "Isso é que é amizade."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Tribals are our kind of people.",
+   "pt": "Tribal é a nossa gente."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Hip, hip, huzzah for the tribal.",
+   "pt": "Hip, hip, hurra pro tribal."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "./~ How dry I am… ./~",
+   "pt": "./~ Como estou seco... ./~"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "./~ 99 bottles of beer on the wall, 99 bottles of beer… ./~",
+   "pt": "./~ 99 garrafas de cerveja na parede, 99 garrafas de cerveja... ./~"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "This man looks at home.",
+   "pt": "Esse homem parece em casa."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You see a man eating a meal.",
+   "pt": "Você vê um homem fazendo uma refeição."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You see a man mending a garment.",
+   "pt": "Você vê um homem remendando uma roupa."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "This man is resting.",
+   "pt": "Esse homem está descansando."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "This man is relaxing in his home.",
+   "pt": "Esse homem está relaxando em casa."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "This woman looks at home.",
+   "pt": "Essa mulher parece em casa."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "You see a woman eating a meal.",
+   "pt": "Você vê uma mulher fazendo uma refeição."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "You see a woman mending a garment.",
+   "pt": "Você vê uma mulher remendando uma roupa."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "This woman is resting.",
+   "pt": "Essa mulher está descansando."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "This woman is relaxing in her home.",
+   "pt": "Essa mulher está relaxando em casa."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "What are you doing here?",
+   "pt": "O que tá fazendo aqui?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I didn't invite you.",
+   "pt": "Não te convidei."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Go away. There aren't any tribal handouts here.",
+   "pt": "Vai embora. Aqui não tem esmola pra tribal."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Beat it! Scram!",
+   "pt": "Cai fora! Some!"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Why are you in my home?",
+   "pt": "Por que tá na minha casa?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "You see a Redding miner.",
+   "pt": "Você vê um mineiro de Redding."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You see a miner.",
+   "pt": "Você vê um mineiro."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "You see a tired miner.",
+   "pt": "Você vê um mineiro cansado."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You see a gold miner.",
+   "pt": "Você vê um garimpeiro de ouro."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You see someone covered in dirt.",
+   "pt": "Você vê uma pessoa coberta de terra."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "This person must be a miner.",
+   "pt": "Essa pessoa deve trabalhar na mina."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "./~ Another day older & deeper in debt ./~",
+   "pt": "./~ Mais um dia mais velho & mais endividado ./~"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I've got dirt everywhere.",
+   "pt": "Tô com terra em tudo que é canto."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "It sure is dark down there.",
+   "pt": "É um breu lá embaixo."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Dig we must.",
+   "pt": "Cavar é preciso."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "We dig 'em and then we die in 'em.",
+   "pt": "A gente cava e depois morre lá dentro."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Why isn't gold ever found on the surface?",
+   "pt": "Por que nunca acham ouro na superfície?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "You see an excited person.",
+   "pt": "Você vê uma pessoa empolgada."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "This person's very nervous.",
+   "pt": "Essa pessoa está muito nervosa."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "You see a person watching the ring.",
+   "pt": "Você vê uma pessoa de olho no ringue."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "This person seems keyed-up.",
+   "pt": "Essa pessoa parece bem agitada."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "You see someone who must have money riding on the fights.",
+   "pt": "Você vê alguém que deve ter dinheiro apostado nas lutas."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "This person looks excited.",
+   "pt": "Essa pessoa parece empolgada."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Get 'im!",
+   "pt": "Pega ele!"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "There goes a week's wages…again.",
+   "pt": "Lá se vai o salário da semana... de novo."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Yeah!",
+   "pt": "É!"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Kill, kill, kill!",
+   "pt": "Mata, mata, mata!"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Go for the throat!",
+   "pt": "Na goela!"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Maim the bastard!",
+   "pt": "Aleija o desgraçado!"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Get up on 'im!",
+   "pt": "Vai pra cima dele!"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Go around! No, the other way!",
+   "pt": "Dá a volta! Não, pro outro lado!"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Watch out!",
+   "pt": "Cuidado!"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "That's the ticket!",
+   "pt": "É isso aí!"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Make me rich!",
+   "pt": "Me deixa rico!"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Gimme those new shoes, baby!",
+   "pt": "Me dá esses sapatos novos, neném!"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Give me some of that sugar!",
+   "pt": "Me dá um pouco desse mel!"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Footwork stupid! Footwork!",
+   "pt": "Os pés, imbecil! Os pés!"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Finish him!",
+   "pt": "Acaba com ele!"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Fight!",
+   "pt": "Briga!"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "You see a young boy.",
+   "pt": "Você vê um menino."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "This little boy has come to the market.",
+   "pt": "Esse garotinho veio ao mercado."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "You see a youth.",
+   "pt": "Você vê um jovem."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "You see a youngster covered with dust.",
+   "pt": "Você vê um jovem coberto de poeira."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "This child is covered with mud.",
+   "pt": "Essa criança está coberta de lama."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "You see a youngster picking its nose.",
+   "pt": "Você vê um moleque com o dedo no nariz."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "You see a child staring at you.",
+   "pt": "Você vê uma criança encarando você."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "You see a wee tike.",
+   "pt": "Você vê um pingo de gente."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "You see a young girl.",
+   "pt": "Você vê uma menina."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "You see a cute little girl.",
+   "pt": "Você vê uma menininha fofa."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Hey there, mister.",
+   "pt": "Ei, moço."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Whatcha doing mister?",
+   "pt": "Que cê tá fazendo, moço?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Are you a cannibal?",
+   "pt": "Você é canibal?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Run away, run away!",
+   "pt": "Corre, corre!"
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "I touched a dead gecko once.",
+   "pt": "Eu encostei numa lagartixa morta uma vez."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Do you eat people?",
+   "pt": "Você come gente?"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "I thought you were supposed to have horns on your head.",
+   "pt": "Achei que era pra você ter chifre na cabeça."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Where are you from?",
+   "pt": "De onde você é?"
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Are you from far away?",
+   "pt": "Você é de longe?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Can't catch me!",
+   "pt": "Não me pega!"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Nyah, nyah, nyah, nyah, nyah!",
+   "pt": "Nhé, nhé, nhé, nhé, nhé!"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "You're funny looking.",
+   "pt": "Você tem uma cara engraçada."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "You smell bad.",
+   "pt": "Você fede."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Hey there, lady.",
+   "pt": "Ei, moça."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Whatcha doing, lady?",
+   "pt": "Que cê tá fazendo, moça?"
+  }
+ ]
+}

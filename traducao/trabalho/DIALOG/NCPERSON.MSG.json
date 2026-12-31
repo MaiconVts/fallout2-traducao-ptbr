@@ -1,0 +1,2938 @@
+{
+ "arquivo": "DIALOG/NCPERSON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of the Reno townsfolk.",
+   "pt": "Você vê um dos moradores de Reno."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a ragged-looking man. He looks bored.",
+   "pt": "Você vê um homem maltrapilho. Ele parece entediado."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see a ragged-looking man. He has a dull look in his eye.",
+   "pt": "Você vê um homem maltrapilho. Ele tem o olhar apagado."
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "You see a ragged-looking man. He looks like he is nursing a hangover.",
+   "pt": "Você vê um homem maltrapilho. Parece que está curando uma ressaca."
+  },
+  {
+   "i": 4,
+   "n": 153,
+   "som": "",
+   "en": "You see a ragged-looking man. He looks a little tipsy.",
+   "pt": "Você vê um homem maltrapilho. Ele parece meio alegrinho."
+  },
+  {
+   "i": 5,
+   "n": 154,
+   "som": "",
+   "en": "You see a ragged-looking man. He gives you an irritated glance, then ignores you.",
+   "pt": "Você vê um homem maltrapilho. Ele olha pra você com irritação e depois te ignora."
+  },
+  {
+   "i": 6,
+   "n": 155,
+   "som": "",
+   "en": "You see a ragged-looking man. He looks pissed off.",
+   "pt": "Você vê um homem maltrapilho. Ele parece puto."
+  },
+  {
+   "i": 7,
+   "n": 160,
+   "som": "",
+   "en": "You see a ragged-looking woman. She looks bored.",
+   "pt": "Você vê uma mulher maltrapilha. Ela parece entediada."
+  },
+  {
+   "i": 8,
+   "n": 161,
+   "som": "",
+   "en": "You see a ragged-looking woman. She has a dull look in her eye.",
+   "pt": "Você vê uma mulher maltrapilha. Ela tem o olhar apagado."
+  },
+  {
+   "i": 9,
+   "n": 162,
+   "som": "",
+   "en": "You see a ragged-looking woman. She is staring a thousand miles away.",
+   "pt": "Você vê uma mulher maltrapilha. Está com o olhar perdido a quilômetros daqui."
+  },
+  {
+   "i": 10,
+   "n": 163,
+   "som": "",
+   "en": "You see a ragged-looking woman. She looks a little drunk.",
+   "pt": "Você vê uma mulher maltrapilha. Ela parece meio bêbada."
+  },
+  {
+   "i": 11,
+   "n": 164,
+   "som": "",
+   "en": "You see a ragged-looking woman. She gives you an irritated glance, then ignores you.",
+   "pt": "Você vê uma mulher maltrapilha. Ela olha pra você com irritação e depois te ignora."
+  },
+  {
+   "i": 12,
+   "n": 165,
+   "som": "",
+   "en": "You see a ragged-looking woman. When she catches your eye, she sneers.",
+   "pt": "Você vê uma mulher maltrapilha. Quando cruza o olhar com você, faz cara de desprezo."
+  },
+  {
+   "i": 13,
+   "n": 200,
+   "som": "",
+   "en": "::Claps::",
+   "pt": "::Bate palmas::"
+  },
+  {
+   "i": 14,
+   "n": 201,
+   "som": "",
+   "en": "::Cheers::",
+   "pt": "::Comemora::"
+  },
+  {
+   "i": 15,
+   "n": 202,
+   "som": "",
+   "en": "Way to burn those Enclave bastards! Way to go!",
+   "pt": "Mandou bem torrando aqueles filhos da puta do Enclave! Aí, hein!"
+  },
+  {
+   "i": 16,
+   "n": 203,
+   "som": "",
+   "en": "Way to crush the Enclave, ",
+   "pt": "Mandou bem esmagando o Enclave, "
+  },
+  {
+   "i": 17,
+   "n": 204,
+   "som": "",
+   "en": "Congrats on stomping the Enclave, ",
+   "pt": "Parabéns por passar por cima do Enclave, "
+  },
+  {
+   "i": 18,
+   "n": 205,
+   "som": "",
+   "en": "Congrats on stomping the Enclave, ",
+   "pt": "Parabéns por passar por cima do Enclave, "
+  },
+  {
+   "i": 19,
+   "n": 215,
+   "som": "",
+   "en": "Uh-oh. Get out of the way.",
+   "pt": "Ih. Sai da frente."
+  },
+  {
+   "i": 20,
+   "n": 216,
+   "som": "",
+   "en": "Just looking at him…her…it…WHATEVER it is gives me the shivers.",
+   "pt": "Só de olhar pra ele... ela... isso... SEJA LÁ o que for, me dá arrepio."
+  },
+  {
+   "i": 21,
+   "n": 217,
+   "som": "",
+   "en": "Think that thing's looking to cap anyone?",
+   "pt": "Será que aquele troço tá querendo apagar alguém?"
+  },
+  {
+   "i": 22,
+   "n": 218,
+   "som": "",
+   "en": "It's hell's fury given flesh. Uh, underneath the armor, that is.",
+   "pt": "É a fúria do inferno em carne e osso. Ahn, debaixo da armadura, quer dizer."
+  },
+  {
+   "i": 23,
+   "n": 219,
+   "som": "",
+   "en": "Stay outta that thing's path.",
+   "pt": "Fica longe do caminho daquele troço."
+  },
+  {
+   "i": 24,
+   "n": 220,
+   "som": "",
+   "en": "Talk about dangerous-looking…",
+   "pt": "Isso é que é cara de perigo..."
+  },
+  {
+   "i": 25,
+   "n": 221,
+   "som": "",
+   "en": "*Gulp*",
+   "pt": "*Glup*"
+  },
+  {
+   "i": 26,
+   "n": 222,
+   "som": "",
+   "en": "I think that Mr. Roboto dude was scanning me.",
+   "pt": "Acho que aquele tal de Mr. Roboto tava me escaneando."
+  },
+  {
+   "i": 27,
+   "n": 223,
+   "som": "",
+   "en": "I think that walking tank just gave me the stare of death. I'm outta here.",
+   "pt": "Acho que aquele tanque ambulante acabou de me dar o olhar da morte. Tô fora."
+  },
+  {
+   "i": 28,
+   "n": 224,
+   "som": "",
+   "en": "I heard that thing fragged three hitmen just yesterday.",
+   "pt": "Ouvi dizer que aquele troço despachou três matadores ontem mesmo."
+  },
+  {
+   "i": 29,
+   "n": 240,
+   "som": "",
+   "en": "Well, hellloooo stud.",
+   "pt": "Ora, olááá, garanhão."
+  },
+  {
+   "i": 30,
+   "n": 241,
+   "som": "",
+   "en": "A stallion like you in need of a saddle? I'm free tomorrow night.",
+   "pt": "Um garanhão como você precisando de sela? Tô livre amanhã à noite."
+  },
+  {
+   "i": 31,
+   "n": 242,
+   "som": "",
+   "en": "What you doing later, sailor?",
+   "pt": "Que que cê vai fazer mais tarde, marujo?"
+  },
+  {
+   "i": 32,
+   "n": 243,
+   "som": "",
+   "en": "Can I feel your muscles?",
+   "pt": "Posso apalpar os teus músculos?"
+  },
+  {
+   "i": 33,
+   "n": 244,
+   "som": "",
+   "en": "How come you don't pass out when you get erect?",
+   "pt": "Como é que você não desmaia quando fica duro?"
+  },
+  {
+   "i": 34,
+   "n": 245,
+   "som": "",
+   "en": "Wanna come over to my place for a drink?",
+   "pt": "Quer passar lá em casa pra uma bebida?"
+  },
+  {
+   "i": 35,
+   "n": 246,
+   "som": "",
+   "en": "I want to eat my dinner off your chest.",
+   "pt": "Quero jantar em cima do teu peito."
+  },
+  {
+   "i": 36,
+   "n": 247,
+   "som": "",
+   "en": "Need a partner for your next film?",
+   "pt": "Precisa de parceira pro teu próximo filme?"
+  },
+  {
+   "i": 37,
+   "n": 248,
+   "som": "",
+   "en": "::Stares at your biceps.::",
+   "pt": "::Fica olhando pros seus bíceps.::"
+  },
+  {
+   "i": 38,
+   "n": 249,
+   "som": "",
+   "en": "::Claps, whistles::",
+   "pt": "::Bate palmas e assobia::"
+  },
+  {
+   "i": 39,
+   "n": 255,
+   "som": "",
+   "en": "Whoa. Check that out.",
+   "pt": "Eita. Olha só aquilo."
+  },
+  {
+   "i": 40,
+   "n": 256,
+   "som": "",
+   "en": "Would you look at THAT?",
+   "pt": "Cê viu AQUILO?"
+  },
+  {
+   "i": 41,
+   "n": 257,
+   "som": "",
+   "en": "::Mouths the word 'damn.'::",
+   "pt": "::Faz com a boca, sem som: \"caramba\".::"
+  },
+  {
+   "i": 42,
+   "n": 258,
+   "som": "",
+   "en": "I KNEW I should have shaved today.",
+   "pt": "Eu SABIA que devia ter feito a barba hoje."
+  },
+  {
+   "i": 43,
+   "n": 259,
+   "som": "",
+   "en": "Come chat with me for a sec, honey-tits.",
+   "pt": "Vem bater um papo comigo, peitinho de mel."
+  },
+  {
+   "i": 44,
+   "n": 260,
+   "som": "",
+   "en": "Tribals got them tits! Damn!",
+   "pt": "Essas tribais têm uns peitos! Caramba!"
+  },
+  {
+   "i": 45,
+   "n": 261,
+   "som": "",
+   "en": "Check out the rack on that tribal.",
+   "pt": "Olha a comissão de frente daquela tribal."
+  },
+  {
+   "i": 46,
+   "n": 262,
+   "som": "",
+   "en": "That there's the main filly of my herd.",
+   "pt": "Aquela ali é a potranca principal da minha manada."
+  },
+  {
+   "i": 47,
+   "n": 263,
+   "som": "",
+   "en": "I'd bathe for that woman.",
+   "pt": "Eu até tomava banho por aquela mulher."
+  },
+  {
+   "i": 48,
+   "n": 264,
+   "som": "",
+   "en": "I got your mother lode right here.",
+   "pt": "Tua mina de ouro tá bem aqui."
+  },
+  {
+   "i": 49,
+   "n": 265,
+   "som": "",
+   "en": "Shake it!",
+   "pt": "Rebola!"
+  },
+  {
+   "i": 50,
+   "n": 266,
+   "som": "",
+   "en": "Work it!",
+   "pt": "Arrasa!"
+  },
+  {
+   "i": 51,
+   "n": 267,
+   "som": "",
+   "en": "::Whistles::",
+   "pt": "::Assobia::"
+  },
+  {
+   "i": 52,
+   "n": 268,
+   "som": "",
+   "en": "Them legs go all the way up?",
+   "pt": "Essas pernas vão até lá em cima?"
+  },
+  {
+   "i": 53,
+   "n": 269,
+   "som": "",
+   "en": "Hey, beautiful, you got a tongue to go with that ass?",
+   "pt": "Ei, linda, cê tem uma língua pra combinar com essa bunda?"
+  },
+  {
+   "i": 54,
+   "n": 270,
+   "som": "",
+   "en": "You got fries to go with that shake, beautiful?",
+   "pt": "Cê tem batata frita pra acompanhar esse shake, linda?"
+  },
+  {
+   "i": 55,
+   "n": 271,
+   "som": "",
+   "en": "Maybe she'll dance tonight.",
+   "pt": "Quem sabe hoje ela dance."
+  },
+  {
+   "i": 56,
+   "n": 272,
+   "som": "",
+   "en": "Did you see her latest film? Red hot, man, red HOT.",
+   "pt": "Cê viu o último filme dela? Pegando fogo, cara, PEGANDO FOGO."
+  },
+  {
+   "i": 57,
+   "n": 273,
+   "som": "",
+   "en": "Excuse me. I have to go to the bathroom and er, comb my hair for a sec.",
+   "pt": "Licença. Tenho que ir no banheiro e, ahn, pentear o cabelo um segundinho."
+  },
+  {
+   "i": 58,
+   "n": 274,
+   "som": "",
+   "en": "I'd like to be her underpants.",
+   "pt": "Queria ser a calcinha dela."
+  },
+  {
+   "i": 59,
+   "n": 275,
+   "som": "",
+   "en": "I'd like to be her underwear.",
+   "pt": "Queria ser a roupa de baixo dela."
+  },
+  {
+   "i": 60,
+   "n": 276,
+   "som": "",
+   "en": "I'd like to smell her shorts.",
+   "pt": "Queria cheirar o short dela."
+  },
+  {
+   "i": 61,
+   "n": 277,
+   "som": "",
+   "en": "That is one foxy lady.",
+   "pt": "Que gata mais fogosa."
+  },
+  {
+   "i": 62,
+   "n": 278,
+   "som": "",
+   "en": "Damn. All them curves and me with no brakes.",
+   "pt": "Caramba. Tanta curva e eu sem freio."
+  },
+  {
+   "i": 63,
+   "n": 279,
+   "som": "",
+   "en": "Check out those bazoongas!",
+   "pt": "Olha o tamanho daqueles melões!"
+  },
+  {
+   "i": 64,
+   "n": 280,
+   "som": "",
+   "en": "Check out those begonias!",
+   "pt": "Olha só aquelas begônias!"
+  },
+  {
+   "i": 65,
+   "n": 281,
+   "som": "",
+   "en": "I want to get a better look at those big brown eyes.",
+   "pt": "Quero ver mais de perto aqueles olhões castanhos."
+  },
+  {
+   "i": 66,
+   "n": 282,
+   "som": "",
+   "en": "Daaaaamn.",
+   "pt": "Caraaaamba."
+  },
+  {
+   "i": 67,
+   "n": 283,
+   "som": "",
+   "en": "Check out those headlights.",
+   "pt": "Olha os faróis."
+  },
+  {
+   "i": 68,
+   "n": 284,
+   "som": "",
+   "en": "I bet she has back problems.",
+   "pt": "Aposto que ela tem problema de coluna."
+  },
+  {
+   "i": 69,
+   "n": 285,
+   "som": "",
+   "en": "You don't look so tough, Mr. Prizefighter.",
+   "pt": "Cê não parece tão durão, Sr. Lutador."
+  },
+  {
+   "i": 70,
+   "n": 286,
+   "som": "",
+   "en": "I got 20 chips riding on you!",
+   "pt": "Tenho 20 fichas apostadas em você!"
+  },
+  {
+   "i": 71,
+   "n": 287,
+   "som": "",
+   "en": "Hey, champ! That last fight was great!",
+   "pt": "Ei, fera! A última luta foi demais!"
+  },
+  {
+   "i": 72,
+   "n": 288,
+   "som": "",
+   "en": "Saw you fight in the ring. Damn good right hook you throw.",
+   "pt": "Te vi lutar no ringue. Que gancho de direita danado de bom cê tem."
+  },
+  {
+   "i": 73,
+   "n": 289,
+   "som": "",
+   "en": "You gonna take the fall? I got 30 chips riding on you.",
+   "pt": "Vai entregar a luta? Tenho 30 fichas apostadas em você."
+  },
+  {
+   "i": 74,
+   "n": 290,
+   "som": "",
+   "en": "How much you bench?",
+   "pt": "Quanto cê pega no supino?"
+  },
+  {
+   "i": 75,
+   "n": 291,
+   "som": "",
+   "en": "Where do you work out?",
+   "pt": "Onde cê malha?"
+  },
+  {
+   "i": 76,
+   "n": 292,
+   "som": "",
+   "en": "Watch out for the Masticator. He has a taste for ears.",
+   "pt": "Cuidado com o Masticator. Ele tem gosto por orelha."
+  },
+  {
+   "i": 77,
+   "n": 293,
+   "som": "",
+   "en": "I'd get you a drink if I hadn't blown all my money betting on your opponent.",
+   "pt": "Eu te pagava uma bebida se não tivesse torrado todo o meu dinheiro apostando no teu adversário."
+  },
+  {
+   "i": 78,
+   "n": 294,
+   "som": "",
+   "en": "You don't look so tough, Ms. Left Hook.",
+   "pt": "Cê não parece tão durona, Sra. Gancho de Esquerda."
+  },
+  {
+   "i": 79,
+   "n": 295,
+   "som": "",
+   "en": "Can I see your abdominal muscles flex?",
+   "pt": "Posso ver o teu abdômen contraído?"
+  },
+  {
+   "i": 80,
+   "n": 300,
+   "som": "",
+   "en": "Stay outta that man's path.",
+   "pt": "Fica longe do caminho daquele homem."
+  },
+  {
+   "i": 81,
+   "n": 301,
+   "som": "",
+   "en": "I think he was looking at me.",
+   "pt": "Acho que ele tava olhando pra mim."
+  },
+  {
+   "i": 82,
+   "n": 302,
+   "som": "",
+   "en": "I think he just gave me the stare of death. I'm outta here.",
+   "pt": "Acho que ele acabou de me dar o olhar da morte. Tô fora."
+  },
+  {
+   "i": 83,
+   "n": 303,
+   "som": "",
+   "en": "I heard he shot down three hitmen just yesterday.",
+   "pt": "Ouvi dizer que ele derrubou três matadores ontem mesmo."
+  },
+  {
+   "i": 84,
+   "n": 304,
+   "som": "",
+   "en": "Just looking at him gives me the shivers.",
+   "pt": "Só de olhar pra ele, me dá arrepio."
+  },
+  {
+   "i": 85,
+   "n": 305,
+   "som": "",
+   "en": "Think he's looking to cap anyone?",
+   "pt": "Será que ele tá querendo apagar alguém?"
+  },
+  {
+   "i": 86,
+   "n": 306,
+   "som": "",
+   "en": "Uh-oh. Get out of the way.",
+   "pt": "Ih. Sai da frente."
+  },
+  {
+   "i": 87,
+   "n": 307,
+   "som": "",
+   "en": "It's hell's fury given flesh.",
+   "pt": "É a fúria do inferno em carne e osso."
+  },
+  {
+   "i": 88,
+   "n": 308,
+   "som": "",
+   "en": "Talk about dangerous-looking…",
+   "pt": "Isso é que é cara de perigo..."
+  },
+  {
+   "i": 89,
+   "n": 309,
+   "som": "",
+   "en": "*Gulp*",
+   "pt": "*Glup*"
+  },
+  {
+   "i": 90,
+   "n": 310,
+   "som": "",
+   "en": "La Femme Nikita, then some.",
+   "pt": "A La Femme Nikita e mais um pouco."
+  },
+  {
+   "i": 91,
+   "n": 311,
+   "som": "",
+   "en": "Just looking at her gives me the shivers.",
+   "pt": "Só de olhar pra ela, me dá arrepio."
+  },
+  {
+   "i": 92,
+   "n": 312,
+   "som": "",
+   "en": "Think she's looking to cap anyone?",
+   "pt": "Será que ela tá querendo apagar alguém?"
+  },
+  {
+   "i": 93,
+   "n": 313,
+   "som": "",
+   "en": "I think she was looking at me.",
+   "pt": "Acho que ela tava olhando pra mim."
+  },
+  {
+   "i": 94,
+   "n": 314,
+   "som": "",
+   "en": "I think she just gave me the stare of death. I'm outta here.",
+   "pt": "Acho que ela acabou de me dar o olhar da morte. Tô fora."
+  },
+  {
+   "i": 95,
+   "n": 315,
+   "som": "",
+   "en": "I heard she shot down three hitmen just yesterday.",
+   "pt": "Ouvi dizer que ela derrubou três matadores ontem mesmo."
+  },
+  {
+   "i": 96,
+   "n": 316,
+   "som": "",
+   "en": "What an ass! Uh, bad ass, that is.",
+   "pt": "Que bunda! Ahn, da pesada, quer dizer."
+  },
+  {
+   "i": 97,
+   "n": 320,
+   "som": "",
+   "en": "What's with all the slavers around here recently?",
+   "pt": "Que que tá acontecendo com tanto escravagista por aqui ultimamente?"
+  },
+  {
+   "i": 98,
+   "n": 321,
+   "som": "",
+   "en": "I ain't seen that slaver around here before…",
+   "pt": "Nunca vi aquele escravagista por aqui..."
+  },
+  {
+   "i": 99,
+   "n": 322,
+   "som": "",
+   "en": "I wonder if the slaver's headed to the Stables…",
+   "pt": "Será que o escravagista tá indo pros Stables..."
+  },
+  {
+   "i": 100,
+   "n": 323,
+   "som": "",
+   "en": "Wonder if that slaver's got any stock…",
+   "pt": "Será que aquele escravagista tem mercadoria..."
+  },
+  {
+   "i": 101,
+   "n": 324,
+   "som": "",
+   "en": "You headed to the stables, slaver?",
+   "pt": "Indo pros Stables, escravagista?"
+  },
+  {
+   "i": 102,
+   "n": 325,
+   "som": "",
+   "en": "ANOTHER slaver. Mordino must have discovered a gold mine somewhere…",
+   "pt": "MAIS UM escravagista. O Mordino deve ter descoberto uma mina de ouro em algum lugar..."
+  },
+  {
+   "i": 103,
+   "n": 326,
+   "som": "",
+   "en": "Slaver's bound for Golgotha.",
+   "pt": "Escravagista tem passagem marcada pra Golgotha."
+  },
+  {
+   "i": 104,
+   "n": 327,
+   "som": "",
+   "en": "That stink from Golgotha was damn awful last night…",
+   "pt": "Aquele fedor de Golgotha tava desgraçado ontem à noite..."
+  },
+  {
+   "i": 105,
+   "n": 328,
+   "som": "",
+   "en": "Friggin' slavers...",
+   "pt": "Escravagistas de merda..."
+  },
+  {
+   "i": 106,
+   "n": 329,
+   "som": "",
+   "en": "Of all the rotten luck…",
+   "pt": "Que azar do cão..."
+  },
+  {
+   "i": 107,
+   "n": 330,
+   "som": "",
+   "en": "Heard they got a new crop o' slaves.",
+   "pt": "Ouvi dizer que chegou uma safra nova de escravos."
+  },
+  {
+   "i": 108,
+   "n": 331,
+   "som": "",
+   "en": "New crop of slaves in the whorehouse.",
+   "pt": "Safra nova de escravos no puteiro."
+  },
+  {
+   "i": 109,
+   "n": 332,
+   "som": "",
+   "en": "Conjunction, Junction.",
+   "pt": "Conjunction, Junction."
+  },
+  {
+   "i": 110,
+   "n": 333,
+   "som": "",
+   "en": "I'm making bank.",
+   "pt": "Tô faturando."
+  },
+  {
+   "i": 111,
+   "n": 334,
+   "som": "",
+   "en": "Sometimes too much to drink is not enough.",
+   "pt": "Às vezes, bebida demais não é o bastante."
+  },
+  {
+   "i": 112,
+   "n": 335,
+   "som": "",
+   "en": "Damned crossroaders in the casinos...",
+   "pt": "Trapaceiros malditos nos cassinos..."
+  },
+  {
+   "i": 113,
+   "n": 336,
+   "som": "",
+   "en": "Great, another low roller.",
+   "pt": "Ótimo, mais um apostador pé-rapado."
+  },
+  {
+   "i": 114,
+   "n": 337,
+   "som": "",
+   "en": "House was against me.",
+   "pt": "A casa tava contra mim."
+  },
+  {
+   "i": 115,
+   "n": 338,
+   "som": "",
+   "en": "Fortune's against me.",
+   "pt": "A sorte tá contra mim."
+  },
+  {
+   "i": 116,
+   "n": 339,
+   "som": "",
+   "en": "Glad they put that guy on the rack…",
+   "pt": "Ainda bem que botaram aquele cara no potro de tortura..."
+  },
+  {
+   "i": 117,
+   "n": 340,
+   "som": "",
+   "en": "Filthy stinkard…",
+   "pt": "Fedorento imundo..."
+  },
+  {
+   "i": 118,
+   "n": 341,
+   "som": "",
+   "en": "Slavers walking round like they own the place…",
+   "pt": "Escravagista andando por aí como se fosse dono do lugar..."
+  },
+  {
+   "i": 119,
+   "n": 342,
+   "som": "",
+   "en": "The House ha'mercy on me.",
+   "pt": "Que a Casa tenha piedade de mim."
+  },
+  {
+   "i": 120,
+   "n": 343,
+   "som": "",
+   "en": "Bad luck, ill wind, not good times, not good times…",
+   "pt": "Azar, vento ruim, tempos ruins, tempos ruins..."
+  },
+  {
+   "i": 121,
+   "n": 344,
+   "som": "",
+   "en": "Reno's a-heating up, time ta move on.",
+   "pt": "Reno tá esquentando, hora de picar a mula."
+  },
+  {
+   "i": 122,
+   "n": 345,
+   "som": "",
+   "en": "That Bishop daughter is out of control.",
+   "pt": "Aquela filha do Bishop tá fora de controle."
+  },
+  {
+   "i": 123,
+   "n": 346,
+   "som": "",
+   "en": "If the Temperance Union lectures me one more time…",
+   "pt": "Se a Liga da Temperança me der mais um sermão..."
+  },
+  {
+   "i": 124,
+   "n": 347,
+   "som": "",
+   "en": "Saw Tully passed out in the gutter again.",
+   "pt": "Vi o Tully desmaiado na sarjeta de novo."
+  },
+  {
+   "i": 125,
+   "n": 348,
+   "som": "",
+   "en": "Damn Den gutter trash.",
+   "pt": "Lixo de sarjeta do Den maldito."
+  },
+  {
+   "i": 126,
+   "n": 349,
+   "som": "",
+   "en": "I got to get out of this town.",
+   "pt": "Tenho que sair desta cidade."
+  },
+  {
+   "i": 127,
+   "n": 350,
+   "som": "",
+   "en": "Saw another O.D. this morning. Flies all over his mouth. And he was SMILING.",
+   "pt": "Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO."
+  },
+  {
+   "i": 128,
+   "n": 351,
+   "som": "",
+   "en": "TRIED to quit, but…",
+   "pt": "Eu TENTEI largar, mas..."
+  },
+  {
+   "i": 129,
+   "n": 352,
+   "som": "",
+   "en": "Slaver better watch it in this town…",
+   "pt": "Escravagista que se cuide nesta cidade..."
+  },
+  {
+   "i": 130,
+   "n": 353,
+   "som": "",
+   "en": "I hate this goddamn town.",
+   "pt": "Odeio esta cidade desgraçada."
+  },
+  {
+   "i": 131,
+   "n": 354,
+   "som": "",
+   "en": "I've been in this town too long.",
+   "pt": "Tô nesta cidade há tempo demais."
+  },
+  {
+   "i": 132,
+   "n": 355,
+   "som": "",
+   "en": "This town's great…except for the tourists.",
+   "pt": "Esta cidade é ótima... tirando os turistas."
+  },
+  {
+   "i": 133,
+   "n": 356,
+   "som": "",
+   "en": "This town's great…except for the slavers.",
+   "pt": "Esta cidade é ótima... tirando os escravagistas."
+  },
+  {
+   "i": 134,
+   "n": 357,
+   "som": "",
+   "en": "This town's great…except for the pimps and whores.",
+   "pt": "Esta cidade é ótima... tirando os cafetões e as putas."
+  },
+  {
+   "i": 135,
+   "n": 365,
+   "som": "",
+   "en": "Is that some kind of slot machine that's following you around?",
+   "pt": "Isso aí é algum caça-níquel te seguindo?"
+  },
+  {
+   "i": 136,
+   "n": 366,
+   "som": "",
+   "en": "Is that a robo-slot machine?",
+   "pt": "Isso é um robô-caça-níquel?"
+  },
+  {
+   "i": 137,
+   "n": 367,
+   "som": "",
+   "en": "Does your robot do tricks? Uh…magic tricks, I mean.",
+   "pt": "O teu robô faz truques? Ahn... truques de mágica, quer dizer."
+  },
+  {
+   "i": 138,
+   "n": 375,
+   "som": "",
+   "en": "Tell me that ain't a mutant.",
+   "pt": "Me diz que aquilo não é um mutante."
+  },
+  {
+   "i": 139,
+   "n": 376,
+   "som": "",
+   "en": "That a mutant?",
+   "pt": "Aquilo é um mutante?"
+  },
+  {
+   "i": 140,
+   "n": 377,
+   "som": "",
+   "en": "Holy shit. Mutants in New Reno. Must mean trouble.",
+   "pt": "Puta que pariu. Mutantes em New Reno. Só pode ser encrenca."
+  },
+  {
+   "i": 141,
+   "n": 378,
+   "som": "",
+   "en": "That mutant is one big mutha.",
+   "pt": "Aquele mutante é um baita filho da mãe."
+  },
+  {
+   "i": 142,
+   "n": 379,
+   "som": "",
+   "en": "Filthy mutant-lover...",
+   "pt": "Amante de mutante imundo..."
+  },
+  {
+   "i": 143,
+   "n": 385,
+   "som": "",
+   "en": "Yer friend has a bone through his nose.",
+   "pt": "Teu amigo tem um osso no nariz."
+  },
+  {
+   "i": 144,
+   "n": 386,
+   "som": "",
+   "en": "Everybody in yer little band stick a bone through their nose to prove themselves?",
+   "pt": "Todo mundo do teu bandinho enfia um osso no nariz pra provar o valor?"
+  },
+  {
+   "i": 145,
+   "n": 387,
+   "som": "",
+   "en": "That fella with you from the 'stick-a-bone-up-my-honker' tribe?",
+   "pt": "Aquele sujeito contigo é da tribo \"enfia-um-osso-na-fuça\"?"
+  },
+  {
+   "i": 146,
+   "n": 388,
+   "som": "",
+   "en": "That fella with the bone in his nose is proof that tribals ain't never gonna be civilized.",
+   "pt": "Aquele sujeito com o osso no nariz é a prova de que tribal nunca vai ser civilizado."
+  },
+  {
+   "i": 147,
+   "n": 389,
+   "som": "",
+   "en": "That fella got a bone in his nose?",
+   "pt": "Aquele sujeito tem um osso no nariz?"
+  },
+  {
+   "i": 148,
+   "n": 390,
+   "som": "",
+   "en": "That fella's got a bone in his nose the size of my arm. Keeee-rist.",
+   "pt": "Aquele sujeito tem um osso no nariz do tamanho do meu braço. Jesus Cristo."
+  },
+  {
+   "i": 149,
+   "n": 391,
+   "som": "",
+   "en": "I don't even want to know how that friend o' yours got that bone in his nose.",
+   "pt": "Não quero nem saber como aquele teu amigo arrumou o osso no nariz."
+  },
+  {
+   "i": 150,
+   "n": 392,
+   "som": "",
+   "en": "Great. It's one of those tribal shit-kickers.",
+   "pt": "Ótimo. É um daqueles tribais caipiras."
+  },
+  {
+   "i": 151,
+   "n": 393,
+   "som": "",
+   "en": "How many tribals are gonna be coming to this town?",
+   "pt": "Quantos tribais vão aparecer nesta cidade?"
+  },
+  {
+   "i": 152,
+   "n": 394,
+   "som": "",
+   "en": "Another primate.",
+   "pt": "Mais um primata."
+  },
+  {
+   "i": 153,
+   "n": 395,
+   "som": "",
+   "en": "Boy's bound for Golgotha.",
+   "pt": "O moleque tem passagem marcada pra Golgotha."
+  },
+  {
+   "i": 154,
+   "n": 396,
+   "som": "",
+   "en": "That stink from Golgotha was damn awful last night…",
+   "pt": "Aquele fedor de Golgotha tava desgraçado ontem à noite..."
+  },
+  {
+   "i": 155,
+   "n": 397,
+   "som": "",
+   "en": "Friggin' tourists.",
+   "pt": "Turistas de merda."
+  },
+  {
+   "i": 156,
+   "n": 398,
+   "som": "",
+   "en": "Of all the rotten luck…",
+   "pt": "Que azar do cão..."
+  },
+  {
+   "i": 157,
+   "n": 399,
+   "som": "",
+   "en": "Heard they got a new crop o' slaves.",
+   "pt": "Ouvi dizer que chegou uma safra nova de escravos."
+  },
+  {
+   "i": 158,
+   "n": 400,
+   "som": "",
+   "en": "Conjunction, Junction.",
+   "pt": "Conjunction, Junction."
+  },
+  {
+   "i": 159,
+   "n": 401,
+   "som": "",
+   "en": "I'm making bank.",
+   "pt": "Tô faturando."
+  },
+  {
+   "i": 160,
+   "n": 402,
+   "som": "",
+   "en": "Sometimes too much to drink is not enough.",
+   "pt": "Às vezes, bebida demais não é o bastante."
+  },
+  {
+   "i": 161,
+   "n": 403,
+   "som": "",
+   "en": "Damned crossroaders in the casinos...",
+   "pt": "Trapaceiros malditos nos cassinos..."
+  },
+  {
+   "i": 162,
+   "n": 404,
+   "som": "",
+   "en": "House was against me.",
+   "pt": "A casa tava contra mim."
+  },
+  {
+   "i": 163,
+   "n": 405,
+   "som": "",
+   "en": "Fortune's against me.",
+   "pt": "A sorte tá contra mim."
+  },
+  {
+   "i": 164,
+   "n": 406,
+   "som": "",
+   "en": "Glad they put that guy on the rack…",
+   "pt": "Ainda bem que botaram aquele cara no potro de tortura..."
+  },
+  {
+   "i": 165,
+   "n": 407,
+   "som": "",
+   "en": "Filthy stinkard…",
+   "pt": "Fedorento imundo..."
+  },
+  {
+   "i": 166,
+   "n": 408,
+   "som": "",
+   "en": "The House ha'mercy on me.",
+   "pt": "Que a Casa tenha piedade de mim."
+  },
+  {
+   "i": 167,
+   "n": 409,
+   "som": "",
+   "en": "Bad luck, ill wind, not good times, not good times…",
+   "pt": "Azar, vento ruim, tempos ruins, tempos ruins..."
+  },
+  {
+   "i": 168,
+   "n": 410,
+   "som": "",
+   "en": "Reno's a-heating up, time ta move on.",
+   "pt": "Reno tá esquentando, hora de picar a mula."
+  },
+  {
+   "i": 169,
+   "n": 411,
+   "som": "",
+   "en": "That Bishop daughter is out of control.",
+   "pt": "Aquela filha do Bishop tá fora de controle."
+  },
+  {
+   "i": 170,
+   "n": 412,
+   "som": "",
+   "en": "If the Temperance Union lectures me one more time…",
+   "pt": "Se a Liga da Temperança me der mais um sermão..."
+  },
+  {
+   "i": 171,
+   "n": 413,
+   "som": "",
+   "en": "Saw Tully passed out in the gutter again.",
+   "pt": "Vi o Tully desmaiado na sarjeta de novo."
+  },
+  {
+   "i": 172,
+   "n": 414,
+   "som": "",
+   "en": "Damn ferner.",
+   "pt": "Gente de fora maldita."
+  },
+  {
+   "i": 173,
+   "n": 415,
+   "som": "",
+   "en": "That one's not from around here.",
+   "pt": "Tá na cara que não é daqui."
+  },
+  {
+   "i": 174,
+   "n": 416,
+   "som": "",
+   "en": "I got to get out of this town.",
+   "pt": "Tenho que sair desta cidade."
+  },
+  {
+   "i": 175,
+   "n": 417,
+   "som": "",
+   "en": "Saw another O.D. this morning. Flies all over his mouth. And he was SMILING.",
+   "pt": "Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO."
+  },
+  {
+   "i": 176,
+   "n": 418,
+   "som": "",
+   "en": "TRIED to quit, but…",
+   "pt": "Eu TENTEI largar, mas..."
+  },
+  {
+   "i": 177,
+   "n": 419,
+   "som": "",
+   "en": "Why risk jumping a claim like that?",
+   "pt": "Por que se arriscar a invadir um garimpo desses?"
+  },
+  {
+   "i": 178,
+   "n": 420,
+   "som": "",
+   "en": "I hate this goddamn town.",
+   "pt": "Odeio esta cidade desgraçada."
+  },
+  {
+   "i": 179,
+   "n": 421,
+   "som": "",
+   "en": "I've been in this town too long.",
+   "pt": "Tô nesta cidade há tempo demais."
+  },
+  {
+   "i": 180,
+   "n": 422,
+   "som": "",
+   "en": "This town's great…except for the tourists.",
+   "pt": "Esta cidade é ótima... tirando os turistas."
+  },
+  {
+   "i": 181,
+   "n": 423,
+   "som": "",
+   "en": "This town's great…except for the slavers.",
+   "pt": "Esta cidade é ótima... tirando os escravagistas."
+  },
+  {
+   "i": 182,
+   "n": 424,
+   "som": "",
+   "en": "This town's great…except for the pimps and whores.",
+   "pt": "Esta cidade é ótima... tirando os cafetões e as putas."
+  },
+  {
+   "i": 183,
+   "n": 425,
+   "som": "",
+   "en": "You selling that woman o' yours?",
+   "pt": "Tá vendendo essa tua mulher?"
+  },
+  {
+   "i": 184,
+   "n": 426,
+   "som": "",
+   "en": "How much for that woman you got with you?",
+   "pt": "Quanto quer por essa mulher que tá contigo?"
+  },
+  {
+   "i": 185,
+   "n": 427,
+   "som": "",
+   "en": "That woman you got with you shore is pretty.",
+   "pt": "Essa mulher que tá contigo é bonita que só."
+  },
+  {
+   "i": 186,
+   "n": 428,
+   "som": "",
+   "en": "Can that woman o' yours cook? If so, I'll take her.",
+   "pt": "Essa tua mulher sabe cozinhar? Se sabe, eu fico com ela."
+  },
+  {
+   "i": 187,
+   "n": 429,
+   "som": "",
+   "en": "How much for that skirt you got with you?",
+   "pt": "Quanto quer pelo rabo de saia que tá contigo?"
+  },
+  {
+   "i": 188,
+   "n": 430,
+   "som": "",
+   "en": "Check out the new boss o' the walk.",
+   "pt": "Olha o novo dono do pedaço."
+  },
+  {
+   "i": 189,
+   "n": 431,
+   "som": "",
+   "en": "Gonna get some action to-night!",
+   "pt": "Hoje à noiiite eu vou me dar bem!"
+  },
+  {
+   "i": 190,
+   "n": 432,
+   "som": "",
+   "en": "Mrs. Bishop shore got a sweet ass.",
+   "pt": "A Sra. Bishop tem uma bunda gostosa que só."
+  },
+  {
+   "i": 191,
+   "n": 450,
+   "som": "",
+   "en": "Mrs. Bishop's shore got a sweet ass.",
+   "pt": "A Sra. Bishop tem uma bunda gostosa que só."
+  },
+  {
+   "i": 192,
+   "n": 451,
+   "som": "",
+   "en": "If the Temperance Union lectures me one more time…",
+   "pt": "Se a Liga da Temperança me der mais um sermão..."
+  },
+  {
+   "i": 193,
+   "n": 452,
+   "som": "",
+   "en": "Great. It's one of those tribal shit-kickers.",
+   "pt": "Ótimo. É um daqueles tribais caipiras."
+  },
+  {
+   "i": 194,
+   "n": 453,
+   "som": "",
+   "en": "How many tribals are gonna be coming to this town?",
+   "pt": "Quantos tribais vão aparecer nesta cidade?"
+  },
+  {
+   "i": 195,
+   "n": 454,
+   "som": "",
+   "en": "Another primate.",
+   "pt": "Mais um primata."
+  },
+  {
+   "i": 196,
+   "n": 455,
+   "som": "",
+   "en": "Tribal's bound for Golgotha.",
+   "pt": "Tribal tem passagem marcada pra Golgotha."
+  },
+  {
+   "i": 197,
+   "n": 456,
+   "som": "",
+   "en": "That stink from Golgotha was damn awful last night…",
+   "pt": "Aquele fedor de Golgotha tava desgraçado ontem à noite..."
+  },
+  {
+   "i": 198,
+   "n": 457,
+   "som": "",
+   "en": "Can't find his ass in a sandstorm…",
+   "pt": "Não acha a própria bunda numa tempestade de areia..."
+  },
+  {
+   "i": 199,
+   "n": 458,
+   "som": "",
+   "en": "Friggin' tourists.",
+   "pt": "Turistas de merda."
+  },
+  {
+   "i": 200,
+   "n": 459,
+   "som": "",
+   "en": "Of all the rotten luck…",
+   "pt": "Que azar do cão..."
+  },
+  {
+   "i": 201,
+   "n": 460,
+   "som": "",
+   "en": "Heard they got a new crop o' slaves.",
+   "pt": "Ouvi dizer que chegou uma safra nova de escravos."
+  },
+  {
+   "i": 202,
+   "n": 461,
+   "som": "",
+   "en": "Conjunction, Junction.",
+   "pt": "Conjunction, Junction."
+  },
+  {
+   "i": 203,
+   "n": 462,
+   "som": "",
+   "en": "I'm making bank.",
+   "pt": "Tô faturando."
+  },
+  {
+   "i": 204,
+   "n": 463,
+   "som": "",
+   "en": "Sometimes too much to drink is not enough.",
+   "pt": "Às vezes, bebida demais não é o bastante."
+  },
+  {
+   "i": 205,
+   "n": 464,
+   "som": "",
+   "en": "Damned crossroaders in the casinos...",
+   "pt": "Trapaceiros malditos nos cassinos..."
+  },
+  {
+   "i": 206,
+   "n": 465,
+   "som": "",
+   "en": "Great, another low roller.",
+   "pt": "Ótimo, mais um apostador pé-rapado."
+  },
+  {
+   "i": 207,
+   "n": 466,
+   "som": "",
+   "en": "House was against me.",
+   "pt": "A casa tava contra mim."
+  },
+  {
+   "i": 208,
+   "n": 467,
+   "som": "",
+   "en": "Fortune's against me.",
+   "pt": "A sorte tá contra mim."
+  },
+  {
+   "i": 209,
+   "n": 468,
+   "som": "",
+   "en": "Glad they put that guy on the rack…",
+   "pt": "Ainda bem que botaram aquele cara no potro de tortura..."
+  },
+  {
+   "i": 210,
+   "n": 469,
+   "som": "",
+   "en": "Filthy stinkard…",
+   "pt": "Fedorento imundo..."
+  },
+  {
+   "i": 211,
+   "n": 470,
+   "som": "",
+   "en": "The House ha'mercy on me.",
+   "pt": "Que a Casa tenha piedade de mim."
+  },
+  {
+   "i": 212,
+   "n": 471,
+   "som": "",
+   "en": "Bad luck, ill wind, not good times, not good times…",
+   "pt": "Azar, vento ruim, tempos ruins, tempos ruins..."
+  },
+  {
+   "i": 213,
+   "n": 472,
+   "som": "",
+   "en": "Reno's a-heating up, time ta move on.",
+   "pt": "Reno tá esquentando, hora de picar a mula."
+  },
+  {
+   "i": 214,
+   "n": 473,
+   "som": "",
+   "en": "That Bishop daughter is out of control.",
+   "pt": "Aquela filha do Bishop tá fora de controle."
+  },
+  {
+   "i": 215,
+   "n": 474,
+   "som": "",
+   "en": "Saw Tully passed out in the gutter again.",
+   "pt": "Vi o Tully desmaiado na sarjeta de novo."
+  },
+  {
+   "i": 216,
+   "n": 475,
+   "som": "",
+   "en": "Damn ferner.",
+   "pt": "Gente de fora maldita."
+  },
+  {
+   "i": 217,
+   "n": 476,
+   "som": "",
+   "en": "That one's not from around here.",
+   "pt": "Tá na cara que não é daqui."
+  },
+  {
+   "i": 218,
+   "n": 477,
+   "som": "",
+   "en": "I got to get out of this town.",
+   "pt": "Tenho que sair desta cidade."
+  },
+  {
+   "i": 219,
+   "n": 478,
+   "som": "",
+   "en": "Saw another O.D. this morning. Flies all over his mouth. And he was SMILING.",
+   "pt": "Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO."
+  },
+  {
+   "i": 220,
+   "n": 479,
+   "som": "",
+   "en": "TRIED to quit, but…",
+   "pt": "Eu TENTEI largar, mas..."
+  },
+  {
+   "i": 221,
+   "n": 480,
+   "som": "",
+   "en": "Why risk jumping a claim like that?",
+   "pt": "Por que se arriscar a invadir um garimpo desses?"
+  },
+  {
+   "i": 222,
+   "n": 481,
+   "som": "",
+   "en": "I hate this goddamn town.",
+   "pt": "Odeio esta cidade desgraçada."
+  },
+  {
+   "i": 223,
+   "n": 482,
+   "som": "",
+   "en": "I've been in this town too long.",
+   "pt": "Tô nesta cidade há tempo demais."
+  },
+  {
+   "i": 224,
+   "n": 483,
+   "som": "",
+   "en": "This town's great…except for the tourists.",
+   "pt": "Esta cidade é ótima... tirando os turistas."
+  },
+  {
+   "i": 225,
+   "n": 484,
+   "som": "",
+   "en": "This town's great…except for the slavers.",
+   "pt": "Esta cidade é ótima... tirando os escravagistas."
+  },
+  {
+   "i": 226,
+   "n": 485,
+   "som": "",
+   "en": "This town's great…except for the pimps and whores.",
+   "pt": "Esta cidade é ótima... tirando os cafetões e as putas."
+  },
+  {
+   "i": 227,
+   "n": 486,
+   "som": "",
+   "en": "Might head downtown, see if any new men are in town…",
+   "pt": "Acho que vou pro centro, ver se tem homem novo na cidade..."
+  },
+  {
+   "i": 228,
+   "n": 487,
+   "som": "",
+   "en": "If the Temperance Union lectures me one more time…",
+   "pt": "Se a Liga da Temperança me der mais um sermão..."
+  },
+  {
+   "i": 229,
+   "n": 490,
+   "som": "",
+   "en": "Way to burn those Enclave bastards! Way to go!",
+   "pt": "Mandou bem torrando aqueles filhos da puta do Enclave! Aí, hein!"
+  },
+  {
+   "i": 230,
+   "n": 491,
+   "som": "",
+   "en": "I always knew the President wanted to kill us all.",
+   "pt": "Eu sempre soube que o Presidente queria matar todo mundo."
+  },
+  {
+   "i": 231,
+   "n": 492,
+   "som": "",
+   "en": "The President was alive? When was the last election?",
+   "pt": "O Presidente tava vivo? Quando foi a última eleição?"
+  },
+  {
+   "i": 232,
+   "n": 493,
+   "som": "",
+   "en": "Way to crush the Enclave, ",
+   "pt": "Mandou bem esmagando o Enclave, "
+  },
+  {
+   "i": 233,
+   "n": 494,
+   "som": "",
+   "en": "The Enclave never messed with me, but I'm glad they're gone.",
+   "pt": "O Enclave nunca mexeu comigo, mas que bom que sumiu."
+  },
+  {
+   "i": 234,
+   "n": 495,
+   "som": "",
+   "en": "I can't believe the Enclave were still fighting the war after all this time. Idiots.",
+   "pt": "Não acredito que o Enclave ainda tava lutando a guerra depois desse tempo todo. Idiotas."
+  },
+  {
+   "i": 235,
+   "n": 496,
+   "som": "",
+   "en": "I felt a great disturbance…as if a hundred evil bastards on an oil derrick suddenly cried out in terror and were suddenly silenced. Strange.",
+   "pt": "Senti uma grande perturbação... como se cem filhos da puta malignos numa plataforma de petróleo gritassem de terror de repente e fossem silenciados de repente. Estranho."
+  },
+  {
+   "i": 236,
+   "n": 497,
+   "som": "",
+   "en": "Congrats on stomping the Enclave, ",
+   "pt": "Parabéns por passar por cima do Enclave, "
+  },
+  {
+   "i": 237,
+   "n": 498,
+   "som": "",
+   "en": "This game was brought to you by the letter Z.",
+   "pt": "Este jogo foi trazido até você pela letra Z."
+  },
+  {
+   "i": 238,
+   "n": 499,
+   "som": "",
+   "en": "We miss Tim Cain. He used to cook wonderful bread. Then he would spank us like small children.",
+   "pt": "Sentimos falta do Tim Cain. Ele fazia um pão maravilhoso. Depois dava palmada na gente que nem em criancinha."
+  },
+  {
+   "i": 239,
+   "n": 500,
+   "som": "",
+   "en": "Yeah, yeah, I'm the Avatar, too.",
+   "pt": "É, é, eu também sou o Avatar."
+  },
+  {
+   "i": 240,
+   "n": 501,
+   "som": "",
+   "en": "New Reno was designed by Chris Avellone and Tom French. Rumor is that they will marry soon.",
+   "pt": "New Reno foi projetada por Chris Avellone e Tom French. Dizem os boatos que os dois vão se casar em breve."
+  },
+  {
+   "i": 241,
+   "n": 502,
+   "som": "",
+   "en": "Feargus got that frowny-look on his face when he saw how many float text messages I have.",
+   "pt": "O Feargus fez aquela cara de bravo quando viu quantas mensagens flutuantes eu tenho."
+  },
+  {
+   "i": 242,
+   "n": 503,
+   "som": "",
+   "en": "You score is 192 out of 208. You really should have used the mutated toe on Horrigan.",
+   "pt": "Sua pontuação é 192 de 208. Você devia mesmo ter usado o dedão mutante no Horrigan."
+  },
+  {
+   "i": 243,
+   "n": 510,
+   "som": "",
+   "en": "You looking for your brother Robby? You know, the Robot? Aw, nevermind.",
+   "pt": "Tá procurando o teu irmão Robby? Sabe, o Robô? Ah, deixa pra lá."
+  },
+  {
+   "i": 244,
+   "n": 511,
+   "som": "",
+   "en": "Sorry, was I in your way? I'll leave town.",
+   "pt": "Desculpa, tava no teu caminho? Vou sair da cidade."
+  },
+  {
+   "i": 245,
+   "n": 512,
+   "som": "",
+   "en": "Sorry, was I breathing your air? I'll stop.",
+   "pt": "Desculpa, tava respirando o teu ar? Vou parar."
+  },
+  {
+   "i": 246,
+   "n": 513,
+   "som": "",
+   "en": "::Knocks on armor:: Anybody in there?",
+   "pt": "::Bate na armadura:: Tem alguém aí dentro?"
+  },
+  {
+   "i": 247,
+   "n": 514,
+   "som": "",
+   "en": "'Danger, Will Robinson! Danger, Will Robinson!' Heh-heh. Uh…just a joke.",
+   "pt": "\"Perigo, Will Robinson! Perigo, Will Robinson!\" Heh-heh. Ahn... é só uma piada."
+  },
+  {
+   "i": 248,
+   "n": 515,
+   "som": "",
+   "en": "Niiiiice armor. Does it have air conditioning?",
+   "pt": "Armadura maaaneira. Tem ar-condicionado?"
+  },
+  {
+   "i": 249,
+   "n": 516,
+   "som": "",
+   "en": "Don't you get hot in there?",
+   "pt": "Não esquenta aí dentro, não?"
+  },
+  {
+   "i": 250,
+   "n": 517,
+   "som": "",
+   "en": "Lose your heart, tin man?",
+   "pt": "Perdeu o coração, homem de lata?"
+  },
+  {
+   "i": 251,
+   "n": 518,
+   "som": "",
+   "en": "Uh, hello, sir…ma'am…whatever you are.",
+   "pt": "Ahn, olá, senhor... senhora... seja lá o que for."
+  },
+  {
+   "i": 252,
+   "n": 519,
+   "som": "",
+   "en": "Anything wrong, sir…ma'am…uh, whatever you are?",
+   "pt": "Algum problema, senhor... senhora... ahn, seja lá o que for?"
+  },
+  {
+   "i": 253,
+   "n": 520,
+   "som": "",
+   "en": "Are you some kind of new walking arcade game?",
+   "pt": "Cê é algum fliperama ambulante de último tipo?"
+  },
+  {
+   "i": 254,
+   "n": 521,
+   "som": "",
+   "en": "Are you one of those new console systems that are coming out?",
+   "pt": "Cê é um daqueles consoles novos que tão saindo?"
+  },
+  {
+   "i": 255,
+   "n": 522,
+   "som": "",
+   "en": "No, I'm NOT going to oil your joints.",
+   "pt": "Não, NÃO vou lubrificar as tuas juntas."
+  },
+  {
+   "i": 256,
+   "n": 523,
+   "som": "",
+   "en": "You look like you were on your way to one of those battle-mech PC games and got lost.",
+   "pt": "Cê parece que tava indo pra um daqueles jogos de robô de batalha pra PC e se perdeu."
+  },
+  {
+   "i": 257,
+   "n": 524,
+   "som": "",
+   "en": "Yeah, yeah, 'clank-whirrr-clank' to you, too.",
+   "pt": "É, é, \"clanc-vrrr-clanc\" pra você também."
+  },
+  {
+   "i": 258,
+   "n": 525,
+   "som": "",
+   "en": "If you think that armor intimidates me, you're right.",
+   "pt": "Se cê acha que essa armadura me intimida, acertou."
+  },
+  {
+   "i": 259,
+   "n": 540,
+   "som": "",
+   "en": "You selling?",
+   "pt": "Tá vendendo?"
+  },
+  {
+   "i": 260,
+   "n": 541,
+   "som": "",
+   "en": "Can I buy your clothes? I mean, right now?",
+   "pt": "Posso comprar a tua roupa? Tipo, agora mesmo?"
+  },
+  {
+   "i": 261,
+   "n": 542,
+   "som": "",
+   "en": "I KNEW I should have shaved today.",
+   "pt": "Eu SABIA que devia ter feito a barba hoje."
+  },
+  {
+   "i": 262,
+   "n": 543,
+   "som": "",
+   "en": "Come chat with me for a sec, honey.",
+   "pt": "Vem bater um papo comigo, docinho."
+  },
+  {
+   "i": 263,
+   "n": 544,
+   "som": "",
+   "en": "C'mon, honey-lips…walk with me.",
+   "pt": "Vem, boquinha de mel... caminha comigo."
+  },
+  {
+   "i": 264,
+   "n": 545,
+   "som": "",
+   "en": "Nimble little minx, aincha?",
+   "pt": "Danadinha ligeira, hein?"
+  },
+  {
+   "i": 265,
+   "n": 546,
+   "som": "",
+   "en": "I'd bathe for you.",
+   "pt": "Eu até tomava banho por você."
+  },
+  {
+   "i": 266,
+   "n": 547,
+   "som": "",
+   "en": "I got your mother lode right here.",
+   "pt": "Tua mina de ouro tá bem aqui."
+  },
+  {
+   "i": 267,
+   "n": 548,
+   "som": "",
+   "en": "Them legs go all the way up?",
+   "pt": "Essas pernas vão até lá em cima?"
+  },
+  {
+   "i": 268,
+   "n": 549,
+   "som": "",
+   "en": "You gonna dance tonight?",
+   "pt": "Vai dançar hoje?"
+  },
+  {
+   "i": 269,
+   "n": 550,
+   "som": "",
+   "en": "Excuse me. I have to go to the bathroom and er, comb my hair for a sec.",
+   "pt": "Licença. Tenho que ir no banheiro e, ahn, pentear o cabelo um segundinho."
+  },
+  {
+   "i": 270,
+   "n": 551,
+   "som": "",
+   "en": "I'd like to be your underwear.",
+   "pt": "Queria ser a tua calcinha."
+  },
+  {
+   "i": 271,
+   "n": 552,
+   "som": "",
+   "en": "I'd like to smell your shorts.",
+   "pt": "Queria cheirar o teu short."
+  },
+  {
+   "i": 272,
+   "n": 553,
+   "som": "",
+   "en": "You are one foxy lady.",
+   "pt": "Cê é uma gata fogosa."
+  },
+  {
+   "i": 273,
+   "n": 554,
+   "som": "",
+   "en": "Screw me if I'm wrong, darling, but don't you want to kiss me?",
+   "pt": "Me joga na parede se eu tiver errado, meu bem, mas cê não tá querendo me beijar?"
+  },
+  {
+   "i": 274,
+   "n": 555,
+   "som": "",
+   "en": "Damn. All them curves and me with no brakes.",
+   "pt": "Caramba. Tanta curva e eu sem freio."
+  },
+  {
+   "i": 275,
+   "n": 556,
+   "som": "",
+   "en": "Know what would look good on you? Me.",
+   "pt": "Sabe o que ia ficar bem em você? Eu."
+  },
+  {
+   "i": 276,
+   "n": 557,
+   "som": "",
+   "en": "Your panties may not be the best thing on earth, but they're damn close to it.",
+   "pt": "A tua calcinha pode não ser a melhor coisa do mundo, mas tá bem perto."
+  },
+  {
+   "i": 277,
+   "n": 558,
+   "som": "",
+   "en": "Nice bazoongas!",
+   "pt": "Que melões!"
+  },
+  {
+   "i": 278,
+   "n": 559,
+   "som": "",
+   "en": "Nice begonias!",
+   "pt": "Belas begônias!"
+  },
+  {
+   "i": 279,
+   "n": 560,
+   "som": "",
+   "en": "Those headlights of yours are gonna blind me.",
+   "pt": "Esses teus faróis vão me cegar."
+  },
+  {
+   "i": 280,
+   "n": 561,
+   "som": "",
+   "en": "Got back problems?",
+   "pt": "Tá com problema de coluna?"
+  },
+  {
+   "i": 281,
+   "n": 580,
+   "som": "",
+   "en": "Hello, sir. How are you?",
+   "pt": "Olá, senhor. Como vai?"
+  },
+  {
+   "i": 282,
+   "n": 581,
+   "som": "",
+   "en": "Anything wrong, sir?",
+   "pt": "Algum problema, senhor?"
+  },
+  {
+   "i": 283,
+   "n": 582,
+   "som": "",
+   "en": "Sorry, was I in your way? I'll leave town.",
+   "pt": "Desculpa, tava no teu caminho? Vou sair da cidade."
+  },
+  {
+   "i": 284,
+   "n": 583,
+   "som": "",
+   "en": "Sorry, was I breathing your air? I'll stop.",
+   "pt": "Desculpa, tava respirando o teu ar? Vou parar."
+  },
+  {
+   "i": 285,
+   "n": 584,
+   "som": "",
+   "en": "Give my regards to your boss.",
+   "pt": "Manda lembranças pro teu chefe."
+  },
+  {
+   "i": 286,
+   "n": 585,
+   "som": "",
+   "en": "Look, please…I don't want any trouble.",
+   "pt": "Olha, por favor... não quero encrenca."
+  },
+  {
+   "i": 287,
+   "n": 586,
+   "som": "",
+   "en": "Hello, ma'am. How are you?",
+   "pt": "Olá, senhora. Como vai?"
+  },
+  {
+   "i": 288,
+   "n": 587,
+   "som": "",
+   "en": "Anything wrong, ma'am?",
+   "pt": "Algum problema, senhora?"
+  },
+  {
+   "i": 289,
+   "n": 600,
+   "som": "",
+   "en": "What's with all the slavers around here recently?",
+   "pt": "Que que tá acontecendo com tanto escravagista por aqui ultimamente?"
+  },
+  {
+   "i": 290,
+   "n": 601,
+   "som": "",
+   "en": "I ain't seen you around here before…",
+   "pt": "Nunca te vi por aqui..."
+  },
+  {
+   "i": 291,
+   "n": 602,
+   "som": "",
+   "en": "If yer lookin' to sell slaves, try the Mordinos.",
+   "pt": "Se cê quer vender escravo, tenta os Mordinos."
+  },
+  {
+   "i": 292,
+   "n": 603,
+   "som": "",
+   "en": "You headed to the stables? They keep most of the slaves there.",
+   "pt": "Indo pros Stables? É lá que guardam a maioria dos escravos."
+  },
+  {
+   "i": 293,
+   "n": 604,
+   "som": "",
+   "en": "Show me your stock.",
+   "pt": "Me mostra a tua mercadoria."
+  },
+  {
+   "i": 294,
+   "n": 605,
+   "som": "",
+   "en": "If you're looking to sell slaves, check with the Mordinos.",
+   "pt": "Se cê quer vender escravo, fala com os Mordinos."
+  },
+  {
+   "i": 295,
+   "n": 606,
+   "som": "",
+   "en": "I hate this goddamn town.",
+   "pt": "Odeio esta cidade desgraçada."
+  },
+  {
+   "i": 296,
+   "n": 607,
+   "som": "",
+   "en": "I've been in this town too long.",
+   "pt": "Tô nesta cidade há tempo demais."
+  },
+  {
+   "i": 297,
+   "n": 608,
+   "som": "",
+   "en": "This town's great…except for the tourists.",
+   "pt": "Esta cidade é ótima... tirando os turistas."
+  },
+  {
+   "i": 298,
+   "n": 609,
+   "som": "",
+   "en": "This town's great…except for the slavers.",
+   "pt": "Esta cidade é ótima... tirando os escravagistas."
+  },
+  {
+   "i": 299,
+   "n": 610,
+   "som": "",
+   "en": "This town's great…except for the pimps and whores.",
+   "pt": "Esta cidade é ótima... tirando os cafetões e as putas."
+  },
+  {
+   "i": 300,
+   "n": 611,
+   "som": "",
+   "en": "There's chem-testing bein' done on slaves north of New Reno, I hear.",
+   "pt": "Ouvi dizer que tão testando narco em escravo ao norte de New Reno."
+  },
+  {
+   "i": 301,
+   "n": 612,
+   "som": "",
+   "en": "Golgotha's south of Reno, in the desert.",
+   "pt": "Golgotha fica ao sul de Reno, no deserto."
+  },
+  {
+   "i": 302,
+   "n": 613,
+   "som": "",
+   "en": "I may be poor, but not in spirit.",
+   "pt": "Posso ser pobre, mas não de espírito."
+  },
+  {
+   "i": 303,
+   "n": 614,
+   "som": "",
+   "en": "I'm not poor, I just have rotten luck.",
+   "pt": "Não sou pobre, só tenho um azar desgraçado."
+  },
+  {
+   "i": 304,
+   "n": 615,
+   "som": "",
+   "en": "That stink from Golgotha was damn awful last night…",
+   "pt": "Aquele fedor de Golgotha tava desgraçado ontem à noite..."
+  },
+  {
+   "i": 305,
+   "n": 616,
+   "som": "",
+   "en": "Dammit! See, I was up 53 chips, then…",
+   "pt": "Porra! Olha, eu tava 53 fichas no lucro, aí..."
+  },
+  {
+   "i": 306,
+   "n": 617,
+   "som": "",
+   "en": "You better be careful around these parts, or you'll be bound for Golgotha.",
+   "pt": "Melhor tomar cuidado por estas bandas, ou cê vai parar em Golgotha."
+  },
+  {
+   "i": 307,
+   "n": 618,
+   "som": "",
+   "en": "New Reno wouldn't be a bad place 'cept for all the friggin' tourists.",
+   "pt": "New Reno não seria um lugar ruim se não fosse por essa turistada de merda."
+  },
+  {
+   "i": 308,
+   "n": 619,
+   "som": "",
+   "en": "Conjunction, Junction.",
+   "pt": "Conjunction, Junction."
+  },
+  {
+   "i": 309,
+   "n": 620,
+   "som": "",
+   "en": "I'm making bank.",
+   "pt": "Tô faturando."
+  },
+  {
+   "i": 310,
+   "n": 621,
+   "som": "",
+   "en": "Sometimes too much to drink is not enough.",
+   "pt": "Às vezes, bebida demais não é o bastante."
+  },
+  {
+   "i": 311,
+   "n": 622,
+   "som": "",
+   "en": "Damned crossroaders in the casinos...",
+   "pt": "Trapaceiros malditos nos cassinos..."
+  },
+  {
+   "i": 312,
+   "n": 623,
+   "som": "",
+   "en": "A low roller is someone who comes into town and bets only a chip or two at the tables.",
+   "pt": "Pé-rapado é quem chega na cidade e aposta só uma ou duas fichas nas mesas."
+  },
+  {
+   "i": 313,
+   "n": 624,
+   "som": "",
+   "en": "House was against me.",
+   "pt": "A casa tava contra mim."
+  },
+  {
+   "i": 314,
+   "n": 625,
+   "som": "",
+   "en": "Fortune's against me.",
+   "pt": "A sorte tá contra mim."
+  },
+  {
+   "i": 315,
+   "n": 626,
+   "som": "",
+   "en": "Glad they put that guy on the rack…",
+   "pt": "Ainda bem que botaram aquele cara no potro de tortura..."
+  },
+  {
+   "i": 316,
+   "n": 627,
+   "som": "",
+   "en": "Filthy stinkard…",
+   "pt": "Fedorento imundo..."
+  },
+  {
+   "i": 317,
+   "n": 628,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "Que que você quer?"
+  },
+  {
+   "i": 318,
+   "n": 629,
+   "som": "",
+   "en": "Bad luck, ill wind, not good times, not good times…",
+   "pt": "Azar, vento ruim, tempos ruins, tempos ruins..."
+  },
+  {
+   "i": 319,
+   "n": 630,
+   "som": "",
+   "en": "Reno's a-heating up, time ta move on.",
+   "pt": "Reno tá esquentando, hora de picar a mula."
+  },
+  {
+   "i": 320,
+   "n": 631,
+   "som": "",
+   "en": "That Bishop daughter is out of control.",
+   "pt": "Aquela filha do Bishop tá fora de controle."
+  },
+  {
+   "i": 321,
+   "n": 632,
+   "som": "",
+   "en": "If the Temperance Union lectures me one more time…",
+   "pt": "Se a Liga da Temperança me der mais um sermão..."
+  },
+  {
+   "i": 322,
+   "n": 633,
+   "som": "",
+   "en": "Saw Tully passed out in the gutter again.",
+   "pt": "Vi o Tully desmaiado na sarjeta de novo."
+  },
+  {
+   "i": 323,
+   "n": 634,
+   "som": "",
+   "en": "I got to get out of this town.",
+   "pt": "Tenho que sair desta cidade."
+  },
+  {
+   "i": 324,
+   "n": 635,
+   "som": "",
+   "en": "Saw another O.D. this morning. Flies all over his mouth. And he was SMILING.",
+   "pt": "Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO."
+  },
+  {
+   "i": 325,
+   "n": 636,
+   "som": "",
+   "en": "TRIED to quit, but…",
+   "pt": "Eu TENTEI largar, mas..."
+  },
+  {
+   "i": 326,
+   "n": 637,
+   "som": "",
+   "en": "Stop bothering me.",
+   "pt": "Para de me encher."
+  },
+  {
+   "i": 327,
+   "n": 638,
+   "som": "",
+   "en": "Look, I ain't got the time to talk to you right now.",
+   "pt": "Olha, não tenho tempo pra falar com você agora."
+  },
+  {
+   "i": 328,
+   "n": 650,
+   "som": "",
+   "en": "Yer friend has a bone through his nose.",
+   "pt": "Teu amigo tem um osso no nariz."
+  },
+  {
+   "i": 329,
+   "n": 651,
+   "som": "",
+   "en": "Everybody in yer little band stick a bone through their nose to prove themselves?",
+   "pt": "Todo mundo do teu bandinho enfia um osso no nariz pra provar o valor?"
+  },
+  {
+   "i": 330,
+   "n": 652,
+   "som": "",
+   "en": "That fella with you from the 'stick-a-bone-up-my-honker' tribe?",
+   "pt": "Aquele sujeito contigo é da tribo \"enfia-um-osso-na-fuça\"?"
+  },
+  {
+   "i": 331,
+   "n": 653,
+   "som": "",
+   "en": "That fella with the bone in his nose is proof that tribals ain't never gonna be civilized.",
+   "pt": "Aquele sujeito com o osso no nariz é a prova de que tribal nunca vai ser civilizado."
+  },
+  {
+   "i": 332,
+   "n": 654,
+   "som": "",
+   "en": "That fella got a bone in his nose?",
+   "pt": "Aquele sujeito tem um osso no nariz?"
+  },
+  {
+   "i": 333,
+   "n": 655,
+   "som": "",
+   "en": "That fella's got a bone in his nose the size of my arm. Keeee-rist.",
+   "pt": "Aquele sujeito tem um osso no nariz do tamanho do meu braço. Jesus Cristo."
+  },
+  {
+   "i": 334,
+   "n": 656,
+   "som": "",
+   "en": "I don't even want to know how that friend o' yours got that bone in his nose.",
+   "pt": "Não quero nem saber como aquele teu amigo arrumou o osso no nariz."
+  },
+  {
+   "i": 335,
+   "n": 657,
+   "som": "",
+   "en": "I hate this goddamn town.",
+   "pt": "Odeio esta cidade desgraçada."
+  },
+  {
+   "i": 336,
+   "n": 658,
+   "som": "",
+   "en": "I've been in this town too long.",
+   "pt": "Tô nesta cidade há tempo demais."
+  },
+  {
+   "i": 337,
+   "n": 659,
+   "som": "",
+   "en": "This town's great…except for the tourists.",
+   "pt": "Esta cidade é ótima... tirando os turistas."
+  },
+  {
+   "i": 338,
+   "n": 660,
+   "som": "",
+   "en": "This town's great…except for the slavers.",
+   "pt": "Esta cidade é ótima... tirando os escravagistas."
+  },
+  {
+   "i": 339,
+   "n": 661,
+   "som": "",
+   "en": "This town's great…except for the pimps and whores.",
+   "pt": "Esta cidade é ótima... tirando os cafetões e as putas."
+  },
+  {
+   "i": 340,
+   "n": 662,
+   "som": "",
+   "en": "There's chem-testing bein' done on slaves north of New Reno, I hear.",
+   "pt": "Ouvi dizer que tão testando narco em escravo ao norte de New Reno."
+  },
+  {
+   "i": 341,
+   "n": 663,
+   "som": "",
+   "en": "Golgotha's south of Reno, in the desert.",
+   "pt": "Golgotha fica ao sul de Reno, no deserto."
+  },
+  {
+   "i": 342,
+   "n": 664,
+   "som": "",
+   "en": "I may be poor, but not in spirit.",
+   "pt": "Posso ser pobre, mas não de espírito."
+  },
+  {
+   "i": 343,
+   "n": 665,
+   "som": "",
+   "en": "I'm not poor, I just have rotten luck.",
+   "pt": "Não sou pobre, só tenho um azar desgraçado."
+  },
+  {
+   "i": 344,
+   "n": 666,
+   "som": "",
+   "en": "That stink from Golgotha was damn awful last night…",
+   "pt": "Aquele fedor de Golgotha tava desgraçado ontem à noite..."
+  },
+  {
+   "i": 345,
+   "n": 667,
+   "som": "",
+   "en": "Dammit! See, I was up 53 chips, then…",
+   "pt": "Porra! Olha, eu tava 53 fichas no lucro, aí..."
+  },
+  {
+   "i": 346,
+   "n": 668,
+   "som": "",
+   "en": "You better be careful around these parts, or you'll be bound for Golgotha.",
+   "pt": "Melhor tomar cuidado por estas bandas, ou cê vai parar em Golgotha."
+  },
+  {
+   "i": 347,
+   "n": 669,
+   "som": "",
+   "en": "New Reno wouldn't be a bad place 'cept for all the friggin' tourists.",
+   "pt": "New Reno não seria um lugar ruim se não fosse por essa turistada de merda."
+  },
+  {
+   "i": 348,
+   "n": 670,
+   "som": "",
+   "en": "Conjunction, Junction.",
+   "pt": "Conjunction, Junction."
+  },
+  {
+   "i": 349,
+   "n": 671,
+   "som": "",
+   "en": "I'm making bank.",
+   "pt": "Tô faturando."
+  },
+  {
+   "i": 350,
+   "n": 672,
+   "som": "",
+   "en": "Sometimes too much to drink is not enough.",
+   "pt": "Às vezes, bebida demais não é o bastante."
+  },
+  {
+   "i": 351,
+   "n": 673,
+   "som": "",
+   "en": "Damned crossroaders in the casinos...",
+   "pt": "Trapaceiros malditos nos cassinos..."
+  },
+  {
+   "i": 352,
+   "n": 674,
+   "som": "",
+   "en": "A low roller is someone who comes into town and bets only a chip or two at the tables.",
+   "pt": "Pé-rapado é quem chega na cidade e aposta só uma ou duas fichas nas mesas."
+  },
+  {
+   "i": 353,
+   "n": 675,
+   "som": "",
+   "en": "House was against me.",
+   "pt": "A casa tava contra mim."
+  },
+  {
+   "i": 354,
+   "n": 676,
+   "som": "",
+   "en": "Fortune's against me.",
+   "pt": "A sorte tá contra mim."
+  },
+  {
+   "i": 355,
+   "n": 677,
+   "som": "",
+   "en": "Glad they put that guy on the rack…",
+   "pt": "Ainda bem que botaram aquele cara no potro de tortura..."
+  },
+  {
+   "i": 356,
+   "n": 678,
+   "som": "",
+   "en": "Filthy stinkard…",
+   "pt": "Fedorento imundo..."
+  },
+  {
+   "i": 357,
+   "n": 679,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "Que que você quer?"
+  },
+  {
+   "i": 358,
+   "n": 680,
+   "som": "",
+   "en": "Bad luck, ill wind, not good times, not good times…",
+   "pt": "Azar, vento ruim, tempos ruins, tempos ruins..."
+  },
+  {
+   "i": 359,
+   "n": 681,
+   "som": "",
+   "en": "Reno's a-heating up, time ta move on.",
+   "pt": "Reno tá esquentando, hora de picar a mula."
+  },
+  {
+   "i": 360,
+   "n": 682,
+   "som": "",
+   "en": "That Bishop daughter is out of control.",
+   "pt": "Aquela filha do Bishop tá fora de controle."
+  },
+  {
+   "i": 361,
+   "n": 683,
+   "som": "",
+   "en": "If the Temperance Union lectures me one more time…",
+   "pt": "Se a Liga da Temperança me der mais um sermão..."
+  },
+  {
+   "i": 362,
+   "n": 684,
+   "som": "",
+   "en": "Saw Tully passed out in the gutter again.",
+   "pt": "Vi o Tully desmaiado na sarjeta de novo."
+  },
+  {
+   "i": 363,
+   "n": 685,
+   "som": "",
+   "en": "I got to get out of this town.",
+   "pt": "Tenho que sair desta cidade."
+  },
+  {
+   "i": 364,
+   "n": 686,
+   "som": "",
+   "en": "Saw another O.D. this morning. Flies all over his mouth. And he was SMILING.",
+   "pt": "Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO."
+  },
+  {
+   "i": 365,
+   "n": 687,
+   "som": "",
+   "en": "TRIED to quit, but…",
+   "pt": "Eu TENTEI largar, mas..."
+  },
+  {
+   "i": 366,
+   "n": 688,
+   "som": "",
+   "en": "Stop bothering me.",
+   "pt": "Para de me encher."
+  },
+  {
+   "i": 367,
+   "n": 689,
+   "som": "",
+   "en": "Look, I ain't got the time to talk to you right now.",
+   "pt": "Olha, não tenho tempo pra falar com você agora."
+  },
+  {
+   "i": 368,
+   "n": 690,
+   "som": "",
+   "en": "She's yer \"wife,\" huh? Can I borrow her fer an hour or two?",
+   "pt": "Ela é a tua \"esposa\", é? Pode me emprestar por uma ou duas horas?"
+  },
+  {
+   "i": 369,
+   "n": 691,
+   "som": "",
+   "en": "Wanna swap wives for a while?",
+   "pt": "Quer trocar de esposa um tempinho?"
+  },
+  {
+   "i": 370,
+   "n": 692,
+   "som": "",
+   "en": "You selling that woman o' yours?",
+   "pt": "Tá vendendo essa tua mulher?"
+  },
+  {
+   "i": 371,
+   "n": 693,
+   "som": "",
+   "en": "How much for that woman you got with you?",
+   "pt": "Quanto quer por essa mulher que tá contigo?"
+  },
+  {
+   "i": 372,
+   "n": 694,
+   "som": "",
+   "en": "That woman you got with you shore is pretty.",
+   "pt": "Essa mulher que tá contigo é bonita que só."
+  },
+  {
+   "i": 373,
+   "n": 695,
+   "som": "",
+   "en": "Can that woman o' yours cook? If so, I'll take her.",
+   "pt": "Essa tua mulher sabe cozinhar? Se sabe, eu fico com ela."
+  },
+  {
+   "i": 374,
+   "n": 696,
+   "som": "",
+   "en": "How much for that skirt you got with you?",
+   "pt": "Quanto quer pelo rabo de saia que tá contigo?"
+  },
+  {
+   "i": 375,
+   "n": 697,
+   "som": "",
+   "en": "Mrs. Bishop shore got a sweet ass.",
+   "pt": "A Sra. Bishop tem uma bunda gostosa que só."
+  },
+  {
+   "i": 376,
+   "n": 700,
+   "som": "",
+   "en": "Gonna get some action to-night!",
+   "pt": "Hoje à noiiite eu vou me dar bem!"
+  },
+  {
+   "i": 377,
+   "n": 701,
+   "som": "",
+   "en": "Find a whore, get some play.",
+   "pt": "Achar uma puta, me divertir um pouco."
+  },
+  {
+   "i": 378,
+   "n": 702,
+   "som": "",
+   "en": "Mrs. Bishop shore got a sweet ass.",
+   "pt": "A Sra. Bishop tem uma bunda gostosa que só."
+  },
+  {
+   "i": 379,
+   "n": 703,
+   "som": "",
+   "en": "There's chem-testing bein' done on slaves north of New Reno, I hear.",
+   "pt": "Ouvi dizer que tão testando narco em escravo ao norte de New Reno."
+  },
+  {
+   "i": 380,
+   "n": 704,
+   "som": "",
+   "en": "Golgotha's south of Reno, in the desert.",
+   "pt": "Golgotha fica ao sul de Reno, no deserto."
+  },
+  {
+   "i": 381,
+   "n": 705,
+   "som": "",
+   "en": "I may be poor, but not in spirit.",
+   "pt": "Posso ser pobre, mas não de espírito."
+  },
+  {
+   "i": 382,
+   "n": 706,
+   "som": "",
+   "en": "I'm not poor, I just have rotten luck.",
+   "pt": "Não sou pobre, só tenho um azar desgraçado."
+  },
+  {
+   "i": 383,
+   "n": 707,
+   "som": "",
+   "en": "How many tribals are gonna be coming to this town?",
+   "pt": "Quantos tribais vão aparecer nesta cidade?"
+  },
+  {
+   "i": 384,
+   "n": 708,
+   "som": "",
+   "en": "Tell the rest of your tribe to stay at home.",
+   "pt": "Fala pro resto da tua tribo ficar em casa."
+  },
+  {
+   "i": 385,
+   "n": 709,
+   "som": "",
+   "en": "Another primate? You tribals breed like mantises.",
+   "pt": "Mais um primata? Vocês tribais procriam que nem louva-a-deus."
+  },
+  {
+   "i": 386,
+   "n": 710,
+   "som": "",
+   "en": "That stink from Golgotha was damn awful last night…",
+   "pt": "Aquele fedor de Golgotha tava desgraçado ontem à noite..."
+  },
+  {
+   "i": 387,
+   "n": 711,
+   "som": "",
+   "en": "Dammit! See, I was up 53 chips, then…",
+   "pt": "Porra! Olha, eu tava 53 fichas no lucro, aí..."
+  },
+  {
+   "i": 388,
+   "n": 712,
+   "som": "",
+   "en": "You better be careful around these parts, or you'll be bound for Golgotha.",
+   "pt": "Melhor tomar cuidado por estas bandas, ou cê vai parar em Golgotha."
+  },
+  {
+   "i": 389,
+   "n": 713,
+   "som": "",
+   "en": "New Reno wouldn't be a bad place 'cept for all the friggin' tourists.",
+   "pt": "New Reno não seria um lugar ruim se não fosse por essa turistada de merda."
+  },
+  {
+   "i": 390,
+   "n": 714,
+   "som": "",
+   "en": "Heard they got a new crop o' slaves.",
+   "pt": "Ouvi dizer que chegou uma safra nova de escravos."
+  },
+  {
+   "i": 391,
+   "n": 715,
+   "som": "",
+   "en": "New crop of slaves in the whorehouse.",
+   "pt": "Safra nova de escravos no puteiro."
+  },
+  {
+   "i": 392,
+   "n": 716,
+   "som": "",
+   "en": "Conjunction, Junction.",
+   "pt": "Conjunction, Junction."
+  },
+  {
+   "i": 393,
+   "n": 717,
+   "som": "",
+   "en": "I'm making bank.",
+   "pt": "Tô faturando."
+  },
+  {
+   "i": 394,
+   "n": 718,
+   "som": "",
+   "en": "Sometimes too much to drink is not enough.",
+   "pt": "Às vezes, bebida demais não é o bastante."
+  },
+  {
+   "i": 395,
+   "n": 719,
+   "som": "",
+   "en": "Damned crossroaders in the casinos...",
+   "pt": "Trapaceiros malditos nos cassinos..."
+  },
+  {
+   "i": 396,
+   "n": 720,
+   "som": "",
+   "en": "A low roller is someone who comes into town and bets only a chip or two at the tables.",
+   "pt": "Pé-rapado é quem chega na cidade e aposta só uma ou duas fichas nas mesas."
+  },
+  {
+   "i": 397,
+   "n": 721,
+   "som": "",
+   "en": "House was against me.",
+   "pt": "A casa tava contra mim."
+  },
+  {
+   "i": 398,
+   "n": 722,
+   "som": "",
+   "en": "Fortune's against me.",
+   "pt": "A sorte tá contra mim."
+  },
+  {
+   "i": 399,
+   "n": 723,
+   "som": "",
+   "en": "Glad they put that guy on the rack…",
+   "pt": "Ainda bem que botaram aquele cara no potro de tortura..."
+  },
+  {
+   "i": 400,
+   "n": 724,
+   "som": "",
+   "en": "Filthy stinkard…",
+   "pt": "Fedorento imundo..."
+  },
+  {
+   "i": 401,
+   "n": 725,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "Que que você quer?"
+  },
+  {
+   "i": 402,
+   "n": 726,
+   "som": "",
+   "en": "Bad luck, ill wind, not good times, not good times…",
+   "pt": "Azar, vento ruim, tempos ruins, tempos ruins..."
+  },
+  {
+   "i": 403,
+   "n": 727,
+   "som": "",
+   "en": "Reno's a-heating up, time ta move on.",
+   "pt": "Reno tá esquentando, hora de picar a mula."
+  },
+  {
+   "i": 404,
+   "n": 728,
+   "som": "",
+   "en": "That Bishop daughter is out of control.",
+   "pt": "Aquela filha do Bishop tá fora de controle."
+  },
+  {
+   "i": 405,
+   "n": 729,
+   "som": "",
+   "en": "If the Temperance Union lectures me one more time…",
+   "pt": "Se a Liga da Temperança me der mais um sermão..."
+  },
+  {
+   "i": 406,
+   "n": 730,
+   "som": "",
+   "en": "Saw Tully passed out in the gutter again.",
+   "pt": "Vi o Tully desmaiado na sarjeta de novo."
+  },
+  {
+   "i": 407,
+   "n": 731,
+   "som": "",
+   "en": "I got to get out of this town.",
+   "pt": "Tenho que sair desta cidade."
+  },
+  {
+   "i": 408,
+   "n": 732,
+   "som": "",
+   "en": "Saw another O.D. this morning. Flies all over his mouth. And he was SMILING.",
+   "pt": "Vi mais uma overdose hoje de manhã. Mosca na boca toda. E o cara tava SORRINDO."
+  },
+  {
+   "i": 409,
+   "n": 733,
+   "som": "",
+   "en": "TRIED to quit, but…",
+   "pt": "Eu TENTEI largar, mas..."
+  },
+  {
+   "i": 410,
+   "n": 734,
+   "som": "",
+   "en": "Stop bothering me.",
+   "pt": "Para de me encher."
+  },
+  {
+   "i": 411,
+   "n": 735,
+   "som": "",
+   "en": "Look, I ain't got the time to talk to you right now.",
+   "pt": "Olha, não tenho tempo pra falar com você agora."
+  },
+  {
+   "i": 412,
+   "n": 736,
+   "som": "",
+   "en": "Might head downtown, see if any new men are in town…",
+   "pt": "Acho que vou pro centro, ver se tem homem novo na cidade..."
+  },
+  {
+   "i": 413,
+   "n": 737,
+   "som": "",
+   "en": "Glad they put that asshole on the rack…",
+   "pt": "Ainda bem que botaram aquele babaca no potro de tortura..."
+  },
+  {
+   "i": 414,
+   "n": 1203,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  },
+  {
+   "i": 415,
+   "n": 1204,
+   "som": "",
+   "en": "! You kick ass! You kick ASS!",
+   "pt": "! Cê é foda! FODA!"
+  },
+  {
+   "i": 416,
+   "n": 1205,
+   "som": "",
+   "en": "! You are so MONEY!",
+   "pt": "! Cê é DEMAIS!"
+  },
+  {
+   "i": 417,
+   "n": 1493,
+   "som": "",
+   "en": "!",
+   "pt": "!"
+  },
+  {
+   "i": 418,
+   "n": 1497,
+   "som": "",
+   "en": "! You kick ass! You kick ASS!",
+   "pt": "! Cê é foda! FODA!"
+  }
+ ]
+}

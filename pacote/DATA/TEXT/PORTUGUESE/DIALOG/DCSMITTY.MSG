@@ -1,0 +1,148 @@
+# 0. Look
+{100}{}{Você vê um velhote seboso.}
+
+{150}{}{Você vê Smitty, o mecânico e dono do ferro-velho.}
+{151}{}{Você vê um velhote seboso com a roupa de trabalho imunda.}
+
+# 1. Get out floats (WtG)
+{200}{}{Seu peste! Dê o fora daqui antes que eu te ensine uma lição!}
+{201}{}{Fora do meu canto!}
+{202}{}{Fora das minhas terras!}
+{203}{}{Peste dos infernos, dê o fora daqui.}
+{204}{}{Some da minha frente.}
+
+# 2. Low Intelligence (WtG)
+{220}{}{Ei, fora das minhas terras.}
+{221}{}{Você aí, sua besta, cai fora.}
+{222}{}{Xô, anda, xô!}
+{223}{}{Não tenho tempo pra gente da sua laia.}
+{224}{}{Desculpa, acho que não falo idiotês.}
+
+# 3. Hello (WtG, 4,5,11, 17,20,25)
+{240}{}{Opa, meu jovem. Em que o velho Smitty pode servir?}
+{241}{}{Opa, coisinha linda. Em que o velho Smitty pode servir?}
+{242}{}{Pelas barbas do profeta, o que é que eu faço por você agora?}
+{243}{}{E aí, gostei muito da comida da Mamãe. Valeu. Agora, o que o velho Smitty pode fazer por você?}
+{244}{}{Eu só queria saber o que você faz aqui.}
+{245}{}{Escuta, coroa, achei este treco aqui em Gecko....}
+{246}{}{Ei, Smitty, eu queria saber daquele carro que você tem pra vender.}
+{247}{}{Trouxe a sua comida da Mamãe.}
+{248}{}{Escuta, coroa, achei este treco aqui em Klamath....}
+{249}{}{Eu só estava dando uma olhada. Até mais, Smitty.}
+
+# 4. Thing from Gecko (3)
+{260}{}{Deixa o velho Smitty dar uma olhada.}
+{261}{}{Claro, aqui está.}
+{262}{}{Pensando bem, deixa eu perguntar outra coisa.}
+{263}{}{Quem sabe outra hora. Tchau, Smitty.}
+
+# 5. Thing from Klamath (3)
+{280}{}{Deixa o velho Smitty dar uma olhada.}
+{281}{}{Claro, aqui está.}
+{282}{}{Pensando bem, deixa eu perguntar outra coisa.}
+{283}{}{Quem sabe outra hora. Tchau, Smitty.}
+
+# 6. Use Controller? (4)
+{300}{}{Ora, ora, isso me parece um controlador de célula de combustível antigo. Hum, aposto que se eu usasse isso no velho Highwayman, ele ia ronronar que nem gatinho.}
+{301}{}{Hã?}
+
+# 7. Use Regulator? (5)
+{310}{}{Hum, isso tem toda a cara de um regulador de célula de combustível. Se eu tivesse um carro que andasse, ia melhorar muito o consumo.}
+{311}{}{Hã?}
+
+# 8. Meal from Mom's delivered (3,18)
+{320}{}{Foi muita bondade sua. Muito gracias, compadre. Toma uma coisinha pelo trabalho. Vai ser útil por estas bandas. (Ele entrega um Stimpak.)}
+{321}{}{Valeu, Smitty. Sem problema. A gente se vê.}
+{322}{}{Bom, hããã... Valeu, mas eu já passei na Mamãe e peguei uma boia, então não vou mais precisar disso.}
+{323}{}{Ops, quem costuma entregar não sou eu. Essa pessoa avisou que está doente hoje. Posso ganhar uns pontos de experiência assim mesmo?}
+{324}{}{Tá, desculpa a confusão. Espero que a Mamãe não me mande embora! Preciso muito deste emprego.}
+{325}{}{Você sabe que a gente não faz mais aquele negócio de comida de graça depois de 24 horas, né?}
+{326}{}{Bom, então quem sabe eu mesmo como.}
+{327}{}{A Mamãe não vai gostar nada disso.}
+
+# 9. Tell about car (6,7)
+{330}{}{Bom, veja só, eu tenho este carro, um Highwayman da Chrysalis Motors. E é uma belezura. Diziam que "Nada para um Highwayman." Feito pra durar, era o que era.}
+{331}{}{Tá, e o que eu tenho a ver com isso?}
+
+# 10. Car-Controller (9)
+{340}{}{Bom, veja só, achei que precisava de uma bateria pro bicho, mas o que eu preciso mesmo é de um controlador de célula de combustível. Aquelas tralhas viviam dando defeito.}
+{341}{}{Bom, eu tenho um desses}
+
+# 11. I've got one of those (10)
+{350}{}{É mesmo? O negócio é o seguinte. Você me dá $2.000 e eu te vendo o carro. Diacho, eu até instalo o controlador pra você. Vai rodar que nem novo. Até carrego com umas células de microfusão que sobraram.}
+{351}{}{Por mim está ótimo. Aqui estão o dinheiro e a peça.}
+{352}{}{Acho que não quero fazer isso agora. Deixa eu perguntar outra coisa, Smitty.}
+{353}{}{Vou pensar. A gente se vê, Smitty.}
+
+# 12. Here's the car (12)
+{370}{}{Só pega leve com ela até esquentar.}
+{371}{}{Tá, pode deixar. Valeu, Smitty.}
+
+# 13. Car-Regulator (9)
+{380}{}{Bom, muito e não tanto ao mesmo tempo.}
+{381}{}{Hã?}
+
+# 14. What? (13)
+{390}{}{O que eu tô dizendo é que ter um regulador é bom, mas você precisa achar um controlador de célula de combustível.}
+{391}{}{Por quê?}
+
+# 15. Why? (14)
+{400}{}{Porque se você tivesse um controlador, e $2.000, eu podia consertar este Highwayman da Chrysalis Motors que tenho aqui, e você ia passear em grande estilo.}
+{401}{}{Sério? Onde eu acho um controlador de célula de combustível?}
+
+# 16. Where do I find one of those? (15)
+{410}{}{Ora, que pergunta boba. Você não acha que, se eu soubesse, eu mesmo estaria rodando no carro?}
+{411}{}{Uau. Vou ter que procurar um desses.}
+
+# 17. Look for one (16)
+{420}{}{Boa ideia. Se achar um, é só voltar aqui com ele. Ah, e não esquece os $2.000, viu.}
+{421}{}{Parece um bom plano, Smitty. Ei, deixa eu te perguntar outra coisa.}
+{422}{}{Vou procurar um agora mesmo. Tchau.}
+
+# 18. Player bought car (WtG)
+{430}{}{Opa, como está indo o carro?}
+{431}{}{Muito bem, Smitty, mas achei esta peça pro carro e não sei o que fazer com ela.}
+{432}{}{Ótimo, Smitty, ótimo mesmo. Ei, trouxe uma comida pra você. Cortesia da Mamãe.}
+{433}{}{Muito bem, Smitty, muito bem. Valeu. A gente se vê. Tchau.}
+
+# 19. Have regulator (18)
+{450}{}{Ora, isso é um regulador de célula de combustível. Vai dar mais rendimento por célula de energia. Posso instalar pra você, se tiver, digamos, $750 pelo serviço.}
+{451}{}{Parece um bom negócio, Smitty. Aqui estão a peça e o dinheiro.}
+{452}{}{Vou ter que pensar, Smitty. Tchau por enquanto.}
+
+# 20. What do you do here? (3)
+{460}{}{Mais é ficar de olho nessa tralha velha toda. Só tenho uma coisa que vale um tostão furado.}
+{461}{}{O que é?}
+{462}{}{Imaginei. Deixa eu te perguntar outra coisa.}
+
+# 21. What's worth anything? (20)
+{470}{}{Ora, não é outro senão este Highwayman da Chrysalis Motors. Diziam que "Nada para um Highwayman". Faziam eles duros na queda, isso eu garanto.}
+{471}{}{Uau, ele anda?}
+
+# 22. Does it run? (21)
+{480}{}{Se andasse, você acha que eu ainda estaria nesta cidade de merda?}
+{481}{}{Hã, sim.}
+{482}{}{Acho que não.}
+
+# 23. Yes (22)
+{490}{}{Bom, você deve ter razão. Acabei me ajeitando por aqui.}
+{491}{}{Entendi.}
+
+# 24. No (22)
+{500}{}{Bom, pensando bem, talvez eu também. Fiquei bem acomodado aqui.}
+{501}{}{Compreendo.}
+
+# 25. Got car (23,24 )
+{510}{}{Mas eu não me importaria de vender o carro. Se alguém me trouxesse a bateria - não, risca isso, hã, acho que eu precisaria de um controlador de célula de combustível. É, se eu tivesse um desses, vendia o carro por $2.000. Até instalava o controlador pra rodar direito.}
+{511}{}{Parece interessante. Vou ter que voltar se um dia achar um controlador de célula de combustível. Deixa eu te perguntar outra coisa agora.}
+{512}{}{Quando achar um, eu volto. Tchau, Smitty.}
+
+# 26. Regulator installed  (19)
+{520}{}{Prontinho. Melhor que novo. Agora pega leve com ela.}
+{521}{}{Pode deixar. Valeu, Smitty. Tchau.}
+
+{600}{}{SAI DE PERTO DO MEU CARRO, DIABOS!}
+
+{650}{}{Que eu não te pegue mais rondando o meu carro desse jeito.}
+{651}{}{Não vai.}
+{652}{}{Uggg-K}

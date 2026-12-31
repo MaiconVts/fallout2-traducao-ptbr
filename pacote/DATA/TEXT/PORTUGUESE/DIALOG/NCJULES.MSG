@@ -1,0 +1,562 @@
+# 0. QUICK LOOK
+
+# 0. LOOK
+{150}{}{Você vê um homem negro de terno surrado. Quando cruza o olhar com você, ele sorri, com o dente de ouro brilhando à luz das lâmpadas.}
+{151}{}{Você vê Jules.}
+
+# 1. FLOAT [SLAVER] (WTG)
+{200}{}{Deixa o Jules te mostrar a área, escravagista.}
+{201}{}{Vai ver os Mordinos, escravagista. São eles que compram a maior parte dos escravos que chegam em New Reno.}
+{202}{}{Chegou agora em Reno, escravagista? Vale a pena falar comigo.}
+{203}{}{Ei, escravagista. Chega aqui um segundo.}
+{204}{}{Escravagista, se você não falou com o Jules, não sabe nem METADE do que New Reno tem pra oferecer.}
+{205}{}{Ô, escravagista! Tem um minutinho?}
+{206}{}{Procurando alguma coisa, escravagista? Deixa o Jules te ajudar a achar.}
+
+# 2. FLOAT [IF PLAYER HAS NEVER SPOKEN TO JULES] (WTG)
+{220}{}{Chegou agora na cidade? Vale a pena falar comigo, gente boa.}
+{221}{}{Ei, você. Chega aqui um segundo.}
+{222}{}{Gente boa, se você não falou com o Jules, não sabe nem METADE do que New Reno tem pra oferecer.}
+{223}{}{New Reno é um lugar perigoso, gente boa. Deixa eu te contar o que faz bem e o que faz mal pra saúde.}
+{224}{}{Ô! Tem um minutinho, gente boa?}
+{225}{}{Gente boa, eu e você precisamos trocar umas palavrinhas. Deixa o Jules te mostrar a área.}
+{226}{}{Procurando alguma coisa, gente boa? Deixa o Jules te ajudar a achar.}
+
+# 3. FLOAT ENCLAVE_DESTROYED (WTG)
+{240}{}{Aleluia! Eu sempre SOUBE que você ia virar uma lenda! SABIA!}
+{241}{}{Lenda passando! Abre caminho, abre caminho!}
+{242}{}{Vem cá dar um alô pro seu velho chapa Jules.}
+{243}{}{Vai dividir um pouco da sua fama comigo, minha len-da?}
+{244}{}{Vai dividir um pouco da sua nova riqueza comigo, minha len-da?}
+{245}{}{O Jules sempre te tratou bem... então fala pra todo mundo que me conhece, falô, len-da?}
+{246}{}{Ouvi dizer que os Corsican Bros tão te procurando, len-da...}
+
+# 4. FLOAT [POWER ARMOR] (WTG)
+{260}{}{Caraaamba. Acho que eu e você devíamos ser amigos.}
+{261}{}{Como é que você vai ao banheiro com esse troço?}
+{262}{}{Que porra é AQUILO? Um carro que anda?}
+{263}{}{Os noiados vão pirar quando te virem chegando nesse troço.}
+
+# 5. FLOAT [MADE MAN] (WTG)
+{280}{}{Vai falar bem de mim pro chefão, irmão?}
+{281}{}{Ô, irmão, cê não esqueceu do seu amigo Jules nessa subida pro topo, esqueceu?}
+{282}{}{Ô, escuro e letal! Pelo visto New Reno te fez um BEM danado!}
+{283}{}{Se o seu chefe precisar de alguém pra vender Jet pra ele, tô aqui...}
+{284}{}{Vai falar bem de mim pro chefão, irmã?}
+{285}{}{Ô, irmã, cê não esqueceu do seu amigo Jules nessa subida pro topo, esqueceu?}
+
+# 7. FLOAT [MALE PRIZEFIGHTER] (WTG)
+{300}{}{Ô, campeão! Pelo visto New Reno tá te fazendo bem!}
+{301}{}{Ô, campeão, cê não esqueceu do seu chapa Jules nessa subida pro topo, esqueceu?}
+{302}{}{A Dona Sorte tá sorrindo pra você, irmão. Você tem a MÁGICA.}
+{303}{}{Eu sempre soube que ia ver o seu nome em letreiro luminoso. Soube na primeira vez que te vi.}
+{304}{}{Ô, irmã dos punhos! Pelo visto New Reno tá te fazendo bem!}
+{305}{}{Ô, irmã do soco, cê não esqueceu do seu chapa Jules nessa subida pro topo, esqueceu?}
+{306}{}{A Dona Sorte tá sorrindo pra você, Dona Pugilista. Você tem a MÁGICA.}
+
+# 9. FLOAT [MALE PORN STAR] (WTG)
+{320}{}{Caramba, olha ESSA estrela brilhando... cê brilha tanto que mal consigo te ver, irmão!}
+{321}{}{Ô, meu irmão bem-dotado! Pelo visto New Reno te fez um BEM danado!}
+{322}{}{Que tal me apresentar pra umas dessas atrizes que trabalham com você, irmão?}
+{323}{}{Ô, cê não esqueceu do seu amigo Jules nessa subida pro topo, esqueceu?}
+{324}{}{A Dona Sorte tá sorrindo pra você, cara. Você tem a MÁGICA.}
+{325}{}{Eu sempre soube que ia ver o seu nome em letreiro luminoso. Soube na primeira vez que te vi.}
+
+# 10. FLOAT [FEMALE PORN STAR] (WTG)
+{340}{}{Olha ESSA doce irmã cheia de alma.}
+{341}{}{Meu coração dispara só de te ver.}
+{342}{}{Vai, irmã, dá um beijo no seu velho chapa Jules.}
+{343}{}{Caramba, olha ESSA estrela brilhando... tanto que mal consigo te ver, irmã!}
+{344}{}{Ô! Pelo visto New Reno te fez um BEM danado!}
+{345}{}{Que tal me deixar estrelar umas cenas com você, docinho?}
+{346}{}{Ô, cê não esqueceu do seu amigo Jules nessa subida pro topo, esqueceu?}
+{347}{}{A Dona Sorte tá sorrindo pra você, docinho. Você tem a MÁGICA.}
+{348}{}{Eu sempre soube que ia ver o seu nome em letreiro luminoso, irmã. Soube na primeira vez que te vi.}
+{349}{}{Você é uma dama de muita classe quando tá rebolando e gemendo na tela.}
+{350}{}{Não tem palavra que diga como eu fico duro de te ver.}
+
+# 11. FLOAT [COMPANION: MARCUS] (WTG)
+{365}{}{Aquilo é um MUTANTE?}
+{366}{}{Esse mutante é um bicho grande da porra.}
+{367}{}{Mutante em New Reno? Sinal de que vem tempestade...}
+{368}{}{Mutantes dos Ermos? Isso não foi há oitenta anos?}
+{369}{}{Esse mutante não vai durar muito em Reno...}
+{370}{}{Vai dar morte se as famílias derem com esse mutante...}
+
+# 12. FLOAT [COMPANION: ROBOBRAIN] (WTG)
+{380}{}{É algum tipo de caça-níquel que tá te seguindo?}
+{381}{}{Aquilo é um robô caça-níquel?}
+{382}{}{O seu robô faz truques? Ahn... truques de mágica, quero dizer.}
+{383}{}{Tá vendendo esse robô? Pode ficar com o cérebro.}
+
+# 13. FLOAT [COMPANION: LENNY] (WTG)
+{390}{}{Um necrótico... bem que senti um cheiro.}
+{391}{}{Esse rapaz necrótico não vai durar muito em Reno...}
+{392}{}{Vai dar morte se as famílias derem com esse necrótico...}
+
+# 14. FLOAT [COMPANION: ROBODOG] (WTG)
+{400}{}{Cibercachorrinho bonzinho... cibertotó bonzinho...}
+{401}{}{Cachorrinho bonzinho... totó lindo... acho que tenho um biscoito...}
+{402}{}{Esse cachorro é o primeiro bom motivo que já vi pra existir lei de coleira.}
+{403}{}{Esse cachorro é metade de metal? E eu achando que eu era brabo.}
+{404}{}{Será que dá pra criar filhote de cibercachorro...}
+
+# 15. FLOAT [NO REP] (WTG)
+{410}{}{Reno come um homem no café da manhã. Ou num rodízio.}
+{411}{}{Um homem pode se perder aqui, e o Jules é quem pode te encontrar.}
+{412}{}{Esta cidade arranca até a roupa de quem chega despreparado... fala comigo que eu te boto na linha.}
+{413}{}{Mulher, fichas, mulher, fichas... do que mais você precisa?}
+{414}{}{Jet, mulher, arma... tenho tudo. É só PEDIR.}
+{415}{}{Reno... a cidade que nunca dorme.}
+{416}{}{Jet, fichas, Jet, fichas... do que mais você precisa?}
+{417}{}{Cheguem, cheguem todos.}
+{418}{}{O Jules é os seus OLHOS e os seus OUVIDOS em New Reno.}
+{419}{}{A maior cidadezinha de todos os Ermos, gente boa.}
+{420}{}{Chegou agora na cidade? Vale a pena falar comigo, gente boa.}
+{421}{}{O Jules é o homem que tem o que você PRECISA.}
+{422}{}{Você tem a fissura, eu tenho a cura.}
+{423}{}{Reno passa a noite TODA acordada, então tem que estar preparado.}
+{424}{}{Reno come uma mulher no café da manhã. Eu também.}
+{425}{}{Uma mulher pode se perder aqui. Deixa o Jules ser quem te encontra.}
+{426}{}{Esta cidade arranca até a roupa de quem chega despreparado... fala comigo. Eu te dispo direitinho.}
+{427}{}{Ô! Vem falar comigo, irmã!}
+{428}{}{Chegou agora na cidade, irmã? Vale a pena falar comigo, moça.}
+{429}{}{Precisa de Jet? Precisa de arma? Irmã, tenho tudo. É só PEDIR.}
+
+# 16. BASIC INTRO, 1st TIME (WTG)
+{450}{}{(Sorri, exibindo um reluzente dente de ouro. A colônia dele é tão forte que quase sufoca você.) }
+{451}{}{BOAS-VINDAS à reluzente cidade de New Reno, meu irmão!}
+{452}{}{BOAS-VINDAS à reluzente cidade de New Reno, minha irmã!}
+{453}{}{Hã? Q-quê?}
+{454}{}{E você é...?}
+
+# 17. BASIC INTRO, 1st TIME, PT 2 (16)
+{460}{}{Meu nome é Jules, e eu teria o MAIOR prazer em te conhecer, te mostrar a área e te arranjar o que você estiver procurando.}
+{461}{}{Meu nome é Jules, e devo dizer que NUNCA tinha visto mulher mais linda desfilando por esta rua até este momento. Seria um prazer MEU te mostrar Reno e te arranjar O QUE você estiver procurando.}
+{462}{}{Ei, ei, ei, olha quem voltou! Do que você precisa do Jules, gente boa?}
+{463}{}{Mim procurar... hum. Mim esquecer de novo}
+{464}{}{Sair andando}
+{465}{}{Tudo bem. Como você pode me ajudar?}
+{466}{}{Bom, eu tinha umas perguntas...}
+{467}{}{Sabe o que aconteceu com o filho do Sr. Wright, Jules?}
+{468}{}{Jules, você viu o meu carro? Estacionei aqui há um tempo, e agora ele sumiu.}
+{469}{}{Olha... "Jules", né? É óbvio que você espera alguma coisa desta conversa, então abre o jogo logo de cara. O que VOCÊ está procurando?}
+{470}{}{Fiquei na curiosidade... o que VOCÊ ganha bancando o guia turístico, Jules?}
+{471}{}{Hoje não, Jules, valeu.}
+{472}{}{Nada, valeu. Até mais, Jules.}
+
+# 18.  RETARD (17, 81)
+{480}{}{Ih... não força o cérebro, maninho. Só não vai se machucar, ouviu?}
+{481}{}{Ih... não força o cérebro, maninha. Só não vai se machucar, ouviu?}
+{482}{}{Ai tê ai tê ai tê ô}
+
+# 19.  HOW CAN YOU HELP? (17, 20-59, 68-77, 83, 84, 85, 86, 87, 88, 89)
+{490}{}{Posso te arranjar QUALQUER COISA que precisar, irmão. Se precisa voar, ficar doidão, escorregar gostoso numa puta de primeira, o Jules sabe onde IR. A questão é: eu tenho o tesouro, então qual é o SEU prazer?}
+{491}{}{O que você precisar, o Jules é o HOMEM, irmã. Se precisa voar, ficar doidona, escorregar gostoso, o Jules sabe onde IR. A questão é: eu tenho o tesouro, então qual é o SEU prazer?}
+{492}{}{O que você precisar, o Jules é o HOMEM, minha doce irmã. Se precisa voar, ficar doidona, escorregar gostoso, o Jules sabe onde IR. A questão é: eu tenho o tesouro, então qual é o SEU prazer?}
+{493}{}{Claro, claro... eu tenho o tesouro, então qual é o SEU prazer?}
+{494}{}{Pode me contar um pouco sobre New Reno?}
+{495}{}{Onde consigo uns narcos?}
+{496}{}{Estou querendo comprar poder de fogo pesado.}
+{497}{}{Estou procurando suprimentos.}
+{498}{}{Quero transar.}
+{499}{}{Estou procurando um lugar chamado Refúgio 13.}
+{500}{}{Estou procurando a minha tribo. Foi sequestrada.}
+{501}{}{Você sabe consertar um navio petroleiro?}
+{502}{}{Estou procurando um Gerador do Éden Contido em Kit.}
+{503}{}{Hoje nada, valeu.}
+
+# 20.  CAN YOU TELL ME ABOUT NEW RENO? (19)
+{515}{}{Se o Jules pode te CONTAR sobre New Reno? Ô se pode! A PRIMEIRA coisa que você precisa saber: Reno é mandada por quatro famílias: os Mordinos, os Salvatores, os Bishops e os Wrights. Cada uma tem uma fatia da torta de Reno.}
+{516}{}{Reno tem quatro famílias: Mordinos, Salvatores, Bishops e Wrights. Cada uma tem uma fatia da torta de Reno.}
+{517}{}{Me fale das famílias.}
+{518}{}{E a lei?}
+{519}{}{Na verdade, eu tinha outras perguntas...}
+{520}{}{Interessante. Valeu pela conversa.}
+
+# 21. LAW (20)
+{525}{}{Não tem lei, não tem po-lí-cia, não tem xerife, não tem governo nenhum. SÓ as famílias.}
+{527}{}{Então quem mantém a ordem em Reno?}
+{528}{}{Entendi. Eu tinha outras perguntas...}
+
+# 22. ORDER? (21)
+{535}{}{As Famílias mantêm tudo nos trinques. Elas não GOSTAM de confusão em Reno porque atrapalha o turismo, e isso quer dizer menos grana pra elas. Não arruma confusão e cobre as suas apostas, que você fica longe do Golgotha.}
+{537}{}{Golgotha?}
+
+# 23. GOLGOTHA? (22)
+{545}{}{É, um cemitério fora da cidade. É lá que eles botam os devedores e quem passou a perna nas famílias. Penduram o sujeito num poste e deixam morrer devagar no sol. Não é o jeito que eu escolheria de morrer. Fede pra caralho lá.}
+{547}{}{Interessante. Olha, eu tinha outras perguntas...}
+{548}{}{Parece ótimo. Valeu pela informação.}
+
+# 24. INFO'S EXPENSIVE (20-23, 26-53)
+{555}{}{Bom, OUTRA coisa que você tem que saber sobre New Reno é que nada é de graça. Se for, e-xa-mine a mercadoria.}
+{556}{}{Bom, esse tipo de informação não sai barato. Tem fichas? Então tem a minha atenção.}
+{557}{}{Pagar 25 fichas.}
+{558}{}{Pagar 50 fichas.}
+{559}{}{Pagar 75 fichas.}
+{560}{}{Pagar 100 fichas.}
+{561}{}{Na verdade, eu tinha outras perguntas... que não têm a ver com... famílias.}
+{562}{}{Pelo jeito não posso pagar por informação agora. Volto quando tiver umas fichas.}
+{563}{}{Vou levar isso em conta. Valeu pela dica, Jules.}
+
+# 25. TELL ME ABOUT SOME MORE ABOUT THE FAMILIES (24)
+{575}{}{(Jules embolsa as fichas tão rápido que você jura que elas evaporaram.) Então... qual das finas famílias te interessa hoje?}
+{576}{}{(Jules embolsa as fichas.) Então... sobre qual família você precisa saber?}
+{577}{}{Me fale da Família Mordino.}
+{578}{}{Me fale da Família Salvatore.}
+{579}{}{Me fale da Família Bishop.}
+{580}{}{Me fale da Família Wright.}
+{581}{}{Eu tinha umas perguntas sobre New Reno...}
+{582}{}{Na verdade, deixa pra lá. A gente conversa outra hora.}
+
+# 26.  TELL ME ABOUT MORDINOS 1 (25)
+{590}{}{(Levanta dois dedos.) Os Mordinos são um bicho de duas cabeças, gente boa, e cada cabeça se chama Jesus Mordino.}
+{591}{}{Continue...}
+{592}{}{Sempre desconfiei que Jesus tinha ligação com o crime organizado.}
+{594}{}{Vamos voltar para as outras famílias.}
+{596}{}{Na verdade, deixa pra lá. Valeu pela conversa.}
+
+# 27.  TELL ME ABOUT MORDINOS 2 (26)
+{615}{}{Tem o pai, o Big Jesus Mordino, e o filho, o Lil' Jesus, e os dois são os filhos da puta mais cruéis que você já viu. Já foram escravos aqui, mas viraram o jogo anos atrás e montaram o imperiozinho deles.}
+{616}{}{Qual o tamanho desse "império"?}
+
+# 28.  TELL ME ABOUT MORDINOS 3 (27)
+{625}{}{Eles são donos do Desperado, ali na rua mesmo. Não tem como errar. Também têm o maior estoque de Jet de TODA New Reno. Então, se der vontade de voar...}
+{626}{}{Por falar nisso, sabe onde consigo uns narcos por aqui?}
+{627}{}{Como é que os Mordinos têm o maior estoque de Jet?}
+{628}{}{Me fale das outras famílias.}
+
+# 29.  HOW COME MORDINOS HAVE BIGGEST SUPPLY OF JET? (28, 29, 31, 32, 33)
+{635}{}{Eles tão no topo da pilha, gente boa. Não tem outro motivo. Eles têm a fábrica, o criador e a distribuição. É tanto Jet que parecem uma maldita companhia aérea inteira.}
+{636}{}{É, e daí?}
+{637}{}{Que fábrica?}
+{638}{}{Que "criador"?}
+{639}{}{Qual o alcance da rede de distribuição deles?}
+
+# 30. WHAT FACTORY? (29)
+{650}{}{Têm fábrica em tudo que é canto de New Reno, cuspindo essa porcaria dia e noite. Por isso dá pra comprar todo o Jet que você precisar em quase todo lugar: bar, cassino, na rua... e, claro, comigo.}
+{651}{}{Posso ver o que você tem no estoque?}
+{652}{}{Voltando aos Mordinos e ao Jet...}
+
+# 31. MAKER? (29)
+{660}{}{É... (Chega mais perto.) ...vê só, os Mordinos arrumaram uma minazinha de ouro chamada Myron. Tiraram a sorte grande com ele... porque, saca, FOI ELE que fez o Jet.}
+{662}{}{Chega de Mordinos e famílias por enquanto. Me fale desse Myron...}
+
+# 32. DISTRIBUTION? (29)
+{670}{}{Eles bombeiam isso por New Reno toda, pra começar. Lá pro norte, no Den, e também... ahn... (Se toca, dá de ombros e continua.) ... bom, hoje em dia também tá indo pra Redding, o que não faz mal nenhum pro bolso dos Mordinos.}
+{672}{}{Me fale de Redding.}
+
+# 33. REDDING? (32)
+{685}{}{Não tem muito o QUE falar. Cidade mineira a noroeste daqui. Dizem que o Mordino quer arrumar influência lá, pegar um pouco daquele OURO que Redding tira do chão. Então ele manda Jet, eles mandam ouro de volta, todo mundo feliz.}
+
+# 34.  TELL ME ABOUT SALVATORES (25)
+{695}{}{Turma calada. Quem comanda é o Louis Salvatore, um gângster das antigas já meio passado na idade. O território deles fica no West Side; o quartel é um bar chamado Salvatore's, na 2nd Street. Não vai arrumar confusão lá.}
+{696}{}{Por que não?}
+
+# 35.  WHY NOT? (34)
+{710}{}{Um conselho de graça: se vir um Salvatore, baixa a cabeça e fecha a boca, senão eles te cortam em dois. Eles têm o melhor poder de fogo deste lado da Cê-A, então ninguém com um pingo de juízo mexe com eles, entendeu?}
+{711}{}{Que tipo de "poder de fogo" os Salvatores têm?}
+{712}{}{Parece que eles têm um negócio bem pesado. O que eles carregam?}
+{715}{}{Interessante... valeu pelo aviso.}
+
+# 36.  WHAT KIND OF WEAPONS TO THE SALVATORES HAVE? (35)
+{725}{}{Pistolas... só que disparam LUZ. Ora, Reno é a cidade das luzes, mas a luz que AQUELAS pistolas soltam corta um homem em dois... *zupt*... (Jules faz um gesto de fatiar.) Deixa um corte queimado, limpinho, entre as duas metades, deixa sim.}
+{726}{}{Disparam luz? Eles chamam as pistolas de 'pistolas laser'?}
+{727}{}{Vou tomar cuidado, então. Pode me falar das outras famílias?}
+
+# 37.  WHAT KIND OF WEAPONS TO THE SALVATORES HAVE? (36)
+{735}{}{Bom, ahn, não sei bem... não tenho certeza do que você tá falando. Mas pode acreditar em mim: não vai perguntar pros Salvatores sobre aquelas pistolas. Eles têm um tique nervoso de matar gente curiosa.}
+{736}{}{Por 'pistolas laser', Jules, quero dizer pistolas que emitem feixes de luz coerente. Um feixe de potência suficiente, digamos, vários megawatts, poderia causar um dano considerável se focado num alvo por alguns segundos, produzindo o efeito que você descreveu.}
+{737}{}{Eles sempre tiveram essas pistolas?}
+
+# 38.  WHERE ARE THEY COMIN' FROM (37)
+{750}{}{Nem sempre tiveram... senão tavam mandando em New Reno... em New Reno TODA. Do jeito que tá, só tão se fortalecendo na moita. Essas pistolas apareceram... talvez uns meses atrás, na época do massacre.}
+{751}{}{Massacre?}
+
+# 39.  MASSACRE? (38)
+{765}{}{Ah, é... dois rapazes dos Salvatores com essas pistolas mataram um punhado de homens do Bishop, depois fuzilaram uns capangas do Mordino que tavam tentando se enfiar no West Side. Desde então, as outras famílias ficam longe dos Salvatores.}
+{766}{}{Com certeza parecem lasers. Você sabe como os Salvatores alimentam as pistolas laser? Usam baterias, células de fusão ou algum tipo de sistema com cabos?}
+{767}{}{Alguma ideia de onde eles estão arrumando essas pistolas?}
+
+# 40.  ANY IDEA WHERE THEY GET THE LASER WEAPONS? (39)
+{780}{}{Nenhuma ideia, gente boa, não pergunto, e você também não devia... aceita o meu conselho. Se tá atrás de arma, tem outros lugares... mais seguros... pra tentar.}
+{781}{}{Tipo onde?}
+{782}{}{Me conte mais sobre as famílias.}
+
+# 41.  BY LASER PISTOLS I MEAN (37, 39)
+{795}{}{Ahn... olha, disso eu não  sei, e... hmmmm. Sabe, você fala que nem um daqueles jalecos-brancos lá dos Stables. Tem certeza que não é um deles?}
+{796}{}{Stables?}
+
+# 42.  STABLES? (41)
+{810}{}{(Chega mais perto.) Olha, não quero ficar falando dos pontos menos AGRADÁVEIS de New Reno, mas tem um bando de jalecos-brancos que falam que nem você num prédio, os Stables, ao norte da cidade. Fortemente vigiado pelos homens do Mordino.}
+{811}{}{O que eles fazem lá?}
+
+# 43.  WHAT DO THEY DO? (42)
+{825}{}{Testam novos tipos de Jet, pelo que ouvi. Olha, tô te contando isso em CONFIANÇA, gente boa: não vai fuçar por lá... os Mordinos não gostam de visita. Além do mais... o Jules te arranja todo o Jet que você precisar.}
+{826}{}{Por que os Mordinos continuam testando o Jet? Pelo visto ele já vicia o bastante do jeito que é.}
+{827}{}{Em quem os Mordinos testam os narcos?}
+{828}{}{Você sabe como posso entrar nos Stables?}
+
+# 44.  WHO DO THEY TEST IT ON? (43, 45, 46, 47)
+{840}{}{Escravos, quase sempre. Guardam em baias nos estábulos, que nem brahmin. }
+{841}{}{Os Mordinos compram um monte dos escravagistas que passam por aqui. }
+{842}{}{Os Mordinos compram um monte dos escravagistas como você que passam por New Reno. }
+{843}{}{E compram pra caramba, porque os escravos vivem ficando doentes, fugindo... ou morrendo. Mais é morrendo.}
+
+# 45.  WHY DO THEY KEEP TESTING JET? (43, 44, 46, 47)
+{860}{}{É só pra deixar melhor, eu acho, refinar o processo, refinar o narco. O Jet é bom, mas se conseguirem deixar AINDA MELHOR... é a diferença entre raspar o céu e voar até a lua, imagino.}
+
+# 46.  ANY IDEA HOW I CAN GET IN THERE? (44, 45)
+{880}{}{Peraí um minuto... eu não ia nem PENSAR nisso se fosse você, gente boa. Os Mordinos vigiam aquele lugar que nem cachorro raivoso. Tira essa ideia da cabeça.}
+{881}{}{Tem que ter um jeito de entrar...}
+{886}{}{Tudo bem, deixa pra lá então. Valeu pela informação.}
+
+# 47.  THERE MUST BE A WAY IN . . . (46)
+{895}{}{Bom... se você consegue falar todo sabido como tava fazendo, dava pra passar por um dos jalecos-brancos de lá. Claro, também podia se alistar com os Mordinos e ir parar lá...}
+
+# 48.  TELL ME ABOUT BISHOP (25)
+{910}{}{Há! John Bishop? Não tem muito o que dizer: o Bishop é esperto, durão, e quer levar TUDO.}
+{911}{}{Pois é, vai ter que brigar comigo por isso. Onde fica o território desse babaca?}
+{912}{}{Onde fica o território dele?}
+
+# 49.  TELL ME ABOUT BISHOP (48)
+{925}{}{Ele vive no Shark Club, lá na 2nd Street. Tá sempre cercado de guardas, então não vai fazer visita se não tiver negócio SÉRIO com ele. (Sorri com malícia.) E mantém o seu negócio longe da mulher dele. E da filha.}
+{926}{}{Ahn, negócio?}
+{927}{}{Sem perigo disso acontecer.}
+
+# 50.  BID-NESS (49)
+{935}{}{Você sabe do que eu tô falando, irmão. É só ficar longe das duas, a não ser que curta a ideia de entrar na lista do Bishop.}
+{936}{}{Bom, pode ser, mas O QUE você tem entre as pernas não importa... pra Sra. Bishop, pelo menos. Ela abre pros dois lados que nem porta de saloon.}
+{937}{}{Ahn, me conte mais sobre as famílias.}
+
+# 51.  TELL ME ABOUT WRIGHT (25)
+{945}{}{Os Wrights? He. Os Wrights são a única família que É família. As outras famílias, saca, usam mercenário e gente sem paradeiro como capanga, mas a família Wright É a família Wright, entendeu?}
+{946}{}{Tenho um aviso pra você no que diz respeito aos Wrights, escravagista... porque, saca, os Wrights são a única família que É família.}
+{947}{}{São família? Quantos são?}
+
+# 52.  TELL ME ABOUT WRIGHT 2 (51)
+{960}{}{Quase vinte ou mais Wrights de sangue puro. Ruins que nem o cão e um mais feio que o outro.}
+{961}{}{Quase vinte ou mais Wrights de sangue puro, e eles não veem com bons olhos gente do seu ramo. Dizem que perderam uma irmã pra um escravagista muito tempo atrás, e desde então não suportam escravagista.}
+{962}{}{O que os Wrights controlam em New Reno?}
+
+# 53.  WHAT DO WRIGHTS CONTROL? (52)
+{975}{}{Cassino eles não têm, mexem mais é com álcool e vendem pras outras famílias. Então, se tá atrás de birita... eles ficam no East Side, numa mansão grande.}
+
+# 54.  WHERE CAN I GET SOME DRUGS? (19, 28)
+{985}{}{Irmão, não precisa procurar mais longe que este humilde Jules aqui. }
+{986}{}{Irmã, não precisa procurar mais longe que este humilde Jules aqui. }
+{987}{}{Minha doce irmã, não precisa procurar mais longe que este humilde Jules aqui. }
+{988}{}{Tenho de TUDO, e o que eu não tiver, você não vai querer. Vamos aos negócios?}
+{989}{}{Claro. Vamos fazer negócio.}
+{990}{}{Que tipo de narco consigo em New Reno?}
+{991}{}{Agora não. Eu tinha outras perguntas...}
+{992}{}{Na verdade, não tenho interesse em narco nenhum agora. Preciso ir.}
+
+# 55.  WHAT KIND OF DRUGS CAN I GET IN NEW RENO? (54)
+{1005}{}{Tudo quanto é TIPO de parada. Tenho parada pra te deixar com tesão, deixar sua mulher com tesão, te deixar duro, te deixar feliz, te deixar forte, te deixar esperto... e, claro, tenho O narco, a parada que te faz VOAR... o Jet.}
+{1006}{}{Tudo quanto é TIPO de parada. Tenho parada pra te deixar com tesão, te deixar molhada, te secar, te acalmar, te acender, te deixar feliz, te deixar forte, te deixar esperta... e, claro, tenho A parada que te faz VOAR... o Jet.}
+{1008}{}{De onde vem o Jet? Ele sempre existiu?}
+
+# 56.  WHERE DOES JET COME FROM? (55)
+{1025}{}{Bom... ahn... o Jet vem daqui... de Reno, quero dizer. Não existe há muito tempo, mas tá com PROCURA, tá ligado? (Pisca.) É o motivo número um de a gente receber turista como você.}
+{1026}{}{Bom, estou querendo comprar uns narcos. Vamos fazer negócio.}
+{1027}{}{Mas por que o Jet surgiu aqui?}
+
+# 57.  BUT WHY DOES JET COME FROM HERE? (31, 56)
+{1035}{}{Aaah, então... vê só, a Família Mordino tirou a sorte grande no dia em que achou um crânio chamado Myron. Parece que ele tem um dom natural pra fazer narco. FOI ELE que fez o Jet.}
+{1036}{}{Myron, é? Onde posso encontrá-lo?}
+
+# 58.  WHERE CAN I FIND HIM? (57)
+{1045}{}{(Chega mais perto.) Olha, não quero ficar falando dos pontos menos AGRADÁVEIS de New Reno, mas tem um prédio, os Stables, ao norte da cidade. Fortemente vigiado pela família Mordino. É lá que o Myron tá.}
+{1046}{}{Stables fora da cidade?}
+
+# 59.  WHERE CAN I FIND HIM? (58)
+{1055}{}{É, os Mordinos guardam o menino de ouro lá, dão ficha, puta, tudo o que ele quiser, desde que continue fazendo narco. O Jet foi a obra-PRIMA dele. Fazia tempo que não se via nada tão viciante. Mudou Reno, mudou sim.}
+{1056}{}{Será que dá pra eu conhecer esse Myron?}
+
+# 60.  THINK I COULD MEET THIS MYRON? = FEMALE (59)
+{1065}{}{(Jules para e estuda você, correndo os olhos pelo seu corpo de cima a baixo.)}
+{1066}{}{Jules? Alô? Perguntei se tem algum jeito de eu conhecer o Myron.}
+
+# 61.  THINK I COULD MEET THIS MYRON? (59, 60)
+{1075}{}{Opa, peraí, irmão, um conselho de graça: não vai querer conhecer o Myron, porque se os Mordinos farejarem ISSO, eles te estripam e te deixam morrer no Golgotha.}
+{1076}{}{Eu não ia tentar. Se precisa de Jet, não vai atrás do Myron, porque dá pra conseguir comigo. Se os Mordinos farejarem você atrás do Myron, te estripam e te deixam morrer no Golgotha.}
+{1077}{}{Bom, olha... VOCÊ talvez consiga ver ele. Só que, se os Mordinos farejarem, te estripam e te deixam morrer no Golgotha.}
+{1078}{}{Não tem nenhum jeito de eu ver ele?}
+{1079}{}{Por que eu conseguiria ver ele?}
+{1080}{}{Por que você estava me estudando que nem uma escultura agora há pouco?}
+{1081}{}{Golgotha? O que é isso?}
+{1083}{}{Interessante. Valeu pela informação.}
+
+# 62. UH, GOLGOTHA? (61, 63, 64)
+{1101}{}{Não tem nenhum jeito de eu ver o Myron?}
+{1102}{}{Por que eu conseguiria ver o Myron?}
+{1103}{}{Por que você estava me estudando que nem uma escultura agora há pouco?}
+
+# 63.  WHY WOULD I BE ABLE TO SEE HIM (61, 62)
+{1115}{}{Eu tava fazendo AQUILO porque tava vendo se você faz o tipo do Myron, mas não parece. Talvez, se você se ajeitasse um pouco, o Myron olhasse duas vezes... é que ele gosta das mulherzes. }
+{1116}{}{(Olha com cobiça.) Porque, docinho, você tá um AVIÃO. E o Myron gosta de mulher que tá um AVIÃO. }
+{1117}{}{O garoto parece um coelho, tá SEMPRE atrás de uma horta nova.}
+{1118}{}{O que foi aquilo sobre o Golgotha?}
+{1119}{}{Ahn, ótimo. Valeu pela dica, Jules. Olha, eu tinha outras perguntas...}
+{1120}{}{Bom, nessa deixa, acho melhor eu ir.}
+{1121}{}{Que eloquência. Quando você fala, é poesia: o uso de "horta nova" evoca imagens marcantes. Agradeço MUITO.}
+
+# 64.  ISN'T THERE ANY WAY I COULD SEE HIM? (61, 62)
+{1130}{}{Se você fosse uma mulher bonitona, talvez, mas senão ia precisar primeiro da permissão dos Mordinos. As duas coisas são bem difíceis.}
+{1132}{}{Entendi. Olha, eu tinha outras perguntas...}
+
+# 65.  I'M LOOKING FOR SOME HEAVY FIREPOWER. (19, 40)
+{1145}{}{Se quer arma, vai ver o meu chegado Eldridge no West End. Ele tem coisa que mata gente que você ainda nem CONHECEU. Diz que fui eu que mandei.}
+{1146}{}{Tô ligado, irmão, tô ligado. Se quer o melhor, vai ver o meu chegado Eldridge no West End. Ele tem coisa que mata gente que você ainda nem CONHECEU. Diz que fui eu que mandei.}
+{1147}{}{Tô ligado, irmã, tô ligado. Se quer o melhor, vai ver o meu chegado Eldridge no West End. Ele tem coisa que mata gente que você ainda nem CONHECEU. Diz que fui eu que mandei.}
+{1148}{}{Docinho, com um corpo desses você JÁ anda com um armamento pesado. Mesmo assim, se quiser mais, vai ver o meu chegado Eldridge no West End. Ele tem coisa que mata gente que você ainda nem CONHECEU. Diz que fui eu que mandei.}
+{1150}{}{Valeu pela dica, acho melhor eu ir.}
+
+# 66.  I'M LOOKING FOR SOME SUPPLIES. (19)
+{1165}{}{Precisa de suprimentos? Bom, você PODE ir ver o Renesco lá no West End... mas tem um porém: não compra narco dele, porque não é SEGURO. Suprimento ele tem, sim, mas se quer narco, fala comigo.}
+{1166}{}{Vou levar isso em conta. Olha, eu tinha mais umas perguntas...}
+{1167}{}{Os narcos dele não são seguros, é? Bom, valeu pela dica, acho melhor eu ir.}
+
+# 67.  I WANT TO GET LAID. (19)
+{1175}{}{Tô ligado, irmão. A maioria dos TURISTAS, saca, desce a Virgin Street e cai no conto de uma puta de duas fichas. Você tem cara de ter classe, então vai no Cat's Paw, ali do outro lado da rua. Diz que o Jules mandou.}
+{1176}{}{Tô ligado, irmã. A maioria dos TURISTAS, saca, desce a Virgin Street e cai no conto de um garotão de programa. Você tem cara de ter classe, então vai no Cat's Paw, ali do outro lado da rua. Diz que o Jules mandou.}
+{1177}{}{(Sorri e abre os braços.) Não precisa procurar mais, minha doce irmã. O Jules está às suas ordens!}
+{1178}{}{Ahn, valeu, Jules, mas não. Olha, eu tinha mais umas perguntas...}
+{1180}{}{Bom, valeu pela dica. Acho melhor eu ir.}
+{1181}{}{Bom, ahn, valeu mesmo assim, mas acho melhor eu ir.}
+
+# 68.  VAULT 13. (19)
+{1190}{}{Você quer dizer Vault CITY, né? Fica a nordeste. Não tem como errar, todas as trilhas de caravana dão direto lá.}
+{1191}{}{Tudo bem. Olha, eu tinha mais umas perguntas...}
+{1192}{}{Bom, valeu pela dica. Melhor eu ir.}
+
+# 69.  GECK (19)
+{1200}{}{Gerador do qu-? É algum tipo de narco? O que esse "troço do Éden" faz? Dá barato?}
+{1201}{}{Não, é... bom, deixa pra lá. Eu tinha outras perguntas...}
+{1202}{}{Deixa pra lá. Melhor eu ir mesmo.}
+
+# 70.  MY TRIBE (19)
+{1210}{}{Não sei nada disso, não. Sinto muito pela sua perda. Quem sabe foram escravagistas?}
+{1211}{}{Pode ser. Eu tinha outras perguntas...}
+
+# 71.  TANKER (19)
+{1220}{}{Um o quê?}
+{1221}{}{Esquece. Eu tinha outras perguntas...}
+
+# 72.  RICHARD WRIGHT (17)
+{1230}{}{Ahn... o garoto dos Wrights? É, fiquei sabendo. Uma pena danada. Garoto dessa idade não devia mexer com narco. Têm tanta coisa pela frente, sem precisar que ninguém dê porcaria impura pra eles.}
+{1231}{}{Por falar em porcaria impura, o Renesco disse que você vende Jet batizado com arsênico.}
+{1232}{}{Como assim, "porcaria impura"?}
+{1233}{}{Você sabe alguma coisa sobre este frasco de Jet vazio?}
+{1234}{}{Curioso você dizer isso... Não acho que ele teve overdose de Jet. Acho que foi envenenado.}
+
+# 73.  IMPURE SHIT (85)
+{1250}{}{(Dá de ombros.) Tem traficante que não liga pro que vende, e gente morre. Olha, não tô dizendo nada, mas eu ia conferir com o velho Renesco, o Rocketman, e ver se a parada dele presta.}
+{1251}{}{Eu conferi com o Renesco... ele disse que você vende Jet batizado com arsênico.}
+{1252}{}{Reno é um lugar grande, Jules. Mais alguém que possa ser o responsável?}
+{1253}{}{Eu tinha outras perguntas...}
+{1254}{}{Tudo bem. Vou dar uma conferida nele.}
+
+# 74.  DEALERS (73)
+{1270}{}{Tem um monte de traficante na cidade... o Lil' Jesus Mordino, talvez, mas não faz sentido ele vender pra um Wright. Tem o Jagged Jimmy J, lá na 2nd Street, ao norte daqui, mas ele é peixe pequeno. Ainda assim, eu ia conferir com o Renesco.}
+{1272}{}{"Jagged Jimmy J"? Quem é esse?}
+{1273}{}{Lil' Jesus Mordino? Onde posso encontrá-lo?}
+{1274}{}{Talvez eu vá. Olha, eu tinha outras perguntas...}
+{1275}{}{Lil' Jesus... Jagged Jimmy J... Renesco. Entendido. Valeu.}
+
+# 75.  WHAT DO YOU EXPECT? (17)
+{1290}{}{(O sorriso de Jules morre.) Eu fico de olho em gente como você chegando em Reno. Este é o melhor ponto pra negociar. Além disso, certos estabelecimentos me pagam pra mandar recém-chegados pra eles. ESSA resposta te serve?}
+{1291}{}{Sim. Agora preciso da resposta para outras perguntas...}
+{1292}{}{Só curiosidade. Valeu pela sinceridade.}
+
+# 76.  CAR STOLEN (ACT INNOCENT) (17)
+{1305}{}{O seu CARRO? Tem certeza que estacionou aqui? Não vi, não.}
+{1306}{}{Quê, ficou CEGO de repente? Tá vendo o meu PUNHO, filho da puta? Tá VENDO?!! Agora me diz de novo que não viu o meu carro... Quero VER você ter coragem, porra.}
+{1307}{}{Jules, se não me disser o que aconteceu com o meu carro, vou contar pra Família Wright que foi VOCÊ que vendeu pro filho deles o Jet que o matou. Você morre em menos de uma hora. Fala.}
+{1308}{}{Tem CERTEZA que não viu, Jules?}
+{1309}{}{Sim, tenho CERTEZA que estacionei aqui. Alguma ideia de onde ele possa estar?}
+{1310}{}{Tudo bem, então. Eu tinha outras perguntas...}
+{1311}{}{Melhor eu ir procurar.}
+
+# 77.  YOU SURE YOU HAVEN'T SEEN IT? (76)
+{1320}{}{Que nada, irmão, não vi. }
+{1321}{}{Que nada, irmã, não vi. }
+{1322}{}{Mas vou ficar de olho. (Dá de ombros.) Só que Reno é um lugar grande...}
+{1323}{}{Jules, tenho um PALPITE maluco de que você sabe aonde foi parar o meu carro. Se não me disser onde ele está, vou usar você como alvo de tiro. Agora fala.}
+{1324}{}{Valeu mesmo assim. Eu tinha outras perguntas...}
+
+# 78.  CAR STOLEN (CAUGHT) (76, 77)
+{1340}{}{Irmã, não sei NADA do seu carro. }
+{1341}{}{Irmão, não sei NADA do seu carro. }
+{1342}{}{Eu NÃO vi o que aconteceu com ele, e NÃO sei onde tá. }
+{1343}{}{(Ele lança um olhar de ódio para Cody do outro lado da rua.)}
+{1344}{}{É mesmo? Isso me parece MERDA pura.}
+{1345}{}{Ah, é? Eu SEI que você fez alguma coisa com ele, então é melhor me dizer onde está antes que eu faça alguma coisa com VOCÊ.}
+{1346}{}{Deixa pra lá então. Vou continuar procurando.}
+
+# 79.  ALL RIGHT, ALL RIGHT (78)
+{1360}{}{Tá bom, irmão, tá bom! }
+{1361}{}{Tá bom, irmã, tá bom! }
+{1362}{}{...vi uns caras levando o carro não faz muito tempo. Mas eles eram muitos pra eu impedir, sabe, e --}
+{1363}{}{Cala a boca e me leva aonde eles foram. Agora.}
+{1364}{}{Deixa pra lá. Vou procurar sem a sua ajuda.}
+
+# 80.  FOLLOW HIM (79)
+{1375}{}{Tá, tá...}
+{1376}{}{A propósito... Jules? Se você ao menos OLHAR torto pra aquele garoto do outro lado da rua, eu volto e te mato tantas vezes que você vai precisar de vários testamentos. Entendeu? Agora vai na frente.}
+{1377}{}{Mais uma coisa, Jules: se eu sequer ouvir que você andou mexendo com o Cody, eu te mato. Agora me leva até o meu carro.}
+{1378}{}{(Seguir o sujeito.)}
+
+# 81. INTRO, CODY = DEAD (WTG)
+{1385}{}{E... ei. (Sorri, sem jeito. A colônia dele atinge você como uma onda.) Meu nome é Jules. Do que você precisa, gente boa, hein? Q... qualquer coisa?}
+{1386}{}{E... ei. Ei, olha quem voltou! (Sorri, sem jeito. A colônia dele atinge você como uma onda.) Do que precisa do Jules, gente boa, hein? Q... qualquer coisa?}
+{1389}{}{Eu tinha umas perguntas...}
+{1390}{}{Bela colônia, Jules. Senti o cheiro dela pelo corpo todo do Cody. Você está morto.}
+{1391}{}{O Cody morreu, Jules. Aposto que você é o responsável. Você está morto.}
+
+# 82.  RUN (81)
+{1405}{}{E-ei, QUEM ME DERA poder ajudar, mas não sei de nada... olha, preciso ir.}
+{1406}{}{Bela colônia, Jules. Senti o cheiro dela pelo corpo todo do Cody. Você está morto, porra.}
+{1407}{}{O Cody morreu, Jules. Aposto que você é o responsável. Você está morto, porra.}
+{1408}{}{Até mais, Jules.}
+
+# 83.  JJJ? (74, 84)
+{1415}{}{É um filho da puta burro que se acha um grande traficante. Não tem como errar... a cara dele é toda cortada. O otário tava voando de Jet uma noite e tentou fazer a barba com uma faca de combate. O triste é que não MORREU.}
+{1416}{}{E o Lil' Jesus Mordino? Onde posso encontrá-lo?}
+{1417}{}{Quanto amor nesta cidade... olha, eu tinha outras perguntas...}
+
+# 84.  LIL' JESUS? (74, 83)
+{1425}{}{Olha, gente boa, eu tomaria cuidado pra não chegar acusando o Lil' Jesus de qualquer coisa. Mas se quer MESMO falar com ele, não vou te impedir. Ele vive no Desperado, ali do outro lado da rua.}
+{1426}{}{E o "Jagged Jimmy J"? Quem é esse?}
+{1427}{}{Olha, eu tinha outras perguntas...}
+
+# 85.  POISONED (72)
+{1435}{}{Não me surpreende... esse tipo de coisa parece acontecer MUITO nesta cidade.}
+{1436}{}{O que você quer dizer com isso?}
+{1437}{}{O que pode me dizer sobre este frasco de Jet vazio?}
+{1439}{}{Entendi. Bom, agradeço pelo seu tempo.}
+
+# 86.  JET CANISTER (85, 72)
+{1450}{}{(Dá uma olhada.) Igual a outros cem que já vi. Meu não é, não... pode ser do Jagged Jimmy J ou do Renesco.}
+{1451}{}{Jagged Jimmy J?}
+{1452}{}{Renesco?}
+{1453}{}{Hmmm. Eu tinha outras perguntas...}
+
+# 87.  JJJ 2? (86)
+{1470}{}{É um filho da puta burro lá na 2nd Street, ao norte daqui. Não tem como errar... a cara dele é toda cortada. O otário tava voando de Jet uma noite e tentou fazer a barba com uma faca de combate. O triste é que não MORREU.}
+{1471}{}{E o Renesco? Onde posso encontrá-lo?}
+{1473}{}{Entendido. Valeu.}
+
+# 88.  RENESCO? (86, 87)
+{1485}{}{É um branquelo velho que toca uma farmácia na Commercial Row... sobe umas ruas pro norte, vira à esquerda onde o Salvatore's e o cassino do Bishop se encontram e segue reto por essa rua. Fica do lado direito.}
+{1486}{}{E o "Jagged Jimmy J"? Onde posso encontrá-lo?}
+{1487}{}{Tudo bem... olha, eu tinha outras perguntas...}
+
+# 89.  ARSENIC? (72, 73, 74)
+{1500}{}{Diz praquele desgraçado que, se continuar falando merda desse tipo, EU mato ele antes do velho Wright. Sabe que tipo de conversa é essa? É conversa de homem que tá com MEDO, é isso que é.}
+{1501}{}{Entendi... olha, eu tinha outras perguntas...}
+{1502}{}{Tô ligado. Vou lá conferir.}
+
+# CAR FLOATER
+{2000}{}{Aquilo é um CARRO? Caraaamba.}

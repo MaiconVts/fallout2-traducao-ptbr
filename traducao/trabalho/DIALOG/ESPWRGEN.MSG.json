@@ -1,0 +1,75 @@
+{
+ "arquivo": "DIALOG/ESPWRGEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "This generator looks badly damaged.",
+   "pt": "Este gerador parece bem danificado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You think you might be able to repair this.",
+   "pt": "Você acha que talvez consiga consertar."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "It's a barely working generator.",
+   "pt": "É um gerador que mal funciona."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "It's working, but just barely.",
+   "pt": "Está funcionando, mas por pouco."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Yup, it's broken. Kicking it doesn't seem to work.",
+   "pt": "É, está quebrado. Chutar não parece adiantar."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Almost had it.",
+   "pt": "Foi quase."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Just a little bit more.",
+   "pt": "Só mais um pouquinho."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "This just seems impossible to fix.",
+   "pt": "Isto parece simplesmente impossível de consertar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The lights dimly flicker on as the generator sputters to life.",
+   "pt": "As luzes piscam fracas enquanto o gerador engasga e volta à vida."
+  },
+  {
+   "i": 9,
+   "n": 200,
+   "som": "",
+   "en": "You successfully repair the power generator.",
+   "pt": "Você conserta o gerador de energia."
+  }
+ ]
+}

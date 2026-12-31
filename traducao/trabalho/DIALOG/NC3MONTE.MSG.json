@@ -1,0 +1,1769 @@
+{
+ "arquivo": "DIALOG/NC3MONTE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Three-Card Monte.",
+   "pt": "Você vê o Three-Card Monte."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a spindly-looking old man with a sunburned face. He's so thin he looks like he's made out of twigs.",
+   "pt": "Você vê um velho magricela com o rosto queimado de sol. É tão magro que parece feito de gravetos."
+  },
+  {
+   "i": 2,
+   "n": 0,
+   "som": "",
+   "en": "You see Three-Card Monte. He scopes out the street, spots you, and nods.",
+   "pt": "Você vê o Three-Card Monte. Ele sonda a rua, avista você e faz um aceno de cabeça."
+  },
+  {
+   "i": 3,
+   "n": 0,
+   "som": "",
+   "en": "You see Three-Card Monte. He scopes out the street, spots you, and nods.",
+   "pt": "Você vê o Three-Card Monte. Ele sonda a rua, avista você e faz um aceno de cabeça."
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "Don't see how I lost…",
+   "pt": "Não entendo como perdi..."
+  },
+  {
+   "i": 5,
+   "n": 0,
+   "som": "",
+   "en": "Just keep walking…Monte's not in business today.",
+   "pt": "Segue andando... o Monte não está atendendo hoje."
+  },
+  {
+   "i": 6,
+   "n": 0,
+   "som": "",
+   "en": "Did I palm the wrong card?",
+   "pt": "Será que escondi a carta errada na mão?"
+  },
+  {
+   "i": 7,
+   "n": 0,
+   "som": "",
+   "en": "How did that stupid tribal keep picking the right card?",
+   "pt": "Como é que aquela gente tonta de tribo acertava a carta toda hora?"
+  },
+  {
+   "i": 8,
+   "n": 205,
+   "som": "",
+   "en": "Heeeey! Hero! You all right, you all right.",
+   "pt": "Eeeei! Fera! Tu é de boa, tu é de boa."
+  },
+  {
+   "i": 9,
+   "n": 0,
+   "som": "",
+   "en": "::Gives you the thumbs up sign::",
+   "pt": "::Faz um joinha para você::"
+  },
+  {
+   "i": 10,
+   "n": 0,
+   "som": "",
+   "en": "::Smiles, nods::",
+   "pt": "::Sorri e acena com a cabeça::"
+  },
+  {
+   "i": 11,
+   "n": 0,
+   "som": "",
+   "en": "You done good, hero. You done good.",
+   "pt": "Mandou bem, fera. Mandou bem."
+  },
+  {
+   "i": 12,
+   "n": 215,
+   "som": "",
+   "en": "Where the hell are my cards? I JUST had them.",
+   "pt": "Cadê as porcarias das minhas cartas? Eu ACABEI de estar com elas."
+  },
+  {
+   "i": 13,
+   "n": 0,
+   "som": "",
+   "en": "Goddamn car key gnomes, now they're going after my playing cards.",
+   "pt": "Malditos gnomos das chaves de carro, agora estão atrás das minhas cartas."
+  },
+  {
+   "i": 14,
+   "n": 220,
+   "som": "",
+   "en": "Yo, pal, don't bother with the casinos. Come play with Monte.",
+   "pt": "Ô, parceiro, esquece os cassinos. Vem jogar com o Monte."
+  },
+  {
+   "i": 15,
+   "n": 0,
+   "som": "",
+   "en": "Looking to take a chance, pal? Best odds in New Reno! C'mon…",
+   "pt": "Quer tentar a sorte, parceiro? As melhores chances de New Reno! Chega mais..."
+  },
+  {
+   "i": 16,
+   "n": 0,
+   "som": "",
+   "en": "You, pal. You look like a lucky guy, c'mon over.",
+   "pt": "Você aí, parceiro. Tem cara de sortudo, chega mais."
+  },
+  {
+   "i": 17,
+   "n": 0,
+   "som": "",
+   "en": "Anybody looking to play? Free mon-ay, free mon-ay.",
+   "pt": "Alguém quer jogar? Dinheiro de graça, dinheiro de graça."
+  },
+  {
+   "i": 18,
+   "n": 0,
+   "som": "",
+   "en": "C'mon over and play. Just the other day, I guy won 50 chips off me, easy.",
+   "pt": "Chega mais e joga. Outro dia mesmo um cara ganhou 50 fichas de mim, moleza."
+  },
+  {
+   "i": 19,
+   "n": 0,
+   "som": "",
+   "en": "Easy, just guess the Queen, red Queen, and you win. That easy.",
+   "pt": "Moleza, é só achar a Rainha, a Rainha vermelha, e você ganha. Fácil assim."
+  },
+  {
+   "i": 20,
+   "n": 0,
+   "som": "",
+   "en": "You allergic to easy money? Then get over here.",
+   "pt": "Você tem alergia a dinheiro fácil? Então vem cá."
+  },
+  {
+   "i": 21,
+   "n": 0,
+   "som": "",
+   "en": "Everybody's winning today…you want to be the next one?",
+   "pt": "Todo mundo está ganhando hoje... quer ser a próxima pessoa?"
+  },
+  {
+   "i": 22,
+   "n": 0,
+   "som": "",
+   "en": "Casinos'll rip you off, rob you blind…Monte treats you right, gives you a fair chance.",
+   "pt": "Os cassinos depenam você, roubam até as calças... O Monte trata bem, dá uma chance justa."
+  },
+  {
+   "i": 23,
+   "n": 0,
+   "som": "",
+   "en": "Looking to take a chance, lady? Best odds in New Reno! C'mon…",
+   "pt": "Quer tentar a sorte, moça? As melhores chances de New Reno! Chega mais..."
+  },
+  {
+   "i": 24,
+   "n": 0,
+   "som": "",
+   "en": "You allergic to easy money, lady? Then get over here.",
+   "pt": "Você tem alergia a dinheiro fácil, moça? Então vem cá."
+  },
+  {
+   "i": 25,
+   "n": 0,
+   "som": "",
+   "en": "You, lady. You look like a lucky gal, c'mon over.",
+   "pt": "Você aí, moça. Tem cara de sortuda, chega mais."
+  },
+  {
+   "i": 26,
+   "n": 0,
+   "som": "",
+   "en": "Yo, lady, don't bother with the casinos. Come play with Monte.",
+   "pt": "Ô, moça, esquece os cassinos. Vem jogar com o Monte."
+  },
+  {
+   "i": 27,
+   "n": 230,
+   "som": "",
+   "en": "Monte ain't open for games today, friend; my damn cards have gone missing.",
+   "pt": "O Monte não está aberto pra jogo hoje, parceiro; minhas malditas cartas sumiram."
+  },
+  {
+   "i": 28,
+   "n": 231,
+   "som": "",
+   "en": "(The old man smiles, and the skin around his eyes crinkles.) Looking to play, friend?",
+   "pt": "(O velho sorri, e a pele em volta dos olhos enruga.) Quer jogar, parceiro?"
+  },
+  {
+   "i": 29,
+   "n": 0,
+   "som": "",
+   "en": "(The old man smiles, and the skin around his eyes crinkles.) Looking to play, lady?",
+   "pt": "(O velho sorri, e a pele em volta dos olhos enruga.) Quer jogar, moça?"
+  },
+  {
+   "i": 30,
+   "n": 0,
+   "som": "",
+   "en": "(The old man smiles, and the skin around his eyes crinkles.) Looking to play, hero?",
+   "pt": "(O velho sorri, e a pele em volta dos olhos enruga.) Quer jogar, fera?"
+  },
+  {
+   "i": 31,
+   "n": 0,
+   "som": "",
+   "en": "(Monte smiles, and the skin around his eyes crinkles.) Looking to play, friend?",
+   "pt": "(Monte sorri, e a pele em volta dos olhos enruga.) Quer jogar, parceiro?"
+  },
+  {
+   "i": 32,
+   "n": 0,
+   "som": "",
+   "en": "(Monte smiles, and the skin around his eyes crinkles.) Looking to play, lady?",
+   "pt": "(Monte sorri, e a pele em volta dos olhos enruga.) Quer jogar, moça?"
+  },
+  {
+   "i": 33,
+   "n": 0,
+   "som": "",
+   "en": "(Monte smiles, and the skin around his eyes crinkles.) Looking to play, hero?",
+   "pt": "(Monte sorri, e a pele em volta dos olhos enruga.) Quer jogar, fera?"
+  },
+  {
+   "i": 34,
+   "n": 0,
+   "som": "",
+   "en": "Three-Card Monte's the name, and the game's the same as the name. Slap down 20 chips, and we'll get down to it.",
+   "pt": "Three-Card Monte é o nome, e o jogo é igual ao nome. Bota 20 fichas na mesa que a gente começa."
+  },
+  {
+   "i": 35,
+   "n": 0,
+   "som": "",
+   "en": "You cheeter. You no play fair",
+   "pt": "Você trapacêro. Você não jogá limpo"
+  },
+  {
+   "i": 36,
+   "n": 0,
+   "som": "",
+   "en": "Okay here chips me not sure how many 20 is so herez a bunch",
+   "pt": "Tá bom toma ficha eu não sei quanto é 20 entoces toma um punhado"
+  },
+  {
+   "i": 37,
+   "n": 0,
+   "som": "",
+   "en": "Uh, me flattered but me not want to get down to it now...byyyyye",
+   "pt": "Ahn, eu fico honrado mas eu não qué começá agora... tchauuuu"
+  },
+  {
+   "i": 38,
+   "n": 0,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sair cambaleando"
+  },
+  {
+   "i": 39,
+   "n": 0,
+   "som": "",
+   "en": "I'm not playing with a cheater like you.",
+   "pt": "Não vou jogar com um trapaceiro como você."
+  },
+  {
+   "i": 40,
+   "n": 0,
+   "som": "",
+   "en": "Uh, get down to what?",
+   "pt": "Ahn, começar o quê?"
+  },
+  {
+   "i": 41,
+   "n": 0,
+   "som": "",
+   "en": "I'm familiar with the game. Here's 20 chips. Let's play.",
+   "pt": "Conheço o jogo. Toma 20 fichas. Vamos jogar."
+  },
+  {
+   "i": 42,
+   "n": 0,
+   "som": "",
+   "en": "Three-Card Monte, huh? You put three cards face down, shuffle them around, and I pick a card. If it's the right card - which it won't be, since you palmed it while shuffling - then I win. No thanks, pal.",
+   "pt": "Three-Card Monte, é? Você põe três cartas viradas pra baixo, embaralha, e eu escolho uma. Se for a certa, e não vai ser, porque você a escondeu na mão enquanto embaralhava, eu ganho. Não, valeu, parceiro."
+  },
+  {
+   "i": 43,
+   "n": 0,
+   "som": "",
+   "en": "Three-Card Monte, huh? You put three cards face down, shuffle them around, and I pick a card. If it's the right card - which it won't be, since you palmed it while shuffling - then I win. No thanks, pal.",
+   "pt": "Three-Card Monte, é? Você põe três cartas viradas pra baixo, embaralha, e eu escolho uma. Se for a certa, e não vai ser, porque você a escondeu na mão enquanto embaralhava, eu ganho. Não, valeu, parceiro."
+  },
+  {
+   "i": 44,
+   "n": 0,
+   "som": "",
+   "en": "Not today, thanks.",
+   "pt": "Hoje não, valeu."
+  },
+  {
+   "i": 45,
+   "n": 250,
+   "som": "",
+   "en": "Get down to what? The game, of course!",
+   "pt": "Começar o quê? O jogo, claro!"
+  },
+  {
+   "i": 46,
+   "n": 0,
+   "som": "",
+   "en": "See… (shows you three cards) …one of these is a queen. I lay them face down, shuffle them, then you pick which one the queen is. If you're right, you win.",
+   "pt": "Olha... (mostra três cartas) ...uma delas é uma rainha. Eu viro todas pra baixo, embaralho, e você escolhe qual é a rainha. Se acertar, ganha."
+  },
+  {
+   "i": 47,
+   "n": 0,
+   "som": "",
+   "en": "That simple, pal.",
+   "pt": "Simples assim, parceiro."
+  },
+  {
+   "i": 48,
+   "n": 0,
+   "som": "",
+   "en": "That simple, lady.",
+   "pt": "Simples assim, moça."
+  },
+  {
+   "i": 49,
+   "n": 0,
+   "som": "",
+   "en": "I'm not playing with a cheater like you.",
+   "pt": "Não vou jogar com um trapaceiro como você."
+  },
+  {
+   "i": 50,
+   "n": 0,
+   "som": "",
+   "en": "Could you explain the rules again?",
+   "pt": "Pode explicar as regras de novo?"
+  },
+  {
+   "i": 51,
+   "n": 0,
+   "som": "",
+   "en": "Sounds simple enough. Let's play. Here's 20 chips.",
+   "pt": "Parece bem simples. Vamos jogar. Toma 20 fichas."
+  },
+  {
+   "i": 52,
+   "n": 0,
+   "som": "",
+   "en": "Not today, thanks.",
+   "pt": "Hoje não, valeu."
+  },
+  {
+   "i": 53,
+   "n": 260,
+   "som": "",
+   "en": "(You hand over the cash. Monte nods, shows you the cards, then slaps them down on the ground and shuffles them for a few seconds.)",
+   "pt": "(Você entrega o dinheiro. Monte faz que sim, mostra as cartas, depois bate elas no chão e embaralha por alguns segundos.)"
+  },
+  {
+   "i": 54,
+   "n": 0,
+   "som": "",
+   "en": "So...which one's the queen, pal?",
+   "pt": "Então... qual é a rainha, parceiro?"
+  },
+  {
+   "i": 55,
+   "n": 0,
+   "som": "",
+   "en": "So...which one's the queen, lady?",
+   "pt": "Então... qual é a rainha, moça?"
+  },
+  {
+   "i": 56,
+   "n": 0,
+   "som": "",
+   "en": "(You think it's the one on the left.)",
+   "pt": "(Você acha que é a da esquerda.)"
+  },
+  {
+   "i": 57,
+   "n": 0,
+   "som": "",
+   "en": "(You think it's the one in the middle.)",
+   "pt": "(Você acha que é a do meio.)"
+  },
+  {
+   "i": 58,
+   "n": 0,
+   "som": "",
+   "en": "(You think it's the one on the right.)",
+   "pt": "(Você acha que é a da direita.)"
+  },
+  {
+   "i": 59,
+   "n": 0,
+   "som": "",
+   "en": "(You don't know. The cards moved too fast.)",
+   "pt": "(Você não sabe. As cartas se mexeram rápido demais.)"
+  },
+  {
+   "i": 60,
+   "n": 0,
+   "som": "",
+   "en": "Lucy leftie",
+   "pt": "Esquerdinha da sorte"
+  },
+  {
+   "i": 61,
+   "n": 0,
+   "som": "",
+   "en": "Middle of th'road",
+   "pt": "Meiuquinha da estrada"
+  },
+  {
+   "i": 62,
+   "n": 0,
+   "som": "",
+   "en": "Rightie tightie",
+   "pt": "Direitinha apertadinha"
+  },
+  {
+   "i": 63,
+   "n": 0,
+   "som": "",
+   "en": "The one on the left.",
+   "pt": "A da esquerda."
+  },
+  {
+   "i": 64,
+   "n": 0,
+   "som": "",
+   "en": "The one on the right.",
+   "pt": "A da direita."
+  },
+  {
+   "i": 65,
+   "n": 0,
+   "som": "",
+   "en": "The one in the middle.",
+   "pt": "A do meio."
+  },
+  {
+   "i": 66,
+   "n": 280,
+   "som": "",
+   "en": "(Monte turns over the card. It is the two of spades.)",
+   "pt": "(Monte vira a carta. É o dois de espadas.)"
+  },
+  {
+   "i": 67,
+   "n": 0,
+   "som": "",
+   "en": "Sorry, pal, not this time, but you were CLOSE.",
+   "pt": "Foi mal, parceiro, não foi desta vez, mas passou PERTO."
+  },
+  {
+   "i": 68,
+   "n": 0,
+   "som": "",
+   "en": "Sorry, lady, not this time, but you were CLOSE.",
+   "pt": "Foi mal, moça, não foi desta vez, mas passou PERTO."
+  },
+  {
+   "i": 69,
+   "n": 0,
+   "som": "",
+   "en": "You sure do got the eye for it, though. Wanna try again?",
+   "pt": "Mas você leva jeito, viu. Quer tentar de novo?"
+  },
+  {
+   "i": 70,
+   "n": 0,
+   "som": "",
+   "en": "You cheeter. You no play fair",
+   "pt": "Você trapacêro. Você não jogá limpo"
+  },
+  {
+   "i": 71,
+   "n": 0,
+   "som": "",
+   "en": "Okay here chips me not sure how many 20 is so herez a bunch",
+   "pt": "Tá bom toma ficha eu não sei quanto é 20 entoces toma um punhado"
+  },
+  {
+   "i": 72,
+   "n": 0,
+   "som": "",
+   "en": "Nuh-uh Me no LIKE game BYYYYE",
+   "pt": "Nã-nã Eu não GOSTÁ de jogo TCHAAAU"
+  },
+  {
+   "i": 73,
+   "n": 0,
+   "som": "",
+   "en": "I'm not playing with a cheater like you.",
+   "pt": "Não vou jogar com um trapaceiro como você."
+  },
+  {
+   "i": 74,
+   "n": 0,
+   "som": "",
+   "en": "Sure. Here's 20 chips.",
+   "pt": "Claro. Toma 20 fichas."
+  },
+  {
+   "i": 75,
+   "n": 0,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 76,
+   "n": 300,
+   "som": "",
+   "en": "(You hand over the cash. Monte nods, shows you the cards, then lays them on the ground. As he does, he palms a card, so quickly you almost miss it. He then proceeds to shuffle for a few seconds.)",
+   "pt": "(Você entrega o dinheiro. Monte faz que sim, mostra as cartas e as coloca no chão. Enquanto faz isso, esconde uma carta na mão, tão rápido que você quase não vê. Depois embaralha por alguns segundos.)"
+  },
+  {
+   "i": 77,
+   "n": 0,
+   "som": "",
+   "en": "So...which one's the queen, pal?",
+   "pt": "Então... qual é a rainha, parceiro?"
+  },
+  {
+   "i": 78,
+   "n": 0,
+   "som": "",
+   "en": "So...which one's the queen, lady?",
+   "pt": "Então... qual é a rainha, moça?"
+  },
+  {
+   "i": 79,
+   "n": 0,
+   "som": "",
+   "en": "You put it in sleevie weevie you no play fair",
+   "pt": "Você botá na manguinha você não jogá limpo"
+  },
+  {
+   "i": 80,
+   "n": 0,
+   "som": "",
+   "en": "Lucy leftie",
+   "pt": "Esquerdinha da sorte"
+  },
+  {
+   "i": 81,
+   "n": 0,
+   "som": "",
+   "en": "Middle of th'road",
+   "pt": "Meiuquinha da estrada"
+  },
+  {
+   "i": 82,
+   "n": 0,
+   "som": "",
+   "en": "Rightie tightie",
+   "pt": "Direitinha apertadinha"
+  },
+  {
+   "i": 83,
+   "n": 0,
+   "som": "",
+   "en": "You goddamn CHEATER. I saw you palm that card. Give me back my cash before I kill you here in the street.",
+   "pt": "Seu maldito TRAPACEIRO. Vi você esconder a carta na mão. Devolve meu dinheiro antes que eu mate você aqui no meio da rua."
+  },
+  {
+   "i": 84,
+   "n": 0,
+   "som": "",
+   "en": "The one in your sleeve.",
+   "pt": "A que está na sua manga."
+  },
+  {
+   "i": 85,
+   "n": 0,
+   "som": "",
+   "en": "The one on the left.",
+   "pt": "A da esquerda."
+  },
+  {
+   "i": 86,
+   "n": 0,
+   "som": "",
+   "en": "The one on the right.",
+   "pt": "A da direita."
+  },
+  {
+   "i": 87,
+   "n": 0,
+   "som": "",
+   "en": "The one in the middle.",
+   "pt": "A do meio."
+  },
+  {
+   "i": 88,
+   "n": 320,
+   "som": "",
+   "en": "WHAT did you say, pal?",
+   "pt": "O QUE foi que você disse, parceiro?"
+  },
+  {
+   "i": 89,
+   "n": 0,
+   "som": "",
+   "en": "WHAT did you say, lady?",
+   "pt": "O QUE foi que você disse, moça?"
+  },
+  {
+   "i": 90,
+   "n": 0,
+   "som": "",
+   "en": "You accusing me of cheating?",
+   "pt": "Está me acusando de trapacear?"
+  },
+  {
+   "i": 91,
+   "n": 0,
+   "som": "",
+   "en": "Uh-uh. Me KNOW you cheet",
+   "pt": "Nã-não. Eu SABÊ que você trapacêa"
+  },
+  {
+   "i": 92,
+   "n": 0,
+   "som": "",
+   "en": "Nuh-uh! Nuh-uh! Don' be mad. Me going.",
+   "pt": "Nã-nã! Nã-nã! Num fica bravo. Eu indo."
+  },
+  {
+   "i": 93,
+   "n": 0,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 94,
+   "n": 0,
+   "som": "",
+   "en": "Screw this. Keep the money, I'm outta here.",
+   "pt": "Dane-se. Fica com o dinheiro, tô fora."
+  },
+  {
+   "i": 95,
+   "n": 330,
+   "som": "",
+   "en": "Look, I ain't got time for sore losers. You pay your money, you take your chances. If you\r\n wanna PLAY, fine, but if\r\n you're just gonna bitch when you lose, then get lost!",
+   "pt": "Olha, não tenho tempo pra mau perdedor. Você paga, você arrisca. Se quer JOGAR, tudo bem, mas se só vai choramingar quando perder, então some!"
+  },
+  {
+   "i": 96,
+   "n": 0,
+   "som": "",
+   "en": "ME BREAK YOU",
+   "pt": "EU QUEBRÁ VOCÊ"
+  },
+  {
+   "i": 97,
+   "n": 0,
+   "som": "",
+   "en": "Nuh-uh! Nuh-uh! Don' be mad. Me going.",
+   "pt": "Nã-nã! Nã-nã! Num fica bravo. Eu indo."
+  },
+  {
+   "i": 98,
+   "n": 0,
+   "som": "",
+   "en": "That's it. You're dead.",
+   "pt": "Já chega. Você já era."
+  },
+  {
+   "i": 99,
+   "n": 0,
+   "som": "",
+   "en": "All right, all right. I'm sorry. Here's 20 chips. Let's play again.",
+   "pt": "Tá bom, tá bom. Foi mal. Toma 20 fichas. Vamos jogar de novo."
+  },
+  {
+   "i": 100,
+   "n": 0,
+   "som": "",
+   "en": "Screw you. Keep the money, I'm outta here.",
+   "pt": "Vai se danar. Fica com o dinheiro, tô fora."
+  },
+  {
+   "i": 101,
+   "n": 340,
+   "som": "",
+   "en": "(You hand over the cash. Monte nods, then slaps the cards down and shuffles them for a few seconds.)",
+   "pt": "(Você entrega o dinheiro. Monte faz que sim, bate as cartas no chão e embaralha por alguns segundos.)"
+  },
+  {
+   "i": 102,
+   "n": 0,
+   "som": "",
+   "en": "So...which one's the queen, pal?",
+   "pt": "Então... qual é a rainha, parceiro?"
+  },
+  {
+   "i": 103,
+   "n": 0,
+   "som": "",
+   "en": "So...which one's the queen, lady?",
+   "pt": "Então... qual é a rainha, moça?"
+  },
+  {
+   "i": 104,
+   "n": 0,
+   "som": "",
+   "en": "(Monte's using his normal deck! You need to steal his other deck to complete the switch.)",
+   "pt": "(Monte está usando o baralho normal! Você precisa roubar o outro baralho dele para completar a troca.)"
+  },
+  {
+   "i": 105,
+   "n": 0,
+   "som": "",
+   "en": "You put it in sleevie weevie you no play fair",
+   "pt": "Você botá na manguinha você não jogá limpo"
+  },
+  {
+   "i": 106,
+   "n": 0,
+   "som": "",
+   "en": "Uh…Lucy leftie",
+   "pt": "Ahn... Esquerdinha da sorte"
+  },
+  {
+   "i": 107,
+   "n": 0,
+   "som": "",
+   "en": "Uh…Middle of th'road",
+   "pt": "Ahn... Meiuquinha da estrada"
+  },
+  {
+   "i": 108,
+   "n": 0,
+   "som": "",
+   "en": "Uh…Rightie tightie",
+   "pt": "Ahn... Direitinha apertadinha"
+  },
+  {
+   "i": 109,
+   "n": 0,
+   "som": "",
+   "en": "You goddamn CHEATER. I saw you palm that card. Give me back my cash before I kill you here in the street.",
+   "pt": "Seu maldito TRAPACEIRO. Vi você esconder a carta na mão. Devolve meu dinheiro antes que eu mate você aqui no meio da rua."
+  },
+  {
+   "i": 110,
+   "n": 0,
+   "som": "",
+   "en": "The one in your sleeve.",
+   "pt": "A que está na sua manga."
+  },
+  {
+   "i": 111,
+   "n": 0,
+   "som": "",
+   "en": "Uh, the one on the left.",
+   "pt": "Ahn, a da esquerda."
+  },
+  {
+   "i": 112,
+   "n": 0,
+   "som": "",
+   "en": "Uh, the one on the right.",
+   "pt": "Ahn, a da direita."
+  },
+  {
+   "i": 113,
+   "n": 0,
+   "som": "",
+   "en": "Uh, the one in the middle.",
+   "pt": "Ahn, a do meio."
+  },
+  {
+   "i": 114,
+   "n": 360,
+   "som": "",
+   "en": "(You hand over the cash. Monte nods, shows you the cards, then slaps them down on the ground and shuffles them for a few seconds.)",
+   "pt": "(Você entrega o dinheiro. Monte faz que sim, mostra as cartas, depois bate elas no chão e embaralha por alguns segundos.)"
+  },
+  {
+   "i": 115,
+   "n": 0,
+   "som": "",
+   "en": "(You hand over the cash. Monte looks uncomfortable.) Uh…all right… (Monte puts the cards on the ground and shuffles them.)",
+   "pt": "(Você entrega o dinheiro. Monte parece desconfortável.) Ahn... tá bom... (Monte põe as cartas no chão e embaralha.)"
+  },
+  {
+   "i": 116,
+   "n": 0,
+   "som": "",
+   "en": "So...which one's the queen, pal?",
+   "pt": "Então... qual é a rainha, parceiro?"
+  },
+  {
+   "i": 117,
+   "n": 0,
+   "som": "",
+   "en": "So...which one's the queen, lady?",
+   "pt": "Então... qual é a rainha, moça?"
+  },
+  {
+   "i": 118,
+   "n": 0,
+   "som": "",
+   "en": "(Monte's using the marked deck. Any pick is the right one.)",
+   "pt": "(Monte está usando o baralho marcado. Qualquer escolha está certa.)"
+  },
+  {
+   "i": 119,
+   "n": 0,
+   "som": "",
+   "en": "Leftie! Leftie!",
+   "pt": "Esquerdinha! Esquerdinha!"
+  },
+  {
+   "i": 120,
+   "n": 0,
+   "som": "",
+   "en": "Rightie! Rightie!",
+   "pt": "Direitinha! Direitinha!"
+  },
+  {
+   "i": 121,
+   "n": 0,
+   "som": "",
+   "en": "Middlie! Middlie!",
+   "pt": "Meinho! Meinho!"
+  },
+  {
+   "i": 122,
+   "n": 0,
+   "som": "",
+   "en": "Oh, I don't know…the one on the left.",
+   "pt": "Ah, sei lá... a da esquerda."
+  },
+  {
+   "i": 123,
+   "n": 0,
+   "som": "",
+   "en": "Hmmmm…maybe the one on the right?",
+   "pt": "Hmmmm... talvez a da direita?"
+  },
+  {
+   "i": 124,
+   "n": 0,
+   "som": "",
+   "en": "Gee, I'm not sure…I think it's the one in the middle.",
+   "pt": "Puxa, não tenho certeza... acho que é a do meio."
+  },
+  {
+   "i": 125,
+   "n": 375,
+   "som": "",
+   "en": "(Monte turns over the card. It is the queen of hearts. He seems paralyzed with shock.) Uh…? Heh. Eh...",
+   "pt": "(Monte vira a carta. É a rainha de copas. Ele parece paralisado de choque.) Ahn...? Heh. Eh..."
+  },
+  {
+   "i": 126,
+   "n": 0,
+   "som": "",
+   "en": "guess you win, pal.",
+   "pt": "acho que você ganhou, parceiro."
+  },
+  {
+   "i": 127,
+   "n": 0,
+   "som": "",
+   "en": "guess you win, lady.",
+   "pt": "acho que você ganhou, moça."
+  },
+  {
+   "i": 128,
+   "n": 0,
+   "som": "",
+   "en": "(He hands over the cash reluctantly.)",
+   "pt": "(Ele entrega o dinheiro de má vontade.)"
+  },
+  {
+   "i": 129,
+   "n": 0,
+   "som": "",
+   "en": "Again! Again!",
+   "pt": "De novo! De novo!"
+  },
+  {
+   "i": 130,
+   "n": 0,
+   "som": "",
+   "en": "Thanx me go now",
+   "pt": "Valeu eu indo agora"
+  },
+  {
+   "i": 131,
+   "n": 0,
+   "som": "",
+   "en": "So we gonna play again or what? C'mon, Monte. I'M just getting started.",
+   "pt": "E aí, vamos jogar de novo ou o quê? Vamos, Monte. Estou só ESQUENTANDO."
+  },
+  {
+   "i": 132,
+   "n": 0,
+   "som": "",
+   "en": "Well, thanks, Monte. See you later.",
+   "pt": "Bom, valeu, Monte. A gente se vê."
+  },
+  {
+   "i": 133,
+   "n": 385,
+   "som": "",
+   "en": "(Monte turns over the card. It is the queen of hearts. He looks shocked.) Uh…? Heh...uh...",
+   "pt": "(Monte vira a carta. É a rainha de copas. Ele parece chocado.) Ahn...? Heh... ahn..."
+  },
+  {
+   "i": 134,
+   "n": 0,
+   "som": "",
+   "en": "guess you win, pal.",
+   "pt": "acho que você ganhou, parceiro."
+  },
+  {
+   "i": 135,
+   "n": 0,
+   "som": "",
+   "en": "guess you win, lady.",
+   "pt": "acho que você ganhou, moça."
+  },
+  {
+   "i": 136,
+   "n": 0,
+   "som": "",
+   "en": "That cleans me out, though... (Looks at you weakly) Anything else I could do for you?",
+   "pt": "Mas isso me deixou liso... (Olha para você sem ânimo) Posso fazer mais alguma coisa por você?"
+  },
+  {
+   "i": 137,
+   "n": 0,
+   "som": "",
+   "en": "Nuttin. Me just wanted sum extra EXP. Bye. Bye.",
+   "pt": "Nadica. Eu só queria um XP a mais. Tchau. Tchau."
+  },
+  {
+   "i": 138,
+   "n": 0,
+   "som": "",
+   "en": "What have you GOT?",
+   "pt": "O que você TEM?"
+  },
+  {
+   "i": 139,
+   "n": 0,
+   "som": "",
+   "en": "Why don't you give me some information?",
+   "pt": "Por que não me dá umas informações?"
+  },
+  {
+   "i": 140,
+   "n": 0,
+   "som": "",
+   "en": "Forget it, Monte. We'll call it even for today.",
+   "pt": "Esquece, Monte. Por hoje ficamos quites."
+  },
+  {
+   "i": 141,
+   "n": 400,
+   "som": "",
+   "en": "(Looks pained.) Eh…well, I do have something...but it's worth WAY more than you won...still...",
+   "pt": "(Parece sofrer.) Eh... bom, eu tenho uma coisa... mas vale MUITO mais do que você ganhou... mesmo assim..."
+  },
+  {
+   "i": 142,
+   "n": 0,
+   "som": "",
+   "en": "Well? What is it?",
+   "pt": "E aí? O que é?"
+  },
+  {
+   "i": 143,
+   "n": 0,
+   "som": "",
+   "en": "If it's worth more to you than dying on Golgotha because you welched on a debt, that's your problem. I'd think\r\n about it, if I were you.",
+   "pt": "Se isso vale mais pra você do que morrer em Golgotha por ter dado calote numa dívida, problema seu. Se eu fosse você, pensava nisso."
+  },
+  {
+   "i": 144,
+   "n": 405,
+   "som": "",
+   "en": "Eh…hmnnn…depends on what you want to know.",
+   "pt": "Eh... hmnnn... depende do que você quer saber."
+  },
+  {
+   "i": 145,
+   "n": 0,
+   "som": "",
+   "en": "You know who dusted Wright's kid? Made him O.D. on Jet?",
+   "pt": "Sabe quem apagou o filho do Wright? Fez ele ter uma overdose de Jet?"
+  },
+  {
+   "i": 146,
+   "n": 0,
+   "som": "",
+   "en": "You know where I could find some guy named Pretty Boy Lloyd?",
+   "pt": "Sabe onde posso achar um cara chamado Pretty Boy Lloyd?"
+  },
+  {
+   "i": 147,
+   "n": 0,
+   "som": "",
+   "en": "You know where my car is, Monte?",
+   "pt": "Sabe onde está o meu carro, Monte?"
+  },
+  {
+   "i": 148,
+   "n": 0,
+   "som": "",
+   "en": "Got anything you think I should know?",
+   "pt": "Tem alguma coisa que acha que eu deveria saber?"
+  },
+  {
+   "i": 149,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind, Monte. We're even. See you later.",
+   "pt": "Deixa pra lá, Monte. Estamos quites. A gente se vê."
+  },
+  {
+   "i": 150,
+   "n": 415,
+   "som": "",
+   "en": "Eh…well...look, you ain't heard it from me, but my bets on Renesco, that asshole who runs the pharmacy on the west side.\r\n I don't know if he sold it TO the kid for sure, but he knows something. That's all I'm gonna say.",
+   "pt": "Eh... bom... olha, você não ouviu de mim, mas eu apostaria no Renesco, aquele babaca que toca a farmácia do lado oeste. Não sei com certeza se ele vendeu PRO garoto, mas sabe de alguma coisa. É só isso que vou dizer."
+  },
+  {
+   "i": 151,
+   "n": 0,
+   "som": "",
+   "en": "All right then, Monte. We're even.",
+   "pt": "Tudo bem então, Monte. Estamos quites."
+  },
+  {
+   "i": 152,
+   "n": 420,
+   "som": "",
+   "en": "Eh…well... (looks like he's fighting an inner battle) ...look, you ain't heard it from me, but if I was you, I'd\r\n check out the basement of the Desperado.",
+   "pt": "Eh... bom... (parece travar uma luta interna) ...olha, você não ouviu de mim, mas no seu lugar eu dava uma olhada no porão do Desperado."
+  },
+  {
+   "i": 153,
+   "n": 0,
+   "som": "",
+   "en": "All right then, Monte. We're even.",
+   "pt": "Tudo bem então, Monte. Estamos quites."
+  },
+  {
+   "i": 154,
+   "n": 425,
+   "som": "",
+   "en": "(Narrows his eyes, leans in) I'd ask ol' Jules at the front of town. Nothing gets by him…and\r\n if it DID, then he had a finger in it, know what I'm saying?",
+   "pt": "(Aperta os olhos e se inclina) Eu perguntaria ao velho Jules, na entrada da cidade. Nada passa por ele... e se PASSOU, é porque ele tinha o dedo nisso, sacou?"
+  },
+  {
+   "i": 155,
+   "n": 0,
+   "som": "",
+   "en": "All right then, Monte. We're even.",
+   "pt": "Tudo bem então, Monte. Estamos quites."
+  },
+  {
+   "i": 156,
+   "n": 430,
+   "som": "",
+   "en": "Well...know that Eldridge fella that runs New Reno Arms? He says he does weapon upgrades, but I never see him do\r\n any work. Might be worthwhile to check out his place...but you didn't hear that from me.",
+   "pt": "Bom... sabe aquele tal de Eldridge que toca a New Reno Arms? Ele diz que faz melhorias em armas, mas nunca o vejo trabalhando. Talvez valha a pena dar uma olhada na loja dele... mas você não ouviu de mim."
+  },
+  {
+   "i": 157,
+   "n": 0,
+   "som": "",
+   "en": "All right then, Monte. We're even.",
+   "pt": "Tudo bem então, Monte. Estamos quites."
+  },
+  {
+   "i": 158,
+   "n": 435,
+   "som": "",
+   "en": "(Monte frowns as he sees you.) Look, I ain't running no games today, all right? Blow.",
+   "pt": "(Monte franze a testa ao ver você.) Olha, não vou fazer jogo nenhum hoje, tá? Vaza."
+  },
+  {
+   "i": 159,
+   "n": 0,
+   "som": "",
+   "en": "Can I buy that card you showed me before?",
+   "pt": "Posso comprar aquela carta que você me mostrou antes?"
+  },
+  {
+   "i": 160,
+   "n": 0,
+   "som": "",
+   "en": "I wanted some information…",
+   "pt": "Eu queria umas informações..."
+  },
+  {
+   "i": 161,
+   "n": 0,
+   "som": "",
+   "en": "All right, Monte. I'll leave…for now.",
+   "pt": "Tá bom, Monte. Vou embora... por enquanto."
+  },
+  {
+   "i": 162,
+   "n": 440,
+   "som": "",
+   "en": "Nope. Ain't gonna part with that. Period. It's GENUINE pre-war memorabilia...a little slice of history. No WAY.",
+   "pt": "Não. Não largo isso. Ponto final. É uma relíquia pré-guerra AUTÊNTICA... um pedacinho de história. De JEITO nenhum."
+  },
+  {
+   "i": 163,
+   "n": 0,
+   "som": "",
+   "en": "You making me ANOTHER offer? Look, I told you I ain't selling it.",
+   "pt": "Vai me fazer OUTRA oferta? Olha, eu já falei que não vendo."
+  },
+  {
+   "i": 164,
+   "n": 0,
+   "som": "",
+   "en": "How about a thousand chips? I got it with me. It's yours in exchange for that card.",
+   "pt": "Que tal mil fichas? Estou com elas aqui. São suas em troca da carta."
+  },
+  {
+   "i": 165,
+   "n": 0,
+   "som": "",
+   "en": "Not even for 750 chips?",
+   "pt": "Nem por 750 fichas?"
+  },
+  {
+   "i": 166,
+   "n": 0,
+   "som": "",
+   "en": "How about 500 chips?",
+   "pt": "Que tal 500 fichas?"
+  },
+  {
+   "i": 167,
+   "n": 0,
+   "som": "",
+   "en": "250 chips sound about right?",
+   "pt": "250 fichas está bom?"
+  },
+  {
+   "i": 168,
+   "n": 0,
+   "som": "",
+   "en": "Okay. I had some other questions…",
+   "pt": "Tá bom. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 169,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 170,
+   "n": 450,
+   "som": "",
+   "en": "You deaf? That amount ain't even enough to interest me.",
+   "pt": "É surdez? Essa quantia nem chega a me interessar."
+  },
+  {
+   "i": 171,
+   "n": 0,
+   "som": "",
+   "en": "How about I suggest another amount…?",
+   "pt": "E se eu sugerir outra quantia...?"
+  },
+  {
+   "i": 172,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 173,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 174,
+   "n": 460,
+   "som": "",
+   "en": "Well, it ain't THAT dear to me. It's yours, pal. (He glances to the right and left, then reaches down and pulls off his\r\n boot. He twists off the heel and pulls out a playing card from inside.) Here ya go. Take care of it.",
+   "pt": "Bom, não é TÃO preciosa assim pra mim. É sua, parceiro. (Ele olha para a direita e para a esquerda, se abaixa e tira a bota. Torce o salto e puxa uma carta de baralho de dentro.) Aqui está. Cuida bem dela."
+  },
+  {
+   "i": 175,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 176,
+   "n": 0,
+   "som": "",
+   "en": "Thanks, Monte. Always a pleasure.",
+   "pt": "Valeu, Monte. Sempre um prazer."
+  },
+  {
+   "i": 177,
+   "n": 465,
+   "som": "",
+   "en": "(Frowns) Whether I talk depends on what you want to know. And it's not gonna be cheap.",
+   "pt": "(Franze a testa) Se vou falar, depende do que você quer saber. E não vai sair barato."
+  },
+  {
+   "i": 178,
+   "n": 0,
+   "som": "",
+   "en": "You know who dusted Wright's kid? Made him O.D. on Jet?",
+   "pt": "Sabe quem apagou o filho do Wright? Fez ele ter uma overdose de Jet?"
+  },
+  {
+   "i": 179,
+   "n": 0,
+   "som": "",
+   "en": "You know where I could find some guy named Pretty Boy Lloyd?",
+   "pt": "Sabe onde posso achar um cara chamado Pretty Boy Lloyd?"
+  },
+  {
+   "i": 180,
+   "n": 0,
+   "som": "",
+   "en": "You know where my car is, Monte?",
+   "pt": "Sabe onde está o meu carro, Monte?"
+  },
+  {
+   "i": 181,
+   "n": 0,
+   "som": "",
+   "en": "Got anything you think I should know?",
+   "pt": "Tem alguma coisa que acha que eu deveria saber?"
+  },
+  {
+   "i": 182,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 183,
+   "n": 475,
+   "som": "",
+   "en": "No way in Golgotha am I going to even TOUCH that subject. Piss off.",
+   "pt": "Nem que me mandem pra Golgotha eu TOCO nesse assunto. Se manda."
+  },
+  {
+   "i": 184,
+   "n": 0,
+   "som": "",
+   "en": "Look, that subject's just bad news. Leave it alone, all right?",
+   "pt": "Olha, esse assunto é só problema. Deixa quieto, tá?"
+  },
+  {
+   "i": 185,
+   "n": 0,
+   "som": "",
+   "en": "You making me another offer? Look, I told you I AIN'T going talk about it.",
+   "pt": "Vai me fazer outra oferta? Olha, eu já falei que NÃO vou falar disso."
+  },
+  {
+   "i": 186,
+   "n": 0,
+   "som": "",
+   "en": "A thousand chips change your mind? I got it with me.",
+   "pt": "Mil fichas mudam sua opinião? Estou com elas aqui."
+  },
+  {
+   "i": 187,
+   "n": 0,
+   "som": "",
+   "en": "Not even for 750 chips?",
+   "pt": "Nem por 750 fichas?"
+  },
+  {
+   "i": 188,
+   "n": 0,
+   "som": "",
+   "en": "How about 500 chips?",
+   "pt": "Que tal 500 fichas?"
+  },
+  {
+   "i": 189,
+   "n": 0,
+   "som": "",
+   "en": "250 chips sound about right?",
+   "pt": "250 fichas está bom?"
+  },
+  {
+   "i": 190,
+   "n": 0,
+   "som": "",
+   "en": "Uh...Gologtha?",
+   "pt": "Ahn... Gologtha?"
+  },
+  {
+   "i": 191,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 192,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 193,
+   "n": 490,
+   "som": "",
+   "en": "(Shakes his head.) No way. Talking about that could get somebody killed, startin' with me. Forget it.",
+   "pt": "(Balança a cabeça.) De jeito nenhum. Falar disso pode matar alguém, a começar por mim. Esquece."
+  },
+  {
+   "i": 194,
+   "n": 0,
+   "som": "",
+   "en": "How about if I offered you this…",
+   "pt": "E se eu lhe oferecer isto..."
+  },
+  {
+   "i": 195,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 196,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 197,
+   "n": 495,
+   "som": "",
+   "en": "Eh…well...that's a lot of chips. (Licks his lips. He looks like he's fighting an inner battle....but the battle is a brief one.) Look, you ain't heard it from me...",
+   "pt": "Eh... bom... é muita ficha. (Lambe os beiços. Parece travar uma luta interna... mas a luta dura pouco.) Olha, você não ouviu de mim..."
+  },
+  {
+   "i": 198,
+   "n": 0,
+   "som": "",
+   "en": "Understood. Go on.",
+   "pt": "Entendido. Continue."
+  },
+  {
+   "i": 199,
+   "n": 500,
+   "som": "",
+   "en": "(Sneers) Maybe I heard something, maybe I didn't. Name a price.",
+   "pt": "(Com desdém) Talvez eu tenha ouvido alguma coisa, talvez não. Diga um preço."
+  },
+  {
+   "i": 200,
+   "n": 0,
+   "som": "",
+   "en": "All right…talk a price.",
+   "pt": "Tá bom... diga um preço."
+  },
+  {
+   "i": 201,
+   "n": 0,
+   "som": "",
+   "en": "How about a thousand chips? I got it with me.",
+   "pt": "Que tal mil fichas? Estou com elas aqui."
+  },
+  {
+   "i": 202,
+   "n": 0,
+   "som": "",
+   "en": "Not even for 750 chips?",
+   "pt": "Nem por 750 fichas?"
+  },
+  {
+   "i": 203,
+   "n": 0,
+   "som": "",
+   "en": "How about 500 chips?",
+   "pt": "Que tal 500 fichas?"
+  },
+  {
+   "i": 204,
+   "n": 0,
+   "som": "",
+   "en": "250 chips sound about right?",
+   "pt": "250 fichas está bom?"
+  },
+  {
+   "i": 205,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 206,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 207,
+   "n": 510,
+   "som": "",
+   "en": "Ha! You couldn't buy a bucket of piss for that much. Forget it.",
+   "pt": "Há! Com isso aí você não compra nem um balde de mijo. Esquece."
+  },
+  {
+   "i": 208,
+   "n": 0,
+   "som": "",
+   "en": "How about if I offered you this…",
+   "pt": "E se eu lhe oferecer isto..."
+  },
+  {
+   "i": 209,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 210,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 211,
+   "n": 515,
+   "som": "",
+   "en": "Thaaaat's about right. (Grins evilly.) Look, you ain't heard it from me, but if I was you, I'd check out the basement of the Desperado on Virgin Street. There's a lot of \"rats\" there, if you catch my drift.",
+   "pt": "Aaaaí tá bom. (Sorri com malícia.) Olha, você não ouviu de mim, mas no seu lugar eu dava uma olhada no porão do Desperado, na Virgin Street. Tem muito \"rato\" por lá, se é que me entende."
+  },
+  {
+   "i": 212,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 213,
+   "n": 0,
+   "som": "",
+   "en": "Got it. Thanks.",
+   "pt": "Entendi. Valeu."
+  },
+  {
+   "i": 214,
+   "n": 520,
+   "som": "",
+   "en": "(Shrugs) Maybe I know something about that, maybe I don't. Tell me a price and I might have something to say.",
+   "pt": "(Dá de ombros) Talvez eu saiba alguma coisa sobre isso, talvez não. Diga um preço que talvez eu tenha o que dizer."
+  },
+  {
+   "i": 215,
+   "n": 0,
+   "som": "",
+   "en": "All right…talk a price.",
+   "pt": "Tá bom... diga um preço."
+  },
+  {
+   "i": 216,
+   "n": 0,
+   "som": "",
+   "en": "How about a thousand chips? I got it with me.",
+   "pt": "Que tal mil fichas? Estou com elas aqui."
+  },
+  {
+   "i": 217,
+   "n": 0,
+   "som": "",
+   "en": "Not even for 750 chips?",
+   "pt": "Nem por 750 fichas?"
+  },
+  {
+   "i": 218,
+   "n": 0,
+   "som": "",
+   "en": "How about 500 chips?",
+   "pt": "Que tal 500 fichas?"
+  },
+  {
+   "i": 219,
+   "n": 0,
+   "som": "",
+   "en": "250 chips sound about right?",
+   "pt": "250 fichas está bom?"
+  },
+  {
+   "i": 220,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 221,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 222,
+   "n": 530,
+   "som": "",
+   "en": "(Narrows his eyes, leans in) For that amount, I don't know nothing.",
+   "pt": "(Aperta os olhos e se inclina) Por essa quantia, eu não sei de nada."
+  },
+  {
+   "i": 223,
+   "n": 0,
+   "som": "",
+   "en": "How about if I offered you this…",
+   "pt": "E se eu lhe oferecer isto..."
+  },
+  {
+   "i": 224,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 225,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 226,
+   "n": 535,
+   "som": "",
+   "en": "That's about right… (narrows his eyes, leans in) ...I'd ask ol' Jules at the front of town. Nothing\r\n gets by him…and if it DID, then he had a finger in it, know what I'm saying?",
+   "pt": "Aí tá bom... (aperta os olhos e se inclina) ...eu perguntaria ao velho Jules, na entrada da cidade. Nada passa por ele... e se PASSOU, é porque ele tinha o dedo nisso, sacou?"
+  },
+  {
+   "i": 227,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 228,
+   "n": 0,
+   "som": "",
+   "en": "All right then, Monte. Thanks.",
+   "pt": "Tudo bem então, Monte. Valeu."
+  },
+  {
+   "i": 229,
+   "n": 540,
+   "som": "",
+   "en": "(Shrugs) I hear things, I see things. For 200 chips, maybe you can get the benefit of my experience, know what I'm saying?",
+   "pt": "(Dá de ombros) Eu ouço coisas, eu vejo coisas. Por 200 fichas, quem sabe você aproveita a minha experiência, sacou?"
+  },
+  {
+   "i": 230,
+   "n": 0,
+   "som": "",
+   "en": "Here's 200 chips.",
+   "pt": "Toma 200 fichas."
+  },
+  {
+   "i": 231,
+   "n": 0,
+   "som": "",
+   "en": "I'll give you 150.",
+   "pt": "Dou 150."
+  },
+  {
+   "i": 232,
+   "n": 0,
+   "som": "",
+   "en": "100 chips or nothing.",
+   "pt": "100 fichas ou nada."
+  },
+  {
+   "i": 233,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 234,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 235,
+   "n": 550,
+   "som": "",
+   "en": "You deaf? I SAID 200 chips, n' I meant it.",
+   "pt": "É surdez? Eu DISSE 200 fichas, e é pra valer."
+  },
+  {
+   "i": 236,
+   "n": 0,
+   "som": "",
+   "en": "All right. Here's 200 chips.",
+   "pt": "Tá bom. Toma 200 fichas."
+  },
+  {
+   "i": 237,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 238,
+   "n": 0,
+   "som": "",
+   "en": "Nevermind then, Monte. I'm outta here.",
+   "pt": "Deixa pra lá então, Monte. Tô indo."
+  },
+  {
+   "i": 239,
+   "n": 555,
+   "som": "",
+   "en": "Done. (Monte leans in) Well, know that guy Eldridge, runs New Reno Arms? He SAYS he does\r\n weapon upgrades, but I never see him do any work. You might want to check out his place...but\r\n  you didn't hear that from me.",
+   "pt": "Feito. (Monte se inclina) Bom, sabe aquele cara, o Eldridge, que toca a New Reno Arms? Ele DIZ que faz melhorias em armas, mas nunca o vejo trabalhando. Talvez você queira dar uma olhada na loja dele... mas você não ouviu de mim."
+  },
+  {
+   "i": 240,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 241,
+   "n": 0,
+   "som": "",
+   "en": "Understood. Thanks, Monte.",
+   "pt": "Entendido. Valeu, Monte."
+  },
+  {
+   "i": 242,
+   "n": 560,
+   "som": "",
+   "en": "Boneyard south of town. Stinks ta high heaven, it does.",
+   "pt": "Boneyard ao sul da cidade. Fede que sobe aos céus, fede mesmo."
+  },
+  {
+   "i": 243,
+   "n": 0,
+   "som": "",
+   "en": "Oh...I see. Now, about the Wright kid...",
+   "pt": "Ah... entendo. Agora, sobre o filho do Wright..."
+  },
+  {
+   "i": 244,
+   "n": 0,
+   "som": "",
+   "en": "Forget the Wright kid. I had some other questions...",
+   "pt": "Esquece o filho do Wright. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 245,
+   "n": 0,
+   "som": "",
+   "en": "All right then, Monte. Thanks.",
+   "pt": "Tudo bem então, Monte. Valeu."
+  },
+  {
+   "i": 246,
+   "n": 565,
+   "som": "",
+   "en": "My bets on Renesco, that old asshole who runs the pharmacy on the west side. I don't know\r\n if he sold it TO the kid for sure, but he knows SOMETHING. (Glances around) That's all I'm gonna say.",
+   "pt": "Eu apostaria no Renesco, aquele velho babaca que toca a farmácia do lado oeste. Não sei com certeza se ele vendeu PRO garoto, mas sabe de ALGUMA COISA. (Olha em volta) É só isso que vou dizer."
+  },
+  {
+   "i": 247,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 248,
+   "n": 0,
+   "som": "",
+   "en": "All right then, Monte. Thanks.",
+   "pt": "Tudo bem então, Monte. Valeu."
+  },
+  {
+   "i": 249,
+   "n": 570,
+   "som": "",
+   "en": "(He glances around, then reaches down and pulls off his boot. He twists off the heel and pulls out a card...on the card\r\n is a man with a strange hat, wielding a club.) Interested? It's genuine pre-war memorabilia.",
+   "pt": "(Ele olha em volta, se abaixa e tira a bota. Torce o salto e puxa uma carta... na carta há um homem com um chapéu estranho, empunhando um porrete.) Interessa? É uma relíquia pré-guerra autêntica."
+  },
+  {
+   "i": 250,
+   "n": 0,
+   "som": "",
+   "en": "No, I already have enough inventory items... I'd rather have some information instead.",
+   "pt": "Não, já tenho coisas demais no inventário... Prefiro umas informações."
+  },
+  {
+   "i": 251,
+   "n": 0,
+   "som": "",
+   "en": "Uh, sure. Why not? This'll settle things between us.",
+   "pt": "Ahn, claro. Por que não? Assim acertamos as contas."
+  }
+ ]
+}

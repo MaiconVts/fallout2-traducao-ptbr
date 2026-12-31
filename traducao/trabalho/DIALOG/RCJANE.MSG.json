@@ -1,0 +1,1307 @@
+{
+ "arquivo": "DIALOG/RCJANE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a gruff-looking woman with a big smile.",
+   "pt": "Você vê uma mulher de ar ríspido com um sorrisão."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Jackpot Jane, the manager of the creature fights.",
+   "pt": "Você vê Jackpot Jane, a gerente das lutas de criaturas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a capable-looking woman with a shrewdly appraising eye for detail. ",
+   "pt": "Você vê uma mulher com ar de competente e um olho afiado pra avaliar detalhes. "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello there, friend. Come to see the critter contests?",
+   "pt": "Olá, amizade. Veio ver as disputas de bichos?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Oooh. Furry.",
+   "pt": "Uuuh. Peludinho."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Pretty fur.",
+   "pt": "Pelo bonito."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ah, I see. You must be new in town. Well, I tell you what. I'll make a special bet for you during tomorrow's fights. Would you like me to do that for you?",
+   "pt": "Ah, entendi. Você deve ter chegado há pouco na cidade. Bom, vamos fazer assim. Faço uma aposta especial pra você nas lutas de amanhã. Quer que eu faça?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "(You nod) Ook, ook. (and hold out your purse).",
+   "pt": "(Você faz que sim) Ook, ook. (e estende a sua bolsa)."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Mook? Gaga. Bye furry.",
+   "pt": "Mook? Gagá. Tchau peludinho."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Good idea. You come back here tomorrow and if your critter won in the fights, I'll give you your money. Okay?",
+   "pt": "Boa ideia. Volte aqui amanhã e, se o seu bicho ganhar nas lutas, eu te dou o seu dinheiro. Tá?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "OK, good move. I'll make sure you get a real special bet with that. See you later.",
+   "pt": "Tá, boa jogada. Vou garantir que você ganhe uma aposta bem especial com isso. Até mais."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Win?",
+   "pt": "Ganhar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Okay... bye bye.",
+   "pt": "Tá... tchau tchau."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "No, I'm afraid not. But I've got a real good feeling about the next time. Want to place another special bet?",
+   "pt": "Não, receio que não. Mas tô com um pressentimento muito bom pra próxima vez. Quer fazer outra aposta especial?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Okay. Danku. (you nod and hold out your purse).",
+   "pt": "Tá. Valeu. (você faz que sim e estende a bolsa)."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Booo? Bye.",
+   "pt": "Buuu? Tchau."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm real sorry, but you ain't got nothing there to bet with. Come on back when you've got a bit of a grubstake together.",
+   "pt": "Sinto muito mesmo, mas você não tem nada aí pra apostar. Volte quando tiver juntado um pé-de-meia."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Okay, pretty pretty. Bye.",
+   "pt": "Tá, bonita bonita. Tchau."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Show up at the corral right around noon ever-dang-day.",
+   "pt": "Apareça no curral por volta do meio-dia, todo santo dia."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "No fights right now, show up at the corral at noon.",
+   "pt": "Agora não tem luta, apareça no curral ao meio-dia."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Nothing happening here right now.",
+   "pt": "Não tá acontecendo nada aqui agora."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Wait until noon for the fights. Right now leave me alone.",
+   "pt": "Espere até o meio-dia pelas lutas. Agora me deixa em paz."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hey there! See you at the corral, otherwise get outta here.",
+   "pt": "Ei! Te vejo no curral, senão cai fora daqui."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "This looks promising, folks. They're really sizing each other up.",
+   "pt": "Isso promete, pessoal. Eles tão se medindo pra valer."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "A few good moves there, you can tell these two have done this before!",
+   "pt": "Uns bons golpes aí, dá pra ver que esses dois já fizeram isso antes!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Good round, good round. There's a lot of hate in that corral.",
+   "pt": "Belo assalto, belo assalto. Tem muito ódio nesse curral."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Can you believe the stamina of these two? They can really dish it out as well as take it.",
+   "pt": "Dá pra acreditar no fôlego desses dois? Eles batem forte e aguentam forte."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "What an undercut there, that had to hurt!",
+   "pt": "Que gancho, essa deve ter doído!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Oh yeah! Body blow! Body blow!",
+   "pt": "Ah, é! Golpe no corpo! Golpe no corpo!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I don't think he even saw that one coming, lucky move.",
+   "pt": "Acho que ele nem viu essa vir, golpe de sorte."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Ouch! That just hadda hurt!",
+   "pt": "Ai! Essa só pode ter doído!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "This is the real punishment coming up now, folks.",
+   "pt": "Agora vem o castigo de verdade, pessoal."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Nice move, good paw-work there.",
+   "pt": "Belo movimento, boa patada."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Working the body. Good moves here today, folks!",
+   "pt": "Trabalhando o corpo. Belos golpes aqui hoje, pessoal!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Nice combination! This one's a natural champ in the making!",
+   "pt": "Bela combinação! Esse é um campeão nato em formação!"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Oh yeah, one-two combination, that's got his opponent reeling!",
+   "pt": "Ah, é, combinação um-dois, deixou o adversário tonto!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "These two slugger-naughts are really working up a froth now!",
+   "pt": "Esses dois trocadores de porrada tão espumando agora!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Look at all that blood, and they're still going at it. What a fight!",
+   "pt": "Olha quanto sangue, e eles continuam. Que luta!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "This is the type of action you folks have come here to see. Classic moves, classic moves.",
+   "pt": "É esse tipo de ação que vocês vieram ver aqui. Golpes clássicos, golpes clássicos."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yeah, raked him right across the jowls! That's gonna be a bleeder-wound too!",
+   "pt": "É, rasgou bem na papada! Essa vai sangrar também!"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Did you see how far that blood spattered on that one?! Wow, what power!",
+   "pt": "Viu até onde o sangue espirrou dessa?! Uau, que potência!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Moving like greased lightning! Look at the all the torn flesh comin' off of there!",
+   "pt": "Rápido que nem raio engraxado! Olha quanta carne rasgada saindo dali!"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Just look at the scraps of flyin' flesh everywhere! These two have what it takes!",
+   "pt": "Olha só os pedaços de carne voando pra todo lado! Esses dois têm o que é preciso!"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Hello there. I'm Jackpot Jane and I run the beast fights here in town. Here to place a bet on the outcome of one of our primal struggles? Beast against beast in its rawest form?",
+   "pt": "Olá. Sou Jackpot Jane e organizo as lutas de feras aqui da cidade. Veio apostar no resultado de um dos nossos confrontos primitivos? Fera contra fera na forma mais crua?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Step right up, place your bets. What'll it be?",
+   "pt": "Chega mais, façam as apostas. O que vai ser?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Uh, what happens here?",
+   "pt": "Ahn, o que acontece aqui?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I'm ready to place my bet.",
+   "pt": "Quero fazer a minha aposta."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I think these fights are rigged.",
+   "pt": "Acho que essas lutas são marmelada."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I was just looking around. Goodbye.",
+   "pt": "Só estava dando uma olhada. Adeus."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Quite simple, really: Two of the fearsome beasts that you can take a close look at, no tricks here, I assure you, will be herded into the ring. Seconds later you'll be treated to a display of the raw power of Mother Nature.",
+   "pt": "Muito simples, na verdade: duas das feras temíveis que você pode olhar de perto, sem truques aqui, eu garanto, são tocadas pro ringue. Segundos depois você é brindado com uma demonstração da força bruta da Mãe Natureza."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "What does Mother Nature have to do with this?",
+   "pt": "O que a Mãe Natureza tem a ver com isso?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "And I can make money on this somehow?",
+   "pt": "E dá pra eu ganhar dinheiro com isso de algum jeito?"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Come one, come all, see the STRUGGLE of the CENTURY!",
+   "pt": "Venham um, venham todos, ver a LUTA do SÉCULO!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Step right up to place your money on the WINNER!",
+   "pt": "Chega mais pra botar o seu dinheiro no VENCEDOR!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "See the titanic struggle of beasts!",
+   "pt": "Vejam o combate titânico das feras!"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Place your money before betting's closed! Don't hesitate, don't miss out!",
+   "pt": "Façam as apostas antes de fechar! Não hesite, não perca!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Beware splattering blood and viscera. The management assumes no responsibility for stains.",
+   "pt": "Cuidado com respingos de sangue e tripas. A administração não se responsabiliza por manchas."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Thousands of dollars handed out daily!",
+   "pt": "Milhares de dólares distribuídos todo dia!"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Make your own goldmine of money right here! Right now!",
+   "pt": "Faça a sua própria mina de ouro aqui mesmo! Agora mesmo!"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Come and see the duel of the day!",
+   "pt": "Venha ver o duelo do dia!"
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Wild creatures struggle while you win money! YOU'LL LOVE IT!",
+   "pt": "Criaturas selvagens lutam enquanto você ganha dinheiro! VOCÊ VAI ADORAR!"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Bring full purses and fuller expectations! RIGHT THIS WAY!",
+   "pt": "Traga a bolsa cheia e a expectativa mais cheia ainda! POR AQUI!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Get the hell out of here.",
+   "pt": "Some daqui."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I don't need your kind of business.",
+   "pt": "Não preciso de negócio com o seu tipo."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Take it somewhere's else.",
+   "pt": "Vai levar isso pra outro canto."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Just stay away from my corral.",
+   "pt": "Só fica longe do meu curral."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I ain't interested in your money.",
+   "pt": "Não tô interessada no seu dinheiro."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Well, as I was saying, the two creatures will hurl themselves against one another in an explosion of ferocity-the likes of which haven't been seen since the great machines roamed the earth.",
+   "pt": "Bom, como eu dizia, as duas criaturas vão se atirar uma contra a outra numa explosão de ferocidade - como não se vê desde que as grandes máquinas vagavam pela terra."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Great machines?",
+   "pt": "Grandes máquinas?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Uh, yeah, and then what?",
+   "pt": "Ahn, sei, e aí?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "OK, listen, pal, would it help if I said-The likes of which haven't been seen since the great thunder lizards roamed the earth. Is that what tweaks your twinky? So you in or out? (aside) Jeez, everyone's a critic these days.",
+   "pt": "Tá, escuta, chefia, ajuda se eu disser - como não se vê desde que os grandes lagartos-trovão vagavam pela terra. É isso que acende o seu pavio? Então, vai entrar ou não? (à parte) Credo, todo mundo é crítico hoje em dia."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Uh, I'm in. I guess.",
+   "pt": "Ahn, entro. Acho."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Big lizards scare me. I better stay out of this. Thanks for the warning. Goodbye. (you think to yourself) *Phew, that was close.*",
+   "pt": "Lagarto grande me dá medo. Melhor eu ficar fora dessa. Valeu pelo aviso. Adeus. (você pensa) *Ufa, essa foi por pouco.*"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "The sportin' part is the bet on the outcome of the fight. Here's how it works. You come up to me and say you want to place a bet. I tell you which two critters are fightin' next and you tell me which one you're putting your money on.",
+   "pt": "A parte esportiva é apostar no resultado da luta. Funciona assim. Você chega e diz que quer apostar. Eu digo quais são os dois bichos que vão lutar em seguida e você me diz em qual vai botar o seu dinheiro."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Then what?",
+   "pt": "E depois?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Simple, if your critter wins you double your money. TRIPLE in the event of a first-round takedown! If your critter loses, then your money belongs to me. There are usually several fights each day. Until the stock of critters runs low, you can bet on all of 'em. But just one bet per fight. Oh, yeah,  just to keep things nice an' easy, all bets are $100.",
+   "pt": "Simples: se o seu bicho ganhar, você dobra o dinheiro. TRIPLICA se derrubar no primeiro assalto! Se o seu bicho perder, o seu dinheiro é meu. Geralmente tem várias lutas por dia. Até o estoque de bichos ficar baixo, dá pra apostar em todas. Mas só uma aposta por luta. Ah, é, só pra ficar tudo fácil e tranquilo, toda aposta é de $100."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "OK. I get it. Let me try it.",
+   "pt": "Tá. Entendi. Deixa eu tentar."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I see. Hmm, I think I'll try this another time. Goodbye.",
+   "pt": "Entendi. Hmm, acho que vou tentar outra hora. Adeus."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "This one's gonna be a slugfest. ",
+   "pt": "Essa vai ser pancadaria. "
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": " is up against ",
+   "pt": " encara "
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": " and they just hate each other. What's your bet?",
+   "pt": " e eles simplesmente se odeiam. Qual é a sua aposta?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "This one's a real grudge-match. The best of the best ",
+   "pt": "Essa é rixa de verdade. A nata da nata "
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": " against ",
+   "pt": " contra "
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": ". Which one's your money on?",
+   "pt": ". Em qual vai o seu dinheiro?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "I've never put on a lineup this close before. ",
+   "pt": "Nunca montei um confronto tão parelho. "
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": " fighting ",
+   "pt": " lutando contra "
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": " this round. Should be a good fight. Which ways' your money going?",
+   "pt": " neste assalto. Deve ser uma boa luta. Pra que lado vai o seu dinheiro?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Champion ",
+   "pt": "Na disputa, a força campeã de "
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": " against up and coming ",
+   "pt": " contra a revelação "
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": ". Quite a match. Which one's your lucky number today?",
+   "pt": ". Um baita combate. Qual é o seu número da sorte hoje?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Okay. Here's the action. ",
+   "pt": "Tá. Aqui está a ação. "
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": " is takin' on good old ",
+   "pt": " vai encarar de frente "
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": ". You won't see a fight like this one again anytime soon. What's your pleasure?",
+   "pt": ". Você não vai ver luta como essa tão cedo. O que vai ser?"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "I'll put my money on ",
+   "pt": "Vou botar o meu dinheiro em "
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "I'll put my money on ",
+   "pt": "Vou botar o meu dinheiro em "
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Hmm, I think I'll sit this one out. ",
+   "pt": "Hmm, acho que vou ficar de fora dessa. "
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "I think I've had enough of this for today. I'll see you some other time. Goodbye.",
+   "pt": "Acho que já tive o bastante disso por hoje. A gente se vê outra hora. Adeus."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Here you go champ. Here's your winnings. That's the last fight today. Come back tomorrow if you want more action.",
+   "pt": "Toma aqui, fera. Aqui está o seu prêmio. Essa foi a última luta de hoje. Volte amanhã se quiser mais ação."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "More to come. You want to bet on the next fight?",
+   "pt": "Ainda tem mais. Quer apostar na próxima luta?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "I sure do.",
+   "pt": "Quero, sim."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I think I'll sit this next one out.",
+   "pt": "Acho que vou ficar de fora da próxima."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Look, nobody's forcing you to bet on them, are they? You don't like what you see here, then just keep walkin', you won't be missed. Understand?",
+   "pt": "Olha, ninguém tá obrigando você a apostar, tá? Se não gosta do que vê aqui, é só seguir andando, ninguém vai sentir falta. Entendeu?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "I understand.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "What a shot! ",
+   "pt": "Que golpe! "
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": " took out ",
+   "pt": " apagou "
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": " in the very first round! What action!",
+   "pt": " logo no primeiro assalto! Que ação!"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Wow, that was close but ",
+   "pt": "Uau, essa foi por pouco, mas "
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": " won this, last battle of the day. I'll pay everyone off, but come on back tomorrow for more great action.",
+   "pt": " venceu esta, a última batalha do dia. Vou pagar todo mundo, mas voltem amanhã pra mais ação das boas."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "What a gore-fest! I can't remember ever seeing a fight like that. The winner is ",
+   "pt": "Que carnificina! Não lembro de ter visto uma luta dessas. A vitória é de "
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": ". Let me pay everyone off and we'll start the next round.",
+   "pt": ". Deixa eu pagar todo mundo e a gente começa o próximo assalto."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": " wins this round hands, err, claws down! Let me pay everyone off and we'll start the next round.",
+   "pt": " vence este assalto de mãos, ahn, de garras abaixadas! Deixa eu pagar todo mundo e a gente começa o próximo assalto."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "And the Weener is…",
+   "pt": "E o Vencedô é..."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": " by a blood-soaked claw. Let me pay everyone off and we'll start the next round.",
+   "pt": " , por uma garra encharcada de sangue. Deixa eu pagar todo mundo e a gente começa o próximo assalto."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "I just wanted to say that Ascorti's is going to be running a special on, uh, *steaks* tonight. It'll be just a moment while we drag the loser from the field. ",
+   "pt": "Só queria avisar que o Ascorti's vai fazer uma promoção especial de, ahn, *bifes* hoje à noite. É só um instante enquanto a gente arrasta o perdedor da arena. "
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": " wins this fight! Let me pay everyone off and we'll start the next round.",
+   "pt": " vence esta luta! Deixa eu pagar todo mundo e a gente começa o próximo assalto."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "It looks as though ",
+   "pt": "Pelo jeito "
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": " won. I've never seen a trouncing like that. Let me pay everyone off and we'll start the next round.",
+   "pt": " venceu. Nunca vi uma surra dessas. Deixa eu pagar todo mundo e a gente começa o próximo assalto."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Wahoo! I won.",
+   "pt": "Uhuu! Ganhei."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Yes! That's the ticket!",
+   "pt": "Isso! É disso que eu tô falando!"
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "I've got a real talent for this.",
+   "pt": "Tenho um talento de verdade pra isso."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "I sure know my critter-flesh.",
+   "pt": "Eu entendo mesmo de carne de bicho."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Damn. I lost.",
+   "pt": "Droga. Perdi."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Just my luck.",
+   "pt": "Que sorte a minha."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "That could have gone better.",
+   "pt": "Podia ter sido melhor."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Maybe next time I'll pick better.",
+   "pt": "Quem sabe na próxima eu escolho melhor."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Good thing I didn't bet on that one.",
+   "pt": "Ainda bem que não apostei nessa."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "I'm glad I held onto my money.",
+   "pt": "Que bom que segurei o meu dinheiro."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "That would've cost me.",
+   "pt": "Essa ia me custar caro."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "That was a good fight. Glad I didn't bet on it though.",
+   "pt": "Foi uma boa luta. Ainda bem que não apostei nela."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Ok, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 132,
+   "n": 300,
+   "som": "",
+   "en": "Keen Squeek",
+   "pt": "Keen Squeek"
+  },
+  {
+   "i": 133,
+   "n": 301,
+   "som": "",
+   "en": "Vicky",
+   "pt": "Vicky"
+  },
+  {
+   "i": 134,
+   "n": 302,
+   "som": "",
+   "en": "Spike",
+   "pt": "Spike"
+  },
+  {
+   "i": 135,
+   "n": 303,
+   "som": "",
+   "en": "Doug",
+   "pt": "Doug"
+  },
+  {
+   "i": 136,
+   "n": 304,
+   "som": "",
+   "en": "Dimsdale",
+   "pt": "Dimsdale"
+  },
+  {
+   "i": 137,
+   "n": 305,
+   "som": "",
+   "en": "Marengo",
+   "pt": "Marengo"
+  },
+  {
+   "i": 138,
+   "n": 306,
+   "som": "",
+   "en": "Jackelope",
+   "pt": "Jackelope"
+  },
+  {
+   "i": 139,
+   "n": 307,
+   "som": "",
+   "en": "Killer",
+   "pt": "Killer"
+  },
+  {
+   "i": 140,
+   "n": 308,
+   "som": "",
+   "en": "Boss",
+   "pt": "Boss"
+  },
+  {
+   "i": 141,
+   "n": 310,
+   "som": "",
+   "en": "Tanker",
+   "pt": "Tanker"
+  },
+  {
+   "i": 142,
+   "n": 311,
+   "som": "",
+   "en": "Muttley",
+   "pt": "Muttley"
+  },
+  {
+   "i": 143,
+   "n": 312,
+   "som": "",
+   "en": "Spud",
+   "pt": "Spud"
+  },
+  {
+   "i": 144,
+   "n": 313,
+   "som": "",
+   "en": "Larry",
+   "pt": "Larry"
+  },
+  {
+   "i": 145,
+   "n": 314,
+   "som": "",
+   "en": "Joe",
+   "pt": "Joe"
+  },
+  {
+   "i": 146,
+   "n": 315,
+   "som": "",
+   "en": "Kong",
+   "pt": "Kong"
+  },
+  {
+   "i": 147,
+   "n": 316,
+   "som": "",
+   "en": "Gorgo",
+   "pt": "Gorgo"
+  },
+  {
+   "i": 148,
+   "n": 317,
+   "som": "",
+   "en": "Willard",
+   "pt": "Willard"
+  },
+  {
+   "i": 149,
+   "n": 318,
+   "som": "",
+   "en": "Ben",
+   "pt": "Ben"
+  },
+  {
+   "i": 150,
+   "n": 320,
+   "som": "",
+   "en": "Stumpy",
+   "pt": "Stumpy"
+  },
+  {
+   "i": 151,
+   "n": 321,
+   "som": "",
+   "en": "Shredder",
+   "pt": "Shredder"
+  },
+  {
+   "i": 152,
+   "n": 322,
+   "som": "",
+   "en": "Ripper",
+   "pt": "Ripper"
+  },
+  {
+   "i": 153,
+   "n": 323,
+   "som": "",
+   "en": "Skree",
+   "pt": "Skree"
+  },
+  {
+   "i": 154,
+   "n": 324,
+   "som": "",
+   "en": "Buban",
+   "pt": "Buban"
+  },
+  {
+   "i": 155,
+   "n": 325,
+   "som": "",
+   "en": "Bongo",
+   "pt": "Bongo"
+  },
+  {
+   "i": 156,
+   "n": 326,
+   "som": "",
+   "en": "One-eye",
+   "pt": "One-eye"
+  },
+  {
+   "i": 157,
+   "n": 327,
+   "som": "",
+   "en": "Spot",
+   "pt": "Spot"
+  },
+  {
+   "i": 158,
+   "n": 328,
+   "som": "",
+   "en": "Lord Wiggler",
+   "pt": "Lord Wiggler"
+  },
+  {
+   "i": 159,
+   "n": 330,
+   "som": "",
+   "en": "Lucky",
+   "pt": "Lucky"
+  },
+  {
+   "i": 160,
+   "n": 331,
+   "som": "",
+   "en": "Zoroaster the Great",
+   "pt": "Zoroaster the Great"
+  },
+  {
+   "i": 161,
+   "n": 332,
+   "som": "",
+   "en": "Shub",
+   "pt": "Shub"
+  },
+  {
+   "i": 162,
+   "n": 333,
+   "som": "",
+   "en": "Usuthu",
+   "pt": "Usuthu"
+  },
+  {
+   "i": 163,
+   "n": 334,
+   "som": "",
+   "en": "Growler",
+   "pt": "Growler"
+  },
+  {
+   "i": 164,
+   "n": 335,
+   "som": "",
+   "en": "Puggsly",
+   "pt": "Puggsly"
+  },
+  {
+   "i": 165,
+   "n": 336,
+   "som": "",
+   "en": "Precious",
+   "pt": "Precious"
+  },
+  {
+   "i": 166,
+   "n": 337,
+   "som": "",
+   "en": "Fraggle",
+   "pt": "Fraggle"
+  },
+  {
+   "i": 167,
+   "n": 338,
+   "som": "",
+   "en": "Captain Midnight",
+   "pt": "Captain Midnight"
+  },
+  {
+   "i": 168,
+   "n": 340,
+   "som": "",
+   "en": "Hammer",
+   "pt": "Hammer"
+  },
+  {
+   "i": 169,
+   "n": 341,
+   "som": "",
+   "en": "Secretariat",
+   "pt": "Secretariat"
+  },
+  {
+   "i": 170,
+   "n": 342,
+   "som": "",
+   "en": "Man o' War",
+   "pt": "Man o' War"
+  },
+  {
+   "i": 171,
+   "n": 343,
+   "som": "",
+   "en": "Sancho Panza",
+   "pt": "Sancho Panza"
+  },
+  {
+   "i": 172,
+   "n": 344,
+   "som": "",
+   "en": "Loki",
+   "pt": "Loki"
+  },
+  {
+   "i": 173,
+   "n": 345,
+   "som": "",
+   "en": "Cerberus",
+   "pt": "Cerberus"
+  },
+  {
+   "i": 174,
+   "n": 346,
+   "som": "",
+   "en": "Grendel",
+   "pt": "Grendel"
+  },
+  {
+   "i": 175,
+   "n": 347,
+   "som": "",
+   "en": "Lady Penelope",
+   "pt": "Lady Penelope"
+  },
+  {
+   "i": 176,
+   "n": 348,
+   "som": "",
+   "en": "Mr. Baggins",
+   "pt": "Mr. Baggins"
+  },
+  {
+   "i": 177,
+   "n": 350,
+   "som": "",
+   "en": "Lightning",
+   "pt": "Lightning"
+  },
+  {
+   "i": 178,
+   "n": 351,
+   "som": "",
+   "en": "Percy",
+   "pt": "Percy"
+  },
+  {
+   "i": 179,
+   "n": 352,
+   "som": "",
+   "en": "Flower",
+   "pt": "Flower"
+  },
+  {
+   "i": 180,
+   "n": 353,
+   "som": "",
+   "en": "Rumplestiltskin",
+   "pt": "Rumplestiltskin"
+  },
+  {
+   "i": 181,
+   "n": 354,
+   "som": "",
+   "en": "Shagrat",
+   "pt": "Shagrat"
+  },
+  {
+   "i": 182,
+   "n": 355,
+   "som": "",
+   "en": "Muktar",
+   "pt": "Muktar"
+  },
+  {
+   "i": 183,
+   "n": 356,
+   "som": "",
+   "en": "McComb",
+   "pt": "McComb"
+  },
+  {
+   "i": 184,
+   "n": 357,
+   "som": "",
+   "en": "Avellone",
+   "pt": "Avellone"
+  },
+  {
+   "i": 185,
+   "n": 358,
+   "som": "",
+   "en": "Zeb",
+   "pt": "Zeb"
+  }
+ ]
+}

@@ -1,0 +1,796 @@
+{
+ "arquivo": "DIALOG/CONTAINR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a wooden crate.",
+   "pt": "Você vê um caixote de madeira."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a metal locker.",
+   "pt": "Você vê um armário de metal."
+  },
+  {
+   "i": 2,
+   "n": 212,
+   "som": "",
+   "en": "You see a refridgerator.",
+   "pt": "Você vê uma geladeira."
+  },
+  {
+   "i": 3,
+   "n": 102,
+   "som": "",
+   "en": "You see a sturdy container with a lock (which can be picked with\r\n lockpicks) and a highly explosive trap in the frame, which\r\n you may be able to pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e uma armadilha altamente explosiva no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 4,
+   "n": 103,
+   "som": "",
+   "en": "You see a sturdy container with a lock on it and a highly\r\n explosive trap in the frame, which you may be able to\r\n pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura e uma armadilha altamente explosiva no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 5,
+   "n": 104,
+   "som": "",
+   "en": "You see a sturdy container with no apparent locking device and\r\n a highly explosive trap in the frame, which you may be able\r\n to pry open.",
+   "pt": "Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com uma armadilha altamente explosiva no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 6,
+   "n": 105,
+   "som": "",
+   "en": "You see a sturdy container with an old, rusty lock and a highly\r\n explosive trap in the frame, which you may be able to pry\r\n open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 7,
+   "n": 106,
+   "som": "",
+   "en": "You see a sturdy container with a lock (which can be picked with\r\n lockpicks) and a trap in the frame, which you may be able to\r\n pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e uma armadilha no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 8,
+   "n": 107,
+   "som": "",
+   "en": "You see a sturdy container with a lock on it and a trap in\r\n the frame, which you may be able to pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura e uma armadilha no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 9,
+   "n": 108,
+   "som": "",
+   "en": "You see a sturdy container with no apparent locking device and\r\n a trap in the frame, which you may be able to pry open.",
+   "pt": "Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com uma armadilha no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 10,
+   "n": 109,
+   "som": "",
+   "en": "You see a sturdy container with an old, rusty lock and a trap\r\n in the frame, which you may be able to pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura velha e enferrujada e uma armadilha no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 11,
+   "n": 110,
+   "som": "",
+   "en": "You see a sturdy container with a lock (which can be picked with\r\n lockpicks) and a cut wire in the frame, which you may be\r\n able to pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e um fio cortado no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 12,
+   "n": 111,
+   "som": "",
+   "en": "You see a sturdy container with a lock on it and a severed wire\r\n in the frame, which you may be able to pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura e um fio rompido no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 13,
+   "n": 112,
+   "som": "",
+   "en": "You see a sturdy container with no apparent locking device and\r\n a severed wire in the frame, which you may be able to pry\r\n open.",
+   "pt": "Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com um fio rompido no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 14,
+   "n": 113,
+   "som": "",
+   "en": "You see a sturdy container with an old, rusty lock and a cut\r\n wire in the frame, which you may be able to pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura velha e enferrujada e um fio cortado no batente, que talvez dê pra forçar."
+  },
+  {
+   "i": 15,
+   "n": 114,
+   "som": "",
+   "en": "You see a sturdy container with a lock (which can be picked with\r\n lockpicks), which you may be able to pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas), que talvez dê pra forçar."
+  },
+  {
+   "i": 16,
+   "n": 115,
+   "som": "",
+   "en": "You see a sturdy container with a lock on it, which you may be\r\n able to pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura, que talvez dê pra forçar."
+  },
+  {
+   "i": 17,
+   "n": 116,
+   "som": "",
+   "en": "You see a sturdy container with no apparent locking device,\r\n which you may be able to pry open.",
+   "pt": "Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente, que talvez dê pra forçar."
+  },
+  {
+   "i": 18,
+   "n": 117,
+   "som": "",
+   "en": "You see a sturdy container with an old, rusty lock, which\r\n you may be able to pry open.",
+   "pt": "Você vê um recipiente robusto com uma fechadura velha e enferrujada, que talvez dê pra forçar."
+  },
+  {
+   "i": 19,
+   "n": 118,
+   "som": "",
+   "en": "You see a sturdy container with a lock (which can be picked with\r\n lockpicks) and a highly explosive trap in the frame.",
+   "pt": "Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 20,
+   "n": 119,
+   "som": "",
+   "en": "You see a sturdy container with a lock on it and a highly\r\n explosive trap in the frame.",
+   "pt": "Você vê um recipiente robusto com uma fechadura e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 21,
+   "n": 120,
+   "som": "",
+   "en": "You see a sturdy container with no apparent locking device and\r\n a highly explosive trap in the frame.",
+   "pt": "Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 22,
+   "n": 121,
+   "som": "",
+   "en": "You see a sturdy container with an old, rusty lock and a highly\r\n explosive trap in the frame.",
+   "pt": "Você vê um recipiente robusto com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 23,
+   "n": 122,
+   "som": "",
+   "en": "You see a sturdy container with a lock (which can be picked with\r\n lockpicks) and a trap in the frame.",
+   "pt": "Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e uma armadilha no batente."
+  },
+  {
+   "i": 24,
+   "n": 123,
+   "som": "",
+   "en": "You see a sturdy container with a lock on it and a trap in\r\n the frame.",
+   "pt": "Você vê um recipiente robusto com uma fechadura e uma armadilha no batente."
+  },
+  {
+   "i": 25,
+   "n": 124,
+   "som": "",
+   "en": "You see a sturdy container with no apparent locking device and\r\n a trap in the frame.",
+   "pt": "Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com uma armadilha no batente."
+  },
+  {
+   "i": 26,
+   "n": 125,
+   "som": "",
+   "en": "You see a sturdy container with an old, rusty lock and a trap\r\n in the frame.",
+   "pt": "Você vê um recipiente robusto com uma fechadura velha e enferrujada e uma armadilha no batente."
+  },
+  {
+   "i": 27,
+   "n": 126,
+   "som": "",
+   "en": "You see a sturdy container with a lock (which can be picked with\r\n lockpicks) and a cut wire in the frame.",
+   "pt": "Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas) e um fio cortado no batente."
+  },
+  {
+   "i": 28,
+   "n": 127,
+   "som": "",
+   "en": "You see a sturdy container with a lock on it and a severed wire\r\n in the frame.",
+   "pt": "Você vê um recipiente robusto com uma fechadura e um fio rompido no batente."
+  },
+  {
+   "i": 29,
+   "n": 128,
+   "som": "",
+   "en": "You see a sturdy container with no apparent locking device and\r\n a severed wire in the frame.",
+   "pt": "Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente e com um fio rompido no batente."
+  },
+  {
+   "i": 30,
+   "n": 129,
+   "som": "",
+   "en": "You see a sturdy container with an old, rusty lock and a cut\r\n wire in the frame.",
+   "pt": "Você vê um recipiente robusto com uma fechadura velha e enferrujada e um fio cortado no batente."
+  },
+  {
+   "i": 31,
+   "n": 130,
+   "som": "",
+   "en": "You see a sturdy container with a lock (which can be picked with\r\n lockpicks) on it.",
+   "pt": "Você vê um recipiente robusto com uma fechadura (que dá pra abrir com gazuas)."
+  },
+  {
+   "i": 32,
+   "n": 131,
+   "som": "",
+   "en": "You see a sturdy container with a lock on it.",
+   "pt": "Você vê um recipiente robusto com uma fechadura."
+  },
+  {
+   "i": 33,
+   "n": 132,
+   "som": "",
+   "en": "You see a sturdy container with no apparent locking device.",
+   "pt": "Você vê um recipiente robusto sem nenhum mecanismo de tranca aparente."
+  },
+  {
+   "i": 34,
+   "n": 133,
+   "som": "",
+   "en": "You see a sturdy container with an old, rusty lock.",
+   "pt": "Você vê um recipiente robusto com uma fechadura velha e enferrujada."
+  },
+  {
+   "i": 35,
+   "n": 134,
+   "som": "",
+   "en": "You see a damaged container with a lock (which can be picked with\r\n lockpicks) and a highly explosive trap in the frame.",
+   "pt": "Você vê um recipiente danificado com uma fechadura (que dá pra abrir com gazuas) e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 36,
+   "n": 135,
+   "som": "",
+   "en": "You see a damaged container with a lock on it and a highly\r\n explosive trap in the frame.",
+   "pt": "Você vê um recipiente danificado com uma fechadura e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 37,
+   "n": 136,
+   "som": "",
+   "en": "You see a damaged container with no apparent locking device and\r\n a highly explosive trap in the frame.",
+   "pt": "Você vê um recipiente danificado sem nenhum mecanismo de tranca aparente e com uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 38,
+   "n": 137,
+   "som": "",
+   "en": "You see a damaged container with an old, rusty lock and a highly\r\n explosive trap in the frame.",
+   "pt": "Você vê um recipiente danificado com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 39,
+   "n": 138,
+   "som": "",
+   "en": "You see a damaged container with a lock (which can be picked with\r\n lockpicks) and a trap in the frame.",
+   "pt": "Você vê um recipiente danificado com uma fechadura (que dá pra abrir com gazuas) e uma armadilha no batente."
+  },
+  {
+   "i": 40,
+   "n": 139,
+   "som": "",
+   "en": "You see a damaged container with a lock on it and a trap in\r\n the frame.",
+   "pt": "Você vê um recipiente danificado com uma fechadura e uma armadilha no batente."
+  },
+  {
+   "i": 41,
+   "n": 140,
+   "som": "",
+   "en": "You see a damaged container with no apparent locking device and\r\n a trap in the frame.",
+   "pt": "Você vê um recipiente danificado sem nenhum mecanismo de tranca aparente e com uma armadilha no batente."
+  },
+  {
+   "i": 42,
+   "n": 141,
+   "som": "",
+   "en": "You see a damaged container with an old, rusty lock and a trap\r\n in the frame.",
+   "pt": "Você vê um recipiente danificado com uma fechadura velha e enferrujada e uma armadilha no batente."
+  },
+  {
+   "i": 43,
+   "n": 142,
+   "som": "",
+   "en": "You see a damaged container with a lock (which can be picked with\r\n lockpicks) and a cut wire in the frame.",
+   "pt": "Você vê um recipiente danificado com uma fechadura (que dá pra abrir com gazuas) e um fio cortado no batente."
+  },
+  {
+   "i": 44,
+   "n": 143,
+   "som": "",
+   "en": "You see a damaged container with a lock on it and a severed wire\r\n in the frame.",
+   "pt": "Você vê um recipiente danificado com uma fechadura e um fio rompido no batente."
+  },
+  {
+   "i": 45,
+   "n": 144,
+   "som": "",
+   "en": "You see a damaged container with no apparent locking device and\r\n a severed wire in the frame.",
+   "pt": "Você vê um recipiente danificado sem nenhum mecanismo de tranca aparente e com um fio rompido no batente."
+  },
+  {
+   "i": 46,
+   "n": 145,
+   "som": "",
+   "en": "You see a damaged container with an old, rusty lock and a cut\r\n wire in the frame.",
+   "pt": "Você vê um recipiente danificado com uma fechadura velha e enferrujada e um fio cortado no batente."
+  },
+  {
+   "i": 47,
+   "n": 146,
+   "som": "",
+   "en": "You see a damaged container with a lock (which can be picked with\r\n lockpicks).",
+   "pt": "Você vê um recipiente danificado com uma fechadura (que dá pra abrir com gazuas)."
+  },
+  {
+   "i": 48,
+   "n": 147,
+   "som": "",
+   "en": "You see a damaged container with a lock on it.",
+   "pt": "Você vê um recipiente danificado com uma fechadura."
+  },
+  {
+   "i": 49,
+   "n": 148,
+   "som": "",
+   "en": "You see a damaged container with no apparent locking device.",
+   "pt": "Você vê um recipiente danificado sem nenhum mecanismo de tranca aparente."
+  },
+  {
+   "i": 50,
+   "n": 149,
+   "som": "",
+   "en": "You see a damaged container with an old, rusty lock.",
+   "pt": "Você vê um recipiente danificado com uma fechadura velha e enferrujada."
+  },
+  {
+   "i": 51,
+   "n": 150,
+   "som": "",
+   "en": "You see an old container with a lock (which can be picked with\r\n lockpicks) and a highly explosive trap in the frame.",
+   "pt": "Você vê um recipiente velho com uma fechadura (que dá pra abrir com gazuas) e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 52,
+   "n": 151,
+   "som": "",
+   "en": "You see an old container with a lock on it and a highly\r\n explosive trap in the frame.",
+   "pt": "Você vê um recipiente velho com uma fechadura e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 53,
+   "n": 152,
+   "som": "",
+   "en": "You see an old container with no apparent locking device and\r\n a highly explosive trap in the frame.",
+   "pt": "Você vê um recipiente velho sem nenhum mecanismo de tranca aparente e com uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 54,
+   "n": 153,
+   "som": "",
+   "en": "You see an old container with an old, rusty lock and a highly\r\n explosive trap in the frame.",
+   "pt": "Você vê um recipiente velho com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente."
+  },
+  {
+   "i": 55,
+   "n": 154,
+   "som": "",
+   "en": "You see an old container with a lock (which can be picked with\r\n lockpicks) and a trap in the frame.",
+   "pt": "Você vê um recipiente velho com uma fechadura (que dá pra abrir com gazuas) e uma armadilha no batente."
+  },
+  {
+   "i": 56,
+   "n": 155,
+   "som": "",
+   "en": "You see an old container with a lock on it and a trap in\r\n the frame.",
+   "pt": "Você vê um recipiente velho com uma fechadura e uma armadilha no batente."
+  },
+  {
+   "i": 57,
+   "n": 156,
+   "som": "",
+   "en": "You see an old container with no apparent locking device and\r\n a trap in the frame.",
+   "pt": "Você vê um recipiente velho sem nenhum mecanismo de tranca aparente e com uma armadilha no batente."
+  },
+  {
+   "i": 58,
+   "n": 157,
+   "som": "",
+   "en": "You see an old container with an old, rusty lock and a trap\r\n in the frame.",
+   "pt": "Você vê um recipiente velho com uma fechadura velha e enferrujada e uma armadilha no batente."
+  },
+  {
+   "i": 59,
+   "n": 158,
+   "som": "",
+   "en": "You see an old container with a lock (which can be picked with\r\n lockpicks) and a cut wire in the frame.",
+   "pt": "Você vê um recipiente velho com uma fechadura (que dá pra abrir com gazuas) e um fio cortado no batente."
+  },
+  {
+   "i": 60,
+   "n": 159,
+   "som": "",
+   "en": "You see an old container with a lock on it and a severed wire\r\n in the frame.",
+   "pt": "Você vê um recipiente velho com uma fechadura e um fio rompido no batente."
+  },
+  {
+   "i": 61,
+   "n": 160,
+   "som": "",
+   "en": "You see an old container with no apparent locking device and\r\n a severed wire in the frame.",
+   "pt": "Você vê um recipiente velho sem nenhum mecanismo de tranca aparente e com um fio rompido no batente."
+  },
+  {
+   "i": 62,
+   "n": 161,
+   "som": "",
+   "en": "You see an old container with an old, rusty lock and a cut\r\n wire in the frame.",
+   "pt": "Você vê um recipiente velho com uma fechadura velha e enferrujada e um fio cortado no batente."
+  },
+  {
+   "i": 63,
+   "n": 162,
+   "som": "",
+   "en": "You see an old container with a lock (which can be picked with\r\n lockpicks).",
+   "pt": "Você vê um recipiente velho com uma fechadura (que dá pra abrir com gazuas)."
+  },
+  {
+   "i": 64,
+   "n": 163,
+   "som": "",
+   "en": "You see an old container with a lock on it.",
+   "pt": "Você vê um recipiente velho com uma fechadura."
+  },
+  {
+   "i": 65,
+   "n": 164,
+   "som": "",
+   "en": "You see an old container with no apparent locking device.",
+   "pt": "Você vê um recipiente velho sem nenhum mecanismo de tranca aparente."
+  },
+  {
+   "i": 66,
+   "n": 165,
+   "som": "",
+   "en": "You see an old container with an old, rusty lock.",
+   "pt": "Você vê um recipiente velho com uma fechadura velha e enferrujada."
+  },
+  {
+   "i": 67,
+   "n": 166,
+   "som": "",
+   "en": "You set off the trap and were hit for ",
+   "pt": "Você disparou a armadilha e levou "
+  },
+  {
+   "i": 68,
+   "n": 167,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 69,
+   "n": 168,
+   "som": "",
+   "en": " sets off the trap and was hit for ",
+   "pt": " dispara a armadilha e leva "
+  },
+  {
+   "i": 70,
+   "n": 169,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 71,
+   "n": 170,
+   "som": "",
+   "en": "You deftly pick the lock on the container.",
+   "pt": "Você arromba com destreza a fechadura do recipiente."
+  },
+  {
+   "i": 72,
+   "n": 171,
+   "som": "",
+   "en": "Your lack of skill has jammed the lock on this container.",
+   "pt": "Sua falta de habilidade emperrou a fechadura deste recipiente."
+  },
+  {
+   "i": 73,
+   "n": 172,
+   "som": "",
+   "en": "You fail to pick the lock on this container.",
+   "pt": "Você não consegue arrombar a fechadura deste recipiente."
+  },
+  {
+   "i": 74,
+   "n": 189,
+   "som": "",
+   "en": "You deftly lock the container.",
+   "pt": "Você tranca o recipiente com destreza."
+  },
+  {
+   "i": 75,
+   "n": 190,
+   "som": "",
+   "en": "You fail to lock the container.",
+   "pt": "Você não consegue trancar o recipiente."
+  },
+  {
+   "i": 76,
+   "n": 194,
+   "som": "",
+   "en": "You find a trap on the container.",
+   "pt": "Você encontra uma armadilha no recipiente."
+  },
+  {
+   "i": 77,
+   "n": 195,
+   "som": "",
+   "en": "You fail to find any traps on the container.",
+   "pt": "Você não encontra nenhuma armadilha no recipiente."
+  },
+  {
+   "i": 78,
+   "n": 196,
+   "som": "",
+   "en": "You skillfully disarm the trap.",
+   "pt": "Você desarma a armadilha com habilidade."
+  },
+  {
+   "i": 79,
+   "n": 198,
+   "som": "",
+   "en": "You fail to disarm the trap.",
+   "pt": "Você não consegue desarmar a armadilha."
+  },
+  {
+   "i": 80,
+   "n": 173,
+   "som": "",
+   "en": " deftly picks the lock on the container.",
+   "pt": " arromba com destreza a fechadura do recipiente."
+  },
+  {
+   "i": 81,
+   "n": 174,
+   "som": "",
+   "en": "'s lack of skill has jammed the lock on this container.",
+   "pt": ", sem habilidade, emperrou a fechadura deste recipiente."
+  },
+  {
+   "i": 82,
+   "n": 175,
+   "som": "",
+   "en": " failed to pick the lock on this container.",
+   "pt": " não conseguiu arrombar a fechadura deste recipiente."
+  },
+  {
+   "i": 83,
+   "n": 191,
+   "som": "",
+   "en": " deftly locks the container.",
+   "pt": " tranca o recipiente com destreza."
+  },
+  {
+   "i": 84,
+   "n": 192,
+   "som": "",
+   "en": " failed to lock the container.",
+   "pt": " não conseguiu trancar o recipiente."
+  },
+  {
+   "i": 85,
+   "n": 199,
+   "som": "",
+   "en": " finds a trap on the container.",
+   "pt": " encontra uma armadilha no recipiente."
+  },
+  {
+   "i": 86,
+   "n": 200,
+   "som": "",
+   "en": " fails to find any traps on the container.",
+   "pt": " não encontra nenhuma armadilha no recipiente."
+  },
+  {
+   "i": 87,
+   "n": 201,
+   "som": "",
+   "en": " skillfully disarms the trap.",
+   "pt": " desarma a armadilha com habilidade."
+  },
+  {
+   "i": 88,
+   "n": 202,
+   "som": "",
+   "en": " fails to disarm the trap.",
+   "pt": " não consegue desarmar a armadilha."
+  },
+  {
+   "i": 89,
+   "n": 400,
+   "som": "",
+   "en": "You unlock the container.",
+   "pt": "Você destranca o recipiente."
+  },
+  {
+   "i": 90,
+   "n": 176,
+   "som": "",
+   "en": "You bust the lock off the container.",
+   "pt": "Você arrebenta a fechadura do recipiente."
+  },
+  {
+   "i": 91,
+   "n": 177,
+   "som": "",
+   "en": "You strain your back while trying to bust the lock and\r\n take a point of damage.",
+   "pt": "Você machuca as costas tentando arrebentar a fechadura e sofre um ponto de dano."
+  },
+  {
+   "i": 92,
+   "n": 178,
+   "som": "",
+   "en": "You strain your back while trying to bust the lock and\r\n take ",
+   "pt": "Você machuca as costas tentando arrebentar a fechadura e sofre "
+  },
+  {
+   "i": 93,
+   "n": 179,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 94,
+   "n": 180,
+   "som": "",
+   "en": "You are too weak to bust the lock.",
+   "pt": "Falta a você força para arrebentar a fechadura."
+  },
+  {
+   "i": 95,
+   "n": 181,
+   "som": "",
+   "en": " busts the lock off the container.",
+   "pt": " arrebenta a fechadura do recipiente."
+  },
+  {
+   "i": 96,
+   "n": 182,
+   "som": "",
+   "en": " strains his back while trying to bust the lock and takes\r\n a point of damage.",
+   "pt": " machuca as costas tentando arrebentar a fechadura e sofre um ponto de dano."
+  },
+  {
+   "i": 97,
+   "n": 183,
+   "som": "",
+   "en": " strains his back while trying to bust the lock and takes ",
+   "pt": " machuca as costas tentando arrebentar a fechadura e sofre "
+  },
+  {
+   "i": 98,
+   "n": 184,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 99,
+   "n": 185,
+   "som": "",
+   "en": " is too weak to bust the lock.",
+   "pt": " não tem força para arrebentar a fechadura."
+  },
+  {
+   "i": 100,
+   "n": 186,
+   "som": "",
+   "en": " strains her back while trying to bust the lock and takes\r\n a point of damage.",
+   "pt": " machuca as costas tentando arrebentar a fechadura e sofre um ponto de dano."
+  },
+  {
+   "i": 101,
+   "n": 187,
+   "som": "",
+   "en": " strains her back while trying to bust the lock and takes ",
+   "pt": " machuca as costas tentando arrebentar a fechadura e sofre "
+  },
+  {
+   "i": 102,
+   "n": 188,
+   "som": "",
+   "en": " points of damage.",
+   "pt": " pontos de dano."
+  },
+  {
+   "i": 103,
+   "n": 193,
+   "som": "",
+   "en": "The explosives don't even put a scratch on the container.",
+   "pt": "Os explosivos não fazem nem um arranhão no recipiente."
+  },
+  {
+   "i": 104,
+   "n": 203,
+   "som": "",
+   "en": "The container appears to be locked.",
+   "pt": "O recipiente parece estar trancado."
+  },
+  {
+   "i": 105,
+   "n": 204,
+   "som": "",
+   "en": "You notice a trap on the container.",
+   "pt": "Você nota uma armadilha no recipiente."
+  },
+  {
+   "i": 106,
+   "n": 205,
+   "som": "",
+   "en": " notices a trap on the container jam.",
+   "pt": " nota uma armadilha travando o recipiente."
+  },
+  {
+   "i": 107,
+   "n": 206,
+   "som": "",
+   "en": "You are unable to place a trap on this container, because\r\n the container is open.",
+   "pt": "Você não pode colocar uma armadilha neste recipiente, porque ele está aberto."
+  },
+  {
+   "i": 108,
+   "n": 207,
+   "som": "",
+   "en": " is unable to place a trap on this container, because the\r\n container is open.",
+   "pt": " não pode colocar uma armadilha neste recipiente, porque ele está aberto."
+  },
+  {
+   "i": 109,
+   "n": 208,
+   "som": "",
+   "en": "You skillfully set a trap in the container.",
+   "pt": "Você arma uma armadilha no recipiente com habilidade."
+  },
+  {
+   "i": 110,
+   "n": 209,
+   "som": "",
+   "en": "You fail to properly set the trap in the container.",
+   "pt": "Você não consegue armar direito a armadilha no recipiente."
+  },
+  {
+   "i": 111,
+   "n": 210,
+   "som": "",
+   "en": " skillfully sets a trap on the container.",
+   "pt": " arma uma armadilha no recipiente com habilidade."
+  },
+  {
+   "i": 112,
+   "n": 211,
+   "som": "",
+   "en": " fails to properly set the trap in the container.",
+   "pt": " não consegue armar direito a armadilha no recipiente."
+  }
+ ]
+}

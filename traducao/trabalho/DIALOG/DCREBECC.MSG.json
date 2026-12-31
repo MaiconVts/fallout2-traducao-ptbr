@@ -1,0 +1,1202 @@
+{
+ "arquivo": "DIALOG/DCREBECC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a very attractive young lady.",
+   "pt": "Você vê uma moça muito atraente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Rebecca.",
+   "pt": "Você vê Rebecca."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "You see Rebecca, the owner of Becky's Casino Bar.",
+   "pt": "Você vê Rebecca, a dona do Bar e Cassino da Becky."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "Hi there, I'm Rebecca. Can I get you something to drink? I'm sure you're thirsty\r\n after your trip through the wastes.",
+   "pt": "Oi, eu sou a Rebecca. Posso te trazer alguma coisa pra beber? Com certeza você está com sede depois da viagem pelos Ermos."
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "Hey! You want a drink or did you just come back to say hi?",
+   "pt": "Ei! Quer uma bebida ou só voltou pra dar um oi?"
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "Hi! Glad you came back. Any questions or are you here for some fine whiskey?",
+   "pt": "Oi! Que bom que voltou. Alguma pergunta ou veio atrás de um bom uísque?"
+  },
+  {
+   "i": 6,
+   "n": 203,
+   "som": "",
+   "en": "Really glad to see you. What's up? Need something?",
+   "pt": "Que bom mesmo te ver. E aí? Precisa de alguma coisa?"
+  },
+  {
+   "i": 7,
+   "n": 204,
+   "som": "",
+   "en": "Hope everything's going well for my favorite customer! What can we do for you today?",
+   "pt": "Tomara que esteja tudo bem com a minha melhor clientela! O que a gente pode fazer por você hoje?"
+  },
+  {
+   "i": 8,
+   "n": 205,
+   "som": "",
+   "en": "Hello!",
+   "pt": "Olá!"
+  },
+  {
+   "i": 9,
+   "n": 206,
+   "som": "",
+   "en": "Always nice to see you again.",
+   "pt": "É sempre bom te ver."
+  },
+  {
+   "i": 10,
+   "n": 207,
+   "som": "",
+   "en": "Hi! You care for a drink? Finest whiskey in the land!",
+   "pt": "Oi! Aceita uma bebida? O melhor uísque da região!"
+  },
+  {
+   "i": 11,
+   "n": 208,
+   "som": "",
+   "en": "Hi there!",
+   "pt": "Oi!"
+  },
+  {
+   "i": 12,
+   "n": 209,
+   "som": "",
+   "en": "It's you! I thought so. How about a drink, my honey?",
+   "pt": "É você! Bem que achei. Que tal uma bebida, meu bem?"
+  },
+  {
+   "i": 13,
+   "n": 210,
+   "som": "",
+   "en": "You back for some of Rebecca's great entertainment or the world famous whiskey?",
+   "pt": "Voltou atrás da ótima diversão da Rebecca ou do uísque mundialmente famoso?"
+  },
+  {
+   "i": 14,
+   "n": 211,
+   "som": "",
+   "en": "Welcome back to Rebecca's Bar and Casino. How can I help you?",
+   "pt": "Que bom te ver de volta ao Bar e Cassino da Rebecca. Em que posso ajudar?"
+  },
+  {
+   "i": 15,
+   "n": 212,
+   "som": "",
+   "en": "Hello. How can we help you?",
+   "pt": "Olá. Em que podemos ajudar?"
+  },
+  {
+   "i": 16,
+   "n": 213,
+   "som": "",
+   "en": "Something for you today? How about a drink?",
+   "pt": "Alguma coisa pra você hoje? Que tal uma bebida?"
+  },
+  {
+   "i": 17,
+   "n": 214,
+   "som": "",
+   "en": "Would you care for a drink today, or perhaps something else?",
+   "pt": "Aceita uma bebida hoje, ou quem sabe outra coisa?"
+  },
+  {
+   "i": 18,
+   "n": 215,
+   "som": "",
+   "en": "How can I be of service?",
+   "pt": "Em que posso servir?"
+  },
+  {
+   "i": 19,
+   "n": 216,
+   "som": "",
+   "en": "Greetings. What can we get you?",
+   "pt": "Saudações. O que podemos te trazer?"
+  },
+  {
+   "i": 20,
+   "n": 217,
+   "som": "",
+   "en": "Need something?",
+   "pt": "Precisa de alguma coisa?"
+  },
+  {
+   "i": 21,
+   "n": 218,
+   "som": "",
+   "en": "Nice to see you again. How can I help you today?",
+   "pt": "Que bom te ver de novo. Em que posso ajudar hoje?"
+  },
+  {
+   "i": 22,
+   "n": 219,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 23,
+   "n": 220,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 24,
+   "n": 221,
+   "som": "",
+   "en": "Now what?",
+   "pt": "E agora?"
+  },
+  {
+   "i": 25,
+   "n": 222,
+   "som": "",
+   "en": "Please keep it short. It's a busy day. What do you need?",
+   "pt": "Seja breve, por favor. O dia está cheio. Do que você precisa?"
+  },
+  {
+   "i": 26,
+   "n": 223,
+   "som": "",
+   "en": "What can I do for you? I'm really busy.",
+   "pt": "O que posso fazer por você? Estou muito ocupada."
+  },
+  {
+   "i": 27,
+   "n": 224,
+   "som": "",
+   "en": "You here for a drink? The tables are over there.",
+   "pt": "Veio tomar um drinque? As mesas são ali."
+  },
+  {
+   "i": 28,
+   "n": 225,
+   "som": "",
+   "en": "I'm really not in the mood. What now?",
+   "pt": "Não estou mesmo no clima. O que é agora?"
+  },
+  {
+   "i": 29,
+   "n": 226,
+   "som": "",
+   "en": "You're back already? I guess you want a drink then?",
+   "pt": "Já voltou? Imagino que queira uma bebida, então?"
+  },
+  {
+   "i": 30,
+   "n": 240,
+   "som": "",
+   "en": "Sure, handsome.",
+   "pt": "Claro, bonitão."
+  },
+  {
+   "i": 31,
+   "n": 241,
+   "som": "",
+   "en": "What would you like to know?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 32,
+   "n": 242,
+   "som": "",
+   "en": "I'd be happy to.",
+   "pt": "Com prazer."
+  },
+  {
+   "i": 33,
+   "n": 243,
+   "som": "",
+   "en": "But of course.",
+   "pt": "Mas é claro."
+  },
+  {
+   "i": 34,
+   "n": 244,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 35,
+   "n": 245,
+   "som": "",
+   "en": "I don't mind.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 36,
+   "n": 246,
+   "som": "",
+   "en": "I'll help if I can.",
+   "pt": "Ajudo se puder."
+  },
+  {
+   "i": 37,
+   "n": 247,
+   "som": "",
+   "en": "Of course, don't be silly.",
+   "pt": "Claro, deixa de bobagem."
+  },
+  {
+   "i": 38,
+   "n": 248,
+   "som": "",
+   "en": "Anything. Now what was it?",
+   "pt": "O que quiser. O que era mesmo?"
+  },
+  {
+   "i": 39,
+   "n": 249,
+   "som": "",
+   "en": "I'll do my best to help you out. What did you need to know?",
+   "pt": "Vou fazer o possível pra ajudar. O que você precisa saber?"
+  },
+  {
+   "i": 40,
+   "n": 250,
+   "som": "",
+   "en": "Ask away.",
+   "pt": "Pode perguntar."
+  },
+  {
+   "i": 41,
+   "n": 251,
+   "som": "",
+   "en": "If you insist.",
+   "pt": "Já que insiste."
+  },
+  {
+   "i": 42,
+   "n": 252,
+   "som": "",
+   "en": "I guess so.",
+   "pt": "Acho que sim."
+  },
+  {
+   "i": 43,
+   "n": 253,
+   "som": "",
+   "en": "Let's keep it short. I have a business to run.",
+   "pt": "Vamos ser breves. Tenho um negócio pra tocar."
+  },
+  {
+   "i": 44,
+   "n": 254,
+   "som": "",
+   "en": "Well, okay. What is it?",
+   "pt": "Bom, tá. O que é?"
+  },
+  {
+   "i": 45,
+   "n": 255,
+   "som": "",
+   "en": "I suppose.",
+   "pt": "Pode ser."
+  },
+  {
+   "i": 46,
+   "n": 256,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 47,
+   "n": 257,
+   "som": "",
+   "en": "No, sorry.",
+   "pt": "Não, desculpa."
+  },
+  {
+   "i": 48,
+   "n": 258,
+   "som": "",
+   "en": "Not right now.",
+   "pt": "Agora não."
+  },
+  {
+   "i": 49,
+   "n": 270,
+   "som": "",
+   "en": "I need a drink.",
+   "pt": "Preciso de uma bebida."
+  },
+  {
+   "i": 50,
+   "n": 271,
+   "som": "",
+   "en": "I'm looking for a merchant who sells Vault equipment.",
+   "pt": "Estou procurando um comerciante que vende equipamento de Refúgio."
+  },
+  {
+   "i": 51,
+   "n": 272,
+   "som": "",
+   "en": "I'm looking for a merchant named Vic.",
+   "pt": "Estou procurando um comerciante chamado Vic."
+  },
+  {
+   "i": 52,
+   "n": 273,
+   "som": "",
+   "en": "Do you have any work?",
+   "pt": "Tem algum serviço?"
+  },
+  {
+   "i": 53,
+   "n": 274,
+   "som": "",
+   "en": "About that job...",
+   "pt": "Sobre aquele serviço..."
+  },
+  {
+   "i": 54,
+   "n": 275,
+   "som": "",
+   "en": "Any more work for me?",
+   "pt": "Mais algum serviço pra mim?"
+  },
+  {
+   "i": 55,
+   "n": 276,
+   "som": "",
+   "en": "Nothing. Bye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 56,
+   "n": 277,
+   "som": "",
+   "en": "Wekee.",
+   "pt": "Uêqui."
+  },
+  {
+   "i": 57,
+   "n": 278,
+   "som": "",
+   "en": "Ruh ruh?",
+   "pt": "Ruh ruh?"
+  },
+  {
+   "i": 58,
+   "n": 279,
+   "som": "",
+   "en": "Iho shasha.",
+   "pt": "Iho xaxa."
+  },
+  {
+   "i": 59,
+   "n": 280,
+   "som": "",
+   "en": "dy.",
+   "pt": "dy."
+  },
+  {
+   "i": 60,
+   "n": 281,
+   "som": "",
+   "en": "Ruh ruh?",
+   "pt": "Ruh ruh?"
+  },
+  {
+   "i": 61,
+   "n": 300,
+   "som": "",
+   "en": "Whiskey is my specialty. It's almost a tradition in the Dyer family. I charge the\r\n low, low price of only $5.",
+   "pt": "Uísque é a minha especialidade. É quase uma tradição na família Dyer. Cobro o precinho, precinho de só $5."
+  },
+  {
+   "i": 62,
+   "n": 301,
+   "som": "",
+   "en": "Drinks are still $5, and the Dyer family makes the best darn drinks in the whole world.",
+   "pt": "A bebida continua $5, e a família Dyer faz a melhor bebida do mundo inteiro."
+  },
+  {
+   "i": 63,
+   "n": 302,
+   "som": "",
+   "en": "You okay? You want whiskey? Only $5.",
+   "pt": "Você está bem? Quer uísque? Só $5."
+  },
+  {
+   "i": 64,
+   "n": 303,
+   "som": "",
+   "en": "I'll take a drink.",
+   "pt": "Vou querer uma bebida."
+  },
+  {
+   "i": 65,
+   "n": 304,
+   "som": "",
+   "en": "Why are your drinks so cheap?",
+   "pt": "Por que suas bebidas são tão baratas?"
+  },
+  {
+   "i": 66,
+   "n": 305,
+   "som": "",
+   "en": "Dyer?",
+   "pt": "Dyer?"
+  },
+  {
+   "i": 67,
+   "n": 306,
+   "som": "",
+   "en": "Can I ask a question?",
+   "pt": "Posso fazer uma pergunta?"
+  },
+  {
+   "i": 68,
+   "n": 307,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 69,
+   "n": 308,
+   "som": "",
+   "en": "Wekee",
+   "pt": "Uêqui"
+  },
+  {
+   "i": 70,
+   "n": 309,
+   "som": "",
+   "en": "Urka.",
+   "pt": "Urca."
+  },
+  {
+   "i": 71,
+   "n": 320,
+   "som": "",
+   "en": "Oh, that's the family name. The name Dyer has been in the bar business for a\r\n long time - prewar times, of course.",
+   "pt": "Ah, é o sobrenome da família. O nome Dyer está no ramo de bares há muito tempo - desde antes da guerra, claro."
+  },
+  {
+   "i": 72,
+   "n": 321,
+   "som": "",
+   "en": "As I said, it's my family name. There used to be Dyer pubs, saloons or something,\r\n all over the world.",
+   "pt": "Como eu disse, é o meu sobrenome. Antigamente havia pubs Dyer, saloons ou algo assim, no mundo todo."
+  },
+  {
+   "i": 73,
+   "n": 322,
+   "som": "",
+   "en": "I'll take a drink.",
+   "pt": "Vou querer uma bebida."
+  },
+  {
+   "i": 74,
+   "n": 323,
+   "som": "",
+   "en": "Can I ask another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 75,
+   "n": 324,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 76,
+   "n": 330,
+   "som": "",
+   "en": "Well, since you're such a good customer, I'll let you in on a little secret.\r\n It's simple really - I have a still. A friend from a nearby town taught me how to\r\n make one. So, would you like another one?",
+   "pt": "Bom, já que você é boa clientela, vou te contar um segredinho. É bem simples, na verdade - tenho um alambique. Um amigo de uma cidade vizinha me ensinou a montar. E aí, quer mais uma?"
+  },
+  {
+   "i": 77,
+   "n": 331,
+   "som": "",
+   "en": "Sorry, it's a trade secret. Plus, I don't really know you that well. I wouldn't\r\n want Frankie finding out. He's enough trouble as it is.  Did you still want one? They\r\n really hit the spot.",
+   "pt": "Foi mal, é segredo de negócio. Além do mais, não te conheço tão bem. Não quero que o Frankie descubra. Ele já dá trabalho demais.  Ainda quer uma? Cai muito bem."
+  },
+  {
+   "i": 78,
+   "n": 332,
+   "som": "",
+   "en": "Sure. I'll have one.",
+   "pt": "Claro. Vou querer uma."
+  },
+  {
+   "i": 79,
+   "n": 333,
+   "som": "",
+   "en": "Can I ask another question?",
+   "pt": "Posso fazer outra pergunta?"
+  },
+  {
+   "i": 80,
+   "n": 334,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 81,
+   "n": 340,
+   "som": "",
+   "en": "There you are. Thank you very much.",
+   "pt": "Aqui está. Muito obrigada."
+  },
+  {
+   "i": 82,
+   "n": 341,
+   "som": "",
+   "en": "Thanks. Can I ask you a question?",
+   "pt": "Valeu. Posso fazer uma pergunta?"
+  },
+  {
+   "i": 83,
+   "n": 342,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Tá, valeu."
+  },
+  {
+   "i": 84,
+   "n": 343,
+   "som": "",
+   "en": "Thankey youey.",
+   "pt": "Brigadinhu."
+  },
+  {
+   "i": 85,
+   "n": 344,
+   "som": "",
+   "en": "Nopey nopey.",
+   "pt": "Nãozinho nãozinho."
+  },
+  {
+   "i": 86,
+   "n": 350,
+   "som": "",
+   "en": "Sorry. I don't think so.",
+   "pt": "Desculpa. Acho que não."
+  },
+  {
+   "i": 87,
+   "n": 351,
+   "som": "",
+   "en": "Fred owes me $200. If you can collect it somehow, we'll work something out.",
+   "pt": "O Fred me deve $200. Se você conseguir cobrar de algum jeito, a gente se acerta."
+  },
+  {
+   "i": 88,
+   "n": 352,
+   "som": "",
+   "en": "I still have that debt I need collected.",
+   "pt": "Ainda tenho aquela dívida que preciso cobrar."
+  },
+  {
+   "i": 89,
+   "n": 353,
+   "som": "",
+   "en": "Derek borrowed a book of mine a while back. I'll pay $80 if you can get it\r\n back for me.",
+   "pt": "O Derek pegou um livro meu emprestado há um tempo. Pago $80 se você conseguir ele de volta."
+  },
+  {
+   "i": 90,
+   "n": 354,
+   "som": "",
+   "en": "I'm still looking for that book of mine.",
+   "pt": "Ainda estou procurando aquele meu livro."
+  },
+  {
+   "i": 91,
+   "n": 355,
+   "som": "",
+   "en": "What's the catch?",
+   "pt": "Qual é a pegadinha?"
+  },
+  {
+   "i": 92,
+   "n": 356,
+   "som": "",
+   "en": "Tell me more.",
+   "pt": "Me conta mais."
+  },
+  {
+   "i": 93,
+   "n": 357,
+   "som": "",
+   "en": "Can I ask you a question?",
+   "pt": "Posso fazer uma pergunta?"
+  },
+  {
+   "i": 94,
+   "n": 358,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 95,
+   "n": 370,
+   "som": "",
+   "en": "Catch? Oh, well, if you knew Fred you'd understand. He's owed me the money\r\n for quite a long time. I'd written it off as a loss, but if you can get it back, I'd be\r\n amazed… and grateful. He's somewhere in town, I'm sure.",
+   "pt": "Pegadinha? Ah, bom, se você conhecesse o Fred, ia entender. Ele me deve o dinheiro há muito tempo. Eu já tinha dado como perdido, mas se você conseguir de volta, vou ficar impressionada... e grata. Ele está em algum lugar da cidade, com certeza."
+  },
+  {
+   "i": 96,
+   "n": 371,
+   "som": "",
+   "en": "The book was The Lavender Flower. Derek should be over around Mom's on the east side.",
+   "pt": "O livro era A Flor de Lavanda. O Derek deve estar lá perto da Mamãe, no lado leste."
+  },
+  {
+   "i": 97,
+   "n": 372,
+   "som": "",
+   "en": "I'll see what I can do.",
+   "pt": "Vou ver o que consigo."
+  },
+  {
+   "i": 98,
+   "n": 373,
+   "som": "",
+   "en": "Sure sounds easy.",
+   "pt": "Parece bem fácil."
+  },
+  {
+   "i": 99,
+   "n": 374,
+   "som": "",
+   "en": "I already found it.",
+   "pt": "Já achei."
+  },
+  {
+   "i": 100,
+   "n": 375,
+   "som": "",
+   "en": "I'll have to get back to you.",
+   "pt": "Depois eu te respondo."
+  },
+  {
+   "i": 101,
+   "n": 385,
+   "som": "",
+   "en": "You didn't really get it did you? I'd be amazed.",
+   "pt": "Você não conseguiu mesmo, né? Eu ia ficar impressionada."
+  },
+  {
+   "i": 102,
+   "n": 386,
+   "som": "",
+   "en": "Oh, did you find my book? Derek better not have messed it up.",
+   "pt": "Ah, achou o meu livro? É bom o Derek não ter estragado."
+  },
+  {
+   "i": 103,
+   "n": 387,
+   "som": "",
+   "en": "Yes, I did.",
+   "pt": "Sim, consegui."
+  },
+  {
+   "i": 104,
+   "n": 388,
+   "som": "",
+   "en": "I'm sorry. He's dead.",
+   "pt": "Sinto muito. Ele morreu."
+  },
+  {
+   "i": 105,
+   "n": 389,
+   "som": "",
+   "en": "Sorry, but Derek's also dead.",
+   "pt": "Desculpa, mas o Derek também morreu."
+  },
+  {
+   "i": 106,
+   "n": 390,
+   "som": "",
+   "en": "I'm sorry, but he's dead.",
+   "pt": "Sinto muito, mas ele morreu."
+  },
+  {
+   "i": 107,
+   "n": 391,
+   "som": "",
+   "en": "Yes. Here it is.",
+   "pt": "Sim. Aqui está."
+  },
+  {
+   "i": 108,
+   "n": 392,
+   "som": "",
+   "en": "No, sorry.",
+   "pt": "Não, desculpa."
+  },
+  {
+   "i": 109,
+   "n": 400,
+   "som": "",
+   "en": "I can't believe it. How did you do it? Oh, never mind. I'm just stunned,\r\n that's all. To show my appreciation, I'll split it with you, right down the\r\n middle. Thank you again, that was very honest of you.",
+   "pt": "Não acredito. Como você conseguiu? Ah, deixa pra lá. Só estou de queixo caído, só isso. Pra mostrar minha gratidão, vou dividir com você, meio a meio. Obrigada de novo, foi muita honestidade sua."
+  },
+  {
+   "i": 110,
+   "n": 401,
+   "som": "",
+   "en": "Oh, I'm so glad you were able to find it… Thank you very much. Here's your money.",
+   "pt": "Ah, que bom que você conseguiu achar... Muito obrigada. Aqui está o seu dinheiro."
+  },
+  {
+   "i": 111,
+   "n": 402,
+   "som": "",
+   "en": "You're welcome.",
+   "pt": "De nada."
+  },
+  {
+   "i": 112,
+   "n": 410,
+   "som": "",
+   "en": "I can't believe they are both dead. I'm sorry. Thank you for finding out for\r\n me. If you'll excuse me…",
+   "pt": "Não acredito que os dois morreram. Sinto muito. Obrigada por descobrir pra mim. Se me dá licença..."
+  },
+  {
+   "i": 113,
+   "n": 411,
+   "som": "",
+   "en": "I can't believe he's dead… after all these years.",
+   "pt": "Não acredito que ele morreu... depois de todos esses anos."
+  },
+  {
+   "i": 114,
+   "n": 412,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 115,
+   "n": 420,
+   "som": "",
+   "en": "Yeah, I know who that is. That's Vic - the guy Metzger has locked up.",
+   "pt": "É, sei quem é. É o Vic - o cara que o Metzger mantém preso."
+  },
+  {
+   "i": 116,
+   "n": 421,
+   "som": "",
+   "en": "Yeah, I know Vic. Metzger's got him locked up. I'm not sure why though.",
+   "pt": "É, conheço o Vic. O Metzger está mantendo ele preso. Só não sei por quê."
+  },
+  {
+   "i": 117,
+   "n": 422,
+   "som": "",
+   "en": "Who's Metzger?",
+   "pt": "Quem é Metzger?"
+  },
+  {
+   "i": 118,
+   "n": 423,
+   "som": "",
+   "en": "I have another question.",
+   "pt": "Tenho outra pergunta."
+  },
+  {
+   "i": 119,
+   "n": 424,
+   "som": "",
+   "en": "Great! Bye.",
+   "pt": "Ótimo! Tchau."
+  },
+  {
+   "i": 120,
+   "n": 430,
+   "som": "",
+   "en": "You came to the Den and you don't know who Metzger is? He's the slave master.\r\n He's on the east side of town. Hard to miss.",
+   "pt": "Você veio ao Den e não sabe quem é o Metzger? Ele é o senhor dos escravos. Fica no lado leste da cidade. Não tem como errar."
+  },
+  {
+   "i": 121,
+   "n": 431,
+   "som": "",
+   "en": "I have another question.",
+   "pt": "Tenho outra pergunta."
+  },
+  {
+   "i": 122,
+   "n": 432,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 123,
+   "n": 440,
+   "som": "",
+   "en": "Murderer!",
+   "pt": "Monstro!"
+  },
+  {
+   "i": 124,
+   "n": 441,
+   "som": "",
+   "en": "Childkiller!",
+   "pt": "Infanticida!"
+  },
+  {
+   "i": 125,
+   "n": 442,
+   "som": "",
+   "en": "Please leave.",
+   "pt": "Vá embora, por favor."
+  },
+  {
+   "i": 126,
+   "n": 443,
+   "som": "",
+   "en": "I won't deal with the likes of you.",
+   "pt": "Não faço negócio com gente da sua laia."
+  },
+  {
+   "i": 127,
+   "n": 444,
+   "som": "",
+   "en": "I'm not going down without a fight!",
+   "pt": "Não vou cair sem lutar!"
+  },
+  {
+   "i": 128,
+   "n": 450,
+   "som": "",
+   "en": "Buffy! It's you! How are you? It's been a long time!",
+   "pt": "Buffy! É você! Como vai? Há quanto tempo!"
+  },
+  {
+   "i": 129,
+   "n": 451,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 130,
+   "n": 452,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 131,
+   "n": 460,
+   "som": "",
+   "en": "Dave sends his best and wishes he could be here to say hi, but he had to run off.",
+   "pt": "O Dave mandou um abraço e queria estar aqui pra dar um oi, mas teve que sair correndo."
+  },
+  {
+   "i": 132,
+   "n": 461,
+   "som": "",
+   "en": "Where to?",
+   "pt": "Pra onde?"
+  },
+  {
+   "i": 133,
+   "n": 470,
+   "som": "",
+   "en": "Something about a commando… or that he was going after a commando. Not sure\r\n exactly. Something like that.",
+   "pt": "Alguma coisa sobre um comando... ou que ele ia atrás de um comando. Não sei bem. Algo assim."
+  },
+  {
+   "i": 134,
+   "n": 471,
+   "som": "",
+   "en": "Oh.",
+   "pt": "Ah."
+  },
+  {
+   "i": 135,
+   "n": 480,
+   "som": "",
+   "en": "Oh, he said to give you this. It's a present from the Hendee family. It should\r\n help you out some.",
+   "pt": "Ah, ele disse pra te entregar isto. É um presente da família Hendee. Deve te ajudar um pouco."
+  },
+  {
+   "i": 136,
+   "n": 481,
+   "som": "",
+   "en": "What is it?",
+   "pt": "O que é?"
+  },
+  {
+   "i": 137,
+   "n": 490,
+   "som": "",
+   "en": "Oh, just a few trinkets. Here you go. [Becky hands you $1000, 5 Stimpaks,\r\n Metal Armor, an Uzi, 5 clips of ammo, a Plasma Grenade, and flower]",
+   "pt": "Ah, só umas coisinhas. Aqui está. [Becky entrega a você $1000, 5 Stimpaks, Armadura de Metal, uma Uzi, 5 pentes de munição, uma Granada de Plasma e uma flor]"
+  },
+  {
+   "i": 138,
+   "n": 491,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 139,
+   "n": 500,
+   "som": "",
+   "en": "No problem. I was just holding them for you. Well, I better get back to work.",
+   "pt": "Sem problema. Eu só estava guardando pra você. Bom, melhor voltar ao trabalho."
+  },
+  {
+   "i": 140,
+   "n": 501,
+   "som": "",
+   "en": "Thanks, bye.",
+   "pt": "Valeu, tchau."
+  },
+  {
+   "i": 141,
+   "n": 510,
+   "som": "",
+   "en": "Didn't you hear! He's dead! Oh, I know I shouldn't be happy, but he was a very\r\n evil man.",
+   "pt": "Você não soube? Ele morreu! Ah, sei que não devia ficar feliz, mas era um homem muito mau."
+  },
+  {
+   "i": 142,
+   "n": 511,
+   "som": "",
+   "en": "He sure put up a good fight.",
+   "pt": "Ele lutou bem, com certeza."
+  },
+  {
+   "i": 143,
+   "n": 512,
+   "som": "",
+   "en": "I have a question.",
+   "pt": "Tenho uma pergunta."
+  },
+  {
+   "i": 144,
+   "n": 513,
+   "som": "",
+   "en": "Yes, hHe was. Goodbye.",
+   "pt": "Sim, era. Tchau."
+  },
+  {
+   "i": 145,
+   "n": 514,
+   "som": "",
+   "en": " kill!",
+   "pt": " matar!"
+  },
+  {
+   "i": 146,
+   "n": 520,
+   "som": "",
+   "en": "What? You? I… don't know what to say. He was such an evil man…",
+   "pt": "O quê? Você? Eu... não sei o que dizer. Ele era um homem tão mau..."
+  },
+  {
+   "i": 147,
+   "n": 521,
+   "som": "",
+   "en": "A thank you would be enough.",
+   "pt": "Um obrigado bastaria."
+  },
+  {
+   "i": 148,
+   "n": 522,
+   "som": "",
+   "en": "Humph.",
+   "pt": "Humpf."
+  },
+  {
+   "i": 149,
+   "n": 530,
+   "som": "",
+   "en": "Oh, a thank you would be enough. I know this isn't right but… here, take this\r\n money. [Becky gives you 1000 dollars]",
+   "pt": "Ah, um obrigado bastaria. Sei que não é certo, mas... aqui, fique com este dinheiro. [Becky lhe dá 1000 dólares]"
+  },
+  {
+   "i": 150,
+   "n": 531,
+   "som": "",
+   "en": "Keep your money, Rebecca.",
+   "pt": "Guarde o seu dinheiro, Rebecca."
+  },
+  {
+   "i": 151,
+   "n": 532,
+   "som": "",
+   "en": "Thank you very much.",
+   "pt": "Valeu mesmo."
+  },
+  {
+   "i": 152,
+   "n": 533,
+   "som": "",
+   "en": "Tank!",
+   "pt": "Vaeu!"
+  },
+  {
+   "i": 153,
+   "n": 534,
+   "som": "",
+   "en": "Ug! Perdy lady.",
+   "pt": "Ug! Moça bonita."
+  },
+  {
+   "i": 154,
+   "n": 540,
+   "som": "",
+   "en": "You are wonderful man. Even though I don't condone your actions. You did the\r\n world a great service.",
+   "pt": "Você é um homem maravilhoso. Mesmo que eu não aprove o que você fez. Você prestou um grande serviço ao mundo."
+  },
+  {
+   "i": 155,
+   "n": 541,
+   "som": "",
+   "en": "You are wonderful woman. Even though I don't condone your actions. You did the\r\n world a great service.",
+   "pt": "Você é uma mulher maravilhosa. Mesmo que eu não aprove o que você fez. Você prestou um grande serviço ao mundo."
+  },
+  {
+   "i": 156,
+   "n": 542,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 157,
+   "n": 550,
+   "som": "",
+   "en": "You are not welcome here. Please leave.",
+   "pt": "Aqui não queremos você. Por favor, vá embora."
+  },
+  {
+   "i": 158,
+   "n": 551,
+   "som": "",
+   "en": "Please leave.",
+   "pt": "Por favor, vá embora."
+  },
+  {
+   "i": 159,
+   "n": 560,
+   "som": "",
+   "en": "Why did you destroy my still? What did I ever do to you?",
+   "pt": "Por que você destruiu o meu alambique? O que foi que eu te fiz?"
+  },
+  {
+   "i": 160,
+   "n": 561,
+   "som": "",
+   "en": "I was paid to do it.",
+   "pt": "Me pagaram pra isso."
+  },
+  {
+   "i": 161,
+   "n": 562,
+   "som": "",
+   "en": "I don't have to answer to anyone.",
+   "pt": "Não devo satisfação a ninguém."
+  },
+  {
+   "i": 162,
+   "n": 563,
+   "som": "",
+   "en": "I don't know what you're talking about.",
+   "pt": "Não sei do que você está falando."
+  },
+  {
+   "i": 163,
+   "n": 564,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Que seja."
+  },
+  {
+   "i": 164,
+   "n": 565,
+   "som": "",
+   "en": "Ooba gooba.",
+   "pt": "Uba guba."
+  },
+  {
+   "i": 165,
+   "n": 570,
+   "som": "",
+   "en": "Oh really? That sleaze Frankie put you up to it, I'm sure of it. I'll just\r\n make another one, you know.",
+   "pt": "Ah, é? Aquele verme do Frankie que te botou nisso, tenho certeza. Vou é montar outro, sabe."
+  },
+  {
+   "i": 166,
+   "n": 571,
+   "som": "",
+   "en": "Doesn't matter. I got paid.",
+   "pt": "Tanto faz. Me pagaram."
+  },
+  {
+   "i": 167,
+   "n": 572,
+   "som": "",
+   "en": "So.",
+   "pt": "E daí."
+  },
+  {
+   "i": 168,
+   "n": 573,
+   "som": "",
+   "en": "I wouldn't be surprised.",
+   "pt": "Não me surpreenderia."
+  },
+  {
+   "i": 169,
+   "n": 580,
+   "som": "",
+   "en": "So, you're a coward too? Figures.",
+   "pt": "Então você também é covarde? Típico."
+  },
+  {
+   "i": 170,
+   "n": 581,
+   "som": "",
+   "en": "…",
+   "pt": "..."
+  }
+ ]
+}

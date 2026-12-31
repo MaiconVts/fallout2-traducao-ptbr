@@ -1,0 +1,355 @@
+{
+ "arquivo": "DIALOG/SCBUSTER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a little grease-stained guy.",
+   "pt": "Você vê um baixinho sujo de graxa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You're looking at Buster, the gun guy.",
+   "pt": "Você está olhando para Buster, o cara das armas."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "This guy's clothes are ragged and he's got gun-bluing all over his hands, arms, and face. Still, he seems pretty cheerful.",
+   "pt": "As roupas do sujeito estão em farrapos e ele tem oxidante de arma nas mãos, nos braços e na cara. Mesmo assim, parece bem animado."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hey, welcome to Buster's Fine Emporium of Armament! I'm Buster and there ain't nobody else. Got some fine goods here and on my shelves. Check it out. I'm ready to deal.",
+   "pt": "Opa, muitas boas-vindas ao Fino Empório de Armamentos do Buster! Eu sou o Buster e não tem mais ninguém. Tenho coisa boa aqui e nas minhas prateleiras. Dá uma olhada. Tô pronto pra negociar."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Hey, back again? What can I do for you?",
+   "pt": "Opa, de volta? O que posso fazer por você?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Anything else?",
+   "pt": "Mais alguma coisa?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Want gun.",
+   "pt": "Querer arma."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What do you got?",
+   "pt": "O que você tem aí?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Maybe you can fix me up something special?",
+   "pt": "Será que você prepara alguma coisa especial pra mim?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I've got some questions",
+   "pt": "Tenho umas perguntas"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "A fine choice!",
+   "pt": "Ótima escolha!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Well, you got yourself a steal there, partner.",
+   "pt": "Olha, essa aí saiu de graça."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Not to rush you, stranger, but I got work to do.",
+   "pt": "Não é querer te apressar, visitante, mas tenho trabalho a fazer."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Sure, stranger, what do you want to know?",
+   "pt": "Claro, visitante, o que você quer saber?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Tell me about NCR",
+   "pt": "Me fala da NRC"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What's the deal with Merk?",
+   "pt": "Qual é a do Merk?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What can you tell me about Frank Westin?",
+   "pt": "O que você pode me dizer sobre Frank Westin?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I'm looking for a meeting with Old Man Carlson. Know anybody who could help me?",
+   "pt": "Quero marcar um encontro com o Velho Carlson. Conhece alguém que possa me ajudar?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Do you have a GECK?",
+   "pt": "Você tem um G.E.C.K.?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "That's nice stranger, but I ain't no charity.",
+   "pt": "Que bonito, visitante, mas não sou instituição de caridade."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Maybe. Just might have a Triveld x10 rifle scope - would fit just fine on a hunting rifle, if somebody was interested.  Let it go cheap -- $500.",
+   "pt": "Talvez. Pode ser que eu tenha uma luneta de fuzil Triveld x10, que serviria direitinho num fuzil de caça, se alguém se interessar. Faço baratinho: $500."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Hey, you already cleaned me out.",
+   "pt": "Ei, você já me limpou."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Sure, it's a deal",
+   "pt": "Claro, negócio fechado"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "New California Republic - that's what it is. President Tandi and the bunch say they're trying to rebuild the old days; I figure they're just trying to grab whatever they can. Hell, I got no complaint with them - the old days is all before my time. They're kind of a prissy bunch, though - don't like slaves, gambling, whatnot. That's why I set up out here. Don't like rules - never have.",
+   "pt": "Nova República da Califórnia, é isso que é. A presidenta Tandi e a turma dela dizem que estão tentando reconstruir os velhos tempos; pra mim, eles só querem passar a mão em tudo que puderem. Ora, não tenho nada contra eles: os velhos tempos são de antes de eu nascer. Mas é uma gente meio fresca: não gosta de escravo, de jogatina, essas coisas. Por isso me instalei aqui fora. Não gosto de regra, nunca gostei."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I don't mess with Mr. Merk and it don't pay to go gossiping about him. You got questions, go ask about him at the Rawhide.",
+   "pt": "Não me meto com o Sr. Merk e não compensa ficar fofocando sobre ele. Tem pergunta, vai lá no Rawhide perguntar por ele."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Frank Westin? You mean that Congress guy? Got himself a spread out west of town.  Brahmin man - big wheel in the Stockman's Association. He's always looking for hands, if you're wanting work.",
+   "pt": "Frank Westin? O tal cara do Congresso? Tem uma propriedade a oeste da cidade. Homem dos brahmin, figurão da Associação dos Criadores. Está sempre atrás de gente pra trabalhar, se você quiser serviço."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Funny you go asking that after what happened to Frank Westin. Not that I'd know, but there's a fellow - Merk - down at the Rawhide who might be able to help you.",
+   "pt": "Engraçado você perguntar isso depois do que aconteceu com o Frank Westin. Não que eu saiba de nada, mas tem um sujeito, o Merk, lá no Rawhide, que talvez possa te ajudar."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Goodbye",
+   "pt": "Tchau"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "That one of them pre-war imports? Let me guess, 14mm ammo? Nope, ain't got one.",
+   "pt": "É uma daquelas importadas de antes da guerra? Deixa eu adivinhar, munição 14mm? Não, não tenho."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Goodbye",
+   "pt": "Tchau"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Look, I can't do this on anything but a hunting rifle. It's the way the mount's built, understand?",
+   "pt": "Olha, só dá pra fazer isso num fuzil de caça. É o jeito que o suporte é feito, entendeu?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "The joint's closed. Bug off.",
+   "pt": "A casa tá fechada. Vaza."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "God! Come back at a decent hour, will ya?",
+   "pt": "Meu Deus! Volta numa hora decente, faz favor?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Come back when I'm open - and close the tent flap behind ya.",
+   "pt": "Volta quando eu estiver aberto, e fecha a aba da tenda ao sair."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I'm closed.",
+   "pt": "Tô fechado."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Look, just get out or Mr. .45 is gonna get unhappy!",
+   "pt": "Olha, só sai, ou o Sr. .45 vai ficar infeliz!"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Wrong move, stranger.",
+   "pt": "Péssima ideia, visitante."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Here is what I have on this shelf. If you need anything else make sure to check out the other shelves also.",
+   "pt": "Aqui está o que tenho nesta prateleira. Se precisar de mais alguma coisa, não deixe de olhar as outras também."
+  }
+ ]
+}

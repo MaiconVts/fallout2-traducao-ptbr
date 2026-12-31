@@ -1,0 +1,495 @@
+{
+ "arquivo": "DIALOG/NIMRBSF.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a safe set securely into the wall. It is closed.",
+   "pt": "Você vê um cofre bem embutido na parede. Está fechado."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a safe set securely into the wall. It is open.",
+   "pt": "Você vê um cofre bem embutido na parede. Está aberto."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "(There is a little door in the wall. A very, very small perhsun must live inside! There is a doorknob with numbers on it in the middle of the door.)",
+   "pt": "(Tem uma portinha na parede. Uma pessoa muito, muito pequena deve morar aí dentro! No meio da porta tem uma maçaneta com números.)"
+  },
+  {
+   "i": 3,
+   "n": 0,
+   "som": "",
+   "en": "(You examine the wall safe. It looks securely fastened into the wall and has a combination dial on the outside.)",
+   "pt": "(Você examina o cofre de parede. Ele parece firmemente preso à parede e tem um disco de segredo do lado de fora.)"
+  },
+  {
+   "i": 4,
+   "n": 0,
+   "som": "",
+   "en": "Knock on door",
+   "pt": "Bater na porta"
+  },
+  {
+   "i": 5,
+   "n": 0,
+   "som": "",
+   "en": "Turn the knob",
+   "pt": "Girar a maçaneta"
+  },
+  {
+   "i": 6,
+   "n": 0,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando à toa"
+  },
+  {
+   "i": 7,
+   "n": 0,
+   "som": "",
+   "en": "[JBJBJB]",
+   "pt": "[JBJBJB]"
+  },
+  {
+   "i": 8,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 9,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 10,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 11,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial randomly.",
+   "pt": "Girar o disco a esmo."
+  },
+  {
+   "i": 12,
+   "n": 0,
+   "som": "",
+   "en": "Examine the safe for the trap Mrs. Bishop mentioned.",
+   "pt": "Examinar o cofre em busca da armadilha que a Sra. Bishop mencionou."
+  },
+  {
+   "i": 13,
+   "n": 0,
+   "som": "",
+   "en": "Examine the safe for traps.",
+   "pt": "Examinar o cofre em busca de armadilhas."
+  },
+  {
+   "i": 14,
+   "n": 0,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 15,
+   "n": 220,
+   "som": "",
+   "en": "(There is a KER-KLANK, and the safe opens.)",
+   "pt": "(Ouve-se um CLAQUE-TLANC, e o cofre se abre.)"
+  },
+  {
+   "i": 16,
+   "n": 0,
+   "som": "",
+   "en": "(The safe is open.)",
+   "pt": "(O cofre está aberto.)"
+  },
+  {
+   "i": 17,
+   "n": 0,
+   "som": "",
+   "en": "(The door swings open. Th' inside of the tiny house is reeeally dark. And small.)",
+   "pt": "(A porta se escancara. Lá dentro da casinha é muuuito escuro. E pequeno.)"
+  },
+  {
+   "i": 18,
+   "n": 0,
+   "som": "",
+   "en": "(The door is open! Th' inside is reeeally dark. And small.)",
+   "pt": "(A porta está aberta! Lá dentro é muuuito escuro. E pequeno.)"
+  },
+  {
+   "i": 19,
+   "n": 0,
+   "som": "",
+   "en": "Search the house for people",
+   "pt": "Procurar gente na casa"
+  },
+  {
+   "i": 20,
+   "n": 0,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando à toa"
+  },
+  {
+   "i": 21,
+   "n": 0,
+   "som": "",
+   "en": "Loot the safe.",
+   "pt": "Saquear o cofre."
+  },
+  {
+   "i": 22,
+   "n": 0,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 23,
+   "n": 230,
+   "som": "",
+   "en": "(Close inspection reveals a small cube of plastic explosive set into the wall just beneath the safe, primed to go off if the user enters the wrong combination. It was covered with a thin layer of plaster to disguise it.)",
+   "pt": "(Um exame atento revela um pequeno cubo de explosivo plástico embutido na parede logo abaixo do cofre, pronto para detonar se alguém digitar a combinação errada. Ele foi coberto com uma camada fina de reboco para disfarçar.)"
+  },
+  {
+   "i": 24,
+   "n": 0,
+   "som": "",
+   "en": "Try and disarm the trap.",
+   "pt": "Tentar desarmar a armadilha."
+  },
+  {
+   "i": 25,
+   "n": 0,
+   "som": "",
+   "en": "Reset the trap to work with a different combination.",
+   "pt": "Rearmar a armadilha para funcionar com outra combinação."
+  },
+  {
+   "i": 26,
+   "n": 0,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 27,
+   "n": 240,
+   "som": "",
+   "en": "(You turn the dial slowly for several minutes, but you can't make out anything.)",
+   "pt": "(Você gira o disco devagar por vários minutos, mas não consegue distinguir nada.)"
+  },
+  {
+   "i": 28,
+   "n": 0,
+   "som": "",
+   "en": "[JBJBJB]",
+   "pt": "[JBJBJB]"
+  },
+  {
+   "i": 29,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 30,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 31,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 32,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial randomly.",
+   "pt": "Girar o disco a esmo."
+  },
+  {
+   "i": 33,
+   "n": 0,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 34,
+   "n": 250,
+   "som": "",
+   "en": "(You don't find any traps on the safe.)",
+   "pt": "(Você não encontra armadilhas no cofre.)"
+  },
+  {
+   "i": 35,
+   "n": 0,
+   "som": "",
+   "en": "[JBJBJB]",
+   "pt": "[JBJBJB]"
+  },
+  {
+   "i": 36,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 37,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 38,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 39,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial randomly.",
+   "pt": "Girar o disco a esmo."
+  },
+  {
+   "i": 40,
+   "n": 0,
+   "som": "",
+   "en": "Examine the safe for traps again.",
+   "pt": "Examinar o cofre em busca de armadilhas de novo."
+  },
+  {
+   "i": 41,
+   "n": 0,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 42,
+   "n": 260,
+   "som": "",
+   "en": "(You are turning the knob...when suddenly there is a KER-KLANK, and the door opens!)",
+   "pt": "(Você está girando a maçaneta... quando de repente se ouve um CLAQUE-TLANC, e a porta se abre!)"
+  },
+  {
+   "i": 43,
+   "n": 0,
+   "som": "",
+   "en": "(You are spinning the dial randomly, when suddenly the dial catches on a number...there is a KER-KLANK, and the safe pops open!)",
+   "pt": "(Você está girando o disco a esmo quando de repente ele engata num número... ouve-se um CLAQUE-TLANC, e o cofre se abre!)"
+  },
+  {
+   "i": 44,
+   "n": 0,
+   "som": "",
+   "en": "Hullo? Hulllooo? Anbody hoome?",
+   "pt": "Alô? Alôôô? Tem alguém em caaasa?"
+  },
+  {
+   "i": 45,
+   "n": 0,
+   "som": "",
+   "en": "Yeah, *I* got the touch...",
+   "pt": "É, *mim* tem o jeito..."
+  },
+  {
+   "i": 46,
+   "n": 270,
+   "som": "",
+   "en": "(You turn the knob, but the tiny door won't open!)",
+   "pt": "(Você gira a maçaneta, mas a portinha não abre!)"
+  },
+  {
+   "i": 47,
+   "n": 0,
+   "som": "",
+   "en": "(You spin the dial for several minutes, and nothing happens.)",
+   "pt": "(Você gira o disco por vários minutos, e nada acontece.)"
+  },
+  {
+   "i": 48,
+   "n": 0,
+   "som": "",
+   "en": "Knock on door",
+   "pt": "Bater na porta"
+  },
+  {
+   "i": 49,
+   "n": 0,
+   "som": "",
+   "en": "Keep turning the knob",
+   "pt": "Continuar girando a maçaneta"
+  },
+  {
+   "i": 50,
+   "n": 0,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando à toa"
+  },
+  {
+   "i": 51,
+   "n": 0,
+   "som": "",
+   "en": "[JBJBJB]",
+   "pt": "[JBJBJB]"
+  },
+  {
+   "i": 52,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 53,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 54,
+   "n": 0,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e escutar os cliques."
+  },
+  {
+   "i": 55,
+   "n": 0,
+   "som": "",
+   "en": "Keep spinning the dial randomly.",
+   "pt": "Continuar girando o disco a esmo."
+  },
+  {
+   "i": 56,
+   "n": 0,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 57,
+   "n": 290,
+   "som": "",
+   "en": "(You don't hear anybody, and you can't see a doorbell. Maybe nobody's home.)",
+   "pt": "(Você não ouve ninguém e não vê campainha. Talvez não tenha ninguém em casa.)"
+  },
+  {
+   "i": 58,
+   "n": 0,
+   "som": "",
+   "en": "(Nobody comes to the door.)",
+   "pt": "(Ninguém vem abrir a porta.)"
+  },
+  {
+   "i": 59,
+   "n": 0,
+   "som": "",
+   "en": "(Your hand is starting to hurt.)",
+   "pt": "(Sua mão está começando a doer.)"
+  },
+  {
+   "i": 60,
+   "n": 0,
+   "som": "",
+   "en": "(If anybody's home, they aren't answering the door.)",
+   "pt": "(Se tem alguém em casa, não está atendendo.)"
+  },
+  {
+   "i": 61,
+   "n": 0,
+   "som": "",
+   "en": "Knock on door again",
+   "pt": "Bater na porta de novo"
+  },
+  {
+   "i": 62,
+   "n": 0,
+   "som": "",
+   "en": "Turn the knob",
+   "pt": "Girar a maçaneta"
+  },
+  {
+   "i": 63,
+   "n": 0,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando à toa"
+  },
+  {
+   "i": 64,
+   "n": 300,
+   "som": "",
+   "en": "(With surgical precision, you disarm the fuse and pull the plastic explosive from the wall. The trap is now disarmed.)",
+   "pt": "(Com precisão cirúrgica, você desarma o pavio e arranca o explosivo plástico da parede. A armadilha está desarmada.)"
+  },
+  {
+   "i": 65,
+   "n": 0,
+   "som": "",
+   "en": "Now to crack this safe...",
+   "pt": "Agora, abrir este cofre..."
+  },
+  {
+   "i": 66,
+   "n": 0,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 67,
+   "n": 310,
+   "som": "",
+   "en": "(With surgical precision, you open the primer and adjust the tumbler combination trigger. The owner of this safe will be\r\n in for a surprise when he tries to open it again.)",
+   "pt": "(Com precisão cirúrgica, você abre o detonador e ajusta o gatilho dos tambores da combinação. O dono deste cofre vai ter uma surpresa quando tentar abrir de novo.)"
+  },
+  {
+   "i": 68,
+   "n": 0,
+   "som": "",
+   "en": "Now to crack this safe...",
+   "pt": "Agora, abrir este cofre..."
+  },
+  {
+   "i": 69,
+   "n": 0,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  }
+ ]
+}

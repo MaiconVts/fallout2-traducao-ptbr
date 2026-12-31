@@ -1,0 +1,334 @@
+{
+ "arquivo": "DIALOG/HCCHAD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an amiable-looking, lean man.",
+   "pt": "Você vê um homem esguio com cara de simpático."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Chad, the caravaneer.",
+   "pt": "Você vê Chad, o caravaneiro."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a lean man who wears a smile like a shield. He wears nondescript clothing, and carries\r\n himself as if he knows what he’s doing.",
+   "pt": "Você vê um homem esguio que usa o sorriso como um escudo. Veste roupas comuns e se porta como quem sabe o que está fazendo."
+  },
+  {
+   "i": 3,
+   "n": 120,
+   "som": "",
+   "en": "Howdy, friend! What can I do for you?",
+   "pt": "E aí! Em que posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 121,
+   "som": "",
+   "en": "More questions? I’ll see what I can do for answers.",
+   "pt": "Mais perguntas? Vou ver o que consigo de respostas."
+  },
+  {
+   "i": 5,
+   "n": 122,
+   "som": "",
+   "en": "Deerk deegler!",
+   "pt": "Dirk diglê!"
+  },
+  {
+   "i": 6,
+   "n": 123,
+   "som": "",
+   "en": "You who?",
+   "pt": "Cê quem?"
+  },
+  {
+   "i": 7,
+   "n": 124,
+   "som": "",
+   "en": "Marcus has been asking a few questions about you.",
+   "pt": "O Marcus anda fazendo umas perguntas sobre você."
+  },
+  {
+   "i": 8,
+   "n": 125,
+   "som": "",
+   "en": "There’s enough evidence that you’ve been stealing money that’s supposed to go to Broken Hills\r\n that you can be arrested. You’re going down.",
+   "pt": "Há provas suficientes de que você anda roubando dinheiro que devia ir pra Broken Hills, e você pode ir preso. Você vai cair."
+  },
+  {
+   "i": 9,
+   "n": 126,
+   "som": "",
+   "en": "There’s enough evidence that you’ve been stealing money that’s supposed to go to Broken Hills\r\n that you can be arrested. Cut me in for $1000 and I’ll make sure you can flee town.",
+   "pt": "Há provas suficientes de que você anda roubando dinheiro que devia ir pra Broken Hills, e você pode ir preso. Me dá $1000 que eu garanto que você consiga fugir da cidade."
+  },
+  {
+   "i": 10,
+   "n": 127,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 11,
+   "n": 128,
+   "som": "",
+   "en": "Tell me about this place.",
+   "pt": "Me fala sobre este lugar."
+  },
+  {
+   "i": 12,
+   "n": 129,
+   "som": "",
+   "en": "Nothing. Bye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 13,
+   "n": 130,
+   "som": "",
+   "en": "Look what the wasteland dragged in! Sorry, pal, I can’t help you.",
+   "pt": "Olha o que os Ermos arrastaram pra cá! Foi mal, camarada, não posso te ajudar."
+  },
+  {
+   "i": 14,
+   "n": 131,
+   "som": "",
+   "en": "Doobye!",
+   "pt": "Tchaubai!"
+  },
+  {
+   "i": 15,
+   "n": 132,
+   "som": "",
+   "en": "I’m Chad. ",
+   "pt": "Eu sou o Chad. "
+  },
+  {
+   "i": 16,
+   "n": 133,
+   "som": "",
+   "en": "Look, I’m very busy. Please go find someone else to bother.",
+   "pt": "Olha, estou muito ocupado. Por favor, vai achar outra pessoa pra incomodar."
+  },
+  {
+   "i": 17,
+   "n": 134,
+   "som": "",
+   "en": "I’m the caravan master for the city. I take care of the business on the other end of the trade\r\n routes. These days I’m focusing primarily on Gecko. ",
+   "pt": "Sou o mestre de caravanas da cidade. Cuido dos negócios na outra ponta das rotas comerciais. Ultimamente estou focando principalmente em Gecko. "
+  },
+  {
+   "i": 18,
+   "n": 135,
+   "som": "",
+   "en": "D’okay!",
+   "pt": "Tá-bão!"
+  },
+  {
+   "i": 19,
+   "n": 136,
+   "som": "",
+   "en": "I’d like to get a job with you.",
+   "pt": "Eu queria trabalhar com você."
+  },
+  {
+   "i": 20,
+   "n": 137,
+   "som": "",
+   "en": "Sounds exciting.",
+   "pt": "Parece empolgante."
+  },
+  {
+   "i": 21,
+   "n": 138,
+   "som": "",
+   "en": "Sounds boring.",
+   "pt": "Parece chato."
+  },
+  {
+   "i": 22,
+   "n": 139,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho mais perguntas."
+  },
+  {
+   "i": 23,
+   "n": 140,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 24,
+   "n": 141,
+   "som": "",
+   "en": "Tell you about Broken Hills? Well… I moved here a few years back. Got a job with the Bill -–\r\n that’s the Outfitter -– and moved up to where I am now.  I report to Marcus and the Bill, but I’m\r\n responsible for the livelihood of the town.",
+   "pt": "Falar sobre Broken Hills? Bom... me mudei pra cá faz uns anos. Arranjei serviço com o Bill... o dono da loja de equipamentos... e fui subindo até onde estou agora. Presto contas ao Marcus e ao Bill, mas sou responsável pelo sustento da cidade."
+  },
+  {
+   "i": 25,
+   "n": 142,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho mais perguntas."
+  },
+  {
+   "i": 26,
+   "n": 143,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 27,
+   "n": 156,
+   "som": "",
+   "en": "Talk to the Bill. He’ll help you out.",
+   "pt": "Fala com o Bill. Ele te ajuda."
+  },
+  {
+   "i": 28,
+   "n": 157,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho mais perguntas."
+  },
+  {
+   "i": 29,
+   "n": 158,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 30,
+   "n": 159,
+   "som": "",
+   "en": "Yeah, it is. You wouldn’t think it, but I get to travel and see the world… and I feel I\r\n contribute to the town here. It’s a good life.",
+   "pt": "É, sim. Você não diria, mas eu viajo e vejo o mundo... e sinto que contribuo com a cidade. É uma vida boa."
+  },
+  {
+   "i": 31,
+   "n": 160,
+   "som": "",
+   "en": "Sounds great. I’d like a job like that.",
+   "pt": "Parece ótimo. Eu queria um trabalho assim."
+  },
+  {
+   "i": 32,
+   "n": 161,
+   "som": "",
+   "en": "Actually, that sounds pretty boring.",
+   "pt": "Na verdade, parece bem chato."
+  },
+  {
+   "i": 33,
+   "n": 162,
+   "som": "",
+   "en": "I have more questions.",
+   "pt": "Tenho mais perguntas."
+  },
+  {
+   "i": 34,
+   "n": 163,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 35,
+   "n": 164,
+   "som": "",
+   "en": "Probably a hell of a lot more exciting than what you do with your life, jerkoff.",
+   "pt": "Provavelmente muito mais empolgante que o que você faz da vida, otário."
+  },
+  {
+   "i": 36,
+   "n": 165,
+   "som": "",
+   "en": "Yeah, whatever. I have more questions.",
+   "pt": "Tá, que seja. Tenho mais perguntas."
+  },
+  {
+   "i": 37,
+   "n": 166,
+   "som": "",
+   "en": "Ha ha ha ha! Right. See ya, loser.",
+   "pt": "Ha ha ha ha! Certo. Até mais, fracasso."
+  },
+  {
+   "i": 38,
+   "n": 167,
+   "som": "",
+   "en": "You’ll pay for this someday, you putz.",
+   "pt": "Você vai pagar por isso um dia, seu trouxa."
+  },
+  {
+   "i": 39,
+   "n": 168,
+   "som": "",
+   "en": "Get out of my sight, you jerk.",
+   "pt": "Some da minha frente, seu babaca."
+  },
+  {
+   "i": 40,
+   "n": 169,
+   "som": "",
+   "en": "You really cocked up that caravan, my friend. So much for your cash.",
+   "pt": "Você avacalhou mesmo aquela caravana. Pode dar adeus ao seu dinheiro."
+  },
+  {
+   "i": 41,
+   "n": 170,
+   "som": "",
+   "en": "You surely screwed the pooch on that caravan, my friend. Good luck ever getting another from Broken Hills.",
+   "pt": "Você ferrou tudo com aquela caravana. Boa sorte pra arranjar outra de Broken Hills."
+  },
+  {
+   "i": 42,
+   "n": 171,
+   "som": "",
+   "en": "Good work on that caravan. Here's your $200.",
+   "pt": "Bom trabalho naquela caravana. Aqui estão os seus $200."
+  },
+  {
+   "i": 43,
+   "n": 172,
+   "som": "",
+   "en": "Get outta here. Your help ain't wanted no more.",
+   "pt": "Cai fora daqui. Ninguém quer mais a sua ajuda."
+  },
+  {
+   "i": 44,
+   "n": 173,
+   "som": "",
+   "en": "Keep your eyes peeled.",
+   "pt": "Fica de olho aberto."
+  },
+  {
+   "i": 45,
+   "n": 174,
+   "som": "",
+   "en": "I'll watch your back.",
+   "pt": "Eu cubro as suas costas."
+  },
+  {
+   "i": 46,
+   "n": 175,
+   "som": "",
+   "en": "Don't let the bastards sneak up on you.",
+   "pt": "Não deixa os desgraçados te pegarem de surpresa."
+  }
+ ]
+}

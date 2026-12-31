@@ -1,0 +1,390 @@
+{
+ "arquivo": "DIALOG/FCRONMEY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see someone wearing a captain's hat.",
+   "pt": "Você vê alguém usando um quepe de capitão."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Captain A. Ron Meyers",
+   "pt": "Você vê o Capitão A. Ron Meyers"
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a punk in tattered clothes wearing a captain's hat.",
+   "pt": "Você vê um punk de roupas esfarrapadas usando um quepe de capitão."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "What the hell do you want? I don't speak to anyone unless they're friends or good people. Do something for one of my buddies and then come talk to me.",
+   "pt": "Que diabos você quer? Só falo com quem é amigo ou gente boa. Faça alguma coisa por um dos meus camaradas e depois venha falar comigo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "I heard what you did for my men. Thanks. What can I help you with?",
+   "pt": "Soube do que você fez pelos meus homens. Valeu. Em que posso ajudar?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "You who?",
+   "pt": "Você quem?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I hear you're the one who knows all about this ship.",
+   "pt": "Ouvi dizer que você é quem sabe tudo sobre este navio."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Why do they call you the Captain?",
+   "pt": "Por que chamam você de Capitão?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "How do you get this thing to go?",
+   "pt": "Como se faz essa coisa andar?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm the Captain. I run the ship. Any more questions, go talk to one of the Shi or Badger or someone. I don't have time for you.",
+   "pt": "Eu sou o Capitão. Eu comando o navio. Se tiver mais perguntas, vá falar com um dos Shi, com o Badger ou alguém assim. Não tenho tempo pra você."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "-done-",
+   "pt": "-done-"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "This ship's a Poseidon tanker. It's equipped with tech that lasted through the war. It's got a FOB that allows access to the navigation computer room, and it's got an IFF transponder that protects it from Poseidon guns.",
+   "pt": "Este navio é um petroleiro da Poseidon. É equipado com tecnologia que sobreviveu à guerra. Tem uma FOB que dá acesso à sala do computador de navegação e um transponder IFF que o protege das armas da Poseidon."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "How do you know all this?",
+   "pt": "Como você sabe de tudo isso?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "What's an IFF transponder?",
+   "pt": "O que é um transponder IFF?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "How do you get it to go?",
+   "pt": "Como se faz ele andar?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I used to serve with the Enclave. Then I realized it wasn't the USA I was fighting for; it was for the rich old bastards who didn't want to give up their power. I deserted and now I live here with more honest people.",
+   "pt": "Eu servia na Enclave. Aí percebi que não estava lutando pelos EUA; era pelos velhos ricaços filhos da mãe que não queriam largar o poder. Desertei, e agora moro aqui com gente mais honesta."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "More honest people? These guys?",
+   "pt": "Gente mais honesta? Esses caras?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What exactly is the Enclave?",
+   "pt": "O que é exatamente a Enclave?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "How do you get this thing to go?",
+   "pt": "Como se faz essa coisa andar?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "How do you pilot this rig? Fill 'er up with some gas - try the Hubologists or the Shi after you've taken care of everything else - and press the button. The computer will take care of the rest, if it's still working. It'll sail right out to the oil rig, and they won't fire at you because you've got the IFF transponder. Just make sure you've got what you need to access everything: FOB, working computer, and fuel. Easy enough, huh?",
+   "pt": "Como se pilota essa geringonça? Encha o tanque com combustível - tente os hubologistas ou os Shi depois de cuidar de todo o resto - e aperte o botão. O computador cuida do resto, se ainda estiver funcionando. Ele vai navegar direto até a plataforma de petróleo, e não vão atirar em você porque você tem o transponder IFF. Só confira se tem o necessário pra acessar tudo: FOB, computador funcionando e combustível. Bem fácil, né?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Sure. How do you know all this?",
+   "pt": "Claro. Como você sabe de tudo isso?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "What's an IFF transponder and a FOB?",
+   "pt": "O que é um transponder IFF e uma FOB?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What oil rig?",
+   "pt": "Que plataforma de petróleo?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Yes. Bye.",
+   "pt": "Sim. Tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "IFF: Identify Friend or Foe. It means that this ship is identified as a friend, so other Poseidon things - like, say, an oil rig - won't fire at you when you come into range.  Oh, and a FOB is some sort of Enclave technology that let's you enter a door electronically.  You'd probably find one of them at one of their bases or some such place.",
+   "pt": "IFF: Identificação de Amigo ou Inimigo. Quer dizer que este navio é identificado como amigo, então outras coisas da Poseidon - como, digamos, uma plataforma de petróleo - não vão atirar em você quando você chegar ao alcance.  Ah, e uma FOB é um tipo de tecnologia da Enclave que permite entrar por uma porta eletronicamente.  Você provavelmente acharia uma numa das bases deles ou num lugar assim."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "How do you know all this?",
+   "pt": "Como você sabe de tudo isso?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What oil rig?",
+   "pt": "Que plataforma de petróleo?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Yes. With these people, you know exactly where you stand. They don't play games. The Enclave was like a pack of hyenas - they'd turn on you in a second.",
+   "pt": "Sim. Com essa gente, você sabe exatamente onde está pisando. Eles não fazem joguinho. A Enclave era como um bando de hienas - se viravam contra você num segundo."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "What exactly is the Enclave?",
+   "pt": "O que é exatamente a Enclave?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "How did you hook up with them?",
+   "pt": "Como você foi parar com eles?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "The Enclave is remnants of old times. If you take this thing across the water to the rig, you'll find out for yourself.",
+   "pt": "A Enclave é um resto dos velhos tempos. Se você levar essa coisa pela água até a plataforma, vai descobrir por conta própria."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "How do I pilot it?",
+   "pt": "Como se pilota?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "What rig?",
+   "pt": "Que plataforma?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Easy enough. I just left the Navarro base one day and headed down here. I figured it was the last place anyone would look. Besides, I'm not important enough for the Enclave to look for me - I'm just a loose end.",
+   "pt": "Bem fácil. Um dia eu simplesmente saí da base de Navarro e vim pra cá. Achei que era o último lugar em que alguém procuraria. Além do mais, não tenho importância suficiente pra Enclave ir atrás de mim - sou só uma ponta solta."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What exactly is the Enclave?",
+   "pt": "O que é exatamente a Enclave?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "There's a big Poseidon oil rig left out on the water. That's the final base of the Enclave, and unless I miss my bet, that's where your friends are, too.",
+   "pt": "Tem uma grande plataforma de petróleo da Poseidon que sobrou lá no mar. É a última base da Enclave e, se não me engano, é lá que os seus amigos estão também."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "How do you know all this?",
+   "pt": "Como você sabe de tudo isso?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "What else is going on out there on the rig?",
+   "pt": "O que mais está acontecendo lá na plataforma?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Word gets around.",
+   "pt": "A notícia corre."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I see. What else is going on out there on the rig?",
+   "pt": "Entendi. O que mais está acontecendo lá na plataforma?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I see. Bye.",
+   "pt": "Entendi. Tchau."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Beats me. I was a Navarro tech, not a rig operator. We talked to them over the comm lines, and that was about the extent of it.",
+   "pt": "Sei lá. Eu era técnico em Navarro, não operador de plataforma. A gente falava com eles pelas linhas de comunicação, e era mais ou menos só isso."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I see. How do I pilot this again?",
+   "pt": "Entendi. Como é mesmo que se pilota isso?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You made a bad mistake messin' with the Captain and his friends...",
+   "pt": "Você cometeu um erro feio ao se meter com o Capitão e os amigos dele..."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "How do you pilot this rig? Well, I see you already gassed her up. When you've taken care of everthing else, just press the button. The computer will take care of the rest, if it's still working. It'll sail right out to the oil rig, and they won't fire at you because you've got the IFF transponder. Just make sure you've got what you need to access everything: FOB, working computer, and fuel. Easy enough, huh?",
+   "pt": "Como se pilota essa geringonça? Bom, vejo que você já abasteceu. Quando tiver cuidado de todo o resto, é só apertar o botão. O computador cuida do resto, se ainda estiver funcionando. Ele vai navegar direto até a plataforma de petróleo, e não vão atirar em você porque você tem o transponder IFF. Só confira se tem o necessário pra acessar tudo: FOB, computador funcionando e combustível. Bem fácil, né?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Oh, yeah. You gotta get the navigation computer working as well.  I bet you'd find parts for it in one of those old vaults.",
+   "pt": "Ah, é. Você também tem que botar o computador de navegação pra funcionar.  Aposto que acharia peças pra ele num daqueles velhos Refúgios."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Good to see you again. What do you need?",
+   "pt": "Bom ver você de novo. Do que precisa?"
+  }
+ ]
+}

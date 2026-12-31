@@ -1,0 +1,439 @@
+{
+ "arquivo": "DIALOG/IISAFE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a huge black iron safe.",
+   "pt": "Você vê um enorme cofre de ferro preto."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a black square thing with a big nose.",
+   "pt": "Você vê um troço quadrado preto com um narigão."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "You see a huge black metal square thing with a nose on the front.",
+   "pt": "Você vê um enorme troço quadrado de metal preto com um nariz na frente."
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": "You see a huge black iron safe that looks way too heavy to move. There's a combination dial on the front.",
+   "pt": "Você vê um enorme cofre de ferro preto que parece pesado demais para mover. Há um disco de combinação na frente."
+  },
+  {
+   "i": 4,
+   "n": 202,
+   "som": "",
+   "en": "Ullo box me ",
+   "pt": "Alô caixa eu "
+  },
+  {
+   "i": 5,
+   "n": 203,
+   "som": "",
+   "en": " Hoo you?",
+   "pt": " Quem você?"
+  },
+  {
+   "i": 6,
+   "n": 204,
+   "som": "",
+   "en": "Twist its nose",
+   "pt": "Torcer nariz dele"
+  },
+  {
+   "i": 7,
+   "n": 205,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 8,
+   "n": 206,
+   "som": "",
+   "en": "Hmmmm. Maybe the numbers on these three dog tags can open the safe...",
+   "pt": "Hmmmm. Talvez os números dessas três plaquetas de identificação abram o cofre..."
+  },
+  {
+   "i": 9,
+   "n": 207,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e prestar atenção nos cliques."
+  },
+  {
+   "i": 10,
+   "n": 208,
+   "som": "",
+   "en": "Spin the dial randomly.",
+   "pt": "Girar o disco ao acaso."
+  },
+  {
+   "i": 11,
+   "n": 209,
+   "som": "",
+   "en": "Examine the safe for traps.",
+   "pt": "Procurar armadilhas no cofre."
+  },
+  {
+   "i": 12,
+   "n": 210,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 13,
+   "n": 220,
+   "som": "",
+   "en": "There is a KER-KLANK. The safe is now unlocked.",
+   "pt": "Ouve-se um KER-KLANK. O cofre agora está destrancado."
+  },
+  {
+   "i": 14,
+   "n": 221,
+   "som": "",
+   "en": "The safe is unlocked.",
+   "pt": "O cofre está destrancado."
+  },
+  {
+   "i": 15,
+   "n": 222,
+   "som": "",
+   "en": "The nose turns in your hand! It looks like you could pull open the face if you wanted to.",
+   "pt": "O nariz gira na sua mão! Parece que dá para puxar a cara para abrir, se quiser."
+  },
+  {
+   "i": 16,
+   "n": 223,
+   "som": "",
+   "en": "The big metal square thing looks like it can be opened.",
+   "pt": "O grande troço quadrado de metal parece poder ser aberto."
+  },
+  {
+   "i": 17,
+   "n": 224,
+   "som": "",
+   "en": "Open the face",
+   "pt": "Abrir a cara"
+  },
+  {
+   "i": 18,
+   "n": 225,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 19,
+   "n": 226,
+   "som": "",
+   "en": "Loot the safe.",
+   "pt": "Saquear o cofre."
+  },
+  {
+   "i": 20,
+   "n": 227,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 21,
+   "n": 235,
+   "som": "",
+   "en": "Close inspection of the safe reveals a black wire running into the dirt just beneath the safe. Brushing away the dirt, you discover that the fuse runs to a stick of dynamite with a timer on it.",
+   "pt": "Um exame atento do cofre revela um fio preto entrando na terra logo abaixo dele. Afastando a terra, você descobre que o pavio vai até uma banana de dinamite com um temporizador."
+  },
+  {
+   "i": 22,
+   "n": 236,
+   "som": "",
+   "en": "Hmmmm. Maybe the numbers on the three dog tags can open the safe...",
+   "pt": "Hmmmm. Talvez os números das três plaquetas de identificação abram o cofre..."
+  },
+  {
+   "i": 23,
+   "n": 237,
+   "som": "",
+   "en": "Try and disarm the trap.",
+   "pt": "Tentar desarmar a armadilha."
+  },
+  {
+   "i": 24,
+   "n": 238,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 25,
+   "n": 250,
+   "som": "",
+   "en": "You turn the dial slowly for several minutes, but you can't make out anything.",
+   "pt": "Você gira o disco devagar por vários minutos, mas não consegue distinguir nada."
+  },
+  {
+   "i": 26,
+   "n": 251,
+   "som": "",
+   "en": "Hmmmm. Maybe the numbers on these three dog tags can open the safe...",
+   "pt": "Hmmmm. Talvez os números dessas três plaquetas de identificação abram o cofre..."
+  },
+  {
+   "i": 27,
+   "n": 252,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e prestar atenção nos cliques."
+  },
+  {
+   "i": 28,
+   "n": 253,
+   "som": "",
+   "en": "Spin the dial randomly.",
+   "pt": "Girar o disco ao acaso."
+  },
+  {
+   "i": 29,
+   "n": 254,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 30,
+   "n": 275,
+   "som": "",
+   "en": "You don't find any traps on the safe.",
+   "pt": "Você não encontra nenhuma armadilha no cofre."
+  },
+  {
+   "i": 31,
+   "n": 276,
+   "som": "",
+   "en": "Hmmmm. Maybe the numbers on the three dog tags can open the safe...",
+   "pt": "Hmmmm. Talvez os números das três plaquetas de identificação abram o cofre..."
+  },
+  {
+   "i": 32,
+   "n": 277,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e prestar atenção nos cliques."
+  },
+  {
+   "i": 33,
+   "n": 278,
+   "som": "",
+   "en": "Spin the dial randomly.",
+   "pt": "Girar o disco ao acaso."
+  },
+  {
+   "i": 34,
+   "n": 279,
+   "som": "",
+   "en": "Examine the safe for traps again.",
+   "pt": "Procurar armadilhas no cofre de novo."
+  },
+  {
+   "i": 35,
+   "n": 280,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 36,
+   "n": 290,
+   "som": "",
+   "en": "You are turning the knob...when suddenly there is a KER-KLANK. The safe is now unlocked!",
+   "pt": "Você está girando o botão... quando de repente ouve-se um KER-KLANK. O cofre agora está destrancado!"
+  },
+  {
+   "i": 37,
+   "n": 291,
+   "som": "",
+   "en": "You are spinning the dial randomly, when suddenly the dial catches on a number...there is a KER-KLANK. The safe\r\n is now unlocked!",
+   "pt": "Você está girando o disco ao acaso, quando de repente ele para num número... ouve-se um KER-KLANK. O cofre agora está destrancado!"
+  },
+  {
+   "i": 38,
+   "n": 292,
+   "som": "",
+   "en": "Hullo? Hulllooo? Anbody hoome?",
+   "pt": "Alô? Alôôô? Tem alguéeem em casa?"
+  },
+  {
+   "i": 39,
+   "n": 293,
+   "som": "",
+   "en": "Stop your grinnin' and drop your linen...",
+   "pt": "Para de sorrir e vai tirando a roupa..."
+  },
+  {
+   "i": 40,
+   "n": 294,
+   "som": "",
+   "en": "Yeah, I have the touch...",
+   "pt": "É, eu tenho o toque..."
+  },
+  {
+   "i": 41,
+   "n": 305,
+   "som": "",
+   "en": "You turn the knob, but the tiny door won't open!",
+   "pt": "Você gira o botão, mas a portinha não abre!"
+  },
+  {
+   "i": 42,
+   "n": 306,
+   "som": "",
+   "en": "You spin the dial for several minutes, and nothing happens.",
+   "pt": "Você gira o disco por vários minutos, e nada acontece."
+  },
+  {
+   "i": 43,
+   "n": 307,
+   "som": "",
+   "en": "Hulllooo? Hulllo box...",
+   "pt": "Alôôô? Alô, caixa..."
+  },
+  {
+   "i": 44,
+   "n": 308,
+   "som": "",
+   "en": "Keep twisting its nose.",
+   "pt": "Continuar torcendo o nariz dele."
+  },
+  {
+   "i": 45,
+   "n": 309,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 46,
+   "n": 310,
+   "som": "",
+   "en": "Hmmmm. Maybe the numbers on these three dog tags can open the safe...",
+   "pt": "Hmmmm. Talvez os números dessas três plaquetas de identificação abram o cofre..."
+  },
+  {
+   "i": 47,
+   "n": 311,
+   "som": "",
+   "en": "Spin the dial, listen for clicking noises.",
+   "pt": "Girar o disco e prestar atenção nos cliques."
+  },
+  {
+   "i": 48,
+   "n": 312,
+   "som": "",
+   "en": "Keep spinning the dial randomly.",
+   "pt": "Continuar girando o disco ao acaso."
+  },
+  {
+   "i": 49,
+   "n": 313,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 50,
+   "n": 320,
+   "som": "",
+   "en": "The thing doesn't answer.",
+   "pt": "O troço não responde."
+  },
+  {
+   "i": 51,
+   "n": 321,
+   "som": "",
+   "en": "The black square cube thing doesn't seem to notice you.",
+   "pt": "O troço preto em forma de cubo parece não notar você."
+  },
+  {
+   "i": 52,
+   "n": 322,
+   "som": "",
+   "en": "The metal box ignores you.",
+   "pt": "A caixa de metal ignora você."
+  },
+  {
+   "i": 53,
+   "n": 323,
+   "som": "",
+   "en": "Helloooooo? Me ",
+   "pt": "Alôôôôôô? Eu "
+  },
+  {
+   "i": 54,
+   "n": 324,
+   "som": "",
+   "en": " Hoo yoo?",
+   "pt": " Quem você?"
+  },
+  {
+   "i": 55,
+   "n": 325,
+   "som": "",
+   "en": "Twist its nose",
+   "pt": "Torcer nariz dele"
+  },
+  {
+   "i": 56,
+   "n": 326,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 57,
+   "n": 340,
+   "som": "",
+   "en": "With surgical precision, you disarm the fuse and pull the dynamite from beneath the dirt. The trap is now disarmed.",
+   "pt": "Com precisão cirúrgica, você desarma o pavio e tira a dinamite de debaixo da terra. A armadilha está desarmada."
+  },
+  {
+   "i": 58,
+   "n": 341,
+   "som": "",
+   "en": "Now to crack this safe...",
+   "pt": "Agora é arrombar este cofre..."
+  },
+  {
+   "i": 59,
+   "n": 342,
+   "som": "",
+   "en": "Leave the safe alone.",
+   "pt": "Deixar o cofre em paz."
+  },
+  {
+   "i": 60,
+   "n": 343,
+   "som": "",
+   "en": "You don't have time to try the safe during combat.",
+   "pt": "Você não tem tempo de tentar o cofre durante o combate."
+  },
+  {
+   "i": 61,
+   "n": 344,
+   "som": "",
+   "en": "You have cracked the raiders' safe.",
+   "pt": "Você arrombou o cofre dos invasores."
+  }
+ ]
+}

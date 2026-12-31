@@ -1,0 +1,69 @@
+#
+# Messages used in gdialog.c for custom NPC combat control.
+#
+{0}{}{Rajada}
+{1}{}{Fugir}
+{2}{}{Arma}
+{3}{}{Distância}
+{4}{}{Atacar quem}
+{5}{}{Uso de narcos}
+
+{10}{}{Pronto}
+{11}{}{Cancelar}
+
+#
+# Burst options.
+#
+{99}{}{Não se aplica.}
+{100}{}{Sempre!}
+{101}{}{Às vezes, não ligue se me acertar}
+{102}{}{Tenha certeza de não me acertar}
+{103}{}{Cuidado para não me acertar}
+{104}{}{Tenha certeza absoluta de não me acertar}
+
+#
+# Run away options.
+#
+{200}{}{Covardia total}
+{201}{}{Se o dedo doer}
+{202}{}{Se sangrar um pouco}
+{203}{}{Se ficar mal}
+{204}{}{Se precisar de torniquete}
+{205}{}{Nunca!}
+
+#
+# Weapon pref options.
+#
+{300}{}{Nenhuma}
+{301}{}{Corpo a corpo}
+{302}{}{Corpo a corpo, depois distância}
+{303}{}{Distância, depois corpo a corpo}
+{304}{}{À distância}
+{305}{}{Desarmado}
+
+#
+# Distance options.
+#
+{400}{}{Fique perto de mim}
+{401}{}{Avançar!}
+{402}{}{Atirar de longe}
+{403}{}{Por conta própria}
+{404}{}{Fique onde está}
+
+#
+# Attack who options.
+#
+{500}{}{Quem estiver me atacando}
+{501}{}{O mais forte}
+{502}{}{O mais fraco}
+{503}{}{Quem você quiser}
+{504}{}{Quem estiver mais perto}
+
+#
+# Chem use options.
+#
+{600}{}{Nada de narcos}
+{601}{}{Stimpaks se o ferimento for leve}
+{602}{}{Stimpaks se o ferimento for grave}
+{603}{}{Qualquer narco de vez em quando}
+{604}{}{Qualquer narco a qualquer hora}

@@ -1,0 +1,1769 @@
+{
+ "arquivo": "DIALOG/GENERIC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You gain ",
+   "pt": "Você ganha "
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": " experience points.",
+   "pt": " pontos de experiência."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You successfully disarm the trap.",
+   "pt": "Você desarma a armadilha com sucesso."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You fail to disarm the trap.",
+   "pt": "Você não consegue desarmar a armadilha."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You accidentally set off the trap.",
+   "pt": "Você dispara a armadilha sem querer."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": " successfully disarms the trap.",
+   "pt": " desarma a armadilha com sucesso."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": " fail to disarms the trap.",
+   "pt": " não consegue desarmar a armadilha."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": " accidentally sets off the trap.",
+   "pt": " dispara a armadilha sem querer."
+  },
+  {
+   "i": 8,
+   "n": 200,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 9,
+   "n": 201,
+   "som": "",
+   "en": "Good Day.",
+   "pt": "Bom dia."
+  },
+  {
+   "i": 10,
+   "n": 202,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 11,
+   "n": 203,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 12,
+   "n": 204,
+   "som": "",
+   "en": "No thank you.",
+   "pt": "Não, agradeço."
+  },
+  {
+   "i": 13,
+   "n": 205,
+   "som": "",
+   "en": "No thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 14,
+   "n": 206,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 15,
+   "n": 207,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 16,
+   "n": 208,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 17,
+   "n": 209,
+   "som": "",
+   "en": "OK.",
+   "pt": "OK."
+  },
+  {
+   "i": 18,
+   "n": 300,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 19,
+   "n": 301,
+   "som": "",
+   "en": "Og.",
+   "pt": "Og."
+  },
+  {
+   "i": 20,
+   "n": 302,
+   "som": "",
+   "en": "Ooga.",
+   "pt": "Uga."
+  },
+  {
+   "i": 21,
+   "n": 303,
+   "som": "",
+   "en": "Urg.",
+   "pt": "Urg."
+  },
+  {
+   "i": 22,
+   "n": 350,
+   "som": "",
+   "en": "[END]",
+   "pt": "[FIM]"
+  },
+  {
+   "i": 23,
+   "n": 351,
+   "som": "",
+   "en": "[BYE]",
+   "pt": "[TCHAU]"
+  },
+  {
+   "i": 24,
+   "n": 352,
+   "som": "",
+   "en": "[MORE]",
+   "pt": "[MAIS]"
+  },
+  {
+   "i": 25,
+   "n": 353,
+   "som": "",
+   "en": "[CONTINUE]",
+   "pt": "[CONTINUAR]"
+  },
+  {
+   "i": 26,
+   "n": 354,
+   "som": "",
+   "en": "[COMBAT]",
+   "pt": "[COMBATE]"
+  },
+  {
+   "i": 27,
+   "n": 355,
+   "som": "",
+   "en": "[GIVE MONEY]",
+   "pt": "[DAR DINHEIRO]"
+  },
+  {
+   "i": 28,
+   "n": 375,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 29,
+   "n": 376,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 30,
+   "n": 400,
+   "som": "",
+   "en": "You die due to the lethal injection from Dr. Troy.",
+   "pt": "Você morre com a injeção letal do Dr. Troy."
+  },
+  {
+   "i": 31,
+   "n": 450,
+   "som": "",
+   "en": "The coast is clear. Let's move out!",
+   "pt": "A barra está limpa. Vamos nessa!"
+  },
+  {
+   "i": 32,
+   "n": 900,
+   "som": "",
+   "en": "The old, worn door looks like it could be destroyed\r\n with a well-placed explosive.",
+   "pt": "A porta velha e gasta parece que poderia ser destruída com um explosivo bem colocado."
+  },
+  {
+   "i": 33,
+   "n": 901,
+   "som": "",
+   "en": "You see the slave cart to take the slaves back to the Den.",
+   "pt": "Você vê a carroça que leva os escravos de volta pro Den."
+  },
+  {
+   "i": 34,
+   "n": 905,
+   "som": "",
+   "en": "Woof! Woof!",
+   "pt": "Au! Au!"
+  },
+  {
+   "i": 35,
+   "n": 910,
+   "som": "",
+   "en": "You are shocked by the electrified floor.",
+   "pt": "Você leva um choque do piso eletrificado."
+  },
+  {
+   "i": 36,
+   "n": 911,
+   "som": "",
+   "en": " is shocked by the electrified floor.",
+   "pt": " leva um choque do piso eletrificado."
+  },
+  {
+   "i": 37,
+   "n": 912,
+   "som": "",
+   "en": "The power level drops to zero and then goes back to 50% as the\r\n backup generators kick in.",
+   "pt": "O nível de energia cai a zero e depois volta a 50% quando os geradores reserva entram em ação."
+  },
+  {
+   "i": 38,
+   "n": 913,
+   "som": "",
+   "en": "A slight humming is heard as the power once more flows through the base.",
+   "pt": "Um leve zumbido se ouve enquanto a energia volta a correr pela base."
+  },
+  {
+   "i": 39,
+   "n": 920,
+   "som": "",
+   "en": "You stumble across the remains of Nagor, who died trying to save his dog.",
+   "pt": "Você topa com os restos de Nagor, que morreu tentando salvar o cachorro dele."
+  },
+  {
+   "i": 40,
+   "n": 921,
+   "som": "",
+   "en": "Nagor died trying to drag his dog's body back to the village.",
+   "pt": "Nagor morreu tentando arrastar o corpo do cachorro de volta pra aldeia."
+  },
+  {
+   "i": 41,
+   "n": 930,
+   "som": "",
+   "en": "Hoooooowl!",
+   "pt": "Aúúúúúúúú!"
+  },
+  {
+   "i": 42,
+   "n": 950,
+   "som": "",
+   "en": "You take some time out to practice some moves. Your unarmed combat skills increase by 5%.",
+   "pt": "Você tira um tempo pra praticar uns golpes. Suas perícias de combate desarmado aumentam em 5%."
+  },
+  {
+   "i": 43,
+   "n": 951,
+   "som": "",
+   "en": "The fighting molerat goes in for the death blow.",
+   "pt": "O lutador rato-toupeira parte para o golpe mortal."
+  },
+  {
+   "i": 44,
+   "n": 952,
+   "som": "",
+   "en": "The match is over.",
+   "pt": "A luta acabou."
+  },
+  {
+   "i": 45,
+   "n": 1000,
+   "som": "",
+   "en": "You passed the Citizenship Test.",
+   "pt": "Você passou no Teste de Cidadania."
+  },
+  {
+   "i": 46,
+   "n": 1001,
+   "som": "",
+   "en": "You reported the Jet Reliance of Redding to McClure.",
+   "pt": "Você informou McClure sobre a dependência de Jet em Redding."
+  },
+  {
+   "i": 47,
+   "n": 1002,
+   "som": "",
+   "en": "You freed up trade with Redding.",
+   "pt": "Você liberou o comércio com Redding."
+  },
+  {
+   "i": 48,
+   "n": 1003,
+   "som": "",
+   "en": "You disable the force fields.",
+   "pt": "Você desativa os campos de força."
+  },
+  {
+   "i": 49,
+   "n": 1004,
+   "som": "",
+   "en": "You hack into the computer.",
+   "pt": "Você invade o computador."
+  },
+  {
+   "i": 50,
+   "n": 1005,
+   "som": "",
+   "en": "You repair the well.",
+   "pt": "Você conserta o poço."
+  },
+  {
+   "i": 51,
+   "n": 1006,
+   "som": "",
+   "en": "You bring Hakeswill to justice.",
+   "pt": "Você leva Hakeswill à justiça."
+  },
+  {
+   "i": 52,
+   "n": 1007,
+   "som": "",
+   "en": "You deliver the excavator chip.",
+   "pt": "Você entrega o chip escavador."
+  },
+  {
+   "i": 53,
+   "n": 1008,
+   "som": "",
+   "en": "You took care of the Widow Rooney problem.",
+   "pt": "Você resolveu o problema da Viúva Rooney."
+  },
+  {
+   "i": 54,
+   "n": 1009,
+   "som": "",
+   "en": "You passed the trials of Arroyo.",
+   "pt": "Você passou nas provações de Arroyo."
+  },
+  {
+   "i": 55,
+   "n": 1010,
+   "som": "",
+   "en": "You have given Dr. Troy the formula for the antidote.",
+   "pt": "Você entregou ao Dr. Troy a fórmula do antídoto."
+  },
+  {
+   "i": 56,
+   "n": 1011,
+   "som": "",
+   "en": "You have destroyed the reactor.",
+   "pt": "Você destruiu o reator."
+  },
+  {
+   "i": 57,
+   "n": 1012,
+   "som": "",
+   "en": "WARNING! Complete Reactor MELTDOWN!",
+   "pt": "AVISO! FUSÃO total do Reator!"
+  },
+  {
+   "i": 58,
+   "n": 1013,
+   "som": "",
+   "en": "WARNING! TOXINS released into air ducts.",
+   "pt": "AVISO! TOXINAS liberadas nos dutos de ar."
+  },
+  {
+   "i": 59,
+   "n": 1014,
+   "som": "",
+   "en": "You clear out the Wanamingo Mine.",
+   "pt": "Você limpa a Mina Wanamingo."
+  },
+  {
+   "i": 60,
+   "n": 1015,
+   "som": "",
+   "en": "You lived through the puzzle room.",
+   "pt": "Você sobreviveu à sala de quebra-cabeça."
+  },
+  {
+   "i": 61,
+   "n": 1016,
+   "som": "",
+   "en": "Oops, I nearly forgot the GECK. I wonder if one might be somewhere around here.",
+   "pt": "Ops, quase esqueci o G.E.C.K. Será que tem um por aqui em algum lugar?"
+  },
+  {
+   "i": 62,
+   "n": 1017,
+   "som": "",
+   "en": "The door blasts open from your GECK code.",
+   "pt": "A porta se escancara com o seu código do G.E.C.K."
+  },
+  {
+   "i": 63,
+   "n": 1018,
+   "som": "",
+   "en": "You wiped out Frog Morton's Gang.",
+   "pt": "Você acabou com a Gangue do Frog Morton."
+  },
+  {
+   "i": 64,
+   "n": 1050,
+   "som": "",
+   "en": "You grind the scorpion toxin into antidote.",
+   "pt": "Você mói a toxina de escorpião para fazer antídoto."
+  },
+  {
+   "i": 65,
+   "n": 1051,
+   "som": "",
+   "en": "You mix the xander root and broc flower into healing powder.",
+   "pt": "Você mistura a raiz de xander e a flor de broc para fazer pó curativo."
+  },
+  {
+   "i": 66,
+   "n": 1099,
+   "som": "",
+   "en": "The GECK is too valuable to the village for you to just drop it here.",
+   "pt": "O G.E.C.K. é valioso demais para a aldeia para você simplesmente largar aqui."
+  },
+  {
+   "i": 67,
+   "n": 2000,
+   "som": "",
+   "en": "zero",
+   "pt": "zero"
+  },
+  {
+   "i": 68,
+   "n": 2001,
+   "som": "",
+   "en": "one",
+   "pt": "um"
+  },
+  {
+   "i": 69,
+   "n": 2002,
+   "som": "",
+   "en": "two",
+   "pt": "dois"
+  },
+  {
+   "i": 70,
+   "n": 2003,
+   "som": "",
+   "en": "three",
+   "pt": "três"
+  },
+  {
+   "i": 71,
+   "n": 2004,
+   "som": "",
+   "en": "four",
+   "pt": "quatro"
+  },
+  {
+   "i": 72,
+   "n": 2005,
+   "som": "",
+   "en": "five",
+   "pt": "cinco"
+  },
+  {
+   "i": 73,
+   "n": 2006,
+   "som": "",
+   "en": "six",
+   "pt": "seis"
+  },
+  {
+   "i": 74,
+   "n": 2007,
+   "som": "",
+   "en": "seven",
+   "pt": "sete"
+  },
+  {
+   "i": 75,
+   "n": 2008,
+   "som": "",
+   "en": "eight",
+   "pt": "oito"
+  },
+  {
+   "i": 76,
+   "n": 2009,
+   "som": "",
+   "en": "nine",
+   "pt": "nove"
+  },
+  {
+   "i": 77,
+   "n": 2010,
+   "som": "",
+   "en": "ten",
+   "pt": "dez"
+  },
+  {
+   "i": 78,
+   "n": 2011,
+   "som": "",
+   "en": "eleven",
+   "pt": "onze"
+  },
+  {
+   "i": 79,
+   "n": 2012,
+   "som": "",
+   "en": "twelve",
+   "pt": "doze"
+  },
+  {
+   "i": 80,
+   "n": 2013,
+   "som": "",
+   "en": "thirteen",
+   "pt": "treze"
+  },
+  {
+   "i": 81,
+   "n": 2014,
+   "som": "",
+   "en": "fourteen",
+   "pt": "quatorze"
+  },
+  {
+   "i": 82,
+   "n": 2015,
+   "som": "",
+   "en": "fifteen",
+   "pt": "quinze"
+  },
+  {
+   "i": 83,
+   "n": 2016,
+   "som": "",
+   "en": "sixteen",
+   "pt": "dezesseis"
+  },
+  {
+   "i": 84,
+   "n": 2017,
+   "som": "",
+   "en": "seventeen",
+   "pt": "dezessete"
+  },
+  {
+   "i": 85,
+   "n": 2018,
+   "som": "",
+   "en": "eighteen",
+   "pt": "dezoito"
+  },
+  {
+   "i": 86,
+   "n": 2019,
+   "som": "",
+   "en": "nineteen",
+   "pt": "dezenove"
+  },
+  {
+   "i": 87,
+   "n": 21020,
+   "som": "",
+   "en": "twenty",
+   "pt": "vinte"
+  },
+  {
+   "i": 88,
+   "n": 2021,
+   "som": "",
+   "en": "twenty-one",
+   "pt": "vinte e um"
+  },
+  {
+   "i": 89,
+   "n": 2022,
+   "som": "",
+   "en": "twenty-two",
+   "pt": "vinte e dois"
+  },
+  {
+   "i": 90,
+   "n": 2023,
+   "som": "",
+   "en": "twenty-three",
+   "pt": "vinte e três"
+  },
+  {
+   "i": 91,
+   "n": 2024,
+   "som": "",
+   "en": "twenty-four",
+   "pt": "vinte e quatro"
+  },
+  {
+   "i": 92,
+   "n": 2025,
+   "som": "",
+   "en": "twenty-five",
+   "pt": "vinte e cinco"
+  },
+  {
+   "i": 93,
+   "n": 2026,
+   "som": "",
+   "en": "twenty-six",
+   "pt": "vinte e seis"
+  },
+  {
+   "i": 94,
+   "n": 2027,
+   "som": "",
+   "en": "twenty-seven",
+   "pt": "vinte e sete"
+  },
+  {
+   "i": 95,
+   "n": 2028,
+   "som": "",
+   "en": "twenty-eight",
+   "pt": "vinte e oito"
+  },
+  {
+   "i": 96,
+   "n": 2029,
+   "som": "",
+   "en": "twenty-nine",
+   "pt": "vinte e nove"
+  },
+  {
+   "i": 97,
+   "n": 2030,
+   "som": "",
+   "en": "thirty",
+   "pt": "trinta"
+  },
+  {
+   "i": 98,
+   "n": 2031,
+   "som": "",
+   "en": "thirty-one",
+   "pt": "trinta e um"
+  },
+  {
+   "i": 99,
+   "n": 2032,
+   "som": "",
+   "en": "thirty-two",
+   "pt": "trinta e dois"
+  },
+  {
+   "i": 100,
+   "n": 2033,
+   "som": "",
+   "en": "thirty-three",
+   "pt": "trinta e três"
+  },
+  {
+   "i": 101,
+   "n": 2034,
+   "som": "",
+   "en": "thirty-four",
+   "pt": "trinta e quatro"
+  },
+  {
+   "i": 102,
+   "n": 2035,
+   "som": "",
+   "en": "thirty-five",
+   "pt": "trinta e cinco"
+  },
+  {
+   "i": 103,
+   "n": 2036,
+   "som": "",
+   "en": "thirty-six",
+   "pt": "trinta e seis"
+  },
+  {
+   "i": 104,
+   "n": 2037,
+   "som": "",
+   "en": "thirty-seven",
+   "pt": "trinta e sete"
+  },
+  {
+   "i": 105,
+   "n": 2038,
+   "som": "",
+   "en": "thirty-eight",
+   "pt": "trinta e oito"
+  },
+  {
+   "i": 106,
+   "n": 2039,
+   "som": "",
+   "en": "thirty-nine",
+   "pt": "trinta e nove"
+  },
+  {
+   "i": 107,
+   "n": 2040,
+   "som": "",
+   "en": "forty",
+   "pt": "quarenta"
+  },
+  {
+   "i": 108,
+   "n": 2041,
+   "som": "",
+   "en": "forty-one",
+   "pt": "quarenta e um"
+  },
+  {
+   "i": 109,
+   "n": 2042,
+   "som": "",
+   "en": "forty-two",
+   "pt": "quarenta e dois"
+  },
+  {
+   "i": 110,
+   "n": 2043,
+   "som": "",
+   "en": "forty-three",
+   "pt": "quarenta e três"
+  },
+  {
+   "i": 111,
+   "n": 2044,
+   "som": "",
+   "en": "forty-four",
+   "pt": "quarenta e quatro"
+  },
+  {
+   "i": 112,
+   "n": 2045,
+   "som": "",
+   "en": "forty-five",
+   "pt": "quarenta e cinco"
+  },
+  {
+   "i": 113,
+   "n": 2046,
+   "som": "",
+   "en": "forty-six",
+   "pt": "quarenta e seis"
+  },
+  {
+   "i": 114,
+   "n": 2047,
+   "som": "",
+   "en": "forty-seven",
+   "pt": "quarenta e sete"
+  },
+  {
+   "i": 115,
+   "n": 2048,
+   "som": "",
+   "en": "forty-eight",
+   "pt": "quarenta e oito"
+  },
+  {
+   "i": 116,
+   "n": 2049,
+   "som": "",
+   "en": "forty-nine",
+   "pt": "quarenta e nove"
+  },
+  {
+   "i": 117,
+   "n": 2050,
+   "som": "",
+   "en": "fifty",
+   "pt": "cinquenta"
+  },
+  {
+   "i": 118,
+   "n": 2051,
+   "som": "",
+   "en": "fifty-one",
+   "pt": "cinquenta e um"
+  },
+  {
+   "i": 119,
+   "n": 2052,
+   "som": "",
+   "en": "fifty-two",
+   "pt": "cinquenta e dois"
+  },
+  {
+   "i": 120,
+   "n": 2053,
+   "som": "",
+   "en": "fifty-three",
+   "pt": "cinquenta e três"
+  },
+  {
+   "i": 121,
+   "n": 2054,
+   "som": "",
+   "en": "fifty-four",
+   "pt": "cinquenta e quatro"
+  },
+  {
+   "i": 122,
+   "n": 2055,
+   "som": "",
+   "en": "fifty-five",
+   "pt": "cinquenta e cinco"
+  },
+  {
+   "i": 123,
+   "n": 2056,
+   "som": "",
+   "en": "fifty-six",
+   "pt": "cinquenta e seis"
+  },
+  {
+   "i": 124,
+   "n": 2057,
+   "som": "",
+   "en": "fifty-seven",
+   "pt": "cinquenta e sete"
+  },
+  {
+   "i": 125,
+   "n": 2058,
+   "som": "",
+   "en": "fifty-eight",
+   "pt": "cinquenta e oito"
+  },
+  {
+   "i": 126,
+   "n": 2059,
+   "som": "",
+   "en": "fifty-nine",
+   "pt": "cinquenta e nove"
+  },
+  {
+   "i": 127,
+   "n": 2060,
+   "som": "",
+   "en": "sixty",
+   "pt": "sessenta"
+  },
+  {
+   "i": 128,
+   "n": 2061,
+   "som": "",
+   "en": "sixty-one",
+   "pt": "sessenta e um"
+  },
+  {
+   "i": 129,
+   "n": 2062,
+   "som": "",
+   "en": "sixty-two",
+   "pt": "sessenta e dois"
+  },
+  {
+   "i": 130,
+   "n": 2063,
+   "som": "",
+   "en": "sixty-three",
+   "pt": "sessenta e três"
+  },
+  {
+   "i": 131,
+   "n": 2064,
+   "som": "",
+   "en": "sixty-four",
+   "pt": "sessenta e quatro"
+  },
+  {
+   "i": 132,
+   "n": 2065,
+   "som": "",
+   "en": "sixty-five",
+   "pt": "sessenta e cinco"
+  },
+  {
+   "i": 133,
+   "n": 2066,
+   "som": "",
+   "en": "sixty-six",
+   "pt": "sessenta e seis"
+  },
+  {
+   "i": 134,
+   "n": 2067,
+   "som": "",
+   "en": "sixty-seven",
+   "pt": "sessenta e sete"
+  },
+  {
+   "i": 135,
+   "n": 2068,
+   "som": "",
+   "en": "sixty-eight",
+   "pt": "sessenta e oito"
+  },
+  {
+   "i": 136,
+   "n": 2069,
+   "som": "",
+   "en": "sixty-nine",
+   "pt": "sessenta e nove"
+  },
+  {
+   "i": 137,
+   "n": 2070,
+   "som": "",
+   "en": "seventy",
+   "pt": "setenta"
+  },
+  {
+   "i": 138,
+   "n": 2071,
+   "som": "",
+   "en": "seventy-one",
+   "pt": "setenta e um"
+  },
+  {
+   "i": 139,
+   "n": 2072,
+   "som": "",
+   "en": "seventy-two",
+   "pt": "setenta e dois"
+  },
+  {
+   "i": 140,
+   "n": 2073,
+   "som": "",
+   "en": "seventy-three",
+   "pt": "setenta e três"
+  },
+  {
+   "i": 141,
+   "n": 2074,
+   "som": "",
+   "en": "seventy-four",
+   "pt": "setenta e quatro"
+  },
+  {
+   "i": 142,
+   "n": 2075,
+   "som": "",
+   "en": "seventy-five",
+   "pt": "setenta e cinco"
+  },
+  {
+   "i": 143,
+   "n": 2076,
+   "som": "",
+   "en": "seventy-six",
+   "pt": "setenta e seis"
+  },
+  {
+   "i": 144,
+   "n": 2077,
+   "som": "",
+   "en": "seventy-seven",
+   "pt": "setenta e sete"
+  },
+  {
+   "i": 145,
+   "n": 2078,
+   "som": "",
+   "en": "seventy-eight",
+   "pt": "setenta e oito"
+  },
+  {
+   "i": 146,
+   "n": 2079,
+   "som": "",
+   "en": "seventy-nine",
+   "pt": "setenta e nove"
+  },
+  {
+   "i": 147,
+   "n": 2080,
+   "som": "",
+   "en": "eighty",
+   "pt": "oitenta"
+  },
+  {
+   "i": 148,
+   "n": 2081,
+   "som": "",
+   "en": "eighty-one",
+   "pt": "oitenta e um"
+  },
+  {
+   "i": 149,
+   "n": 2082,
+   "som": "",
+   "en": "eighty-two",
+   "pt": "oitenta e dois"
+  },
+  {
+   "i": 150,
+   "n": 2083,
+   "som": "",
+   "en": "eighty-three",
+   "pt": "oitenta e três"
+  },
+  {
+   "i": 151,
+   "n": 2084,
+   "som": "",
+   "en": "eighty-four",
+   "pt": "oitenta e quatro"
+  },
+  {
+   "i": 152,
+   "n": 2085,
+   "som": "",
+   "en": "eighty-five",
+   "pt": "oitenta e cinco"
+  },
+  {
+   "i": 153,
+   "n": 2086,
+   "som": "",
+   "en": "eighty-six",
+   "pt": "oitenta e seis"
+  },
+  {
+   "i": 154,
+   "n": 2087,
+   "som": "",
+   "en": "eighty-seven",
+   "pt": "oitenta e sete"
+  },
+  {
+   "i": 155,
+   "n": 2088,
+   "som": "",
+   "en": "eighty-eight",
+   "pt": "oitenta e oito"
+  },
+  {
+   "i": 156,
+   "n": 2089,
+   "som": "",
+   "en": "eighty-nine",
+   "pt": "oitenta e nove"
+  },
+  {
+   "i": 157,
+   "n": 2090,
+   "som": "",
+   "en": "ninety",
+   "pt": "noventa"
+  },
+  {
+   "i": 158,
+   "n": 2091,
+   "som": "",
+   "en": "ninety-one",
+   "pt": "noventa e um"
+  },
+  {
+   "i": 159,
+   "n": 2092,
+   "som": "",
+   "en": "ninety-two",
+   "pt": "noventa e dois"
+  },
+  {
+   "i": 160,
+   "n": 2093,
+   "som": "",
+   "en": "ninety-three",
+   "pt": "noventa e três"
+  },
+  {
+   "i": 161,
+   "n": 2094,
+   "som": "",
+   "en": "ninety-four",
+   "pt": "noventa e quatro"
+  },
+  {
+   "i": 162,
+   "n": 2095,
+   "som": "",
+   "en": "ninety-five",
+   "pt": "noventa e cinco"
+  },
+  {
+   "i": 163,
+   "n": 2096,
+   "som": "",
+   "en": "ninety-six",
+   "pt": "noventa e seis"
+  },
+  {
+   "i": 164,
+   "n": 2097,
+   "som": "",
+   "en": "ninety-seven",
+   "pt": "noventa e sete"
+  },
+  {
+   "i": 165,
+   "n": 2098,
+   "som": "",
+   "en": "ninety-eight",
+   "pt": "noventa e oito"
+  },
+  {
+   "i": 166,
+   "n": 2099,
+   "som": "",
+   "en": "ninety-nine",
+   "pt": "noventa e nove"
+  },
+  {
+   "i": 167,
+   "n": 2100,
+   "som": "",
+   "en": "one-hundred",
+   "pt": "cem"
+  },
+  {
+   "i": 168,
+   "n": 3000,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 169,
+   "n": 3025,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 170,
+   "n": 3050,
+   "som": "",
+   "en": "If you try that again, I'll have to kill you.",
+   "pt": "Se tentar isso de novo, vou ter que te matar."
+  },
+  {
+   "i": 171,
+   "n": 3051,
+   "som": "",
+   "en": "I don't have anything to steal, you idiot.",
+   "pt": "Eu não tenho nada pra roubar, anta."
+  },
+  {
+   "i": 172,
+   "n": 3052,
+   "som": "",
+   "en": "I don't think we know each other *that* well.",
+   "pt": "Acho que a gente não se conhece *tão* bem assim."
+  },
+  {
+   "i": 173,
+   "n": 3053,
+   "som": "",
+   "en": "Touch that again and you'll have to pay for it.",
+   "pt": "Encosta nisso de novo e vai ter que pagar."
+  },
+  {
+   "i": 174,
+   "n": 3054,
+   "som": "",
+   "en": "Get your hands off of me.",
+   "pt": "Tira as mãos de mim."
+  },
+  {
+   "i": 175,
+   "n": 3055,
+   "som": "",
+   "en": "Do that again and I'll rip you head off.",
+   "pt": "Faz isso de novo que eu arranco a sua cabeça."
+  },
+  {
+   "i": 176,
+   "n": 3056,
+   "som": "",
+   "en": "Hands off!",
+   "pt": "Tira a mão!"
+  },
+  {
+   "i": 177,
+   "n": 3057,
+   "som": "",
+   "en": "You looking for trouble?",
+   "pt": "Procurando encrenca?"
+  },
+  {
+   "i": 178,
+   "n": 3058,
+   "som": "",
+   "en": "Touch me again and die.",
+   "pt": "Encosta em mim de novo e morre."
+  },
+  {
+   "i": 179,
+   "n": 3059,
+   "som": "",
+   "en": "Only trouble is for free.",
+   "pt": "Aqui só encrenca é de graça."
+  },
+  {
+   "i": 180,
+   "n": 3060,
+   "som": "",
+   "en": "Hey! Back off.",
+   "pt": "Ei! Pra trás."
+  },
+  {
+   "i": 181,
+   "n": 3061,
+   "som": "",
+   "en": "Watch it!",
+   "pt": "Cuidado!"
+  },
+  {
+   "i": 182,
+   "n": 3062,
+   "som": "",
+   "en": "You look'n ta die?",
+   "pt": "Tá querendo morrer?"
+  },
+  {
+   "i": 183,
+   "n": 3063,
+   "som": "",
+   "en": "You try that again, and I'll bust your head.",
+   "pt": "Tenta isso de novo, que eu arrebento a sua cabeça."
+  },
+  {
+   "i": 184,
+   "n": 3064,
+   "som": "",
+   "en": "That's mine; hands off!",
+   "pt": "Isso é meu; tira a mão!"
+  },
+  {
+   "i": 185,
+   "n": 3075,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 186,
+   "n": 3100,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 187,
+   "n": 3300,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 188,
+   "n": 3325,
+   "som": "",
+   "en": "Why don’t you put everything right back where you found it?",
+   "pt": "Por que não bota tudo de volta onde achou?"
+  },
+  {
+   "i": 189,
+   "n": 3326,
+   "som": "",
+   "en": "You know, it ain’t nice to take what’s not yours.",
+   "pt": "Sabe, não é legal pegar o que não é seu."
+  },
+  {
+   "i": 190,
+   "n": 3327,
+   "som": "",
+   "en": "Get away from there, punk!",
+   "pt": "Sai daí, moleque!"
+  },
+  {
+   "i": 191,
+   "n": 3328,
+   "som": "",
+   "en": "Now don’t go telling me you’re \"just looking for your keys.\" Get outta here!",
+   "pt": "Agora não vem me dizer que está \"só procurando as chaves\". Some daqui!"
+  },
+  {
+   "i": 192,
+   "n": 3329,
+   "som": "",
+   "en": "Whatever you’re looking for, it ain’t there. Understand?",
+   "pt": "O que quer que esteja procurando, não está aí. Entendeu?"
+  },
+  {
+   "i": 193,
+   "n": 3350,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 194,
+   "n": 3375,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 195,
+   "n": 3400,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 196,
+   "n": 3600,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 197,
+   "n": 3625,
+   "som": "",
+   "en": "Hey, you! What’re you poking around that for?",
+   "pt": "Ei, você! Tá fuçando isso pra quê?"
+  },
+  {
+   "i": 198,
+   "n": 3626,
+   "som": "",
+   "en": "If you ain’t got a key in you hand, you’d better be stepping away.",
+   "pt": "Se não tiver uma chave na mão, é melhor se afastar."
+  },
+  {
+   "i": 199,
+   "n": 3627,
+   "som": "",
+   "en": "It’s locked for a reason, punk.",
+   "pt": "Tá trancado por um motivo, moleque."
+  },
+  {
+   "i": 200,
+   "n": 3628,
+   "som": "",
+   "en": "Knock it off before there’s trouble!",
+   "pt": "Para com isso antes que dê problema!"
+  },
+  {
+   "i": 201,
+   "n": 3650,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 202,
+   "n": 3675,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 203,
+   "n": 3700,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 204,
+   "n": 3900,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 205,
+   "n": 3925,
+   "som": "",
+   "en": "Hey you! What’re you doing there?",
+   "pt": "Ei, você! O que está fazendo aí?"
+  },
+  {
+   "i": 206,
+   "n": 3926,
+   "som": "",
+   "en": "You’re not supposed to be here!",
+   "pt": "Você não devia estar aqui!"
+  },
+  {
+   "i": 207,
+   "n": 3927,
+   "som": "",
+   "en": "If you think you’re just walking by me, you can forget that!",
+   "pt": "Se acha que vai passar por mim assim, pode esquecer!"
+  },
+  {
+   "i": 208,
+   "n": 3928,
+   "som": "",
+   "en": "You better not be planning what I think you’re planning, stranger.",
+   "pt": "É bom você não estar planejando o que eu acho que está, visitante."
+  },
+  {
+   "i": 209,
+   "n": 3929,
+   "som": "",
+   "en": "What? Like you think I don’t notice you? Get outta here!",
+   "pt": "Quê? Acha que eu não te vejo? Some daqui!"
+  },
+  {
+   "i": 210,
+   "n": 3950,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 211,
+   "n": 3975,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 212,
+   "n": 4000,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 213,
+   "n": 4200,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 214,
+   "n": 4225,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 215,
+   "n": 4250,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 216,
+   "n": 4275,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 217,
+   "n": 4300,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 218,
+   "n": 4500,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 219,
+   "n": 4525,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 220,
+   "n": 4550,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 221,
+   "n": 4575,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 222,
+   "n": 4600,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 223,
+   "n": 4800,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 224,
+   "n": 4825,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 225,
+   "n": 4850,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 226,
+   "n": 4875,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 227,
+   "n": 4900,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 228,
+   "n": 5100,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 229,
+   "n": 5125,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 230,
+   "n": 5150,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 231,
+   "n": 5175,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 232,
+   "n": 5200,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 233,
+   "n": 5400,
+   "som": "",
+   "en": "Stay away from there.",
+   "pt": "Fica longe daí."
+  },
+  {
+   "i": 234,
+   "n": 9000,
+   "som": "",
+   "en": "Repairs Complete.",
+   "pt": "Reparos Concluídos."
+  },
+  {
+   "i": 235,
+   "n": 9001,
+   "som": "",
+   "en": "Rearming Complete.",
+   "pt": "Rearmamento Concluído."
+  },
+  {
+   "i": 236,
+   "n": 9002,
+   "som": "",
+   "en": "Repairing Structural Damage.",
+   "pt": "Reparando Danos Estruturais."
+  },
+  {
+   "i": 237,
+   "n": 10000,
+   "som": "",
+   "en": "Tell me something.",
+   "pt": "Me diz uma coisa."
+  },
+  {
+   "i": 238,
+   "n": 10001,
+   "som": "",
+   "en": "You should heal yourself now.",
+   "pt": "Você devia se curar agora."
+  },
+  {
+   "i": 239,
+   "n": 10002,
+   "som": "",
+   "en": "I need you to wait here until I come back.",
+   "pt": "Preciso que você espere aqui até eu voltar."
+  },
+  {
+   "i": 240,
+   "n": 10003,
+   "som": "",
+   "en": "Put your weapon away.",
+   "pt": "Guarda a arma."
+  },
+  {
+   "i": 241,
+   "n": 10004,
+   "som": "",
+   "en": "Stay close to me.",
+   "pt": "Fica perto de mim."
+  },
+  {
+   "i": 242,
+   "n": 10005,
+   "som": "",
+   "en": "Don't get too far away.",
+   "pt": "Não se afaste muito."
+  },
+  {
+   "i": 243,
+   "n": 10006,
+   "som": "",
+   "en": "We should spread out a bit.",
+   "pt": "A gente devia se espalhar um pouco."
+  },
+  {
+   "i": 244,
+   "n": 10007,
+   "som": "",
+   "en": "That's it for now.",
+   "pt": "Por enquanto é só."
+  },
+  {
+   "i": 245,
+   "n": 10008,
+   "som": "",
+   "en": "We need to change our distance from one another.",
+   "pt": "Precisamos mudar a nossa distância um do outro."
+  },
+  {
+   "i": 246,
+   "n": 10009,
+   "som": "",
+   "en": "I need to talk to you about your gear.",
+   "pt": "Preciso falar com você sobre o seu equipamento."
+  },
+  {
+   "i": 247,
+   "n": 10010,
+   "som": "",
+   "en": "On second thought, I think this distance is OK for now.",
+   "pt": "Pensando bem, acho que essa distância está boa por enquanto."
+  },
+  {
+   "i": 248,
+   "n": 10011,
+   "som": "",
+   "en": "Actually, I guess there's nothing I need to really know right about your gear.",
+   "pt": "Na verdade, acho que não tem nada que eu precise saber sobre o seu equipamento agora."
+  },
+  {
+   "i": 249,
+   "n": 10012,
+   "som": "",
+   "en": "I need you to remove the armor that you're wearing.",
+   "pt": "Preciso que você tire a armadura que está usando."
+  },
+  {
+   "i": 250,
+   "n": 10013,
+   "som": "",
+   "en": "I need to know what kind of weapons you can use.",
+   "pt": "Preciso saber que tipo de arma você sabe usar."
+  },
+  {
+   "i": 251,
+   "n": 10100,
+   "som": "",
+   "en": "Let's go.",
+   "pt": "Vamos."
+  }
+ ]
+}

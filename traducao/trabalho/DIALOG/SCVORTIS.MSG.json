@@ -1,0 +1,544 @@
+{
+ "arquivo": "DIALOG/SCVORTIS.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a scrawny old guy with a pen stuck behind his ear and spectacles balanced on the end of his nose.",
+   "pt": "Você vê um velhote magricela com uma caneta atrás da orelha e óculos equilibrados na ponta do nariz."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "It's Vortis, the owner of this slave pen.",
+   "pt": "É Vortis, o dono deste cercado de escravos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He's got about three teeth. His fingers and shirt are stained with blue ink. There's a really faded slaver's tattoo on his forehead.",
+   "pt": "Tem uns três dentes. Os dedos e a camisa estão manchados de tinta azul. Há uma tatuagem de escravagista bem desbotada na testa."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "So what do you want?",
+   "pt": "E o que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Brother, welcome to Vortis' hall. How can I help you?",
+   "pt": "Gente boa, boas-vindas ao salão do Vortis. Em que posso ajudar?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "You're starting to annoy me.",
+   "pt": "Você está começando a me irritar."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "This place is my place and I, Vortis, run an honest and legitimate busines no matter what anybody in NCR tells you. Since NCR doesn't allow slaves inside the gates, I mind them for folks who've got business inside.",
+   "pt": "Este lugar é o meu lugar e eu, Vortis, toco um negócio honesto e legítimo, não importa o que o povo da NRC te diga. Como a NRC não deixa escravos entrarem pelos portões, tomo conta deles pra quem tem negócios lá dentro."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What are you, dense? This is a slave pen. I got licenses for it.",
+   "pt": "Qual é, você é uma porta? Isto é um cercado de escravos. Tenho licença pra isso."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "",
+   "pt": ""
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Just got some questions.",
+   "pt": "Só tenho umas perguntas."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I'm looking for work.",
+   "pt": "Estou procurando serviço."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Uh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Not outhouse? Me go away.",
+   "pt": "Não casinha? Mim ir embora."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "What's this place do?",
+   "pt": "O que este lugar faz?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Nothing. Wrong place.",
+   "pt": "Nada. Lugar errado."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Oh, look - the goody two-shoes, lollipop kid. Boys, escort this hypocritical paragon of saintly virtue out of my sight!",
+   "pt": "Ah, olha só: que alma mais pura, a criancinha do pirulito. Rapazes, levem esse modelo hipócrita de santa virtude pra longe da minha vista!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Fuck this.",
+   "pt": "Foda-se isso."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Well?",
+   "pt": "E então?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I'm looking for Vault 13.",
+   "pt": "Estou procurando o Refúgio 13."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Do you have a GECK?",
+   "pt": "Você tem um G.E.C.K.?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What can you tell me about this town?",
+   "pt": "O que você pode me contar sobre esta cidade?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You're slaver scum! Why shouldn't I kill you?",
+   "pt": "Você é escória escravagista! Por que eu não deveria te matar?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I heard there's these guys - New California Rangers. They been giving you any trouble?",
+   "pt": "Ouvi falar que tem uns sujeitos... os Vigias da Nova Califórnia. Eles andam te dando trabalho?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Mind if I have a look around?",
+   "pt": "Se importa se eu der uma olhada?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Work? Well...there might be something. You ever hear of the New California Rangers?",
+   "pt": "Trabalho? Bom... pode ser que tenha alguma coisa. Já ouviu falar dos Vigias da Nova Califórnia?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Fuck you. Boys, escort this annoying crud out of my sight.",
+   "pt": "Vai se foder. Rapazes, levem essa porcaria irritante pra longe da minha vista."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Bite me!",
+   "pt": "Vai se catar!"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Vault 13! Get outta here. Damn place is a myth. Vault 13, my ass.",
+   "pt": "Refúgio 13! Sai fora. A porcaria do lugar é um mito. Refúgio 13 uma ova."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Another question...",
+   "pt": "Outra pergunta..."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Well, thanks for nothing.",
+   "pt": "Bom, valeu por nada."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "A what? Well, whatever it is, I ain't got it.",
+   "pt": "Um o quê? Bom, seja o que for, não tenho."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Another question...",
+   "pt": "Outra pergunta..."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Well, thanks for nothing.",
+   "pt": "Bom, valeu por nada."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "New California Republic - nothing but temperance types and merchants. Got a bug about slavers and slavery, but what the hell, it makes my business.",
+   "pt": "Nova República da Califórnia: só gente abstêmia e mercador. Têm uma cisma com escravagista e escravidão, mas que se dane, é bom pro meu negócio."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Another question...",
+   "pt": "Outra pergunta..."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Thanks, got to go.",
+   "pt": "Valeu, tenho que ir."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Somebody steered you wrong. I don't have no trouble with nobody - especially not no Rangers. I'm all legal, so there ain't nothing on me.",
+   "pt": "Te deram a informação errada. Não tenho problema com ninguém, muito menos com Vigia nenhum. Sou todo dentro da lei, então não tem nada contra mim."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Another question...",
+   "pt": "Outra pergunta..."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Whatever you say. I'll be going.",
+   "pt": "Você que sabe. Já vou indo."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Yeah, I may have some feelings about the Rangers. You looking for work?",
+   "pt": "É, pode ser que eu tenha uma opinião sobre os Vigias. Procurando serviço?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "No, you may not go nosing around, shit-for-brains! This ain't a museum!",
+   "pt": "Não, não pode sair bisbilhotando, cabeça de merda! Isto aqui não é museu!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Another question...",
+   "pt": "Outra pergunta..."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "You're too touchy for me. I'm leaving.",
+   "pt": "Você é sensível demais pro meu gosto. Vou embora."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Well then, you should know some folks see them as a potential problem. It would be extremely useful if we had a map of their safe houses through the north - New Reno, Klamath, wherever. I'd be willing to pay, oh say, $500 for something like that. You think you could get that for me?",
+   "pt": "Pois então, saiba que tem gente que vê neles um possível problema. Seria extremamente útil se a gente tivesse um mapa dos esconderijos deles pelo norte: New Reno, Klamath, onde for. Eu pagaria, digamos, uns $500 por uma coisa dessas. Acha que consegue isso pra mim?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I don't think so.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Let me tell you, then. These Rangers have got it in their heads to wipe out slavery and slavers - by force. They've been creating a lot of trouble for hard working folks.",
+   "pt": "Então deixa eu te contar. Esses Vigias meteram na cabeça que vão acabar com a escravidão e com os escravagistas, na força. Andam criando muito problema pra gente trabalhadora."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "They work in secret, especially up north.",
+   "pt": "Eles agem em segredo, principalmente lá no norte."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Jeez, I got to spell this out for you? They raid slavers, drive off the stock, and smuggle 'em down south to NCR lands where slavery's illegal. So you interested?",
+   "pt": "Caramba, tenho que soletrar? Eles atacam escravagistas, espantam a mercadoria e levam escondido pro sul, pras terras da NRC, onde a escravidão é ilegal. E aí, tem interesse?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "There is no \"and\"! You want the job or not?",
+   "pt": "Não tem \"e\"! Quer o serviço ou não?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "And?",
+   "pt": "E?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "So what you want me to do?",
+   "pt": "E o que você quer que eu faça?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Fine. When you get me a map, I'll be here.",
+   "pt": "Beleza. Quando me trouxer um mapa, estarei aqui."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Where am I going to find a map?",
+   "pt": "Onde é que vou arrumar um mapa?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Okay, I got some other questions, though.",
+   "pt": "Tá, mas tenho outras perguntas."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "I'm on it. I'll see you then.",
+   "pt": "Deixa comigo. Até lá."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "How the hell should I know!? If I knew, I'd have it, wouldn't I? Look, there's supposed to be a cell in town. Find them and see what you can do.",
+   "pt": "Como diabos eu vou saber!? Se eu soubesse, já tinha, não é? Olha, dizem que tem uma célula na cidade. Ache eles e veja o que consegue fazer."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Just a few more questions.",
+   "pt": "Só mais umas perguntas."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Alright. I'll be back.",
+   "pt": "Certo. Eu volto."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "You're back again. Did you get that map?",
+   "pt": "Você de novo. Conseguiu aquele mapa?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "No",
+   "pt": "Não"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I'm still waiting for you to finish the first job!",
+   "pt": "Ainda estou esperando você terminar o primeiro serviço!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Oh yeah, I forgot",
+   "pt": "Ah é, esqueci"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Not since you did your job. Thanks.",
+   "pt": "Desde que você fez o serviço, não. Valeu."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Just a question or two.",
+   "pt": "Só uma pergunta ou duas."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "No problem. Bye.",
+   "pt": "Sem problema. Tchau."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Good work. Now you best make yourself scarce, in case those Rangers ever wise up.",
+   "pt": "Belo trabalho. Agora é melhor você sumir, caso esses Vigias se liguem um dia."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Pleasure doing business.",
+   "pt": "Um prazer fazer negócio."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Well don't hang around here, you moron! Somebody'll get suspicious.",
+   "pt": "Então não fica rondando por aqui, sua anta! Alguém vai desconfiar."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "All right, I get the hint.",
+   "pt": "Tá bom, já entendi o recado."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "What the fuck? Guards! We got an intruder!",
+   "pt": "Que porra é essa? Guardas! Invasão!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Go in there and I'll blow your head off. Understand?",
+   "pt": "Entra aí e eu estouro a sua cabeça. Entendeu?"
+  }
+ ]
+}

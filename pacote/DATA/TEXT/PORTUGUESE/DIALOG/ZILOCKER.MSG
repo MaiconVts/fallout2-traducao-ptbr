@@ -1,0 +1,23 @@
+# lockpick
+# dude
+{100}{}{Você desativa a fechadura.}
+{101}{}{Você não consegue desativar a fechadura.}
+{102}{}{Você tranca o objeto.}
+{103}{}{Você não consegue trancar o objeto.}
+# other critter
+{200}{}{ desativou a fechadura.}
+{201}{}{ não consegue desativar a fechadura.}
+{202}{}{ trancou o objeto.}
+{203}{}{ não consegue trancar o objeto.}
+
+# explosion
+{300}{}{A explosão destrói a fechadura do objeto.}
+{301}{}{A explosão não consegue arrancar a fechadura do objeto.}
+
+# pry
+# dude
+{400}{}{Você arromba a fechadura do objeto.}
+{401}{}{Você não consegue arrombar a fechadura do objeto.}
+# other critter
+{500}{}{ arrombou a fechadura do objeto.}
+{501}{}{ não consegue arrombar a fechadura do objeto.}

@@ -1,0 +1,292 @@
+{
+ "arquivo": "GAME/CUSTOM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 0,
+   "som": "",
+   "en": "Burst",
+   "pt": "Rajada"
+  },
+  {
+   "i": 1,
+   "n": 1,
+   "som": "",
+   "en": "Run Away",
+   "pt": "Fugir"
+  },
+  {
+   "i": 2,
+   "n": 2,
+   "som": "",
+   "en": "Weapon Pref.",
+   "pt": "Arma"
+  },
+  {
+   "i": 3,
+   "n": 3,
+   "som": "",
+   "en": "Distance",
+   "pt": "Distância"
+  },
+  {
+   "i": 4,
+   "n": 4,
+   "som": "",
+   "en": "Attack Who",
+   "pt": "Atacar quem"
+  },
+  {
+   "i": 5,
+   "n": 5,
+   "som": "",
+   "en": "Chem Use",
+   "pt": "Uso de narcos"
+  },
+  {
+   "i": 6,
+   "n": 10,
+   "som": "",
+   "en": "Done",
+   "pt": "Pronto"
+  },
+  {
+   "i": 7,
+   "n": 11,
+   "som": "",
+   "en": "Cancel",
+   "pt": "Cancelar"
+  },
+  {
+   "i": 8,
+   "n": 99,
+   "som": "",
+   "en": "Not Applicable.",
+   "pt": "Não se aplica."
+  },
+  {
+   "i": 9,
+   "n": 100,
+   "som": "",
+   "en": "Always!",
+   "pt": "Sempre!"
+  },
+  {
+   "i": 10,
+   "n": 101,
+   "som": "",
+   "en": "Sometimes, don't worry about hitting me",
+   "pt": "Às vezes, não ligue se me acertar"
+  },
+  {
+   "i": 11,
+   "n": 102,
+   "som": "",
+   "en": "Be sure you won't hit me",
+   "pt": "Tenha certeza de não me acertar"
+  },
+  {
+   "i": 12,
+   "n": 103,
+   "som": "",
+   "en": "Be careful not to hit me",
+   "pt": "Cuidado para não me acertar"
+  },
+  {
+   "i": 13,
+   "n": 104,
+   "som": "",
+   "en": "Be absolutely sure you won't hit me",
+   "pt": "Tenha certeza absoluta de não me acertar"
+  },
+  {
+   "i": 14,
+   "n": 200,
+   "som": "",
+   "en": "Abject coward",
+   "pt": "Covardia total"
+  },
+  {
+   "i": 15,
+   "n": 201,
+   "som": "",
+   "en": "Your finger hurts",
+   "pt": "Se o dedo doer"
+  },
+  {
+   "i": 16,
+   "n": 202,
+   "som": "",
+   "en": "You're bleeding a bit",
+   "pt": "Se sangrar um pouco"
+  },
+  {
+   "i": 17,
+   "n": 203,
+   "som": "",
+   "en": "Not feeling good",
+   "pt": "Se ficar mal"
+  },
+  {
+   "i": 18,
+   "n": 204,
+   "som": "",
+   "en": "You need a tourniquet",
+   "pt": "Se precisar de torniquete"
+  },
+  {
+   "i": 19,
+   "n": 205,
+   "som": "",
+   "en": "Never!",
+   "pt": "Nunca!"
+  },
+  {
+   "i": 20,
+   "n": 300,
+   "som": "",
+   "en": "None",
+   "pt": "Nenhuma"
+  },
+  {
+   "i": 21,
+   "n": 301,
+   "som": "",
+   "en": "Melee",
+   "pt": "Corpo a corpo"
+  },
+  {
+   "i": 22,
+   "n": 302,
+   "som": "",
+   "en": "Melee then ranged",
+   "pt": "Corpo a corpo, depois distância"
+  },
+  {
+   "i": 23,
+   "n": 303,
+   "som": "",
+   "en": "Ranged then melee",
+   "pt": "Distância, depois corpo a corpo"
+  },
+  {
+   "i": 24,
+   "n": 304,
+   "som": "",
+   "en": "Ranged",
+   "pt": "À distância"
+  },
+  {
+   "i": 25,
+   "n": 305,
+   "som": "",
+   "en": "Unarmed",
+   "pt": "Desarmado"
+  },
+  {
+   "i": 26,
+   "n": 400,
+   "som": "",
+   "en": "Stay close to me",
+   "pt": "Fique perto de mim"
+  },
+  {
+   "i": 27,
+   "n": 401,
+   "som": "",
+   "en": "Charge!",
+   "pt": "Avançar!"
+  },
+  {
+   "i": 28,
+   "n": 402,
+   "som": "",
+   "en": "Snipe the enemy",
+   "pt": "Atirar de longe"
+  },
+  {
+   "i": 29,
+   "n": 403,
+   "som": "",
+   "en": "On your own",
+   "pt": "Por conta própria"
+  },
+  {
+   "i": 30,
+   "n": 404,
+   "som": "",
+   "en": "Stay where you are",
+   "pt": "Fique onde está"
+  },
+  {
+   "i": 31,
+   "n": 500,
+   "som": "",
+   "en": "Whomever is attacking me",
+   "pt": "Quem estiver me atacando"
+  },
+  {
+   "i": 32,
+   "n": 501,
+   "som": "",
+   "en": "The strongest",
+   "pt": "O mais forte"
+  },
+  {
+   "i": 33,
+   "n": 502,
+   "som": "",
+   "en": "The weakest",
+   "pt": "O mais fraco"
+  },
+  {
+   "i": 34,
+   "n": 503,
+   "som": "",
+   "en": "Whomever you want",
+   "pt": "Quem você quiser"
+  },
+  {
+   "i": 35,
+   "n": 504,
+   "som": "",
+   "en": "Whomever is closest",
+   "pt": "Quem estiver mais perto"
+  },
+  {
+   "i": 36,
+   "n": 600,
+   "som": "",
+   "en": "I'm clean",
+   "pt": "Nada de narcos"
+  },
+  {
+   "i": 37,
+   "n": 601,
+   "som": "",
+   "en": "Stimpacks when hurt a bit",
+   "pt": "Stimpaks se o ferimento for leve"
+  },
+  {
+   "i": 38,
+   "n": 602,
+   "som": "",
+   "en": "Stimpacks when hurt a lot",
+   "pt": "Stimpaks se o ferimento for grave"
+  },
+  {
+   "i": 39,
+   "n": 603,
+   "som": "",
+   "en": "Any chem some of the time",
+   "pt": "Qualquer narco de vez em quando"
+  },
+  {
+   "i": 40,
+   "n": 604,
+   "som": "",
+   "en": "Any chem any time",
+   "pt": "Qualquer narco a qualquer hora"
+  }
+ ]
+}

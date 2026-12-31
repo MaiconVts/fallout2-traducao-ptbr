@@ -1,0 +1,418 @@
+{
+ "arquivo": "DIALOG/QCGENSCI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a researcher.",
+   "pt": "Você vê alguém da pesquisa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a member of the Enclave's scientific staff.",
+   "pt": "Você vê um membro da equipe científica do Enclave."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a member of the United States Chemical Corps.",
+   "pt": "Você vê um membro do Corpo Químico dos Estados Unidos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "I sure wish these results made sense.",
+   "pt": "Bem que esses resultados podiam fazer sentido."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This is crap!",
+   "pt": "Isso é uma porcaria!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "This data's consistent.",
+   "pt": "Esses dados são consistentes."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "These points give a good curve.",
+   "pt": "Esses pontos dão uma boa curva."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What's the standard deviation?",
+   "pt": "Qual é o desvio padrão?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'm waiting for these compounds to equilibrate.",
+   "pt": "Estou esperando esses compostos entrarem em equilíbrio."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "This spectrometer is fucked up.",
+   "pt": "Este espectrômetro está fodido."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Where's the maintenance crew when you need them?",
+   "pt": "Cadê a equipe de manutenção quando a gente precisa?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I just calibrated the IR-spectrometer.",
+   "pt": "Acabei de calibrar o espectrômetro de infravermelho."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "How did the recrystalization go?",
+   "pt": "Como foi a recristalização?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "The synthesis is complete, doctor.",
+   "pt": "A síntese está concluída, doutor."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Excellent work.",
+   "pt": "Excelente trabalho."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "The Project is going according to plan.",
+   "pt": "O Projeto está indo conforme o planejado."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Excellent results here.",
+   "pt": "Resultados excelentes aqui."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What now?",
+   "pt": "E agora, o quê?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Radiation is really going to screw up my work.",
+   "pt": "A radiação vai acabar com o meu trabalho."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Just another drill.",
+   "pt": "Só mais um treinamento."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I can't leave my work now.",
+   "pt": "Não posso largar o meu trabalho agora."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'll never make it to a shelter.",
+   "pt": "Nunca vou chegar a um abrigo."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I feel a little queasy.",
+   "pt": "Estou com um pouco de enjoo."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "How do they expect me to work with no power?",
+   "pt": "Como esperam que eu trabalhe sem energia?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "This is really going to fuck up my experiment.",
+   "pt": "Isso vai foder o meu experimento de verdade."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "This is too much.",
+   "pt": "Isso já é demais."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "They really ought to warn us when they're going to test the emergency systems.",
+   "pt": "Deviam mesmo avisar a gente quando vão testar os sistemas de emergência."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "My lungs are burning.",
+   "pt": "Os meus pulmões estão queimando."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I can't see! Who turned out the lights?",
+   "pt": "Não consigo enxergar! Quem apagou as luzes?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "(Cough, hack, cough)",
+   "pt": "(Tosse, engasgo, tosse)"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "(Splutter, cough)",
+   "pt": "(Gorgolejo, tosse)"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "My throat's bleeding!",
+   "pt": "A minha garganta está sangrando!"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "My eyes are on fire!",
+   "pt": "Os meus olhos estão pegando fogo!"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I feel sick.",
+   "pt": "Estou passando mal."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I'm getting too weak to stand here.",
+   "pt": "Estou ficando sem forças pra ficar de pé."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Ohhhh nooooooo.",
+   "pt": "Ohhhh nããããããão."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "I can see the light…I'm coming mother.",
+   "pt": "Estou vendo a luz... Estou indo, mamãe."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I don't see anyone.",
+   "pt": "Não estou vendo ninguém."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Must be another security drill.",
+   "pt": "Deve ser mais um treinamento de segurança."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Don't those troopers ever get tired of these drills?",
+   "pt": "Esses soldados não cansam desses treinamentos?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Not again - that's the second time this month.",
+   "pt": "De novo não - é a segunda vez este mês."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I've had it up to here with those jar-heads.",
+   "pt": "Estou até aqui com esses cabeças-ocas."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "They just *have* to feel important.",
+   "pt": "Eles *precisam* se sentir importantes."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "What a waste of time.",
+   "pt": "Que perda de tempo."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "As though there'd be an intruder here.",
+   "pt": "Como se fosse haver um intruso aqui."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Yeah, where'd an intruder come from anyway?",
+   "pt": "É, e de onde é que viria um intruso, afinal?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Like we wouldn't see an intruder approaching.",
+   "pt": "Como se a gente não fosse ver um intruso chegando."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Another alarm malfunction. Great.",
+   "pt": "Outra falha de alarme. Que ótimo."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I don't have time for this shit.",
+   "pt": "Não tenho tempo pra essa merda."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Can't you see I'm working here?",
+   "pt": "Não está vendo que estou trabalhando?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Go away. I'm busy.",
+   "pt": "Tenho trabalho a fazer."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Don't you have anything better to do?",
+   "pt": "Você não tem nada melhor pra fazer?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I don't recall asking for any test subjects.",
+   "pt": "Não me lembro de ter pedido cobaias."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "What the hell do you want?",
+   "pt": "Que diabos você quer?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Bugger off.",
+   "pt": "Cai fora."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Go pester someone else.",
+   "pt": "Vá encher outra pessoa."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "This work is very delicate, go away.",
+   "pt": "Este trabalho é muito delicado, vá embora."
+  }
+ ]
+}

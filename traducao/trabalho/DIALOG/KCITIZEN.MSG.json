@@ -1,0 +1,509 @@
+{
+ "arquivo": "DIALOG/KCITIZEN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of Klamath's citizens.",
+   "pt": "Você vê um dos cidadãos de Klamath."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see one of Klamath's citizens.",
+   "pt": "Você vê um dos cidadãos de Klamath."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "Why don't you go back to your tribe?",
+   "pt": "Por que você não volta pra sua tribo?"
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "I'll give you some pretty beads if you leave me alone.",
+   "pt": "Te dou umas continhas bonitas se me deixar em paz."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "Nice tribal, good tribal, don't hurt me.",
+   "pt": "Calma, tribal, calma, não me machuca."
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "I sure wish we had a wall around the town.",
+   "pt": "Ah, se a cidade tivesse uma muralha."
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "I don't have anything to steal; go away.",
+   "pt": "Não tenho nada pra roubar; vai embora."
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": "Why are you looking at me like that?",
+   "pt": "Por que tá me olhando desse jeito?"
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "Great, another tribal.",
+   "pt": "Que beleza, mais gente de tribo."
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "Why don't you go back to the golden gecko?",
+   "pt": "Por que você não volta pro Golden Gecko?"
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "Just keep away from me.",
+   "pt": "Só fica longe de mim."
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "We don't need you stirring up trouble.",
+   "pt": "Não precisamos de você arrumando confusão."
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "You must have come north from the Den.",
+   "pt": "Você deve ter vindo do Den, lá do sul."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "Last thing we need is more like you.",
+   "pt": "A última coisa que a gente precisa é de mais gente como você."
+  },
+  {
+   "i": 14,
+   "n": 170,
+   "som": "",
+   "en": "Hello there, stranger.",
+   "pt": "Olá, visitante."
+  },
+  {
+   "i": 15,
+   "n": 171,
+   "som": "",
+   "en": "I sure hope the trapping's good this season.",
+   "pt": "Tomara que a caça seja boa nesta temporada."
+  },
+  {
+   "i": 16,
+   "n": 172,
+   "som": "",
+   "en": "Lots of brahmin going missing lately.",
+   "pt": "Anda sumindo muito brahmin ultimamente."
+  },
+  {
+   "i": 17,
+   "n": 173,
+   "som": "",
+   "en": "(Crunch, crunch) Dunton's Drymeat sure is yummy.",
+   "pt": "(Croc, croc) A carne seca do Dunton é uma delícia."
+  },
+  {
+   "i": 18,
+   "n": 174,
+   "som": "",
+   "en": "Did you come here to trade hides for firewater?",
+   "pt": "Você veio trocar couro por água ardente?"
+  },
+  {
+   "i": 19,
+   "n": 175,
+   "som": "",
+   "en": "I thought all your people put a bone through their noses.",
+   "pt": "Achei que todo o seu povo botava osso no nariz."
+  },
+  {
+   "i": 20,
+   "n": 176,
+   "som": "",
+   "en": "Watch out for the rats in Trapper Town.",
+   "pt": "Cuidado com as ratazanas em Trapper Town."
+  },
+  {
+   "i": 21,
+   "n": 177,
+   "som": "",
+   "en": "Now where'd I put those magic beans?",
+   "pt": "Agora, onde foi que eu botei aqueles feijões mágicos?"
+  },
+  {
+   "i": 22,
+   "n": 178,
+   "som": "",
+   "en": "Geckos taste just like canned chicken, if you cook them right.",
+   "pt": "Lagartixa tem gosto de frango em lata, se preparar direito."
+  },
+  {
+   "i": 23,
+   "n": 179,
+   "som": "",
+   "en": "I'm going to relax at the Bathhouse.",
+   "pt": "Vou relaxar na casa de banho."
+  },
+  {
+   "i": 24,
+   "n": 180,
+   "som": "",
+   "en": "Watch out for the Duntons.",
+   "pt": "Cuidado com os Dunton."
+  },
+  {
+   "i": 25,
+   "n": 181,
+   "som": "",
+   "en": "Buckner house always gives me a fair price on my goods.",
+   "pt": "A Buckner House sempre me paga um preço justo pela mercadoria."
+  },
+  {
+   "i": 26,
+   "n": 182,
+   "som": "",
+   "en": "Nice day today.",
+   "pt": "Dia bonito hoje."
+  },
+  {
+   "i": 27,
+   "n": 183,
+   "som": "",
+   "en": "You look like Sulik.",
+   "pt": "Você parece o Sulik."
+  },
+  {
+   "i": 28,
+   "n": 184,
+   "som": "",
+   "en": "I wonder where that idiot Torr has gone?",
+   "pt": "Pra onde será que foi aquele idiota do Torr?"
+  },
+  {
+   "i": 29,
+   "n": 185,
+   "som": "",
+   "en": "The big secret is - hey, what's this in my pocket?!?",
+   "pt": "O grande segredo é - ei, o que é isso no meu bolso?!?"
+  },
+  {
+   "i": 30,
+   "n": 186,
+   "som": "",
+   "en": "No rest for the poor.",
+   "pt": "Pobre não tem sossego."
+  },
+  {
+   "i": 31,
+   "n": 187,
+   "som": "",
+   "en": "My joints ache; weather must be changing.",
+   "pt": "Minhas juntas doem; o tempo deve estar mudando."
+  },
+  {
+   "i": 32,
+   "n": 188,
+   "som": "",
+   "en": "Wind's picking up a bit.",
+   "pt": "O vento tá apertando um pouco."
+  },
+  {
+   "i": 33,
+   "n": 190,
+   "som": "",
+   "en": "Nice to see you.",
+   "pt": "Bom te ver."
+  },
+  {
+   "i": 34,
+   "n": 191,
+   "som": "",
+   "en": "Any more like you at home?",
+   "pt": "Tem mais gente como você lá na sua terra?"
+  },
+  {
+   "i": 35,
+   "n": 192,
+   "som": "",
+   "en": "Hope you're enjoying Klamath.",
+   "pt": "Espero que esteja gostando de Klamath."
+  },
+  {
+   "i": 36,
+   "n": 193,
+   "som": "",
+   "en": "We could use a few more people of your caliber here.",
+   "pt": "A gente precisava de mais umas pessoas do seu nível por aqui."
+  },
+  {
+   "i": 37,
+   "n": 194,
+   "som": "",
+   "en": "What's up, friend?",
+   "pt": "E aí, amizade?"
+  },
+  {
+   "i": 38,
+   "n": 195,
+   "som": "",
+   "en": "Good fortune to you.",
+   "pt": "Boa sorte pra você."
+  },
+  {
+   "i": 39,
+   "n": 196,
+   "som": "",
+   "en": "If you need to buy anything, go to Buckner House.",
+   "pt": "Se precisar comprar alguma coisa, vai na Buckner House."
+  },
+  {
+   "i": 40,
+   "n": 197,
+   "som": "",
+   "en": "You're not like Sulik at all.",
+   "pt": "Você não é nada como o Sulik."
+  },
+  {
+   "i": 41,
+   "n": 198,
+   "som": "",
+   "en": "You're the most civilized tribal I've ever met.",
+   "pt": "Nunca conheci ninguém de tribo com modos tão civilizados."
+  },
+  {
+   "i": 42,
+   "n": 199,
+   "som": "",
+   "en": "Watch out for geckos that have changed color.",
+   "pt": "Cuidado com lagartixa que mudou de cor."
+  },
+  {
+   "i": 43,
+   "n": 200,
+   "som": "",
+   "en": "Hello, traveller.",
+   "pt": "Olá, viajante."
+  },
+  {
+   "i": 44,
+   "n": 201,
+   "som": "",
+   "en": "Glad to have you in Klamath.",
+   "pt": "Que bom ter você em Klamath."
+  },
+  {
+   "i": 45,
+   "n": 202,
+   "som": "",
+   "en": "Howdy, stranger.",
+   "pt": "E aí, visitante."
+  },
+  {
+   "i": 46,
+   "n": 203,
+   "som": "",
+   "en": "Watch out for those Duntons; they're dangerous.",
+   "pt": "Cuidado com aqueles Dunton; são perigosos."
+  },
+  {
+   "i": 47,
+   "n": 204,
+   "som": "",
+   "en": "Trapper Town sure has a lot of rats.",
+   "pt": "Trapper Town tem rato demais."
+  },
+  {
+   "i": 48,
+   "n": 1000,
+   "som": "",
+   "en": "Elder",
+   "pt": "Anciã"
+  },
+  {
+   "i": 49,
+   "n": 1001,
+   "som": "",
+   "en": "Founder",
+   "pt": "Fundador"
+  },
+  {
+   "i": 50,
+   "n": 1002,
+   "som": "",
+   "en": "Vault Dweller",
+   "pt": "Habitante do Refúgio"
+  },
+  {
+   "i": 51,
+   "n": 1003,
+   "som": "",
+   "en": "Arroyo",
+   "pt": "Arroyo"
+  },
+  {
+   "i": 52,
+   "n": 1004,
+   "som": "",
+   "en": "Klamath",
+   "pt": "Klamath"
+  },
+  {
+   "i": 53,
+   "n": 1005,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 54,
+   "n": 1006,
+   "som": "",
+   "en": "Chosen One",
+   "pt": "Alma Escolhida"
+  },
+  {
+   "i": 55,
+   "n": 1007,
+   "som": "",
+   "en": "Shaman",
+   "pt": "Xamã"
+  },
+  {
+   "i": 56,
+   "n": 1008,
+   "som": "",
+   "en": "Hakunin",
+   "pt": "Hakunin"
+  },
+  {
+   "i": 57,
+   "n": 1009,
+   "som": "",
+   "en": "Healing Powder",
+   "pt": "Pó curativo"
+  },
+  {
+   "i": 58,
+   "n": 1010,
+   "som": "",
+   "en": "Bridge",
+   "pt": "Ponte"
+  },
+  {
+   "i": 59,
+   "n": 1011,
+   "som": "",
+   "en": "Mynoc",
+   "pt": "Mynoc"
+  },
+  {
+   "i": 60,
+   "n": 1100,
+   "som": "",
+   "en": "The Elder is your mother and our leader.",
+   "pt": "A Anciã é sua mãe e nossa líder."
+  },
+  {
+   "i": 61,
+   "n": 1101,
+   "som": "",
+   "en": "Our great ancestor who gave us knowledge.",
+   "pt": "Nosso grande ancestral, que nos deu o conhecimento."
+  },
+  {
+   "i": 62,
+   "n": 1102,
+   "som": "",
+   "en": "The first to fight and win over chaos.",
+   "pt": "O primeiro a lutar e a vencer o caos."
+  },
+  {
+   "i": 63,
+   "n": 1103,
+   "som": "",
+   "en": "That would be our beautiful village.",
+   "pt": "Seria a nossa bela aldeia."
+  },
+  {
+   "i": 64,
+   "n": 1104,
+   "som": "",
+   "en": "That’s trading outpost a few days east of here.",
+   "pt": "É um posto de comércio a uns dias de viagem a leste daqui."
+  },
+  {
+   "i": 65,
+   "n": 1105,
+   "som": "",
+   "en": "The Vault is heaven.",
+   "pt": "O Refúgio é o paraíso."
+  },
+  {
+   "i": 66,
+   "n": 1106,
+   "som": "",
+   "en": "You are the Chosen One.",
+   "pt": "Você é a Alma Escolhida."
+  },
+  {
+   "i": 67,
+   "n": 1107,
+   "som": "",
+   "en": "He heals us with his herbs and magic. He is in the north part\r\n of our village.",
+   "pt": "Ele nos cura com suas ervas e magia. Fica na parte norte da aldeia."
+  },
+  {
+   "i": 68,
+   "n": 1108,
+   "som": "",
+   "en": "He heals us with his herbs and magic. He is in the north part\r\n of our village.",
+   "pt": "Ele nos cura com suas ervas e magia. Fica na parte norte da aldeia."
+  },
+  {
+   "i": 69,
+   "n": 1109,
+   "som": "",
+   "en": "It is a magic powder which will heal you, but will make you\r\n sleepy.",
+   "pt": "É um pó mágico que cura, mas dá sono."
+  },
+  {
+   "i": 70,
+   "n": 1110,
+   "som": "",
+   "en": "The Great Bridge exits our village in the south.",
+   "pt": "A Grande Ponte é a saída sul da nossa aldeia."
+  },
+  {
+   "i": 71,
+   "n": 1111,
+   "som": "",
+   "en": "He guards the bridge leading into our village.",
+   "pt": "Ele guarda a ponte que leva à nossa aldeia."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/KCGNRATR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "It looks like a generator.",
+   "pt": "Parece um gerador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "This generator probably powers the elevator.",
+   "pt": "Este gerador provavelmente alimenta o elevador."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "The generator needs repairs first.",
+   "pt": "O gerador precisa de reparos primeiro."
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": "The generator is already running.",
+   "pt": "O gerador já está funcionando."
+  },
+  {
+   "i": 4,
+   "n": 202,
+   "som": "",
+   "en": "You shutdown the generator.",
+   "pt": "Você desliga o gerador."
+  },
+  {
+   "i": 5,
+   "n": 300,
+   "som": "",
+   "en": "That skill is useless on a generator.",
+   "pt": "Essa habilidade não serve pra um gerador."
+  },
+  {
+   "i": 6,
+   "n": 400,
+   "som": "",
+   "en": "You repair the generator and start it up.",
+   "pt": "Você conserta o gerador e o liga."
+  },
+  {
+   "i": 7,
+   "n": 401,
+   "som": "",
+   "en": "You failed to repair the generator.",
+   "pt": "Você não conseguiu consertar o gerador."
+  }
+ ]
+}

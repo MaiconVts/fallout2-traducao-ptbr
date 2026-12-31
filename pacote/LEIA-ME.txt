@@ -1,0 +1,29 @@
+FALLOUT 2 EM PORTUGUÊS DO BRASIL: TRADUÇÃO E DUBLAGEM
+=====================================================
+
+INSTALAR
+1. Tenha esta pasta inteira (este arquivo, os instaladores e a pasta DATA) no computador.
+2. Windows: dois cliques em INSTALAR.bat.
+   Linux ou macOS: num terminal aberto nesta pasta, rode   bash instalar.sh
+3. Abra o jogo normalmente.
+
+O instalador procura o jogo sozinho (Steam, GOG, Wine/Proton, Heroic, Lutris, CrossOver e
+fallout2-ce). Se não encontrar, ou se encontrar mais de um, ele pergunta. Para indicar a pasta:
+   INSTALAR.bat -Jogo "C:\caminho\do\Fallout 2"
+   bash instalar.sh --jogo "/caminho/do/Fallout 2"
+
+O QUE MUDA NA PASTA DO JOGO
+- backup-ptbr: cópia do fallout2.cfg e dos arquivos do jogo que foram substituídos;
+- data: recebe os arquivos da tradução (nada dentro do master.dat ou do critter.dat é alterado);
+- ptbr-instalados.txt: lista de tudo o que foi copiado;
+- fallout2.cfg: language=english passa a language=portuguese.
+
+DESINSTALAR
+Windows: dois cliques em DESINSTALAR.bat.   Linux ou macOS:   bash desinstalar.sh
+O jogo volta exatamente ao que era antes da instalação.
+
+Trocar o idioma de volta para english no fallout2.cfg devolve só o texto ao inglês; as vozes,
+os vídeos e as telas continuam em português. Para voltar ao original, use o desinstalador.
+
+Projeto de fã, sem fins lucrativos. Fallout pertence à Bethesda Softworks; é preciso ter o jogo
+original. Tradução e dublagem sob a licença CC BY-NC-SA 4.0; instaladores sob a licença MIT.

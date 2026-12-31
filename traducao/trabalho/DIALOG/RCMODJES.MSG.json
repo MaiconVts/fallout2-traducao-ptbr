@@ -1,0 +1,992 @@
+{
+ "arquivo": "DIALOG/RCMODJES.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Madame Modjeska.",
+   "pt": "Você vê Madame Modjeska."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Madame Modjeska.",
+   "pt": "Você vê Madame Modjeska."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "I want to be alone.",
+   "pt": "Eu quero ficar a sós."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Please just go away.",
+   "pt": "Por favor, vá embora."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Don't bother me.",
+   "pt": "Não me incomode."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Please leave me.",
+   "pt": "Por favor, me deixe."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I have no tolerance for the simple.",
+   "pt": "Não tenho a menor tolerância com os simplórios."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Most of the rabble are just working to get enough Jet. They need something to take their minds\r\n off this place.",
+   "pt": "A maior parte da ralé só trabalha pra conseguir Jet suficiente. Precisam de alguma coisa pra tirar a cabeça deste lugar."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Jet? What's Jet?",
+   "pt": "Jet? O que é Jet?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I see. Goodbye.",
+   "pt": "Entendo. Adeus."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Jet does have its uses. It tends to make one care somewhat less about the surrounding squalor.",
+   "pt": "O Jet tem lá as suas utilidades. Costuma fazer a gente se importar um pouco menos com a sordidez ao redor."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Jet? What's Jet?",
+   "pt": "Jet? O que é Jet?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I see. Goodbye.",
+   "pt": "Entendo. Adeus."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Jet is so expensive lately. It's just criminal. Speaking of which…I hear that our cherished\r\n Mayor Ascorti is working to get us more Jet. Always a champion of the masses, that man is.",
+   "pt": "O Jet anda tão caro ultimamente. É um verdadeiro crime. Falando nisso... ouvi dizer que o nosso querido Prefeito Ascorti está trabalhando pra nos conseguir mais Jet. Sempre um paladino das massas, aquele homem."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Mayor Asctorti? Who is that exactly?",
+   "pt": "Prefeito Ascorti? Quem é esse, exatamente?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Jet? What's Jet?",
+   "pt": "Jet? O que é Jet?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I see. Goodbye.",
+   "pt": "Entendo. Adeus."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Seems like everyone's sick. That last batch of Jet had everyone swearing off the stuff. My\r\n guess is that they'll be back on Jet soon enough, though.",
+   "pt": "Parece que todo mundo está doente. Aquele último lote de Jet fez todo mundo jurar largar a coisa. Meu palpite é que logo, logo voltam pro Jet, porém."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Jet? What's Jet?",
+   "pt": "Jet? O que é Jet?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I see. Goodbye.",
+   "pt": "Entendo. Adeus."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Looks like I was wrong. Most of the people who were real Jet pilots have sworn off the stuff.\r\n After that last bad batch, most of us can't so much as smell the stuff without getting sick to our\r\n stomachs.",
+   "pt": "Parece que me enganei. A maioria das pessoas que eram verdadeiros pilotos de Jet jurou largar a coisa. Depois daquele último lote ruim, a maioria de nós não consegue nem sentir o cheiro sem ficar de estômago embrulhado."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Jet? What's Jet?",
+   "pt": "Jet? O que é Jet?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "I see. Goodbye.",
+   "pt": "Entendo. Adeus."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I am…Madame Modjeska. What do you wish of me?",
+   "pt": "Eu sou... Madame Modjeska. O que você deseja de mim?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Hello there. What can I help you with?",
+   "pt": "Olá. Em que posso ajudar?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I don't have time to waste. What do you want of Madame Modjeska?",
+   "pt": "Não tenho tempo a perder. O que você quer da Madame Modjeska?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I can hardly be bothered with this now. What do you want?",
+   "pt": "Mal posso me incomodar com isso agora. O que você quer?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Madame Modjeska feels indisposed today. What do you want of her?",
+   "pt": "Madame Modjeska está indisposta hoje. O que você quer dela?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "My head feels as though it must surely split in twain. What do you want of me?",
+   "pt": "Minha cabeça parece que vai se partir em duas. O que você quer de mim?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "I'm Madame Modjeska. One time Jet user, amongst other things. Now I only dabble in other things.\r\n I find that Jet no longer agrees with me.",
+   "pt": "Eu sou Madame Modjeska. Antiga usuária de Jet, entre outras coisas. Hoje só me aventuro em outras coisas. Descobri que o Jet já não me cai bem."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What can the Madame do for you?",
+   "pt": "O que a Madame pode fazer por você?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "What do you do here Madame Modjeska?",
+   "pt": "O que você faz aqui, Madame Modjeska?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Looks as though a lot of people here are chem-users. What's going on in town lately?",
+   "pt": "Parece que muita gente aqui usa narco. O que anda acontecendo na cidade?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Hear any interesting rumors?",
+   "pt": "Ouviu algum boato interessante?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Why do they call you Madame Modjeska?",
+   "pt": "Por que chamam você de Madame Modjeska?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "What's the matter with you?",
+   "pt": "O que há com você?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "What happened to you?",
+   "pt": "O que aconteceu com você?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Lately, I don't do much at all. I used to run part of Lou's operation at the Malamute Saloon -\r\n but we had a falling out, so I quit.",
+   "pt": "Ultimamente não faço quase nada. Eu cuidava de parte do negócio da Lou no Saloon Malamute - mas tivemos um desentendimento, então larguei."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Let me ask you something else, then.",
+   "pt": "Deixe eu perguntar outra coisa, então."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I understand. Well, that's all I needed to know. Goodbye.",
+   "pt": "Entendo. Bom, é só o que eu precisava saber. Adeus."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "All I hear about are politics. That always seems to be the big stir in discussion.",
+   "pt": "Só ouço falar de política. Parece ser sempre o grande assunto das conversas."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Politics? What do you mean?",
+   "pt": "Política? Como assim?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Of course. Let me ask you about something else.",
+   "pt": "Claro. Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Well, that's all I needed to know. Goodbye.",
+   "pt": "Bom, é só o que eu precisava saber. Adeus."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I used to work in the Malamute Saloon. As part of that job, people called me Madame. The name\r\n just stuck, even though I don't work there any more.",
+   "pt": "Eu trabalhava no Saloon Malamute. Como parte do serviço, o povo me chamava de Madame. O nome pegou, mesmo eu não trabalhando mais lá."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Where do you work now?",
+   "pt": "Onde você trabalha agora?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Uh, not really. Let me ask you something else.",
+   "pt": "Ahn, não muito. Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "I think that's all I need to know. Goodbye.",
+   "pt": "Acho que é tudo o que preciso saber. Adeus."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "I flew a bit of Jet a few days back and it made me feel quite unwell. Must have been a tainted\r\n batch. I 'm not eager to try that again. Oh well, back to the bottle, I suppose.",
+   "pt": "Voei um pouco de Jet uns dias atrás e me senti bem mal. Deve ter sido um lote contaminado. Não estou com vontade de tentar aquilo de novo. Enfim, de volta à garrafa, suponho."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Sounds bad. Let me ask you something else, then.",
+   "pt": "Parece ruim. Deixe eu perguntar outra coisa, então."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I understand. Well, that's all I needed to know. Goodbye.",
+   "pt": "Entendo. Bom, é só o que eu precisava saber. Adeus."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I feel better than I look. Not by much, but enough.",
+   "pt": "Me sinto melhor do que pareço. Não muito, mas o suficiente."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "What do you mean? What happened?",
+   "pt": "Como assim? O que aconteceu?"
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Have you ever seen a greased brahmin contest?",
+   "pt": "Você já viu uma disputa de brahmin engraxada?"
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Sure I have. Uh, plenty of times. Let me ask you something else.",
+   "pt": "Claro que já. Ahn, muitas vezes. Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Nope, never heard of anything like that. Tell me about them.",
+   "pt": "Não, nunca ouvi falar de nada assim. Me conte sobre isso."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I don't know what that has to do with local politics, and I don't think I want to know. Goodbye.",
+   "pt": "Não sei o que isso tem a ver com a política local, e acho que não quero saber. Adeus."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "After that last tainted batch of Jet, I've sworn off the stuff. Maybe when I feel better I'll\r\n get drunk instead. (she laughs)",
+   "pt": "Depois daquele último lote contaminado de Jet, jurei largar a coisa. Quem sabe quando me sentir melhor eu tome um porre em vez disso. (ela ri)"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Well, good for you, I guess. Let me ask you something.",
+   "pt": "Bom, que bom pra você, acho. Deixe eu perguntar uma coisa."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Interesting. Well, I'll leave you to your recovery. Goodbye.",
+   "pt": "Interessante. Bom, vou deixar você se recuperar. Adeus."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "What they do is grease up a brahmin calf, and then everyone in the crowd tries to catch the\r\n calf. If you can't catch it yourself, you make damn sure nobody else can, either.",
+   "pt": "O que fazem é engraxar um bezerro brahmin, e aí todo mundo na multidão tenta pegar o bezerro. Se você não consegue pegar, garante de todo jeito que ninguém mais consiga."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I don't see what that has to do with politics.",
+   "pt": "Não vejo o que isso tem a ver com política."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Yeah, sure. I've heard enough, Madame Modjeska. Goodbye.",
+   "pt": "É, claro. Já ouvi o bastante, Madame Modjeska. Adeus."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "In this game, Redding is the greased brahmin - and a golden one at that. New Reno, the New\r\n California Republic, and Vault City are all trying to catch us...or at least keep the others from\r\n catching us.",
+   "pt": "Neste jogo, Redding é o brahmin engraxado - e um de ouro, ainda por cima. New Reno, a Nova República da Califórnia e Vault City estão todas tentando nos agarrar... ou pelo menos impedir as outras de nos agarrar."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "That's nice. Well, I better be going, Madame. Thanks for the insight. Goodbye.",
+   "pt": "Que bacana. Bom, melhor eu ir andando, Madame. Valeu pelo esclarecimento. Adeus."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Here in Redding we mine gold. Then we ship it to New Reno, the NCR, and Vault City in return for\r\n goods. Each of those places would like to have the gold - and the trade - all to themselves.",
+   "pt": "Aqui em Redding mineramos ouro. Depois mandamos pra New Reno, pra NRC e pra Vault City em troca de mercadorias. Cada um desses lugares adoraria ficar com o ouro - e com o comércio - todinho só pra si."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Why don't they just attack you and take it, then?",
+   "pt": "Então por que simplesmente não atacam e tomam de vocês?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Who wouldn't? I think I'll try to find some of that gold myself. Thanks, and goodbye.",
+   "pt": "E quem não ia querer? Acho que vou tentar achar um pouco desse ouro. Valeu, e adeus."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "We're big enough, and far enough away, to make a take-over expensive as well as dangerous. Much\r\n more efficient to have us join willingly.",
+   "pt": "Somos grandes o bastante, e distantes o bastante, pra tornar uma tomada tão cara quanto perigosa. É muito mais eficiente fazer a gente se juntar de boa vontade."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "That makes sense. Thanks for clueing me in. Goodbye.",
+   "pt": "Faz sentido. Valeu por me explicar. Adeus."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "The three powers are trying to get Redding to choose which side to ally themselves with. They've\r\n all got powerful allies in town, and it looks like things are coming to a head. Soon, Redding's going to\r\n have to make a choice.",
+   "pt": "As três potências estão tentando fazer Redding escolher com que lado se aliar. Todas têm aliados poderosos na cidade, e parece que as coisas vão chegar ao ponto. Logo Redding vai ter que fazer uma escolha."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "A choice?",
+   "pt": "Uma escolha?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Who's working for whom?",
+   "pt": "Quem trabalha pra quem?"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Money. Hmm. Well I've got to be going. Goodbye.",
+   "pt": "Dinheiro. Hmm. Bom, preciso ir. Adeus."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "The grease on this Brahmin calf is getting a bit thin. Soon, one of the powers is going to have\r\n to make a major play to take Redding before the others do. When that happens, people are going to get\r\n hurt. A lot of people.",
+   "pt": "A graxa deste bezerro brahmin está ficando meio fina. Logo uma das potências vai ter que fazer uma jogada grande pra tomar Redding antes que as outras o façam. Quando isso acontecer, vai ter gente machucada. Muita gente."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Who's working for whom?",
+   "pt": "Quem trabalha pra quem?"
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Why are people going to get hurt?",
+   "pt": "Por que vai ter gente machucada?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Thanks for the info. Goodbye.",
+   "pt": "Valeu pela informação. Adeus."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I'm not altogether sure, but I think the lineup's like this: Dan McGrew's all for New Reno,\r\n Marge LeBarge's for the NCR, Doc Johnson's for Vault City, and I don't know yet who Mayor Ascorti's for.",
+   "pt": "Não tenho certeza absoluta, mas acho que a escalação é assim: Dan McGrew é todo de New Reno, Marge LeBarge é da NRC, Doc Johnson é de Vault City, e ainda não sei de quem é o Prefeito Ascorti."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "How can those people help a takeover?",
+   "pt": "Como essas pessoas podem ajudar numa tomada?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Who's Marge LeBarge?",
+   "pt": "Quem é Marge LeBarge?"
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Who's Dan McGrew?",
+   "pt": "Quem é Dan McGrew?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Who's Doc Johnson?",
+   "pt": "Quem é o Doc Johnson?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "Who's Mayor Ascorti?",
+   "pt": "Quem é o Prefeito Ascorti?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Thanks for the info. Goodbye.",
+   "pt": "Valeu pela informação. Adeus."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "People are going to get hurt because this kind of change doesn't come easy. Those that think\r\n they're not going to get the prize get it in their mind to not let anyone else get it, either. The\r\n only way to avoid that is if we decide to go with one of the powers and make a quick alliance before\r\n the others catch on.",
+   "pt": "Vai ter gente machucada porque esse tipo de mudança não vem fácil. Quem acha que não vai levar o prêmio mete na cabeça não deixar ninguém mais levar também. O único jeito de evitar isso é a gente decidir ir com uma das potências e fazer uma aliança rápida antes que as outras percebam."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "What do you think will happen?",
+   "pt": "O que você acha que vai acontecer?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "I see. Thanks. Goodbye.",
+   "pt": "Entendo. Valeu. Adeus."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "I think that the folks here will follow Mayor Ascorti's lead. He's a crook, but people trust\r\n that. He'll go with whoever's strongest. You see, whatever's good for Ascorti is also going to be good\r\n for Redding. I think he just hasn't figured out who's closest to being on top yet. But he's got to\r\n choose soon.",
+   "pt": "Acho que o povo aqui vai seguir o Prefeito Ascorti. Ele é um vigarista, mas o povo confia nisso. Ele vai com quem for mais forte. Sabe, o que for bom pro Ascorti também vai ser bom pra Redding. Só acho que ele ainda não descobriu quem está mais perto de ficar por cima. Mas vai ter que escolher logo."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Let me ask you about something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Thanks for letting me know what's going on here. Goodbye.",
+   "pt": "Valeu por me contar o que está acontecendo aqui. Adeus."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Marge LeBarge is the owner of the Kokoweef Mine. It and the Morningstar Mine are the only two\r\n working mines left in Redding. I think that Marge's more of an NCR type. I don't think she likes their\r\n prudishness, but she recognizes power when she sees it.",
+   "pt": "Marge LeBarge é a dona da Mina Kokoweef. Ela e a Mina Morningstar são as duas únicas minas ainda em funcionamento em Redding. Acho que a Marge é mais do tipo NRC. Não acho que ela goste do moralismo deles, mas reconhece o poder quando vê."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "Who's Dan McGrew?",
+   "pt": "Quem é Dan McGrew?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Who's Doc Johnson?",
+   "pt": "Quem é o Doc Johnson?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Who's Mayor Ascorti?",
+   "pt": "Quem é o Prefeito Ascorti?"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "How can these people help a takeover?",
+   "pt": "Como essas pessoas podem ajudar numa tomada?"
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "Thanks for the info. Goodbye.",
+   "pt": "Valeu pela informação. Adeus."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Dangerous Dan McGrew, ah, yes. He's the owner of the Morningstar Mine. It and the Kokoweef Mine\r\n are the only two working mines left in Redding. I think Dan is leaning more towards New Reno, if I had\r\n to guess. He likes his miners doped up and happy.",
+   "pt": "Dangerous Dan McGrew, ah, sim. Ele é o dono da Mina Morningstar. Ela e a Mina Kokoweef são as duas únicas minas ainda em funcionamento em Redding. Acho que o Dan está mais inclinado pra New Reno, se tivesse que adivinhar. Ele gosta dos mineiros dele dopados e felizes."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Who's Marge LeBarge?",
+   "pt": "Quem é Marge LeBarge?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Who's Doc Johnson?",
+   "pt": "Quem é o Doc Johnson?"
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Who's Mayor Ascorti?",
+   "pt": "Quem é o Prefeito Ascorti?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "How can these people help a takeover?",
+   "pt": "Como essas pessoas podem ajudar numa tomada?"
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Thanks for the info. Goodbye.",
+   "pt": "Valeu pela informação. Adeus."
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "Ascorti's the Mayor. He runs Ascorti's Ace downtown. He takes care of buying and selling a lot\r\n of stuff. He's right in the middle of all kinds o' thangs.",
+   "pt": "O Ascorti é o Prefeito. Ele toca o Ascorti's Ace no centro. Cuida de comprar e vender um monte de coisa. Tá bem no meio de tudo quanto é rolo."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Ascorti's the Mayor of Redding. But I don't rightly know where he is. Haven't seen him around\r\n for a stretch.",
+   "pt": "O Ascorti é o Prefeito de Redding. Mas não sei direito onde ele tá. Faz um tempo que num vejo ele."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Let me ask you about something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "I think I've listened to you long enough. Goodbye.",
+   "pt": "Acho que já ouvi você o bastante. Adeus."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Jet is a wonderful chem that helps me to take the edge of this miserable existence, darling.",
+   "pt": "Jet é um narco maravilhoso que me ajuda a amenizar esta existência miserável, meu bem."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Interesting. Thanks and goodbye.",
+   "pt": "Interessante. Valeu e adeus."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Jet's a chem that helps me to feel truly alive. I'm a real sky-pilot with Jet.",
+   "pt": "Jet é um narco que me ajuda a me sentir com vida de verdade. Sou uma verdadeira piloto dos céus com Jet."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Interesting. Thanks, and goodbye.",
+   "pt": "Interessante. Valeu, e adeus."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Mmmm, I'll tell you what Jet is. It's delicious, that's what it is. Jet has something for\r\n everybody.",
+   "pt": "Mmmm, vou te contar o que é Jet. É uma delícia, é isso que é. Jet tem um pouco de tudo pra todo mundo."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Interesting. Thanks, and goodbye.",
+   "pt": "Interessante. Valeu, e adeus."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Jet used to be the thing. Now it's turning my guts around and around like a worn-out washing\r\n machine. I wouldn't recommend any of the current batch. This Jet has run out of fuel and crashed,\r\n darling.",
+   "pt": "Jet era o que havia. Agora fica revirando as minhas tripas como uma máquina de lavar velha e gasta. Não recomendo nada do lote atual. Esse Jet ficou sem combustível e caiu, meu bem."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Sure, sorry. Let me ask you something else.",
+   "pt": "Claro, foi mal. Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Interesting. Thanks, and goodbye.",
+   "pt": "Interessante. Valeu, e adeus."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Something was desperately wrong with the last batch of Jet that went through town. It crashed\r\n and burned on take-off. I think I'm through flying. Now, drinking - there's something that you can\r\n depend on.",
+   "pt": "Alguma coisa estava terrivelmente errada com o último lote de Jet que passou pela cidade. Caiu e pegou fogo na decolagem. Acho que parei de voar. Já beber - isso sim é uma coisa em que dá pra confiar."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixe eu perguntar outra coisa."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Interesting. Thanks, and goodbye.",
+   "pt": "Interessante. Valeu, e adeus."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "Painless Doc Johnson's sort of a mystery man. I don't know where he came from, but he's a real\r\n M.D., all right. Only place he'd get training like that is Vault City. I'm betting he's been planted\r\n here to further their interests. He must've pissed off someone there to get the assignment, though;\r\n those VC'ers don't like the outside much.",
+   "pt": "O Doutor Sem-Dor Johnson é uma espécie de homem misterioso. Não sei de onde veio, mas é médico de verdade, com certeza. O único lugar onde ele conseguiria uma formação dessas é Vault City. Aposto que foi plantado aqui pra promover os interesses deles. Deve ter irritado alguém lá pra receber a missão, porém; o pessoal de Vault City não gosta muito do lado de fora."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Who's Marge LeBarge?",
+   "pt": "Quem é Marge LeBarge?"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Who's Dan McGrew?",
+   "pt": "Quem é Dan McGrew?"
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Who's Mayor Ascorti?",
+   "pt": "Quem é o Prefeito Ascorti?"
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "How can these people help a takeover?",
+   "pt": "Como essas pessoas podem ajudar numa tomada?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Thanks for the info. Goodbye.",
+   "pt": "Valeu pela informação. Adeus."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "The Mayor's a man that knows how to play both sides while he's stealing the middle. He's got a\r\n few scruples left, but mostly he'll do what's right for Redding in order to keep his own interests safe.",
+   "pt": "O Prefeito é um homem que sabe jogar dos dois lados enquanto rouba o meio. Ainda tem uns escrúpulos, mas no geral vai fazer o que é certo pra Redding pra proteger os próprios interesses."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Who's Marge LeBarge?",
+   "pt": "Quem é Marge LeBarge?"
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Who's Dan McGrew?",
+   "pt": "Quem é Dan McGrew?"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Who's Doc Johnson?",
+   "pt": "Quem é o Doc Johnson?"
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "How can these people help a takeover?",
+   "pt": "Como essas pessoas podem ajudar numa tomada?"
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Thanks for the info. Goodbye.",
+   "pt": "Valeu pela informação. Adeus."
+  }
+ ]
+}

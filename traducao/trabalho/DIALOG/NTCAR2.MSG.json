@@ -1,0 +1,61 @@
+{
+ "arquivo": "DIALOG/NTCAR2.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "I parked my car right here!",
+   "pt": "Eu estacionei meu carro bem aqui!"
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "As you pass closer to where the car was parked, you notice faint skid marks\r\n leading off to the north.",
+   "pt": "Ao passar mais perto de onde o carro estava estacionado, você nota leves marcas de derrapagem seguindo para o norte."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see skid marks leading off to the north.",
+   "pt": "Você vê marcas de derrapagem seguindo para o norte."
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "You see car tracks!",
+   "pt": "Você vê marcas de carro!"
+  },
+  {
+   "i": 4,
+   "n": 153,
+   "som": "",
+   "en": "(Follow trax!)",
+   "pt": "(Seguir rastro!)"
+  },
+  {
+   "i": 5,
+   "n": 154,
+   "som": "",
+   "en": "(No follow trax.)",
+   "pt": "(Não seguir rastro.)"
+  },
+  {
+   "i": 6,
+   "n": 155,
+   "som": "",
+   "en": "(Follow the car tracks.)",
+   "pt": "(Seguir as marcas do carro.)"
+  },
+  {
+   "i": 7,
+   "n": 156,
+   "som": "",
+   "en": "(Ignore them.)",
+   "pt": "(Ignorar as marcas.)"
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+#
+# Messages for Prototypes
+#
+# strings
+#
+{10}{}{<Nenhum>}
+
+#
+# Material Types
+#
+{100}{}{Vidro}
+{101}{}{Metal}
+{102}{}{Plástico}
+{103}{}{Madeira}
+{104}{}{Terra}
+{105}{}{Pedra}
+{106}{}{Cimento}
+{107}{}{Couro}
+
+#
+# Item Types
+#
+{150}{}{Armadura}
+{151}{}{Recipiente}
+{152}{}{Droga}
+{153}{}{Arma}
+{154}{}{Munição}
+{155}{}{Item Diverso}
+{156}{}{Chave}
+
+#
+# Scenery Types
+#
+{200}{}{Portal}
+{201}{}{Escada}
+{202}{}{Elevador}
+{203}{}{Base da Escada de Mão}
+{204}{}{Topo da Escada de Mão}
+{205}{}{Cenário Genérico}
+
+#
+# Damage Code Types
+#
+{250}{}{dano_normal}
+{251}{}{laser}
+{252}{}{fogo}
+{253}{}{plasma}
+{254}{}{elétrico}
+{255}{}{pem}
+{256}{}{explosão}
+
+#
+# Caliber Types for weapons
+#
+{300}{}{Nenhuma}
+{301}{}{Foguete}
+{302}{}{Combustível de Lança-Chamas}
+{303}{}{Célula de Energia C}
+{304}{}{Célula de Energia D}
+{305}{}{.223}
+{306}{}{5mm}
+{307}{}{.40}
+{308}{}{10mm}
+{309}{}{.44}
+{310}{}{14mm}
+{311}{}{Calibre 12}
+{312}{}{9mm}
+{313}{}{Chumbinho}
+{314}{}{.45}
+{315}{}{2mm}
+{316}{}{4,7mm sem estojo}
+{317}{}{Agulha HN}
+{318}{}{7,62mm}
+
+#
+# Race Types
+#
+{350}{}{Caucasiano}
+{351}{}{Africano}
+
+#
+# Body Types
+#
+{400}{}{Bípede}
+{401}{}{Quadrúpede}
+{402}{}{Robótico}
+#
+# Kill Types names
+#
+# Note: These were moved to 1450+ to handle new ones!
+{450}{}{Homens}
+{451}{}{Mulheres}
+{452}{}{Crianças}
+{453}{}{Supermutantes}
+{454}{}{Necróticos}
+{455}{}{Brahmin}
+{456}{}{Escorpiões Radioativos}
+{457}{}{Ratos}
+{458}{}{Flutuadores}
+{459}{}{Centauros}
+{460}{}{Robôs}
+{461}{}{Cães}
+{462}{}{Manti}
+{463}{}{Destroçadores}
+{464}{}{Planta}
+#{465}{}{}
+#
+# Kill type info descriptions
+#
+{465}{}{Esta linha mostra o número de humanos do sexo masculino que você matou ao longo das suas aventuras.}
+{466}{}{Esta linha mostra o número de humanos do sexo feminino que você matou ao longo das suas aventuras.}
+{467}{}{Esta linha mostra o número de crianças humanas que você matou ao longo das suas aventuras. Que baixeza.}
+{468}{}{O número de Supermutantes que você abateu ao longo das suas aventuras.}
+{469}{}{Esta linha mostra o número de mutantes necróticos, homens e mulheres, que você matou ao longo das suas aventuras.}
+{470}{}{Esta linha mostra o número de brahmin (vacas mutantes) que você retalhou nas suas viagens.}
+{471}{}{O número de Escorpiões Radioativos mutantes que você mandou desta para melhor na sua aventura.}
+{472}{}{O número de ratos que você matou. Inclui todos os membros da família dos ratos.}
+{473}{}{Este é o número de Flutuadores mutantes que você mandou desta para melhor.}
+{474}{}{Sua contagem de Centauros mutantes mortos.}
+{475}{}{Este é o número de robôs que você destruiu ou desmontou.}
+{476}{}{O total de cães que você mandou para o grande canil do céu.}
+{477}{}{Esta linha mostra o total de Manti mortos, os grandes insetos mutantes parecidos com louva-a-deus, que você esmagou até agora.}
+{478}{}{Esta linha mostra que você abateu o Destroçador e qualquer cria dele.}
+{479}{}{O número de plantas cuja busca pela luz do sol você encerrou.}
+
+#
+# Use text
+#
+{480}{}{Você vê: %s.}
+
+#
+# Use Container text
+#
+{485}{}{Você revista: %s.}
+{486}{}{Você fecha: %s.}
+{487}{}{Está trancado.} # new
+
+#
+# Look text
+#
+{490}{}{Você vê: %s.}
+{491}{}{Você vê um corpo: %s.}
+{492}{}{Você vê os restos de: %s.}
+{493}{}{Você não vê nada fora do comum.}
+
+#
+# Examine text
+#
+{500}{}{Sem vida}
+{501}{}{À beira da morte}
+{502}{}{Com ferimentos graves}
+{503}{}{Com ferimentos}
+{504}{}{Sem ferimentos}
+
+#
+# Examine text messages
+#
+{510}{}{Mod. CA: %d}
+{511}{}{Mod. RD: %d}
+{512}{}{Mod. Dano: %d/%d}
+{518}{}{Seu estado: %s }
+{519}{}{%s %s }
+{520}{}{Seu estado: %s.}
+{521}{}{%s %s.}
+{522}{}{Estado dele: %s }
+{523}{}{Estado dela: %s }
+{524}{}{Estado: %s }
+# (note: hps are short for hit-points)
+{525}{}{%s tem %d/%d PV.}
+# (note: this is for guns that have ammo)
+{526}{}{Tem %d/%d disparos de %s.}
+{530}{}{e tem membros aleijados.}  # These append to lines 500-504
+{531}{}{mas tem membros aleijados.}
+{532}{}{e tem membros aleijados.}
+{533}{}{mas tem membros aleijados.}
+# (note: hps are short for hit-points)
+{535}{}{Ele tem %d/%d PV}
+{536}{}{Ela tem %d/%d PV}
+{537}{}{Tem %d/%d PV}
+{540}{}{Pesa %d libras.}
+{541}{}{Pesa %d libra.}
+{544}{}{, }
+{545}{}{.}
+{546}{}{ e empunha: %s.}
+{547}{}{ e empunha: %s, com %d/%d disparos de %s.}
+{548}{}{O carro não parece estar funcionando agora.}
+{549}{}{O carro está com %d%% de carga.}
+
+#
+# Examine text error messages
+#
+{550}{}{\nErro: lookup_val fora do intervalo!}
+{551}{}{\nErro: obj_examine: proto_ptr falhou!}
+
+#
+# Use text messages
+#
+{580}{}{Você usa: %s.}
+{581}{}{Você usa: %s em %s.}
+{582}{}{Isso não faz nada.}
+{583}{}{Para sua tristeza, você percebe que já não há vida ali.}
+{584}{}{Ao se abaixar, você percebe que já não há vida ali.}
+{585}{}{Ai, tarde demais.} # This is relating to a critter being dead.
+{586}{}{Isso não funciona com mortos.}
+{587}{}{Você acende a cápsula sinalizadora.}
+{588}{}{A cápsula sinalizadora já está acesa.}
+{589}{}{Você ajusta o temporizador.}
+{590}{}{O temporizador já está contando!}
+{595}{}{Você carrega mais energia no carro.}
+{596}{}{O carro já está com carga total.}
+{597}{}{A passagem parece estar bloqueada.}
+
+#
+# Experience-Point messages
+#
+{620}{}{Você ganha %d pontos de experiência por matar: %s.}
+{621}{}{%s você ganha %d pontos de exp.}
+{622}{}{Por derrotar os inimigos, }  # 622-626 prepend to line 621
+{623}{}{Por abater os adversários, }
+{624}{}{Com a vitória no combate, }
+{625}{}{Por esmagar os inimigos, }
+{626}{}{Por destruir os inimigos sem levar um arranhão, }
+
+#
+# Dialog messages
+#
+{650}{}{[Pronto]}
+{651}{}{[Mais]}
+{652}{}{Mais}
+{653}{}{[Voltar]}
+{654}{}{Voltar}     # changed number from 653
+{655}{}{Continuar}    # new
+{656}{}{Hã...}   # new
+{660}{}{Não dá para ver aí.}
+{661}{}{Longe demais.}
+{670}{}{Tá bom.}    # F2: Used in PM: CombatAI settings
+{671}{}{Claro.}    # F2: Used in PM: CombatAI settings
+{672}{}{Como quiser.}       # F2: Used in PM: CombatAI settings
+{673}{}{Você é quem manda.}  # F2: Used in PM: CombatAI settings
+{674}{}{Vou tentar.}          # F2: Used in PM: CombatAI settings
+{675}{}{Não consigo fazer isso.}   # F2: Used in PM: CombatAI settings
+{676}{}{Acho que não consigo fazer isso.}   # F2: Used in PM: CombatAI settings
+{677}{}{Arf!}   # F2: Used in PM: CombatAI settings -- RoboDog
+{678}{}{Au!}  # F2: Used in PM: CombatAI settings -- RoboDog
+
+#
+# Not Enough AP message
+#
+{700}{}{Você não tem Pontos de Ação suficientes.}
+#
+# Book messages
+#
+{800}{}{Você lê o livro.}
+{801}{}{Você não aprende nada novo.}
+{802}{}{Você aprende novas informações de ciência.}
+{803}{}{Você aprende muito sobre o conserto de eletrônicos quebrados.}
+{804}{}{Você aprende novas formas de curar ferimentos.}
+{805}{}{Você aprende a manejar melhor as armas de fogo.}
+{806}{}{Você aprende muito sobre sobrevivência na natureza.}
+#
+# Use on messages (and some extra stuff that Jesse needed)
+#
+{900}{}{Os suprimentos da Bolsa de Médico acabam.}
+{901}{}{Os suprimentos do Kit de Primeiros Socorros acabam.}
+{902}{}{Você não pode fazer isso em combate.}
+{903}{}{Essa pessoa não quer negociar com você.}
+{904}{}{Essa pessoa não tem nada a dizer sobre isso.}
+{905}{}{Você não consegue pegar esse item. Seu peso já está no limite.}
+{910}{}{Os suprimentos da Bolsa de Paramédico acabam.}
+{911}{}{Os suprimentos do Kit de Primeiros Socorros de Campanha acabam.}
+{913}{}{Esta criatura não consegue carregar nada.}
+
+
+#
+# Kill Types names
+#
+{1450}{}{Homens}
+{1451}{}{Mulheres}
+{1452}{}{Crianças}
+{1453}{}{Supermutantes}
+{1454}{}{Necróticos}
+{1455}{}{Brahmin}
+{1456}{}{Escorpiões Radioativos}
+{1457}{}{Ratos}
+{1458}{}{Flutuadores}
+{1459}{}{Centauros}
+{1460}{}{Robôs}
+{1461}{}{Cães}
+{1462}{}{Manti}
+{1463}{}{Destroçadores}
+{1464}{}{Plantas}
+{1465}{}{Lagartixas}
+{1466}{}{Alienígenas}
+{1467}{}{Formigas Gigantes}
+{1468}{}{Chefão Malvado}
+#
+# Kill type info descriptions
+#
+{1469}{}{Esta linha mostra o número de humanos do sexo masculino que você matou ao longo das suas aventuras.}
+{1470}{}{Esta linha mostra o número de humanos do sexo feminino que você matou ao longo das suas aventuras.}
+{1471}{}{Esta linha mostra o número de crianças humanas que você matou ao longo das suas aventuras. Que baixeza.}
+{1472}{}{O número de Supermutantes que você abateu ao longo das suas aventuras.}
+{1473}{}{Esta linha mostra o número de mutantes necróticos, homens e mulheres, que você matou ao longo das suas aventuras.}
+{1474}{}{Esta linha mostra o número de brahmin (vacas mutantes) que você retalhou nas suas viagens.}
+{1475}{}{O número de Escorpiões Radioativos mutantes que você mandou desta para melhor na sua aventura.}
+{1476}{}{O número de ratos que você matou. Inclui todos os membros da família dos ratos.}
+{1477}{}{Este é o número de Flutuadores mutantes que você mandou desta para melhor.}
+{1478}{}{Sua contagem de Centauros mutantes mortos.}
+{1479}{}{Este é o número de robôs que você destruiu ou desmontou.}
+{1480}{}{O total de cães que você mandou para o grande canil do céu.}
+{1481}{}{Esta linha mostra o total de Manti mortos, os grandes insetos mutantes parecidos com louva-a-deus, que você esmagou até agora.}
+{1482}{}{Esta linha mostra que você abateu o Destroçador e qualquer cria dele.}
+{1483}{}{Esta linha mostra o número de plantas que você arrancou deste mundo.}
+{1484}{}{O número de lagartixas fofinhas que você varreu da face do planeta.}
+{1485}{}{A contagem de coisas alienígenas abatidas por você.}
+{1486}{}{O número de insetoides que você exterminou nos Ermos.}
+{1487}{}{A contagem de guarda-costas ciborgues, maníacos homicidas totais criados por engenharia genética, que você apagou.}

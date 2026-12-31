@@ -1,0 +1,320 @@
+# QUICK LOOKS
+{100}{}{Você vê um noiado com cara de acabado.}
+{101}{}{Você vê um noiado hiperativo.}
+
+# EXAMINES
+# 1. [MALE, CRASH AND BURN]
+{150}{}{Você vê um noiado com cara de acabado. Ele se mexe muito devagar.}
+{151}{}{Você vê um noiado com cara de acabado. Ele parece doente.}
+{152}{}{Você vê um noiado com cara de acabado. É tão magro que parece que um vento forte o quebraria.}
+{153}{}{Você vê um noiado com cara de acabado. Ele olha para você com a vista turva.}
+{154}{}{Você vê um noiado com cara de acabado. Os olhos estão tão vermelhos que parece que ele poderia chorar lágrimas de sangue.}
+{155}{}{Você vê um noiado com cara de acabado. Toda vez que se mexe, ele se contrai, como se estivesse levando agulhadas.}
+{156}{}{Você vê um noiado com cara de acabado. Há olheiras sob os olhos e uma expressão de dor no rosto.}
+# 2. [MALE, HIGH ON JET]
+{160}{}{Você vê um noiado. Ele tem uma expressão de êxtase no rosto.}
+{161}{}{Você vê um noiado. Ele sorri de leve e se move num ritmo invisível.}
+{162}{}{Você vê um noiado. Ele olha para o nada.}
+{163}{}{Você vê um noiado. Ele sorri e acena para algo logo atrás da sua orelha.}
+{164}{}{Você vê um noiado. Ele fica tocando o rosto e resmungando sozinho.}
+{165}{}{Você vê um noiado. Apesar das olheiras, ele sorri como se tivesse acabado de ganhar na loteria.}
+# 3. [FEMALE, CRASH AND BURN]
+{170}{}{Você vê uma noiada acabada. Ela se mexe muito devagar.}
+{171}{}{Você vê uma noiada acabada. Parece que não come há meses.}
+{172}{}{Você vê uma noiada acabada. É tão magra que parece que um vento forte a quebraria.}
+{173}{}{Você vê uma noiada acabada. Os olhos dela são como fusíveis queimados.}
+{174}{}{Você vê uma noiada acabada. Ela olha para você com cara de fome.}
+{175}{}{Você vê uma noiada acabada com os olhos vermelhos.}
+{176}{}{Você vê uma noiada com cara de acabada. Toda vez que se mexe, ela se contrai, como se estivesse levando agulhadas.}
+{177}{}{Você vê uma noiada acabada. Há olheiras sob os olhos e uma expressão de dor no rosto.}
+# 4. [FEMALE, HIGH ON JET]
+{180}{}{Você vê uma noiada. Ela tem uma expressão de êxtase no rosto.}
+{181}{}{Você vê uma noiada. Ela chora e sorri ao mesmo tempo.}
+{182}{}{Você vê uma noiada. Ela sorri e dança uma música invisível.}
+{183}{}{Você vê uma noiada. Ela olha para o nada e suspira.}
+{184}{}{Você vê uma noiada. Ela sorri e acena para algo logo atrás da sua orelha.}
+{185}{}{Você vê uma noiada. Ela fica coçando as costas das mãos.}
+{186}{}{Você vê uma noiada. Ela se curva e cambaleia, mal consegue ficar em pé.}
+{187}{}{Você vê uma noiada. Apesar da aparência maltrapilha, ela sorri como se tivesse acabado de ganhar na loteria.}
+
+# FLOAT DIALOGUE:
+# 5. JUNKIE=WASTED; ENCLAVE DESTROYED IS TRUE
+{200}{}{::Comemora e depois se contrai de dor::}
+{201}{}{::Bate palmas fraco, gemendo de dor a cada uma::}
+{202}{}{::Assobia seco::}
+# 6. JUNKIE=STONED; ENCLAVE DESTROYED IS TRUE
+{210}{}{Você é o máximo em... ahn, alguma coisa. Você é o máximo em ALGUMA COISA!}
+{211}{}{::Uiva::}
+{212}{}{, você é melhor que JET!}
+{213}{}{::Comemora feito louco::}
+{214}{}{::Aplaude feito louco::}
+{215}{}{::Assobia::}
+# 7. JUNKIE = WASTED
+{220}{}{Minha cabeça...}
+{221}{}{Bate e queima... bate e queima...}
+{222}{}{Dói mais que da última vez...}
+{223}{}{E acho que vai demorar muito, muito tempo...}
+{224}{}{::Aaaaaaah::}
+{225}{}{::Chora::}
+{226}{}{::Tosse::}
+{227}{}{::Se coça::}
+{228}{}{::Resmunga baixinho::}
+{229}{}{Não dá... não dá pra continuar... assim...}
+{230}{}{Viu o Jules por aí? Preciso de uma dose.}
+{231}{}{Viu o Jagged Jimmy J por aí? Preciso de uma dose.}
+{232}{}{Tô procurando a Farmácia do Renesco. O Renesco me arruma.}
+{233}{}{Eu sei que Fallout 2 não é um jogo 3D, mas devia dar suporte pra minha placa 3DFX novinha mesmo assim.}
+# 8. JUNKIE = HIGH
+{240}{}{[Canta.] Eu... só quero voar. Me abraça, benzinho, me abraça, benzinho.}
+{241}{}{[Canta.] Rocketman, queimando o hmmmmmum lá sozinho...}
+{242}{}{Cuidado! Destroçador cor-de-rosa às três horas!}
+{243}{}{Muita luz! Queimando meus olhos, queimando meus olhos...}
+{244}{}{As luzes tão... fortes demais... ::Começa a chorar::}
+{245}{}{Reeeeee-no. Reeeeee-no. Reno?}
+{246}{}{Onde foi que eu deixei a minha cabeça?}
+{247}{}{Bebendo - cerveja - fumando - erva}
+{248}{}{Snootchie Boochies}
+{249}{}{::Dá risadinhas::}
+{250}{}{::Ri::}
+{251}{}{::Sorri e balança de leve::}
+{252}{}{Iuuuuuuupi}
+{253}{}{Rua bonita. Parede bonita. Chapação bonita.}
+{254}{}{Uou... cadê o céu...?}
+{255}{}{Se a minha roupa não parar de falar comigo, eu vou tirar.}
+{256}{}{Meus sapatos tão respirando.}
+{257}{}{Eu sei que Fallout 2 não é um jogo 3D, mas devia dar suporte pra minha placa 3DFX novinha mesmo assim.}
+{258}{}{Tá olhando pra mim?! Tá olhando pra mim?!! Eu te mato!}
+# 9. JUNKIE=WASTED; ENCLAVE DESTROYED IS TRUE
+{270}{}{Ahn, eu ia comemorar a sua vitória sobre o Enclave, mas a minha cabeça tá latejando demais. Volta de noite.}
+{271}{}{::Tenta bater palmas, erra toda vez::}
+{272}{}{Mandou bem. Eu tava numa brisa forte demais pra ver o que você fez, mas com certeza foi massa.}
+{273}{}{Ahn... valeu por salvar a gente. Você, ahn, tem umas fichas sobrando?}
+{274}{}{Eu também já salvei o mundo uma vez. Eu acho. Vai ver era a brisa.}
+{275}{}{O Enclave tinha Jet?}
+{276}{}{Foi você que causou aquele estrondão lá no sul? Fez a minha cabeça doer.}
+{277}{}{Eu sei que você salvou o mundo, mas somos nós, NPCs secundários, que temos que aguentar as consequências.}
+{278}{}{O Chris Avellone me criou, o Tom French me programou, então, tecnicamente, não sou responsável pelo meu vício em Jet.}
+{279}{}{É, é, que ótimo que você zerou o jogo. Claro, isso quer dizer que logo vai apagar todos nós do seu HD. Muito obrigado.}
+# 10. JUNKIE=STONED; ENCLAVE DESTROYED IS TRUE
+{291}{}{Você é o máximo do... ahn, alguma coisa. Você é o máximo de ALGUMA COISA!}
+{292}{}{, você é melhor que JET!}
+{293}{}{Cara, queria ter visto aquela isplosão no barato. Deve ter sido demais, hein?}
+{294}{}{Eu te AMO! Você é uma LENDA. Uma MALDITA LENDA. EU PODERIA TE ABRAÇAR ATÉ A MORTE.}
+{295}{}{Da próxima vez que for chutar a bunda do Enclave, vem me buscar primeiro, e a gente faz JUNTOS.}
+{296}{}{Mandou BEM pra caralho, }
+{297}{}{Eu sei que você salvou o mundo, mas somos nós, NPCs secundários, que temos que aguentar as consequências.}
+{298}{}{Você devia jogar de novo com um personagem movido a narco. Sério! Pega o traço Vício em Narcos! Eu AMO esse.}
+{299}{}{Valeu por salvar a gente. Eu te beijava se não tivesse com bafo de vômito.}
+{300}{}{Dava pra eu ter derrotado o Enclave sem ajuda se tivesse tomado Jet que chegasse.}
+{301}{}{[Canta.] "A gente não precisa de outro herói, não precisa saber o caminho de casa..."}
+{302}{}{O Chris Avellone me criou, o Tom French me programou, então, tecnicamente, não sou responsável pelo meu vício em Jet.}
+{303}{}{Vamos tomar um Jet juntos pra comemorar a sua vitória. Você paga.}
+{304}{}{Depois que você apagar este jogo do HD, a gente vai existir?}
+{305}{}{Ahn... que tipo de teste com narco o Enclave fazia? Tinha Jet de graça?}
+
+# CLICK DIALOGUE:
+# 11. JUNKIE = WASTED, PLAYER = POWER ARMOR
+{320}{}{Como é que você vai ao banheiro com esse troço?}
+{321}{}{Ahn... cê tá falando comigo?}
+{322}{}{Putz, essa tremedeira deve tá piorando. Agora tem gente de metal falando comigo.}
+{323}{}{Alguém derramou metal em você?}
+{324}{}{Ei, ahn... tem Jet aí dentro?}
+{325}{}{Sobrando umas fichas...? Ahn, deixa pra lá.}
+{326}{}{::Bate na sua armadura:: Alô? Tem alguém em casa?}
+{327}{}{Você é algum tipo estranho de mistura de gente com geladeira?}
+{328}{}{Fica quente aí dentro?}
+# 12. JUNKIE = WASTED, PLAYER = SLAVER
+{350}{}{Me dá um Jet, que eu te conto onde achar presa fácil por aqui, escravagista.}
+{351}{}{Pode ficar com os meus filhos, escravagista, se tiver Jet pra pagar por eles...}
+{352}{}{Só umas fichas, e viro sua propriedade... só me deixa pegar um Jet antes.}
+{353}{}{Faço o que um escravo faz, se você me der um Jet.}
+{354}{}{Pode me vender pra escravidão se me der um Jet.}
+{355}{}{Não, cara, larguei os narcos. Ahn... por quê? Vai pagar?}
+# 13. JUNKIE = WASTED, PLAYER = PRIZEFIGHTER OR MADE MAN
+{360}{}{É você que luta? Tem umas fichas pra me imprestar?}
+{361}{}{Vai, me dá só umas fichinhas.}
+{362}{}{Me impresta uma grana? Ó, eu te pago.}
+{363}{}{Ei, ahn... tem Jet?}
+{364}{}{Cara, eu preciso *voar,* tá ligado?}
+{365}{}{Preciso muito de um remédio pro meu filho. Me ajuda.}
+{366}{}{Sobrando umas fichas?}
+{367}{}{Só preciso de umas fichas pra comprar comida...}
+{368}{}{Faço o que um escravo faz, se você me der um Jet.}
+{369}{}{Pode me vender como escravo se me der um Jet.}
+{370}{}{Não, cara, larguei os narcos. Ahn... por quê? Vai pagar?}
+{371}{}{Você é dos }
+{372}{}{Me empresta umas fichas...? Vai, eu sou de confiança.}
+{373}{}{Trabalho por Jet...}
+# 14. JUNKIE = MALE, WASTED, PLAYER = NO REP OR PORN STAR
+{380}{}{Ei, irmão? Me ajuda a voar?}
+{381}{}{Faço o que você quiser por umas fichas. Ou Jet, se tiver.}
+{382}{}{Precisa de alguém pra chapar junto, cara?}
+{383}{}{Pai?}
+{384}{}{Cara, eu preciso *voar,* tá ligado?}
+{385}{}{Não, cara, larguei os narcos. Ahn... por quê? Vai pagar?}
+{386}{}{Psssiu. Me arruma um Jet?}
+{387}{}{Me empresta umas fichas...? Eu te pago de volta.}
+{388}{}{Trabalho por Jet...}
+{389}{}{Vai, colega, me dá só umas fichinhas.}
+{390}{}{Me imprestá uma grana? Ó, eu te pago.}
+{391}{}{Ei, ahn... tem Jet, colega?}
+{392}{}{Preciso muito de um remédio pro meu filho. Me ajuda.}
+{393}{}{Sobrando umas fichas?}
+{394}{}{Só preciso de umas fichas pra comprar comida... só isso...}
+{395}{}{Durmo com você por um Jet ou umas fichas. Tô limpo, prometo.}
+{396}{}{Eu já fui o maioral aqui em Reno. Te passo o serviço por um Jet...}
+{397}{}{Faço o que um escravo faz, se você me der um Jet.}
+{398}{}{Pode me vender como escravo se me der um Jet.}
+{399}{}{Ei, irmã? Me ajuda a voar?}
+{400}{}{Vai, moça, me dá só umas fichinhas.}
+{401}{}{Ei, ahn... tem Jet, moça?}
+{402}{}{Olha, eu preciso *voar,* tá ligado?}
+{403}{}{Não, larguei os narcos. Ahn... por quê? Vai pagar?}
+{404}{}{Mãe?}
+# 15. JUNKIE = FEMALE, WASTED, PLAYER = MALE, NO REP OR PORN STAR
+{420}{}{Ei, irmão? Me ajuda a voar?}
+{421}{}{Vai, garoto, me dá só umas fichinhas.}
+{422}{}{Durmo com você por um Jet ou umas fichas. Tô limpa, prometo.}
+{423}{}{Sou mais barata que as putas das famílias. Ahn, só não conta pra eles que tô fazendo programa.}
+{424}{}{Faço o que você quiser por umas fichas... ou Jet, se tiver.}
+{425}{}{Eu já fui a rainha da beleza aqui em Reno. Ainda dou pro gasto...}
+{426}{}{Precisa de alguém pra chapar junto, cara?}
+{427}{}{Não, cara, larguei os narcos. Ahn... por quê? Vai pagar?}
+{428}{}{Pai?}
+{429}{}{Psssiu. Me arruma um Jet?}
+{430}{}{Me empresta umas fichas...? Eu te pago de volta.}
+{431}{}{Trabalho por Jet...}
+{432}{}{Me imprestá uma grana? Ó, eu te pago.}
+{433}{}{Ei, ahn... tem Jet, colega? Cara, eu preciso *voar,* tá ligado?}
+{434}{}{Preciso muito de um remédio pro meu filho. Me ajuda.}
+{435}{}{Sobrando umas fichas?}
+{436}{}{Só preciso de umas fichas pra comprar comida... só isso...}
+{437}{}{Faço o que um escravo faz, se você me der um Jet.}
+{438}{}{Pode me vender como escrava se me der um Jet.}
+{439}{}{Vai, moça, me dá só umas fichinhas.}
+{440}{}{Ei, irmã? Me ajuda a voar?}
+{441}{}{Posso te dar prazer... se tiver um Jet pra mim.}
+{442}{}{Ei, ahn... tem Jet, irmã?}
+{443}{}{Irmã, eu preciso *voar,* tá ligado?}
+{444}{}{Não, irmã, larguei os narcos. Ahn... por quê? Vai pagar?}
+{445}{}{Mãe?}
+# 16. ANY STONED REACTION, POWER ARMOR
+{450}{}{Meu...! O que é você? Algum tipo de rô-bô?}
+{451}{}{Que porra você andou tomando pra ficar coberto de metal assim?}
+{452}{}{Uou. Um humano de metal. Falando comigo.}
+{453}{}{Se você é de outro planeta, volta pra lá... não tem nada aqui pra você conquistar.}
+{454}{}{Aaaaah. Dá pra ver as luzes de New Reno no seu visor.}
+{455}{}{Tô tãããão chapado que... ahn, o que eu tava dizendo?}
+{456}{}{Cara, você deve tá com um CALOR nesse troço.}
+{457}{}{Tem alguém nesse troço?}
+{458}{}{Ora, se não é Darttth Vaderrr}
+{459}{}{Cara, preciso arrumar um pouco dessa parada que você tá tomando. Você tá parecendo um... troço grandão de metal.}
+{460}{}{Cara, VOCÊ tá no jogo errado. Tenta um daqueles jogos de robô de batalha pra PC.}
+{461}{}{Você é do espaço?}
+{462}{}{Ia precisar de mais umas doses de Jet antes de sequer pensar em me meter com você.}
+# 17. ANY STONED REACTION, ANY SLAVER OR PRIZEFIGHTER
+{470}{}{Ei, escravagista, qualé?!}
+{471}{}{Vai me escravizar? Hein? Tenta só! Eu sou invencível!}
+{472}{}{Tenta me pegar, escravagista!}
+{473}{}{Quer dividir um Jet, escravagista?}
+{474}{}{Mal consigo te ver aí embaixo, escravagista, de tão alto que eu tô.}
+{475}{}{Tá se metendo comigo, escravagista? Sou uma usina movida a Jet! Vou te arrebentar!}
+{476}{}{Quer voar comigo, escravagista?}
+{477}{}{Por que tem dois de você? É seu gêmeo?}
+{478}{}{Hã? Você é de verdade?}
+{479}{}{Tô tãããão chapado que... ahn, o que eu tava dizendo?}
+{480}{}{Tá querendo voar? Fala com o Juuuuules.}
+{481}{}{O Jagged Jimmy J te 'arruma', tá ligado?}
+{482}{}{Se vir o Renesco, diz que amanhã eu dou o dinheiro.}
+{483}{}{A parada do Jagged Jimmy é a MELHOR. Te deixa tãããão alto que você não quer NUNCA mais descer.}
+{484}{}{Tá falando comigo? Tá falando comigo?!}
+{485}{}{Quer um pouco disto?! Hein?}
+{486}{}{::Te encara com os olhos embaçados de narco::}
+{487}{}{Quer voar comigo?}
+{488}{}{Ei, fera, qualé?!}
+{489}{}{Vai lutar boxe comigo? Hein? Vem!}
+{490}{}{Tá se metendo comigo, fera? Sou uma usina movida a Jet! Vou te arrebentar!}
+# 18. ANY STONED REACTION TO MADE MAN
+{500}{}{Ô! Gente feita passando!}
+{501}{}{Mal consigo te ver aí embaixo, gângster, de tão alto que eu tô.}
+{502}{}{Por que tem dois de você? É seu gêmeo?}
+{503}{}{Hã? Você é gente feita de verdade?}
+{504}{}{Gângster, tô tãããão chapado que... ahn, o que eu tava dizendo?}
+{505}{}{Quer voar comigo, gângster?}
+{506}{}{Tá querendo voar, gângster? Fala com o Juuuuules.}
+{507}{}{O Jagged Jimmy J te 'arruma', tá ligado?}
+{508}{}{Se veio cobrar pro Renesco, diz que amanhã eu tenho o dinheiro.}
+{509}{}{A parada do Jagged Jimmy é a MELHOR. Ahn, a não ser que você não goste dele.}
+{510}{}{Tá falando comigo? Tá falando comigo?!}
+{511}{}{Tá se metendo comigo, capanga da máfia? Sou uma usina movida a Jet! Vou te arrebentar!}
+{512}{}{Quer um pouco disto, gângster?! Hein?}
+{513}{}{::Te encara com os olhos embaçados de narco::}
+# 19. ANY STONED REACTION TO DRUGGED PLAYER
+{520}{}{Uou... o que VOCÊ tomou? Tem pra dividir?}
+{521}{}{Achei que *eu* é que tava ferrado.}
+{522}{}{Ei, colega... divide um pouco dessa parada que você tomou.}
+{523}{}{Eu te chamava pra voar, mas parece que você já tá lá.}
+{524}{}{Por que tem dois de você? É seu gêmeo?}
+{525}{}{Onde você arrumou essa parada que tomou?}
+# 20. ROBOBRAIN OR MARCUS
+{530}{}{Cara, não olha agora, mas tem um cérebro numa caixa te seguindo.}
+{531}{}{Uou. Devo tá tomando uma parada muito ruim... tô vendo cérebros-robô correndo por aí.}
+{532}{}{Se eu vir aquele robô com o cérebro zunindo por aqui de novo, largo o Jet pra sempre.}
+{533}{}{Já me senti que nem o seu amigo robô... diz pra ele que vai ficar bem quando a onda passar.}
+{534}{}{Que diabo aconteceu com o seu amigo do cérebro? Perdeu o corpo?}
+{535}{}{ME DIZ que aquele troço de cérebro-robô não é de verdade. Por favor.}
+{536}{}{Uou. Olha o cérebro-robô. Taí o seu cérebro nos narcos, se é que já vi um.}
+{537}{}{Quer voar comigo? E o seu amigo robô?}
+{538}{}{Tá se metendo comigo, fã de robô? Sou uma usina movida a Jet! Arrebento VOCÊ e depois arrebento o seu robô!}
+{539}{}{Quer um pouco disto, fã de robô?! Hein?}
+{540}{}{Hã? Você é de verdade?}
+{541}{}{Tô tãããão chapado que... ahn, o que eu tava dizendo?}
+{542}{}{Tá querendo voar? Fala com o Juuuuules.}
+{543}{}{O Jagged Jimmy J te 'arruma', tá ligado?}
+{544}{}{Se vir o Renesco, diz que amanhã eu dou o dinheiro.}
+{545}{}{A parada do Jagged Jimmy é a MELHOR. Te deixa tãããão alto que você não quer NUNCA mais descer.}
+{546}{}{Tá falando comigo? Tá falando comigo?!}
+{547}{}{::Te encara com os olhos embaçados de narco::}
+{548}{}{Cara, não olha agora, mas tem um mutante te seguindo.}
+{549}{}{Uou. Devo tá tomando uma parada muito ruim... tô vendo mutantes correndo por aí.}
+{550}{}{Eu tô doidão, ou o seu amigo tem dois andares de altura?}
+{551}{}{::Ri:: O seu mutante tem um torno crescendo no ombro.}
+{552}{}{Ahn... aquilo é um mutante, ou eu tô chapado?}
+{553}{}{Seu amigo grandão tá com uma cara muito zoada.}
+{554}{}{Seu amigo grandão tá todo amarelado e tal. ::Dá risadinhas::}
+{555}{}{Esse grandão tá mesmo com você? Parece um mutante.}
+{556}{}{Quer voar comigo? E o seu amigo mutante?}
+{557}{}{Tá se metendo comigo, fã de mutante? Sou uma usina movida a Jet! Vou te arrebentar!}
+{558}{}{Quer um pouco disto, fã de mutante?! Hein?}
+# 21. STONED MALE REACTION TO COMP: SULIK OR NO REP AT ALL
+{560}{}{Cara, não olha agora, mas tem um tribal te seguindo.}
+{561}{}{Uou. Olha aquele tribal. Ossão.}
+{562}{}{Uou. O seu amigo sabe que tem um osso crescendo no nariz dele?}
+{563}{}{Uou. Devo tá tomando uma parada muito ruim... acabei de ver um sujeito com um osso crescendo no nariz.}
+{564}{}{Eu tô doidão, ou tem um osso crescendo no nariz do seu amigo?}
+{565}{}{Melhor avisar o seu amigo que enfiaram um osso no nariz dele.}
+{566}{}{Mal consigo te ver aí embaixo, de tão alto que eu tô.}
+{567}{}{Por que tem dois de você? É seu gêmeo?}
+{568}{}{Hã? Você é de verdade?}
+{569}{}{Tô tãããão chapado que... ahn, o que eu tava dizendo?}
+{570}{}{Quer voar comigo?}
+{571}{}{Tá querendo voar? Fala com o Juuuuules.}
+{572}{}{O Jagged Jimmy J te 'arruma', tá ligado?}
+{573}{}{Se vir o Renesco, diz que amanhã eu dou o dinheiro.}
+{574}{}{A parada do Jagged Jimmy é a MELHOR. Te deixa tãããão alto que você não quer NUNCA mais descer.}
+{575}{}{Tá falando comigo? Tá falando comigo?!}
+{576}{}{Tá se metendo comigo? Sou uma usina movida a Jet! Vou te arrebentar!}
+{577}{}{Quer um pouco disto?! Hein?}
+{578}{}{::Te encara com os olhos embaçados de narco::}
+
+# use jet on junkie dialog
+{600}{}{Massa...}
+{601}{}{Hmmmm...}
+{602}{}{Você é massa.}
+{603}{}{j}
+{604}{}{J}
+{605}{}{Me dá um J... hummm...}
+
+# endings for middle insertion dialogs
+{796}{}{! ARRASOU!! E AGORA, BENZINHO, O QUE VEM AGORA?!!!}
+{871}{}{ aí? Me arruma um Jet?}

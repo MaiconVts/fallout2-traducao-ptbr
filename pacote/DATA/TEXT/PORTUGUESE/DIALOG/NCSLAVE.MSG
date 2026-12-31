@@ -1,0 +1,132 @@
+# QUICK LOOK
+{100}{}{Você vê um escravo doentio.}
+{101}{}{Você vê um escravo dopado.}
+{102}{}{Você vê um escravo.}
+
+# EXAMINES
+# 1. [SICKLY MALE SLAVE]
+{150}{}{Você vê um homem com ar de acabado. Os olhos dele correm pelo lugar, como se seguissem um inseto invisível.}
+{151}{}{Você vê um escravo doentio. Ele parece apavorado, e os olhos não conseguem focar em você.}
+{152}{}{Você vê um escravo doentio. As roupas estão em farrapos, e a pele pende frouxa sobre a carne.}
+{153}{}{Você vê um escravo doentio. Ele tosse violentamente, e a camisa rasgada tem manchas de sangue na frente.}
+{154}{}{Você vê um escravo doentio. Dele emana um cheiro de urina seca e fezes.}
+{155}{}{Você vê um escravo doentio. Os dentes caíram, e os olhos estão injetados.}
+{156}{}{Você vê um escravo doentio. Algum tipo de erupção cobre o rosto e o pescoço, e ele se coça de vez em quando.}
+# 2. [SICKLY FEMALE SLAVE]
+{160}{}{Você vê uma mulher com ar de acabada. Ela olha fixo para o chão, como se tivesse medo de levantar os olhos.}
+{161}{}{Você vê uma escrava doentia. Ela parece apavorada, e os olhos não conseguem focar em você.}
+{162}{}{Você vê uma escrava doentia. Ela parece nem notar as moscas-de-sangue que pousam no rosto e nos braços.}
+{163}{}{Você vê uma escrava doentia. As roupas estão em farrapos, e a pele pende frouxa sobre a carne.}
+{164}{}{Você vê uma escrava doentia. Ela chia a cada respiração, e fios de muco escorrem do nariz.}
+{165}{}{Você vê uma escrava doentia. Dela emana um cheiro de urina seca e fezes.}
+{166}{}{Você vê uma escrava doentia. Ela coça uma espécie de erupção que cobre o rosto e o pescoço.}
+{167}{}{Você vê uma escrava doentia. Parece que tenta chorar, mas as lágrimas não vêm.}
+# 3. [MALE SLAVE, DRUGGED]
+{170}{}{Você vê um homem de ar lerdo. Ele olha fixo para a frente com uma expressão vazia.}
+{171}{}{Você vê um escravo dopado. Os olhos correm pelo lugar, sem nunca focar em nada.}
+{172}{}{Você vê um escravo dopado. Enquanto você observa, ele morde o próprio antebraço, arranca um pedaço de pele com os dentes e mastiga devagar.}
+{173}{}{Você vê um escravo dopado. Tem um leve sorriso no rosto, mas os olhos estão vidrados e vazios.}
+{174}{}{Você vê um escravo dopado. Ele olha para o nada, com baba escorrendo dos lábios.}
+{175}{}{Você vê um escravo dopado. Ao te ver, ele se encolhe e dá um sorriso dolorido, como se você brilhasse demais para ser olhado.}
+4. [DRUGGED FEMALE SLAVE]
+{180}{}{Você vê uma mulher tremendo. Ela olha fixo para o chão, como se ele fosse sumir caso parasse de olhar.}
+{181}{}{Você vê uma escrava dopada. Ela dá risadinhas sozinha, e há vestígios de sangue nos cantos da boca.}
+{182}{}{Você vê uma escrava dopada. Há marcas de agulha no braço, misturadas a hematomas e marcas de chicote.}
+{183}{}{Você vê uma escrava dopada. Ela pisca rápido, como se os olhos estivessem secos.}
+{184}{}{Você vê uma escrava dopada. Ela coça o dorso das mãos com tanta força que a pele está se soltando.}
+{185}{}{Você vê uma escrava dopada. A frente da camisa está coberta de manchas de vômito, e ela cheira levemente a terebintina.}
+# 5. [MALE SLAVE, BEATEN]
+{190}{}{Você vê um homem magro. Marcas de chicote cobrem o corpo, e ele olha submisso para o chão, como quem espera ordens.}
+{191}{}{Você vê um escravo surrado.}
+{192}{}{Você vê um escravo magro. Marcas de chicote cobrem o corpo, e ele olha submisso para o chão, como quem espera ordens.}
+# 6. [DRUGGED FEMALE SLAVE]
+{195}{}{Você vê uma mulher tremendo. O corpo está coberto de marcas de chicote, e as roupas estão em farrapos.}
+{196}{}{Você vê uma escrava.}
+{197}{}{Você vê uma escrava. Ela treme de leve, e o corpo está coberto de marcas de chicote.}
+
+# FLOAT:
+# 7. [SICKLY SLAVE]
+{200}{}{::Snnnffff::}
+{201}{}{::Huhhhhk::}
+{202}{}{::Tosse::}
+{203}{}{::Se coça.::}
+{204}{}{::Espanta as moscas::}
+# 8. [DRUGGED SLAVE]
+{210}{}{::Snnnffff::}
+{211}{}{*Risadinha*}
+{212}{}{Heeeeeeee}
+{213}{}{Hi hiiiii hi... hi...}
+{214}{}{EeeeEEEEeeeeEEEE}
+
+# CLICK:
+# 9. [SICKLY SLAVE]
+{220}{}{::Olha para você sem expressão::}
+{221}{}{::Chora em silêncio::}
+{222}{}{::Fica te olhando sem expressão::}
+{223}{}{::Pisca para você com ar abobalhado::}
+{224}{}{::Dá uma tosse chiada::}
+{225}{}{::Murmura algo que você não consegue entender.::}
+{226}{}{Hnnnnh.... hnnn}
+{227}{}{::Limpa o nariz::}
+{228}{}{Hunnnnnh}
+{229}{}{Rrrurrr..rr..::Tosse::}
+# 10. [DRUGGED SLAVE]
+{240}{}{::Esfrega os olhos::}
+{241}{}{::Ronca como um porco::}
+{242}{}{::Coça a cabeça e depois esfrega os olhos::}
+{243}{}{Hi hiiiii hi... hi...}
+{244}{}{Uti-uti cuti-cuti}
+{245}{}{Fu-fuuuuu}
+{246}{}{EeeeEEEEeeeeEEEE}
+{247}{}{Meus olhos são moscas pretas grandes}
+{248}{}{Buuuu-gu-guuuu}
+{249}{}{Huu Huuuu}
+{250}{}{Muuuuuuuu}
+{251}{}{Eu mau eu bom eu mau eu bom}
+{252}{}{Duplo mais bom}
+# 11. [BEATEN SLAVE vs. SLAVER]
+{260}{}{Sim, eu já tenho dono. Meu senhor está com os papéis.}
+{261}{}{Por favor, me deixe em paz. Já pertenço a outra pessoa.}
+{262}{}{Eu te imploro: você viu duas crianças, de cabelo escuro...? Outros escravagistas levaram as duas há dois anos e venderam no Norte.}
+{263}{}{Por favor... não tenho permissão pra falar com ninguém.}
+{264}{}{Por favor... me deixe. Meu senhor volta logo.}
+{265}{}{Se meu senhor me pegar falando com um escravagista, vou apanhar.}
+{266}{}{Eu já tenho uma dona. Ela não vai gostar se você continuar falando comigo.}
+{267}{}{Não posso falar com você. Tenho deveres.}
+{268}{}{Se me pegarem falando com um escravagista, vão começar a testar os narcos em mim.}
+{269}{}{Por favor, vá embora, escravagista. Não quero confusão.}
+{270}{}{Fugir? Eu... nunca tentei fugir daqui. Não ousaria desobedecer meu senhor.}
+# 12. [BEATEN AND/OR GENERIC SLAVE]
+{280}{}{Se me pegarem falando com você, vão começar a testar narcos em mim.}
+{281}{}{Eu trabalhava com um outro escravo, mas ele morreu de overdose uns dias atrás.}
+{282}{}{Eles testam narcos novos na gente. Alguns são venenosos.}
+{283}{}{Meu senhor é... bom comigo.}
+{284}{}{Meu senhor disse para não falar com os outros.}
+{285}{}{Por favor... não tenho permissão pra falar com você.}
+{286}{}{Por favor, me deixe. Meu senhor volta logo.}
+{287}{}{Se meu senhor me pegar falando com você, ele vai me bater.}
+{288}{}{Meu senhor é bom. Ele não me bate muito.}
+{289}{}{Não sinto falta da minha família. Meu senhor é gentil.}
+{290}{}{Me tiraram de uma aldeia tribal ao norte daqui. A vida é muito... melhor aqui.}
+{291}{}{Primeiro me capturaram no Den.}
+{292}{}{Não posso falar com você. Tenho trabalho a fazer.}
+{293}{}{Preciso terminar meus deveres antes que meu senhor volte.}
+{294}{}{Falar é contra as regras.}
+{295}{}{Por favor, vá embora. Eu imploro. Você só vai me meter em encrenca.}
+{296}{}{Fugir? Não há PARA onde fugir. Os Ermos estão cheios de monstros horríveis que comem fugitivos vivos.}
+{297}{}{Escravo que adoece geralmente é morto.}
+{298}{}{Eu estava entre os escravos que chegaram a New Reno. Outros dois adoeceram na viagem, então os escravagistas atiraram neles.}
+{299}{}{Sim? Como posso ajudar?}
+{300}{}{Ouvi boatos sobre uma rota de fuga clandestina, mas não conheço ninguém que tenha escapado.}
+{301}{}{A Julia fugiu, mas pegaram ela em Golgotha no dia seguinte. Amarraram ela numa roda e deixaram morrer de fome.}
+{302}{}{Escravo fugitivo é capturado e largado para morrer em Golgotha.}
+{303}{}{Não, não sei onde minha família está agora. Ainda penso neles às vezes, mas já não tanto.}
+{304}{}{New Reno é... bom, não é tão ruim quanto o Den. Em certas coisas.}
+{305}{}{::Vira o rosto, com medo.::}
+{306}{}{::Te ignora, com medo.::}
+{307}{}{Depois que você aprende o que o novo senhor quer, as surras ficam menos... frequentes.}
+{308}{}{Escravagistas me capturaram há muito tempo. Mal me lembro.}
+{309}{}{Eu tinha dois filhos, mas mandaram eles para o norte. Espero que tenham parado num lugar melhor que este.}
+{310}{}{Desculpe, mas não tenho tempo pra conversar.}
+{311}{}{Meu senhor anda zangado comigo ultimamente. Diz que vai me vender para os Stables se eu irritar ele de novo.}
+{312}{}{Escravos fugitivos morrem em Golgotha ou são mandados para os Stables para testes.}

@@ -1,0 +1,824 @@
+{
+ "arquivo": "DIALOG/DCTUBFRI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a chem reliant.",
+   "pt": "Você vê um viciado em narcos."
+  },
+  {
+   "i": 1,
+   "n": 110,
+   "som": "",
+   "en": "You see a jet whore.",
+   "pt": "Você vê uma vadia do jet."
+  },
+  {
+   "i": 2,
+   "n": 111,
+   "som": "",
+   "en": "You see one of Tubby's jet whores.",
+   "pt": "Você vê uma das vadias do jet do Tubby."
+  },
+  {
+   "i": 3,
+   "n": 150,
+   "som": "",
+   "en": "He seems to be a friend of Tubby's.",
+   "pt": "Ele parece ser um amigo do Tubby."
+  },
+  {
+   "i": 4,
+   "n": 160,
+   "som": "",
+   "en": "She seems to be extremely doped up.",
+   "pt": "Ela parece estar dopada até não poder mais."
+  },
+  {
+   "i": 5,
+   "n": 161,
+   "som": "",
+   "en": "She seems to be suffering from massive withdrawals.",
+   "pt": "Ela parece estar sofrendo de uma abstinência pesada."
+  },
+  {
+   "i": 6,
+   "n": 200,
+   "som": "",
+   "en": "Oh, man. Where we going to get our shit now?",
+   "pt": "Ah, cara. Onde a gente vai arrumar o bagulho agora?"
+  },
+  {
+   "i": 7,
+   "n": 201,
+   "som": "",
+   "en": "What'd ya kill Tubby for?",
+   "pt": "Pra que você matou o Tubby?"
+  },
+  {
+   "i": 8,
+   "n": 202,
+   "som": "",
+   "en": "Oh man, that sucks.",
+   "pt": "Ah, cara, que merda."
+  },
+  {
+   "i": 9,
+   "n": 203,
+   "som": "",
+   "en": "Now what're we supposed to do?",
+   "pt": "E agora, o que a gente faz?"
+  },
+  {
+   "i": 10,
+   "n": 204,
+   "som": "",
+   "en": "Oh, man…",
+   "pt": "Ah, cara..."
+  },
+  {
+   "i": 11,
+   "n": 205,
+   "som": "",
+   "en": "Hey, that's not fair.",
+   "pt": "Ei, isso não é justo."
+  },
+  {
+   "i": 12,
+   "n": 206,
+   "som": "",
+   "en": "Don't hurt us, we won't tell.",
+   "pt": "Não machuca a gente, a gente não conta."
+  },
+  {
+   "i": 13,
+   "n": 220,
+   "som": "",
+   "en": "Wow, you look pretty mean.",
+   "pt": "Uau, você tem uma cara bem de mau."
+  },
+  {
+   "i": 14,
+   "n": 221,
+   "som": "",
+   "en": "Hey, you're a real nice guy. Anyone ever tell you that?",
+   "pt": "Ei, você é um cara bem legal. Alguém já te disse isso?"
+  },
+  {
+   "i": 15,
+   "n": 222,
+   "som": "",
+   "en": "Hey, you're a real nice gal. Anyone ever tell you that?",
+   "pt": "Ei, você é uma mina bem legal. Alguém já te disse isso?"
+  },
+  {
+   "i": 16,
+   "n": 223,
+   "som": "",
+   "en": "We're Tubby's guards.",
+   "pt": "A gente é guarda do Tubby."
+  },
+  {
+   "i": 17,
+   "n": 224,
+   "som": "",
+   "en": "Don't mess with Tubby. This is his place.",
+   "pt": "Não se mete com o Tubby. Aqui é o lugar dele."
+  },
+  {
+   "i": 18,
+   "n": 225,
+   "som": "",
+   "en": "Damn, I'm feeling good.",
+   "pt": "Cacete, tô me sentindo bem."
+  },
+  {
+   "i": 19,
+   "n": 226,
+   "som": "",
+   "en": "Can you believe we're guards? Cool, isn't it.",
+   "pt": "Dá pra acreditar que a gente é guarda? Maneiro, né."
+  },
+  {
+   "i": 20,
+   "n": 227,
+   "som": "",
+   "en": "This shit is great.",
+   "pt": "Esse bagulho é demais."
+  },
+  {
+   "i": 21,
+   "n": 228,
+   "som": "",
+   "en": "Oh, man I can't feel my legs.",
+   "pt": "Ah, cara, não tô sentindo as pernas."
+  },
+  {
+   "i": 22,
+   "n": 229,
+   "som": "",
+   "en": "Tubby's our buddy.",
+   "pt": "O Tubby é nosso parça."
+  },
+  {
+   "i": 23,
+   "n": 230,
+   "som": "",
+   "en": "Tubby keeps us happy.",
+   "pt": "O Tubby deixa a gente feliz."
+  },
+  {
+   "i": 24,
+   "n": 231,
+   "som": "",
+   "en": "Oh boy, oh boy oh boy… Damn my eyes.",
+   "pt": "Ai, ai, ai, ai... Meus olhos."
+  },
+  {
+   "i": 25,
+   "n": 232,
+   "som": "",
+   "en": "Hey, man, you a slaver? Wow…",
+   "pt": "Ei, cara, você é escravagista? Uau..."
+  },
+  {
+   "i": 26,
+   "n": 233,
+   "som": "",
+   "en": "Did that tattoo hurt?",
+   "pt": "Essa tatuagem doeu?"
+  },
+  {
+   "i": 27,
+   "n": 234,
+   "som": "",
+   "en": "You slavers sure are tough.",
+   "pt": "Vocês, escravagistas, são durões mesmo."
+  },
+  {
+   "i": 28,
+   "n": 235,
+   "som": "",
+   "en": "Isn't it dangerous being a slaver?",
+   "pt": "Não é perigoso ser escravagista?"
+  },
+  {
+   "i": 29,
+   "n": 236,
+   "som": "",
+   "en": "Hey, I heard your boss got shot or something. Tough luck.",
+   "pt": "Ei, ouvi dizer que o seu chefe levou um tiro ou coisa assim. Que azar."
+  },
+  {
+   "i": 30,
+   "n": 237,
+   "som": "",
+   "en": "Hey, you hear? Metzger's dead or something.",
+   "pt": "Ei, ficou sabendo? O Metzger morreu ou coisa assim."
+  },
+  {
+   "i": 31,
+   "n": 238,
+   "som": "",
+   "en": "Wow, someone diced the Metzger the Butcher.",
+   "pt": "Uau, alguém picou o Metzger, o Carniceiro."
+  },
+  {
+   "i": 32,
+   "n": 239,
+   "som": "",
+   "en": "Hope Tubby can stay in business with Metz gone.",
+   "pt": "Tomara que o Tubby continue no ramo sem o Metz."
+  },
+  {
+   "i": 33,
+   "n": 250,
+   "som": "",
+   "en": "Wow, man. He killed Tubby.",
+   "pt": "Uau, cara. Ele matou o Tubby."
+  },
+  {
+   "i": 34,
+   "n": 251,
+   "som": "",
+   "en": "I think my shit went bad.",
+   "pt": "Acho que o meu bagulho estragou."
+  },
+  {
+   "i": 35,
+   "n": 252,
+   "som": "",
+   "en": "Woh, what's going on?",
+   "pt": "Eita, o que tá rolando?"
+  },
+  {
+   "i": 36,
+   "n": 253,
+   "som": "",
+   "en": "What was all that noise?",
+   "pt": "Que barulheira foi essa?"
+  },
+  {
+   "i": 37,
+   "n": 254,
+   "som": "",
+   "en": "Dang, that was nasty shit.",
+   "pt": "Nossa, que bagulho brabo."
+  },
+  {
+   "i": 38,
+   "n": 255,
+   "som": "",
+   "en": "Wow, man. She killed Tubby.",
+   "pt": "Uau, cara. Ela matou o Tubby."
+  },
+  {
+   "i": 39,
+   "n": 260,
+   "som": "",
+   "en": "Ooooohhyaaa… Good stuff.",
+   "pt": "Ooooohhiááá... Coisa boa."
+  },
+  {
+   "i": 40,
+   "n": 261,
+   "som": "",
+   "en": "What's that?",
+   "pt": "O que é isso?"
+  },
+  {
+   "i": 41,
+   "n": 262,
+   "som": "",
+   "en": "Oh, yeah, I'm flying now.",
+   "pt": "Ah, é, agora tô voando."
+  },
+  {
+   "i": 42,
+   "n": 263,
+   "som": "",
+   "en": "Oh so warm.",
+   "pt": "Ai, tão quentinho."
+  },
+  {
+   "i": 43,
+   "n": 264,
+   "som": "",
+   "en": "She's so pretty.",
+   "pt": "Ela é tão bonita."
+  },
+  {
+   "i": 44,
+   "n": 265,
+   "som": "",
+   "en": "Oh, blackout… Shit, I can't see.",
+   "pt": "Ih, apagão... Merda, não tô enxergando."
+  },
+  {
+   "i": 45,
+   "n": 270,
+   "som": "",
+   "en": "Wow, you see that?",
+   "pt": "Uau, você viu aquilo?"
+  },
+  {
+   "i": 46,
+   "n": 271,
+   "som": "",
+   "en": "Yeah, you know what it was?",
+   "pt": "Vi, sabe o que era?"
+  },
+  {
+   "i": 47,
+   "n": 272,
+   "som": "",
+   "en": "I think it was a bird.",
+   "pt": "Acho que era um passarinho."
+  },
+  {
+   "i": 48,
+   "n": 273,
+   "som": "",
+   "en": "No, a dog.",
+   "pt": "Não, um cachorro."
+  },
+  {
+   "i": 49,
+   "n": 274,
+   "som": "",
+   "en": "But it was flying man.",
+   "pt": "Mas tava voando, cara."
+  },
+  {
+   "i": 50,
+   "n": 275,
+   "som": "",
+   "en": "No way - it zoomed across the ground.",
+   "pt": "Nada a ver - passou zunindo pelo chão."
+  },
+  {
+   "i": 51,
+   "n": 276,
+   "som": "",
+   "en": "Yeah, you seeing things, man.",
+   "pt": "É, tu tá vendo coisa, cara."
+  },
+  {
+   "i": 52,
+   "n": 277,
+   "som": "",
+   "en": "No way. That was real.",
+   "pt": "Nada disso. Aquilo foi real."
+  },
+  {
+   "i": 53,
+   "n": 278,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Que seja."
+  },
+  {
+   "i": 54,
+   "n": 279,
+   "som": "",
+   "en": "Ohhhh it's kicking in again. Ahh.",
+   "pt": "Ahhh, tá batendo de novo. Ahh."
+  },
+  {
+   "i": 55,
+   "n": 290,
+   "som": "",
+   "en": "Pretty lights.",
+   "pt": "Luzes bonitas."
+  },
+  {
+   "i": 56,
+   "n": 291,
+   "som": "",
+   "en": "Lots of lights.",
+   "pt": "Um monte de luz."
+  },
+  {
+   "i": 57,
+   "n": 292,
+   "som": "",
+   "en": "They're so warm.",
+   "pt": "São tão quentinhas."
+  },
+  {
+   "i": 58,
+   "n": 293,
+   "som": "",
+   "en": "And the trees.",
+   "pt": "E as árvores."
+  },
+  {
+   "i": 59,
+   "n": 294,
+   "som": "",
+   "en": "Where are the women?",
+   "pt": "Cadê as mulheres?"
+  },
+  {
+   "i": 60,
+   "n": 295,
+   "som": "",
+   "en": "So green and pretty.",
+   "pt": "Tão verdes e bonitas."
+  },
+  {
+   "i": 61,
+   "n": 296,
+   "som": "",
+   "en": "I like potatoes.",
+   "pt": "Eu gosto de batata."
+  },
+  {
+   "i": 62,
+   "n": 297,
+   "som": "",
+   "en": "Trees are made of wood.",
+   "pt": "Árvore é feita de madeira."
+  },
+  {
+   "i": 63,
+   "n": 298,
+   "som": "",
+   "en": "I like women and potatoes.",
+   "pt": "Eu gosto de mulher e batata."
+  },
+  {
+   "i": 64,
+   "n": 299,
+   "som": "",
+   "en": "They make smoke when they burn.",
+   "pt": "Fazem fumaça quando queimam."
+  },
+  {
+   "i": 65,
+   "n": 300,
+   "som": "",
+   "en": "But not together.",
+   "pt": "Mas não juntas."
+  },
+  {
+   "i": 66,
+   "n": 301,
+   "som": "",
+   "en": "Animals live in trees.",
+   "pt": "Os bichos moram nas árvores."
+  },
+  {
+   "i": 67,
+   "n": 302,
+   "som": "",
+   "en": "No, not women and trees, women and potatoes.",
+   "pt": "Não, não é mulher com árvore, é mulher com batata."
+  },
+  {
+   "i": 68,
+   "n": 303,
+   "som": "",
+   "en": "I can climb a tree.",
+   "pt": "Eu sei subir em árvore."
+  },
+  {
+   "i": 69,
+   "n": 304,
+   "som": "",
+   "en": "A woman climbing a tree eating potatoes? You're dumb.",
+   "pt": "Uma mulher subindo em árvore e comendo batata? Você é burro."
+  },
+  {
+   "i": 70,
+   "n": 305,
+   "som": "",
+   "en": "Where do trees come from?",
+   "pt": "De onde vêm as árvores?"
+  },
+  {
+   "i": 71,
+   "n": 306,
+   "som": "",
+   "en": "You can't climb a tree and eat potatoes.",
+   "pt": "Não dá pra subir em árvore comendo batata."
+  },
+  {
+   "i": 72,
+   "n": 307,
+   "som": "",
+   "en": "I like bushes, too.",
+   "pt": "Também gosto de arbusto."
+  },
+  {
+   "i": 73,
+   "n": 308,
+   "som": "",
+   "en": "Well, not very easily.",
+   "pt": "Bom, não é muito fácil."
+  },
+  {
+   "i": 74,
+   "n": 309,
+   "som": "",
+   "en": "Because they're green.",
+   "pt": "Porque são verdes."
+  },
+  {
+   "i": 75,
+   "n": 310,
+   "som": "",
+   "en": "Potatoes aren't green.",
+   "pt": "Batata não é verde."
+  },
+  {
+   "i": 76,
+   "n": 311,
+   "som": "",
+   "en": "Ohhh, the pretty lights.",
+   "pt": "Ohhh, as luzes bonitas."
+  },
+  {
+   "i": 77,
+   "n": 312,
+   "som": "",
+   "en": "Oh, my head hurts…",
+   "pt": "Ai, minha cabeça dói..."
+  },
+  {
+   "i": 78,
+   "n": 320,
+   "som": "",
+   "en": "Don't talk to me, man. My head hurts.",
+   "pt": "Não fala comigo, cara. Minha cabeça tá doendo."
+  },
+  {
+   "i": 79,
+   "n": 321,
+   "som": "",
+   "en": "I won't tell anyone.",
+   "pt": "Não vou contar pra ninguém."
+  },
+  {
+   "i": 80,
+   "n": 322,
+   "som": "",
+   "en": "Don't hurt me.",
+   "pt": "Não me machuca."
+  },
+  {
+   "i": 81,
+   "n": 323,
+   "som": "",
+   "en": "I didn't do anything.",
+   "pt": "Não fiz nada."
+  },
+  {
+   "i": 82,
+   "n": 324,
+   "som": "",
+   "en": "I didn't see anything.",
+   "pt": "Não vi nada."
+  },
+  {
+   "i": 83,
+   "n": 325,
+   "som": "",
+   "en": "I didn't hear anything.",
+   "pt": "Não ouvi nada."
+  },
+  {
+   "i": 84,
+   "n": 326,
+   "som": "",
+   "en": "Please, just leave.",
+   "pt": "Por favor, só vai embora."
+  },
+  {
+   "i": 85,
+   "n": 327,
+   "som": "",
+   "en": "Lady, I don't feel much like talking. My fucking head is killing me.",
+   "pt": "Moça, não tô muito a fim de papo. Minha cabeça tá me matando, porra."
+  },
+  {
+   "i": 86,
+   "n": 340,
+   "som": "",
+   "en": "Oh man, you suck.",
+   "pt": "Ah, cara, você é um saco."
+  },
+  {
+   "i": 87,
+   "n": 341,
+   "som": "",
+   "en": "What did you go and ruin a perfect high for?",
+   "pt": "Pra que você foi estragar um barato perfeito?"
+  },
+  {
+   "i": 88,
+   "n": 342,
+   "som": "",
+   "en": "Man, that hurt!",
+   "pt": "Cara, isso doeu!"
+  },
+  {
+   "i": 89,
+   "n": 343,
+   "som": "",
+   "en": "What the hell?",
+   "pt": "Que porra é essa?"
+  },
+  {
+   "i": 90,
+   "n": 344,
+   "som": "",
+   "en": "How's that going to happen?",
+   "pt": "Como é que isso vai acontecer?"
+  },
+  {
+   "i": 91,
+   "n": 400,
+   "som": "",
+   "en": "Tubby's so wonderful.",
+   "pt": "O Tubby é tão maravilhoso."
+  },
+  {
+   "i": 92,
+   "n": 401,
+   "som": "",
+   "en": "Jet makes me so horny.",
+   "pt": "O jet me deixa com um tesão."
+  },
+  {
+   "i": 93,
+   "n": 402,
+   "som": "",
+   "en": "Tubby knows how to take care of his women!",
+   "pt": "O Tubby sabe cuidar das mulheres dele!"
+  },
+  {
+   "i": 94,
+   "n": 403,
+   "som": "",
+   "en": "Isn't Tubby wonderful?",
+   "pt": "O Tubby não é maravilhoso?"
+  },
+  {
+   "i": 95,
+   "n": 404,
+   "som": "",
+   "en": "Oh, baby- Wait! You ain't Tubby.",
+   "pt": "Ai, benzinho- Peraí! Você não é o Tubby."
+  },
+  {
+   "i": 96,
+   "n": 405,
+   "som": "",
+   "en": "Where's our big man at?",
+   "pt": "Cadê o nosso grandão?"
+  },
+  {
+   "i": 97,
+   "n": 406,
+   "som": "",
+   "en": "Doesn't it just make your skin tingle?",
+   "pt": "Não faz a pele formigar?"
+  },
+  {
+   "i": 98,
+   "n": 407,
+   "som": "",
+   "en": "Tubby has the best supply in town.",
+   "pt": "O Tubby tem o melhor estoque da cidade."
+  },
+  {
+   "i": 99,
+   "n": 408,
+   "som": "",
+   "en": "I feel so alive!",
+   "pt": "Me sinto tão viva!"
+  },
+  {
+   "i": 100,
+   "n": 420,
+   "som": "",
+   "en": "Did you hear a load bang?",
+   "pt": "Você ouviu um estrondo?"
+  },
+  {
+   "i": 101,
+   "n": 421,
+   "som": "",
+   "en": "Haven't seen Tubby in a while.",
+   "pt": "Faz um tempo que não vejo o Tubby."
+  },
+  {
+   "i": 102,
+   "n": 422,
+   "som": "",
+   "en": "Where's Tubby?",
+   "pt": "Cadê o Tubby?"
+  },
+  {
+   "i": 103,
+   "n": 423,
+   "som": "",
+   "en": "You seen Tubby?",
+   "pt": "Você viu o Tubby?"
+  },
+  {
+   "i": 104,
+   "n": 440,
+   "som": "",
+   "en": "Oh, my head!",
+   "pt": "Ai, minha cabeça!"
+  },
+  {
+   "i": 105,
+   "n": 441,
+   "som": "",
+   "en": "Where's Tubby! I think I'm going to die!",
+   "pt": "Cadê o Tubby! Acho que vou morrer!"
+  },
+  {
+   "i": 106,
+   "n": 442,
+   "som": "",
+   "en": "I can't take this much longer.",
+   "pt": "Não aguento muito mais."
+  },
+  {
+   "i": 107,
+   "n": 443,
+   "som": "",
+   "en": "Oh, the pain is getting really bad.",
+   "pt": "Ai, a dor tá ficando muito forte."
+  },
+  {
+   "i": 108,
+   "n": 444,
+   "som": "",
+   "en": "Tubby hasn't given us any in a while. Where he at?",
+   "pt": "Faz tempo que o Tubby não dá nada pra gente. Cadê ele?"
+  },
+  {
+   "i": 109,
+   "n": 445,
+   "som": "",
+   "en": "My lips are numb.",
+   "pt": "Minha boca tá dormente."
+  },
+  {
+   "i": 110,
+   "n": 446,
+   "som": "",
+   "en": "I can't feel my fingers.",
+   "pt": "Não sinto os dedos."
+  },
+  {
+   "i": 111,
+   "n": 460,
+   "som": "",
+   "en": "Don't hurt me!",
+   "pt": "Não me machuca!"
+  },
+  {
+   "i": 112,
+   "n": 461,
+   "som": "",
+   "en": "Please, don't!",
+   "pt": "Por favor, não!"
+  },
+  {
+   "i": 113,
+   "n": 462,
+   "som": "",
+   "en": "I didn't take it!",
+   "pt": "Eu não peguei!"
+  },
+  {
+   "i": 114,
+   "n": 463,
+   "som": "",
+   "en": "It wasn't me!",
+   "pt": "Não fui eu!"
+  },
+  {
+   "i": 115,
+   "n": 464,
+   "som": "",
+   "en": "Leave me alone!",
+   "pt": "Me deixa em paz!"
+  },
+  {
+   "i": 116,
+   "n": 465,
+   "som": "",
+   "en": "I didn't know it was yours!",
+   "pt": "Eu não sabia que era seu!"
+  }
+ ]
+}

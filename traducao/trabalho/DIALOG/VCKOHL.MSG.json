@@ -1,0 +1,663 @@
+{
+ "arquivo": "DIALOG/VCKOHL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Chief Librarian Kohl.",
+   "pt": "Você vê o Bibliotecário-Chefe Kohl."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a gentle-looking man in a Vault City uniform.",
+   "pt": "Você vê um homem de aparência gentil com um uniforme de Vault City."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Chief Librarian Kohl.",
+   "pt": "Você vê o Bibliotecário-Chefe Kohl."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a gentle-looking man in a Vault City uniform.",
+   "pt": "Você vê um homem de aparência gentil com um uniforme de Vault City."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I shall make certain that your heroic feats are recorded in the Vault City archives, ",
+   "pt": "Farei questão de que os seus feitos heroicos fiquem registrados nos arquivos de Vault City, "
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "My word! An intruder! Help! Guards!",
+   "pt": "Minha nossa! Um intruso! Socorro! Guardas!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "My word! A mutant in Vault City! Guards! Guards!",
+   "pt": "Minha nossa! Um mutante em Vault City! Guardas! Guardas!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "My word! A ghoul in Vault City! Guards! Guards!",
+   "pt": "Minha nossa! Um necrótico em Vault City! Guardas! Guardas!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "The Information Office is closed for the evening. Come back in the morning.",
+   "pt": "O Escritório de Informações está fechado por hoje. Volte pela manhã."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "The Information Office is closed for the evening. I'll be heading home after I tabulate all these lists.",
+   "pt": "O Escritório de Informações está fechado por hoje. Vou para casa assim que terminar de tabular todas estas listas."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Shhhhh.",
+   "pt": "Shhhhh."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Tread quietly, please.",
+   "pt": "Pise de leve, por favor."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Shhhhh.",
+   "pt": "Shhhhh."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Silence IS a virtue.",
+   "pt": "O silêncio É uma virtude."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Oh... hello! Was there something I could help you with?",
+   "pt": "Ah... olá! Posso ajudar em alguma coisa?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Frazz-urb-luuw!",
+   "pt": "Frazz-urb-luuw!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Nothing. Sorry to disturb you.",
+   "pt": "Nada. Desculpe o incômodo."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Uh... pardon me?",
+   "pt": "Ahn... como é?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Cripple-cripple creep",
+   "pt": "Aleija-aleijado esquisito"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Vaza cambaleando"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Oh my, you must be one of the Servants. You should REALLY head back to Master Barkus at once, or he'll be quite irate!",
+   "pt": "Ora essa, você deve ser um dos serviçais. Devia MESMO voltar para o Mestre Barkus imediatamente, ou ele vai ficar muito irritado!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Okee!",
+   "pt": "Tá bão!"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "This is the Information Center for Vault City. Is this the place you were looking for?",
+   "pt": "Este é o Centro de Informações de Vault City. Era este o lugar que você procurava?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Yes, actually. I had some questions maybe you can answer.",
+   "pt": "Era, sim. Eu tinha umas perguntas que talvez você saiba responder."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Information Center? Do you have any books or manuals?",
+   "pt": "Centro de Informações? Vocês têm livros ou manuais?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Not really. Sorry to disturb you.",
+   "pt": "Não exatamente. Desculpe o incômodo."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Unfortunately, our books are currently being transcribed into electronic format. The extras are being shipped to the\r\n Amenities Offices down the street. You might try there.",
+   "pt": "Infelizmente, nossos livros estão sendo transcritos para formato eletrônico. Os exemplares excedentes estão sendo enviados para o Escritório de Comodidades, rua abaixo. Talvez lá você encontre."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Where are these electronically-formatted books stored?",
+   "pt": "Onde ficam guardados esses livros em formato eletrônico?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "All the books are gone?",
+   "pt": "Todos os livros se foram?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Oh. I have a few questions...",
+   "pt": "Ah. Tenho umas perguntas..."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Maybe I'll check there, then.",
+   "pt": "Então talvez eu dê uma olhada lá."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Hello, again. Did you need help finding anything?",
+   "pt": "Olá outra vez. Precisa de ajuda para encontrar alguma coisa?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Certainly. What questions did you have?",
+   "pt": "Certamente. Que perguntas você tem?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Do you know where I can find a GECK?",
+   "pt": "Sabe onde posso encontrar um G.E.C.K.?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Do you know where I could find the Vault?",
+   "pt": "Sabe onde posso encontrar o Refúgio?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Nothing today, thanks.",
+   "pt": "Hoje nada, valeu."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "A GECK? That name sounds familiar. What does it do?",
+   "pt": "Um G.E.C.K.? Esse nome me soa familiar. O que ele faz?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "You know, I don't know myself. To hear the Elder of my village tell it, it's supposed to be some panacea for my village.\r\n I'm a little more skeptical.",
+   "pt": "Sabe, nem eu sei. Do jeito que a Anciã da minha aldeia conta, é tipo uma panaceia para a aldeia. Eu tenho as minhas dúvidas."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I don't really know.",
+   "pt": "Não sei direito."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Never mind. Maybe we'll talk some other time.",
+   "pt": "Deixa pra lá. Quem sabe a gente conversa outra hora."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "The Vault? Why, the entrance is just down the street... it's the large hole in the side of the mountain.",
+   "pt": "O Refúgio? Ora, a entrada fica logo rua abaixo... é o buraco enorme na encosta da montanha."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Do you know of any other Vaults?",
+   "pt": "Você conhece outros Refúgios?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Thanks for the directions.",
+   "pt": "Valeu pela indicação."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Other Vaults? Hmmm. No, not really. I know other Vaults were built, but we have never come across any of them.\r\n There may be some mention of them in the Central Computer in the Vault.",
+   "pt": "Outros Refúgios? Hmmm. Não, na verdade não. Sei que outros Refúgios foram construídos, mas nunca nos deparamos com nenhum. Talvez haja alguma menção a eles no Computador Central do Refúgio."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "How can I get down to the Vault?",
+   "pt": "Como faço para descer até o Refúgio?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Hmmmm. Well, you know, the Central Computer down in the Vault might have some information about it. We keep most\r\n of the older archives down there.",
+   "pt": "Hmmmm. Bem, o Computador Central lá embaixo, no Refúgio, talvez tenha alguma informação sobre isso. Guardamos a maior parte dos arquivos antigos lá."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "How can I get down to the Vault?",
+   "pt": "Como faço para descer até o Refúgio?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Well, you are a Citizen of the community, aren't you? You are permitted to walk down there.",
+   "pt": "Bem, você tem a Cidadania desta comunidade, não tem? Então pode descer até lá."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Oh you are? Pardon me, pardon me... well, then, you are permitted to simply walk down there and use the computer.",
+   "pt": "Ah, tem? Perdão, perdão... bem, então você pode simplesmente descer até lá e usar o computador."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Well, you'd need to be a Citizen of Vault City first. If you want, you could take the Citizenship test... or better yet,\r\n speak to First Citizen Lynette. I'm sure she might make an exception in your case.",
+   "pt": "Bem, primeiro você precisaria da Cidadania de Vault City. Se quiser, pode fazer o teste de Cidadania... ou melhor, fale com a Primeira Cidadã Lynette. Tenho certeza de que ela pode abrir uma exceção no seu caso."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Uh, but I am a Citizen.",
+   "pt": "Ahn, mas eu já tenho a Cidadania."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Can I ask you some other questions?",
+   "pt": "Posso fazer outras perguntas?"
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Thanks for the information.",
+   "pt": "Valeu pela informação."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Yes, well, everthing is being transcribed because... hmmm. This is a somewhat delicate matter, but I believe my post here\r\n in Vault City has become obsolete.",
+   "pt": "Sim, bem, tudo está sendo transcrito porque... hmmm. É um assunto um tanto delicado, mas creio que o meu posto aqui em Vault City se tornou obsoleto."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Ob-so-lete? What do you mean?",
+   "pt": "Ob-so-le-to? Como assim?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Obsolete?",
+   "pt": "Obsoleto?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Oh. I had some other questions...",
+   "pt": "Ah. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "Sorry to hear it. I have to go.",
+   "pt": "Sinto muito. Preciso ir."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "It means my post here is no longer necessary. It's all for the best.",
+   "pt": "Quer dizer que o meu posto aqui não é mais necessário. É melhor assim."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "They are discussing putting information terminals in every household. These new terminals would all be tied to the List\r\n Server and the Information Archives. Once that is done, the information center... and I... will be unnecessary. It's all for the\r\n best, really.",
+   "pt": "Estão discutindo instalar terminais de informação em todas as casas. Esses novos terminais ficariam todos ligados ao Servidor de Listas e aos Arquivos de Informação. Quando isso for feito, o centro de informações... e eu... seremos desnecessários. É melhor assim, de verdade."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Are you sure?",
+   "pt": "Tem certeza?"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Oh. I had some other questions...",
+   "pt": "Ah. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Sorry to hear it. I have to go.",
+   "pt": "Sinto muito. Preciso ir."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Oh my, yes. The First Citizen is rarely wrong in such matters. Still, I will be sorry to leave this place. I heard they have a position waiting for me in the List Office.",
+   "pt": "Ah, tenho, sim. A Primeira Cidadã raramente se engana nesses assuntos. Ainda assim, vou lamentar deixar este lugar. Ouvi dizer que há um cargo esperando por mim no Escritório de Listas."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "Oh. Well, I'm sorry to hear that all the books were transcribed. I'd much rather read a book than stare at a computer screen.",
+   "pt": "Ah. Puxa, que pena que todos os livros foram transcritos. Prefiro mil vezes ler um livro a ficar olhando para uma tela de computador."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Oh. Well, I'm sorry to hear that all the books were transcribed. I'd much rather read a book than stare at a computer screen.",
+   "pt": "Ah. Puxa, que pena que todos os livros foram transcritos. Prefiro mil vezes ler um livro a ficar olhando para uma tela de computador."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Oh. I had some other questions...",
+   "pt": "Ah. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Sorry to hear it. I have to go.",
+   "pt": "Sinto muito. Preciso ir."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "That's how I feel as well! I have nothing against electronic format mind you, but there is a certain... solidity... in having a book in your hands and turning the pages one by one. Hmmm. You know...",
+   "pt": "É exatamente assim que me sinto! Nada tenho contra o formato eletrônico, veja bem, mas há uma certa... solidez... em ter um livro nas mãos e virar as páginas uma a uma. Hmmm. Sabe..."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Oh. I had some other questions...",
+   "pt": "Ah. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Sorry to hear it. I have to go.",
+   "pt": "Sinto muito. Preciso ir."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "They haven't shipped all the books out to the Amenities Offices yet. I know Randal won't miss them if I gave them to someone who appreciated them... someone like yourself.",
+   "pt": "Ainda não despacharam todos os livros para o Escritório de Comodidades. Sei que o Randal não vai sentir falta deles se eu os der a alguém que saiba apreciá-los... alguém como você."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "I'd love to have them. Thanks.",
+   "pt": "Eu adoraria ficar com eles. Valeu."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I'll go fetch them...",
+   "pt": "Vou buscá-los..."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "Here you go. I hope you enjoy reading them. They are some of my favorites... a little on the technical side, but still quite good.",
+   "pt": "Aqui está. Espero que goste da leitura. São alguns dos meus favoritos... um pouco técnicos, mas ainda assim muito bons."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Thanks. Do you mind if I ask you some other questions?",
+   "pt": "Valeu. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Great. I'll go check these out.",
+   "pt": "Ótimo. Vou dar uma olhada neles."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "The books are being entered into one of the library terminals on the third level of the Vault.\r\n I don't recall which one... it's not one of the ones in the central core, though.",
+   "pt": "Os livros estão sendo inseridos num dos terminais da biblioteca no terceiro nível do Refúgio. Não me lembro qual... mas não é nenhum dos que ficam no núcleo central."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Why is everything being transcribed?",
+   "pt": "Por que tudo está sendo transcrito?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "How can I get down to the Vault?",
+   "pt": "Como faço para descer até o Refúgio?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I see. Do you mind if I ask you some other questions?",
+   "pt": "Entendo. Posso fazer mais algumas perguntas?"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Maybe I'll go see if I can find it.",
+   "pt": "Acho que vou ver se encontro."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "! Well done! Bravo!",
+   "pt": "! Muito bem! Bravo!"
+  }
+ ]
+}

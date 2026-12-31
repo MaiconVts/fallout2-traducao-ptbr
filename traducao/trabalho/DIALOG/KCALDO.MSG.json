@@ -1,0 +1,523 @@
+{
+ "arquivo": "DIALOG/KCALDO.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a sickly man dressed in very dirty robes.",
+   "pt": "Você vê um homem doentio, vestindo uma túnica imunda."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Aldo, the Town Greeter. You think you can see his breath from here.",
+   "pt": "Você vê Aldo, o Recepcionista da Cidade. Acha que dá pra sentir o bafo dele daqui."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "Hello there, I haven’t seen you in Klamath before. I’m Aldo, the town greeter. (hic)\r\n It’s my job to greet anyone new in town and to answer any questions they might have about\r\n our bucolic little burg. Welcome to Klamath. (hic) Who might you be?",
+   "pt": "Olá, olá, nunca vi você por Klamath antes. Eu sou o Aldo, o recepcionista da cidade. (hic) Meu trabalho é dar as boas-vindas a todo recém-chegado e responder qualquer pergunta sobre o nosso bucólico lugarejo. Boas-vindas a Klamath. (hic) E quem seria você?"
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": "Uhh, thanks for the greeting. I’m just a traveler.",
+   "pt": "Ahn, valeu pela recepção. Estou só de passagem."
+  },
+  {
+   "i": 4,
+   "n": 202,
+   "som": "",
+   "en": "My name’s ",
+   "pt": "Meu nome é "
+  },
+  {
+   "i": 5,
+   "n": 203,
+   "som": "",
+   "en": " . Thanks for welcoming me here.",
+   "pt": " . Valeu pela recepção."
+  },
+  {
+   "i": 6,
+   "n": 204,
+   "som": "",
+   "en": " of Arroyo. I’m the Chosen One.",
+   "pt": " de Arroyo. Eu sou a Alma Escolhida."
+  },
+  {
+   "i": 7,
+   "n": 205,
+   "som": "",
+   "en": "You don’t need to know my name or anything else about me. Go away, you filthy drunkard.",
+   "pt": "Você não precisa saber meu nome nem nada sobre mim. Some daqui, seu bêbado imundo."
+  },
+  {
+   "i": 8,
+   "n": 206,
+   "som": "",
+   "en": "I don’t think a town like Klamath would have a drunk like you as a greeter, or anything else.",
+   "pt": "Duvido que uma cidade como Klamath tenha um bêbado que nem você como recepcionista, ou como qualquer outra coisa."
+  },
+  {
+   "i": 9,
+   "n": 300,
+   "som": "",
+   "en": "The Chosen One. Oh mighty ",
+   "pt": "A Alma Escolhida. Oh, grande "
+  },
+  {
+   "i": 10,
+   "n": 301,
+   "som": "",
+   "en": ", you must be very important and powerful among your people. Surely one of your great (hic)\r\n stature would be happy to follow our custom of tipping the town greeter. (urp)",
+   "pt": ", o seu povo deve ter você na mais alta conta. Certamente alguém de tamanha (hic) estatura teria prazer em seguir o nosso costume de dar uma gorjeta ao recepcionista da cidade. (urp)"
+  },
+  {
+   "i": 11,
+   "n": 302,
+   "som": "",
+   "en": "Here’s a tip for you - stay away from the booze for a while.",
+   "pt": "Vai uma dica: fica longe da bebida por um tempo."
+  },
+  {
+   "i": 12,
+   "n": 303,
+   "som": "",
+   "en": "A tip, huh? Well I guess it’s worth $5 to get you off my back.",
+   "pt": "Gorjeta, é? Bom, acho que vale $5 pra me livrar de você."
+  },
+  {
+   "i": 13,
+   "n": 304,
+   "som": "",
+   "en": "Well, I wouldn’t want to go against custom. Is $5 enough? ",
+   "pt": "Bom, não quero contrariar o costume. $5 dá? "
+  },
+  {
+   "i": 14,
+   "n": 305,
+   "som": "",
+   "en": "You should give me a tip, just so I won’t take the time to rid Klamath of your filthy hide.",
+   "pt": "Você é que devia me dar gorjeta, só pra eu não me dar ao trabalho de livrar Klamath da sua carcaça imunda."
+  },
+  {
+   "i": 15,
+   "n": 306,
+   "som": "",
+   "en": "Sorry, the Chosen One has little use for money -— I have none to give you.",
+   "pt": "Desculpa, a Alma Escolhida não liga muito pra dinheiro -- não tenho nenhum pra te dar."
+  },
+  {
+   "i": 16,
+   "n": 350,
+   "som": "",
+   "en": "Well, friend ",
+   "pt": "Bem, amizade, "
+  },
+  {
+   "i": 17,
+   "n": 351,
+   "som": "",
+   "en": ", since you’re new to these (hic) parts, and look as though you could use (urp) some pointers,\r\n I’ll let you know that it’s customary to tip the town greeter before asking any questions and such.",
+   "pt": ", já que você não conhece estas (hic) bandas, e parece estar precisando (urp) de umas dicas, vou te contar que é costume dar uma gorjeta ao recepcionista da cidade antes de fazer qualquer pergunta e tal."
+  },
+  {
+   "i": 18,
+   "n": 355,
+   "som": "",
+   "en": "Sorry, I can’t spare any money for you.",
+   "pt": "Desculpa, não posso te dar dinheiro nenhum."
+  },
+  {
+   "i": 19,
+   "n": 400,
+   "som": "",
+   "en": "Well stranger, since you’re (hic) new to these parts, you probably don’t (urp) know that it’s\r\n (hic) customary to tip the town greeter before asking any questions and such.",
+   "pt": "Bem, visitante, já que você é (hic) novidade por estas bandas, provavelmente não (urp) sabe que é (hic) costume dar uma gorjeta ao recepcionista da cidade antes de fazer qualquer pergunta e tal."
+  },
+  {
+   "i": 20,
+   "n": 450,
+   "som": "",
+   "en": "Thanks for the money, friend. (urp) I’m going to use it to get some (hic) medicine for my dry\r\n throat. Consider yourself officially (hic) greeted to the town of Klamath. Do you have any questions\r\n about our fair (urp) metropolis?",
+   "pt": "Valeu pelo dinheiro, amizade. (urp) Vou usar pra arrumar um (hic) remédio pra minha garganta seca. Considere-se oficialmente (hic) recepcionado na cidade de Klamath. Alguma pergunta sobre a nossa bela (urp) metrópole?"
+  },
+  {
+   "i": 21,
+   "n": 451,
+   "som": "",
+   "en": "No thanks, I think I can figure things out here on my own.",
+   "pt": "Não, valeu, acho que me viro por aqui sem ajuda."
+  },
+  {
+   "i": 22,
+   "n": 452,
+   "som": "",
+   "en": "Well, actually, I was curious about a thing or two.",
+   "pt": "Bom, na verdade, eu queria saber de uma coisa ou outra."
+  },
+  {
+   "i": 23,
+   "n": 453,
+   "som": "",
+   "en": "Aldo, I’m looking for a trader that sells beforetime things. You know, really old stuff.",
+   "pt": "Aldo, estou procurando um comerciante que venda coisas de antes. Sabe, coisas bem antigas."
+  },
+  {
+   "i": 24,
+   "n": 500,
+   "som": "",
+   "en": "Ask away, oh benefactor of mine.",
+   "pt": "Pergunte à vontade, ó meu benfeitor."
+  },
+  {
+   "i": 25,
+   "n": 501,
+   "som": "",
+   "en": "What do folks do here in Klamath?",
+   "pt": "O que o pessoal faz aqui em Klamath?"
+  },
+  {
+   "i": 26,
+   "n": 502,
+   "som": "",
+   "en": "Where can I trade things or find healing?",
+   "pt": "Onde eu posso trocar coisas ou arranjar cura?"
+  },
+  {
+   "i": 27,
+   "n": 503,
+   "som": "",
+   "en": "Tell me about geckos.",
+   "pt": "Me fala das lagartixas."
+  },
+  {
+   "i": 28,
+   "n": 504,
+   "som": "",
+   "en": "Where do you buy your booze?",
+   "pt": "Onde você compra a sua bebida?"
+  },
+  {
+   "i": 29,
+   "n": 505,
+   "som": "",
+   "en": "Thanks, I think that’s all I need to know for now.",
+   "pt": "Valeu, acho que por enquanto é só isso."
+  },
+  {
+   "i": 30,
+   "n": 506,
+   "som": "",
+   "en": "Do you know where I might find a GECK?",
+   "pt": "Você sabe onde posso achar um G.E.C.K.?"
+  },
+  {
+   "i": 31,
+   "n": 550,
+   "som": "",
+   "en": "Thanks for nothing. I hope you don’t stay in town too long. We don’t need your kind here.\r\n Humph. Tribals -- they’re all the same.",
+   "pt": "Obrigado por nada. Espero que você não fique muito tempo na cidade. Não precisamos da sua laia aqui. Humpf. Tribais -- são todos iguais."
+  },
+  {
+   "i": 32,
+   "n": 600,
+   "som": "",
+   "en": "Here in Klamath some people farm, some raise brahmin, but trapping geckos is what most of the\r\n people do.",
+   "pt": "Aqui em Klamath uns plantam, outros criam brahmin, mas caçar lagartixa com armadilha é o que quase todo mundo faz."
+  },
+  {
+   "i": 33,
+   "n": 601,
+   "som": "",
+   "en": "What’s a gecko?",
+   "pt": "O que é uma lagartixa?"
+  },
+  {
+   "i": 34,
+   "n": 602,
+   "som": "",
+   "en": "Oh, thanks. I guess that’s all I need to know.",
+   "pt": "Ah, valeu. Acho que era só isso."
+  },
+  {
+   "i": 35,
+   "n": 603,
+   "som": "",
+   "en": "That’s interesting. I have another question, though.",
+   "pt": "Interessante. Mas tenho outra pergunta."
+  },
+  {
+   "i": 36,
+   "n": 650,
+   "som": "",
+   "en": "A gecko is a large lizard that’s hunted by the trappers round these parts for its meat and\r\n hide. But, it sure is a lot of work to catch them dang critters - and dangerous too. My advice to a\r\n friend...avoid it. It's far too much work.",
+   "pt": "A lagartixa é um lagartão que os armadilheiros daqui caçam pela carne e pelo couro. Mas é um trabalho danado pegar essas pestes - e perigoso também. Meu conselho de amigo... fuja disso. Dá trabalho demais."
+  },
+  {
+   "i": 37,
+   "n": 651,
+   "som": "",
+   "en": "Oh, thanks. I guess that’s all I need to know.",
+   "pt": "Ah, valeu. Acho que era só isso."
+  },
+  {
+   "i": 38,
+   "n": 652,
+   "som": "",
+   "en": "Hmm. One more thing, Aldo.",
+   "pt": "Hmm. Mais uma coisa, Aldo."
+  },
+  {
+   "i": 39,
+   "n": 700,
+   "som": "",
+   "en": "You can buy or trade things at Buckner House and also the Golden Gecko. Sometimes they even\r\n have healing herbs available -- not that they’d give me any for my (hic) condition. They’re both run\r\n by real skinflints. Just get a little behind on your (hic) tab and out you go, into the cold and rain.",
+   "pt": "Dá pra comprar ou trocar coisas na Buckner House e também no Golden Gecko. Às vezes até têm ervas de cura - não que fossem me dar alguma pro meu (hic) problema. Os dois são tocados por uns mãos de vaca de verdade. Basta atrasar um pouquinho a (hic) conta que te botam pra fora, no frio e na chuva."
+  },
+  {
+   "i": 40,
+   "n": 701,
+   "som": "",
+   "en": "Thanks for the information, that’s all I need for now.",
+   "pt": "Valeu pela informação, por agora é só."
+  },
+  {
+   "i": 41,
+   "n": 702,
+   "som": "",
+   "en": "I’ve always found the fresh air invigorating. Hmm, I have another question for you.",
+   "pt": "Sempre achei o ar fresco revigorante. Hmm, tenho outra pergunta pra você."
+  },
+  {
+   "i": 42,
+   "n": 750,
+   "som": "",
+   "en": "I know that you couldn’t spare any money for the official town greeter earlier, but perhaps\r\n (hic) this time you are feeling more generous and are ready to be greeted ‘officially’ to Klamath.",
+   "pt": "Eu sei que você não pôde ceder um trocado ao recepcionista oficial da cidade mais cedo, mas quem sabe (hic) desta vez você esteja com mais generosidade e queira uma recepção 'oficial' em Klamath."
+  },
+  {
+   "i": 43,
+   "n": 751,
+   "som": "",
+   "en": "I guess I could spare $5 to keep you off my back.",
+   "pt": "Acho que posso soltar $5 pra você largar do meu pé."
+  },
+  {
+   "i": 44,
+   "n": 752,
+   "som": "",
+   "en": "I felt that something was missing. Here’s $5; I’m ready to be Greeted.",
+   "pt": "Senti que faltava alguma coisa. Toma $5; quero a minha recepção."
+  },
+  {
+   "i": 45,
+   "n": 753,
+   "som": "",
+   "en": "No, thanks, I don’t think I need your official greeting.",
+   "pt": "Não, valeu, acho que não preciso da sua recepção oficial."
+  },
+  {
+   "i": 46,
+   "n": 754,
+   "som": "",
+   "en": "I think I’d rather have your insides greet my blade.",
+   "pt": "Acho que prefiro apresentar as suas tripas à minha lâmina."
+  },
+  {
+   "i": 47,
+   "n": 800,
+   "som": "",
+   "en": "Hey there, friend, good to see you again. Can you spare some money for a bit of medicine? My\r\n throat is getting dryer and scratchier (hic) all the time. I could even throw in another official\r\n (urp) greeting.",
+   "pt": "Ei, amizade, que bom te ver de novo. Pode me arrumar um dinheirinho pra um remedinho? Minha garganta tá cada vez mais (hic) seca e arranhando. Posso até jogar de brinde outra recepção (urp) oficial."
+  },
+  {
+   "i": 48,
+   "n": 801,
+   "som": "",
+   "en": "Sure, I can always spare $5 for a friend’s medicine.",
+   "pt": "Claro, sempre posso soltar $5 pro remédio de um amigo."
+  },
+  {
+   "i": 49,
+   "n": 802,
+   "som": "",
+   "en": "Sorry, Aldo I can’t spare any right now.",
+   "pt": "Desculpa, Aldo, agora não dá."
+  },
+  {
+   "i": 50,
+   "n": 803,
+   "som": "",
+   "en": "I think you’ve had enough medicine. You should sweat that poison out of your system with some\r\n hard work.",
+   "pt": "Acho que você já tomou remédio demais. Devia suar esse veneno pra fora com um bom trabalho pesado."
+  },
+  {
+   "i": 51,
+   "n": 810,
+   "som": "",
+   "en": "Thanks for nothing. How can you be so cruel to someone as unwell as myself? Damn tribals!\r\n (Aldo spits on the ground at your feet, dribbling a bit on his scruffy chin)",
+   "pt": "Obrigado por nada. Como você pode ter tanta crueldade com uma pessoa tão doente como eu? Malditos tribais! (Aldo cospe no chão aos seus pés, babando um pouco no queixo barbudo)"
+  },
+  {
+   "i": 52,
+   "n": 820,
+   "som": "",
+   "en": "I’m certain that your generosity to someone as needful as myself (hic) will bring you good\r\n luck. I hope to see you again soon.",
+   "pt": "Tenho certeza de que a sua generosidade com alguém tão necessitado como eu (hic) vai te trazer boa sorte. Espero te ver de novo em breve."
+  },
+  {
+   "i": 53,
+   "n": 830,
+   "som": "",
+   "en": "I could sure use some money for medicine. I feel pretty weak - but if you can’t (cough, cough)\r\n spare any (cough), I guess I understand. Maybe next time, if I’m still around (cough) by then.",
+   "pt": "Um dinheiro pro remédio viria bem a calhar. Ando bem fraco - mas se você não pode (cof, cof) me ceder nada (cof), acho que entendo. Quem sabe da próxima vez, se eu ainda estiver por aqui (cof) até lá."
+  },
+  {
+   "i": 54,
+   "n": 850,
+   "som": "",
+   "en": "You mean my much needed medicine? (hic) Well, I used to buy it at either the Golden Gecko or\r\n the Buckner Place (urp), but they won’t sell it to me until I pay some money on my bill. Lucky for\r\n me, Whiskey Bob's been making a bit of medicine for some of his friends.",
+   "pt": "Você diz o meu tão necessário remédio? (hic) Bom, eu comprava no Golden Gecko ou na casa da Buckner (urp), mas não me vendem mais enquanto eu não pagar um pouco do que devo. Pra minha sorte, o Whiskey Bob anda fazendo um remedinho pra alguns amigos."
+  },
+  {
+   "i": 55,
+   "n": 851,
+   "som": "",
+   "en": "I’m glad you found a source for your medicine. I guess that’s all I need to know for now.",
+   "pt": "Que bom que você achou uma fonte pro seu remédio. Acho que por enquanto é só isso."
+  },
+  {
+   "i": 56,
+   "n": 852,
+   "som": "",
+   "en": "Interesting. Where would I find this Whiskey Bob?",
+   "pt": "Interessante. Onde eu acho esse Whiskey Bob?"
+  },
+  {
+   "i": 57,
+   "n": 853,
+   "som": "",
+   "en": "Thanks, Aldo. Tell me about something else, though.",
+   "pt": "Valeu, Aldo. Mas me fala de outra coisa."
+  },
+  {
+   "i": 58,
+   "n": 860,
+   "som": "",
+   "en": "Whiskey Bob is usually (urp) at Buckner’s Place right here in downtown. I don't think he's\r\n been able to get out to tend his still lately. He's just not a reliable source of medicine for someone\r\n as (hic) unwell as myself.",
+   "pt": "O Whiskey Bob costuma estar (urp) na casa da Buckner, bem aqui no centro. Acho que ele não anda conseguindo sair pra cuidar do alambique ultimamente. Não é uma fonte confiável de remédio pra alguém tão (hic) doente como eu."
+  },
+  {
+   "i": 59,
+   "n": 861,
+   "som": "",
+   "en": "Thanks for the information, Aldo. That’s about all I need to know.",
+   "pt": "Valeu pela informação, Aldo. É mais ou menos tudo que eu precisava saber."
+  },
+  {
+   "i": 60,
+   "n": 862,
+   "som": "",
+   "en": "Glad you found another supplier. Uh, could you breathe a bit more downwind? I’ve got another\r\n question for you.",
+   "pt": "Que bom que você arrumou outro fornecedor. Ahn, dá pra bafejar um pouco mais pro outro lado? Tenho outra pergunta."
+  },
+  {
+   "i": 61,
+   "n": 870,
+   "som": "",
+   "en": "Hello there, Friend -- you look a bit perplexed. What you need is an friend here in town. I’m\r\n Aldo, the town greeter.",
+   "pt": "Olá, amizade -- você parece meio sem rumo. O que você precisa é de um amigo aqui na cidade. Eu sou o Aldo, o recepcionista da cidade."
+  },
+  {
+   "i": 62,
+   "n": 871,
+   "som": "",
+   "en": "Friend? Heh, heh, ",
+   "pt": "Amigo? He, he, "
+  },
+  {
+   "i": 63,
+   "n": 872,
+   "som": "",
+   "en": " like friend.",
+   "pt": " gostar amigo."
+  },
+  {
+   "i": 64,
+   "n": 873,
+   "som": "",
+   "en": "Urk, (sniff, sniff) bad smell. Go away now.",
+   "pt": "Urk, (funga, funga) cheiro ruim. Ir embora agora."
+  },
+  {
+   "i": 65,
+   "n": 880,
+   "som": "",
+   "en": "If you give me $20 I’ll be your friend and I’ll make sure everyone else is, too. That’s how it\r\n works here in the big city.",
+   "pt": "Se você me der $20 eu viro seu amigo e garanto que todo mundo vire também. É assim que funciona aqui na cidade grande."
+  },
+  {
+   "i": 66,
+   "n": 881,
+   "som": "",
+   "en": "Toowa-eee-nty? Ook?  Beeg Cee-tee? Ook?",
+   "pt": "Viiin-teee? Uh? Ci-daa-de Grande? Uh?"
+  },
+  {
+   "i": 67,
+   "n": 882,
+   "som": "",
+   "en": "Give man pretty leaf now?",
+   "pt": "Dar folha bonita pra homem agora?"
+  },
+  {
+   "i": 68,
+   "n": 890,
+   "som": "",
+   "en": "A Geck? Heck, you mean a gecko. Never heard about a geck but I’ll tell you about geckos.",
+   "pt": "Um Geck? Ora, você quer dizer gecko, lagartixa. Nunca ouvi falar de geck, mas das lagartixas eu te conto."
+  },
+  {
+   "i": 69,
+   "n": 900,
+   "som": "",
+   "en": "Old stuff, huh? (urp) Well the only (hic) trader I know who trades much old stuff is\r\n (hic) Vic.",
+   "pt": "Coisa antiga, é? (urp) Bom, o único (hic) comerciante que eu conheço que mexe com muita coisa antiga é o (hic) Vic."
+  },
+  {
+   "i": 70,
+   "n": 901,
+   "som": "",
+   "en": "Vic? Where can I find this Vic?",
+   "pt": "Vic? Onde eu acho esse Vic?"
+  },
+  {
+   "i": 71,
+   "n": 910,
+   "som": "",
+   "en": "Well now (hic), I haven’t seen Vic for a while. I don’t rightly (urp) know where he might have\r\n run off to. You might talk to (urp) Jenny over at the bath house. She and Vic were pretty (hic) thick.\r\n Heh, heh, heh. Get it? Oh my, I haven’t lost my touch.",
+   "pt": "Pois é (hic), faz um tempo que não vejo o Vic. Não sei direito (urp) pra onde ele se mandou. Você pode falar (urp) com a Jenny lá na casa de banho. Ela e o Vic eram bem (hic) chegados. He, he, he. Pegou? Ah, não perdi o jeito."
+  },
+  {
+   "i": 72,
+   "n": 911,
+   "som": "",
+   "en": "It’s nice to know that no matter how low you sink, you can’t lose something you never had. Let\r\n me risk asking you something else.",
+   "pt": "É bom saber que, por mais baixo que você chegue, não dá pra perder o que nunca teve. Deixa eu arriscar outra pergunta."
+  },
+  {
+   "i": 73,
+   "n": 912,
+   "som": "",
+   "en": "Thankfully, you’re one-of-a-kind, Aldo. I guess that’s all I need to know.",
+   "pt": "Ainda bem que não existe outro igual a você, Aldo. Acho que era só isso."
+  }
+ ]
+}

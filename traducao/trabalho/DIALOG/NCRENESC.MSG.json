@@ -1,0 +1,2301 @@
+{
+ "arquivo": "DIALOG/NCRENESC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Renesco the Rocketman.",
+   "pt": "Você vê Renesco, o Rocketman."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see an old man with a pair of huge, garish glasses. He sighs irritatedly as you watch.",
+   "pt": "Você vê um velho com um par de óculos enormes e espalhafatosos. Ele suspira irritado enquanto você olha."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "You see Renesco the Rocketman. As you watch, he takes off his cracked glasses and polishes the one good lens.",
+   "pt": "Você vê Renesco, o Rocketman. Enquanto você olha, ele tira os óculos rachados e limpa a única lente boa."
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": "You see Renesco the Rocketman. As you watch, he takes off his cracked glasses and polishes the one good lens.",
+   "pt": "Você vê Renesco, o Rocketman. Enquanto você olha, ele tira os óculos rachados e limpa a única lente boa."
+  },
+  {
+   "i": 4,
+   "n": 210,
+   "som": "",
+   "en": "One more lens, that's all I ask.",
+   "pt": "Mais uma lente, é só o que eu peço."
+  },
+  {
+   "i": 5,
+   "n": 211,
+   "som": "",
+   "en": "Goddamn glasses!",
+   "pt": "Malditos óculos!"
+  },
+  {
+   "i": 6,
+   "n": 212,
+   "som": "",
+   "en": "Damn my eyes!",
+   "pt": "Malditos olhos!"
+  },
+  {
+   "i": 7,
+   "n": 213,
+   "som": "",
+   "en": "You gonna BUY something?",
+   "pt": "Vai COMPRAR alguma coisa?"
+  },
+  {
+   "i": 8,
+   "n": 214,
+   "som": "",
+   "en": "This ain't a soup kitchen. You gonna BUY something?",
+   "pt": "Isto aqui não é sopa dos pobres. Vai COMPRAR alguma coisa?"
+  },
+  {
+   "i": 9,
+   "n": 215,
+   "som": "",
+   "en": "I'm gonna go blind I keep up this line of work.",
+   "pt": "Vou ficar cego se continuar nesse ramo."
+  },
+  {
+   "i": 10,
+   "n": 216,
+   "som": "",
+   "en": "Gonna need some more base chemtex nine…",
+   "pt": "Vou precisar de mais base de chemtex nove..."
+  },
+  {
+   "i": 11,
+   "n": 217,
+   "som": "",
+   "en": "Demand's picking up…",
+   "pt": "A procura está aumentando..."
+  },
+  {
+   "i": 12,
+   "n": 225,
+   "som": "",
+   "en": "Go to hell.",
+   "pt": "Vá pro inferno."
+  },
+  {
+   "i": 13,
+   "n": 226,
+   "som": "",
+   "en": "Get outta here, or I'll have you shot to death. Twice.",
+   "pt": "Some daqui, ou mando te encherem de tiro até morrer. Duas vezes."
+  },
+  {
+   "i": 14,
+   "n": 227,
+   "som": "",
+   "en": "Get OUT of here.",
+   "pt": "SUMA daqui."
+  },
+  {
+   "i": 15,
+   "n": 228,
+   "som": "",
+   "en": "Out! Out! Out! Out! Out!",
+   "pt": "Fora! Fora! Fora! Fora! Fora!"
+  },
+  {
+   "i": 16,
+   "n": 235,
+   "som": "",
+   "en": "(The old man pushes his broken glasses up on his nose and sighs in exasperation.) YES? What is it you want? ",
+   "pt": "(O velho empurra os óculos quebrados no nariz e suspira, exasperado.) SIM? O que é que você quer? "
+  },
+  {
+   "i": 17,
+   "n": 236,
+   "som": "",
+   "en": "Come on, man, out with it!",
+   "pt": "Anda, homem, desembucha!"
+  },
+  {
+   "i": 18,
+   "n": 237,
+   "som": "",
+   "en": "Come on, woman, out with it!",
+   "pt": "Anda, mulher, desembucha!"
+  },
+  {
+   "i": 19,
+   "n": 238,
+   "som": "",
+   "en": "Okee dokee it coming out…you better stand back (Zip.)",
+   "pt": "Beleleza, já tá saindo... melhor chegar pra trás (Zip.)"
+  },
+  {
+   "i": 20,
+   "n": 239,
+   "som": "",
+   "en": "Okee dokee. Need open bra first. Hold on (Zip.)",
+   "pt": "Beleleza. Precisa abrir sutiã primeiro. Espera (Zip.)"
+  },
+  {
+   "i": 21,
+   "n": 240,
+   "som": "",
+   "en": "Whut me WANT? Whut you GOT?",
+   "pt": "Que que eu QUERO? Que que cê TEM?"
+  },
+  {
+   "i": 22,
+   "n": 241,
+   "som": "",
+   "en": "Stare at him for a second, just to make sure he's real, then wander away",
+   "pt": "Ficar olhando pra ele um segundo, só pra ter certeza de que é real, e sair andando"
+  },
+  {
+   "i": 23,
+   "n": 242,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 24,
+   "n": 243,
+   "som": "",
+   "en": "Hey, I have a pair of glasses, if you want them.",
+   "pt": "Olha, tenho um par de óculos, se você quiser."
+  },
+  {
+   "i": 25,
+   "n": 244,
+   "som": "",
+   "en": "How's the glasses?",
+   "pt": "Que tal os óculos?"
+  },
+  {
+   "i": 26,
+   "n": 245,
+   "som": "",
+   "en": "You know, there are decaf brands that taste just as good as the real thing.",
+   "pt": "Sabe, tem marcas descafeinadas tão gostosas quanto as de verdade."
+  },
+  {
+   "i": 27,
+   "n": 246,
+   "som": "",
+   "en": "Man, am I in the wrong place. Goodbye.",
+   "pt": "Cara, estou no lugar errado. Tchau."
+  },
+  {
+   "i": 28,
+   "n": 255,
+   "som": "",
+   "en": "(Stares in shock.)",
+   "pt": "(Fica olhando em choque.)"
+  },
+  {
+   "i": 29,
+   "n": 256,
+   "som": "",
+   "en": "…another postnatally-aborted wreck in a post-holocaust world replete with idiot man-children. (Raises his fists.)\r\n Out of my shop! Get out at once! Don't you come back, you hear?!",
+   "pt": "...mais um aborto pós-parto num mundo pós-holocausto repleto de crianções idiotas. (Ergue os punhos.) Fora da minha loja! Saia já! E não volte, ouviu?!"
+  },
+  {
+   "i": 30,
+   "n": 257,
+   "som": "",
+   "en": "Me sorry little ",
+   "pt": "Mim pede desculpa, pequeno "
+  },
+  {
+   "i": 31,
+   "n": 258,
+   "som": "",
+   "en": "Me not know how to put bra back on",
+   "pt": "Mim não sabe botar sutiã de volta"
+  },
+  {
+   "i": 32,
+   "n": 259,
+   "som": "",
+   "en": "No shout at ",
+   "pt": "Não grita com "
+  },
+  {
+   "i": 33,
+   "n": 260,
+   "som": "",
+   "en": " hate you! ",
+   "pt": " odeia você! "
+  },
+  {
+   "i": 34,
+   "n": 261,
+   "som": "",
+   "en": "I'm going, I'm going. For now.",
+   "pt": "Estou indo, estou indo. Por enquanto."
+  },
+  {
+   "i": 35,
+   "n": 270,
+   "som": "",
+   "en": "Me? Oh, I'm just jolly Saint Nick, you cranially challenged half-wit.",
+   "pt": "Eu? Ah, sou só o alegre São Nicolau, seu pateta de crânio deficiente."
+  },
+  {
+   "i": 36,
+   "n": 271,
+   "som": "",
+   "en": "Me? I'm jolly Saint Nick. And YOU must be that stupid thug-for-hire that's been roaming around town like a\r\n starved dog hungry for its own excrement.",
+   "pt": "Eu? Sou o alegre São Nicolau. E VOCÊ deve ser o tal capanga de aluguel imbecil que anda rondando a cidade que nem um cachorro faminto atrás do próprio excremento."
+  },
+  {
+   "i": 37,
+   "n": 272,
+   "som": "",
+   "en": "Me? I'm jolly ol' Saint Nick. And YOU must be that stupid piece of tailchasing porno trash that's hung like\r\n a horse and as stupid as one.",
+   "pt": "Eu? Sou o bom e velho São Nicolau. E VOCÊ deve ser o tal lixo pornô imbecil que só corre atrás de rabo, dotado que nem um cavalo e burro igual."
+  },
+  {
+   "i": 38,
+   "n": 273,
+   "som": "",
+   "en": "Me? I'm jolly ol' Saint Nick. And YOU must be that stupid slip of porno trash that trench coat-wearing elderly\r\n men use to fulfill their masturbatory fantasies.",
+   "pt": "Eu? Sou o bom e velho São Nicolau. E VOCÊ deve ser a tal lasquinha de lixo pornô imbecil que velhos de sobretudo usam pra realizar fantasias masturbatórias."
+  },
+  {
+   "i": 39,
+   "n": 274,
+   "som": "",
+   "en": "Well, I'm glad I don't have to introduce myself then. What do you do here, \"Nick?\"",
+   "pt": "Bom, ainda bem que não preciso me apresentar, então. O que você faz aqui, \"Nicolau\"?"
+  },
+  {
+   "i": 40,
+   "n": 275,
+   "som": "",
+   "en": "Saint Nick? Who the hell is that?",
+   "pt": "São Nicolau? Quem diabos é esse?"
+  },
+  {
+   "i": 41,
+   "n": 276,
+   "som": "",
+   "en": "Look grandpa, one more comment like that, and I'll be wearing your teeth as a necklace.",
+   "pt": "Olha, vovô, mais um comentário desses e eu vou usar seus dentes de colar."
+  },
+  {
+   "i": 42,
+   "n": 277,
+   "som": "",
+   "en": "Look, I'm going to let your comment slide…this time. Now, who are you?",
+   "pt": "Olha, vou deixar essa passar... desta vez. Agora, quem é você?"
+  },
+  {
+   "i": 43,
+   "n": 278,
+   "som": "",
+   "en": "Impressive vocabulary…\"Nick.\" You from around here?",
+   "pt": "Vocabulário impressionante... \"Nicolau\". Você é daqui?"
+  },
+  {
+   "i": 44,
+   "n": 279,
+   "som": "",
+   "en": "Forget this. I'm out of here.",
+   "pt": "Esquece. Vou embora."
+  },
+  {
+   "i": 45,
+   "n": 290,
+   "som": "",
+   "en": "(Glares at you, then snorts.) Name's Renesco. Just tell me what it is you want, you…well, whatever it is you are.\r\n (Squints at you.) You look like one of those sun-worshipping primates under all that get-up.",
+   "pt": "(Encara você e bufa.) Meu nome é Renesco. Só me diga o que quer, seu... bom, seja lá o que você for. (Aperta os olhos.) Você tem cara de um daqueles primatas adoradores do sol debaixo dessa tralha toda."
+  },
+  {
+   "i": 46,
+   "n": 291,
+   "som": "",
+   "en": "I'm from a village to the northwest. Arroyo.",
+   "pt": "Venho de uma aldeia a noroeste. Arroyo."
+  },
+  {
+   "i": 47,
+   "n": 292,
+   "som": "",
+   "en": "What do you sell here?",
+   "pt": "O que você vende aqui?"
+  },
+  {
+   "i": 48,
+   "n": 293,
+   "som": "",
+   "en": "What do I WANT? I don't really know. Most of the time I ignore my quest and walk into the homes of others,\r\n riffling through people's shelves...oooh, like those over there!",
+   "pt": "O que eu QUERO? Sei lá. Na maior parte do tempo eu ignoro a minha missão e entro na casa dos outros, fuçando as prateleiras das pessoas... uuuh, que nem aquelas ali!"
+  },
+  {
+   "i": 49,
+   "n": 294,
+   "som": "",
+   "en": "You have an interesting vocabulary…Renesco. Are you from around here?",
+   "pt": "Você tem um vocabulário interessante... Renesco. Você é daqui?"
+  },
+  {
+   "i": 50,
+   "n": 295,
+   "som": "",
+   "en": "I'm outta here.",
+   "pt": "Fui."
+  },
+  {
+   "i": 51,
+   "n": 305,
+   "som": "",
+   "en": "I sell recreational chems mostly. That's why they gave me that idiotic appellation, 'the Rocketman.' Hmmmph. I\r\n also sell some caravan supplies. You NEED anything or can I get back to something important?",
+   "pt": "Vendo narcos recreativos, principalmente. É por isso que me deram essa alcunha idiota, \"Rocketman\". Humpf. Também vendo suprimentos de caravana. PRECISA de alguma coisa ou posso voltar ao que importa?"
+  },
+  {
+   "i": 52,
+   "n": 306,
+   "som": "",
+   "en": "Rocketman, huh? Know the line in that Elton John song, \"Rocketman, burning off the mmmncfnfm there at home?' What's\r\n he really saying there?",
+   "pt": "Rocketman, é? Conhece aquele verso da música do Elton John, \"Rocket man, burning off the mmmncfnfm there at home\"? O que ele está dizendo ali, de verdade?"
+  },
+  {
+   "i": 53,
+   "n": 307,
+   "som": "",
+   "en": "Can I see what you have in stock?",
+   "pt": "Posso ver o que você tem em estoque?"
+  },
+  {
+   "i": 54,
+   "n": 308,
+   "som": "",
+   "en": "You sell chems here in the STORE?",
+   "pt": "Você vende narcos aqui na LOJA?"
+  },
+  {
+   "i": 55,
+   "n": 309,
+   "som": "",
+   "en": "You mean like selling chems to Wright's son?",
+   "pt": "Quer dizer tipo vender narco pro filho do Wright?"
+  },
+  {
+   "i": 56,
+   "n": 310,
+   "som": "",
+   "en": "Go on back to what you were doing.",
+   "pt": "Pode voltar ao que estava fazendo."
+  },
+  {
+   "i": 57,
+   "n": 320,
+   "som": "",
+   "en": "(Renesco glares at you. It looks like he is undressing you mentally, then tearing you limb from limb.)",
+   "pt": "(Renesco encara você. Parece estar despindo você mentalmente e depois arrancando seus membros um a um.)"
+  },
+  {
+   "i": 58,
+   "n": 321,
+   "som": "",
+   "en": "Nevermind, then. I had some other questions…",
+   "pt": "Deixa pra lá, então. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 59,
+   "n": 322,
+   "som": "",
+   "en": "Nevermind, then.",
+   "pt": "Deixa pra lá, então."
+  },
+  {
+   "i": 60,
+   "n": 330,
+   "som": "",
+   "en": "(Renesco looks at you in disgust.) Yes. In the STORE. This isn't the 20th century where chems are sold by\r\n street corner cockroaches who live in constant fear of the authorities.",
+   "pt": "(Renesco olha para você com nojo.) Sim. Na LOJA. Isto não é o século vinte, em que narco era vendido por baratas de esquina que viviam com medo das autoridades."
+  },
+  {
+   "i": 61,
+   "n": 331,
+   "som": "",
+   "en": "Well, then -",
+   "pt": "Bom, então -"
+  },
+  {
+   "i": 62,
+   "n": 332,
+   "som": "",
+   "en": "But -",
+   "pt": "Mas -"
+  },
+  {
+   "i": 63,
+   "n": 333,
+   "som": "",
+   "en": "Uh, I think I better -",
+   "pt": "Ahn, acho melhor eu -"
+  },
+  {
+   "i": 64,
+   "n": 350,
+   "som": "",
+   "en": "This is NEW RENO. There are no cops, no law, and there's plenty of customers who don't mind buying poison at the\r\n pharmacy down the street. Does THAT answer your question, primate?",
+   "pt": "Isto aqui é NEW RENO. Não tem polícia, não tem lei, e tem freguês de sobra que não se importa de comprar veneno na farmácia da esquina. Isso RESPONDE sua pergunta, primata?"
+  },
+  {
+   "i": 65,
+   "n": 351,
+   "som": "",
+   "en": "All except one: Was Richard Wright one of your customers?",
+   "pt": "Todas menos uma: Richard Wright era seu freguês?"
+  },
+  {
+   "i": 66,
+   "n": 352,
+   "som": "",
+   "en": "All right, all right...what have you got in stock?",
+   "pt": "Tá, tá bom... o que você tem em estoque?"
+  },
+  {
+   "i": 67,
+   "n": 353,
+   "som": "",
+   "en": "Actually, I had some more questions...",
+   "pt": "Na verdade, eu tinha mais umas perguntas..."
+  },
+  {
+   "i": 68,
+   "n": 354,
+   "som": "",
+   "en": "But, like you said, the chems are…poisonous. They kill the spirit. Doesn't it bother you to sell them?",
+   "pt": "Mas, como você disse, os narcos são... veneno. Eles matam o espírito. Não lhe incomoda vender isso?"
+  },
+  {
+   "i": 69,
+   "n": 355,
+   "som": "",
+   "en": "Sure does. I'll be going now.",
+   "pt": "Claro que sim. Vou indo."
+  },
+  {
+   "i": 70,
+   "n": 365,
+   "som": "",
+   "en": "Does it BOTHER me to sell them to idiots, slavers, crime lords and tribals that the world would be better off\r\n without? Primate, three words: get out more.",
+   "pt": "Se me INCOMODA vender pra idiotas, escravagistas, chefões do crime e gente de tribo sem os quais o mundo estaria melhor? Primata, três palavras: saia mais de casa."
+  },
+  {
+   "i": 71,
+   "n": 366,
+   "som": "",
+   "en": "OK...can I see what you have in stock?",
+   "pt": "Certo... posso ver o que você tem em estoque?"
+  },
+  {
+   "i": 72,
+   "n": 367,
+   "som": "",
+   "en": "All right, all right. Look, I had some other questions...",
+   "pt": "Tá, tá bom. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 73,
+   "n": 368,
+   "som": "",
+   "en": "The chems here in New Reno are finding their way to other places, and hurting people there. Doesn't that concern you?",
+   "pt": "Os narcos daqui de New Reno estão indo parar em outros lugares e machucando gente por lá. Isso não lhe preocupa?"
+  },
+  {
+   "i": 74,
+   "n": 369,
+   "som": "",
+   "en": "I'll start by leaving right now.",
+   "pt": "Vou começar indo embora agora mesmo."
+  },
+  {
+   "i": 75,
+   "n": 375,
+   "som": "",
+   "en": "So? What do I care about them?",
+   "pt": "E daí? O que me importa essa gente?"
+  },
+  {
+   "i": 76,
+   "n": 377,
+   "som": "",
+   "en": "The human race suffered a horrible tragedy. Now we are trying to rebuild. Selling Jet seems…counterproductive\r\n to that reconstruction.",
+   "pt": "A raça humana sofreu uma tragédia terrível. Agora estamos tentando reconstruir. Vender Jet parece... contraproducente pra essa reconstrução."
+  },
+  {
+   "i": 77,
+   "n": 378,
+   "som": "",
+   "en": "Well, whatever. I must be going now.",
+   "pt": "Bom, tanto faz. Preciso ir agora."
+  },
+  {
+   "i": 78,
+   "n": 385,
+   "som": "",
+   "en": "So. What. No one is FORCING those idiots to inhale Jet. No one's going around and jamming it down their\r\n throats!",
+   "pt": "E. Daí. Ninguém está OBRIGANDO esses idiotas a inalar Jet. Ninguém anda por aí socando isso goela abaixo deles!"
+  },
+  {
+   "i": 79,
+   "n": 386,
+   "som": "",
+   "en": "Can I see -",
+   "pt": "Posso ver -"
+  },
+  {
+   "i": 80,
+   "n": 387,
+   "som": "",
+   "en": "But don't -",
+   "pt": "Mas não -"
+  },
+  {
+   "i": 81,
+   "n": 388,
+   "som": "",
+   "en": "That is your -",
+   "pt": "Esse é o seu -"
+  },
+  {
+   "i": 82,
+   "n": 395,
+   "som": "",
+   "en": "Those lamphead rock humpers in Redding KNOW what they're taking, so I don't feel a millimeter of pity for 'em!\r\n Far as I'm concerned, Jet weeds out the human trash that shoulda died when the bombs dropped!",
+   "pt": "Aqueles fuça-pedra cabeça de lampião de Redding SABEM o que estão tomando, então não sinto um milímetro de pena! Por mim, o Jet elimina o lixo humano que devia ter morrido quando as bombas caíram!"
+  },
+  {
+   "i": 83,
+   "n": 396,
+   "som": "",
+   "en": "Uh, okay. Can I see your stock?",
+   "pt": "Ahn, tá. Posso ver seu estoque?"
+  },
+  {
+   "i": 84,
+   "n": 397,
+   "som": "",
+   "en": "Where is this Redding you speak of? Why do you mention them?",
+   "pt": "Onde fica essa Redding de que você fala? Por que mencionou o lugar?"
+  },
+  {
+   "i": 85,
+   "n": 398,
+   "som": "",
+   "en": "You mentioned Redding specifically. Why is Jet so prevalent in Redding?",
+   "pt": "Você falou de Redding especificamente. Por que o Jet é tão comum em Redding?"
+  },
+  {
+   "i": 86,
+   "n": 400,
+   "som": "",
+   "en": "That is your right to feel that way. I must be going now.",
+   "pt": "É seu direito pensar assim. Preciso ir agora."
+  },
+  {
+   "i": 87,
+   "n": 410,
+   "som": "",
+   "en": "Well, Redding's a…special case. See, there's people in Reno who make sure Redding's well-supplied. After all, you\r\n taste Jet once, you're hooked. It's how I make MY living.",
+   "pt": "Bom, Redding é um... caso especial. Sabe, tem gente em Reno que faz questão de Redding estar bem abastecida. Afinal, provou Jet uma vez, está fisgado. É como eu ganho MINHA vida."
+  },
+  {
+   "i": 88,
+   "n": 411,
+   "som": "",
+   "en": "Speaking of which, can I see your stock?",
+   "pt": "Falando nisso, posso ver seu estoque?"
+  },
+  {
+   "i": 89,
+   "n": 412,
+   "som": "",
+   "en": "Who is making sure Redding is well-supplied? And why?",
+   "pt": "Quem faz questão de Redding estar bem abastecida? E por quê?"
+  },
+  {
+   "i": 90,
+   "n": 413,
+   "som": "",
+   "en": "So I noticed. Look, I had some other questions...",
+   "pt": "Deu pra notar. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 91,
+   "n": 414,
+   "som": "",
+   "en": "I see…I must be going now.",
+   "pt": "Entendi... Preciso ir agora."
+  },
+  {
+   "i": 92,
+   "n": 420,
+   "som": "",
+   "en": "Well, tribal, I doubt you have the sense to notice this yet, but New Reno doesn't produce anything useful.\r\n It's like a big, brightly-lit prairie tick sitting out in the desert.  Now, Redding, on the other hand…",
+   "pt": "Bom, tribal, duvido que você tenha juízo pra notar isso, mas New Reno não produz nada de útil. É que nem um carrapato de pradaria grande e todo iluminado, pousado no meio do deserto. Já Redding, por outro lado..."
+  },
+  {
+   "i": 93,
+   "n": 421,
+   "som": "",
+   "en": "Go on.",
+   "pt": "Continue."
+  },
+  {
+   "i": 94,
+   "n": 422,
+   "som": "",
+   "en": "…DOES produce something useful.",
+   "pt": "...PRODUZ uma coisa útil."
+  },
+  {
+   "i": 95,
+   "n": 423,
+   "som": "",
+   "en": "I've heard enough.",
+   "pt": "Já ouvi o bastante."
+  },
+  {
+   "i": 96,
+   "n": 430,
+   "som": "",
+   "en": "First and last time I'm gonna warn you, tribal: Don't finish my goddamn sentences. I don't like smartass primates\r\n that talk when they should listen. No wonder you all still use spears…",
+   "pt": "É a primeira e última vez que vou avisar, tribal: não complete as porcarias das minhas frases. Não gosto de primata espertinho que fala quando devia escutar. Não me admira que vocês ainda usem lança..."
+  },
+  {
+   "i": 97,
+   "n": 431,
+   "som": "",
+   "en": "Not all of us. For example, I use a variety of weapons to kill people...let me show you.",
+   "pt": "Nem todos nós. Por exemplo, eu uso uma variedade de armas pra matar gente... deixa eu mostrar."
+  },
+  {
+   "i": 98,
+   "n": 432,
+   "som": "",
+   "en": "Forgive me. Please go on.",
+   "pt": "Me perdoe. Por favor, continue."
+  },
+  {
+   "i": 99,
+   "n": 433,
+   "som": "",
+   "en": "Burn in hell. I'm outta here. ",
+   "pt": "Queime no inferno. Fui. "
+  },
+  {
+   "i": 100,
+   "n": 440,
+   "som": "",
+   "en": "Redding has a stable work force that mines raw materials, mostly gold. New Reno sure could use that gold. Somebody\r\n figures all we gotta do is get those miners hooked, and we got 'em for life. You understand now?",
+   "pt": "Redding tem uma mão de obra estável que extrai matéria-prima, principalmente ouro. New Reno bem que queria esse ouro. Alguém conclui que é só viciar esses mineiros, e eles são nossos pra vida toda. Entendeu agora?"
+  },
+  {
+   "i": 101,
+   "n": 441,
+   "som": "",
+   "en": "Yes…except for one thing: Where did Jet come from?",
+   "pt": "Sim... menos uma coisa: de onde veio o Jet?"
+  },
+  {
+   "i": 102,
+   "n": 442,
+   "som": "",
+   "en": "Who's trying to hook all the miners?",
+   "pt": "Quem está tentando viciar todos os mineiros?"
+  },
+  {
+   "i": 103,
+   "n": 443,
+   "som": "",
+   "en": "Yeah, I understand. Look, I had some other questions...",
+   "pt": "É, entendi. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 104,
+   "n": 444,
+   "som": "",
+   "en": "I don't want to hear anymore. I must be going now.",
+   "pt": "Não quero ouvir mais. Preciso ir agora."
+  },
+  {
+   "i": 105,
+   "n": 450,
+   "som": "",
+   "en": "(Points at Myron.) Why don't you ask your little horny toad friend there? I'm sure he'd be happy to tell you. (Glares\r\n at Myron.) Right, kid?",
+   "pt": "(Aponta para Myron.) Por que não pergunta pro seu amiguinho sapo tarado aí? Com certeza ele adoraria contar. (Encara Myron.) Não é, garoto?"
+  },
+  {
+   "i": 106,
+   "n": 451,
+   "som": "",
+   "en": "We have one person to thank for Jet. You heard of Family Mordino's little golden boy, Myron? Well, the little\r\n bastard CREATED Jet. Big Jesus Mordino just let everyone know where they could get it.",
+   "pt": "Temos uma pessoa a agradecer pelo Jet. Já ouviu falar do menino de ouro da Família Mordino, o Myron? Pois o desgraçadinho CRIOU o Jet. O Big Jesus Mordino só avisou todo mundo onde conseguir."
+  },
+  {
+   "i": 107,
+   "n": 452,
+   "som": "",
+   "en": "Tell me more about Myron.",
+   "pt": "Me conta mais sobre o Myron."
+  },
+  {
+   "i": 108,
+   "n": 453,
+   "som": "",
+   "en": "Is there any cure for Jet?",
+   "pt": "Existe alguma cura pro Jet?"
+  },
+  {
+   "i": 109,
+   "n": 454,
+   "som": "",
+   "en": "I had some other questions...",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 110,
+   "n": 460,
+   "som": "",
+   "en": "Big Jesus Mordino's funneling Jet into Redding. Typical power play. Once the pipeline really gets going, those\r\n miners are goners.",
+   "pt": "O Big Jesus Mordino está canalizando Jet pra Redding. Jogada de poder clássica. Quando o encanamento engrenar de vez, aqueles mineiros já eram."
+  },
+  {
+   "i": 111,
+   "n": 461,
+   "som": "",
+   "en": "Where did Jet come from?",
+   "pt": "De onde veio o Jet?"
+  },
+  {
+   "i": 112,
+   "n": 463,
+   "som": "",
+   "en": "I see. Look, I had some other questions...",
+   "pt": "Entendi. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 113,
+   "n": 470,
+   "som": "",
+   "en": "Horny as a toad and all the morals of one. Smart kid, though. High IQ. Wasting his brains manufacturing chems, that's\r\n for damn certain.",
+   "pt": "Tarado que nem um sapo, e com a moral de um. Mas é um garoto esperto. QI alto. Desperdiçando o cérebro fabricando narco, isso é certeza absoluta."
+  },
+  {
+   "i": 114,
+   "n": 471,
+   "som": "",
+   "en": "Where can I find him?",
+   "pt": "Onde posso encontrar ele?"
+  },
+  {
+   "i": 115,
+   "n": 472,
+   "som": "",
+   "en": "I see. I had some other questions…",
+   "pt": "Entendi. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 116,
+   "n": 480,
+   "som": "",
+   "en": "The Mordinos' got him locked up somewhere. Heavily-guarded, probably. Don't know exactly where.",
+   "pt": "Os Mordino deixam ele trancado em algum canto. Com guarda pesada, provavelmente. Não sei onde exatamente."
+  },
+  {
+   "i": 117,
+   "n": 481,
+   "som": "",
+   "en": "Thanks for the information. Can I see what you have in stock?",
+   "pt": "Valeu pela informação. Posso ver o que você tem em estoque?"
+  },
+  {
+   "i": 118,
+   "n": 490,
+   "som": "",
+   "en": "A CURE for metamphetamine reliance?! Ha! I only know two: one is death. The other is locking yourself\r\n in a cage for a year without Jet and sweat it out of your system. Hmmmph. \"Cure,\" my ass! What nonsense!",
+   "pt": "CURA pra dependência de metanfetamina?! Rá! Só conheço duas: uma é a morte. A outra é se trancar numa jaula por um ano sem Jet e suar até sair do corpo. Humpf. \"Cura\" uma ova! Que disparate!"
+  },
+  {
+   "i": 119,
+   "n": 492,
+   "som": "",
+   "en": "There must be a cure. What's Jet's chemical composition?",
+   "pt": "Deve haver uma cura. Qual é a composição química do Jet?"
+  },
+  {
+   "i": 120,
+   "n": 505,
+   "som": "",
+   "en": "Why don't you ask your friend there? He designed the chem.",
+   "pt": "Por que não pergunta pro seu amigo aí? Foi ele que projetou o narco."
+  },
+  {
+   "i": 121,
+   "n": 506,
+   "som": "",
+   "en": "I just sell the stuff. I'd ask a scientist. Or Myron. He designed the chem.",
+   "pt": "Eu só vendo o negócio. Perguntaria a um cientista. Ou ao Myron. Foi ele que projetou o narco."
+  },
+  {
+   "i": 122,
+   "n": 515,
+   "som": "",
+   "en": "(Renesco glares at you in silence.)",
+   "pt": "(Renesco encara você em silêncio.)"
+  },
+  {
+   "i": 123,
+   "n": 516,
+   "som": "",
+   "en": "(Renesco glares at you again, this time in silence.)",
+   "pt": "(Renesco encara você de novo, desta vez em silêncio.)"
+  },
+  {
+   "i": 124,
+   "n": 517,
+   "som": "",
+   "en": "I think you'd like Arroyo. It's a peaceful village. Except for the plants possessed by evil spirits…and of course, the temple\r\n of trials filled with those deadly spear traps and the man-eating giant ants.",
+   "pt": "Acho que você ia gostar de Arroyo. É uma aldeia tranquila. Tirando as plantas possuídas por maus espíritos... e claro, o Templo das Provações cheio daquelas armadilhas de lança mortais e das formigas gigantes comedoras de gente."
+  },
+  {
+   "i": 125,
+   "n": 518,
+   "som": "",
+   "en": "Hey, you ever heard of a Garden of Eden Creation Kit? Or Vault 13?",
+   "pt": "Ei, você já ouviu falar de um Gerador do Éden Contido em Kit? Ou do Refúgio 13?"
+  },
+  {
+   "i": 126,
+   "n": 519,
+   "som": "",
+   "en": "Okay, then…I'm out of here.",
+   "pt": "Tá, então... vou embora."
+  },
+  {
+   "i": 127,
+   "n": 525,
+   "som": "",
+   "en": "(Renesco continues to glare at you.)",
+   "pt": "(Renesco continua encarando você.)"
+  },
+  {
+   "i": 128,
+   "n": 526,
+   "som": "",
+   "en": "And sometimes the elder gets upset at little things, like…heh-heh…that one night when I ignored my vow of\r\n celibacy and snuck out with Reyna - Whose - Legs - Crush - With - Strength - of - Thousand - Snakes to the Arroyo canyon…",
+   "pt": "E às vezes a Anciã fica chateada com coisinhas, tipo... he-he... aquela noite em que ignorei meu voto de celibato e saí escondido com Reyna - Cujas - Pernas - Esmagam - Com - a - Força - de - Mil - Cobras pro desfiladeiro de Arroyo..."
+  },
+  {
+   "i": 129,
+   "n": 1526,
+   "som": "",
+   "en": "And sometimes the elder gets upset at little things, like…heh-heh…that one night when I ignored my vow of\r\n chastity and snuck out with Kor - Who - Thunders - Like - a - Thousand - Stallions to the Arroyo canyon…",
+   "pt": "E às vezes a Anciã fica chateada com coisinhas, tipo... he-he... aquela noite em que ignorei meu voto de castidade e saí escondida com Kor - Que - Troveja - Como - Mil - Garanhões pro desfiladeiro de Arroyo..."
+  },
+  {
+   "i": 130,
+   "n": 535,
+   "som": "",
+   "en": "(Renesco gives you a withering stare.)",
+   "pt": "(Renesco lança um olhar fulminante.)"
+  },
+  {
+   "i": 131,
+   "n": 536,
+   "som": "",
+   "en": "It was like yesterday. Reyna's body glowed like silver in the moonlight when she knelt down and…hey, you know what?\r\n You might like the elder. She's about your age.",
+   "pt": "Parece que foi ontem. O corpo de Reyna brilhava como prata ao luar quando ela se ajoelhou e... ei, quer saber? Você ia gostar da Anciã. Ela tem mais ou menos a sua idade."
+  },
+  {
+   "i": 132,
+   "n": 1536,
+   "som": "",
+   "en": "It was like yesterday. Kor's body rippled like bronze in the moonlight as I knelt down and…hey, you know what?\r\n You might like the elder. She's about your age.",
+   "pt": "Parece que foi ontem. O corpo de Kor ondulava como bronze ao luar quando eu me ajoelhei e... ei, quer saber? Você ia gostar da Anciã. Ela tem mais ou menos a sua idade."
+  },
+  {
+   "i": 133,
+   "n": 545,
+   "som": "",
+   "en": "(Renesco continues to glare at you as if he could somehow make you disappear just by imagining it hard enough.)",
+   "pt": "(Renesco continua encarando você como se pudesse fazer você sumir só de imaginar com bastante força.)"
+  },
+  {
+   "i": 134,
+   "n": 546,
+   "som": "",
+   "en": "Did I mention Arroyo was founded by my ancestor, the holy Vault Dweller? He made a legendary journey from the\r\n south after defeating a great evil. (Puff up chest and stare proudly into the distance.) Now, *I* am the deliverer of my\r\n tribe, chosen to search for the holy GECK!",
+   "pt": "Já falei que Arroyo foi fundada pelo meu antepassado, o sagrado Habitante do Refúgio? Ele fez uma jornada lendária vinda do sul depois de derrotar um grande mal. (Estufa o peito e olha com orgulho pro horizonte.) Agora, *EU* sou quem vai salvar a tribo, a Alma Escolhida pra buscar o sagrado G.E.C.K.!"
+  },
+  {
+   "i": 135,
+   "n": 547,
+   "som": "",
+   "en": "Okay, then, enough stories…I better be on my way. Praise the Vault!",
+   "pt": "Tá, então, chega de histórias... melhor eu seguir meu caminho. Louvado seja o Refúgio!"
+  },
+  {
+   "i": 136,
+   "n": 555,
+   "som": "",
+   "en": "(Renesco's glare crumbles.) ",
+   "pt": "(A carranca de Renesco desmorona.) "
+  },
+  {
+   "i": 137,
+   "n": 556,
+   "som": "",
+   "en": "GECK? As in 'Garden of Eden Creation Kit?' Comes with a basic replicator unit, holodisc reader with selections\r\n from the library of congress, and a little pen flashlight?",
+   "pt": "G.E.C.K.? De \"Gerador do Éden Contido em Kit\"? Vem com uma unidade replicadora básica, um leitor de holodisco com títulos selecionados da biblioteca do congresso e uma lanterninha de caneta?"
+  },
+  {
+   "i": 138,
+   "n": 557,
+   "som": "",
+   "en": "Yes, but that's not important right now. I haven't finished telling you about Arroyo.",
+   "pt": "Sim, mas isso não importa agora. Ainda não acabei de contar sobre Arroyo."
+  },
+  {
+   "i": 139,
+   "n": 558,
+   "som": "",
+   "en": "Yes! My village is having trouble with crops, and the GECK is needed to restore them. Do you know where I can find one?",
+   "pt": "Sim! Minha aldeia está com problemas na lavoura, e o G.E.C.K. é necessário pra recuperá-la. Sabe onde posso achar um?"
+  },
+  {
+   "i": 140,
+   "n": 559,
+   "som": "",
+   "en": "It is said to be sealed within Vault 13, or so the legends say. Do you know of such a place?",
+   "pt": "Dizem que ele está selado dentro do Refúgio 13, ou é o que contam as lendas. Conhece esse lugar?"
+  },
+  {
+   "i": 141,
+   "n": 560,
+   "som": "",
+   "en": "If you're not going to LISTEN when I recite the holy scriptures, I'm out of here.",
+   "pt": "Se você não vai ESCUTAR enquanto eu recito as sagradas escrituras, vou embora."
+  },
+  {
+   "i": 142,
+   "n": 561,
+   "som": "",
+   "en": "Could be. Look, I have to go.",
+   "pt": "Pode ser. Olha, tenho que ir."
+  },
+  {
+   "i": 143,
+   "n": 570,
+   "som": "",
+   "en": "Your backwater herb-smoking village be damned, and you along with it. Why is\r\n a primate like you looking for a GECK?",
+   "pt": "Que se dane sua aldeia atrasada de fumadores de erva, e você junto. Por que um primata como você está atrás de um G.E.C.K.?"
+  },
+  {
+   "i": 144,
+   "n": 571,
+   "som": "",
+   "en": "Arroyo…my backwater herb-smoking village, as you say…is having trouble with its crops. The GECK is needed\r\n to restore them.",
+   "pt": "Arroyo... minha aldeia atrasada de fumadores de erva, como você diz... está com problemas na lavoura. O G.E.C.K. é necessário pra recuperá-la."
+  },
+  {
+   "i": 145,
+   "n": 572,
+   "som": "",
+   "en": "It is said to be sealed within Vault 13. Do you know of such a place?",
+   "pt": "Dizem que ele está selado dentro do Refúgio 13. Conhece esse lugar?"
+  },
+  {
+   "i": 146,
+   "n": 573,
+   "som": "",
+   "en": "I don't think I feel like sharing that at the moment. Goodbye.",
+   "pt": "Não estou a fim de contar isso agora. Tchau."
+  },
+  {
+   "i": 147,
+   "n": 580,
+   "som": "",
+   "en": "Hmmmmm. It sure could do that…easy. IF you could find one. Don't even know where you'd start looking. NCR\r\n or Vault City, maybe, but I doubt they'd have one…still…",
+   "pt": "Hummmmm. Isso ele com certeza faz... fácil. SE você achar um. Nem sei por onde se começaria a procurar. NRC ou Vault City, talvez, mas duvido que tenham um... ainda assim..."
+  },
+  {
+   "i": 148,
+   "n": 581,
+   "som": "",
+   "en": "Still…?",
+   "pt": "Ainda assim...?"
+  },
+  {
+   "i": 149,
+   "n": 590,
+   "som": "",
+   "en": "Still, those self-righteous bastards might be able to point you in a direction. If they speak slowly and use small words…",
+   "pt": "Ainda assim, aqueles desgraçados metidos a santos talvez possam apontar uma direção. Se falarem devagar e usarem palavras curtas..."
+  },
+  {
+   "i": 150,
+   "n": 591,
+   "som": "",
+   "en": "NCR or Vault City you say? I will go in search of these places and ask their villagers about the GECK. Thank you.",
+   "pt": "NRC ou Vault City, você diz? Vou em busca desses lugares e perguntar aos aldeões sobre o G.E.C.K. Valeu."
+  },
+  {
+   "i": 151,
+   "n": 592,
+   "som": "",
+   "en": "Why would the GECK not be in sacred Vault 13? The scriptures SAY that the GECK is sealed within the sacred Vault 13.",
+   "pt": "Por que o G.E.C.K. não estaria no sagrado Refúgio 13? As escrituras DIZEM que o G.E.C.K. está selado dentro do sagrado Refúgio 13."
+  },
+  {
+   "i": 152,
+   "n": 593,
+   "som": "",
+   "en": "Very funny. I had some other questions…",
+   "pt": "Muito engraçado. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 153,
+   "n": 594,
+   "som": "",
+   "en": "Okay, then…I'll go check it out. Thanks.",
+   "pt": "Tá, então... vou lá conferir. Valeu."
+  },
+  {
+   "i": 154,
+   "n": 600,
+   "som": "",
+   "en": "Hell no, primate. I've heard of vaults, sure, but not Vault 13. Closest thing is Vault City to the northeast…and\r\n if those aristocratic jackanapes inhabited a Vault once, they sure as hell don't live there no more.",
+   "pt": "Claro que não, primata. Já ouvi falar de refúgios, é verdade, mas não do Refúgio 13. O mais perto disso é Vault City, a nordeste... e se esses janotas aristocráticos já moraram num Refúgio, com certeza não moram mais lá."
+  },
+  {
+   "i": 155,
+   "n": 601,
+   "som": "",
+   "en": "Vault City, you say? I will go in search of this Vault city and ask their villagers about the GECK.\r\n Thank you, Renesco. Praise the Vault! ",
+   "pt": "Vault City, você diz? Vou em busca dessa Vault City e perguntar aos aldeões sobre o G.E.C.K. Valeu, Renesco. Louvado seja o Refúgio! "
+  },
+  {
+   "i": 156,
+   "n": 602,
+   "som": "",
+   "en": "\"Vaults?\" There is more than one Vault?",
+   "pt": "\"Refúgios\"? Existe mais de um Refúgio?"
+  },
+  {
+   "i": 157,
+   "n": 603,
+   "som": "",
+   "en": "Hmmm. I had some other questions…",
+   "pt": "Hmmm. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 158,
+   "n": 610,
+   "som": "",
+   "en": "If you're going to Vault City, don't thank me, primate. You're better off in New Reno. At least the people\r\n sizing you up for a coffin are honest about it.",
+   "pt": "Se vai pra Vault City, não me agradeça, primata. Você está melhor em New Reno. Pelo menos quem tira suas medidas pro caixão é honesto quanto a isso."
+  },
+  {
+   "i": 159,
+   "n": 611,
+   "som": "",
+   "en": "Okay, then…I'm on my way to Vault City. Praise the Vault! ",
+   "pt": "Tá, então... estou a caminho de Vault City. Louvado seja o Refúgio! "
+  },
+  {
+   "i": 160,
+   "n": 612,
+   "som": "",
+   "en": "I see. Thanks for the warning. ",
+   "pt": "Entendi. Valeu pelo aviso. "
+  },
+  {
+   "i": 161,
+   "n": 620,
+   "som": "",
+   "en": "Why do you think it's called Vault THIRTEEN, spearchucker? What, was your tribe short on brains or do you just\r\n perform ritual lobotomies to cleanse the tiny voice of reason that speaks in your head?",
+   "pt": "Por que você acha que se chama Refúgio TREZE, arremessador de lança? O quê, sua tribo tinha cérebro de menos ou vocês fazem lobotomia ritual pra expurgar a vozinha da razão que fala na cabeça?"
+  },
+  {
+   "i": 162,
+   "n": 623,
+   "som": "",
+   "en": "Yeah, there you go sugar-talking me again. Thanks…for the info, at least. ",
+   "pt": "É, lá vem você me adoçando de novo. Valeu... pela informação, pelo menos. "
+  },
+  {
+   "i": 163,
+   "n": 630,
+   "som": "",
+   "en": "A person's past ain't a smart topic of conversation here in New Reno. Now, what is you want?",
+   "pt": "O passado dos outros não é um assunto inteligente aqui em New Reno. Agora, o que é que você quer?"
+  },
+  {
+   "i": 164,
+   "n": 632,
+   "som": "",
+   "en": "You sound like an educated man. Have you ever heard of a GECK or a place called Vault 13?",
+   "pt": "Você parece um homem instruído. Já ouviu falar de um G.E.C.K. ou de um lugar chamado Refúgio 13?"
+  },
+  {
+   "i": 165,
+   "n": 634,
+   "som": "",
+   "en": "Nothing, nevermind. ",
+   "pt": "Nada, deixa pra lá. "
+  },
+  {
+   "i": 166,
+   "n": 640,
+   "som": "",
+   "en": "(Renesco snatches the glasses from you and puts them on. His eyes widen.) Sweet Reno! THAT'S what this damn\r\n shop looks like. (Frowns.) What a mess…and what is that on the shelves? Looks like brahmin shit.",
+   "pt": "(Renesco arranca os óculos da sua mão e os põe. Os olhos dele se arregalam.) Santa Reno! Então é ESSA a cara da porcaria da loja. (Franze a testa.) Que bagunça... e o que é aquilo nas prateleiras? Parece bosta de brahmin."
+  },
+  {
+   "i": 167,
+   "n": 641,
+   "som": "",
+   "en": "You're welcome…",
+   "pt": "De nada..."
+  },
+  {
+   "i": 168,
+   "n": 642,
+   "som": "",
+   "en": "Enjoy. ",
+   "pt": "Aproveite. "
+  },
+  {
+   "i": 169,
+   "n": 650,
+   "som": "",
+   "en": "Hmpphh! I…hmmm…uh…where did you get these?",
+   "pt": "Humpf! Eu... hmmm... ahn... onde você arranjou isso?"
+  },
+  {
+   "i": 170,
+   "n": 651,
+   "som": "",
+   "en": "Well, there was this tiny radscorpion, see, and there was this scientist that was training him, and...you know what? Even I\r\n don't believe it. Just keep them, all right?",
+   "pt": "Bom, tinha um escorpiãozinho radioativo, sabe, e tinha um cientista que estava treinando ele, e... quer saber? Nem eu acredito. Só fica com eles, tá?"
+  },
+  {
+   "i": 171,
+   "n": 652,
+   "som": "",
+   "en": "Let's just say I found them. Somewhere.",
+   "pt": "Digamos que eu achei. Por aí."
+  },
+  {
+   "i": 172,
+   "n": 660,
+   "som": "",
+   "en": "Hey! Waitaminute! Where did you get these?",
+   "pt": "Ei! Peraí um minutinho! Onde você arranjou isso?"
+  },
+  {
+   "i": 173,
+   "n": 661,
+   "som": "",
+   "en": "Well, there was this tiny radscorpion, see, and there was this scientist that was training him, and...you know what? Even I\r\n don't believe it. Just keep them, all right?",
+   "pt": "Bom, tinha um escorpiãozinho radioativo, sabe, e tinha um cientista que estava treinando ele, e... quer saber? Nem eu acredito. Só fica com eles, tá?"
+  },
+  {
+   "i": 174,
+   "n": 670,
+   "som": "",
+   "en": "Well, I…hmnnn…I'm…eh, grateful. I thought I was going to have to suffer with those broken frames for the\r\n rest of my life. If I can do something for you, you let me know…and, uh, I'll THINK about it.",
+   "pt": "Bom, eu... hmnnn... estou... eh, agradecido. Achei que ia ter que aguentar aquela armação quebrada pelo resto da vida. Se eu puder fazer algo por você, me avise... e, ahn, vou PENSAR no caso."
+  },
+  {
+   "i": 175,
+   "n": 671,
+   "som": "",
+   "en": "How about a discount?",
+   "pt": "Que tal um desconto?"
+  },
+  {
+   "i": 176,
+   "n": 672,
+   "som": "",
+   "en": "Nevermind…look, just wear them in good health, okay? I had some other questions…",
+   "pt": "Deixa pra lá... olha, só use com saúde, tá? Eu tinha outras perguntas..."
+  },
+  {
+   "i": 177,
+   "n": 673,
+   "som": "",
+   "en": "Someday - and that day may never come - I'll call upon you to do a service for me. But until that day\r\n accept these glasses as a gift on my daughter's wedding day. ",
+   "pt": "Um dia - e esse dia pode nunca chegar - eu vou pedir que você me faça um serviço. Mas até lá, aceite esses óculos como presente no dia do casamento da minha filha. "
+  },
+  {
+   "i": 178,
+   "n": 680,
+   "som": "",
+   "en": "Ehhh…",
+   "pt": "Ehhh..."
+  },
+  {
+   "i": 179,
+   "n": 681,
+   "som": "",
+   "en": "Errr….",
+   "pt": "Errr..."
+  },
+  {
+   "i": 180,
+   "n": 682,
+   "som": "",
+   "en": "Well…",
+   "pt": "Bom..."
+  },
+  {
+   "i": 181,
+   "n": 683,
+   "som": "",
+   "en": "Okay! Okay! I'll give you a discount! Hmphhh.",
+   "pt": "Tá bom! Tá bom! Dou um desconto! Humpff."
+  },
+  {
+   "i": 182,
+   "n": 684,
+   "som": "",
+   "en": "C'mon. Just a little discount. C'mon…",
+   "pt": "Vai. Só um descontinho. Vai..."
+  },
+  {
+   "i": 183,
+   "n": 687,
+   "som": "",
+   "en": "Great! Let's see what you've got, \"buddy.\"",
+   "pt": "Ótimo! Vamos ver o que você tem, \"parceiro\"."
+  },
+  {
+   "i": 184,
+   "n": 688,
+   "som": "",
+   "en": "Excellent! Say, I had some other questions…",
+   "pt": "Excelente! Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 185,
+   "n": 689,
+   "som": "",
+   "en": "I'll be back to shop later. ",
+   "pt": "Volto mais tarde pra comprar. "
+  },
+  {
+   "i": 186,
+   "n": 700,
+   "som": "",
+   "en": "Make it quick.",
+   "pt": "Seja rápido."
+  },
+  {
+   "i": 187,
+   "n": 701,
+   "som": "",
+   "en": "Look, I'm a busy man…",
+   "pt": "Olhe, sou um homem ocupado..."
+  },
+  {
+   "i": 188,
+   "n": 702,
+   "som": "",
+   "en": "Well? Out with it already!",
+   "pt": "E então? Desembucha de uma vez!"
+  },
+  {
+   "i": 189,
+   "n": 703,
+   "som": "",
+   "en": "Yeah?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 190,
+   "n": 704,
+   "som": "",
+   "en": "Did I ever tell you about my village Arroyo?",
+   "pt": "Já lhe falei da minha aldeia, Arroyo?"
+  },
+  {
+   "i": 191,
+   "n": 706,
+   "som": "",
+   "en": "Did you sell Jet to Richard Wright?",
+   "pt": "Você vendeu Jet pro Richard Wright?"
+  },
+  {
+   "i": 192,
+   "n": 707,
+   "som": "",
+   "en": "I've come to collect Mr. Salvatore's tribute.",
+   "pt": "Vim recolher o tributo do Sr. Salvatore."
+  },
+  {
+   "i": 193,
+   "n": 710,
+   "som": "",
+   "en": "I'm looking for some mine parts for Broken Hills…",
+   "pt": "Estou procurando umas peças de mina pra Broken Hills..."
+  },
+  {
+   "i": 194,
+   "n": 711,
+   "som": "",
+   "en": "You have an interesting vocabulary…are you from around here?",
+   "pt": "Você tem um vocabulário interessante... você é daqui?"
+  },
+  {
+   "i": 195,
+   "n": 712,
+   "som": "",
+   "en": "Nevermind. ",
+   "pt": "Deixa pra lá. "
+  },
+  {
+   "i": 196,
+   "n": 725,
+   "som": "",
+   "en": "(Eyes narrow.) So?",
+   "pt": "(Aperta os olhos.) E daí?"
+  },
+  {
+   "i": 197,
+   "n": 726,
+   "som": "",
+   "en": "Well, I need the parts to fix the air purifier in their mine. I was told you could help me.",
+   "pt": "Bom, preciso das peças pra consertar o purificador de ar da mina deles. Me disseram que você podia me ajudar."
+  },
+  {
+   "i": 198,
+   "n": 727,
+   "som": "",
+   "en": "Well, I need the parts to fix the air purifier in their mine. Zaius sent me. He said, uh…said...uh...shit.",
+   "pt": "Bom, preciso das peças pra consertar o purificador de ar da mina deles. O Zaius me mandou. Ele disse, ahn... disse... ahn... merda."
+  },
+  {
+   "i": 199,
+   "n": 728,
+   "som": "",
+   "en": "Well, I need the parts to fix the air purifier in their mine. Zaius sent me. He said, 'The canary's kicked the bucket.'",
+   "pt": "Bom, preciso das peças pra consertar o purificador de ar da mina deles. O Zaius me mandou. Ele disse: \"O canário bateu as botas.\""
+  },
+  {
+   "i": 200,
+   "n": 735,
+   "som": "",
+   "en": "Yes, I do happen to have some parts that could fix the air purifier. 100 bucks.",
+   "pt": "Sim, por acaso tenho umas peças que podem consertar o purificador de ar. 100 dólares."
+  },
+  {
+   "i": 201,
+   "n": 736,
+   "som": "",
+   "en": "I'll take it. Here you go.",
+   "pt": "Fico com elas. Aqui está."
+  },
+  {
+   "i": 202,
+   "n": 737,
+   "som": "",
+   "en": "How about fifty bucks?",
+   "pt": "Que tal cinquenta dólares?"
+  },
+  {
+   "i": 203,
+   "n": 738,
+   "som": "",
+   "en": "Uh, I don't have a hundred on me…I'll be back later with the cash. ",
+   "pt": "Ahn, não tenho cem aqui... volto depois com o dinheiro. "
+  },
+  {
+   "i": 204,
+   "n": 745,
+   "som": "",
+   "en": "Inflation due to managerial irritation with hagglers. 200 or nothing.",
+   "pt": "Inflação devido à irritação gerencial com pechincheiros. 200 ou nada."
+  },
+  {
+   "i": 205,
+   "n": 746,
+   "som": "",
+   "en": "(Frowns.) 200 or nothing.",
+   "pt": "(Franze a testa.) 200 ou nada."
+  },
+  {
+   "i": 206,
+   "n": 747,
+   "som": "",
+   "en": "Two hundred?! You said a HUNDRED a second ago!",
+   "pt": "Duzentos?! Você falou CEM um segundo atrás!"
+  },
+  {
+   "i": 207,
+   "n": 748,
+   "som": "",
+   "en": "Uh, I'll take it. Here you go.",
+   "pt": "Ahn, fico com elas. Aqui está."
+  },
+  {
+   "i": 208,
+   "n": 749,
+   "som": "",
+   "en": "Uh, I don't have two hundred on me…I'll be back later with the cash. ",
+   "pt": "Ahn, não tenho duzentos aqui... volto depois com o dinheiro. "
+  },
+  {
+   "i": 209,
+   "n": 755,
+   "som": "",
+   "en": "I STRONGLY doubt that is what he said.  It wasn't 'The canary's kicked the bucket,' was it?",
+   "pt": "Duvido MUITO que ele tenha dito isso. Não foi \"O canário bateu as botas\", foi?"
+  },
+  {
+   "i": 210,
+   "n": 756,
+   "som": "",
+   "en": "Well, yes.",
+   "pt": "Bom, foi."
+  },
+  {
+   "i": 211,
+   "n": 760,
+   "som": "",
+   "en": "And…?",
+   "pt": "E...?"
+  },
+  {
+   "i": 212,
+   "n": 761,
+   "som": "",
+   "en": "\"And?\"",
+   "pt": "\"E?\""
+  },
+  {
+   "i": 213,
+   "n": 765,
+   "som": "",
+   "en": "And the SECOND part was…?",
+   "pt": "E a SEGUNDA parte era...?"
+  },
+  {
+   "i": 214,
+   "n": 766,
+   "som": "",
+   "en": "\"Second part?\" He didn't say anything about a SECOND part. That low-down bast -!",
+   "pt": "\"Segunda parte\"? Ele não falou nada de SEGUNDA parte. Aquele filho da mãe desgraç -!"
+  },
+  {
+   "i": 215,
+   "n": 769,
+   "som": "",
+   "en": "Just testing you. There is no second part. Well, if Zaius sent you, I SUPPOSE I have some parts to spare. ",
+   "pt": "Só estava testando. Não existe segunda parte. Bom, se o Zaius mandou você, SUPONHO que tenho umas peças sobrando. "
+  },
+  {
+   "i": 216,
+   "n": 770,
+   "som": "",
+   "en": "Here you go. Don't drop them.",
+   "pt": "Aqui está. Não derrube."
+  },
+  {
+   "i": 217,
+   "n": 771,
+   "som": "",
+   "en": "Thanks. I had some other questions…",
+   "pt": "Valeu. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 218,
+   "n": 772,
+   "som": "",
+   "en": "Uh, thanks. ",
+   "pt": "Ahn, valeu. "
+  },
+  {
+   "i": 219,
+   "n": 780,
+   "som": "",
+   "en": "Don't you even TRY and pin that accusation on me. You want to know who did it, ask Tweedledum and Tweedledumber\r\n if they're still selling Jet laced with arsenic.",
+   "pt": "Nem TENTE jogar essa acusação em cima de mim. Quer saber quem foi, pergunte pro Tweedledum e pro Tweedledumber se eles continuam vendendo Jet batizado com arsênico."
+  },
+  {
+   "i": 220,
+   "n": 781,
+   "som": "",
+   "en": "'Tweedledum' and 'Tweedledumber?' Who are they?",
+   "pt": "\"Tweedledum\" e \"Tweedledumber\"? Quem são esses?"
+  },
+  {
+   "i": 221,
+   "n": 782,
+   "som": "",
+   "en": "Jules said to ask you. He says you sell bad shit.",
+   "pt": "O Jules mandou perguntar a você. Diz que você vende porcaria."
+  },
+  {
+   "i": 222,
+   "n": 783,
+   "som": "",
+   "en": "Jagged Jimmy said to ask you. He says you sell bad shit.",
+   "pt": "O Jagged Jimmy mandou perguntar a você. Diz que você vende porcaria."
+  },
+  {
+   "i": 223,
+   "n": 784,
+   "som": "",
+   "en": "They both said to ask YOU about it. They say you sell bad shit.",
+   "pt": "Os dois mandaram perguntar a VOCÊ sobre isso. Dizem que você vende porcaria."
+  },
+  {
+   "i": 224,
+   "n": 785,
+   "som": "",
+   "en": "I don't think it was arsenic...I DO think he was poisoned, though.",
+   "pt": "Não acho que foi arsênico... mas acho, SIM, que ele foi envenenado."
+  },
+  {
+   "i": 225,
+   "n": 786,
+   "som": "",
+   "en": "Can you tell me anything about this empty Jet canister?",
+   "pt": "Pode me dizer alguma coisa sobre este cartucho de Jet vazio?"
+  },
+  {
+   "i": 226,
+   "n": 788,
+   "som": "",
+   "en": "I'll go ask them then. ",
+   "pt": "Então vou perguntar pra eles. "
+  },
+  {
+   "i": 227,
+   "n": 795,
+   "som": "",
+   "en": "That vulture Jules and that lying reprobate 'Jagged Jimmy.' Jules is always perched near the entrance\r\n to town looking for ignorant visitors to victimize, and Jagged Jimmy deals on 2nd Street to the rest of the Reno cattle.",
+   "pt": "Aquele abutre do Jules e aquele patife mentiroso do \"Jagged Jimmy\". O Jules vive empoleirado perto da entrada da cidade procurando visitante desinformado pra depenar, e o Jimmy vende na 2nd Street pro resto do gado de Reno."
+  },
+  {
+   "i": 228,
+   "n": 798,
+   "som": "",
+   "en": "They said to ask you. They say you sell bad shit. Shit that kills people.",
+   "pt": "Disseram pra perguntar a você. Dizem que você vende porcaria. Porcaria que mata gente."
+  },
+  {
+   "i": 229,
+   "n": 800,
+   "som": "",
+   "en": "I'll go talk to them then. ",
+   "pt": "Então vou falar com eles. "
+  },
+  {
+   "i": 230,
+   "n": 805,
+   "som": "",
+   "en": "Look, primate…you don't even KNOW what you're babbling about.",
+   "pt": "Olha, primata... você nem SABE do que está tagarelando."
+  },
+  {
+   "i": 231,
+   "n": 806,
+   "som": "",
+   "en": "Oh, I think I -",
+   "pt": "Ah, acho que eu -"
+  },
+  {
+   "i": 232,
+   "n": 807,
+   "som": "",
+   "en": "Yeah? Well then, why don't -",
+   "pt": "Ah, é? Então por que não -"
+  },
+  {
+   "i": 233,
+   "n": 808,
+   "som": "",
+   "en": "Nevermind. I had some other qu -",
+   "pt": "Deixa pra lá. Eu tinha outras pergun -"
+  },
+  {
+   "i": 234,
+   "n": 809,
+   "som": "",
+   "en": "Look I better be go -",
+   "pt": "Olha, melhor eu ir ind -"
+  },
+  {
+   "i": 235,
+   "n": 815,
+   "som": "",
+   "en": "OPEN your mouth again and even a WHISPER, even a HINT, reaches Mr. Wright that I…or you…might've had anything\r\n to do that boy's OD, our lives ain't worth Brahmin shit. If THAT happens --",
+   "pt": "ABRA a boca de novo, e que um SUSSURRO, que uma INSINUAÇÃO chegue no Sr. Wright de que eu... ou você... possamos ter tido alguma coisa a ver com a overdose do menino, e nossa vida não vale bosta de brahmin. Se ISSO acontecer --"
+  },
+  {
+   "i": 236,
+   "n": 816,
+   "som": "",
+   "en": "Oh? So you -",
+   "pt": "Ah? Então você -"
+  },
+  {
+   "i": 237,
+   "n": 817,
+   "som": "",
+   "en": "Me?! Now hold on just a -",
+   "pt": "Eu?! Agora espere só um -"
+  },
+  {
+   "i": 238,
+   "n": 825,
+   "som": "",
+   "en": "If THAT happens, you tribal SHIT, I SWEAR you'll die before I do. Now…for the LAST time, that kid never bought SHIT\r\n from me, understand? Don't you EVER say his name in here again, or so help me…",
+   "pt": "Se ISSO acontecer, seu MERDA de tribo, eu JURO que você morre antes de mim. Agora... pela ÚLTIMA vez, aquele garoto nunca comprou MERDA nenhuma de mim, entendeu? Nunca mais DIGA o nome dele aqui dentro, ou Deus me ajude..."
+  },
+  {
+   "i": 239,
+   "n": 826,
+   "som": "",
+   "en": "JULES says he didn't sell to the kid. JIMMY says he didn't sell to the kid. YOU say you didn't sell to him. One\r\n of you is lying.",
+   "pt": "O JULES diz que não vendeu pro garoto. O JIMMY diz que não vendeu pro garoto. VOCÊ diz que não vendeu pra ele. Um de vocês está mentindo."
+  },
+  {
+   "i": 240,
+   "n": 827,
+   "som": "",
+   "en": "JULES says he didn't sell to the kid. JIMMY says he didn't sell to the kid. YOU say you didn't sell to him. Either\r\n you all are lying, or...somebody else is responsible.",
+   "pt": "O JULES diz que não vendeu pro garoto. O JIMMY diz que não vendeu pro garoto. VOCÊ diz que não vendeu pra ele. Ou vocês todos estão mentindo, ou... outra pessoa é responsável."
+  },
+  {
+   "i": 241,
+   "n": 828,
+   "som": "",
+   "en": "Can you tell me anything else about Richard Wright? Who did he hang around who might have used chems?",
+   "pt": "Pode me contar mais alguma coisa sobre o Richard Wright? Com quem ele andava que possa ter usado narco?"
+  },
+  {
+   "i": 242,
+   "n": 829,
+   "som": "",
+   "en": "All right...look, I had some other questions...",
+   "pt": "Tá bom... olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 243,
+   "n": 830,
+   "som": "",
+   "en": "Okay, okay...I'm going now. ",
+   "pt": "Tá, tá... estou indo. "
+  },
+  {
+   "i": 244,
+   "n": 835,
+   "som": "",
+   "en": "I can answer that easy. One of those two mongrels is lying to save their behind. Between the two, they\r\n sell 90% of the Jet in Reno, and that's the only place the 'boy' we're talking about could've gotten it from.",
+   "pt": "Essa é fácil. Um daqueles dois vira-latas está mentindo pra salvar o próprio rabo. Os dois juntos vendem 90% do Jet de Reno, e é o único lugar de onde o \"garoto\" de quem falamos podia ter arranjado."
+  },
+  {
+   "i": 245,
+   "n": 836,
+   "som": "",
+   "en": "Or somebody that bought from one of you three. Who were your customers last month who might have had contact\r\n with…the victim?",
+   "pt": "Ou alguém que comprou de um de vocês três. Quem foram seus fregueses no mês passado que podem ter tido contato com... a vítima?"
+  },
+  {
+   "i": 246,
+   "n": 837,
+   "som": "",
+   "en": "Can you tell me anything else about Richard Wright? Did he hang around anyone else who might have used chems?",
+   "pt": "Pode me contar mais alguma coisa sobre o Richard Wright? Ele andava com mais alguém que possa ter usado narco?"
+  },
+  {
+   "i": 247,
+   "n": 838,
+   "som": "",
+   "en": "I see...I had some other questions...",
+   "pt": "Entendi... Eu tinha outras perguntas..."
+  },
+  {
+   "i": 248,
+   "n": 839,
+   "som": "",
+   "en": "I'm going now. ",
+   "pt": "Estou indo. "
+  },
+  {
+   "i": 249,
+   "n": 845,
+   "som": "",
+   "en": "You STUPID bastard. ",
+   "pt": "Seu desgraçado BURRO. "
+  },
+  {
+   "i": 250,
+   "n": 846,
+   "som": "",
+   "en": "You STUPID bitch. ",
+   "pt": "Sua vadia BURRA. "
+  },
+  {
+   "i": 251,
+   "n": 847,
+   "som": "",
+   "en": "I TOLD you not to say his name in here. Get out! I see you again, I'll SHOOT YOU DEAD. If Mr. Wright comes looking\r\n for me, thinks I killed his boy, YOU'LL die first.",
+   "pt": "Eu MANDEI não falar o nome dele aqui dentro. Fora! Se eu vir você de novo, ATIRO PRA MATAR. Se o Sr. Wright vier atrás de mim, achando que matei o menino dele, VOCÊ morre primeiro."
+  },
+  {
+   "i": 252,
+   "n": 848,
+   "som": "",
+   "en": "Don't threaten me, old man…",
+   "pt": "Não me ameace, velho..."
+  },
+  {
+   "i": 253,
+   "n": 849,
+   "som": "",
+   "en": "Whoa. I'm going now. ",
+   "pt": "Opa. Estou indo. "
+  },
+  {
+   "i": 254,
+   "n": 855,
+   "som": "",
+   "en": "I have NO idea. I didn't know the boy, so I don't know his friends OR his habits. The only one who could tell\r\n you for sure is too busy being dead in Golgotha to tell you.",
+   "pt": "Não faço IDEIA. Eu não conhecia o menino, então não conheço os amigos NEM os hábitos dele. O único que podia dizer com certeza está ocupado demais sendo defunto em Golgotha pra contar."
+  },
+  {
+   "i": 255,
+   "n": 856,
+   "som": "",
+   "en": "Golgotha?",
+   "pt": "Golgotha?"
+  },
+  {
+   "i": 256,
+   "n": 858,
+   "som": "",
+   "en": "Maybe I'll do that. Goodbye. ",
+   "pt": "Talvez eu faça isso. Tchau. "
+  },
+  {
+   "i": 257,
+   "n": 865,
+   "som": "",
+   "en": "Then you wasted a trip. I PAID Mr. Salvatore his 'tribute' *two weeks ago,* as per the schedule. I don't know\r\n who you are, or what you think you're doing, but you aren't getting one red chip from me. Get.",
+   "pt": "Então perdeu a viagem. Eu PAGUEI o \"tributo\" do Sr. Salvatore *duas semanas atrás,* conforme o cronograma. Não sei quem você é, nem o que acha que está fazendo, mas não vai tirar uma ficha furada de mim. Suma."
+  },
+  {
+   "i": 258,
+   "n": 866,
+   "som": "",
+   "en": "Look, gramps. Stop giving me a hard time. Cough up the chips, or you'll be coughing up blood.",
+   "pt": "Olha, vovô. Para de me dar trabalho. Solta as fichas, ou vai soltar sangue pela boca."
+  },
+  {
+   "i": 259,
+   "n": 867,
+   "som": "",
+   "en": "I am Mr. Salvatore's representative. You will give me the tribute I have asked for, and you will do so now.",
+   "pt": "Sou quem representa o Sr. Salvatore. Você vai me dar o tributo que pedi, e vai ser agora."
+  },
+  {
+   "i": 260,
+   "n": 868,
+   "som": "",
+   "en": "I'll check with Mr. Salvatore about the schedule, then I'll be back. ",
+   "pt": "Vou conferir o cronograma com o Sr. Salvatore e volto. "
+  },
+  {
+   "i": 261,
+   "n": 875,
+   "som": "",
+   "en": "You lose your hearing, boy? ",
+   "pt": "Ficou surdo, moleque? "
+  },
+  {
+   "i": 262,
+   "n": 876,
+   "som": "",
+   "en": "You lose your hearing, girl? ",
+   "pt": "Ficou surda, menina? "
+  },
+  {
+   "i": 263,
+   "n": 877,
+   "som": "",
+   "en": "I SAID I. PAID. THE. TRIBUTE. ALREADY. *Two weeks ago.* If you were really from Salvatore, you would know that. Now git!",
+   "pt": "EU DISSE QUE EU. JÁ. PAGUEI. O. TRIBUTO. *Duas semanas atrás.* Se você viesse mesmo da parte do Salvatore, saberia disso. Agora some!"
+  },
+  {
+   "i": 264,
+   "n": 878,
+   "som": "",
+   "en": "Look. Last time: Hand over the chips.",
+   "pt": "Olha. Última vez: passa as fichas."
+  },
+  {
+   "i": 265,
+   "n": 879,
+   "som": "",
+   "en": "You are the one who has lost your hearing. I am Mr. Salvatore's representative, and you will pay the tribute.",
+   "pt": "Quem perdeu a audição foi você. Represento o Sr. Salvatore, e você vai pagar o tributo."
+  },
+  {
+   "i": 266,
+   "n": 880,
+   "som": "",
+   "en": "I warned you, gramps. Looks like we'll be doing this the hard way. Time to die.",
+   "pt": "Eu avisei, vovô. Pelo jeito vai ser do jeito difícil. Hora de morrer."
+  },
+  {
+   "i": 267,
+   "n": 881,
+   "som": "",
+   "en": "I'll check with Mr. Salvatore about the tribute, then I'll be back. ",
+   "pt": "Vou confirmar o tributo com o Sr. Salvatore e volto. "
+  },
+  {
+   "i": 268,
+   "n": 890,
+   "som": "",
+   "en": "Prove you're from Salvatore, and I'll CONSIDER giving you the chips. Else, you aren't getting shit.",
+   "pt": "Prove que vem do Salvatore que eu PENSO em dar as fichas. Senão, não leva porra nenhuma."
+  },
+  {
+   "i": 269,
+   "n": 891,
+   "som": "",
+   "en": "I do not need to prove myself. I am his representative, and that is all you need to know.",
+   "pt": "Não preciso provar nada. Represento o homem, e é tudo o que você precisa saber."
+  },
+  {
+   "i": 270,
+   "n": 892,
+   "som": "",
+   "en": "What, you think this laser pistol is just for show?",
+   "pt": "O quê, acha que essa pistola laser é só de enfeite?"
+  },
+  {
+   "i": 271,
+   "n": 893,
+   "som": "",
+   "en": "If you do not give me the tribute in five seconds, I WILL kill you.",
+   "pt": "Se não me der o tributo em cinco segundos, eu VOU matar você."
+  },
+  {
+   "i": 272,
+   "n": 900,
+   "som": "",
+   "en": "Get the hell out of here, you penny-ante thug! You so much as show your face in here again, and I'll shoot you myself!",
+   "pt": "Saia já daqui, capanga de meia-tigela! Apareça aqui de novo que eu mesmo atiro em você!"
+  },
+  {
+   "i": 273,
+   "n": 901,
+   "som": "",
+   "en": "I warned you. Time to die.",
+   "pt": "Eu avisei. Hora de morrer."
+  },
+  {
+   "i": 274,
+   "n": 910,
+   "som": "",
+   "en": "Hmmmph. Don't matter, I can't pay. The last collection nearly wiped me out.",
+   "pt": "Humpf. Não importa, não posso pagar. A última coleta quase me quebrou."
+  },
+  {
+   "i": 275,
+   "n": 911,
+   "som": "",
+   "en": "That is not my concern. You will get me the money now. Mr. Salvatore does not want to hear your excuses.",
+   "pt": "Isso não é problema meu. Você vai me arranjar o dinheiro agora. O Sr. Salvatore não quer ouvir desculpas."
+  },
+  {
+   "i": 276,
+   "n": 920,
+   "som": "",
+   "en": "Threatening me ain't gonna help. Mr. Salvatore wants his money. I don't have it. He'll be mad at me, but he'll\r\n be mad at you, too. Salvatore doesn't LIKE people who let him down…you better figure out something quick.",
+   "pt": "Me ameaçar não vai adiantar. O Sr. Salvatore quer o dinheiro dele. Eu não tenho. Ele vai ficar bravo comigo, mas vai ficar bravo com você também. O Salvatore não GOSTA de quem deixa ele na mão... é melhor pensar em algo rápido."
+  },
+  {
+   "i": 277,
+   "n": 921,
+   "som": "",
+   "en": "I already have. I will pay your share for this period. In exchange, you will give me a discount at your store.",
+   "pt": "Já pensei. Eu pago sua parte deste período. Em troca, você me dá um desconto na sua loja."
+  },
+  {
+   "i": 278,
+   "n": 924,
+   "som": "",
+   "en": "I'll try and figure something out…I'll be back.",
+   "pt": "Vou tentar pensar em algo... Volto depois."
+  },
+  {
+   "i": 279,
+   "n": 930,
+   "som": "",
+   "en": "Now hold on, you neanderthal…",
+   "pt": "Agora espere aí, seu neandertal..."
+  },
+  {
+   "i": 280,
+   "n": 931,
+   "som": "",
+   "en": "I will not argue with you anymore. My patience is at an end. Those are my terms.",
+   "pt": "Não vou mais discutir com você. Minha paciência acabou. São essas as minhas condições."
+  },
+  {
+   "i": 281,
+   "n": 940,
+   "som": "",
+   "en": "I...look, now, I...hmmmm...all right, then. You get a…\"discount.\"",
+   "pt": "Eu... olhe, veja... hmmmm... está bem, então. Você ganha um... \"desconto\"."
+  },
+  {
+   "i": 282,
+   "n": 941,
+   "som": "",
+   "en": "Let me see your stock. I will make my 'purchases' now.",
+   "pt": "Deixa eu ver seu estoque. Vou fazer minhas \"compras\" agora."
+  },
+  {
+   "i": 283,
+   "n": 943,
+   "som": "",
+   "en": "I don't want anything now, but don't worry, I'll be back. ",
+   "pt": "Não quero nada agora, mas não se preocupe, eu volto. "
+  },
+  {
+   "i": 284,
+   "n": 950,
+   "som": "",
+   "en": "(Folds arms.) Adequate. If you are expecting some handout for being a good samaritan, you are GRAVELY\r\n mistaken. Now…what do you want?",
+   "pt": "(Cruza os braços.) Satisfatório. Se está esperando uma esmola por bancar o bom samaritano, está REDONDAMENTE enganado. Agora... o que você quer?"
+  },
+  {
+   "i": 285,
+   "n": 951,
+   "som": "",
+   "en": "Goddamn whatever Deathclaw or marketing director spawned you! You WANT something?! Here! HERE! Take THIS!\r\n Take ALL I have! Anything to get you to LEAVE ME ALONE!",
+   "pt": "Maldito seja o Destroçador ou o diretor de marketing que pariu você! Você QUER alguma coisa?! Tome! TOME! Pegue ISTO! Pegue TUDO o que eu tenho! Qualquer coisa pra você ME DEIXAR EM PAZ!"
+  },
+  {
+   "i": 286,
+   "n": 952,
+   "som": "",
+   "en": "Let me see your stock.",
+   "pt": "Deixa eu ver seu estoque."
+  },
+  {
+   "i": 287,
+   "n": 953,
+   "som": "",
+   "en": "I had some questions…",
+   "pt": "Eu tinha umas perguntas..."
+  },
+  {
+   "i": 288,
+   "n": 955,
+   "som": "",
+   "en": "What the hell IS this…? ",
+   "pt": "Que diabos É isso...? "
+  },
+  {
+   "i": 289,
+   "n": 960,
+   "som": "",
+   "en": "Poisoned? What are you babbling about?",
+   "pt": "Envenenado? Do que você está tagarelando?"
+  },
+  {
+   "i": 290,
+   "n": 961,
+   "som": "",
+   "en": "The body's condition was consistent with Radscorpion poisoning. I think he died because his Jet was poisoned,\r\n NOT because of an overdose.",
+   "pt": "O estado do corpo batia com envenenamento por Escorpião Radioativo. Acho que ele morreu porque o Jet estava envenenado, NÃO por overdose."
+  },
+  {
+   "i": 291,
+   "n": 962,
+   "som": "",
+   "en": "I found an empty Jet canister in his room. It had traces of Radscorpion venom in it.",
+   "pt": "Achei um cartucho de Jet vazio no quarto dele. Tinha traços de veneno de Escorpião Radioativo."
+  },
+  {
+   "i": 292,
+   "n": 963,
+   "som": "",
+   "en": "Nevermind. I had some other questions...",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 293,
+   "n": 964,
+   "som": "",
+   "en": "Forget it. I have to be going now. ",
+   "pt": "Esquece. Preciso ir agora. "
+  },
+  {
+   "i": 294,
+   "n": 970,
+   "som": "",
+   "en": "Radscorpion...? (Renesco suddenly freezes, as if remembering something.)",
+   "pt": "Escorpião Radioativo...? (Renesco congela de repente, como se lembrasse de alguma coisa.)"
+  },
+  {
+   "i": 295,
+   "n": 971,
+   "som": "",
+   "en": "You son of a bitch. You *poisoned* the kid, didn't you?",
+   "pt": "Seu filho da puta. Você *envenenou* o garoto, não foi?"
+  },
+  {
+   "i": 296,
+   "n": 972,
+   "som": "",
+   "en": "You know something about it, don't you?",
+   "pt": "Você sabe alguma coisa sobre isso, não sabe?"
+  },
+  {
+   "i": 297,
+   "n": 980,
+   "som": "",
+   "en": "Whoa! Now wait just a minute...!",
+   "pt": "Opa! Agora espere só um minuto...!"
+  },
+  {
+   "i": 298,
+   "n": 981,
+   "som": "",
+   "en": "Don't mess with me, Renesco! You try and weasel out of this one, and you'll be joining Richard. Understand?",
+   "pt": "Não brinca comigo, Renesco! Tente escorregar dessa que você vai fazer companhia ao Richard. Entendeu?"
+  },
+  {
+   "i": 299,
+   "n": 982,
+   "som": "",
+   "en": "That's it. Me and Mr. Wright are going to have a little talk. Good day, Renesco...or should I say, \"goodbye.\"",
+   "pt": "Chega. Eu e o Sr. Wright vamos ter uma conversinha. Passar bem, Renesco... ou devo dizer \"adeus\"?"
+  },
+  {
+   "i": 300,
+   "n": 990,
+   "som": "",
+   "en": "Wait a minute! Look...I didn't SELL it to the kid! He never bought ANYTHING from me! I...was ASKED\r\n to make some Jet laced with radscorpion venom, but...but I DIDN'T sell it to the kid!",
+   "pt": "Espere um minuto! Olhe... eu não VENDI aquilo pro garoto! Ele nunca comprou NADA de mim! Me... PEDIRAM pra fazer um Jet batizado com veneno de Escorpião Radioativo, mas... mas eu NÃO vendi pro garoto!"
+  },
+  {
+   "i": 301,
+   "n": 991,
+   "som": "",
+   "en": "You were ASKED to make poisoned Jet? For who?",
+   "pt": "PEDIRAM pra você fazer Jet envenenado? Pra quem?"
+  },
+  {
+   "i": 302,
+   "n": 992,
+   "som": "",
+   "en": "Who DID you sell it to?",
+   "pt": "Pra quem você VENDEU?"
+  },
+  {
+   "i": 303,
+   "n": 995,
+   "som": "",
+   "en": "The Salvatores requested it -- they said it was a...\"special order.\" I didn't know they were going to give\r\n it to the Wright kid. You HAVE to believe me...I don't poison kids!",
+   "pt": "Os Salvatore encomendaram -- disseram que era um... \"pedido especial\". Eu não sabia que iam dar pro menino Wright. Você TEM que acreditar em mim... eu não enveneno criança!"
+  },
+  {
+   "i": 304,
+   "n": 996,
+   "som": "",
+   "en": "Just adults, huh, Renesco? You sorry son of a bitch...",
+   "pt": "Só adulto, é, Renesco? Seu filho da puta desgraçado..."
+  },
+  {
+   "i": 305,
+   "n": 997,
+   "som": "",
+   "en": "WHY did you poison the Jet?  You had to know they were going to kill someone with it.",
+   "pt": "POR QUE você envenenou o Jet? Devia saber que iam matar alguém com aquilo."
+  },
+  {
+   "i": 306,
+   "n": 998,
+   "som": "",
+   "en": "All right, all right, I believe you. I had some other questions...",
+   "pt": "Tá, tá bom, acredito em você. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 307,
+   "n": 999,
+   "som": "",
+   "en": "Just shut up. Look, I had some other questions...",
+   "pt": "Cala a boca. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 308,
+   "n": 1000,
+   "som": "",
+   "en": "The Salvatores, huh? I think Mr. Wright will want to know about this. ",
+   "pt": "Os Salvatore, é? Acho que o Sr. Wright vai querer saber disso. "
+  },
+  {
+   "i": 309,
+   "n": 1005,
+   "som": "",
+   "en": "The Salvatores OWN me, they OWN this place, and when they want something, I give it to them, or they'll kill\r\n me and have me replaced. I never meant any harm to that boy.",
+   "pt": "Os Salvatore são DONOS de mim, são DONOS deste lugar, e quando querem alguma coisa, eu dou, ou me matam e botam outro no lugar. Nunca quis fazer mal àquele menino."
+  },
+  {
+   "i": 310,
+   "n": 1007,
+   "som": "",
+   "en": "Just shut up. Look, I had some other questions for you...",
+   "pt": "Cala a boca. Olha, eu tinha outras perguntas pra você..."
+  },
+  {
+   "i": 311,
+   "n": 1008,
+   "som": "",
+   "en": "Yeah, I'm sure you had the best of intentions while you were spiking that Jet with poison. Goodbye, Renesco.",
+   "pt": "É, com certeza você tinha as melhores intenções enquanto batizava aquele Jet com veneno. Adeus, Renesco."
+  },
+  {
+   "i": 312,
+   "n": 1009,
+   "som": "",
+   "en": "Later, Renesco. ",
+   "pt": "Até mais, Renesco. "
+  },
+  {
+   "i": 313,
+   "n": 1020,
+   "som": "",
+   "en": "It's empty. It's a Jet canister like the hundreds of others all over New Reno. Anything else I can help you with?",
+   "pt": "Está vazio. É um cartucho de Jet igual às centenas de outros espalhados por New Reno. Posso ajudar em mais alguma coisa?"
+  },
+  {
+   "i": 314,
+   "n": 1021,
+   "som": "",
+   "en": "Does this belong to you?",
+   "pt": "Isto aqui é seu?"
+  },
+  {
+   "i": 315,
+   "n": 1022,
+   "som": "",
+   "en": "Know anything about the radscorpion venom traces that are in this canister?",
+   "pt": "Sabe alguma coisa sobre os traços de veneno de Escorpião Radioativo neste cartucho?"
+  },
+  {
+   "i": 316,
+   "n": 1023,
+   "som": "",
+   "en": "Yeah, I had some other questions...",
+   "pt": "É, eu tinha outras perguntas..."
+  },
+  {
+   "i": 317,
+   "n": 1030,
+   "som": "",
+   "en": "No. Anything ELSE I can help you with?",
+   "pt": "Não. Posso ajudar em MAIS alguma coisa?"
+  },
+  {
+   "i": 318,
+   "n": 1033,
+   "som": "",
+   "en": "No. Goodbye. ",
+   "pt": "Não. Tchau. "
+  },
+  {
+   "i": 319,
+   "n": 1040,
+   "som": "",
+   "en": "Golgotha? Mass graveyard outside of town to the south. Follow the stench...the one OTHER than your own.",
+   "pt": "Golgotha? Vala comum ao sul, fora da cidade. Siga o fedor... o OUTRO, não o seu."
+  },
+  {
+   "i": 320,
+   "n": 1041,
+   "som": "",
+   "en": "Oh. I had some other questions...",
+   "pt": "Ah. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 321,
+   "n": 1042,
+   "som": "",
+   "en": "You keep sweet-talking me like that, Renesco, and you'll be a long time dying. ",
+   "pt": "Continue com esse papinho doce, Renesco, e vai morrer bem devagar. "
+  },
+  {
+   "i": 322,
+   "n": 1043,
+   "som": "",
+   "en": "THANKS, Renesco. ",
+   "pt": "VALEU, Renesco. "
+  },
+  {
+   "i": 323,
+   "n": 2000,
+   "som": "",
+   "en": "You have exposed Renesco's involvement in Richard Wright's death.",
+   "pt": "Você expôs o envolvimento de Renesco na morte de Richard Wright."
+  },
+  {
+   "i": 324,
+   "n": 5257,
+   "som": "",
+   "en": " is so big. Me go now ",
+   "pt": " é tão grande. Mim vai agora "
+  },
+  {
+   "i": 325,
+   "n": 5259,
+   "som": "",
+   "en": " no shout WHY YOU KEEP SHOUTING BE STOPPING THE SHOUTING ",
+   "pt": " não grita POR QUE VOCÊ FICA GRITANDO TÁ PARANDO DE GRITAR "
+  },
+  {
+   "i": 326,
+   "n": 6259,
+   "som": "",
+   "en": " KILL YOU",
+   "pt": " MATAR VOCÊ"
+  },
+  {
+   "i": 327,
+   "n": 5260,
+   "som": "",
+   "en": "…*sniff*…go get big brother to beat you up, old man! Then we'll have ice cream and…*sniff*…CAKE\r\n and a big party with clowns and…",
+   "pt": "...*snif*... vai chamar irmão grande pra te bater, velho! Depois a gente toma sorvete e... *snif*... BOLO e uma festona com palhaços e..."
+  }
+ ]
+}

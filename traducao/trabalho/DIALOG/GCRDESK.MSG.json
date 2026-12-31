@@ -1,0 +1,341 @@
+{
+ "arquivo": "DIALOG/GCRDESK.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see someone whose skin has been very badly burnt. It seem to be standing guard here.",
+   "pt": "Você vê alguém com a pele muito queimada. Parece estar montando guarda aqui."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a ghoul acting as a guard.",
+   "pt": "Você vê um necrótico fazendo papel de guarda."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see someone whose skin seems to have been burned with radiation. That much radiation looks\r\n as though it should have killed it, but it seems well enough. It looks as though it's\r\n standing guard here.",
+   "pt": "Você vê alguém cuja pele parece ter sido queimada por radiação. Tanta radiação assim parece que deveria ter matado a criatura, mas ela aparenta estar bem. Parece estar montando guarda aqui."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "Welcome to the atomic power plant. Just a warning to you: if anything goes wrong while you’re\r\n inside, we’re going to blame you, smoothskin.",
+   "pt": "Boas-vindas à usina atômica. Só um aviso: se alguma coisa der errado enquanto você estiver lá dentro, a culpa vai ser sua, pele lisa."
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "Hello, friend. I have to let you know that if anything goes wrong, any non-ghouls -- like you --\r\n are going to be blamed.",
+   "pt": "Olá, amizade. Tenho que avisar que, se alguma coisa der errado, quem não for necrótico -- como você -- vai levar a culpa."
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "Blook?",
+   "pt": "Blu?"
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "I’ll be careful. I’m looking for something, and I wonder if you could direct me.",
+   "pt": "Vou tomar cuidado. Estou procurando uma coisa e queria saber se você pode me orientar."
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "That’s only fair, I suppose. I’ll be careful. Goodbye.",
+   "pt": "É justo, eu acho. Vou tomar cuidado. Tchau."
+  },
+  {
+   "i": 8,
+   "n": 120,
+   "som": "",
+   "en": "You’re back, huh? Take a wrong turn?",
+   "pt": "Você voltou, é? Pegou o caminho errado?"
+  },
+  {
+   "i": 9,
+   "n": 121,
+   "som": "",
+   "en": "Brugah.",
+   "pt": "Bruga."
+  },
+  {
+   "i": 10,
+   "n": 122,
+   "som": "",
+   "en": "Actually, I do need directions to something else.",
+   "pt": "Na verdade, preciso de indicação pra outro lugar."
+  },
+  {
+   "i": 11,
+   "n": 123,
+   "som": "",
+   "en": "I thought I saw people living in here. Is that safe?",
+   "pt": "Achei que vi gente morando aqui dentro. Isso é seguro?"
+  },
+  {
+   "i": 12,
+   "n": 124,
+   "som": "",
+   "en": "Uh, no. That’s all right. I’m just kind of looking around. Goodbye.",
+   "pt": "Ahn, não. Tudo bem. Só estou meio que dando uma olhada. Tchau."
+  },
+  {
+   "i": 13,
+   "n": 130,
+   "som": "",
+   "en": "Oh. Well, what did you want help finding? The reactor control room, the supply room, the robot\r\n control room, or the reactor pit?",
+   "pt": "Ah. Bom, o que você quer ajuda pra achar? A sala de controle do reator, a sala de suprimentos, a sala de controle dos robôs ou o poço do reator?"
+  },
+  {
+   "i": 14,
+   "n": 131,
+   "som": "",
+   "en": "The reactor control room.",
+   "pt": "A sala de controle do reator."
+  },
+  {
+   "i": 15,
+   "n": 132,
+   "som": "",
+   "en": "The supply room.",
+   "pt": "A sala de suprimentos."
+  },
+  {
+   "i": 16,
+   "n": 133,
+   "som": "",
+   "en": "The robot control room.",
+   "pt": "A sala de controle dos robôs."
+  },
+  {
+   "i": 17,
+   "n": 134,
+   "som": "",
+   "en": "The reactor pit.",
+   "pt": "O poço do reator."
+  },
+  {
+   "i": 18,
+   "n": 135,
+   "som": "",
+   "en": "I guess I don’t need directions after all. Goodbye.",
+   "pt": "Acho que não preciso de indicação, afinal. Tchau."
+  },
+  {
+   "i": 19,
+   "n": 140,
+   "som": "",
+   "en": "I think Jeremy has a key. The guards at the security doors have keys, as do some of the people\r\n that live here in the reactor.",
+   "pt": "Acho que o Jeremy tem uma chave. Os guardas das portas de segurança têm chaves, e também uma parte do pessoal que mora aqui no reator."
+  },
+  {
+   "i": 20,
+   "n": 141,
+   "som": "",
+   "en": "Interesting. Let me ask you something else.",
+   "pt": "Interessante. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 21,
+   "n": 142,
+   "som": "",
+   "en": "Thanks. That’s all I needed to know. Goodbye.",
+   "pt": "Valeu. Era só isso que eu precisava saber. Tchau."
+  },
+  {
+   "i": 22,
+   "n": 150,
+   "som": "",
+   "en": "The reactor pit is just past the control room and then past Festus’ room. But you’re going to\r\n need a Red Keycard to get in there.",
+   "pt": "O poço do reator fica logo depois da sala de controle e depois da sala do Festus. Mas você vai precisar de um Cartão Vermelho do Reator pra entrar lá."
+  },
+  {
+   "i": 23,
+   "n": 151,
+   "som": "",
+   "en": "Where’s the reactor control Room?",
+   "pt": "Onde fica a sala de controle do reator?"
+  },
+  {
+   "i": 24,
+   "n": 152,
+   "som": "",
+   "en": "Interesting. Let me ask you something else.",
+   "pt": "Interessante. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 25,
+   "n": 153,
+   "som": "",
+   "en": "I need a keycard? How do I get one of those?",
+   "pt": "Preciso de um cartão de acesso? Como eu consigo um?"
+  },
+  {
+   "i": 26,
+   "n": 154,
+   "som": "",
+   "en": "Thanks. That’s all I needed to know. Goodbye.",
+   "pt": "Valeu. Era só isso que eu precisava saber. Tchau."
+  },
+  {
+   "i": 27,
+   "n": 160,
+   "som": "",
+   "en": "The supply room is through the door to the left of the one that you came into the building\r\n through. You need to talk to Jeremy in there if you want to get supplies.",
+   "pt": "A sala de suprimentos é pela porta à esquerda daquela por onde você entrou no prédio. Lá dentro você precisa falar com o Jeremy se quiser pegar suprimentos."
+  },
+  {
+   "i": 28,
+   "n": 161,
+   "som": "",
+   "en": "Thanks. I need to know where something else is, though.",
+   "pt": "Valeu. Mas preciso saber onde fica outra coisa."
+  },
+  {
+   "i": 29,
+   "n": 162,
+   "som": "",
+   "en": "Thanks. That’s all I needed to know. Goodbye.",
+   "pt": "Valeu. Era só isso que eu precisava saber. Tchau."
+  },
+  {
+   "i": 30,
+   "n": 170,
+   "som": "",
+   "en": "Well, we tend to like the background radiation leakage here. The Glowing Ones really like it.\r\n None of us would feel very well without it.",
+   "pt": "Bom, a gente meio que gosta do vazamento de radiação de fundo aqui. Os Resplandecentes gostam muito mesmo. Nenhum de nós ia se sentir muito bem sem isso."
+  },
+  {
+   "i": 31,
+   "n": 171,
+   "som": "",
+   "en": "Interesting. Let me ask you something else.",
+   "pt": "Interessante. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 32,
+   "n": 172,
+   "som": "",
+   "en": "Background leakage?!?!",
+   "pt": "Vazamento de fundo?!?!"
+  },
+  {
+   "i": 33,
+   "n": 173,
+   "som": "",
+   "en": "Oh, okay. Well that’s all I needed to know. Goodbye.",
+   "pt": "Ah, tá. Bom, era só isso que eu precisava saber. Tchau."
+  },
+  {
+   "i": 34,
+   "n": 180,
+   "som": "",
+   "en": "The reactor control room is through the door to the right of the one you entered the building\r\n through. Then through a door at the end. Past the Yellow Security Door. Then you go off to the right.\r\n You’ll need a keycard for the security door, though.",
+   "pt": "A sala de controle do reator é pela porta à direita daquela por onde você entrou no prédio. Depois por uma porta no fim. Passando a Porta de Segurança Amarela. Aí você vai pra direita. Mas vai precisar de um cartão de acesso pra porta de segurança."
+  },
+  {
+   "i": 35,
+   "n": 181,
+   "som": "",
+   "en": "Interesting. Let me ask you something else.",
+   "pt": "Interessante. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 36,
+   "n": 182,
+   "som": "",
+   "en": "I need a keycard? How do I get one of those?",
+   "pt": "Preciso de um cartão de acesso? Como eu consigo um?"
+  },
+  {
+   "i": 37,
+   "n": 183,
+   "som": "",
+   "en": "Thanks. That’s all I needed to know. Goodbye.",
+   "pt": "Valeu. Era só isso que eu precisava saber. Tchau."
+  },
+  {
+   "i": 38,
+   "n": 190,
+   "som": "",
+   "en": "Don’t know why you’d want to go there. Damn maintenance robot hasn’t worked right in years.\r\n It’s just past the reactor control room, though.",
+   "pt": "Não sei por que você quer ir lá. O maldito robô de manutenção não funciona direito há anos. Mas fica logo depois da sala de controle do reator."
+  },
+  {
+   "i": 39,
+   "n": 191,
+   "som": "",
+   "en": "Where’s the reactor control room?",
+   "pt": "Onde fica a sala de controle do reator?"
+  },
+  {
+   "i": 40,
+   "n": 192,
+   "som": "",
+   "en": "Interesting. Let me ask you something else.",
+   "pt": "Interessante. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 41,
+   "n": 193,
+   "som": "",
+   "en": "I need a keycard? How do I get one of those?",
+   "pt": "Preciso de um cartão de acesso? Como eu consigo um?"
+  },
+  {
+   "i": 42,
+   "n": 194,
+   "som": "",
+   "en": "Thanks. That’s all I needed to know. Goodbye.",
+   "pt": "Valeu. Era só isso que eu precisava saber. Tchau."
+  },
+  {
+   "i": 43,
+   "n": 200,
+   "som": "",
+   "en": "Well, I wouldn’t worry unless you plan to stay here for more than a couple of weeks. Most of\r\n the radiation that the reactor leaks goes into the coolant water, and we pump that back underground.\r\n The little bit that leaks aboveground just feels good to us, somehow.",
+   "pt": "Bom, eu não me preocuparia, a não ser que você pretenda ficar aqui mais de umas duas semanas. A maior parte da radiação que o reator vaza vai pra água de refrigeração, e a gente bombeia ela de volta pro subsolo. O pouquinho que vaza na superfície só faz bem pra gente, sei lá."
+  },
+  {
+   "i": 44,
+   "n": 201,
+   "som": "",
+   "en": "Oh, well, that doesn’t sound so bad. Let me ask you something else.",
+   "pt": "Ah, bom, não parece tão ruim. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 45,
+   "n": 202,
+   "som": "",
+   "en": "Hmm, I think I better be moving along. Goodbye.",
+   "pt": "Hmm, acho melhor eu ir andando. Tchau."
+  },
+  {
+   "i": 46,
+   "n": 300,
+   "som": "",
+   "en": "Sure. What else would you like to know?",
+   "pt": "Claro. O que mais você quer saber?"
+  },
+  {
+   "i": 47,
+   "n": 301,
+   "som": "",
+   "en": "I need directions to someplace else.",
+   "pt": "Preciso de indicação pra outro lugar."
+  }
+ ]
+}

@@ -1,0 +1,4562 @@
+{
+ "arquivo": "DIALOG/NHMYRON.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see Myron! Myron, baby, Myron!",
+   "pt": "Você vê o Myron! Myron, baby, Myron!"
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a pasty-faced teenager leering at you. His hair is greasy, and he smells faintly of formaldehyde.",
+   "pt": "Você vê um adolescente de cara pálida olhando para você com malícia. O cabelo é ensebado e ele cheira de leve a formol."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "You see Myron. He's scoping you out from the corner of his eye.",
+   "pt": "Você vê Myron. Ele está sacando você com o canto do olho."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "You see a pasty-faced teenager. His hair is greasy, and he smells faintly of formaldehyde.",
+   "pt": "Você vê um adolescente de cara pálida. O cabelo é ensebado e ele cheira de leve a formol."
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "You see Myron. He's looking around like a ferret.",
+   "pt": "Você vê Myron. Ele olha em volta feito um furão."
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "You see Myron. He sniffs occasionally, as if he has a cold.",
+   "pt": "Você vê Myron. Ele funga de vez em quando, como se estivesse resfriado."
+  },
+  {
+   "i": 6,
+   "n": 203,
+   "som": "",
+   "en": "You see Myron. He looks bored.",
+   "pt": "Você vê Myron. Ele parece entediado."
+  },
+  {
+   "i": 7,
+   "n": 204,
+   "som": "",
+   "en": "You see Myron. As you watch, he gives a wide yawn, then rubs his eyes.",
+   "pt": "Você vê Myron. Enquanto você observa, ele dá um bocejo enorme e esfrega os olhos."
+  },
+  {
+   "i": 8,
+   "n": 210,
+   "som": "",
+   "en": "Get off your asses and get in here, guys! We got an intruder!",
+   "pt": "Tirem a bunda da cadeira e venham pra cá! Temos um intruso!"
+  },
+  {
+   "i": 9,
+   "n": 215,
+   "som": "",
+   "en": "What the hell do you want?",
+   "pt": "Que diabo você quer?"
+  },
+  {
+   "i": 10,
+   "n": 216,
+   "som": "",
+   "en": "If you're here for Jet, don't waste my time, just get out.",
+   "pt": "Se veio atrás de Jet, não me faz perder tempo, só dá o fora."
+  },
+  {
+   "i": 11,
+   "n": 217,
+   "som": "",
+   "en": "Thought I smelled something…",
+   "pt": "Bem que eu senti um cheiro..."
+  },
+  {
+   "i": 12,
+   "n": 225,
+   "som": "",
+   "en": "Hell-oooo, beautiful.",
+   "pt": "Oiiiii, gata."
+  },
+  {
+   "i": 13,
+   "n": 226,
+   "som": "",
+   "en": "Come over here and talk to me a minute. I don't bite.",
+   "pt": "Chega aqui e fala comigo um minutinho. Eu não mordo."
+  },
+  {
+   "i": 14,
+   "n": 227,
+   "som": "",
+   "en": "Don't tease. Come on over.",
+   "pt": "Não provoca. Vem cá."
+  },
+  {
+   "i": 15,
+   "n": 228,
+   "som": "",
+   "en": "I think loooove just walked in.",
+   "pt": "Acho que o amoooor acabou de entrar."
+  },
+  {
+   "i": 16,
+   "n": 229,
+   "som": "",
+   "en": "Come here often?",
+   "pt": "Vem sempre aqui?"
+  },
+  {
+   "i": 17,
+   "n": 230,
+   "som": "",
+   "en": "Mmmm-mmmm. Those legs go all the way up?",
+   "pt": "Hmmmm. Essas pernas vão até lá em cima?"
+  },
+  {
+   "i": 18,
+   "n": 235,
+   "som": "",
+   "en": "What is that smell? Smells like a tribal.",
+   "pt": "Que cheiro é esse? Cheiro de tribal."
+  },
+  {
+   "i": 19,
+   "n": 236,
+   "som": "",
+   "en": "Nice bone on your friend, there. Tres chic.",
+   "pt": "Belo osso o do seu amigo aí. Très chic."
+  },
+  {
+   "i": 20,
+   "n": 237,
+   "som": "",
+   "en": "That tribal your slave?",
+   "pt": "Esse tribal é seu escravo?"
+  },
+  {
+   "i": 21,
+   "n": 238,
+   "som": "",
+   "en": "Your tribal friend over-compensating for something?",
+   "pt": "Seu amigo tribal tá compensando alguma coisa?"
+  },
+  {
+   "i": 22,
+   "n": 239,
+   "som": "",
+   "en": "How the hell did that thing get in here?",
+   "pt": "Como diabos essa coisa entrou aqui?"
+  },
+  {
+   "i": 23,
+   "n": 240,
+   "som": "",
+   "en": "Great. Now they're letting mutants in here.",
+   "pt": "Que ótimo. Agora tão deixando mutante entrar."
+  },
+  {
+   "i": 24,
+   "n": 241,
+   "som": "",
+   "en": "Is that really a vise on yer mutant's shoulder?",
+   "pt": "Aquilo no ombro do seu mutante é um torno de bancada mesmo?"
+  },
+  {
+   "i": 25,
+   "n": 242,
+   "som": "",
+   "en": "That mutant your slave?",
+   "pt": "Esse mutante é seu escravo?"
+  },
+  {
+   "i": 26,
+   "n": 243,
+   "som": "",
+   "en": "Does yer ugly mutant friend get mad easy?",
+   "pt": "Seu amigo mutante feioso fica bravo fácil?"
+  },
+  {
+   "i": 27,
+   "n": 244,
+   "som": "",
+   "en": "What is that smell? Smells like a mutant.",
+   "pt": "Que cheiro é esse? Cheiro de mutante."
+  },
+  {
+   "i": 28,
+   "n": 255,
+   "som": "",
+   "en": "What stinks? Smells like something died.",
+   "pt": "Que fedor é esse? Parece que morreu alguma coisa."
+  },
+  {
+   "i": 29,
+   "n": 256,
+   "som": "",
+   "en": "Great. Now they're letting ghouls in here.",
+   "pt": "Que ótimo. Agora tão deixando Necrótico entrar."
+  },
+  {
+   "i": 30,
+   "n": 257,
+   "som": "",
+   "en": "You need to air out that ghoul of yours. He smells pretty ripe.",
+   "pt": "Você precisa arejar esse seu Necrótico. Ele tá com um cheiro bem passado."
+  },
+  {
+   "i": 31,
+   "n": 258,
+   "som": "",
+   "en": "That ghoul radioactive?",
+   "pt": "Esse Necrótico é radioativo?"
+  },
+  {
+   "i": 32,
+   "n": 259,
+   "som": "",
+   "en": "Rub a skunk on your ghoul so it smells better, OK?",
+   "pt": "Esfrega um gambá no seu Necrótico pra melhorar o cheiro, tá?"
+  },
+  {
+   "i": 33,
+   "n": 265,
+   "som": "",
+   "en": "Are we going to do something sometime soon?",
+   "pt": "A gente vai fazer alguma coisa ainda hoje?"
+  },
+  {
+   "i": 34,
+   "n": 266,
+   "som": "",
+   "en": "Let's get more women in this chicken-shit outfit.",
+   "pt": "Vamos botar mais mulher nesse grupinho de merda."
+  },
+  {
+   "i": 35,
+   "n": 267,
+   "som": "",
+   "en": "Could we go somewhere where there's more women?",
+   "pt": "Dá pra ir pra algum lugar com mais mulher?"
+  },
+  {
+   "i": 36,
+   "n": 268,
+   "som": "",
+   "en": "You should be glad I'm with you to point out all your stupid mistakes.",
+   "pt": "Você devia agradecer por eu estar junto pra apontar todos os seus erros idiotas."
+  },
+  {
+   "i": 37,
+   "n": 375,
+   "som": "",
+   "en": "Hey, I'm dying over here! Give me a stimpack already!",
+   "pt": "Ei, tô morrendo aqui! Me dá logo um Stimpak!"
+  },
+  {
+   "i": 38,
+   "n": 376,
+   "som": "",
+   "en": "Is this my blood?",
+   "pt": "Esse sangue é meu?"
+  },
+  {
+   "i": 39,
+   "n": 377,
+   "som": "",
+   "en": "Medic!",
+   "pt": "Médico!"
+  },
+  {
+   "i": 40,
+   "n": 378,
+   "som": "",
+   "en": "Owwwww. Fuck! Owwwww, that hurts!",
+   "pt": "Aiiiiii. Porra! Aiiiii, isso dói!"
+  },
+  {
+   "i": 41,
+   "n": 379,
+   "som": "",
+   "en": "Ow! That smarts!",
+   "pt": "Ai! Essa ardeu!"
+  },
+  {
+   "i": 42,
+   "n": 380,
+   "som": "",
+   "en": "Owwwwwwww Owwwww Ow. Ow. Ow?",
+   "pt": "Aiiiiiiii aiiiii ai. Ai. Ai?"
+  },
+  {
+   "i": 43,
+   "n": 381,
+   "som": "",
+   "en": "Owwww. Wish SOMEONE would patch these wounds.",
+   "pt": "Aiiii. Bem que ALGUÉM podia cuidar desses ferimentos."
+  },
+  {
+   "i": 44,
+   "n": 390,
+   "som": "",
+   "en": "Give me a goddamn stimpack before I pass out!",
+   "pt": "Me dá a porra de um Stimpak antes que eu desmaie!"
+  },
+  {
+   "i": 45,
+   "n": 391,
+   "som": "",
+   "en": "Give me a damn stimpack! I'm going into shock!",
+   "pt": "Me dá um maldito Stimpak! Tô entrando em choque!"
+  },
+  {
+   "i": 46,
+   "n": 392,
+   "som": "",
+   "en": "Somebody give me some first aid, fast! I'm dying here!",
+   "pt": "Alguém me faz um curativo, rápido! Tô morrendo aqui!"
+  },
+  {
+   "i": 47,
+   "n": 400,
+   "som": "",
+   "en": "Whoa…I'm feeling a little weak…",
+   "pt": "Opa... tô me sentindo meio fraco..."
+  },
+  {
+   "i": 48,
+   "n": 401,
+   "som": "",
+   "en": "Let's see…I'm nauseous…palpitations…fever. Most likely poison.",
+   "pt": "Vejamos... náusea... palpitação... febre. Provavelmente veneno."
+  },
+  {
+   "i": 49,
+   "n": 402,
+   "som": "",
+   "en": "Uh…can't…last…much…longer…poison…spreading…",
+   "pt": "Ah... não... aguento... muito... mais... veneno... se espalhando..."
+  },
+  {
+   "i": 50,
+   "n": 403,
+   "som": "",
+   "en": "Could someone please suck this poison out?",
+   "pt": "Alguém pode, por favor, chupar esse veneno pra fora?"
+  },
+  {
+   "i": 51,
+   "n": 410,
+   "som": "",
+   "en": "Is that me glowing? Give me some RadX next time we dick around in radiation zones, okay?",
+   "pt": "Sou eu que tô brilhando? Me dá um Rad-X da próxima vez que a gente for brincar em zona radioativa, tá?"
+  },
+  {
+   "i": 52,
+   "n": 411,
+   "som": "",
+   "en": "I need some Rad-away before the radiation eats my Gnads-away.",
+   "pt": "Preciso de RadAway antes que a radiação faça um RadAway nas minhas bolas."
+  },
+  {
+   "i": 53,
+   "n": 412,
+   "som": "",
+   "en": "Why don't we just drink the radioactive goo next time? At least we'll die faster!",
+   "pt": "Por que a gente não bebe a gosma radioativa da próxima vez? Pelo menos morre mais rápido!"
+  },
+  {
+   "i": 54,
+   "n": 413,
+   "som": "",
+   "en": "I could power New Reno with all the radiation in my body.",
+   "pt": "Dava pra iluminar New Reno inteira com a radiação no meu corpo."
+  },
+  {
+   "i": 55,
+   "n": 414,
+   "som": "",
+   "en": "I'm glowing brighter than New Reno at midnight. Anybody got some Rad-away?",
+   "pt": "Tô brilhando mais que New Reno à meia-noite. Alguém tem RadAway?"
+  },
+  {
+   "i": 56,
+   "n": 415,
+   "som": "",
+   "en": "Great. A little radiation, and I'm a human flashlight.",
+   "pt": "Que ótimo. Um pouco de radiação e viro lanterna humana."
+  },
+  {
+   "i": 57,
+   "n": 416,
+   "som": "",
+   "en": "Somebody let me hold the Rad-Away. I won't use all of it. I promise.",
+   "pt": "Alguém me deixa segurar o RadAway. Eu não vou usar tudo. Prometo."
+  },
+  {
+   "i": 58,
+   "n": 425,
+   "som": "",
+   "en": "Why don't we go back to the first level of the dungeon where all the kobolds are?",
+   "pt": "Por que a gente não volta pro primeiro nível da masmorra, onde ficam os kobolds?"
+  },
+  {
+   "i": 59,
+   "n": 426,
+   "som": "",
+   "en": "Good thing playing D&D all those years taught me a few things about courage.",
+   "pt": "Ainda bem que tantos anos jogando D&D me ensinaram umas coisas sobre coragem."
+  },
+  {
+   "i": 60,
+   "n": 427,
+   "som": "",
+   "en": "Pass the Buffout. I think I'm going to need it soon.",
+   "pt": "Passa o Anabol. Acho que já, já vou precisar."
+  },
+  {
+   "i": 61,
+   "n": 428,
+   "som": "",
+   "en": "Great place. Great place to visit. How about we keep our stay short?",
+   "pt": "Ótimo lugar. Ótimo pra visitar. Que tal uma visita curta?"
+  },
+  {
+   "i": 62,
+   "n": 429,
+   "som": "",
+   "en": "Oh, this is MUCH better than being in some cozy whorehouse.",
+   "pt": "Ah, isso é MUITO melhor do que estar num puteiro aconchegante."
+  },
+  {
+   "i": 63,
+   "n": 430,
+   "som": "",
+   "en": "Let's get in, get out, all right?",
+   "pt": "A gente entra, sai e pronto, beleza?"
+  },
+  {
+   "i": 64,
+   "n": 431,
+   "som": "",
+   "en": "How about we visit this place later?",
+   "pt": "Que tal visitar este lugar depois?"
+  },
+  {
+   "i": 65,
+   "n": 432,
+   "som": "",
+   "en": "Why the hell are we here?",
+   "pt": "Que diabo a gente tá fazendo aqui?"
+  },
+  {
+   "i": 66,
+   "n": 433,
+   "som": "",
+   "en": "This place ain't doing much for my morale.",
+   "pt": "Este lugar não ajuda muito o meu moral."
+  },
+  {
+   "i": 67,
+   "n": 434,
+   "som": "",
+   "en": "I say we send ol' Bonenose to check out the area. Alone.",
+   "pt": "Eu voto em mandar o velho Nariz de Osso dar uma olhada na área. Sozinho."
+  },
+  {
+   "i": 68,
+   "n": 435,
+   "som": "",
+   "en": "Why don't we send ol' Bone-nose out to scout the area?",
+   "pt": "Por que a gente não manda o velho Nariz de Osso fazer o reconhecimento?"
+  },
+  {
+   "i": 69,
+   "n": 445,
+   "som": "",
+   "en": "Why don't we send ol' Marcus out to scout the area?",
+   "pt": "Por que a gente não manda o velho Marcus fazer o reconhecimento?"
+  },
+  {
+   "i": 70,
+   "n": 446,
+   "som": "",
+   "en": "I say we send Marcus out to check out this area. Alone.",
+   "pt": "Eu voto em mandar o Marcus dar uma olhada na área. Sozinho."
+  },
+  {
+   "i": 71,
+   "n": 447,
+   "som": "",
+   "en": "Pass the Buffout. I think I'm going to need it soon.",
+   "pt": "Passa o Anabol. Acho que já, já vou precisar."
+  },
+  {
+   "i": 72,
+   "n": 448,
+   "som": "",
+   "en": "Why don't we go back to the first level of the dungeon where all the kobolds are?",
+   "pt": "Por que a gente não volta pro primeiro nível da masmorra, onde ficam os kobolds?"
+  },
+  {
+   "i": 73,
+   "n": 449,
+   "som": "",
+   "en": "Good thing playing D&D all those years taught me a few things about courage.",
+   "pt": "Ainda bem que tantos anos jogando D&D me ensinaram umas coisas sobre coragem."
+  },
+  {
+   "i": 74,
+   "n": 450,
+   "som": "",
+   "en": "Great place. Great place to visit. How about we keep our stay short?",
+   "pt": "Ótimo lugar. Ótimo pra visitar. Que tal uma visita curta?"
+  },
+  {
+   "i": 75,
+   "n": 451,
+   "som": "",
+   "en": "Oh, this is MUCH better than being in some cozy whorehouse.",
+   "pt": "Ah, isso é MUITO melhor do que estar num puteiro aconchegante."
+  },
+  {
+   "i": 76,
+   "n": 452,
+   "som": "",
+   "en": "Let's get in, get out, all right?",
+   "pt": "A gente entra, sai e pronto, beleza?"
+  },
+  {
+   "i": 77,
+   "n": 453,
+   "som": "",
+   "en": "How about we visit this place later?",
+   "pt": "Que tal visitar este lugar depois?"
+  },
+  {
+   "i": 78,
+   "n": 454,
+   "som": "",
+   "en": "Why the hell are we here?",
+   "pt": "Que diabo a gente tá fazendo aqui?"
+  },
+  {
+   "i": 79,
+   "n": 455,
+   "som": "",
+   "en": "This place ain't doing much for my morale.",
+   "pt": "Este lugar não ajuda muito o meu moral."
+  },
+  {
+   "i": 80,
+   "n": 456,
+   "som": "",
+   "en": "Let's send ol' Lenny to check out this area. Alone.",
+   "pt": "Vamos mandar o velho Lenny dar uma olhada na área. Sozinho."
+  },
+  {
+   "i": 81,
+   "n": 457,
+   "som": "",
+   "en": "Why don't we send ol' Lenny out to scout the area?",
+   "pt": "Por que a gente não manda o velho Lenny fazer o reconhecimento?"
+  },
+  {
+   "i": 82,
+   "n": 465,
+   "som": "",
+   "en": "Hey, thanks. I could use a little pick me up.",
+   "pt": "Ei, valeu. Eu tava precisando de um levanta-defunto."
+  },
+  {
+   "i": 83,
+   "n": 466,
+   "som": "",
+   "en": "Nothing like a strict chem regimen to keep my mind limber.",
+   "pt": "Nada como um regime rigoroso de narco pra manter a mente afiada."
+  },
+  {
+   "i": 84,
+   "n": 467,
+   "som": "",
+   "en": "This doesn't mean we're married, does it?",
+   "pt": "Isso não quer dizer que a gente tá casado, né?"
+  },
+  {
+   "i": 85,
+   "n": 468,
+   "som": "",
+   "en": "Got any weed?",
+   "pt": "Tem um baseado aí?"
+  },
+  {
+   "i": 86,
+   "n": 469,
+   "som": "",
+   "en": "Let me hold the stimpacks, okay?",
+   "pt": "Deixa eu segurar os Stimpaks, tá?"
+  },
+  {
+   "i": 87,
+   "n": 470,
+   "som": "",
+   "en": "Ahhhhhhhhh.",
+   "pt": "Ahhhhhhhhh."
+  },
+  {
+   "i": 88,
+   "n": 471,
+   "som": "",
+   "en": "Ooooooohhh. Aaaaaaaah. Mmmmmm.",
+   "pt": "Ooooooohhh. Aaaaaaaah. Hmmmmmm."
+  },
+  {
+   "i": 89,
+   "n": 472,
+   "som": "",
+   "en": "I love it when you do that.",
+   "pt": "Adoro quando você faz isso."
+  },
+  {
+   "i": 90,
+   "n": 473,
+   "som": "",
+   "en": "Chems make me feel all pixellated.",
+   "pt": "Narco me deixa todo pixelado."
+  },
+  {
+   "i": 91,
+   "n": 485,
+   "som": "",
+   "en": "Hey, don't use that shit on me! Save it for reliants!",
+   "pt": "Ei, não usa essa merda em mim! Guarda pros viciados!"
+  },
+  {
+   "i": 92,
+   "n": 486,
+   "som": "",
+   "en": "Look, I don't want to fly, and you don't either. Bury that shit somewhere.",
+   "pt": "Olha, eu não quero viajar, e você também não. Enterra essa merda em algum lugar."
+  },
+  {
+   "i": 93,
+   "n": 487,
+   "som": "",
+   "en": "Why don't you give that shit to ol' Bone-nose?",
+   "pt": "Por que você não dá essa merda pro velho Nariz de Osso?"
+  },
+  {
+   "i": 94,
+   "n": 495,
+   "som": "",
+   "en": "Why don't you give that shit to ol' Marcus?",
+   "pt": "Por que você não dá essa merda pro velho Marcus?"
+  },
+  {
+   "i": 95,
+   "n": 496,
+   "som": "",
+   "en": "Hey, don't use that shit on me! Save it for reliants!",
+   "pt": "Ei, não usa essa merda em mim! Guarda pros viciados!"
+  },
+  {
+   "i": 96,
+   "n": 497,
+   "som": "",
+   "en": "Man, I don't want to fly and you don't either. Bury that shit somewhere.",
+   "pt": "Cara, eu não quero viajar, e você também não. Enterra essa merda em algum lugar."
+  },
+  {
+   "i": 97,
+   "n": 498,
+   "som": "",
+   "en": "Why don't you give that shit to ol' Lenny?",
+   "pt": "Por que você não dá essa merda pro velho Lenny?"
+  },
+  {
+   "i": 98,
+   "n": 505,
+   "som": "",
+   "en": "All right, all right. I'm on it.",
+   "pt": "Tá bom, tá bom. Já tô indo."
+  },
+  {
+   "i": 99,
+   "n": 506,
+   "som": "",
+   "en": "Stand back, idiot. I'll figure it out.",
+   "pt": "Pra trás, idiota. Eu resolvo."
+  },
+  {
+   "i": 100,
+   "n": 507,
+   "som": "",
+   "en": "This looks simple. Stand back, all right?",
+   "pt": "Parece simples. Chega pra trás, tá?"
+  },
+  {
+   "i": 101,
+   "n": 508,
+   "som": "",
+   "en": "No problem.",
+   "pt": "Sem problema."
+  },
+  {
+   "i": 102,
+   "n": 509,
+   "som": "",
+   "en": "Time for the ol' 'magic fingers' routine…",
+   "pt": "Hora do velho número dos \"dedos mágicos\"..."
+  },
+  {
+   "i": 103,
+   "n": 515,
+   "som": "",
+   "en": "Bingo!",
+   "pt": "Bingo!"
+  },
+  {
+   "i": 104,
+   "n": 516,
+   "som": "",
+   "en": "Eureka!",
+   "pt": "Eureca!"
+  },
+  {
+   "i": 105,
+   "n": 517,
+   "som": "",
+   "en": "Fuckin' Ay!",
+   "pt": "Aí, caralho!"
+  },
+  {
+   "i": 106,
+   "n": 518,
+   "som": "",
+   "en": "Myron does it again. Crowd goes wild!",
+   "pt": "Myron ataca outra vez. A multidão vai à loucura!"
+  },
+  {
+   "i": 107,
+   "n": 519,
+   "som": "",
+   "en": "Hey, I found something.",
+   "pt": "Ei, achei uma coisa."
+  },
+  {
+   "i": 108,
+   "n": 520,
+   "som": "",
+   "en": "All done. Fineto.",
+   "pt": "Tudo feito. Finito."
+  },
+  {
+   "i": 109,
+   "n": 521,
+   "som": "",
+   "en": "Easier than riding a bicycle. Or your mother! Ha-Ha-Ha-Ha-Ha!",
+   "pt": "Mais fácil que andar de bicicleta. Ou montar na sua mãe! Ha-ha-ha-ha-ha!"
+  },
+  {
+   "i": 110,
+   "n": 522,
+   "som": "",
+   "en": "Yes. Myron is -- the Science God.",
+   "pt": "Sim. Myron é... o Deus da Ciência."
+  },
+  {
+   "i": 111,
+   "n": 523,
+   "som": "",
+   "en": "Beep. Myron has used the SCIENCE skill successfully.",
+   "pt": "Bip. Myron usou a perícia CIÊNCIA com sucesso."
+  },
+  {
+   "i": 112,
+   "n": 530,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 113,
+   "n": 531,
+   "som": "",
+   "en": "Nada.",
+   "pt": "Necas."
+  },
+  {
+   "i": 114,
+   "n": 532,
+   "som": "",
+   "en": "No luck.",
+   "pt": "Não deu."
+  },
+  {
+   "i": 115,
+   "n": 533,
+   "som": "",
+   "en": "Crap! I tried everything…",
+   "pt": "Merda! Tentei de tudo..."
+  },
+  {
+   "i": 116,
+   "n": 534,
+   "som": "",
+   "en": "I can't do anything with this.",
+   "pt": "Não consigo fazer nada com isso."
+  },
+  {
+   "i": 117,
+   "n": 535,
+   "som": "",
+   "en": "I didn't find out anything. This time.",
+   "pt": "Não descobri nada. Desta vez."
+  },
+  {
+   "i": 118,
+   "n": 536,
+   "som": "",
+   "en": "Maybe with some mentats I could pull this off…mmmm. Mentats.",
+   "pt": "Talvez com uns Mentats eu desse conta... hmmmm. Mentats."
+  },
+  {
+   "i": 119,
+   "n": 537,
+   "som": "",
+   "en": "My skill ain't high enough. Spend some skill points on me, then I'll try again. Ha-Ha.",
+   "pt": "Minha perícia não é alta o bastante. Gasta uns pontos de perícia em mim que eu tento de novo. Ha-ha."
+  },
+  {
+   "i": 120,
+   "n": 538,
+   "som": "",
+   "en": "I didn't learn anything.",
+   "pt": "Não aprendi nada."
+  },
+  {
+   "i": 121,
+   "n": 539,
+   "som": "",
+   "en": "I can't make a successful Science Roll under these conditions.",
+   "pt": "Não dá pra passar num teste de Ciência nessas condições."
+  },
+  {
+   "i": 122,
+   "n": 540,
+   "som": "",
+   "en": "Beep. Myron has used the SCIENCE skill unsuccessfully.",
+   "pt": "Bip. Myron usou a perícia CIÊNCIA sem sucesso."
+  },
+  {
+   "i": 123,
+   "n": 550,
+   "som": "",
+   "en": "All right, all right! Stop pushing!",
+   "pt": "Tá bom, tá bom! Para de empurrar!"
+  },
+  {
+   "i": 124,
+   "n": 551,
+   "som": "",
+   "en": "You better stop pushing me, or I'll...well, just stop pushing me.",
+   "pt": "É melhor parar de me empurrar, senão eu... bom, só para de me empurrar."
+  },
+  {
+   "i": 125,
+   "n": 552,
+   "som": "",
+   "en": "Well, excuuuuuuse me.",
+   "pt": "Ah, mil perdõõõões."
+  },
+  {
+   "i": 126,
+   "n": 553,
+   "som": "",
+   "en": "All right. But next time, YOU get out of MY way.",
+   "pt": "Tá bom. Mas da próxima vez, VOCÊ sai do MEU caminho."
+  },
+  {
+   "i": 127,
+   "n": 554,
+   "som": "",
+   "en": "I was here first. But have it your way.",
+   "pt": "Eu cheguei primeiro. Mas faz do seu jeito."
+  },
+  {
+   "i": 128,
+   "n": 560,
+   "som": "",
+   "en": "Don't need to tell me twice.",
+   "pt": "Não precisa falar duas vezes."
+  },
+  {
+   "i": 129,
+   "n": 561,
+   "som": "",
+   "en": "I could use some womanly healing, know what I mean?",
+   "pt": "Eu bem que queria uma cura bem feminina, sacou?"
+  },
+  {
+   "i": 130,
+   "n": 562,
+   "som": "",
+   "en": "Ahhhhhhh. Good thing stimpacks aren't too habit-forming.",
+   "pt": "Ahhhhhhh. Ainda bem que Stimpak não vicia muito."
+  },
+  {
+   "i": 131,
+   "n": 563,
+   "som": "",
+   "en": "Oooooh, yeah. Good thing stimpacks aren't too habit-forming.",
+   "pt": "Ooooh, isso. Ainda bem que Stimpak não vicia muito."
+  },
+  {
+   "i": 132,
+   "n": 570,
+   "som": "",
+   "en": "Don't inject me with that shit. I'm fine, okay?",
+   "pt": "Não injeta essa merda em mim. Tô bem, tá?"
+  },
+  {
+   "i": 133,
+   "n": 571,
+   "som": "",
+   "en": "Stop mothering me. I'm all right.",
+   "pt": "Para de bancar a minha mãe. Tô bem."
+  },
+  {
+   "i": 134,
+   "n": 572,
+   "som": "",
+   "en": "Hey, don't sweat it. I'm fine. But let me hold the stimpacks anyway.",
+   "pt": "Ei, esquenta não. Tô bem. Mas me deixa segurar os Stimpaks mesmo assim."
+  },
+  {
+   "i": 135,
+   "n": 580,
+   "som": "",
+   "en": "Hey, let me join you again! C'mon!",
+   "pt": "Ei, deixa eu andar com você de novo! Qual é!"
+  },
+  {
+   "i": 136,
+   "n": 581,
+   "som": "",
+   "en": "I'm sorry I was being such a jerk. Give me another chance.",
+   "pt": "Foi mal por ter sido tão babaca. Me dá outra chance."
+  },
+  {
+   "i": 137,
+   "n": 582,
+   "som": "",
+   "en": "I'm getting sick of waiting around for you.",
+   "pt": "Já tô de saco cheio de ficar esperando você."
+  },
+  {
+   "i": 138,
+   "n": 583,
+   "som": "",
+   "en": "I'm so bored. C'mon, let me hang out with you.",
+   "pt": "Que tédio. Vai, deixa eu andar com você."
+  },
+  {
+   "i": 139,
+   "n": 584,
+   "som": "",
+   "en": "I wish I'd brought a book.",
+   "pt": "Devia ter trazido um livro."
+  },
+  {
+   "i": 140,
+   "n": 585,
+   "som": "",
+   "en": "I'm NOT going to wait for you much longer.",
+   "pt": "Eu NÃO vou esperar você por muito mais tempo."
+  },
+  {
+   "i": 141,
+   "n": 590,
+   "som": "",
+   "en": "So...is Miria really your wife?",
+   "pt": "Então... a Miria é mesmo sua esposa?"
+  },
+  {
+   "i": 142,
+   "n": 591,
+   "som": "",
+   "en": "Miria's kinda cute. Can I...well, you know…how about it?",
+   "pt": "A Miria é bem bonitinha. Será que eu posso... bom, você sabe... que tal?"
+  },
+  {
+   "i": 143,
+   "n": 592,
+   "som": "",
+   "en": "Your wife suuuure is a looker.",
+   "pt": "Sua esposa é um baaaaita mulherão."
+  },
+  {
+   "i": 144,
+   "n": 593,
+   "som": "",
+   "en": "So...you and Miria. Are you two serious, or...?",
+   "pt": "Então... você e a Miria. É coisa séria entre vocês, ou...?"
+  },
+  {
+   "i": 145,
+   "n": 594,
+   "som": "",
+   "en": "So...you and Miria. Are you both free to see other people, or....?",
+   "pt": "Então... você e a Miria. Vocês dois são livres pra sair com outras pessoas, ou...?"
+  },
+  {
+   "i": 146,
+   "n": 595,
+   "som": "",
+   "en": "You wanna swap wives? You can have mine as soon as I get one.",
+   "pt": "Quer trocar de esposa? Pode ficar com a minha assim que eu arrumar uma."
+  },
+  {
+   "i": 147,
+   "n": 600,
+   "som": "",
+   "en": "Ready to go?",
+   "pt": "Vamos nessa?"
+  },
+  {
+   "i": 148,
+   "n": 605,
+   "som": "",
+   "en": "Why the hell are we HERE?",
+   "pt": "Que diabo a gente tá fazendo AQUI?"
+  },
+  {
+   "i": 149,
+   "n": 606,
+   "som": "",
+   "en": "Everybody in this town needs an enema.",
+   "pt": "Todo mundo nesta cidade precisa de uma lavagem intestinal."
+  },
+  {
+   "i": 150,
+   "n": 607,
+   "som": "",
+   "en": "Being in Vault City makes me…disgruntled.",
+   "pt": "Estar em Vault City me deixa... contrariado."
+  },
+  {
+   "i": 151,
+   "n": 608,
+   "som": "",
+   "en": "What is it about Vault City that makes me want to crap?",
+   "pt": "O que Vault City tem que me dá vontade de cagar?"
+  },
+  {
+   "i": 152,
+   "n": 609,
+   "som": "",
+   "en": "When are we going back to Reno?",
+   "pt": "Quando é que a gente volta pra Reno?"
+  },
+  {
+   "i": 153,
+   "n": 615,
+   "som": "myn102b",
+   "en": "So you finally came around, huh? I knew you would. You need me.",
+   "pt": "Então finalmente caiu em si, hein? Eu sabia. Você precisa de mim."
+  },
+  {
+   "i": 154,
+   "n": 616,
+   "som": "myn102a",
+   "en": "So you finally came around, huh, beautiful? I knew you would. All right, I'll join up with you again.",
+   "pt": "Então finalmente caiu em si, hein, gata? Eu sabia. Tá bom, eu volto a andar com você."
+  },
+  {
+   "i": 155,
+   "n": 617,
+   "som": "myn103a",
+   "en": "Yeah, what? Can'tcha see I'm thinking here?",
+   "pt": "Tá, que foi? Não tá vendo que tô pensando?"
+  },
+  {
+   "i": 156,
+   "n": 618,
+   "som": "myn103b",
+   "en": "So you finally wise up, beautiful? Finally realize that I'm the only one for you?",
+   "pt": "Então finalmente criou juízo, gata? Finalmente sacou que eu sou o único pra você?"
+  },
+  {
+   "i": 157,
+   "n": 619,
+   "som": "",
+   "en": "You don't look too good, Myron. Heal yourself.",
+   "pt": "Você não está com uma cara boa, Myron. Trate de se curar."
+  },
+  {
+   "i": 158,
+   "n": 620,
+   "som": "",
+   "en": "Wait here until I, uh, come back.",
+   "pt": "Espere aqui até eu, hã, voltar."
+  },
+  {
+   "i": 159,
+   "n": 621,
+   "som": "",
+   "en": "Put that weapon away before you hurt yourself.",
+   "pt": "Guarde essa arma antes que você se machuque."
+  },
+  {
+   "i": 160,
+   "n": 622,
+   "som": "",
+   "en": "Keep close to me.",
+   "pt": "Fique perto de mim."
+  },
+  {
+   "i": 161,
+   "n": 623,
+   "som": "",
+   "en": "Put a little distance between us, Myron.",
+   "pt": "Vamos manter uma certa distância, Myron."
+  },
+  {
+   "i": 162,
+   "n": 624,
+   "som": "",
+   "en": "Spread out a bit, Myron. It's best for both of us.",
+   "pt": "Se afaste um pouco, Myron. É melhor para nós dois."
+  },
+  {
+   "i": 163,
+   "n": 625,
+   "som": "",
+   "en": "I had some questions…",
+   "pt": "Tenho umas perguntas..."
+  },
+  {
+   "i": 164,
+   "n": 626,
+   "som": "",
+   "en": "Not now, Myron. I had some questions…",
+   "pt": "Agora não, Myron. Tenho umas perguntas..."
+  },
+  {
+   "i": 165,
+   "n": 627,
+   "som": "",
+   "en": "All right, then. Hurry up and let's go.",
+   "pt": "Certo, então. Anda logo e vamos."
+  },
+  {
+   "i": 166,
+   "n": 628,
+   "som": "",
+   "en": "No, you keep waiting here. I'll be back. I promise.",
+   "pt": "Não, continue esperando aqui. Eu volto. Prometo."
+  },
+  {
+   "i": 167,
+   "n": 629,
+   "som": "",
+   "en": "I'll let you get back to doing nothing then.",
+   "pt": "Então vou deixar você voltar a não fazer nada."
+  },
+  {
+   "i": 168,
+   "n": 630,
+   "som": "",
+   "en": "Myron, your hand is the only \"one\" for you.",
+   "pt": "Myron, o \"único\" pra você é a sua própria mão."
+  },
+  {
+   "i": 169,
+   "n": 640,
+   "som": "myn105_b",
+   "en": "It's around on Golgotha somewhere...I'll let you know when I see it.",
+   "pt": "Tá em algum lugar em Golgotha... eu aviso quando vir."
+  },
+  {
+   "i": 170,
+   "n": 641,
+   "som": "",
+   "en": "All right, Myron.",
+   "pt": "Certo, Myron."
+  },
+  {
+   "i": 171,
+   "n": 645,
+   "som": "myn106",
+   "en": "Yeah. What's on your mind?",
+   "pt": "Fala. O que tá pegando?"
+  },
+  {
+   "i": 172,
+   "n": 646,
+   "som": "",
+   "en": "Tell me about Jet.",
+   "pt": "Me fale do Jet."
+  },
+  {
+   "i": 173,
+   "n": 647,
+   "som": "",
+   "en": "Can you make any Chems?",
+   "pt": "Você consegue fabricar algum narco?"
+  },
+  {
+   "i": 174,
+   "n": 648,
+   "som": "",
+   "en": "You don't look in top shape, Myron. Try and patch yourself up.",
+   "pt": "Você não parece estar em boa forma, Myron. Tente se remendar."
+  },
+  {
+   "i": 175,
+   "n": 650,
+   "som": "",
+   "en": "Where was that Mordino stash you were talking about?",
+   "pt": "Onde era aquele esconderijo dos Mordino de que você falou?"
+  },
+  {
+   "i": 176,
+   "n": 655,
+   "som": "myn107a",
+   "en": "Ah, my finest little addiction. What about it?",
+   "pt": "Ah, meu viciozinho mais refinado. O que tem ele?"
+  },
+  {
+   "i": 177,
+   "n": 656,
+   "som": "myn107b",
+   "en": "We've been over this. I'm not here to be your memory.",
+   "pt": "A gente já falou disso. Não tô aqui pra ser sua memória."
+  },
+  {
+   "i": 178,
+   "n": 657,
+   "som": "myn107c",
+   "en": "We've been over this. Look, I'll be your love slave, beautiful, but I ain't gonna be your memory.",
+   "pt": "A gente já falou disso. Olha, posso ser seu escravo do amor, gata, mas sua memória eu não vou ser."
+  },
+  {
+   "i": 179,
+   "n": 658,
+   "som": "",
+   "en": "How did you create it?",
+   "pt": "Como você criou o Jet?"
+  },
+  {
+   "i": 180,
+   "n": 659,
+   "som": "",
+   "en": "Is there any cure for it?",
+   "pt": "Tem alguma cura para ele?"
+  },
+  {
+   "i": 181,
+   "n": 660,
+   "som": "",
+   "en": "Can you make me some Jet?",
+   "pt": "Pode me fazer um pouco de Jet?"
+  },
+  {
+   "i": 182,
+   "n": 661,
+   "som": "",
+   "en": "You'll be a corpse if you don't answer my questions. How did you create Jet?",
+   "pt": "Você vira cadáver se não responder. Como você criou o Jet?"
+  },
+  {
+   "i": 183,
+   "n": 662,
+   "som": "",
+   "en": "Cut the shit, Myron. Is there any cure for Jet?",
+   "pt": "Para de enrolação, Myron. Existe alguma cura para o Jet?"
+  },
+  {
+   "i": 184,
+   "n": 664,
+   "som": "",
+   "en": "I'd sooner lance a boil with my tongue than let you be my sex slave, Myron.",
+   "pt": "Prefiro furar um furúnculo com a língua a ter você de escravo sexual, Myron."
+  },
+  {
+   "i": 185,
+   "n": 665,
+   "som": "",
+   "en": "Myron, 'love slave' is the last thing that crosses my mind when I think of you.",
+   "pt": "Myron, \"escravo do amor\" é a última coisa que me passa pela cabeça quando penso em você."
+  },
+  {
+   "i": 186,
+   "n": 666,
+   "som": "",
+   "en": "I was thinking of using you more as a practice dummy than a love slave, actually.",
+   "pt": "Na verdade, eu pensava em usar você mais como boneco de treino do que como escravo do amor."
+  },
+  {
+   "i": 187,
+   "n": 667,
+   "som": "",
+   "en": "I'd sooner kiss Sulik than let you be my love slave. Uh…no offense, Sulik.",
+   "pt": "Prefiro beijar o Sulik a ter você de escravo do amor. Hã... sem ofensa, Sulik."
+  },
+  {
+   "i": 188,
+   "n": 668,
+   "som": "",
+   "en": "I'd sooner kiss Marcus than let you be my love slave. Uh…no offense, Marcus.",
+   "pt": "Prefiro beijar o Marcus a ter você de escravo do amor. Hã... sem ofensa, Marcus."
+  },
+  {
+   "i": 189,
+   "n": 669,
+   "som": "",
+   "en": "Nevermind, Myron.",
+   "pt": "Deixa pra lá, Myron."
+  },
+  {
+   "i": 190,
+   "n": 680,
+   "som": "myn108",
+   "en": "Uh, in my lab. Next question?",
+   "pt": "Hã, no meu laboratório. Próxima pergunta?"
+  },
+  {
+   "i": 191,
+   "n": 681,
+   "som": "",
+   "en": "HOW did you develop it, smart guy?",
+   "pt": "COMO você desenvolveu o Jet, espertinho?"
+  },
+  {
+   "i": 192,
+   "n": 682,
+   "som": "",
+   "en": "Forget this. Different topic…",
+   "pt": "Esquece. Outro assunto..."
+  },
+  {
+   "i": 193,
+   "n": 683,
+   "som": "",
+   "en": "I can see where this is going. Nevermind, Myron.",
+   "pt": "Já vi onde isso vai dar. Deixa pra lá, Myron."
+  },
+  {
+   "i": 194,
+   "n": 690,
+   "som": "myn109",
+   "en": "Ah, Christ. Well...when I came across the Mordino family way back when, they were farming peyote cacti and trying to sell it to tourists as the 'Reno experience.' Total bullshit.",
+   "pt": "Ah, meu Cristo. Bom... quando topei com a família Mordino, lá atrás, eles plantavam cacto peiote e tentavam vender pros turistas como a \"experiência Reno\". Pura lorota."
+  },
+  {
+   "i": 195,
+   "n": 691,
+   "som": "",
+   "en": "Go on.",
+   "pt": "Continue."
+  },
+  {
+   "i": 196,
+   "n": 692,
+   "som": "",
+   "en": "Forget this. I had some other questions…",
+   "pt": "Esquece. Tenho outras perguntas..."
+  },
+  {
+   "i": 197,
+   "n": 693,
+   "som": "",
+   "en": "Forget I mentioned it.",
+   "pt": "Esquece que eu toquei nisso."
+  },
+  {
+   "i": 198,
+   "n": 700,
+   "som": "myn110",
+   "en": "I mean, peyote? C'mon. It isn't even half the strength of, say, old school LSD.",
+   "pt": "Quer dizer, peiote? Qual é. Não tem nem metade da força de, sei lá, um LSD das antigas."
+  },
+  {
+   "i": 199,
+   "n": 701,
+   "som": "",
+   "en": "Uh, about the Jet --?",
+   "pt": "Hã, e o Jet...?"
+  },
+  {
+   "i": 200,
+   "n": 710,
+   "som": "myn112",
+   "en": "Plus, a peyote trip is too long. The profit's in fast turn around and high addiction. Like, uh, barbitutates before the Big One, y'know?",
+   "pt": "Fora que a viagem do peiote é longa demais. O lucro tá no giro rápido e no vício pesado. Tipo, hã, os barbitúricos antes da Grande Guerra, saca?"
+  },
+  {
+   "i": 201,
+   "n": 711,
+   "som": "",
+   "en": "I hope this is leading somewhere.",
+   "pt": "Espero que isso leve a algum lugar."
+  },
+  {
+   "i": 202,
+   "n": 712,
+   "som": "",
+   "en": "If you say so.",
+   "pt": "Se você diz."
+  },
+  {
+   "i": 203,
+   "n": 713,
+   "som": "",
+   "en": "Barbiturates…like old school cocaine, crank, all that?",
+   "pt": "Barbitúricos... tipo cocaína das antigas, anfetamina, essas coisas?"
+  },
+  {
+   "i": 204,
+   "n": 714,
+   "som": "",
+   "en": "You mean barbiturates…like old school cocaine, crank, all that?",
+   "pt": "Você quer dizer barbitúricos... tipo cocaína das antigas, anfetamina, essas coisas?"
+  },
+  {
+   "i": 205,
+   "n": 716,
+   "som": "",
+   "en": "Nevermind, Myron. I don't have time for your long-winded bullshit.",
+   "pt": "Deixa pra lá, Myron. Não tenho tempo pra sua ladainha."
+  },
+  {
+   "i": 206,
+   "n": 725,
+   "som": "myn113a",
+   "en": "Right. Can I finish? ",
+   "pt": "Isso. Posso terminar? "
+  },
+  {
+   "i": 207,
+   "n": 5725,
+   "som": "",
+   "en": "Fine, fine. What was the problem with making barbiturates?",
+   "pt": "Tá, tá. Qual era o problema de fazer barbitúricos?"
+  },
+  {
+   "i": 208,
+   "n": 726,
+   "som": "myn113b",
+   "en": "Problem is, in the new climate, we can't grow most of the veggies needed for the best drugs.",
+   "pt": "O problema é que, no clima novo, não dá pra cultivar a maioria das plantinhas das melhores drogas."
+  },
+  {
+   "i": 209,
+   "n": 727,
+   "som": "",
+   "en": "You just like hearing yourself talk, right?",
+   "pt": "Você só gosta de ouvir a própria voz, né?"
+  },
+  {
+   "i": 210,
+   "n": 728,
+   "som": "",
+   "en": "I'm with you.",
+   "pt": "Estou acompanhando."
+  },
+  {
+   "i": 211,
+   "n": 729,
+   "som": "",
+   "en": "You mean 'veggies' as in coca plants, opium poppies, that sort of thing.",
+   "pt": "Por \"plantinhas\" você quer dizer pés de coca, papoula de ópio, esse tipo de coisa."
+  },
+  {
+   "i": 212,
+   "n": 740,
+   "som": "myn114a",
+   "en": "Couldn't grow coca plants, opium poppies -- and man did we try -- so we figured our best bet was shrooms. ",
+   "pt": "Não dava pra plantar coca nem papoula de ópio, e olha que a gente tentou, então concluímos que a melhor aposta era cogumelo. "
+  },
+  {
+   "i": 213,
+   "n": 741,
+   "som": "myn114b",
+   "en": "Right, sherlock. And we tried -- so we figured our best bet was shrooms. ",
+   "pt": "Isso, Sherlock. E a gente tentou, então concluímos que a melhor aposta era cogumelo. "
+  },
+  {
+   "i": 214,
+   "n": 5741,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 215,
+   "n": 742,
+   "som": "myn114c",
+   "en": "You can grow 'em if you use plenty o' brahmin shit as fertilizer.",
+   "pt": "Dá pra cultivar se usar bastante bosta de brahmin como adubo."
+  },
+  {
+   "i": 216,
+   "n": 743,
+   "som": "",
+   "en": "Speaking of plenty of shit...Go on.",
+   "pt": "Por falar em bastante bosta... Continue."
+  },
+  {
+   "i": 217,
+   "n": 744,
+   "som": "",
+   "en": "OK...",
+   "pt": "Certo..."
+  },
+  {
+   "i": 218,
+   "n": 755,
+   "som": "myn115",
+   "en": "Plus, hallucinogens have low overhead, so I start experimenting with derivatives of lysergic acid diethylamide and psilocybin. Still…",
+   "pt": "Fora que alucinógeno tem custo baixo, então comecei a testar derivados de dietilamida do ácido lisérgico e psilocibina. Mesmo assim..."
+  },
+  {
+   "i": 219,
+   "n": 756,
+   "som": "",
+   "en": "Still...?",
+   "pt": "Mesmo assim...?"
+  },
+  {
+   "i": 220,
+   "n": 765,
+   "som": "myn116",
+   "en": "Still, I really wanted to whip up a hard-hitter that didn't rely on veggie extracts. Man, was I an idiot, 'cause the answer turned out to BE the extracts, or, more precisely, what they were growing IN.",
+   "pt": "Mesmo assim, eu queria muito bolar uma pancada forte que não dependesse de extrato de plantinha. Cara, que idiota eu fui, porque a resposta ERAM os extratos, ou, mais exatamente, aquilo EM QUE eles cresciam."
+  },
+  {
+   "i": 221,
+   "n": 766,
+   "som": "",
+   "en": "You don't really care what I say, do you? You just love telling your story.",
+   "pt": "Você nem liga para o que eu digo, né? Só adora contar a sua história."
+  },
+  {
+   "i": 222,
+   "n": 767,
+   "som": "",
+   "en": "How do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 223,
+   "n": 775,
+   "som": "myn117",
+   "en": "See, old Jesus Mordino wanted something that the Redding miners would get addicted to fast AND make them work harder. So, I said, 'no prob,' right?",
+   "pt": "É que o velho Jesus Mordino queria um troço que viciasse rápido os mineiros de Redding E fizesse eles trabalharem mais. Aí eu falei \"moleza\", né?"
+  },
+  {
+   "i": 224,
+   "n": 776,
+   "som": "",
+   "en": "What was that about Redding?",
+   "pt": "O que era aquilo sobre Redding?"
+  },
+  {
+   "i": 225,
+   "n": 777,
+   "som": "",
+   "en": "What was that about Redding, again?",
+   "pt": "O que era mesmo aquilo sobre Redding?"
+  },
+  {
+   "i": 226,
+   "n": 778,
+   "som": "",
+   "en": "Right. Go on.",
+   "pt": "Certo. Continue."
+  },
+  {
+   "i": 227,
+   "n": 779,
+   "som": "",
+   "en": "Yeah, no prob.",
+   "pt": "É, moleza."
+  },
+  {
+   "i": 228,
+   "n": 790,
+   "som": "myn118",
+   "en": "Well, wasn't too hard to come up with a good upper. A sample of that pre-war protein extract, corrupt it and bam -- decent amphetamine.",
+   "pt": "Bom, não foi muito difícil bolar um bom estimulante. Uma amostra daquele extrato de proteína de antes da guerra, estraga ele e pimba: uma anfetamina decente."
+  },
+  {
+   "i": 229,
+   "n": 791,
+   "som": "",
+   "en": "Explain to me about Redding, again?",
+   "pt": "Me explique de novo sobre Redding."
+  },
+  {
+   "i": 230,
+   "n": 792,
+   "som": "",
+   "en": "Uh, \"protein extract?\"",
+   "pt": "Hã, \"extrato de proteína\"?"
+  },
+  {
+   "i": 231,
+   "n": 800,
+   "som": "myn119",
+   "en": "Redding? Town full o' gold diggers. Mordino wants to control it all. So he comes to me in his wheezing voice and says, 'Myron, Myron, make me something that'll give me Redding.'",
+   "pt": "Redding? Cidade cheia de garimpeiro. O Mordino quer controlar tudo. Aí ele me vem com aquela voz chiada e fala: \"Myron, Myron, me faz um troço que me dê Redding.\""
+  },
+  {
+   "i": 232,
+   "n": 801,
+   "som": "",
+   "en": "And you say…",
+   "pt": "E você diz..."
+  },
+  {
+   "i": 233,
+   "n": 810,
+   "som": "myn120",
+   "en": "And I say, 'okay, what timeframe we looking at?' He goes - of course - 'yesterday.' Crime lords. Want everything done fast and sloppy. Least they don't have a marketing department.",
+   "pt": "E eu digo: \"beleza, qual é o prazo?\" E ele, claro: \"ontem\". Chefão do crime. Quer tudo na pressa e nas coxas. Pelo menos não têm departamento de marketing."
+  },
+  {
+   "i": 234,
+   "n": 811,
+   "som": "",
+   "en": "I see. Go back to talking about Jet production.",
+   "pt": "Entendi. Volte a falar da produção do Jet."
+  },
+  {
+   "i": 235,
+   "n": 820,
+   "som": "myn121",
+   "en": "Before the Big One some meat companies were experimenting with a cheap protein extract for growing food, but they had to ditch it.\r\n One little skin bacteria contaminates it, and it's all screwed.",
+   "pt": "Antes da Grande Guerra, umas empresas de carne tavam testando um extrato de proteína barato pra produzir comida, mas tiveram que largar. Uma bacteriazinha de pele contamina o negócio e já era."
+  },
+  {
+   "i": 236,
+   "n": 821,
+   "som": "",
+   "en": "Screwed? How?",
+   "pt": "Já era? Como?"
+  },
+  {
+   "i": 237,
+   "n": 830,
+   "som": "myn122",
+   "en": "The contaminated version acted like an amphetamine when ingested. Little side effect. Don't ask. It's, uh, technical.",
+   "pt": "A versão contaminada agia como anfetamina quando ingerida. Um efeitinho colateral. Nem pergunta. É, hã, técnico."
+  },
+  {
+   "i": 238,
+   "n": 831,
+   "som": "",
+   "en": "So…did you somehow get a hold of this protein extract?",
+   "pt": "Então... você deu um jeito de conseguir esse extrato de proteína?"
+  },
+  {
+   "i": 239,
+   "n": 840,
+   "som": "myn123",
+   "en": "I didn't have to. When they first screwed up, they contaminated tons of that shit. And rather than ditch it, they fed it to their brahmin herds to try and recoup their losses.",
+   "pt": "Nem precisei. Quando fizeram a cagada, contaminaram toneladas daquela merda. E em vez de jogar fora, deram pros rebanhos de brahmin pra tentar recuperar o prejuízo."
+  },
+  {
+   "i": 240,
+   "n": 841,
+   "som": "",
+   "en": "Uh, okay...",
+   "pt": "Hã, certo..."
+  },
+  {
+   "i": 241,
+   "n": 842,
+   "som": "",
+   "en": "This better be going somewhere, Myron.",
+   "pt": "É bom isso levar a algum lugar, Myron."
+  },
+  {
+   "i": 242,
+   "n": 843,
+   "som": "",
+   "en": "So you used brahmin shit as fertilizer for the shrooms, except the pre-war protein contamination gives whatever shrooms grown in brahmin shit…certain extra ingredients?",
+   "pt": "Então você usava bosta de brahmin para adubar os cogumelos, só que a contaminação da proteína de antes da guerra dá a qualquer cogumelo cultivado nessa bosta... uns ingredientes a mais?"
+  },
+  {
+   "i": 243,
+   "n": 850,
+   "som": "myn124a",
+   "en": "Close...",
+   "pt": "Quase..."
+  },
+  {
+   "i": 244,
+   "n": 5851,
+   "som": "",
+   "en": "Yes...?",
+   "pt": "Sim...?"
+  },
+  {
+   "i": 245,
+   "n": 851,
+   "som": "myn124b",
+   "en": "See, we start experimenting with the brahmin shit as fertilizer for the shrooms, except get this; then, we noticed the slaves working fertilizer vats were getting high from the fumes…",
+   "pt": "Olha só, a gente começou a testar a bosta de brahmin como adubo pros cogumelos, só que saca essa: aí a gente reparou que os escravos que trabalhavam nos tanques de adubo tavam ficando chapados com os vapores..."
+  },
+  {
+   "i": 246,
+   "n": 853,
+   "som": "",
+   "en": "So the fumes were enough to produce the effect?",
+   "pt": "Então os vapores já bastavam para produzir o efeito?"
+  },
+  {
+   "i": 247,
+   "n": 860,
+   "som": "myn125a",
+   "en": "Riiiight...",
+   "pt": "Issooo..."
+  },
+  {
+   "i": 248,
+   "n": 5861,
+   "som": "",
+   "en": "I thought so.",
+   "pt": "Bem que eu imaginei."
+  },
+  {
+   "i": 249,
+   "n": 861,
+   "som": "myn125b",
+   "en": "By putting tons of brahmin shit in the vats, we found out that the fumes give more than enough of a kick. Eureka. Literally. 'Course, we had to test to get the mix right…",
+   "pt": "Enchendo os tanques com toneladas de bosta de brahmin, descobrimos que os vapores dão um barato mais que suficiente. Eureca. Literalmente. Claro, a gente teve que testar pra acertar a mistura..."
+  },
+  {
+   "i": 250,
+   "n": 862,
+   "som": "",
+   "en": "Uh, how much testing?",
+   "pt": "Hã, quantos testes?"
+  },
+  {
+   "i": 251,
+   "n": 863,
+   "som": "",
+   "en": "How much testing exactly?",
+   "pt": "Quantos testes, exatamente?"
+  },
+  {
+   "i": 252,
+   "n": 865,
+   "som": "",
+   "en": "Nevermind, Myron.",
+   "pt": "Deixa pra lá, Myron."
+  },
+  {
+   "i": 253,
+   "n": 866,
+   "som": "",
+   "en": "This sounds like a load of crap…literally. It doesn't sound like you know anything about chem manufacture. \"Brahmin Shit Fumes?\" Please. I've heard enough.",
+   "pt": "Isso parece um monte de merda... literalmente. Pelo jeito, você não sabe nada de fabricar narco. \"Vapor de bosta de brahmin\"? Faça-me o favor. Já ouvi o bastante."
+  },
+  {
+   "i": 254,
+   "n": 870,
+   "som": "myn126",
+   "en": "Hmmm...about a hundred slaves? Mostly heart attacks, cerebral hemorrhages, psychotic episodes...that sort of thing.",
+   "pt": "Hmmm... uns cem escravos? A maioria infarto, hemorragia cerebral, surto psicótico... esse tipo de coisa."
+  },
+  {
+   "i": 255,
+   "n": 871,
+   "som": "",
+   "en": "Are you insane? You killed a hundred human beings just for chem testing?!",
+   "pt": "Você ficou louco? Matou cem seres humanos só para testar narco?!"
+  },
+  {
+   "i": 256,
+   "n": 872,
+   "som": "",
+   "en": "Figures…Jet can be pretty powerful stuff. Least nobody important died. Still, hard to believe you killed that many, though…",
+   "pt": "Era de se esperar... Jet pode ser um negócio bem forte. Pelo menos ninguém importante morreu. Mesmo assim, é difícil acreditar que você matou tanta gente..."
+  },
+  {
+   "i": 257,
+   "n": 873,
+   "som": "",
+   "en": "I see. Look, I had some other questions...",
+   "pt": "Entendi. Olha, tenho outras perguntas..."
+  },
+  {
+   "i": 258,
+   "n": 880,
+   "som": "myn127",
+   "en": "Well, not on purpose. I mean, slaves are expensive. Still, we made the money back in the first few months, so the Mordino Family wasn't too pissed at me.",
+   "pt": "Bom, não foi de propósito. Quer dizer, escravo é caro. Mas a gente recuperou a grana nos primeiros meses, então a família Mordino nem ficou muito puta comigo."
+  },
+  {
+   "i": 259,
+   "n": 881,
+   "som": "",
+   "en": "I think you and I are going to get along, Myron. Ends justify the means. Say, I had some other questions…",
+   "pt": "Acho que você e eu vamos nos entender, Myron. Os fins justificam os meios. Aliás, tenho outras perguntas..."
+  },
+  {
+   "i": 260,
+   "n": 882,
+   "som": "",
+   "en": "Myron, you are lower than a snake's shadow. Killing humans for chem testing…that's the coldest thing I've ever heard.",
+   "pt": "Myron, você é mais baixo que a sombra de uma cobra. Matar gente para testar narco... é a coisa mais fria que já ouvi."
+  },
+  {
+   "i": 261,
+   "n": 883,
+   "som": "",
+   "en": "Myron, you killed over a hundred humans beings for the sake of chem testing? Did you get your conscience lobotomized when you were a kid?",
+   "pt": "Myron, você matou mais de cem seres humanos para testar narco? Lobotomizaram a sua consciência quando você era criança?"
+  },
+  {
+   "i": 262,
+   "n": 884,
+   "som": "",
+   "en": "Tell me about it. Slave prices keep going up. If humans only bred faster. Anyway, I had some other questions…",
+   "pt": "Nem me fale. O preço dos escravos não para de subir. Se gente se reproduzisse mais rápido... Enfim, tenho outras perguntas..."
+  },
+  {
+   "i": 263,
+   "n": 885,
+   "som": "",
+   "en": "I…see. Look, I had some other questions…",
+   "pt": "Eu... entendo. Olha, tenho outras perguntas..."
+  },
+  {
+   "i": 264,
+   "n": 886,
+   "som": "",
+   "en": "I think I've heard enough.",
+   "pt": "Acho que já ouvi o bastante."
+  },
+  {
+   "i": 265,
+   "n": 887,
+   "som": "",
+   "en": "Oh, well, THAT makes it all right, then. I've heard enough. I'm out of here.",
+   "pt": "Ah, bom, ENTÃO está tudo bem. Já ouvi o bastante. Estou indo embora."
+  },
+  {
+   "i": 266,
+   "n": 890,
+   "som": "myn128",
+   "en": "You getting bent at me over a bunch of slaves? Hey, we had to make sure Jet wouldn't kill our customers.",
+   "pt": "Tá ficando de bronca comigo por causa de um bando de escravo? Ei, a gente tinha que garantir que o Jet não ia matar os nossos clientes."
+  },
+  {
+   "i": 267,
+   "n": 891,
+   "som": "",
+   "en": "You have a point, Myron. I had some other questions…",
+   "pt": "Você tem razão, Myron. Tenho outras perguntas..."
+  },
+  {
+   "i": 268,
+   "n": 893,
+   "som": "",
+   "en": "Oh, well, THAT makes it all right, then. Congratulations, Myron. You have hit the lowest common denominator possible for a human being. I'm out of here.",
+   "pt": "Ah, bom, ENTÃO está tudo bem. Parabéns, Myron. Você chegou ao ponto mais baixo possível para um ser humano. Estou indo embora."
+  },
+  {
+   "i": 269,
+   "n": 894,
+   "som": "",
+   "en": "Sounds sensible. Maybe we'll talk later.",
+   "pt": "Faz sentido. Talvez a gente converse depois."
+  },
+  {
+   "i": 270,
+   "n": 900,
+   "som": "myn129a",
+   "en": "How quaint. A cure. Sure. You go cold turkey. Course, I made sure that was a reeeal difficult option with Jet.",
+   "pt": "Que gracinha. Uma cura. Claro. Você para de uma vez, na marra. Só que eu garanti que, com o Jet, essa opção seja diiiifícil pra caramba."
+  },
+  {
+   "i": 271,
+   "n": 901,
+   "som": "myn129b",
+   "en": "Beautiful, look. This is drug addiction, not an STD. Only cure is to go cold turkey, heh heh, and that's a reeeal difficult option with Jet.",
+   "pt": "Gata, olha. Isso é vício em droga, não é DST. A única cura é parar de uma vez, na marra, heh heh, e com o Jet essa é uma opção diiiifícil pra caramba."
+  },
+  {
+   "i": 272,
+   "n": 902,
+   "som": "",
+   "en": "How did you create Jet?",
+   "pt": "Como você criou o Jet?"
+  },
+  {
+   "i": 273,
+   "n": 903,
+   "som": "",
+   "en": "Myron, you're a pretty smart fella. Consider it a challenge. What would it take to make a cure for Jet?",
+   "pt": "Myron, você é um cara bem esperto. Encare como um desafio. Do que se precisaria para criar uma cura para o Jet?"
+  },
+  {
+   "i": 274,
+   "n": 910,
+   "som": "myn130",
+   "en": "Ah for fuck's sake, it can't be done, all right? It's a goddamn drug, not a bacterial infection.",
+   "pt": "Ah, puta que pariu, não dá pra fazer, tá? É a porra de uma droga, não uma infecção bacteriana."
+  },
+  {
+   "i": 275,
+   "n": 911,
+   "som": "",
+   "en": "It's basically a highly habitual meta-amphetamine, right? Couldn't you use a nervous system suppressant to break the reliance?",
+   "pt": "É basicamente uma metanfetamina que vicia demais, certo? Não daria para usar um depressor do sistema nervoso para quebrar a dependência?"
+  },
+  {
+   "i": 276,
+   "n": 913,
+   "som": "",
+   "en": "Nevermind, Myron. Forget I asked.",
+   "pt": "Deixa pra lá, Myron. Esquece que perguntei."
+  },
+  {
+   "i": 277,
+   "n": 920,
+   "som": "myn131",
+   "en": "Nice try, no dice. Jet ain't blocked that easy. Once it's in your system, it ain't coming out.",
+   "pt": "Boa tentativa, mas nada feito. Jet não se bloqueia fácil assim. Entrou no organismo, não sai mais."
+  },
+  {
+   "i": 278,
+   "n": 921,
+   "som": "",
+   "en": "What about using some kind of endorphin blocker? That would repress the chemical and psychological addition, wouldn't it?",
+   "pt": "E se usasse algum tipo de bloqueador de endorfina? Isso reprimiria o vício químico e psicológico, não?"
+  },
+  {
+   "i": 279,
+   "n": 924,
+   "som": "",
+   "en": "Nevermind then.",
+   "pt": "Então deixa pra lá."
+  },
+  {
+   "i": 280,
+   "n": 930,
+   "som": "myn132",
+   "en": "Kee-rist. That has got to be the dumbest...hmmmm...",
+   "pt": "Je-sus Cris-to. Essa deve ser a coisa mais burra que... hmmmm..."
+  },
+  {
+   "i": 281,
+   "n": 931,
+   "som": "",
+   "en": "Well?",
+   "pt": "E então?"
+  },
+  {
+   "i": 282,
+   "n": 940,
+   "som": "myn133",
+   "en": "Well...maybe it would work, but I'm pretty sure Jet would just chew right through that shit. Now wh-wh-why the hell are we even talking about this?! Wh-where would you get your hands on endorphine blockers anyway?",
+   "pt": "Bom... talvez funcionasse, mas tenho quase certeza de que o Jet ia atravessar essa merda fácil. E p-p-por que diabo a gente tá falando disso?! O-onde é que você ia arrumar bloqueador de endorfina, hein?"
+  },
+  {
+   "i": 283,
+   "n": 941,
+   "som": "",
+   "en": "You tell me, Myron. You're a bright guy.",
+   "pt": "Me diga você, Myron. Você é um cara brilhante."
+  },
+  {
+   "i": 284,
+   "n": 950,
+   "som": "myn134",
+   "en": "Maybe Vault City. They have a pretty good medical warehouse. A lot of old pre-holocaust bases also used to stock them to prevent combat drug addiction.",
+   "pt": "Talvez em Vault City. Eles têm um depósito médico bem bom. Muita base antiga de antes do holocausto também estocava isso pra evitar vício em droga de combate."
+  },
+  {
+   "i": 285,
+   "n": 951,
+   "som": "",
+   "en": "Why don't we try Vault City?",
+   "pt": "Por que não tentamos Vault City?"
+  },
+  {
+   "i": 286,
+   "n": 952,
+   "som": "",
+   "en": "Pre-holocaust bases? Where?",
+   "pt": "Bases de antes do holocausto? Onde?"
+  },
+  {
+   "i": 287,
+   "n": 954,
+   "som": "",
+   "en": "All right. Maybe I can find some somewhere.",
+   "pt": "Certo. Talvez eu ache em algum lugar."
+  },
+  {
+   "i": 288,
+   "n": 960,
+   "som": "myn135",
+   "en": "Ha! You'd have better luck convincing a radscorpion to part with its tail than get Vault City to give up anything.",
+   "pt": "Ha! É mais fácil você convencer um Escorpião Radioativo a entregar a própria cauda do que Vault City abrir mão de alguma coisa."
+  },
+  {
+   "i": 289,
+   "n": 961,
+   "som": "",
+   "en": "What about those pre-holocaust bases? Where are those?",
+   "pt": "E essas bases de antes do holocausto? Onde ficam?"
+  },
+  {
+   "i": 290,
+   "n": 962,
+   "som": "",
+   "en": "Yeah, maybe. Look, I had some other questions...",
+   "pt": "É, talvez. Olha, tenho outras perguntas..."
+  },
+  {
+   "i": 291,
+   "n": 963,
+   "som": "",
+   "en": "No harm in trying.",
+   "pt": "Não custa tentar."
+  },
+  {
+   "i": 292,
+   "n": 970,
+   "som": "myn136",
+   "en": "Do I look like a cartographer? You want to scour the desert for them, you go right ahead.",
+   "pt": "Eu tenho cara de cartógrafo? Se quer vasculhar o deserto atrás delas, vai fundo."
+  },
+  {
+   "i": 293,
+   "n": 971,
+   "som": "",
+   "en": "What about Vault City?",
+   "pt": "E Vault City?"
+  },
+  {
+   "i": 294,
+   "n": 973,
+   "som": "",
+   "en": "Thanks for nothing, Myron.",
+   "pt": "Valeu por nada, Myron."
+  },
+  {
+   "i": 295,
+   "n": 974,
+   "som": "",
+   "en": "I just might do that.",
+   "pt": "Acho que vou fazer isso mesmo."
+  },
+  {
+   "i": 296,
+   "n": 980,
+   "som": "myn137",
+   "en": "Oooh...with a wit like that, you're sure to wise up and go for me, beautiful. You'll see.",
+   "pt": "Uuuh... com uma sacada dessas, cê vai cair na real e ficar comigo, gata. Vai ver."
+  },
+  {
+   "i": 297,
+   "n": 981,
+   "som": "",
+   "en": "Whatever. How did you create Jet?",
+   "pt": "Que seja. Como você criou o Jet?"
+  },
+  {
+   "i": 298,
+   "n": 983,
+   "som": "",
+   "en": "Yeah, we'll see. Can you make me some Jet?",
+   "pt": "É, vamos ver. Pode me fazer um pouco de Jet?"
+  },
+  {
+   "i": 299,
+   "n": 985,
+   "som": "",
+   "en": "Forget I asked anything, Myron.",
+   "pt": "Esquece que perguntei qualquer coisa, Myron."
+  },
+  {
+   "i": 300,
+   "n": 990,
+   "som": "myn139",
+   "en": "Wha-a-a-are you fucking serious? Whoa, whoa, hey, hey...you keep me around, I'll do you a favor. Huh? Wh-Whadda ya say?",
+   "pt": "C-c-cê tá falando sério, porra? Opa, opa, ei, ei... me deixa por perto que eu te faço um favor. Hein? Q-que que cê me diz?"
+  },
+  {
+   "i": 301,
+   "n": 991,
+   "som": "",
+   "en": "Like what kind of favor?",
+   "pt": "Que tipo de favor?"
+  },
+  {
+   "i": 302,
+   "n": 992,
+   "som": "",
+   "en": "Forget favors. Now buzz off, you annoying pest.",
+   "pt": "Nada de favores. Agora cai fora, sua praga irritante."
+  },
+  {
+   "i": 303,
+   "n": 993,
+   "som": "",
+   "en": "Forget favors. Now wait here, you annoying pest.",
+   "pt": "Nada de favores. Agora espere aqui, sua praga irritante."
+  },
+  {
+   "i": 304,
+   "n": 994,
+   "som": "",
+   "en": "Forget I said anything. You can stay.",
+   "pt": "Esquece o que eu disse. Pode ficar."
+  },
+  {
+   "i": 305,
+   "n": 1005,
+   "som": "myn140",
+   "en": "Hoh! Oh, so-o-o what was that, like tribal humor? Yea, hardy-har-har. Pretty fucking funny.",
+   "pt": "Rá! Ah, entãããão o que foi isso, tipo humor tribal? É, há-há-há. Engraçado pra caralho."
+  },
+  {
+   "i": 306,
+   "n": 1006,
+   "som": "",
+   "en": "Yeah, we tribals are famous for it. Let's get going.",
+   "pt": "É, nós tribais somos famosos por isso. Vamos andando."
+  },
+  {
+   "i": 307,
+   "n": 1010,
+   "som": "myn141",
+   "en": "Okay! Okay! I'll wait here. Phew! You could show me a little more respect, you know. I am MYRON.",
+   "pt": "Tá! Tá! Eu espero aqui. Ufa! Cê podia me mostrar um pouco mais de respeito, sabia? Eu sou o MYRON."
+  },
+  {
+   "i": 308,
+   "n": 1020,
+   "som": "myn142a",
+   "en": "I've heard of a secret building with lots of strange vegetation around it. If I'm with you, I can point it out on a map.",
+   "pt": "Ouvi falar de um prédio secreto com um monte de vegetação esquisita em volta. Se eu estiver junto, posso apontar no mapa."
+  },
+  {
+   "i": 309,
+   "n": 1021,
+   "som": "myn142b",
+   "en": "Could be I know one of Mordino's little stashes in Golgotha outside of Reno. Lotsa chips. Lotsa drugs. Just gotta keep me around.",
+   "pt": "Pode ser que eu conheça um dos esconderijinhos do Mordino em Golgotha, ali fora de Reno. Um monte de ficha. Um monte de droga. É só me manter por perto."
+  },
+  {
+   "i": 310,
+   "n": 1022,
+   "som": "myn142c",
+   "en": "I'll...I'll carry more of your stuff! No hassles when you ask me to make drugs! Just keep me around, okay?",
+   "pt": "Eu... eu carrego mais tralha sua! Sem chiadeira quando pedir pra fazer droga! Só me deixa ficar, tá?"
+  },
+  {
+   "i": 311,
+   "n": 1023,
+   "som": "",
+   "en": "Okay. You can stay.",
+   "pt": "Certo. Pode ficar."
+  },
+  {
+   "i": 312,
+   "n": 1026,
+   "som": "",
+   "en": "Forget it, Myron. Wait here until I get back.",
+   "pt": "Esquece, Myron. Espere aqui até eu voltar."
+  },
+  {
+   "i": 313,
+   "n": 1035,
+   "som": "myn143a",
+   "en": "\"Can I make drugs?\" I'm Myron. Whaddya need?",
+   "pt": "\"Se eu sei fazer droga?\" Eu sou o Myron. Do que cê precisa?"
+  },
+  {
+   "i": 314,
+   "n": 1036,
+   "som": "myn143b",
+   "en": "Hey, can't get enough, huh? Whaddya need?",
+   "pt": "Ei, não se cansa, hein? Do que cê precisa?"
+  },
+  {
+   "i": 315,
+   "n": 1037,
+   "som": "",
+   "en": "An antidote for radscorpion venom.",
+   "pt": "Um antídoto para veneno de Escorpião Radioativo."
+  },
+  {
+   "i": 316,
+   "n": 1038,
+   "som": "",
+   "en": "Some jet.",
+   "pt": "Um pouco de Jet."
+  },
+  {
+   "i": 317,
+   "n": 1039,
+   "som": "",
+   "en": "Some stimpacks.",
+   "pt": "Alguns Stimpaks."
+  },
+  {
+   "i": 318,
+   "n": 1040,
+   "som": "",
+   "en": "Can you make super stimpacks?",
+   "pt": "Você consegue fazer Super Stimpaks?"
+  },
+  {
+   "i": 319,
+   "n": 1041,
+   "som": "",
+   "en": "Nothing. I had some other questions…",
+   "pt": "Nada. Tenho outras perguntas..."
+  },
+  {
+   "i": 320,
+   "n": 1042,
+   "som": "",
+   "en": "Nevermind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 321,
+   "n": 1050,
+   "som": "myn145a",
+   "en": "Uhm, I'm gonna need some radscorpion venom sacs first. Ironic, in'it?",
+   "pt": "Hmm, vou precisar primeiro de umas bolsas de veneno de Escorpião Radioativo. Irônico, né?"
+  },
+  {
+   "i": 322,
+   "n": 1051,
+   "som": "myn145b",
+   "en": "Oh, well, I'd looove to, beautiful, but I need radscorpion tails. Oh, well.",
+   "pt": "Ah, bom, eu adoraaaria, gata, mas preciso de caudas de Escorpião Radioativo. Que pena."
+  },
+  {
+   "i": 323,
+   "n": 1052,
+   "som": "",
+   "en": "Can you make any other chems?",
+   "pt": "Você consegue fazer outros narcos?"
+  },
+  {
+   "i": 324,
+   "n": 1053,
+   "som": "",
+   "en": "Forget it then. I had some questions…",
+   "pt": "Então esquece. Tenho umas perguntas..."
+  },
+  {
+   "i": 325,
+   "n": 1060,
+   "som": "myn146a",
+   "en": "Hmmm, Shouldn't be too hard. How many bottles of antidote you want?",
+   "pt": "Hmmm, não deve ser muito difícil. Quantos frascos de antídoto cê quer?"
+  },
+  {
+   "i": 326,
+   "n": 1061,
+   "som": "myn146b",
+   "en": "Ah, for cryin' out loud. Ever think it might be easier to just stay away from the friggin' scorpions in the first place, genius? How many you want this time?!",
+   "pt": "Ah, pelo amor de Deus. Já pensou que era mais fácil simplesmente ficar longe dos malditos escorpiões, gênio? Quantos cê quer desta vez?!"
+  },
+  {
+   "i": 327,
+   "n": 1062,
+   "som": "myn146c",
+   "en": "Anything for you, beautiful. He-ha! How many you want?",
+   "pt": "Tudo por você, gata. Hi-há! Quantos cê quer?"
+  },
+  {
+   "i": 328,
+   "n": 1063,
+   "som": "",
+   "en": "Just one.",
+   "pt": "Só um."
+  },
+  {
+   "i": 329,
+   "n": 1065,
+   "som": "",
+   "en": "Three's a charm.",
+   "pt": "Três é o número da sorte."
+  },
+  {
+   "i": 330,
+   "n": 1066,
+   "som": "",
+   "en": "Make antidote out of all the tails that we have. They aren't good for much else.",
+   "pt": "Faça antídoto com todas as caudas que temos. Elas não servem para muito mais."
+  },
+  {
+   "i": 331,
+   "n": 1067,
+   "som": "",
+   "en": "Forget it. Can you make any other chems?",
+   "pt": "Esquece. Você consegue fazer outros narcos?"
+  },
+  {
+   "i": 332,
+   "n": 1068,
+   "som": "",
+   "en": "None; I've changed my mind. I had some questions…",
+   "pt": "Nenhum; mudei de ideia. Tenho umas perguntas..."
+  },
+  {
+   "i": 333,
+   "n": 1081,
+   "som": "myn147a",
+   "en": "Done. Here you go.",
+   "pt": "Pronto. Toma aí."
+  },
+  {
+   "i": 334,
+   "n": 1082,
+   "som": "myn147b",
+   "en": "There. That's it. No more of that shit, all right? Next time, go find some backwater medicine man to do it.",
+   "pt": "Pronto. Acabou. Chega dessa merda, tá? Da próxima, vai atrás de um curandeiro caipira qualquer."
+  },
+  {
+   "i": 335,
+   "n": 1083,
+   "som": "myn147c",
+   "en": "Done. Here you go, beautiful.",
+   "pt": "Pronto. Toma aí, gata."
+  },
+  {
+   "i": 336,
+   "n": 1085,
+   "som": "",
+   "en": "Thanks. Look, I had some questions…",
+   "pt": "Valeu. Olha, tenho umas perguntas..."
+  },
+  {
+   "i": 337,
+   "n": 1086,
+   "som": "",
+   "en": "Thanks, Myron. You're a real sport.",
+   "pt": "Valeu, Myron. Você é gente fina."
+  },
+  {
+   "i": 338,
+   "n": 1095,
+   "som": "myn148",
+   "en": "Sorry, ain't got the \"raw materials\" I need...don't really wanna get 'em, either.",
+   "pt": "Foi mal, não tenho a \"matéria-prima\" que preciso... e também não tô a fim de ir buscar."
+  },
+  {
+   "i": 339,
+   "n": 1097,
+   "som": "",
+   "en": "Forget it then. I had some other questions…",
+   "pt": "Então esquece. Tenho outras perguntas..."
+  },
+  {
+   "i": 340,
+   "n": 1098,
+   "som": "",
+   "en": "All right. Thanks a bunch, Myron.",
+   "pt": "Certo. Valeu mesmo, Myron."
+  },
+  {
+   "i": 341,
+   "n": 1105,
+   "som": "myn149a",
+   "en": "Piece of cake. How many packs you want?",
+   "pt": "Mamão com açúcar. Quantos cê quer?"
+  },
+  {
+   "i": 342,
+   "n": 1106,
+   "som": "myn149b",
+   "en": "Hey, genius. Ever cross your mind that it might be easier just to stay outta trouble, huh? OK, how many?",
+   "pt": "Ei, gênio. Já passou pela sua cabeça que era mais fácil ficar longe de encrenca, hein? Tá, quantos?"
+  },
+  {
+   "i": 343,
+   "n": 1107,
+   "som": "myn149c",
+   "en": "Just tell me how much and where you want it, beautiful.",
+   "pt": "É só dizer quanto e onde cê quer, gata."
+  },
+  {
+   "i": 344,
+   "n": 1111,
+   "som": "",
+   "en": "Make as many stimpacks as you can from what we're carrying.",
+   "pt": "Faça o máximo de Stimpaks que der com o que estamos carregando."
+  },
+  {
+   "i": 345,
+   "n": 1113,
+   "som": "",
+   "en": "Can you make super stimpacks?",
+   "pt": "Você consegue fazer Super Stimpaks?"
+  },
+  {
+   "i": 346,
+   "n": 1114,
+   "som": "",
+   "en": "Forget it. I had some questions...",
+   "pt": "Esquece. Tenho umas perguntas..."
+  },
+  {
+   "i": 347,
+   "n": 1125,
+   "som": "myn151",
+   "en": "Sorry, we just ain't got what I need to whip up a stim. Let's see: You'll need some xander root…some rockflower...and an empty hypo.",
+   "pt": "Foi mal, a gente não tem o que eu preciso pra preparar um Stimpak. Vejamos: cê vai precisar de raiz de xander... flor de broc... e uma seringa vazia."
+  },
+  {
+   "i": 348,
+   "n": 1126,
+   "som": "",
+   "en": "Can you make some other chems?",
+   "pt": "Você consegue fazer outros narcos?"
+  },
+  {
+   "i": 349,
+   "n": 1127,
+   "som": "",
+   "en": "If you can make stimpacks, couldn't you make some super stimpacks?",
+   "pt": "Se você consegue fazer Stimpaks, não daria para fazer uns Super Stimpaks?"
+  },
+  {
+   "i": 350,
+   "n": 1128,
+   "som": "",
+   "en": "All right then. I had some questions...",
+   "pt": "Certo, então. Tenho umas perguntas..."
+  },
+  {
+   "i": 351,
+   "n": 1135,
+   "som": "myn152",
+   "en": "Of course I could…'cept we ain't got what I need. Some of that mutated fruit for the citric acid…a splash a' Nuka Cola...and a normal stim pack.",
+   "pt": "Claro que eu consigo... só que a gente não tem o que eu preciso. Um pouco daquela fruta mutante, pro ácido cítrico... um golinho de Nuka-Cola... e um Stimpak normal."
+  },
+  {
+   "i": 352,
+   "n": 1145,
+   "som": "myn153a",
+   "en": "Repeat after me: Myron's a genius. How many packs you want?",
+   "pt": "Repete comigo: o Myron é um gênio. Quantos cê quer?"
+  },
+  {
+   "i": 353,
+   "n": 1146,
+   "som": "myn153b",
+   "en": "How about. Stay. Out. Of. Trouble? Nevermind, obviously too tough a concept. How many this time?",
+   "pt": "Que tal. Ficar. Longe. De. Encrenca? Deixa pra lá, pelo visto é um conceito difícil demais. Quantos desta vez?"
+  },
+  {
+   "i": 354,
+   "n": 1147,
+   "som": "myn153c",
+   "en": "Myron's your man, beautiful. How many?",
+   "pt": "O Myron é o seu homem, gata. Quantos?"
+  },
+  {
+   "i": 355,
+   "n": 1149,
+   "som": "",
+   "en": "Give me two.",
+   "pt": "Me dê dois."
+  },
+  {
+   "i": 356,
+   "n": 1151,
+   "som": "",
+   "en": "Make as many stimpacks as you can from what we're carrying.",
+   "pt": "Faça o máximo de Stimpaks que der com o que estamos carregando."
+  },
+  {
+   "i": 357,
+   "n": 1170,
+   "som": "myn201a",
+   "en": "Who're you an' how the hell did you get in here? Wh-where are those jackass guards?",
+   "pt": "Quem é você e como diabo entrou aqui? Ca-cadê aqueles guardas imbecis?"
+  },
+  {
+   "i": 358,
+   "n": 1171,
+   "som": "myn201b",
+   "en": "Why, helll-ooooo there, beautiful. What can Myron do to, ah-uh, for you?",
+   "pt": "Ora, ora, oiiiiii, gata. O que o Myron pode fazer com, ah, hã, por você?"
+  },
+  {
+   "i": 359,
+   "n": 1172,
+   "som": "",
+   "en": "Gud. Nuh-uh.",
+   "pt": "Bom. Nã-não."
+  },
+  {
+   "i": 360,
+   "n": 1173,
+   "som": "",
+   "en": "Hell-oooooo Moron. Me ",
+   "pt": "Oiiiiiii Mané. Mim "
+  },
+  {
+   "i": 361,
+   "n": 1174,
+   "som": "",
+   "en": "Gud. Ded.",
+   "pt": "Bom. Morto."
+  },
+  {
+   "i": 362,
+   "n": 1175,
+   "som": "",
+   "en": "Weak people watching door stop breathing when I hurt them",
+   "pt": "Gente fraca que olha porta para de respirar quando mim machuca eles"
+  },
+  {
+   "i": 363,
+   "n": 1176,
+   "som": "",
+   "en": "Bye-bye",
+   "pt": "Tchau-tchau"
+  },
+  {
+   "i": 364,
+   "n": 1177,
+   "som": "",
+   "en": "Your guards are too busy being dead to be watching the door.",
+   "pt": "Seus guardas estão ocupados demais estando mortos para vigiar a porta."
+  },
+  {
+   "i": 365,
+   "n": 1178,
+   "som": "",
+   "en": "I used this badge. Marjorie sent me.",
+   "pt": "Usei este crachá. A Marjorie me mandou."
+  },
+  {
+   "i": 366,
+   "n": 1179,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 367,
+   "n": 1180,
+   "som": "",
+   "en": "You Myron?",
+   "pt": "Você é o Myron?"
+  },
+  {
+   "i": 368,
+   "n": 1181,
+   "som": "",
+   "en": "Easy there, tiger. Keep those hormones in check. Who are you?",
+   "pt": "Calma aí, garanhão. Segura esses hormônios. Quem é você?"
+  },
+  {
+   "i": 369,
+   "n": 1182,
+   "som": "",
+   "en": "Easy there, tiger. Keep those hormones in check. You Myron?",
+   "pt": "Calma aí, garanhão. Segura esses hormônios. Você é o Myron?"
+  },
+  {
+   "i": 370,
+   "n": 1183,
+   "som": "",
+   "en": "Sorry. I seem to have entered the wrong room.",
+   "pt": "Desculpa. Parece que entrei na sala errada."
+  },
+  {
+   "i": 371,
+   "n": 1195,
+   "som": "myn202",
+   "en": "So. Who are you? Spill it, or I'll have the guards BEAT it out of you.",
+   "pt": "Então. Quem é você? Desembucha, ou eu mando os guardas arrancarem na PORRADA."
+  },
+  {
+   "i": 372,
+   "n": 1196,
+   "som": "",
+   "en": "Your guards are too dead to do much of anything. Got any other questions, you little shit?",
+   "pt": "Seus guardas estão mortos demais para fazer qualquer coisa. Mais alguma pergunta, seu merdinha?"
+  },
+  {
+   "i": 373,
+   "n": 1197,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 374,
+   "n": 1198,
+   "som": "",
+   "en": "You Myron?",
+   "pt": "Você é o Myron?"
+  },
+  {
+   "i": 375,
+   "n": 1199,
+   "som": "",
+   "en": "I think I'll just go take a walk out of here. Nice meeting you.",
+   "pt": "Acho que vou dar um passeio para fora daqui. Prazer em conhecer."
+  },
+  {
+   "i": 376,
+   "n": 1205,
+   "som": "myn203",
+   "en": "Great. One of the mental midgets from upstairs. Look, I ain't got much here, but you can, tuh-tuh-take whatever you want.",
+   "pt": "Que ótimo. Um dos nanicos mentais lá de cima. Olha, não tenho muita coisa aqui, mas cê pode, po-po-pode levar o que quiser."
+  },
+  {
+   "i": 377,
+   "n": 1206,
+   "som": "",
+   "en": "WAN YOU DED",
+   "pt": "QUER VOCÊ MORTO"
+  },
+  {
+   "i": 378,
+   "n": 1207,
+   "som": "",
+   "en": "Wan Ull. Now.",
+   "pt": "Quer tudo. Agora."
+  },
+  {
+   "i": 379,
+   "n": 1208,
+   "som": "",
+   "en": "Hoo yoo? Yoo FREN of ",
+   "pt": "Quem você? Você AMIGO de "
+  },
+  {
+   "i": 380,
+   "n": 6208,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 381,
+   "n": 1209,
+   "som": "",
+   "en": "Byeeeee",
+   "pt": "Tchauuuuu"
+  },
+  {
+   "i": 382,
+   "n": 1215,
+   "som": "myn204",
+   "en": "Sure! You bet! Uh, here you go. Here's all of it. Now uh, you go back to your stall now, okay?",
+   "pt": "Claro! Com certeza! Hã, toma aqui. Tá tudo aí. Agora, hã, cê volta pra sua baia, tá?"
+  },
+  {
+   "i": 383,
+   "n": 1216,
+   "som": "",
+   "en": "Nuh-uh. Kill.",
+   "pt": "Nã-não. Matar."
+  },
+  {
+   "i": 384,
+   "n": 1217,
+   "som": "",
+   "en": "Hoo yoo? Yoo FRIEND of ",
+   "pt": "Quem você? Você AMIGO de "
+  },
+  {
+   "i": 385,
+   "n": 6218,
+   "som": "",
+   "en": " go",
+   "pt": " vai"
+  },
+  {
+   "i": 386,
+   "n": 1225,
+   "som": "myn205",
+   "en": "Abso-fucking-lutely! Heh, you bet! You and I are gonna be the best of friends, okay?",
+   "pt": "Com certeza absoluta, caralho! Heh, pode apostar! Eu e você vamos ser os melhores amigos, tá?"
+  },
+  {
+   "i": 387,
+   "n": 1226,
+   "som": "",
+   "en": "Lie? ",
+   "pt": "Mentira? "
+  },
+  {
+   "i": 388,
+   "n": 6226,
+   "som": "",
+   "en": " KILL",
+   "pt": " MATAR"
+  },
+  {
+   "i": 389,
+   "n": 1227,
+   "som": "",
+   "en": "Fren give ull ",
+   "pt": "Amigo dá tudo "
+  },
+  {
+   "i": 390,
+   "n": 1235,
+   "som": "myn207",
+   "en": "Of course you are. Have a seat on the bed. Can I get you a drink, maybe a little...Jet?",
+   "pt": "Claro que é. Senta aí na cama. Posso te servir uma bebida, quem sabe um pouquinho de... Jet?"
+  },
+  {
+   "i": 391,
+   "n": 1236,
+   "som": "",
+   "en": "Sit. Drenk.",
+   "pt": "Sentar. Beber."
+  },
+  {
+   "i": 392,
+   "n": 1237,
+   "som": "",
+   "en": "Yoo fren?",
+   "pt": "Você amigo?"
+  },
+  {
+   "i": 393,
+   "n": 1245,
+   "som": "myn208",
+   "en": "Excellent...here you go. A little drink - help you re-lax, y'know what I mean?",
+   "pt": "Excelente... toma aqui. Uma bebidinha, pra te ajudar a re-la-xar, sacou?"
+  },
+  {
+   "i": 394,
+   "n": 1246,
+   "som": "",
+   "en": "Drenk",
+   "pt": "Beber"
+  },
+  {
+   "i": 395,
+   "n": 1247,
+   "som": "",
+   "en": "Yoo ",
+   "pt": "Você amigo de "
+  },
+  {
+   "i": 396,
+   "n": 6247,
+   "som": "",
+   "en": "'s fren?",
+   "pt": "?"
+  },
+  {
+   "i": 397,
+   "n": 1255,
+   "som": "myn209",
+   "en": "Uh, hey, hey, hey! Wait a minute! Stay - have a drink first! We can talk, be friends. You DO want us to be friends, right?",
+   "pt": "Hã, ei, ei, ei! Peraí! Fica, toma um drinque primeiro! A gente conversa, vira amigo. Cê QUER que a gente seja amigo, né?"
+  },
+  {
+   "i": 398,
+   "n": 6256,
+   "som": "",
+   "en": " drenk",
+   "pt": " beber"
+  },
+  {
+   "i": 399,
+   "n": 6257,
+   "som": "",
+   "en": " fren?",
+   "pt": " amigo?"
+  },
+  {
+   "i": 400,
+   "n": 1265,
+   "som": "myn210",
+   "en": "I'm suuure we'll be friends.",
+   "pt": "Tenho ceeerteza de que vamos ser amigos."
+  },
+  {
+   "i": 401,
+   "n": 1266,
+   "som": "",
+   "en": "Wan fren.",
+   "pt": "Quer amigo."
+  },
+  {
+   "i": 402,
+   "n": 1267,
+   "som": "",
+   "en": "Fren. Giv ull. No owww.",
+   "pt": "Amigo. Dá tudo. Sem dodói."
+  },
+  {
+   "i": 403,
+   "n": 1275,
+   "som": "myn211",
+   "en": "Now, you just relax, sweetmeat…",
+   "pt": "Agora é só relaxar, docinho..."
+  },
+  {
+   "i": 404,
+   "n": 1276,
+   "som": "",
+   "en": "Okeezzzzzzz Zznnzznn Zzznnnzzzz",
+   "pt": "Tá bonzzzzzzz Zznnzznn Zzznnnzzzz"
+  },
+  {
+   "i": 405,
+   "n": 1285,
+   "som": "myn212",
+   "en": "Hmmmm. You must have the constitution of a Brahmin. Get outta here, beautiful.",
+   "pt": "Hmmmm. Cê deve ter a resistência de um brahmin. Cai fora daqui, gata."
+  },
+  {
+   "i": 406,
+   "n": 6287,
+   "som": "",
+   "en": " go.",
+   "pt": " vai."
+  },
+  {
+   "i": 407,
+   "n": 1295,
+   "som": "myn213",
+   "en": "Guards ain't worth the chips you pay for 'em...well, my retarded friend, we've been introduced, so why don't you GET THE HELL OUTTA HERE NOW!",
+   "pt": "Esses guardas não valem as fichas que pagam pra eles... bom, meu amigo retardado, já fomos apresentados, então por que cê não DÁ O FORA DAQUI AGORA, PORRA!"
+  },
+  {
+   "i": 408,
+   "n": 1296,
+   "som": "",
+   "en": "OW EARS. KILL.",
+   "pt": "AI OUVIDO. MATAR."
+  },
+  {
+   "i": 409,
+   "n": 1297,
+   "som": "",
+   "en": "Nuh fren?",
+   "pt": "Não amigo?"
+  },
+  {
+   "i": 410,
+   "n": 6298,
+   "som": "",
+   "en": " go, ",
+   "pt": " vai, "
+  },
+  {
+   "i": 411,
+   "n": 1305,
+   "som": "myn214a",
+   "en": "Yeah, you bet, pal. ",
+   "pt": "Tá, pode apostar, parceiro. "
+  },
+  {
+   "i": 412,
+   "n": 1306,
+   "som": "myn214b",
+   "en": "Yeah, you bet, honey. ",
+   "pt": "Tá, pode apostar, querida. "
+  },
+  {
+   "i": 413,
+   "n": 1307,
+   "som": "myn214c",
+   "en": "You and me - friends for ever n' ever. Or the next injection. NOW GET THE HELL OUTTA HERE!",
+   "pt": "Eu e você, amigos pra todo o sempre. Ou até a próxima injeção. AGORA DÁ O FORA DAQUI, PORRA!"
+  },
+  {
+   "i": 414,
+   "n": 1308,
+   "som": "",
+   "en": "NUH FREN. KILL.",
+   "pt": "NÃO AMIGO. MATAR."
+  },
+  {
+   "i": 415,
+   "n": 1309,
+   "som": "",
+   "en": "Fren giv ull. No oww.",
+   "pt": "Amigo dá tudo. Sem dodói."
+  },
+  {
+   "i": 416,
+   "n": 1325,
+   "som": "myn215a",
+   "en": "God-DAMN it! I told Jesus those two morons couldn't guard a stone! So uh, you iced them, huh? Gonna kill me, too?",
+   "pt": "Puta que PARIU! Eu falei pro Jesus que aqueles dois imbecis não sabiam vigiar nem uma pedra! Então, hã, cê apagou eles, hein? Vai me matar também?"
+  },
+  {
+   "i": 417,
+   "n": 1326,
+   "som": "myn215b",
+   "en": "Whoa. Hot and deadly! So you iced them, huh? You gonna kill me, too?",
+   "pt": "Opa. Gostosa e mortal! Então cê apagou eles, hein? Vai me matar também?"
+  },
+  {
+   "i": 418,
+   "n": 1327,
+   "som": "",
+   "en": "I'm thinking about it. You got something to convince me otherwise…kid?",
+   "pt": "Estou pensando. Você tem algo para me convencer do contrário... moleque?"
+  },
+  {
+   "i": 419,
+   "n": 1328,
+   "som": "",
+   "en": "Not unless you do something stupid. Who are you?",
+   "pt": "Só se você fizer alguma idiotice. Quem é você?"
+  },
+  {
+   "i": 420,
+   "n": 1329,
+   "som": "",
+   "en": "Not unless you do something stupid. You Myron?",
+   "pt": "Só se você fizer alguma idiotice. Você é o Myron?"
+  },
+  {
+   "i": 421,
+   "n": 1330,
+   "som": "",
+   "en": "Yeah, why not? I ain't killed anyone since I started this conversation. ",
+   "pt": "É, por que não? Não matei ninguém desde que essa conversa começou. "
+  },
+  {
+   "i": 422,
+   "n": 1331,
+   "som": "",
+   "en": "Not now. Maybe later. ",
+   "pt": "Agora não. Talvez depois. "
+  },
+  {
+   "i": 423,
+   "n": 1345,
+   "som": "myn216a",
+   "en": "Sure, pal. ",
+   "pt": "Claro, parceiro. "
+  },
+  {
+   "i": 424,
+   "n": 1346,
+   "som": "myn216b",
+   "en": "Sure, lady. ",
+   "pt": "Claro, dona. "
+  },
+  {
+   "i": 425,
+   "n": 1347,
+   "som": "myn216c",
+   "en": "You bet, beautiful. ",
+   "pt": "Pode apostar, gata. "
+  },
+  {
+   "i": 426,
+   "n": 1348,
+   "som": "myn216d",
+   "en": "I-I can give you drugs. You lookin' to fly?",
+   "pt": "Po-posso te dar droga. Tá a fim de viajar?"
+  },
+  {
+   "i": 427,
+   "n": 1349,
+   "som": "",
+   "en": "Actually, I want everything you have. Hand it over, and I'll let you live.",
+   "pt": "Na verdade, quero tudo o que você tem. Passa pra cá e eu deixo você viver."
+  },
+  {
+   "i": 428,
+   "n": 1350,
+   "som": "",
+   "en": "Sure. Give me all the chems you got.",
+   "pt": "Claro. Me dê todos os narcos que você tiver."
+  },
+  {
+   "i": 429,
+   "n": 1351,
+   "som": "",
+   "en": "I don't want anything right now. Maybe later.",
+   "pt": "Não quero nada agora. Talvez depois."
+  },
+  {
+   "i": 430,
+   "n": 1365,
+   "som": "myn217",
+   "en": "All right, all right. Here you go. Now will you leave me alone?",
+   "pt": "Tá bom, tá bom. Toma aí. Agora cê me deixa em paz?"
+  },
+  {
+   "i": 431,
+   "n": 1366,
+   "som": "",
+   "en": "No. Who are you?",
+   "pt": "Não. Quem é você?"
+  },
+  {
+   "i": 432,
+   "n": 1367,
+   "som": "",
+   "en": "No. You Myron?",
+   "pt": "Não. Você é o Myron?"
+  },
+  {
+   "i": 433,
+   "n": 1368,
+   "som": "",
+   "en": "Sure. For now…I may be back, though.",
+   "pt": "Claro. Por enquanto... mas pode ser que eu volte."
+  },
+  {
+   "i": 434,
+   "n": 1375,
+   "som": "myn218a",
+   "en": "M-maybe. W-who the hell are you?",
+   "pt": "Ta-talvez. Q-quem diabo é você?"
+  },
+  {
+   "i": 435,
+   "n": 1376,
+   "som": "myn218b",
+   "en": "Say, you one of Mordino's new whores or just a big fan of Myron? Ooh, you got a name to go with those legs, beautiful?",
+   "pt": "Diz aí, cê é uma das putas novas do Mordino ou só uma grande fã do Myron? Uuh, essas pernas têm nome, gata?"
+  },
+  {
+   "i": 436,
+   "n": 1377,
+   "som": "myn218c",
+   "en": "Who the hell are you?",
+   "pt": "Quem diabo é você?"
+  },
+  {
+   "i": 437,
+   "n": 1378,
+   "som": "myn218d",
+   "en": "I'm someone who's been looking for someone like you, beautiful. And you are...?",
+   "pt": "Sou alguém que tava procurando alguém como você, gata. E você é...?"
+  },
+  {
+   "i": 438,
+   "n": 1379,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 439,
+   "n": 6379,
+   "som": "",
+   "en": "I'm ",
+   "pt": "Eu sou "
+  },
+  {
+   "i": 440,
+   "n": 1380,
+   "som": "",
+   "en": "I'm just a traveler passing through.",
+   "pt": "Só estou de passagem."
+  },
+  {
+   "i": 441,
+   "n": 1381,
+   "som": "",
+   "en": "I'm someone who's in the wrong room. Later.",
+   "pt": "Sou alguém que está na sala errada. Até."
+  },
+  {
+   "i": 442,
+   "n": 1395,
+   "som": "myn219a",
+   "en": "That so? Why are you here? Huh? Thought you could hit Myron up for some free drugs?",
+   "pt": "É mesmo? E o que cê tá fazendo aqui? Hein? Achou que ia arrancar droga de graça do Myron?"
+  },
+  {
+   "i": 443,
+   "n": 1396,
+   "som": "myn219b",
+   "en": "Whatever, beautiful. Want some drugs to break the ice, or should we just get down to some mattress dancing?",
+   "pt": "Que seja, gata. Quer uma droguinha pra quebrar o gelo, ou a gente já parte pra dancinha no colchão?"
+  },
+  {
+   "i": 444,
+   "n": 1397,
+   "som": "",
+   "en": "I would, but I don't have ten seconds to spare right now. What chems are you talking about?",
+   "pt": "Até toparia, mas não tenho dez segundos sobrando agora. De que narcos você está falando?"
+  },
+  {
+   "i": 445,
+   "n": 1398,
+   "som": "",
+   "en": "Chems? Like what?",
+   "pt": "Narcos? Tipo o quê?"
+  },
+  {
+   "i": 446,
+   "n": 1399,
+   "som": "",
+   "en": "I'm definitely in the wrong room. Pardon me.",
+   "pt": "Com certeza estou na sala errada. Com licença."
+  },
+  {
+   "i": 447,
+   "n": 1405,
+   "som": "myn220a",
+   "en": "Hey stupid! Jet, mother fucker, Jet! Yer talkin' to its maker. Its creator. Its...God.",
+   "pt": "Ei, burro! Jet, filho da puta, Jet! Cê tá falando com o fabricante. O criador. O... Deus dele."
+  },
+  {
+   "i": 448,
+   "n": 1406,
+   "som": "myn220b",
+   "en": "Are you stupid? Jet, bitch, Jet! Yer talkin' to its maker. Its creator. Its...God.",
+   "pt": "Cê é burra? Jet, sua vadia, Jet! Cê tá falando com o fabricante. O criador. O... Deus dele."
+  },
+  {
+   "i": 449,
+   "n": 1407,
+   "som": "myn220c",
+   "en": "You ever heard of Jet, beautiful? Well, yer talkin' to its maker. Its creator. Its...God.",
+   "pt": "Já ouviu falar de Jet, gata? Pois cê tá falando com o fabricante. O criador. O... Deus dele."
+  },
+  {
+   "i": 450,
+   "n": 1408,
+   "som": "",
+   "en": "Bullshit. You didn't make Jet.",
+   "pt": "Mentira. Você não criou o Jet."
+  },
+  {
+   "i": 451,
+   "n": 1409,
+   "som": "",
+   "en": "You made Jet?",
+   "pt": "Você criou o Jet?"
+  },
+  {
+   "i": 452,
+   "n": 1410,
+   "som": "",
+   "en": "You made Jet? No way! That stuff is making a KILLING on the streets!",
+   "pt": "Você criou o Jet? Não pode ser! Esse troço está rendendo uma FORTUNA nas ruas!"
+  },
+  {
+   "i": 453,
+   "n": 1411,
+   "som": "",
+   "en": "Big deal. I'm out of here.",
+   "pt": "Grande coisa. Vou embora."
+  },
+  {
+   "i": 454,
+   "n": 1412,
+   "som": "",
+   "en": "Your mother must be proud. Later, kid.",
+   "pt": "Sua mãe deve ter orgulho. Até, moleque."
+  },
+  {
+   "i": 455,
+   "n": 1413,
+   "som": "",
+   "en": "Really? Interesting. I have to go now.",
+   "pt": "Sério? Interessante. Tenho que ir agora."
+  },
+  {
+   "i": 456,
+   "n": 1425,
+   "som": "myn221a",
+   "en": "I did so make Jet! What, you think this lab is for show?",
+   "pt": "Criei o Jet, sim! O quê, cê acha que este laboratório é de enfeite?"
+  },
+  {
+   "i": 457,
+   "n": 1426,
+   "som": "myn221b",
+   "en": "Sorry to prove you wrong, beautiful, but look around. This lab ain't just for show.",
+   "pt": "Foi mal te desmentir, gata, mas olha em volta. Este laboratório não é só de enfeite."
+  },
+  {
+   "i": 458,
+   "n": 1427,
+   "som": "",
+   "en": "All right. MAYBE you did make Jet.",
+   "pt": "Certo. TALVEZ você tenha criado o Jet."
+  },
+  {
+   "i": 459,
+   "n": 1428,
+   "som": "",
+   "en": "Why did you make Jet?",
+   "pt": "Por que você criou o Jet?"
+  },
+  {
+   "i": 460,
+   "n": 1430,
+   "som": "",
+   "en": "Your mother must be proud. I'm out of here.",
+   "pt": "Sua mãe deve ter orgulho. Vou embora."
+  },
+  {
+   "i": 461,
+   "n": 1445,
+   "som": "myn222",
+   "en": "Damn right I did! I make the shit everybody wants and can't get enough of.",
+   "pt": "Pode crer que criei! Eu faço a parada que todo mundo quer, e sempre quer mais."
+  },
+  {
+   "i": 462,
+   "n": 1455,
+   "som": "myn223",
+   "en": "\"Why?\" 'Cause I could. Family Mordino needed a product, Myron makes a product, Mordino makes Myron happy...at least as happy as they're able. Nice lil' circle o' love, huh?",
+   "pt": "\"Por quê?\" Porque eu podia. A família Mordino precisava de um produto, o Myron faz um produto, os Mordino fazem o Myron feliz... pelo menos tão feliz quanto eles conseguem. Um belo circulozinho de amor, hein?"
+  },
+  {
+   "i": 463,
+   "n": 1456,
+   "som": "",
+   "en": "How did you make Jet?",
+   "pt": "Como você fez o Jet?"
+  },
+  {
+   "i": 464,
+   "n": 1457,
+   "som": "",
+   "en": "'As happy as they're able?' Are you happy here?",
+   "pt": "\"Tão feliz quanto eles conseguem\"? Você é feliz aqui?"
+  },
+  {
+   "i": 465,
+   "n": 1458,
+   "som": "",
+   "en": "How about I suggest a new circle to you? Mordino doesn't know talent when they see it - I do.",
+   "pt": "Que tal eu sugerir um novo círculo? Os Mordino não reconhecem talento nem quando está na cara deles. Eu reconheço."
+  },
+  {
+   "i": 466,
+   "n": 1459,
+   "som": "",
+   "en": "Yeah, great. I have to be going now.",
+   "pt": "É, ótimo. Tenho que ir agora."
+  },
+  {
+   "i": 467,
+   "n": 1465,
+   "som": "myn224a",
+   "en": "Ha, you wouldn't understand. It's WAY above you.",
+   "pt": "Ha, cê não ia entender. Tá MUITO acima do seu nível."
+  },
+  {
+   "i": 468,
+   "n": 1466,
+   "som": "myn224b",
+   "en": "Don't you worry your pretty little head about it, beautiful. I can give you something else for your head to work on.",
+   "pt": "Não esquenta essa cabecinha linda com isso, gata. Posso dar outra coisa pra sua cabeça se ocupar."
+  },
+  {
+   "i": 469,
+   "n": 1467,
+   "som": "",
+   "en": "You happy here?",
+   "pt": "Você é feliz aqui?"
+  },
+  {
+   "i": 470,
+   "n": 1468,
+   "som": "",
+   "en": "Yeah, I guess an idiot like me couldn't be expected to understand the process of manufacturing a hallucinogenic-amphetamine hybrid like Jet, huh?",
+   "pt": "É, acho que não dá para esperar que um idiota como eu entenda o processo de fabricação de um híbrido de alucinógeno e anfetamina como o Jet, né?"
+  },
+  {
+   "i": 471,
+   "n": 1469,
+   "som": "",
+   "en": "Yeah, I guess a bimbo like me couldn't be expected to understand the process of manufacturing a hallucinogenic-amphetamine hybrid like Jet, huh?",
+   "pt": "É, acho que não dá para esperar que uma tonta como eu entenda o processo de fabricação de um híbrido de alucinógeno e anfetamina como o Jet, né?"
+  },
+  {
+   "i": 472,
+   "n": 1472,
+   "som": "",
+   "en": "I think you'd be surprised about how much I know about your amateurish hallucinogenic-amphetamine hybrid. I'm not convinced a child like you didn't just STUMBLE across it, Myron.",
+   "pt": "Acho que você ficaria surpreso com o quanto eu sei sobre o seu híbrido amador de alucinógeno e anfetamina. Não me convence que uma criança como você não tenha só TROPEÇADO nele, Myron."
+  },
+  {
+   "i": 473,
+   "n": 1473,
+   "som": "",
+   "en": "Well, thanks for making the effort, Myron. I have to be going now.",
+   "pt": "Bom, valeu pelo esforço, Myron. Tenho que ir agora."
+  },
+  {
+   "i": 474,
+   "n": 1485,
+   "som": "myn225",
+   "en": "Pretty much. They give me whores, cash, drugs. My own lab. The creative freedom I need to make magic, but, well...no, naw, it's a good gig.",
+   "pt": "É, basicamente. Eles me dão puta, grana, droga. Meu próprio laboratório. A liberdade criativa que preciso pra fazer mágica, mas, bom... não, nah, é um trampo bom."
+  },
+  {
+   "i": 475,
+   "n": 1486,
+   "som": "",
+   "en": "Well what? Are they treating you right?",
+   "pt": "Mas o quê? Eles tratam você direito?"
+  },
+  {
+   "i": 476,
+   "n": 1487,
+   "som": "",
+   "en": "Good to hear it, Myron. I have to be going now.",
+   "pt": "Bom saber, Myron. Tenho que ir agora."
+  },
+  {
+   "i": 477,
+   "n": 1495,
+   "som": "myn226",
+   "en": "Well, see, the Mordinos don't show Myron the R-E-S-P-E-C-T, right? I tell 'em what they should be doing, they say 'shut up, Myron' or 'go back to the lab, Myron.' Bastards.",
+   "pt": "Bom, é que os Mordino não mostram pro Myron o R-E-S-P-E-I-T-O, sacou? Eu falo o que eles deviam fazer, eles falam \"cala a boca, Myron\" ou \"volta pro laboratório, Myron\". Desgraçados."
+  },
+  {
+   "i": 478,
+   "n": 1496,
+   "som": "",
+   "en": "Maybe I could help you. You want to ditch this town? Travel with me, and then the Mordinos will wake up to how valuable you are and quick.",
+   "pt": "Talvez eu possa ajudar. Quer largar esta cidade? Viaje comigo, e os Mordino vão acordar rapidinho para o quanto você vale."
+  },
+  {
+   "i": 479,
+   "n": 1497,
+   "som": "",
+   "en": "You're too valuable to be here, Myron. You should leave.",
+   "pt": "Você é valioso demais para ficar aqui, Myron. Devia ir embora."
+  },
+  {
+   "i": 480,
+   "n": 1498,
+   "som": "",
+   "en": "Too bad, Myron. I have to be going now.",
+   "pt": "Que pena, Myron. Tenho que ir agora."
+  },
+  {
+   "i": 481,
+   "n": 1505,
+   "som": "myn227",
+   "en": "They've forgotten I'M the reason they control Reno AND the reason why Redding'll be sucking at their tit in a few\r\n months. Most Mordinos got more hair on their butt than brain cells, y'know what I'm saying?",
+   "pt": "Eles esqueceram que EU sou o motivo de eles mandarem em Reno E o motivo de Redding estar mamando na teta deles daqui a uns meses. A maioria dos Mordino tem mais pelo na bunda do que neurônio, tá ligado?"
+  },
+  {
+   "i": 482,
+   "n": 1506,
+   "som": "",
+   "en": "Uh, I said, maybe I could help you...",
+   "pt": "Hã, eu disse que talvez eu possa ajudar..."
+  },
+  {
+   "i": 483,
+   "n": 1507,
+   "som": "",
+   "en": "You're definitely too valuable to be here, Myron...you should leave, like I was saying.",
+   "pt": "Você com certeza é valioso demais para ficar aqui, Myron... devia ir embora, como eu ia dizendo."
+  },
+  {
+   "i": 484,
+   "n": 1509,
+   "som": "",
+   "en": "I'm beginning to see why they don't listen to you.",
+   "pt": "Estou começando a entender por que eles não ouvem você."
+  },
+  {
+   "i": 485,
+   "n": 1510,
+   "som": "",
+   "en": "You bet, Myron. I have to be going now.",
+   "pt": "Pode crer, Myron. Tenho que ir agora."
+  },
+  {
+   "i": 486,
+   "n": 1515,
+   "som": "myn228",
+   "en": "And another thing: The Mordinos can't get it through their skulls that I ain't interested in purifying Jet. It does what it's supposed to do. I want to make NEW drugs, not re-tool old ones, y'know?",
+   "pt": "E outra coisa: os Mordino não conseguem enfiar na cabeça que eu não tô a fim de purificar o Jet. Ele faz o que tem que fazer. Eu quero criar droga NOVA, não requentar droga velha, saca?"
+  },
+  {
+   "i": 487,
+   "n": 1516,
+   "som": "",
+   "en": "I can help you. Why don't you ditch this town, travel with me, and then the Mordinos will wake up to how valuable you are.",
+   "pt": "Posso ajudar você. Por que não larga esta cidade e viaja comigo? Aí os Mordino vão acordar para o quanto você vale."
+  },
+  {
+   "i": 488,
+   "n": 1517,
+   "som": "",
+   "en": "You're absolutely right. You're too valuable to be here, Myron! You should leave!",
+   "pt": "Você tem toda a razão. É valioso demais para ficar aqui, Myron! Devia ir embora!"
+  },
+  {
+   "i": 489,
+   "n": 1518,
+   "som": "",
+   "en": "What was that stuff you were saying about Redding?",
+   "pt": "O que era aquilo que você estava dizendo sobre Redding?"
+  },
+  {
+   "i": 490,
+   "n": 1525,
+   "som": "myn229a",
+   "en": "Hmm....their boy wonder leaving town. Ha. That'd wake 'em up. Yeah. ",
+   "pt": "Hmm... o menino-prodígio deles indo embora da cidade. Ha. Isso ia acordar eles. É. "
+  },
+  {
+   "i": 491,
+   "n": 6525,
+   "som": "",
+   "en": "Sure would. I'd make them see what they'd really lost.",
+   "pt": "Ia mesmo. Eu faria eles verem o que realmente perderam."
+  },
+  {
+   "i": 492,
+   "n": 1526,
+   "som": "myn229e",
+   "en": "I like that.",
+   "pt": "Gostei disso."
+  },
+  {
+   "i": 493,
+   "n": 1527,
+   "som": "myn229d",
+   "en": "I like the way you think, beautiful.",
+   "pt": "Gosto do jeito que cê pensa, gata."
+  },
+  {
+   "i": 494,
+   "n": 1528,
+   "som": "myn229c",
+   "en": "So where we headed?",
+   "pt": "Então, pra onde a gente vai?"
+  },
+  {
+   "i": 495,
+   "n": 1529,
+   "som": "myn229b",
+   "en": "So where we headed, beautiful?",
+   "pt": "Então, pra onde a gente vai, gata?"
+  },
+  {
+   "i": 496,
+   "n": 1530,
+   "som": "",
+   "en": "Just follow me.",
+   "pt": "É só me seguir."
+  },
+  {
+   "i": 497,
+   "n": 1531,
+   "som": "",
+   "en": "Then come with me.",
+   "pt": "Então venha comigo."
+  },
+  {
+   "i": 498,
+   "n": 1532,
+   "som": "",
+   "en": "Hold on a minute. I haven't said yes yet. What can you do, Myron? I can't just have anyone traveling with me. I got standards.",
+   "pt": "Calma aí. Ainda não disse que sim. O que você sabe fazer, Myron? Não posso levar qualquer um comigo. Tenho meus critérios."
+  },
+  {
+   "i": 499,
+   "n": 1533,
+   "som": "",
+   "en": "First off, what are you good at, Myron?",
+   "pt": "Para começar, no que você é bom, Myron?"
+  },
+  {
+   "i": 500,
+   "n": 1534,
+   "som": "",
+   "en": "Nowhere yet. Say, I had some more questions…",
+   "pt": "Para lugar nenhum ainda. Aliás, tenho mais umas perguntas..."
+  },
+  {
+   "i": 501,
+   "n": 1535,
+   "som": "",
+   "en": "Nowhere yet, Myron. I'll be back for you, though.",
+   "pt": "Para lugar nenhum ainda, Myron. Mas eu volto para buscar você."
+  },
+  {
+   "i": 502,
+   "n": 1545,
+   "som": "myn230a",
+   "en": "Naw, you look full up. Whydoncha ditch the tribal. Looks like he takes being a bone-head too seriously.",
+   "pt": "Nah, cê tá com o bonde cheio. Por que não larga o tribal? Parece que ele leva a sério demais esse negócio de ser cabeça de osso."
+  },
+  {
+   "i": 503,
+   "n": 1546,
+   "som": "myn230b",
+   "en": "Naw, you look full up. And Myron doesn't hang with mutant trash. Ah-heh, no offense, big guy.",
+   "pt": "Nah, cê tá com o bonde cheio. E o Myron não anda com escória mutante. Ah-heh, sem ofensa, grandão."
+  },
+  {
+   "i": 504,
+   "n": 1547,
+   "som": "myn230c",
+   "en": "Uh, naw, you look full up. And uh, Myron doesn't hang with ghouls. Never know when they're gunna drop a body part on your shoe.",
+   "pt": "Hã, nah, cê tá com o bonde cheio. E, hã, o Myron não anda com Necrótico. Nunca se sabe quando vão deixar cair um pedaço no seu sapato."
+  },
+  {
+   "i": 505,
+   "n": 1548,
+   "som": "myn230d",
+   "en": "Naw, I don't want to hang out with another family. The Mordinos were enough. Lose some baggage, and then come talk to me.",
+   "pt": "Nah, não quero andar com outra família. Os Mordino já bastaram. Se livra de um pouco de bagagem e depois vem falar comigo."
+  },
+  {
+   "i": 506,
+   "n": 1549,
+   "som": "myn230e",
+   "en": "Yeah, right. Flies wouldn't follow you if you were covered in shit. Huh, forget it.",
+   "pt": "Tá, sei. Nem mosca ia atrás de você, nem se cê rolasse na merda. Hã, esquece."
+  },
+  {
+   "i": 507,
+   "n": 1550,
+   "som": "",
+   "en": "All right then. Well, I have some other questions…",
+   "pt": "Certo, então. Bom, tenho outras perguntas..."
+  },
+  {
+   "i": 508,
+   "n": 1551,
+   "som": "",
+   "en": "Pretty enlightened attitude. I'll think about it, Myron.",
+   "pt": "Que atitude esclarecida. Vou pensar no assunto, Myron."
+  },
+  {
+   "i": 509,
+   "n": 1552,
+   "som": "",
+   "en": "No, he's worth at least two of you. Later, kid.",
+   "pt": "Não, ele vale pelo menos dois de você. Até, moleque."
+  },
+  {
+   "i": 510,
+   "n": 1553,
+   "som": "",
+   "en": "Kid, your ego just wrote a check your body can't cash. Get ready to die.",
+   "pt": "Moleque, o seu ego acabou de passar um cheque que o seu corpo não pode cobrir. Prepare-se para morrer."
+  },
+  {
+   "i": 511,
+   "n": 1554,
+   "som": "",
+   "en": "They would, too! You'll see.",
+   "pt": "Iam mesmo! Cê vai ver."
+  },
+  {
+   "i": 512,
+   "n": 1555,
+   "som": "",
+   "en": "Your loss, Myron. Later.",
+   "pt": "Azar o seu, Myron. Até."
+  },
+  {
+   "i": 513,
+   "n": 1565,
+   "som": "myn231",
+   "en": "Yeah? I'm listening...",
+   "pt": "É? Tô ouvindo..."
+  },
+  {
+   "i": 514,
+   "n": 1566,
+   "som": "",
+   "en": "Maybe we can help each other. I could use a man with your skills. Why don't you ditch this town, travel with me for a while, and then the Mordinos will wake up to how valuable you are.",
+   "pt": "Talvez a gente possa se ajudar. Um homem com as suas habilidades me seria útil. Por que não larga esta cidade e viaja comigo um tempo? Aí os Mordino vão acordar para o quanto você vale."
+  },
+  {
+   "i": 515,
+   "n": 1567,
+   "som": "",
+   "en": "Oh, forget what I said. Say, I had some other questions...",
+   "pt": "Ah, esquece o que eu disse. Aliás, tenho outras perguntas..."
+  },
+  {
+   "i": 516,
+   "n": 1568,
+   "som": "",
+   "en": "Forget it. It wouldn't work anyway.",
+   "pt": "Esquece. Não ia dar certo mesmo."
+  },
+  {
+   "i": 517,
+   "n": 1575,
+   "som": "myn232a",
+   "en": "All right. ",
+   "pt": "Tá bom. "
+  },
+  {
+   "i": 518,
+   "n": 1576,
+   "som": "myn232b",
+   "en": "All right, beautiful. ",
+   "pt": "Tá bom, gata. "
+  },
+  {
+   "i": 519,
+   "n": 1577,
+   "som": "myn232c",
+   "en": "Why the hell not? Let's blow this popsicle stand.",
+   "pt": "Por que não, porra? Bora vazar dessa espelunca."
+  },
+  {
+   "i": 520,
+   "n": 1578,
+   "som": "",
+   "en": "We're outta here.",
+   "pt": "Fomos."
+  },
+  {
+   "i": 521,
+   "n": 1579,
+   "som": "",
+   "en": "It's 106 miles to Arroyo, we got a full fusion cell, half a pack of Radaway, it's midnight, and I'm wearing a 50-year old Vault 13 jumpsuit. Let's hit it.",
+   "pt": "São 106 milhas até Arroyo, temos uma Célula de Fusão cheia, meio pacote de RadAway, é meia-noite e estou usando um macacão do Refúgio 13 com 50 anos. Pé na estrada."
+  },
+  {
+   "i": 522,
+   "n": 1585,
+   "som": "myn233",
+   "en": "Ah! What, you need Myron's resume? I'm the science guy. Know all, see all. Not to mention I can make whatever drugs you need. With the right raw materials.",
+   "pt": "Ah! O quê, cê precisa do currículo do Myron? Eu sou o cara da ciência. Sei tudo, vejo tudo. Sem falar que faço a droga que cê precisar. Com a matéria-prima certa."
+  },
+  {
+   "i": 523,
+   "n": 1586,
+   "som": "",
+   "en": "All right then, you've passed the interview. The part about the chems helped. Follow me.",
+   "pt": "Certo, então, você passou na entrevista. A parte dos narcos ajudou. Venha comigo."
+  },
+  {
+   "i": 524,
+   "n": 1587,
+   "som": "",
+   "en": "I'll think about it. I have a few more questions for you...",
+   "pt": "Vou pensar. Tenho mais umas perguntas para você..."
+  },
+  {
+   "i": 525,
+   "n": 1588,
+   "som": "",
+   "en": "Well, I'll think about it...it's just that, well, no offense, but science guys have a notorious reputation for being near worthless in combat.",
+   "pt": "Bom, vou pensar... é que, bom, sem ofensa, mas o pessoal da ciência tem a péssima fama de ser quase inútil em combate."
+  },
+  {
+   "i": 526,
+   "n": 1589,
+   "som": "",
+   "en": "I'll need to think about it. I'll be back.",
+   "pt": "Preciso pensar. Eu volto."
+  },
+  {
+   "i": 527,
+   "n": 1595,
+   "som": "myn119",
+   "en": "Redding? Town full o' gold diggers. Mordino wants to control it all. So he comes to me in his wheezing voice and says, 'Myron, Myron, make me something that'll give me Redding.'",
+   "pt": "Redding? Cidade cheia de garimpeiro. O Mordino quer controlar tudo. Aí ele me vem com aquela voz chiada e fala: \"Myron, Myron, me faz um troço que me dê Redding.\""
+  },
+  {
+   "i": 528,
+   "n": 1596,
+   "som": "",
+   "en": "And you say...",
+   "pt": "E você diz..."
+  },
+  {
+   "i": 529,
+   "n": 1597,
+   "som": "",
+   "en": "Hmmm. I had some other questions...",
+   "pt": "Hmmm. Tenho outras perguntas..."
+  },
+  {
+   "i": 530,
+   "n": 1605,
+   "som": "myn120",
+   "en": "And I say, 'okay, what timeframe we looking at?' He goes - of course - 'yesterday.' Crime lords. Want everything done fast and sloppy. At least they don't have a marketing department.",
+   "pt": "E eu digo: \"beleza, qual é o prazo?\" E ele, claro: \"ontem\". Chefão do crime. Quer tudo na pressa e nas coxas. Pelo menos não têm departamento de marketing."
+  },
+  {
+   "i": 531,
+   "n": 1615,
+   "som": "myn236a",
+   "en": "Yeah. Why? You gonna try and prove me wrong, pal? ",
+   "pt": "É. Por quê? Vai tentar provar que tô errado, parceiro? "
+  },
+  {
+   "i": 532,
+   "n": 1616,
+   "som": "myn236b",
+   "en": "Yeah. Why? You gonna try and prove me wrong, lady? ",
+   "pt": "É. Por quê? Vai tentar provar que tô errado, dona? "
+  },
+  {
+   "i": 533,
+   "n": 1617,
+   "som": "myn236c",
+   "en": "Yeah? But hey, don't get all defensive on me, beautiful. You weren't built for brains, y'know? ",
+   "pt": "É? Mas ei, não fica toda na defensiva comigo, gata. Cê não foi feita pra pensar, sacou? "
+  },
+  {
+   "i": 534,
+   "n": 5616,
+   "som": "",
+   "en": "Sure am. Try me.",
+   "pt": "Vou sim. Pode testar."
+  },
+  {
+   "i": 535,
+   "n": 5617,
+   "som": "",
+   "en": "I think I could show you a thing or two.",
+   "pt": "Acho que posso ensinar uma coisinha ou duas a você."
+  },
+  {
+   "i": 536,
+   "n": 1618,
+   "som": "myn236d",
+   "en": "I've forgotten more about pharmaceutical research than you'll ever know.",
+   "pt": "Eu já esqueci mais sobre pesquisa farmacêutica do que cê vai aprender na vida."
+  },
+  {
+   "i": 537,
+   "n": 1619,
+   "som": "",
+   "en": "Is there any cure for Jet?",
+   "pt": "Existe alguma cura para o Jet?"
+  },
+  {
+   "i": 538,
+   "n": 1620,
+   "som": "",
+   "en": "Fine. Then how did you make Jet?",
+   "pt": "Tudo bem. Então como você fez o Jet?"
+  },
+  {
+   "i": 539,
+   "n": 1621,
+   "som": "",
+   "en": "First off, answer me this: how did you make a hybrid hallucinogen-amphetamine? Jet seems to have some…unique properties.",
+   "pt": "Antes, me responda uma coisa: como você fez um híbrido de alucinógeno e anfetamina? O Jet parece ter umas propriedades... únicas."
+  },
+  {
+   "i": 540,
+   "n": 1623,
+   "som": "",
+   "en": "Forget it. I had some other questions…",
+   "pt": "Esquece. Tenho outras perguntas..."
+  },
+  {
+   "i": 541,
+   "n": 1624,
+   "som": "",
+   "en": "Forget this. I'm outta here.",
+   "pt": "Esquece isso. Estou caindo fora."
+  },
+  {
+   "i": 542,
+   "n": 1625,
+   "som": "",
+   "en": "Kiss my ass, you arrogant shit. I'm outta here.",
+   "pt": "Vai se ferrar, seu merdinha arrogante. Estou caindo fora."
+  },
+  {
+   "i": 543,
+   "n": 1635,
+   "som": "myn237",
+   "en": "Amateurish? Ama-amateurish?! Jet's pure genius, and don't you forget it! And I didn't stumble across it, I MADE it.",
+   "pt": "Amador? Ama-amador?! O Jet é pura genialidade, e não esquece disso! E eu não tropecei nele, eu FIZ."
+  },
+  {
+   "i": 544,
+   "n": 1636,
+   "som": "",
+   "en": "I don't believe you. Show me the process.",
+   "pt": "Não acredito em você. Me mostre o processo."
+  },
+  {
+   "i": 545,
+   "n": 1637,
+   "som": "",
+   "en": "Whatever, kid. I'm out of here.",
+   "pt": "Que seja, moleque. Vou embora."
+  },
+  {
+   "i": 546,
+   "n": 1645,
+   "som": "myn238",
+   "en": "Two words: brahmin shit.",
+   "pt": "Três palavras: bosta de brahmin."
+  },
+  {
+   "i": 547,
+   "n": 1646,
+   "som": "",
+   "en": "That what you use to grow the hallucinogen in?",
+   "pt": "É nisso que você cultiva o alucinógeno?"
+  },
+  {
+   "i": 548,
+   "n": 1647,
+   "som": "",
+   "en": "You use brahmin shit as fertilizer to grow the Jet crop, right? What about it?",
+   "pt": "Você usa bosta de brahmin como adubo para cultivar a safra do Jet, certo? O que tem isso?"
+  },
+  {
+   "i": 549,
+   "n": 1648,
+   "som": "",
+   "en": "Don't want to tell me? Fine. Then I have some other questions…",
+   "pt": "Não quer me contar? Tudo bem. Então tenho outras perguntas..."
+  },
+  {
+   "i": 550,
+   "n": 1649,
+   "som": "",
+   "en": "All right then. I can see where this is going. Nevermind.",
+   "pt": "Certo, então. Já vi onde isso vai dar. Deixa pra lá."
+  },
+  {
+   "i": 551,
+   "n": 1655,
+   "som": "myn239a",
+   "en": "Very good. And that's all yer ever gonna learn, pal. You wanna know, you figure it out.",
+   "pt": "Muito bem. E é só isso que cê vai aprender, parceiro. Quer saber? Descobre sozinho."
+  },
+  {
+   "i": 552,
+   "n": 1656,
+   "som": "myn239b",
+   "en": "Very good. And that's all yer ever gonna learn, lady. You wanna know, you figure it out.",
+   "pt": "Muito bem. E é só isso que cê vai aprender, dona. Quer saber? Descobre sozinha."
+  },
+  {
+   "i": 553,
+   "n": 1657,
+   "som": "myn239c",
+   "en": "Very good, beautiful. But that's all yer ever gonna learn, so don't trouble your pretty little head about it. Enough talk: why don't you and me, uh, hehh...",
+   "pt": "Muito bem, gata. Mas é só isso que cê vai aprender, então não esquenta essa cabecinha linda. Chega de papo: por que eu e você não, hã, heh..."
+  },
+  {
+   "i": 554,
+   "n": 1658,
+   "som": "",
+   "en": "So the brahmin shit has some chemical properties that stimulate the human nervous system?",
+   "pt": "Então a bosta de brahmin tem alguma propriedade química que estimula o sistema nervoso humano?"
+  },
+  {
+   "i": 555,
+   "n": 1659,
+   "som": "",
+   "en": "I just might. I had some other questions…",
+   "pt": "Talvez eu descubra mesmo. Tenho outras perguntas..."
+  },
+  {
+   "i": 556,
+   "n": 1660,
+   "som": "",
+   "en": "-- talk some more? Excellent! I had some questions…",
+   "pt": "...conversamos mais um pouco? Excelente! Tenho umas perguntas..."
+  },
+  {
+   "i": 557,
+   "n": 1661,
+   "som": "",
+   "en": "Fine. I have to be going.",
+   "pt": "Tudo bem. Tenho que ir."
+  },
+  {
+   "i": 558,
+   "n": 1662,
+   "som": "",
+   "en": "Uh, why don't you and me talk later? Good idea. See you.",
+   "pt": "Hã, por que eu e você não conversamos depois? Boa ideia. Até mais."
+  },
+  {
+   "i": 559,
+   "n": 1675,
+   "som": "myn240",
+   "en": "You sure do ask a lot of goddamn questions. The answer is yeah, maybe...say, wh-where did you learn all this stuff anyway? You from Vault City or something?",
+   "pt": "Cê faz pergunta pra caralho, hein? A resposta é: é, talvez... aliás, on-onde foi que cê aprendeu tudo isso? Cê é de Vault City ou coisa assim?"
+  },
+  {
+   "i": 560,
+   "n": 1676,
+   "som": "",
+   "en": "To answer your question, yeah...MAYBE. Where did YOU learn all this stuff?",
+   "pt": "Respondendo à sua pergunta: é... TALVEZ. Onde VOCÊ aprendeu tudo isso?"
+  },
+  {
+   "i": 561,
+   "n": 1677,
+   "som": "",
+   "en": "Not exactly. I just pick this stuff up. It's pretty easy, really.",
+   "pt": "Não exatamente. Eu vou pegando essas coisas. É bem fácil, na verdade."
+  },
+  {
+   "i": 562,
+   "n": 1678,
+   "som": "",
+   "en": "No. Look, I had some other questions…",
+   "pt": "Não. Olha, tenho outras perguntas..."
+  },
+  {
+   "i": 563,
+   "n": 1679,
+   "som": "",
+   "en": "Vault City. Where's that?",
+   "pt": "Vault City. Onde fica isso?"
+  },
+  {
+   "i": 564,
+   "n": 1680,
+   "som": "",
+   "en": "I'll let you wonder. You already told me everything I need to know.",
+   "pt": "Vou deixar você na dúvida. Você já me contou tudo o que eu precisava saber."
+  },
+  {
+   "i": 565,
+   "n": 1685,
+   "som": "myn241a",
+   "en": "Yeah, keep mouthing off, smartass. I could oxidize circles around you. I'm a natural. Self-taught. None of that bullshit Vault City 'purer-than-thou' 'tude, see?",
+   "pt": "É, continua aí de gracinha, espertalhão. Eu te dou um baile de oxidação. Eu nasci pra isso. Autodidata. Nada daquela marra de merda de Vault City, de \"sou mais puro que você\", sacou?"
+  },
+  {
+   "i": 566,
+   "n": 1686,
+   "som": "myn241b",
+   "en": "Heh, huh, ha! You're a sharp one, beautiful...raven hair, teeth, claws…mmm-mmm. So you learn your shit at Vault City or what?",
+   "pt": "Heh, hã, ha! Cê é afiada, gata... cabelo negro de corvo, dentes, garras... hmmm-hmmm. E aí, cê aprendeu essas paradas em Vault City ou o quê?"
+  },
+  {
+   "i": 567,
+   "n": 1687,
+   "som": "",
+   "en": "I didn't learn at Vault City. I just pick this stuff up. It's pretty easy, really.",
+   "pt": "Não aprendi em Vault City. Eu vou pegando essas coisas. É bem fácil, na verdade."
+  },
+  {
+   "i": 568,
+   "n": 1689,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Tenho outras perguntas..."
+  },
+  {
+   "i": 569,
+   "n": 1695,
+   "som": "myn244",
+   "en": "What didja wanna know?",
+   "pt": "Que que cê queria saber?"
+  },
+  {
+   "i": 570,
+   "n": 1696,
+   "som": "",
+   "en": "Tell me about this place.",
+   "pt": "Me fale deste lugar."
+  },
+  {
+   "i": 571,
+   "n": 1697,
+   "som": "",
+   "en": "Tell me about the Mordino Family.",
+   "pt": "Me fale da família Mordino."
+  },
+  {
+   "i": 572,
+   "n": 1699,
+   "som": "",
+   "en": "I'm going to go now.",
+   "pt": "Vou indo."
+  },
+  {
+   "i": 573,
+   "n": 1705,
+   "som": "myn245a",
+   "en": "The Stables? We test new kinds o' Jet here. What about it?",
+   "pt": "Os Stables? A gente testa tipos novos de Jet aqui. Que que tem?"
+  },
+  {
+   "i": 574,
+   "n": 1706,
+   "som": "myn245b",
+   "en": "The Stables? Uh, we test new kinds o' Jet here. What about it, beautiful?",
+   "pt": "Os Stables? Hã, a gente testa tipos novos de Jet aqui. Que que tem, gata?"
+  },
+  {
+   "i": 575,
+   "n": 1715,
+   "som": "myn246",
+   "en": "They're my patrons. They're all right...I guess.",
+   "pt": "São os meus patrocinadores. Eles são de boa... eu acho."
+  },
+  {
+   "i": 576,
+   "n": 1716,
+   "som": "",
+   "en": "Well what? Aren't they treating you all right?",
+   "pt": "Mas o quê? Não tratam você bem?"
+  },
+  {
+   "i": 577,
+   "n": 1725,
+   "som": "myn247",
+   "en": "You again. So…ready to go?",
+   "pt": "Você de novo. Então... vamos nessa?"
+  },
+  {
+   "i": 578,
+   "n": 1726,
+   "som": "",
+   "en": "Sure, Myron. Let's get out of here.",
+   "pt": "Claro, Myron. Vamos sair daqui."
+  },
+  {
+   "i": 579,
+   "n": 1727,
+   "som": "",
+   "en": "Hold on a minute. I haven't said yes yet. What can you do, Myron? I can't just have anyone traveling with me. I got standards.",
+   "pt": "Calma aí. Ainda não disse que sim. O que você sabe fazer, Myron? Não posso levar qualquer um comigo. Tenho meus critérios."
+  },
+  {
+   "i": 580,
+   "n": 1728,
+   "som": "",
+   "en": "First off, what skills do you have Myron?",
+   "pt": "Para começar, que habilidades você tem, Myron?"
+  },
+  {
+   "i": 581,
+   "n": 1729,
+   "som": "",
+   "en": "No, not exactly. I had some questions...",
+   "pt": "Não, não exatamente. Tenho umas perguntas..."
+  },
+  {
+   "i": 582,
+   "n": 1730,
+   "som": "",
+   "en": "Not at the moment. Why don't you just cool your heels for a while?",
+   "pt": "Agora não. Por que você não sossega aí um tempo?"
+  },
+  {
+   "i": 583,
+   "n": 1735,
+   "som": "",
+   "en": "You're kind of weird...I like that.",
+   "pt": "Você é meio esquisito... gosto disso."
+  },
+  {
+   "i": 584,
+   "n": 1736,
+   "som": "",
+   "en": "You're kind of weird...I like that.",
+   "pt": "Você é meio esquisito... gosto disso."
+  },
+  {
+   "i": 585,
+   "n": 1745,
+   "som": "myrn104a",
+   "en": "Stop mothering me.",
+   "pt": "Para de bancar a minha mãe."
+  },
+  {
+   "i": 586,
+   "n": 1746,
+   "som": "myn104b",
+   "en": "Owww! Hurts! It hur - oh, it. No. No, I'm pretty much okay. Stings a little.",
+   "pt": "Aiii! Dói! Tá doen... ah, tá. Não. Não, até que tô bem. Só arde um pouco."
+  },
+  {
+   "i": 587,
+   "n": 1747,
+   "som": "myn104c",
+   "en": "I'm dying over here! Gi-give me a stimpack. Or two. Or three.",
+   "pt": "Tô morrendo aqui! Me, me dá um Stimpak. Ou dois. Ou três."
+  },
+  {
+   "i": 588,
+   "n": 1748,
+   "som": "myn104d",
+   "en": "Is...that...you? Can't...see...losing...consciousness. *Cough* *Cough* Help...me...",
+   "pt": "É... você...? Não... enxergo... perdendo... os sentidos. [tosse, tosse] Me... ajuda..."
+  },
+  {
+   "i": 589,
+   "n": 1749,
+   "som": "",
+   "en": "Hmmmm. Heal yourself again.",
+   "pt": "Hmmmm. Cure-se de novo."
+  },
+  {
+   "i": 590,
+   "n": 1753,
+   "som": "",
+   "en": "Give me a little distance, Myron.",
+   "pt": "Fique um pouco mais longe, Myron."
+  },
+  {
+   "i": 591,
+   "n": 1756,
+   "som": "",
+   "en": "Nevermind then. Let's go.",
+   "pt": "Então deixa pra lá. Vamos."
+  },
+  {
+   "i": 592,
+   "n": 1757,
+   "som": "",
+   "en": "Suck it up, Myron. We got a lot of ground to cover.",
+   "pt": "Aguenta firme, Myron. Temos muito chão pela frente."
+  },
+  {
+   "i": 593,
+   "n": 1765,
+   "som": "myn138",
+   "en": "Eh, excuse me. Wait for you here? Are you kidding? Tell me you're kidding.",
+   "pt": "Hã, como é que é? Esperar você aqui? Tá de brincadeira? Diz que é brincadeira."
+  },
+  {
+   "i": 594,
+   "n": 1766,
+   "som": "",
+   "en": "Stay. Here. Until. I. Come. Back. Understand?",
+   "pt": "Fique. Aqui. Até. Eu. Voltar. Entendeu?"
+  },
+  {
+   "i": 595,
+   "n": 1767,
+   "som": "",
+   "en": "I'll be back. Don't sweat it.",
+   "pt": "Eu volto. Não esquenta."
+  },
+  {
+   "i": 596,
+   "n": 1775,
+   "som": "myn1003a",
+   "en": "Aw, c'mon...fine, whatever. Still want to try out that new burst-fire technique I've been working on, though.",
+   "pt": "Ah, qual é... tá, que seja. Mas ainda quero testar aquela técnica nova de rajada que ando treinando."
+  },
+  {
+   "i": 597,
+   "n": 1776,
+   "som": "myn1003b",
+   "en": "Uh, this weapon? Oh...sorry about that, beautiful. It just seems to...pop out all the time, you know?",
+   "pt": "Hã, esta arma? Ah... foi mal, gata. É que ela parece que... salta pra fora toda hora, sabe?"
+  },
+  {
+   "i": 598,
+   "n": 1781,
+   "som": "",
+   "en": "Maybe you better back off a little, Myron.",
+   "pt": "Talvez seja melhor você recuar um pouco, Myron."
+  },
+  {
+   "i": 599,
+   "n": 1784,
+   "som": "",
+   "en": "Not while you're hanging with me, you won't. Now let's go.",
+   "pt": "Não enquanto estiver andando comigo, não vai. Agora vamos."
+  },
+  {
+   "i": 600,
+   "n": 1785,
+   "som": "",
+   "en": "I heard it goes off prematurely, too. Now let's go.",
+   "pt": "Ouvi dizer que ela também dispara antes da hora. Agora vamos."
+  },
+  {
+   "i": 601,
+   "n": 1795,
+   "som": "myn1004a",
+   "en": "Eh...all right. You ain't hitting on me, are you?",
+   "pt": "Hã... tá bom. Cê não tá dando em cima de mim, né?"
+  },
+  {
+   "i": 602,
+   "n": 1796,
+   "som": "myn1004b",
+   "en": "Whatever you say, gorgeous. Rrrrooow.",
+   "pt": "Como quiser, delícia. Rrrrrau."
+  },
+  {
+   "i": 603,
+   "n": 1802,
+   "som": "",
+   "en": "Actually, give me a lot of distance, Myron. It's best for both of us.",
+   "pt": "Na verdade, fique bem longe de mim, Myron. É melhor para nós dois."
+  },
+  {
+   "i": 604,
+   "n": 1804,
+   "som": "",
+   "en": "When I hit you, you'll know. Now let's go.",
+   "pt": "Quando eu bater em você, você vai saber. Agora vamos."
+  },
+  {
+   "i": 605,
+   "n": 1805,
+   "som": "",
+   "en": "Calm down, Myron. Let's go.",
+   "pt": "Calma, Myron. Vamos."
+  },
+  {
+   "i": 606,
+   "n": 1815,
+   "som": "myn1005a",
+   "en": "Well...all right. But I hear it's the guys in the middle who always get it first.",
+   "pt": "Bom... tá. Mas ouvi dizer que é sempre quem tá no meio que se ferra primeiro."
+  },
+  {
+   "i": 607,
+   "n": 1816,
+   "som": "myn1005b",
+   "en": "All right, I'll just watch your ass...er...uh, back carefully.",
+   "pt": "Tá, eu fico de olho na sua bunda... é... hã, retaguarda, com todo o cuidado."
+  },
+  {
+   "i": 608,
+   "n": 1820,
+   "som": "",
+   "en": "Actually, forget that: Stay close to me instead.",
+   "pt": "Na verdade, esquece: fique perto de mim."
+  },
+  {
+   "i": 609,
+   "n": 1822,
+   "som": "",
+   "en": "Spread out even more, Myron. It's best for both of us.",
+   "pt": "Se afaste ainda mais, Myron. É melhor para nós dois."
+  },
+  {
+   "i": 610,
+   "n": 1824,
+   "som": "",
+   "en": "I'm counting on it. Now let's go.",
+   "pt": "Conto com isso. Agora vamos."
+  },
+  {
+   "i": 611,
+   "n": 1825,
+   "som": "",
+   "en": "Greeeeat. Let's go.",
+   "pt": "Ótiiiimo. Vamos."
+  },
+  {
+   "i": 612,
+   "n": 1835,
+   "som": "myn1006a",
+   "en": "All right, I'll keep an eye on things back here. Gives me a good position to practice my burst-fire technique.",
+   "pt": "Tá, eu fico de olho nas coisas aqui atrás. Me dá uma boa posição pra treinar minha técnica de rajada."
+  },
+  {
+   "i": 613,
+   "n": 1836,
+   "som": "myn1006b",
+   "en": "Wha -- do I have B.O. or something?! Sheesh.",
+   "pt": "Qu... eu tô com cecê ou coisa assim?! Credo."
+  },
+  {
+   "i": 614,
+   "n": 1841,
+   "som": "",
+   "en": "Come a little closer, Myron.",
+   "pt": "Chegue um pouco mais perto, Myron."
+  },
+  {
+   "i": 615,
+   "n": 1844,
+   "som": "",
+   "en": "Whatever. Now let's go.",
+   "pt": "Que seja. Agora vamos."
+  },
+  {
+   "i": 616,
+   "n": 1845,
+   "som": "",
+   "en": "If it was just your body odor, I could stand it. Let's go.",
+   "pt": "Se fosse só o seu cecê, eu aguentava. Vamos."
+  },
+  {
+   "i": 617,
+   "n": 1860,
+   "som": "myn232a",
+   "en": "All right.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 618,
+   "n": 1863,
+   "som": "",
+   "en": "Kid, your ego just wrote a check your body can't cash. Get ready to die.",
+   "pt": "Moleque, o seu ego acabou de passar um cheque que o seu corpo não pode cobrir. Prepare-se para morrer."
+  },
+  {
+   "i": 619,
+   "n": 1866,
+   "som": "",
+   "en": "Let's go.",
+   "pt": "Vamos."
+  },
+  {
+   "i": 620,
+   "n": 1870,
+   "som": "",
+   "en": "Mee feel oogy now.",
+   "pt": "Mim sentir esquisito agora."
+  },
+  {
+   "i": 621,
+   "n": 1875,
+   "som": "",
+   "en": "You have convinced Myron there might be a cure.",
+   "pt": "Você convenceu Myron de que pode existir uma cura."
+  },
+  {
+   "i": 622,
+   "n": 1880,
+   "som": "",
+   "en": "That's the grave where Big Jesus' stashed those extra chips.",
+   "pt": "É o túmulo onde o Big Jesus escondeu as fichas extras."
+  },
+  {
+   "i": 623,
+   "n": 1885,
+   "som": "",
+   "en": "You have convinced Myron to leave the Stables.",
+   "pt": "Você convenceu Myron a sair dos Stables."
+  },
+  {
+   "i": 624,
+   "n": 1957,
+   "som": "",
+   "en": "All right, all right! Stop pushing!",
+   "pt": "Tá bom, tá bom! Para de empurrar!"
+  },
+  {
+   "i": 625,
+   "n": 1958,
+   "som": "",
+   "en": "Hey, give me a break. I didn't program my A.I.",
+   "pt": "Ei, dá um tempo. Não fui eu que programei a minha IA."
+  },
+  {
+   "i": 626,
+   "n": 1959,
+   "som": "",
+   "en": "Well, excuuuuuuse me.",
+   "pt": "Ah, mil perdõõõões."
+  },
+  {
+   "i": 627,
+   "n": 1960,
+   "som": "",
+   "en": "All right. But next time, YOU get out of MY way.",
+   "pt": "Tá bom. Mas da próxima vez, VOCÊ sai do MEU caminho."
+  },
+  {
+   "i": 628,
+   "n": 1961,
+   "som": "",
+   "en": "I was here first. But have it YOUR way.",
+   "pt": "Eu cheguei primeiro. Mas faz do SEU jeito."
+  },
+  {
+   "i": 629,
+   "n": 2091,
+   "som": "",
+   "en": "You got some chips to share? I need to save some women from their virginity.",
+   "pt": "Tem umas fichas pra dividir? Preciso salvar umas mulheres da virgindade."
+  },
+  {
+   "i": 630,
+   "n": 2675,
+   "som": "myn242a",
+   "en": "Easy, huh? I'm the best. Twice as good as any of those Vault City pecker checkers.",
+   "pt": "Fácil, é? Eu sou o melhor. Duas vezes melhor que qualquer um daqueles fiscais de pinto de Vault City."
+  },
+  {
+   "i": 631,
+   "n": 2676,
+   "som": "myn242b",
+   "en": "Oh yeah, you're right about that. Easier to learn than that stuff those Vault City pecker checkers would lead you to believe.",
+   "pt": "Ah, é, nisso cê tem razão. Mais fácil de aprender do que aqueles fiscais de pinto de Vault City querem que a gente acredite."
+  },
+  {
+   "i": 632,
+   "n": 2678,
+   "som": "",
+   "en": "Let it go, Mr. Insecurity. I had some other questions...",
+   "pt": "Deixa disso, Senhor Insegurança. Tenho outras perguntas..."
+  },
+  {
+   "i": 633,
+   "n": 2679,
+   "som": "",
+   "en": "What a wonderful command of the language you have. I'll see you later, Myron.",
+   "pt": "Que domínio maravilhoso da língua você tem. Até depois, Myron."
+  },
+  {
+   "i": 634,
+   "n": 2685,
+   "som": "myn243",
+   "en": "A city to the northeast. Buncha \"genetically pure\" humans. They got their noses so high in the air they'll drown when it rains.",
+   "pt": "Uma cidade a nordeste. Um bando de humanos \"geneticamente puros\". Têm o nariz tão empinado que se afogam quando chove."
+  },
+  {
+   "i": 635,
+   "n": 2686,
+   "som": "",
+   "en": "Well, I didn't learn at Vault City. I just pick this stuff up. It's pretty easy, really.",
+   "pt": "Bom, não aprendi em Vault City. Eu vou pegando essas coisas. É bem fácil, na verdade."
+  },
+  {
+   "i": 636,
+   "n": 2687,
+   "som": "",
+   "en": "Interesting. I had some other questions...",
+   "pt": "Interessante. Tenho outras perguntas..."
+  },
+  {
+   "i": 637,
+   "n": 2688,
+   "som": "",
+   "en": "What a wonderful command of the language you have. I'll see you later, Myron.",
+   "pt": "Que domínio maravilhoso da língua você tem. Até depois, Myron."
+  },
+  {
+   "i": 638,
+   "n": 2004,
+   "som": "myn324",
+   "en": "What the hell are you talking about?",
+   "pt": "Do que diabo cê tá falando?"
+  },
+  {
+   "i": 639,
+   "n": 2001,
+   "som": "myn321",
+   "en": "This sucks.",
+   "pt": "Que merda."
+  },
+  {
+   "i": 640,
+   "n": 2033,
+   "som": "myn353",
+   "en": "Beats me.",
+   "pt": "Sei lá."
+  },
+  {
+   "i": 641,
+   "n": 2023,
+   "som": "myn343",
+   "en": "I'd sooner lick Marcus's balls.",
+   "pt": "Prefiro lamber as bolas do Marcus."
+  },
+  {
+   "i": 642,
+   "n": 2024,
+   "som": "myn344",
+   "en": "I'd sooner lick Lenny's wrinkled balls.",
+   "pt": "Prefiro lamber as bolas enrugadas do Lenny."
+  },
+  {
+   "i": 643,
+   "n": 2025,
+   "som": "myn345",
+   "en": "I'd sooner let that cyber-dog bite off my testicles.",
+   "pt": "Prefiro deixar aquele cão ciborgue arrancar os meus testículos com os dentes."
+  },
+  {
+   "i": 644,
+   "n": 3000,
+   "som": "",
+   "en": "Myron, I think we need to discuss...distance.",
+   "pt": "Myron, acho que precisamos conversar sobre... distância."
+  },
+  {
+   "i": 645,
+   "n": 3001,
+   "som": "",
+   "en": "Let's talk about your gear for a second.",
+   "pt": "Vamos falar um instante sobre o seu equipamento."
+  },
+  {
+   "i": 646,
+   "n": 3002,
+   "som": "",
+   "en": "Forget I brought it up. Keep the same distance.",
+   "pt": "Esquece que toquei no assunto. Mantenha a mesma distância."
+  },
+  {
+   "i": 647,
+   "n": 3003,
+   "som": "",
+   "en": "I need you to take off that armor you're wearing.",
+   "pt": "Preciso que você tire essa armadura que está usando."
+  },
+  {
+   "i": 648,
+   "n": 3004,
+   "som": "",
+   "en": "What weapons are you skilled with Myron? Any?",
+   "pt": "Com que armas você tem prática, Myron? Alguma?"
+  },
+  {
+   "i": 649,
+   "n": 3005,
+   "som": "",
+   "en": "Nevermind, there's something else I needed from you.",
+   "pt": "Deixa pra lá, eu queria outra coisa de você."
+  },
+  {
+   "i": 650,
+   "n": 3025,
+   "som": "",
+   "en": "Whatever.",
+   "pt": "Que seja."
+  }
+ ]
+}

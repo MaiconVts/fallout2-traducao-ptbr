@@ -1,0 +1,47 @@
+# 0. Look
+{100}{}{Parece ser algum tipo de guarda.}
+{101}{}{Um Protetor.}
+
+{150}{}{Tirando a pele pálida e as pupilas dilatadas, parece uma pessoa comum.}
+
+# 1. Floats - When player first falls down hole
+{200}{}{Puta merda!}
+{201}{}{Uuuh! Essa deve ter doído.}
+
+# 2. ( ) Floats - When player falls down hole other times.
+{210}{}{Você sabe que dá pra entrar pela porta dos fundos...}
+{211}{}{Bwahahahahaha!}
+{212}{}{Não vou dizer uma palavra.}
+{213}{}{Ai, meu Deus! Você me mata! Faz de novo!}
+{214}{}{Que idiota!}
+{215}{}{Hahahaha!}
+
+# 3. ( ) First Time Talk
+{220}{}{Temos ordens de levar toda a gente da superfície ao Vegeir. Você não sofrerá nenhum mal. Por favor, venha conosco.}
+{221}{}{Vá pro inferno, não vou a lugar nenhum com você.}
+{222}{}{Gostaria de fazer umas perguntas.}
+{223}{}{Hã?}
+
+# 4. ( ) Go to hell
+{224}{}{Permita-me esclarecer minha declaração anterior. Você não sofrerá nenhum mal A MENOS QUE resista. Você está resistindo?}
+{225}{}{Sim, vou resistir com toda a certeza.}
+{226}{}{Não, sei que resistir é inútil. Vou com você.}
+
+# 5. ( ) Questions
+{230}{}{O Vegeir vai responder a todas as suas perguntas. Por favor, venha conosco.}
+{231}{}{Tá bom, por ora vou sem criar caso.}
+{232}{}{Não, não vou a lugar nenhum com você sem umas respostas.}
+
+# 6. ( ) You're dumb!
+{240}{}{Hmm... Será que isso é exceção à regra? Não, não, não. O Vegeir disse TODA a gente da superfície, até os idiotas. Venha comigo.}
+{241}{}{[Ir com os guardas.]}
+{242}{}{[Matar todos eles e deixar os deuses que eles adoram separarem as almas.]}
+
+# 7. ( ) General Floats
+{250}{}{Sinto muito; você não pode sair por aqui.}
+{251}{}{Esta entrada é para os trabalhadores.}
+{252}{}{Dá muito trabalho montar as rampas só para uma pessoa.}
+{253}{}{Se quiser sair, peça ao Vegeir.}
+
+# goes in node 3
+{260}{}{Tá bão, tá bão.}

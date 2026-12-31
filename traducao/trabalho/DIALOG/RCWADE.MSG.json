@@ -1,0 +1,418 @@
+{
+ "arquivo": "DIALOG/RCWADE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a man dressed in a jumpsuit.",
+   "pt": "Você vê um homem de macacão."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Ben Wade, the caravan master for the Redding-Vault City run.",
+   "pt": "Você vê Ben Wade, o chefe da caravana da rota Redding-Vault City."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a man dressed in a Vault Suit.",
+   "pt": "Você vê um homem com um Traje de Refúgio."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You've got nerve coming 'round here for a job. You'll never work for me again.",
+   "pt": "Que coragem a sua aparecer por aqui atrás de serviço. Você nunca mais trabalha pra mim."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Get the hell out of my sight.",
+   "pt": "Some da minha frente."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Let's move 'em on out. Giddy-up!",
+   "pt": "Vamos tocar esse povo. Eia!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "OK, let's go.",
+   "pt": "Certo, vamos nessa."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Hello there. My name's Ben. Ben Wade. I'm in charge of trade caravans between Redding and Vault\r\n City. I can usually use an extra guard, and we're ready to leave right now.",
+   "pt": "Opa, tudo bem? Meu nome é Ben. Ben Wade. Eu comando as caravanas de comércio entre Redding e Vault City. Normalmente cabe mais um guarda, e a gente já vai partir agora mesmo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Hello there. My name's Ben. Ben Wade. I'm in charge of trade caravans between Redding and Vault\r\n City. I can usually use an extra guard or two. We leave town on the 1st of every month. If you want to\r\n sign on, make sure you're here then.",
+   "pt": "Opa, tudo bem? Meu nome é Ben. Ben Wade. Eu comando as caravanas de comércio entre Redding e Vault City. Normalmente cabem mais um ou dois guardas. A gente sai da cidade no dia 1 de cada mês. Se quiser entrar, esteja aqui nesse dia."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What do you want now?",
+   "pt": "O que foi agora?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Moo-moos?",
+   "pt": "Mu-mus?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You need a guard, huh?",
+   "pt": "Você precisa de um guarda, é?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "What does this caravan transport?",
+   "pt": "O que essa caravana transporta?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Why are you waiting until the 1st?",
+   "pt": "Por que vocês vão esperar até o dia 1?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I don't think that's for me. Goodbye.",
+   "pt": "Acho que isso não é pra mim. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Seems like it gets harder every trip. ",
+   "pt": "Parece que fica mais difícil a cada viagem. "
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Hah! They shoulda known better than to try to attack my caravan.",
+   "pt": "Há! Deviam saber que não se ataca a minha caravana."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Good thing you're along this trip.",
+   "pt": "Ainda bem que você veio nesta viagem."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "What a nuisance. Things just ain't what they used to be 'round here.",
+   "pt": "Que chateação. As coisas já não são como antes por aqui."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "These wastes just aren't as safe as they used to be.",
+   "pt": "Estes Ermos já não são tão seguros quanto antes."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "You're not a guard - you're a con-man. Get out of here, you coward.",
+   "pt": "Você não é guarda coisa nenhuma, só sabe aplicar golpe. Some daqui, covarde."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You left the caravan. Now leave here, as well.",
+   "pt": "Você abandonou a caravana. Agora abandone este lugar também."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "You're nothing but a thief. You've probably already taken your cut - now get out.",
+   "pt": "Você só sabe roubar. Aposto que já pegou a sua parte, então cai fora."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "A thief? I resemble that remark, you damn ingrate. I'm leaving. Goodbye.",
+   "pt": "Ladrão? Me reconheço nessa ofensa, seu ingrato de merda. Tô indo embora. Tchau."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Someday soon, you'll regret crossing me. Goodbye.",
+   "pt": "Um dia desses você vai se arrepender de ter me contrariado. Tchau."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "If you had done your job and guarded my caravan, then I'd have enough money to pay you. As it\r\n is...well, you reap what you sow. You get nothing.",
+   "pt": "Se você tivesse feito o seu serviço e protegido a minha caravana, eu teria dinheiro pra te pagar. Do jeito que foi... bom, cada um colhe o que planta. Você não leva nada."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "You cheap bastard! You'll pay for stiffing me. Goodbye.",
+   "pt": "Mão de vaca desgraçado! Você vai pagar por me dar calote. Tchau."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Well, sometimes you just get luckier than others. This was one of the unlucky times. Goodbye.",
+   "pt": "Bom, às vezes a gente tem mais sorte, às vezes menos. Essa foi das de azar. Tchau."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "That was a bad trip. I can only give you $500 - and even that will leave me broke. Sorry.",
+   "pt": "Foi uma viagem ruim. Só posso te dar $500, e até isso vai me deixar sem um tostão. Foi mal."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Well, something is better than nothing, I guess. Goodbye.",
+   "pt": "Bom, melhor alguma coisa do que nada, né. Tchau."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "You lousy bastard! Nobody could have done a better job. You'll regret stiffing me. Goodbye.",
+   "pt": "Desgraçado safado! Ninguém faria um serviço melhor. Você vai se arrepender de me dar calote. Tchau."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "That caravan was a success. Here's your $1000. Pleasure working with you. Hope to see you again\r\n sometime.",
+   "pt": "Essa caravana deu certo. Toma os seus $1000. Foi um prazer trabalhar com você. Espero te ver de novo um dia."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I don't think I ever want to spend so much time looking at the ass-end of a brahmin again. Goodbye.",
+   "pt": "Acho que nunca mais quero passar tanto tempo olhando pra traseira de um brahmin. Tchau."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "That wasn't too bad at all. See you later. Goodbye.",
+   "pt": "Até que não foi nada mal. A gente se vê. Tchau."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Hoo-wee! That was a great run. $1000 for you, and another $200 as a bonus. You must be some kind\r\n of lucky charm. Join us again if you're going our way.",
+   "pt": "Uhuu! Que viagem boa. $1000 pra você, e mais $200 de bônus. Você deve ser algum amuleto da sorte. Venha com a gente de novo se for pro nosso lado."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Nice to find someone who appreciates quality when he sees it. See you around, maybe. Goodbye.",
+   "pt": "Bom encontrar alguém que sabe dar valor à qualidade. A gente se vê, quem sabe. Tchau."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Always glad to make some extra money. Thanks, and goodbye.",
+   "pt": "É sempre bom ganhar um dinheiro extra. Valeu, e tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Hard to say, really. I guess it depends upon how long it takes to get enough ore together. I'm\r\n no miner, but I'd guess it won't take longer than a couple of weeks.",
+   "pt": "Difícil dizer, pra falar a verdade. Acho que depende de quanto tempo vai levar pra juntar minério suficiente. Não sou mineiro, mas chuto que não passa de umas duas semanas."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Well, because I'm not exactly sure how long it will take to get all the medical supplies together. Probably not much\r\n longer than a couple of weeks. Then we can go. Just keep checking back with me.",
+   "pt": "Bom, é que não sei direito quanto tempo vai levar pra juntar todos os suprimentos médicos. Provavelmente não muito mais que umas duas semanas. Aí a gente vai. É só continuar passando aqui pra saber."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "What do you usually transport?",
+   "pt": "O que vocês costumam transportar?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Quero perguntar outra coisa."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Thanks, I'll do that. Goodbye.",
+   "pt": "Valeu, vou fazer isso. Tchau."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "We're usually looking for caravan guards, but this caravan won't be ready for a while yet. Feel\r\n free to check back with me, though.",
+   "pt": "A gente costuma procurar guarda pra caravana, mas esta ainda vai demorar um pouco pra ficar pronta. Pode passar aqui depois pra saber, fique à vontade."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "When on the 1st?",
+   "pt": "Que horas no dia 1?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "What does this caravan transport?",
+   "pt": "O que essa caravana transporta?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Okay, thanks. Goodbye.",
+   "pt": "Certo, valeu. Tchau."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Sorry, pal, we've already got enough throwbacks working in this caravan.",
+   "pt": "Foi mal, já tem brucutu demais trabalhando nesta caravana."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Oh, okay.",
+   "pt": "Ah, tá."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Well, we pick up mostly medical supplies in Vault City, and trade it to Redding in exchange for\r\n gold ore.",
+   "pt": "Bom, a gente pega principalmente suprimentos médicos em Vault City e troca em Redding por minério de ouro."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "That's interesting. You said you're looking for guards?",
+   "pt": "Interessante. Você disse que está procurando guardas?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Quero perguntar outra coisa."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Oh, okay. Goodbye.",
+   "pt": "Ah, tá. Tchau."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "You came along at a good time. We're ready to go right now. The job pays $1000, but I'm only\r\n paying you for the job since I only need one more guard. Ready to join us?",
+   "pt": "Você chegou em boa hora. A gente vai sair agora mesmo. O serviço paga $1000, mas só estou te pagando pelo trabalho porque só falta um guarda. Quer vir com a gente?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "You came along at a good time. We're ready to go right now. The job pays $1000. Ready to join us?",
+   "pt": "Você chegou em boa hora. A gente vai sair agora mesmo. O serviço paga $1000. Quer vir com a gente?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Sounds great. I'm ready. Let's go.",
+   "pt": "Ótimo. Tô dentro. Vamos."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I don't think I want to be a caravan guard. I'll see you around. Goodbye.",
+   "pt": "Acho que não quero ser guarda de caravana. A gente se vê. Tchau."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "You got safe transport and three hot meals a day. Now get out of here, you moron.",
+   "pt": "Você ganhou transporte seguro e três refeições quentes por dia. Agora some, sua anta."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Oooo? Bye bye.",
+   "pt": "Oooo? Tchau-tchau."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Arrrrrr! Me kill!",
+   "pt": "Arrrrrr! Mim matar!"
+  }
+ ]
+}

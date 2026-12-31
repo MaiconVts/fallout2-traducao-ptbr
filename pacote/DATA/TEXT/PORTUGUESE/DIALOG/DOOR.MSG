@@ -1,0 +1,284 @@
+#############################################################
+#  Message File: Door.msg                                   #
+#                                                           #
+#  Note: Characters within curly braces (like line 100)     #
+#        will be read in as a message string. Caution       #
+#        should be used when making comments. All comments  #
+#        should be prepended with a pound symbol for        #
+#        visual ease. This does not comment out the line    #
+#        though.                                            #
+#                                                           #
+#  Purpose: This message file contains the information      #
+#           concerning doors in a locked state, trapped     #
+#           state, locked and trapped state.                #
+#                                                           #
+#  Log: Please note any changes that have been made to this #
+#       file and comment which lines have changed.          #
+#       April 19,1998 nbk: added message line to be used    #
+#                          for doors opened with keys.      #
+#                                                           #
+#  Created: September 26, 1997                              #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for description of the door. The #
+#  first lines, line 100-1, are for the look_at_proc. The   #
+#  remainder until the next block are for description_proc  #
+#  based one skill and perception success.                  #
+#############################################################
+
+# look_at_proc
+{100}{}{Você vê uma porta de madeira.}
+{101}{}{Você vê uma porta de metal.}
+
+# description_proc
+
+# Perception Check Critical Success
+{102}{}{Você vê uma porta resistente com uma fechadura (que pode ser aberta com gazuas) e uma armadilha altamente explosiva no batente, que talvez dê para forçar.}
+{103}{}{Você vê uma porta resistente com uma fechadura e uma armadilha altamente explosiva no batente, que talvez dê para forçar.}
+{104}{}{Você vê uma porta resistente sem nenhum mecanismo de tranca aparente, com uma armadilha altamente explosiva no batente, que talvez dê para forçar.}
+{105}{}{Você vê uma porta resistente com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente, que talvez dê para forçar.}
+
+{106}{}{Você vê uma porta resistente com uma fechadura (que pode ser aberta com gazuas) e uma armadilha no batente, que talvez dê para forçar.}
+{107}{}{Você vê uma porta resistente com uma fechadura e uma armadilha no batente, que talvez dê para forçar.}
+{108}{}{Você vê uma porta resistente sem nenhum mecanismo de tranca aparente, com uma armadilha no batente, que talvez dê para forçar.}
+{109}{}{Você vê uma porta resistente com uma fechadura velha e enferrujada e uma armadilha no batente, que talvez dê para forçar.}
+
+{110}{}{Você vê uma porta resistente com uma fechadura (que pode ser aberta com gazuas) e um fio cortado no batente, que talvez dê para forçar.}
+{111}{}{Você vê uma porta resistente com uma fechadura e um fio cortado no batente, que talvez dê para forçar.}
+{112}{}{Você vê uma porta resistente sem nenhum mecanismo de tranca aparente, com um fio cortado no batente, que talvez dê para forçar.}
+{113}{}{Você vê uma porta resistente com uma fechadura velha e enferrujada e um fio cortado no batente, que talvez dê para forçar.}
+
+{114}{}{Você vê uma porta resistente com uma fechadura (que pode ser aberta com gazuas), que talvez dê para forçar.}
+{115}{}{Você vê uma porta resistente com uma fechadura, que talvez dê para forçar.}
+{116}{}{Você vê uma porta resistente sem nenhum mecanismo de tranca aparente, que talvez dê para forçar.}
+{117}{}{Você vê uma porta resistente com uma fechadura velha e enferrujada, que talvez dê para forçar.}
+
+# Perception Check Success
+
+{118}{}{Você vê uma porta resistente com uma fechadura (que pode ser aberta com gazuas) e uma armadilha altamente explosiva no batente.}
+{119}{}{Você vê uma porta resistente com uma fechadura e uma armadilha altamente explosiva no batente.}
+{120}{}{Você vê uma porta resistente sem nenhum mecanismo de tranca aparente, com uma armadilha altamente explosiva no batente.}
+{121}{}{Você vê uma porta resistente com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente.}
+
+{122}{}{Você vê uma porta resistente com uma fechadura (que pode ser aberta com gazuas) e uma armadilha no batente.}
+{123}{}{Você vê uma porta resistente com uma fechadura e uma armadilha no batente.}
+{124}{}{Você vê uma porta resistente sem nenhum mecanismo de tranca aparente, com uma armadilha no batente.}
+{125}{}{Você vê uma porta resistente com uma fechadura velha e enferrujada e uma armadilha no batente.}
+
+{126}{}{Você vê uma porta resistente com uma fechadura (que pode ser aberta com gazuas) e um fio cortado no batente.}
+{127}{}{Você vê uma porta resistente com uma fechadura e um fio cortado no batente.}
+{128}{}{Você vê uma porta resistente sem nenhum mecanismo de tranca aparente, com um fio cortado no batente.}
+{129}{}{Você vê uma porta resistente com uma fechadura velha e enferrujada e um fio cortado no batente.}
+
+{130}{}{Você vê uma porta resistente com uma fechadura (que pode ser aberta com gazuas).}
+{131}{}{Você vê uma porta resistente com uma fechadura.}
+{132}{}{Você vê uma porta resistente sem nenhum mecanismo de tranca aparente.}
+{133}{}{Você vê uma porta resistente com uma fechadura velha e enferrujada.}
+
+# Perception Check Critical Failure
+
+{134}{}{Você vê uma porta danificada com uma fechadura (que pode ser aberta com gazuas) e uma armadilha altamente explosiva no batente.}
+{135}{}{Você vê uma porta danificada com uma fechadura e uma armadilha altamente explosiva no batente.}
+{136}{}{Você vê uma porta danificada sem nenhum mecanismo de tranca aparente, com uma armadilha altamente explosiva no batente.}
+{137}{}{Você vê uma porta danificada com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente.}
+
+{138}{}{Você vê uma porta danificada com uma fechadura (que pode ser aberta com gazuas) e uma armadilha no batente.}
+{139}{}{Você vê uma porta danificada com uma fechadura e uma armadilha no batente.}
+{140}{}{Você vê uma porta danificada sem nenhum mecanismo de tranca aparente, com uma armadilha no batente.}
+{141}{}{Você vê uma porta danificada com uma fechadura velha e enferrujada e uma armadilha no batente.}
+
+{142}{}{Você vê uma porta danificada com uma fechadura (que pode ser aberta com gazuas) e um fio cortado no batente.}
+{143}{}{Você vê uma porta danificada com uma fechadura e um fio cortado no batente.}
+{144}{}{Você vê uma porta danificada sem nenhum mecanismo de tranca aparente, com um fio cortado no batente.}
+{145}{}{Você vê uma porta danificada com uma fechadura velha e enferrujada e um fio cortado no batente.}
+
+{146}{}{Você vê uma porta danificada com uma fechadura (que pode ser aberta com gazuas).}
+{147}{}{Você vê uma porta danificada com uma fechadura.}
+{148}{}{Você vê uma porta danificada sem nenhum mecanismo de tranca aparente.}
+{149}{}{Você vê uma porta danificada com uma fechadura velha e enferrujada.}
+
+# Perception Check Failure
+
+{150}{}{Você vê uma porta velha com uma fechadura (que pode ser aberta com gazuas) e uma armadilha altamente explosiva no batente.}
+{151}{}{Você vê uma porta velha com uma fechadura e uma armadilha altamente explosiva no batente.}
+{152}{}{Você vê uma porta velha sem nenhum mecanismo de tranca aparente, com uma armadilha altamente explosiva no batente.}
+{153}{}{Você vê uma porta velha com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente.}
+
+{154}{}{Você vê uma porta velha com uma fechadura (que pode ser aberta com gazuas) e uma armadilha no batente.}
+{155}{}{Você vê uma porta velha com uma fechadura e uma armadilha no batente.}
+{156}{}{Você vê uma porta velha sem nenhum mecanismo de tranca aparente, com uma armadilha no batente.}
+{157}{}{Você vê uma porta velha com uma fechadura velha e enferrujada e uma armadilha no batente.}
+
+{158}{}{Você vê uma porta velha com uma fechadura (que pode ser aberta com gazuas) e um fio cortado no batente.}
+{159}{}{Você vê uma porta velha com uma fechadura e um fio cortado no batente.}
+{160}{}{Você vê uma porta velha sem nenhum mecanismo de tranca aparente, com um fio cortado no batente.}
+{161}{}{Você vê uma porta velha com uma fechadura velha e enferrujada e um fio cortado no batente.}
+
+{162}{}{Você vê uma porta velha com uma fechadura (que pode ser aberta com gazuas).}
+{163}{}{Você vê uma porta velha com uma fechadura.}
+{164}{}{Você vê uma porta velha sem nenhum mecanismo de tranca aparente.}
+{165}{}{Você vê uma porta velha com uma fechadura velha e enferrujada.}
+
+#############################################################
+#  The following lines are for damage done to the player or #
+#  critter who tried to open the door, or failed a traps    #
+#  roll.                                                    #
+#############################################################
+
+# The following sets of lines are to be translated as:
+# You set off the trap and were hit for [x] points of damage.
+# NPC sets of the trap and was hit for [x] points of damage.
+
+# Player sets off the trap
+{166}{}{Você disparou a armadilha e levou }
+{167}{}{ pontos de dano.}
+
+# NPC sets off the trap
+{168}{}{ disparou a armadilha e levou }
+{169}{}{ pontos de dano.}
+
+#############################################################
+#  The following lines are for when the player uses skills  #
+#  on the door.                                             #
+#############################################################
+
+# Player uses a skill on the door
+# Unlock Door
+{170}{}{Você abre a fechadura da porta com destreza.}
+{171}{}{Sua falta de habilidade emperrou a fechadura desta porta.}
+{172}{}{Você não consegue abrir a fechadura desta porta.}
+
+# Lock Door
+{189}{}{Você tranca a porta com destreza.}
+{190}{}{Você não consegue trancar a porta.}
+
+# Find Trap on the Door
+{194}{}{Você encontra uma armadilha na porta.}
+{195}{}{Você não encontra nenhuma armadilha na porta.}
+
+# Disarm the Trap on the Door
+{196}{}{Você desarma a armadilha com habilidade.}
+{198}{}{Você não consegue desarmar a armadilha.}
+
+# NPC uses a skill on the door
+# The following lines are prepended by the NPC's name
+
+# Unlock Door
+{173}{}{ abre a fechadura da porta com destreza.}
+{174}{}{, por falta de habilidade, emperrou a fechadura desta porta.}
+{175}{}{ não conseguiu abrir a fechadura desta porta.}
+
+# Lock Door
+{191}{}{ tranca a porta com destreza.}
+{192}{}{ não conseguiu trancar a porta.}
+
+# Find Trap on the Door
+{199}{}{ encontra uma armadilha na porta.}
+{200}{}{ não encontra nenhuma armadilha na porta.}
+
+# Disarm the Trap on the Door
+{201}{}{ desarma a armadilha com habilidade.}
+{202}{}{ não consegue desarmar a armadilha.}
+
+#############################################################
+#  The following lines are for when the player tries to     #
+#  use items on the door which are not lockpicks.           #
+#############################################################
+
+# Player uses an item on the door
+{176}{}{Você arrebenta a fechadura da porta.}
+{177}{}{Você dá um mau jeito nas costas tentando arrebentar a fechadura e leva um ponto de dano.}
+
+# The following set of lines is to be translated as:
+# You strain your back while trying to bust the lock and
+# take [x] points of damage.
+
+{178}{}{Você dá um mau jeito nas costas tentando arrebentar a fechadura e leva }
+{179}{}{ pontos de dano.}
+{180}{}{Você não tem força para arrebentar a fechadura.}
+
+# NPC uses an item on the door
+# The following lines are prepended by the NPC's name
+{181}{}{ arrebenta a fechadura da porta.}
+{182}{}{ dá um mau jeito nas costas tentando arrebentar a fechadura e leva um ponto de dano.}
+
+# The following line set of lines is to be translated as:
+# NPC strains his back while trying to bust the lock and
+# takes [x] points of damage
+
+{183}{}{ dá um mau jeito nas costas tentando arrebentar a fechadura e leva }
+{184}{}{ pontos de dano.}
+
+{185}{}{ não tem força para arrebentar a fechadura.}
+{186}{}{ dá um mau jeito nas costas tentando arrebentar a fechadura e leva um ponto de dano.}
+
+# The following line set of lines is to be translated as:
+# NPC strains her back while trying to bust the lock and
+# takes [x] points of damage
+
+{187}{}{ dá um mau jeito nas costas tentando arrebentar a fechadura e leva }
+{188}{}{ pontos de dano.}
+
+#############################################################
+#  Damage done to the door due to explosives.               #
+#############################################################
+
+{193}{}{Isso não faz nem um arranhão na porta.}
+
+#############################################################
+#  Reporting Door Status should it be used.                 #
+#############################################################
+
+{203}{}{A porta parece estar trancada.}
+{204}{}{Você percebe uma armadilha no batente da porta.}
+
+# NPC finds trap
+# The following line is to be translated as:
+# NPC notices a trap in the door jam.
+
+{205}{}{ percebe uma armadilha no batente da porta.}
+
+#############################################################
+#  Setting traps on a door and whether the door is open or  #
+#  closed to set the trap.                                  #
+#############################################################
+
+# Player tries to set a trap on an open door
+{206}{}{Você não pode colocar uma armadilha nesta porta, porque ela está aberta.}
+
+# NPC tries to set a trap on an open door
+{207}{}{ não pode colocar uma armadilha nesta porta, porque ela está aberta.}
+
+# Player tries to set a trap on a closed door
+{208}{}{Você arma com habilidade uma armadilha no batente da porta.}
+{209}{}{Você não consegue armar direito a armadilha no batente da porta.}
+
+# NPC tries to set a trap on a closed door
+{210}{}{ arma com habilidade uma armadilha no batente da porta.}
+{211}{}{ não consegue armar direito a armadilha no batente da porta.}
+
+{300}{}{Você destranca a porta.}
+{301}{}{Você tranca a porta.}
+{302}{}{Não dá para trancar esta porta enquanto ela está aberta.}
+{303}{}{Essa chave não serve nesta fechadura.}
+
+# for broken doors
+{320}{}{Não tem como trancar esta porta.}
+{330}{}{Esta porta está emperrada aberta.}
+
+# Using a key on the door. (YES THIS IS A DUPLICATE BUT PLEASE DO NOT REMOVE..
+# IT MOST LIKELY IS BEING USED BY A DOOR SCRIPT SOMEWHERE)
+{400}{}{Você destranca a porta.}
+
+{414}{}{Você vê uma porta resistente com uma fechadura (que pode ser aberta com gazuas), que talvez dê para forçar.}
+{415}{}{Você vê uma porta resistente com uma fechadura, que talvez dê para forçar.}
+{416}{}{Você vê uma porta resistente sem nenhum mecanismo de tranca aparente, que talvez dê para forçar.}
+{417}{}{Você vê uma porta resistente que talvez dê para forçar.}
+
+{500}{}{Esta porta é pesada demais para forçar.}
+{501}{}{Parece que primeiro é preciso fazer o gerador funcionar.}
+{502}{}{Você vê: porta de elevador.}
+{503}{}{Parece que você precisa de um aparelho elétrico para abrir esta fechadura.}

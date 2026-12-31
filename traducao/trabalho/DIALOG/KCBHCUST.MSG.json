@@ -1,0 +1,537 @@
+{
+ "arquivo": "DIALOG/KCBHCUST.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see someone who could be a trapper.",
+   "pt": "Você vê alguém que pode ser armadilheiro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see someone relaxing.",
+   "pt": "Você vê alguém relaxando."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a townsperson.",
+   "pt": "Você vê alguém da cidade."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You see a worker relaxing.",
+   "pt": "Você vê um trabalhador relaxando."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "You see a person enjoying a drink.",
+   "pt": "Você vê alguém tomando um trago."
+  },
+  {
+   "i": 5,
+   "n": 106,
+   "som": "",
+   "en": "You see a bar patron. They look happy and content.",
+   "pt": "Você vê um freguês do bar. Parece feliz e satisfeito."
+  },
+  {
+   "i": 6,
+   "n": 107,
+   "som": "",
+   "en": "You see a patron. They look well-fed and healthy.",
+   "pt": "Você vê um freguês. Parece bem alimentado e saudável."
+  },
+  {
+   "i": 7,
+   "n": 108,
+   "som": "",
+   "en": "You see a patron quietly talking to someone nearby.",
+   "pt": "Você vê um freguês conversando baixinho com alguém por perto."
+  },
+  {
+   "i": 8,
+   "n": 109,
+   "som": "",
+   "en": "You see a patron quietly drinking a mug of beer.",
+   "pt": "Você vê um freguês bebendo quieto uma caneca de cerveja."
+  },
+  {
+   "i": 9,
+   "n": 110,
+   "som": "",
+   "en": "You see a patron chuckling to themselves over something.",
+   "pt": "Você vê um freguês rindo sozinho de alguma coisa."
+  },
+  {
+   "i": 10,
+   "n": 120,
+   "som": "",
+   "en": "You’re in the wrong tavern, ain’t ya?",
+   "pt": "Você entrou na taverna errada, né, não?"
+  },
+  {
+   "i": 11,
+   "n": 121,
+   "som": "",
+   "en": "We don’t need troublemakers here.",
+   "pt": "Aqui ninguém precisa de encrenqueiro."
+  },
+  {
+   "i": 12,
+   "n": 122,
+   "som": "",
+   "en": "Tribals always mean trouble.",
+   "pt": "Gente de tribo é sinal de encrenca."
+  },
+  {
+   "i": 13,
+   "n": 123,
+   "som": "",
+   "en": "Jist as long as you don’t get too much firewater in you...",
+   "pt": "Contanto que você não encha a cara de água ardente..."
+  },
+  {
+   "i": 14,
+   "n": 124,
+   "som": "",
+   "en": "(mumble, mumble)…sorry ass outa town...",
+   "pt": "(resmungo, resmungo)... rua daqui, traste..."
+  },
+  {
+   "i": 15,
+   "n": 125,
+   "som": "",
+   "en": "Another one of Dunton’s gang.",
+   "pt": "Mais um da gangue do Dunton."
+  },
+  {
+   "i": 16,
+   "n": 126,
+   "som": "",
+   "en": "What are you looking at?",
+   "pt": "Tá olhando o quê?"
+  },
+  {
+   "i": 17,
+   "n": 127,
+   "som": "",
+   "en": "Just keep moving.",
+   "pt": "Vai andando."
+  },
+  {
+   "i": 18,
+   "n": 128,
+   "som": "",
+   "en": "Buy us all a round of drinks, newcomer.",
+   "pt": "Paga uma rodada pra todo mundo, novato."
+  },
+  {
+   "i": 19,
+   "n": 129,
+   "som": "",
+   "en": "Hope you can hold your liquor.",
+   "pt": "Espero que aguente a bebida."
+  },
+  {
+   "i": 20,
+   "n": 130,
+   "som": "",
+   "en": "You don’t look like a cannibal.",
+   "pt": "Você não tem cara de canibal."
+  },
+  {
+   "i": 21,
+   "n": 131,
+   "som": "",
+   "en": "No room for the likes of you.",
+   "pt": "Aqui não tem lugar pra gente como você."
+  },
+  {
+   "i": 22,
+   "n": 132,
+   "som": "",
+   "en": "Too many strangers lately.",
+   "pt": "Anda aparecendo estranho demais ultimamente."
+  },
+  {
+   "i": 23,
+   "n": 133,
+   "som": "",
+   "en": "Well at least your teeth ain’t filed into points.",
+   "pt": "Pelo menos seus dentes não são limados em ponta."
+  },
+  {
+   "i": 24,
+   "n": 134,
+   "som": "",
+   "en": "There goes the neighborhood.",
+   "pt": "Lá se vai a vizinhança."
+  },
+  {
+   "i": 25,
+   "n": 135,
+   "som": "",
+   "en": "Aren’t you supposed to have a bone through your nose?",
+   "pt": "Você não devia ter um osso atravessado no nariz?"
+  },
+  {
+   "i": 26,
+   "n": 136,
+   "som": "",
+   "en": "(looks at you and then shakes his head)",
+   "pt": "(olha pra você e balança a cabeça)"
+  },
+  {
+   "i": 27,
+   "n": 137,
+   "som": "",
+   "en": "(makes a subtly rude gesture)",
+   "pt": "(faz um gesto discretamente grosseiro)"
+  },
+  {
+   "i": 28,
+   "n": 138,
+   "som": "",
+   "en": "You’re probably the one responsible for them brahmin mutilations.",
+   "pt": "Vai ver foi você que andou mutilando os brahmin."
+  },
+  {
+   "i": 29,
+   "n": 139,
+   "som": "",
+   "en": "Some of our hunters' have gone missing; you’re prob'ly why.",
+   "pt": "Uns caçadores nossos sumiram; vai ver é por sua causa."
+  },
+  {
+   "i": 30,
+   "n": 140,
+   "som": "",
+   "en": "There’s been bugmen creeping around town.",
+   "pt": "Andam vendo homens-inseto rondando a cidade."
+  },
+  {
+   "i": 31,
+   "n": 141,
+   "som": "",
+   "en": "There’s a spirit in a canyon East of town.",
+   "pt": "Tem um espírito num desfiladeiro a leste da cidade."
+  },
+  {
+   "i": 32,
+   "n": 142,
+   "som": "",
+   "en": "Don’t let the Walking Spirit getcha!",
+   "pt": "Cuidado pra o Espírito Andante não te pegar!"
+  },
+  {
+   "i": 33,
+   "n": 143,
+   "som": "",
+   "en": "You better not steal our brahmin.",
+   "pt": "Nem pense em roubar nossos brahmin."
+  },
+  {
+   "i": 34,
+   "n": 144,
+   "som": "",
+   "en": "We’re keeping an eye on you.",
+   "pt": "Tamos de olho em você."
+  },
+  {
+   "i": 35,
+   "n": 150,
+   "som": "",
+   "en": "Nice to see someone new in town.",
+   "pt": "Bom ver gente nova na cidade."
+  },
+  {
+   "i": 36,
+   "n": 151,
+   "som": "",
+   "en": "I guess tribals ain’t so bad after all.",
+   "pt": "Até que gente de tribo não é tão ruim."
+  },
+  {
+   "i": 37,
+   "n": 152,
+   "som": "",
+   "en": "Buy us a round of drinks!",
+   "pt": "Paga uma rodada pra gente!"
+  },
+  {
+   "i": 38,
+   "n": 153,
+   "som": "",
+   "en": "Hello there.",
+   "pt": "Olá."
+  },
+  {
+   "i": 39,
+   "n": 154,
+   "som": "",
+   "en": "You could be Sulik’s twin.",
+   "pt": "Você e o Sulik podiam ser gêmeos."
+  },
+  {
+   "i": 40,
+   "n": 155,
+   "som": "",
+   "en": "You say hello to Sulik yet?",
+   "pt": "Já deu um oi pro Sulik?"
+  },
+  {
+   "i": 41,
+   "n": 156,
+   "som": "",
+   "en": "Trapping’s good lately.",
+   "pt": "A caça de armadilha tá boa ultimamente."
+  },
+  {
+   "i": 42,
+   "n": 157,
+   "som": "",
+   "en": "Weather’s getting ready to turn, I guess.",
+   "pt": "O tempo tá pra virar, acho."
+  },
+  {
+   "i": 43,
+   "n": 158,
+   "som": "",
+   "en": "Got me a good trapline south of here.",
+   "pt": "Tenho uma boa linha de armadilhas ao sul daqui."
+  },
+  {
+   "i": 44,
+   "n": 159,
+   "som": "",
+   "en": "If you’re smart, you’ll stay away from the Duntons.",
+   "pt": "Se tiver juízo, fica longe dos Dunton."
+  },
+  {
+   "i": 45,
+   "n": 160,
+   "som": "",
+   "en": "If your anxious, try the Bathhouse.",
+   "pt": "Se tá na vontade, tenta a casa de banho."
+  },
+  {
+   "i": 46,
+   "n": 161,
+   "som": "",
+   "en": "Head west to Trapper Town, if you want a place to sack out later.",
+   "pt": "Vai pro oeste, pra Trapper Town, se quiser um canto pra dormir depois."
+  },
+  {
+   "i": 47,
+   "n": 162,
+   "som": "",
+   "en": "Welcome, friend.",
+   "pt": "Boas-vindas, amizade."
+  },
+  {
+   "i": 48,
+   "n": 163,
+   "som": "",
+   "en": "Hope you like our city.",
+   "pt": "Tomara que goste da nossa cidade."
+  },
+  {
+   "i": 49,
+   "n": 164,
+   "som": "",
+   "en": "Klamath is the place to be.",
+   "pt": "Klamath é o lugar pra se estar."
+  },
+  {
+   "i": 50,
+   "n": 165,
+   "som": "",
+   "en": "Nice to have you here.",
+   "pt": "Que bom ter você aqui."
+  },
+  {
+   "i": 51,
+   "n": 166,
+   "som": "",
+   "en": "(raises a mug to you)",
+   "pt": "(ergue a caneca pra você)"
+  },
+  {
+   "i": 52,
+   "n": 167,
+   "som": "",
+   "en": "(winks at you)",
+   "pt": "(pisca pra você)"
+  },
+  {
+   "i": 53,
+   "n": 168,
+   "som": "",
+   "en": "Don’t go wandering at night.",
+   "pt": "Não sai perambulando à noite."
+  },
+  {
+   "i": 54,
+   "n": 169,
+   "som": "",
+   "en": "There’s bugmen out in the hills.",
+   "pt": "Tem homem-inseto lá nas colinas."
+  },
+  {
+   "i": 55,
+   "n": 170,
+   "som": "",
+   "en": "One of our best trappers is missing.",
+   "pt": "Um dos nossos melhores armadilheiros tá sumido."
+  },
+  {
+   "i": 56,
+   "n": 201,
+   "som": "",
+   "en": "Well, that sure wet my whistle.",
+   "pt": "Ah, isso molhou bem a goela."
+  },
+  {
+   "i": 57,
+   "n": 202,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 58,
+   "n": 203,
+   "som": "",
+   "en": "Mmm-mm, good.",
+   "pt": "Mmm-mm, coisa boa."
+  },
+  {
+   "i": 59,
+   "n": 204,
+   "som": "",
+   "en": "Nothing like Buckner’s Best.",
+   "pt": "Não tem nada como a Melhor da Buckner."
+  },
+  {
+   "i": 60,
+   "n": 205,
+   "som": "",
+   "en": "Thanks for the brew.",
+   "pt": "Valeu pela cerveja."
+  },
+  {
+   "i": 61,
+   "n": 206,
+   "som": "",
+   "en": "Huzzah!",
+   "pt": "Viva!"
+  },
+  {
+   "i": 62,
+   "n": 207,
+   "som": "",
+   "en": "Tribals know what’s best in life.",
+   "pt": "Gente de tribo sabe o que há de bom na vida."
+  },
+  {
+   "i": 63,
+   "n": 208,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 64,
+   "n": 209,
+   "som": "",
+   "en": "Thanks, friend.",
+   "pt": "Valeu, amizade."
+  },
+  {
+   "i": 65,
+   "n": 210,
+   "som": "",
+   "en": "I sure needed that. Thanks.",
+   "pt": "Tava precisando mesmo. Valeu."
+  },
+  {
+   "i": 66,
+   "n": 211,
+   "som": "",
+   "en": "Thanks a million!",
+   "pt": "Valeu demais!"
+  },
+  {
+   "i": 67,
+   "n": 212,
+   "som": "",
+   "en": "Rather have a bottle in front of me….",
+   "pt": "Antes uma garrafa na frente..."
+  },
+  {
+   "i": 68,
+   "n": 213,
+   "som": "",
+   "en": "Much obliged, friend.",
+   "pt": "Fico te devendo, amizade."
+  },
+  {
+   "i": 69,
+   "n": 214,
+   "som": "",
+   "en": "Alright!",
+   "pt": "Aí, sim!"
+  },
+  {
+   "i": 70,
+   "n": 215,
+   "som": "",
+   "en": "Yes! I was waiting for that.",
+   "pt": "Isso! Tava esperando essa."
+  },
+  {
+   "i": 71,
+   "n": 216,
+   "som": "",
+   "en": "I thought you’d never ask.",
+   "pt": "Achei que não ia oferecer nunca."
+  },
+  {
+   "i": 72,
+   "n": 217,
+   "som": "",
+   "en": "Thanks, friend.",
+   "pt": "Valeu, amizade."
+  },
+  {
+   "i": 73,
+   "n": 218,
+   "som": "",
+   "en": "Just like Sulik.",
+   "pt": "Igualzinho ao Sulik."
+  },
+  {
+   "i": 74,
+   "n": 219,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 75,
+   "n": 220,
+   "som": "",
+   "en": "Yeah!",
+   "pt": "Aê!"
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "arquivo": "DIALOG/CCATECH.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a tech.",
+   "pt": "Você vê um técnico."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see an Enclave technician.",
+   "pt": "Você vê um técnico do Enclave."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see someone wearing a lab coat. He appears confident and self-assured.",
+   "pt": "Você vê alguém de jaleco. Ele parece confiante e seguro de si."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Yes, soldier?",
+   "pt": "Pois não, soldado?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Me new here. Need ask question.",
+   "pt": "Eu novo aqui. Precisar perguntar coisa."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Me just say hi. Me go now.",
+   "pt": "Eu só dizer oi. Eu ir agora."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I’m new here and I’m trying to get familiar with the base. Can I ask you some questions?",
+   "pt": "Acabei de chegar aqui e estou tentando conhecer a base. Posso fazer umas perguntas?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Just saying hi. See ya.",
+   "pt": "Só passei pra dar um oi. Até."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sure. I’ve got a few minutes.",
+   "pt": "Claro. Tenho uns minutos."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "What can I help you with?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What this place?",
+   "pt": "Que lugar ser este?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "What you job?",
+   "pt": "Qual seu trabalho?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Where Enclave main base at?",
+   "pt": "Onde base principal do Enclave ficar?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Me look for vertibird plans. Where I find?",
+   "pt": "Eu procurar planta de vertibird. Onde achar?"
+  },
+  {
+   "i": 14,
+   "n": 117,
+   "som": "",
+   "en": "Me be go now.",
+   "pt": "Eu ir agora."
+  },
+  {
+   "i": 15,
+   "n": 118,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 16,
+   "n": 119,
+   "som": "",
+   "en": "What is your job here?",
+   "pt": "Qual é o seu trabalho aqui?"
+  },
+  {
+   "i": 17,
+   "n": 120,
+   "som": "",
+   "en": "Where is the Enclave main base located?",
+   "pt": "Onde fica a base principal do Enclave?"
+  },
+  {
+   "i": 18,
+   "n": 121,
+   "som": "",
+   "en": "I need to look at the vertibird plans. Where are they kept?",
+   "pt": "Preciso ver as plantas do vertibird. Onde ficam guardadas?"
+  },
+  {
+   "i": 19,
+   "n": 125,
+   "som": "",
+   "en": "Nothing. I’ve got to go.",
+   "pt": "Nada. Tenho que ir."
+  },
+  {
+   "i": 20,
+   "n": 126,
+   "som": "",
+   "en": "This is air traffic control. From here we can track all vertibird movement.",
+   "pt": "Este é o controle de tráfego aéreo. Daqui a gente acompanha todos os movimentos de vertibird."
+  },
+  {
+   "i": 21,
+   "n": 127,
+   "som": "",
+   "en": "Me see. Me ask more.",
+   "pt": "Eu entender. Eu perguntar mais."
+  },
+  {
+   "i": 22,
+   "n": 128,
+   "som": "",
+   "en": "All right. A couple more questions.",
+   "pt": "Tudo bem. Só mais umas perguntas."
+  },
+  {
+   "i": 23,
+   "n": 129,
+   "som": "",
+   "en": "I’m a computer technician, first class. I maintain the link to the mainframe below.",
+   "pt": "Sou técnico de informática de primeira classe. Cuido da ligação com o computador central lá embaixo."
+  },
+  {
+   "i": 24,
+   "n": 130,
+   "som": "",
+   "en": "Uh... yeah.",
+   "pt": "Hã... é."
+  },
+  {
+   "i": 25,
+   "n": 131,
+   "som": "",
+   "en": "Good. Keep up the good work.",
+   "pt": "Muito bem. Continue o bom trabalho."
+  },
+  {
+   "i": 26,
+   "n": 132,
+   "som": "",
+   "en": "Didn’t you come from there?",
+   "pt": "Você não veio de lá?"
+  },
+  {
+   "i": 27,
+   "n": 133,
+   "som": "",
+   "en": "Uh... no, me come from up north.",
+   "pt": "Hã... não, eu vir lá do norte."
+  },
+  {
+   "i": 28,
+   "n": 134,
+   "som": "",
+   "en": "No actually, I’m from up north.",
+   "pt": "Na verdade, não, eu sou lá do norte."
+  },
+  {
+   "i": 29,
+   "n": 135,
+   "som": "",
+   "en": "Oh... I didn’t know we had an outpost up there. Anyway, the main base is off the coast of San Fran a ways.",
+   "pt": "Ah... não sabia que a gente tinha um posto avançado lá em cima. Enfim, a base principal fica no mar, um pouco além de San Fran."
+  },
+  {
+   "i": 30,
+   "n": 136,
+   "som": "",
+   "en": "How we get there?",
+   "pt": "Como a gente chegar lá?"
+  },
+  {
+   "i": 31,
+   "n": 137,
+   "som": "",
+   "en": "Well... How do we get there?",
+   "pt": "Bom... Como a gente chega lá?"
+  },
+  {
+   "i": 32,
+   "n": 138,
+   "som": "",
+   "en": "By vertibird, of course. There’s no other way, unless you have a ship. It’s way too far to swim.",
+   "pt": "De vertibird, é claro. Não tem outro jeito, a não ser que você tenha um navio. É longe demais pra ir nadando."
+  },
+  {
+   "i": 33,
+   "n": 139,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 34,
+   "n": 140,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 35,
+   "n": 141,
+   "som": "",
+   "en": "Vertibird plans... I don’t see why you would need to know that. I suggest you talk to maintenance next door.",
+   "pt": "Plantas do vertibird... não vejo por que você precisaria saber disso. Sugiro falar com o pessoal da manutenção, aqui do lado."
+  },
+  {
+   "i": 36,
+   "n": 142,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 37,
+   "n": 143,
+   "som": "",
+   "en": "Got it.",
+   "pt": "Entendi."
+  },
+  {
+   "i": 38,
+   "n": 153,
+   "som": "",
+   "en": "Are you nuts, walking around here out of uniform? Get suited up!",
+   "pt": "Perdeu o juízo de andar por aqui sem uniforme? Vai se fardar!"
+  },
+  {
+   "i": 39,
+   "n": 154,
+   "som": "",
+   "en": "If the sergeant catches you out of uniform, he’ll hand you your ass.",
+   "pt": "Se o sargento te pegar sem uniforme, vai arrancar o teu couro."
+  },
+  {
+   "i": 40,
+   "n": 155,
+   "som": "",
+   "en": "Why are you out of uniform? ",
+   "pt": "Por que você está sem uniforme? "
+  },
+  {
+   "i": 41,
+   "n": 156,
+   "som": "",
+   "en": "Holy shit! We’re being invaded! Alert!",
+   "pt": "Puta merda! Estamos sendo invadidos! Alerta!"
+  },
+  {
+   "i": 42,
+   "n": 157,
+   "som": "",
+   "en": "Intruders! Call the guard!",
+   "pt": "Intrusos! Chamem a guarda!"
+  },
+  {
+   "i": 43,
+   "n": 158,
+   "som": "",
+   "en": "Guard! Intruders in the comm center!",
+   "pt": "Guarda! Intrusos no centro de comunicações!"
+  },
+  {
+   "i": 44,
+   "n": 159,
+   "som": "",
+   "en": "What’s up? Are we under attack?",
+   "pt": "O que houve? Estamos sendo atacados?"
+  },
+  {
+   "i": 45,
+   "n": 160,
+   "som": "",
+   "en": "Why the alert? What’s happening?",
+   "pt": "Por que o alerta? O que está acontecendo?"
+  },
+  {
+   "i": 46,
+   "n": 161,
+   "som": "",
+   "en": "What the hell’s going on?",
+   "pt": "Que diabos está acontecendo?"
+  },
+  {
+   "i": 47,
+   "n": 162,
+   "som": "",
+   "en": "I’m just a tech! Don’t shoot me!",
+   "pt": "Sou só um técnico! Não atire em mim!"
+  },
+  {
+   "i": 48,
+   "n": 163,
+   "som": "",
+   "en": "I didn’t sign up for combat, just tech training!",
+   "pt": "Não me alistei pra combate, só pra treinamento técnico!"
+  },
+  {
+   "i": 49,
+   "n": 164,
+   "som": "",
+   "en": "This is a lab coat, not armor! I’m outta here!",
+   "pt": "Isto é um jaleco, não uma armadura! Tô caindo fora!"
+  }
+ ]
+}

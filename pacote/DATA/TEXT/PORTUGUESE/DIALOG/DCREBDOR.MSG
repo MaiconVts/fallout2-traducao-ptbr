@@ -1,0 +1,51 @@
+#0. Look
+{100}{}{Você vê um guarda.}
+{101}{}{Você vê um guarda do Bar e Cassino da Becky.}
+{150}{}{Ele parece estar de olho nesta porta.}
+
+#1. CF: Hostile
+{200}{}{Você não vai se safar tão fácil.}
+
+#2. CF: Generic
+{210}{}{Aqui é o quarto da Rebecca. Ninguém pode entrar.}
+{211}{}{Espero que esteja se divertindo.}
+{212}{}{Está procurando a Becky? Ela está bem ali.}
+{213}{}{Oi.}
+{214}{}{Aproveite as mesas.}
+{215}{}{A Becky tem a bebida mais barata da cidade.}
+
+#3. Self Initiated: Door tampered with
+{230}{}{Sai de perto disso agora mesmo.}
+{231}{}{Não toque nisso de novo.}
+{232}{}{Afaste-se!}
+{233}{}{Deixa isso aí.}
+{234}{}{O que você pensa que está fazendo?}
+
+#4. Self Initiated: Door opened
+{240}{}{Pega ladrão!}
+
+#5. Self Initiated: Caught Stealing.
+{250}{}{A gente não tolera isso aqui.}
+
+# left post message
+{300}{}{Benzinho, topa alguma coisa depois do serviço?}
+{301}{}{Está um arraso, como sempre.}
+{302}{}{Você sabe mesmo comandar a mesa, benzinho.}
+{303}{}{Ei, docinho, pode pegar os dados de novo? Adoro o jeito como você se mexe.}
+{304}{}{Ei. Como vai, doçura?}
+{305}{}{Então... eu e você... depois do serviço?}
+{306}{}{A Becky pode me dar folga amanhã, se você tiver... tempo.}
+{307}{}{Já te falei que seus olhos são lindos?}
+
+# leaving message
+{350}{}{Você está me ignorando de novo. Esse jogo dá pra dois.}
+{351}{}{O quê? Ainda está com raiva de mim?}
+{352}{}{Você está, hã, fazendo um bom trabalho... continue com o seu serviço...}
+{353}{}{O quê? Me ignorando de novo?}
+{354}{}{Você está ocupada... Eu entendo. A gente conversa depois.}
+{355}{}{Cara, você sabe mesmo se fazer de difícil.}
+{356}{}{Então eu... hã, falo com você depois.}
+{357}{}{Foi bom falar com você também... Vou voltando pra lá, então.}
+
+# door open
+{375}{}{Ah, merda...}

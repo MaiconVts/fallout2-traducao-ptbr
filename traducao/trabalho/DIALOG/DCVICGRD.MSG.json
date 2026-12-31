@@ -1,0 +1,824 @@
+{
+ "arquivo": "DIALOG/DCVICGRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a slaver.",
+   "pt": "Você vê um escravagista."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "He seems to be paying close attention to the door next to him.",
+   "pt": "Ele parece estar bem atento à porta ao lado dele."
+  },
+  {
+   "i": 2,
+   "n": 200,
+   "som": "",
+   "en": "Hey! Hands off.",
+   "pt": "Ei! Tira a mão."
+  },
+  {
+   "i": 3,
+   "n": 201,
+   "som": "",
+   "en": "That's it!",
+   "pt": "Agora chega!"
+  },
+  {
+   "i": 4,
+   "n": 210,
+   "som": "",
+   "en": "Problems?",
+   "pt": "Algum problema?"
+  },
+  {
+   "i": 5,
+   "n": 211,
+   "som": "",
+   "en": "Practicing?",
+   "pt": "Treinando?"
+  },
+  {
+   "i": 6,
+   "n": 212,
+   "som": "",
+   "en": "Hmmm.",
+   "pt": "Hmmm."
+  },
+  {
+   "i": 7,
+   "n": 220,
+   "som": "",
+   "en": "There you go.",
+   "pt": "Prontinho."
+  },
+  {
+   "i": 8,
+   "n": 230,
+   "som": "",
+   "en": "Hey, how's it going?",
+   "pt": "E aí, como vão as coisas?"
+  },
+  {
+   "i": 9,
+   "n": 231,
+   "som": "",
+   "en": "Hey, you joined up, huh? Cool. Hope we go on some runs together.",
+   "pt": "Ei, você entrou pro grupo, né? Massa. Tomara que a gente faça umas incursões junto."
+  },
+  {
+   "i": 10,
+   "n": 232,
+   "som": "",
+   "en": "So, what is it you want to talk about?",
+   "pt": "Então, sobre o que você quer falar?"
+  },
+  {
+   "i": 11,
+   "n": 233,
+   "som": "",
+   "en": "So, who's in there?",
+   "pt": "Então, quem está aí dentro?"
+  },
+  {
+   "i": 12,
+   "n": 234,
+   "som": "",
+   "en": "About Vic…",
+   "pt": "Sobre o Vic..."
+  },
+  {
+   "i": 13,
+   "n": 235,
+   "som": "",
+   "en": "Good, thanks.",
+   "pt": "Bem, valeu."
+  },
+  {
+   "i": 14,
+   "n": 236,
+   "som": "",
+   "en": "Got to go.",
+   "pt": "Tenho que ir."
+  },
+  {
+   "i": 15,
+   "n": 237,
+   "som": "",
+   "en": "Wuk?",
+   "pt": "Wuk?"
+  },
+  {
+   "i": 16,
+   "n": 238,
+   "som": "",
+   "en": "Meko veek?",
+   "pt": "Meko veek?"
+  },
+  {
+   "i": 17,
+   "n": 239,
+   "som": "",
+   "en": "Ugruk.",
+   "pt": "Ugruk."
+  },
+  {
+   "i": 18,
+   "n": 240,
+   "som": "",
+   "en": "Ruru!",
+   "pt": "Ruru!"
+  },
+  {
+   "i": 19,
+   "n": 250,
+   "som": "",
+   "en": "His name's Vic - some merchant that broke something of my boss's, or something like that. Not too sure.",
+   "pt": "O nome dele é Vic. Um comerciante que quebrou alguma coisa do meu chefe, ou algo assim. Sei lá."
+  },
+  {
+   "i": 20,
+   "n": 251,
+   "som": "",
+   "en": "His name's Vic - some merchant that broke something of the boss's, or something like that. Not too sure.",
+   "pt": "O nome dele é Vic. Um comerciante que quebrou alguma coisa do chefe, ou algo assim. Sei lá."
+  },
+  {
+   "i": 21,
+   "n": 252,
+   "som": "",
+   "en": "Oh, him? Yeah, some merchant. I think he broke something, but I'm not sure. Why? You know him?",
+   "pt": "Ah, ele? É, um comerciante aí. Acho que quebrou alguma coisa, mas não tenho certeza. Por quê? Você conhece ele?"
+  },
+  {
+   "i": 22,
+   "n": 253,
+   "som": "",
+   "en": "Oh, him? Yeah, some merchant. I think he broke something, but I'm not sure. Why? You know him?",
+   "pt": "Ah, ele? É, um comerciante aí. Acho que quebrou alguma coisa, mas não tenho certeza. Por quê? Você conhece ele?"
+  },
+  {
+   "i": 23,
+   "n": 254,
+   "som": "",
+   "en": "Yeah?",
+   "pt": "Que é?"
+  },
+  {
+   "i": 24,
+   "n": 255,
+   "som": "",
+   "en": "Why are you guarding him?",
+   "pt": "Por que você está vigiando ele?"
+  },
+  {
+   "i": 25,
+   "n": 256,
+   "som": "",
+   "en": "Who's your boss?",
+   "pt": "Quem é o seu chefe?"
+  },
+  {
+   "i": 26,
+   "n": 257,
+   "som": "",
+   "en": "Can I see him?",
+   "pt": "Posso ver ele?"
+  },
+  {
+   "i": 27,
+   "n": 258,
+   "som": "",
+   "en": "Well, I'm fairly skilled in repairing things. Maybe I could help?",
+   "pt": "Bom, tenho bastante prática em consertar coisas. Quem sabe eu posso ajudar?"
+  },
+  {
+   "i": 28,
+   "n": 259,
+   "som": "",
+   "en": "Well, I'm fairly skilled in the sciences, maybe I could help?",
+   "pt": "Bom, tenho bastante conhecimento de ciências, quem sabe eu posso ajudar?"
+  },
+  {
+   "i": 29,
+   "n": 260,
+   "som": "",
+   "en": "The door's locked. Could you open it?",
+   "pt": "A porta está trancada. Pode abrir?"
+  },
+  {
+   "i": 30,
+   "n": 261,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 31,
+   "n": 275,
+   "som": "",
+   "en": "Thanks for cash. I'm just letting you talk to him. No funny stuff. He can't leave that room without Metzger's okay.",
+   "pt": "Valeu pela grana. Só vou deixar você falar com ele. Sem gracinha. Ele não sai daquela sala sem o ok do Metzger."
+  },
+  {
+   "i": 32,
+   "n": 276,
+   "som": "",
+   "en": "Now, I'm just letting you talk to him, okay? No funny stuff. He can't leave that room without Metzger's okay.",
+   "pt": "Olha, só vou deixar você falar com ele, tá? Sem gracinha. Ele não sai daquela sala sem o ok do Metzger."
+  },
+  {
+   "i": 33,
+   "n": 277,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 34,
+   "n": 285,
+   "som": "",
+   "en": "To be sure no one bugs him while he works on something for the boss, but mainly to be sure he doesn't run off.",
+   "pt": "Pra ninguém encher o saco dele enquanto ele faz um serviço pro chefe, mas principalmente pra ele não fugir."
+  },
+  {
+   "i": 35,
+   "n": 286,
+   "som": "",
+   "en": "Just to be sure he doesn't run off, I guess. He fixed that radio somehow.",
+   "pt": "Só pra garantir que ele não fuja, acho. Ele deu um jeito de consertar aquele rádio."
+  },
+  {
+   "i": 36,
+   "n": 287,
+   "som": "",
+   "en": "Who's your boss?",
+   "pt": "Quem é o seu chefe?"
+  },
+  {
+   "i": 37,
+   "n": 288,
+   "som": "",
+   "en": "Can I see him?",
+   "pt": "Posso ver ele?"
+  },
+  {
+   "i": 38,
+   "n": 289,
+   "som": "",
+   "en": "Can I see him?",
+   "pt": "Posso ver ele?"
+  },
+  {
+   "i": 39,
+   "n": 290,
+   "som": "",
+   "en": "Okay thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 40,
+   "n": 295,
+   "som": "",
+   "en": "Oh, sure. I didn't mean you could see him, now that you're a slaver and all.",
+   "pt": "Ah, claro. Não foi isso que eu quis dizer, pode ver, agora que você é escravagista e tal."
+  },
+  {
+   "i": 41,
+   "n": 296,
+   "som": "",
+   "en": "Oh, sure. I guess so. He's not busy and he's not going anywhere, so no harm I guess.",
+   "pt": "Ah, claro. Acho que sim. Ele não está ocupado e não vai a lugar nenhum, então mal não faz."
+  },
+  {
+   "i": 42,
+   "n": 297,
+   "som": "",
+   "en": "Well, could you open the door then?",
+   "pt": "Bom, então pode abrir a porta?"
+  },
+  {
+   "i": 43,
+   "n": 298,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 44,
+   "n": 305,
+   "som": "",
+   "en": "Of course. I didn't know you wanted to talk to him right now, sorry. I just thought you were curious or something.",
+   "pt": "Claro. Não sabia que você queria falar com ele agora, foi mal. Achei que era só curiosidade ou coisa assim."
+  },
+  {
+   "i": 45,
+   "n": 306,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 46,
+   "n": 310,
+   "som": "",
+   "en": "Huh? You just in the habit of walking around into places you don't know? This is the Slaver's Guild.",
+   "pt": "Hã? Você tem o costume de sair entrando em lugar que não conhece? Isto aqui é a Guilda dos Escravagistas."
+  },
+  {
+   "i": 47,
+   "n": 311,
+   "som": "",
+   "en": "Oh, so that would make your boss's name…",
+   "pt": "Ah, então o nome do seu chefe deve ser..."
+  },
+  {
+   "i": 48,
+   "n": 312,
+   "som": "",
+   "en": "Oh, that's where I am? I though I was in Kansas.",
+   "pt": "Ah, é aqui que eu estou? Achei que estava no Kansas."
+  },
+  {
+   "i": 49,
+   "n": 313,
+   "som": "",
+   "en": "Okay, thanks.",
+   "pt": "Certo, valeu."
+  },
+  {
+   "i": 50,
+   "n": 320,
+   "som": "",
+   "en": "Where? No, never heard of it. This is the Den. Not sure about that place, but I don't get out much. Sorry.",
+   "pt": "Onde? Não, nunca ouvi falar. Aqui é o Den. Não sei desse lugar aí, mas eu não saio muito. Foi mal."
+  },
+  {
+   "i": 51,
+   "n": 321,
+   "som": "",
+   "en": "Moron.",
+   "pt": "Mané."
+  },
+  {
+   "i": 52,
+   "n": 322,
+   "som": "",
+   "en": "Uh, okay. Thanks.",
+   "pt": "Ahn, certo. Valeu."
+  },
+  {
+   "i": 53,
+   "n": 330,
+   "som": "",
+   "en": "Damn, man. Metzger's the slaver master. He runs things around here.",
+   "pt": "Porra, cara. O Metzger é o mestre dos escravagistas. Ele manda em tudo por aqui."
+  },
+  {
+   "i": 54,
+   "n": 331,
+   "som": "",
+   "en": "Damn, lady. This is the last place a lady like you would want to be. Metzger's the slaver master.",
+   "pt": "Porra, dona. Este é o último lugar onde uma dama como você ia querer estar. O Metzger é o mestre dos escravagistas."
+  },
+  {
+   "i": 55,
+   "n": 332,
+   "som": "",
+   "en": "Oh, where's his office?",
+   "pt": "Ah, onde fica o escritório dele?"
+  },
+  {
+   "i": 56,
+   "n": 333,
+   "som": "",
+   "en": "Okay, bye.",
+   "pt": "Certo, tchau."
+  },
+  {
+   "i": 57,
+   "n": 340,
+   "som": "",
+   "en": "Right through the back door there.",
+   "pt": "Logo ali, pela porta dos fundos."
+  },
+  {
+   "i": 58,
+   "n": 341,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 59,
+   "n": 350,
+   "som": "",
+   "en": "Sorry, I don't understand.",
+   "pt": "Desculpa, não entendi."
+  },
+  {
+   "i": 60,
+   "n": 351,
+   "som": "",
+   "en": "Hmph.",
+   "pt": "Hmpf."
+  },
+  {
+   "i": 61,
+   "n": 360,
+   "som": "",
+   "en": "Sorry, Vic doesn't get visitors.",
+   "pt": "Foi mal, o Vic não recebe visita."
+  },
+  {
+   "i": 62,
+   "n": 361,
+   "som": "",
+   "en": "Yeah, that's Vic.",
+   "pt": "É, aquele é o Vic."
+  },
+  {
+   "i": 63,
+   "n": 362,
+   "som": "",
+   "en": "Seve?",
+   "pt": "Seve?"
+  },
+  {
+   "i": 64,
+   "n": 363,
+   "som": "",
+   "en": "Surek?",
+   "pt": "Surek?"
+  },
+  {
+   "i": 65,
+   "n": 364,
+   "som": "",
+   "en": "Gaw.",
+   "pt": "Gaw."
+  },
+  {
+   "i": 66,
+   "n": 370,
+   "som": "",
+   "en": "Sure, you can see him.",
+   "pt": "Claro, pode ver ele."
+  },
+  {
+   "i": 67,
+   "n": 371,
+   "som": "",
+   "en": "Sure, you can see him. Let me unlock that for you.",
+   "pt": "Claro, pode ver ele. Deixa eu destrancar pra você."
+  },
+  {
+   "i": 68,
+   "n": 372,
+   "som": "",
+   "en": "Tank.",
+   "pt": "Tank."
+  },
+  {
+   "i": 69,
+   "n": 380,
+   "som": "",
+   "en": "Oh really? I'm sure the boss would appreciate it. Just as long as he stays put. We don't want him running off again.",
+   "pt": "Ah, é? Com certeza o chefe ia agradecer. Contanto que ele fique paradinho. A gente não quer ele fugindo de novo."
+  },
+  {
+   "i": 70,
+   "n": 381,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 71,
+   "n": 390,
+   "som": "",
+   "en": "No, sorry. He's busy working on something for the boss.",
+   "pt": "Não, foi mal. Ele está ocupado fazendo um serviço pro chefe."
+  },
+  {
+   "i": 72,
+   "n": 391,
+   "som": "",
+   "en": "Sorry, can't do that. Direct orders from the boss.",
+   "pt": "Foi mal, não posso. Ordem direta do chefe."
+  },
+  {
+   "i": 73,
+   "n": 392,
+   "som": "",
+   "en": "Well, you got my money?",
+   "pt": "E aí, trouxe a minha grana?"
+  },
+  {
+   "i": 74,
+   "n": 393,
+   "som": "",
+   "en": "I just need to ask him a few questions.",
+   "pt": "Só preciso fazer umas perguntas pra ele."
+  },
+  {
+   "i": 75,
+   "n": 394,
+   "som": "",
+   "en": "Oh, come on. Just let me talk to him real quick.",
+   "pt": "Ah, qual é. Só deixa eu falar com ele rapidinho."
+  },
+  {
+   "i": 76,
+   "n": 395,
+   "som": "",
+   "en": "Yes. Here.",
+   "pt": "Trouxe. Toma."
+  },
+  {
+   "i": 77,
+   "n": 396,
+   "som": "",
+   "en": "No. I'll come back.",
+   "pt": "Não. Volto depois."
+  },
+  {
+   "i": 78,
+   "n": 397,
+   "som": "",
+   "en": "Who's your boss?",
+   "pt": "Quem é o seu chefe?"
+  },
+  {
+   "i": 79,
+   "n": 398,
+   "som": "",
+   "en": "Nevermind. Bye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 80,
+   "n": 410,
+   "som": "",
+   "en": "Stop bothering me. Go talk to Metzger. He's the boss.",
+   "pt": "Para de me encher. Vai falar com o Metzger. Ele é o chefe."
+  },
+  {
+   "i": 81,
+   "n": 411,
+   "som": "",
+   "en": "Leave me alone! What's your problem?",
+   "pt": "Me deixa em paz! Qual é o seu problema?"
+  },
+  {
+   "i": 82,
+   "n": 412,
+   "som": "",
+   "en": "I said talk to Metzger!",
+   "pt": "Eu falei pra falar com o Metzger!"
+  },
+  {
+   "i": 83,
+   "n": 413,
+   "som": "",
+   "en": "Okay, fine! You can talk to him, but that's it! He's not stepping a foot outside that room. Got it? Now beat it!",
+   "pt": "Tá, beleza! Pode falar com ele, mas é só isso! Ele não põe o pé pra fora daquela sala. Entendeu? Agora some daqui!"
+  },
+  {
+   "i": 84,
+   "n": 414,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 85,
+   "n": 415,
+   "som": "",
+   "en": "Thanks!",
+   "pt": "Valeu!"
+  },
+  {
+   "i": 86,
+   "n": 430,
+   "som": "",
+   "en": "Yeah, talk to Metzger. I'm sure he has some work available. I think he said he needed another man.",
+   "pt": "É, fala com o Metzger. Com certeza ele tem algum serviço. Acho que ele disse que precisava de mais um homem."
+  },
+  {
+   "i": 87,
+   "n": 431,
+   "som": "",
+   "en": "Yeah, talk to Metzger. I'm sure he has some work available. He said he needed another man… but I'm sure you'll do.",
+   "pt": "É, fala com o Metzger. Com certeza ele tem algum serviço. Ele disse que precisava de mais um homem... mas com certeza você serve."
+  },
+  {
+   "i": 88,
+   "n": 432,
+   "som": "",
+   "en": "Talk to Metzger.",
+   "pt": "Fala com o Metzger."
+  },
+  {
+   "i": 89,
+   "n": 433,
+   "som": "",
+   "en": "Ruru?",
+   "pt": "Ruru?"
+  },
+  {
+   "i": 90,
+   "n": 434,
+   "som": "",
+   "en": "Uh?",
+   "pt": "Ahn?"
+  },
+  {
+   "i": 91,
+   "n": 435,
+   "som": "",
+   "en": "Oh.",
+   "pt": "Ah."
+  },
+  {
+   "i": 92,
+   "n": 450,
+   "som": "",
+   "en": "Get him, guys.",
+   "pt": "Peguem ele, rapazes."
+  },
+  {
+   "i": 93,
+   "n": 451,
+   "som": "",
+   "en": "Get her, guys.",
+   "pt": "Peguem ela, rapazes."
+  },
+  {
+   "i": 94,
+   "n": 460,
+   "som": "",
+   "en": "He's busy.",
+   "pt": "Ele está ocupado."
+  },
+  {
+   "i": 95,
+   "n": 461,
+   "som": "",
+   "en": "Please, he won't leave the room. I promise.",
+   "pt": "Por favor, ele não vai sair da sala. Prometo."
+  },
+  {
+   "i": 96,
+   "n": 462,
+   "som": "",
+   "en": "Can't we work something out - financially maybe?",
+   "pt": "Será que a gente não se acerta... com dinheiro, quem sabe?"
+  },
+  {
+   "i": 97,
+   "n": 463,
+   "som": "",
+   "en": "Okay, bye.",
+   "pt": "Certo, tchau."
+  },
+  {
+   "i": 98,
+   "n": 470,
+   "som": "",
+   "en": "Well, uh… I don't know. I guess it wouldn't hurt just for you to talk to him. $300 and I'll let you in.",
+   "pt": "Bom, ahn... Sei lá. Acho que não faz mal só você falar com ele. $300 e eu deixo entrar."
+  },
+  {
+   "i": 99,
+   "n": 471,
+   "som": "",
+   "en": "You're nuts. That's too much!",
+   "pt": "Tá doido. É caro demais!"
+  },
+  {
+   "i": 100,
+   "n": 472,
+   "som": "",
+   "en": "Screw you, buddy!",
+   "pt": "Vai se ferrar, camarada!"
+  },
+  {
+   "i": 101,
+   "n": 473,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 102,
+   "n": 474,
+   "som": "",
+   "en": "Sorry, can't afford that.",
+   "pt": "Foi mal, não tenho essa grana."
+  },
+  {
+   "i": 103,
+   "n": 480,
+   "som": "",
+   "en": "Fine, see if I care.",
+   "pt": "Beleza, tô nem aí."
+  },
+  {
+   "i": 104,
+   "n": 481,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 105,
+   "n": 482,
+   "som": "",
+   "en": "Fine.",
+   "pt": "Beleza."
+  },
+  {
+   "i": 106,
+   "n": 490,
+   "som": "",
+   "en": "No, sorry.",
+   "pt": "Não, foi mal."
+  },
+  {
+   "i": 107,
+   "n": 491,
+   "som": "",
+   "en": "I said no. Now beat it. You've got to talk to Metzger",
+   "pt": "Eu disse não. Agora some. Você tem que falar com o Metzger."
+  },
+  {
+   "i": 108,
+   "n": 492,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Certo."
+  },
+  {
+   "i": 109,
+   "n": 500,
+   "som": "",
+   "en": "To bad you didn't join us.",
+   "pt": "Pena que você não entrou pro grupo."
+  },
+  {
+   "i": 110,
+   "n": 501,
+   "som": "",
+   "en": "You should join the guild.",
+   "pt": "Você devia entrar pra guilda."
+  },
+  {
+   "i": 111,
+   "n": 502,
+   "som": "",
+   "en": "Just doing that guard thing.",
+   "pt": "Só fazendo meu papel de guarda."
+  },
+  {
+   "i": 112,
+   "n": 503,
+   "som": "",
+   "en": "Hope Vic works out for you.",
+   "pt": "Tomara que o Vic te renda alguma coisa."
+  },
+  {
+   "i": 113,
+   "n": 504,
+   "som": "",
+   "en": "Vic better be working hard for ya.",
+   "pt": "Melhor o Vic estar dando duro pra você."
+  },
+  {
+   "i": 114,
+   "n": 505,
+   "som": "",
+   "en": "Maybe I'll catch you on a run.",
+   "pt": "Quem sabe a gente se cruza numa incursão."
+  },
+  {
+   "i": 115,
+   "n": 506,
+   "som": "",
+   "en": "How's it going?",
+   "pt": "Como vão as coisas?"
+  },
+  {
+   "i": 116,
+   "n": 507,
+   "som": "",
+   "en": "Hi, again.",
+   "pt": "Oi de novo."
+  }
+ ]
+}

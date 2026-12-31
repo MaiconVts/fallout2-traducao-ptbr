@@ -1,0 +1,677 @@
+{
+ "arquivo": "DIALOG/CCMASTER.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Big surprise —- it looks like a guy in power armor.",
+   "pt": "Que surpresa -- parece um cara de armadura potente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Yep, it’s still a guy in power armor.",
+   "pt": "Pois é, continua sendo um cara de armadura potente."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "He’s got some kind of insignia on his chest that different from any of the others you’ve seen\r\n around here. ",
+   "pt": "Ele tem no peito uma insígnia diferente de todas as que você viu por aqui. "
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "<Skzzzt-spork> -the armory!",
+   "pt": "<Skzzzt-spork> -o arsenal!"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What the- <zzzzaaark!>>",
+   "pt": "Mas que- <zzzzaaark!>>"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "(So, Sarge sent you. Something about needing power armor.  Well, all I got is one in for\r\n maintainence. Might have a few problems still, so take it easy. Just sign here.)",
+   "pt": "(Então o Sargento mandou você. Algo sobre precisar de armadura potente. Bom, só tenho uma, que está na manutenção. Talvez ainda tenha uns probleminhas, então vai com calma. É só assinar aqui.)"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Uh… Could you repeat that?",
+   "pt": "Hã... Pode repetir?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I think there’s something wrong with your suit.",
+   "pt": "Acho que tem alguma coisa errada com o seu traje."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sure, I’ll do that.",
+   "pt": "Claro, faço isso."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "No way. Forget it.",
+   "pt": "Nem pensar. Esquece."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "You the guy Arch radioed about?",
+   "pt": "É você de quem o Arch avisou pelo rádio?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Are you sure you’re not the guy?",
+   "pt": "Tem certeza de que não é você?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Who are you? What are you doing here?",
+   "pt": "Quem é você? O que está fazendo aqui?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Uh… I’m new here?",
+   "pt": "Hã... Acabei de chegar aqui?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Peek-a-boo!",
+   "pt": "Achou!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Who are you? What are you doing here?",
+   "pt": "Quem é você? O que está fazendo aqui?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What?",
+   "pt": "O quê?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Uh… I’m new here?",
+   "pt": "Hã... Acabei de chegar aqui?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Peek-a-boo!",
+   "pt": "Achou!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What do you mean? This suit’s working fine! You gonna sign the papers or not?",
+   "pt": "Como assim? Este traje está funcionando muito bem! Vai assinar os papéis ou não?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "I’m not understanding a word of this.",
+   "pt": "Não estou entendendo uma palavra disso."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Your speaker’s broken.",
+   "pt": "Seu alto-falante está quebrado."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Sure, whatever.",
+   "pt": "Claro, tanto faz."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "To hell with this!",
+   "pt": "Que se dane!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "(What, are you deaf? I said I got a suit; just sign here.)",
+   "pt": "(O quê, não está ouvindo? Eu disse que tenho um traje; é só assinar aqui.)"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Clown, are you? Well, I don’t need this. You explain to Sarge why you don’t have a uniform!",
+   "pt": "Quer fazer graça, é? Pois eu não preciso disso. Explique ao Sargento por que você não tem uniforme!"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Okay, fine. I’ll do it.",
+   "pt": "Tá, beleza. Eu assino."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Just forget it, okay?",
+   "pt": "Deixa pra lá, tá?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Your speaker’s not broken. I can hear you just fine. Just sign the papers and we can get this\r\n done.",
+   "pt": "Seu alto-falante não está quebrado. Estou ouvindo muito bem. É só assinar os papéis pra gente resolver isso."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Fine, I give up!",
+   "pt": "Beleza, desisto!"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You want me to what? I’m not that kind of person!",
+   "pt": "Você quer que eu faça o quê? Não sou esse tipo de pessoa!"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Okay, what’s your name?",
+   "pt": "Tá, qual é o seu nome?"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "[Player name]",
+   "pt": "[Nome do jogador]"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Pisces?",
+   "pt": "Peixes?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I want the power armor.",
+   "pt": "Eu quero a armadura potente."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Swordfish.",
+   "pt": "Peixe-espada."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Right. Unit?",
+   "pt": "Certo. Unidade?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Arroyo.",
+   "pt": "Arroyo."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I got better.",
+   "pt": "Já melhorei."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "42.",
+   "pt": "42."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "That with an S or a C?",
+   "pt": "É com S ou com C?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I don’t know.",
+   "pt": "Não sei."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "You’ll get the damn armor when I’m good and ready! Now, answer the question.",
+   "pt": "Você vai ganhar a porra da armadura quando eu quiser! Agora responda à pergunta."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "[Player name]",
+   "pt": "[Nome do jogador]"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Pisces?",
+   "pt": "Peixes?"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Swordfish.",
+   "pt": "Peixe-espada."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Arroy— Wait a minute! We just hit that place. You’re a damn tribal! Guards!",
+   "pt": "Arroy... Espera um pouco! A gente acabou de atacar esse lugar. Você é da tribo! Guardas!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Look, clown, don’t be making trouble or I’ll have your insubordinate ass up on report. Just\r\n answer the question. ",
+   "pt": "Olha, quer fazer graça, não arrume encrenca, ou eu boto essa sua bunda insubordinada no relatório. Responda à pergunta. "
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Arroyo.",
+   "pt": "Arroyo."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "42.",
+   "pt": "42."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "That’s it! Get your ass over to your sergeant. I’m sending you up on charges. Dismissed.",
+   "pt": "Chega! Leve essa bunda pro seu sargento. Vou abrir um processo contra você. Dispensado."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "The 42nd, eh? Good unit. Okay. Here’s your gear. Dismissed, soldier.",
+   "pt": "O 42º, é? Boa unidade. Certo. Aqui está o seu equipamento. Dispensado, soldado."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "What are you, deaf? Are you the guy or not?",
+   "pt": "Não está ouvindo? É você ou não é?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Like a fish in water.",
+   "pt": "Como peixe na água."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Not.",
+   "pt": "Não."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Okay, let’s make this quick. Take that off and I’ll give you a new suit.",
+   "pt": "Tá, vamos rápido com isso. Tira essa aí que eu te dou um traje novo."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "You’re nothing but static.",
+   "pt": "Você só faz chiado."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "You’re gonna off me? I don’t think so!",
+   "pt": "Vai me apagar? Acho que não!"
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Oh, well never mind.",
+   "pt": "Ah, então deixa pra lá."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "The power armor. Give me the power armor, you moron.",
+   "pt": "A armadura potente. Me dá a armadura potente, seu imbecil."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "I already made the deal. I’m not giving you any more.",
+   "pt": "Já fiz o trato. Não vou te dar mais nada."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "You bet I got something for you, you bastard.",
+   "pt": "Pode apostar que tenho uma coisa pra você, seu desgraçado."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Okay, here’s the suit. Now get out of here.",
+   "pt": "Tá, aqui está o traje. Agora cai fora."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "You moron; you don’t have the suit. Get out of here!",
+   "pt": "Sua anta; você não tem o traje. Cai fora!"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "What the hell are you talking about? Give me the suit.",
+   "pt": "De que diabos você está falando? Me dá o traje."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "All right, already!",
+   "pt": "Tá bom, já chega!"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Screw this!",
+   "pt": "Que se foda!"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Right, J. Okay, Unit?",
+   "pt": "Certo, J. Beleza, unidade?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Arroyo.",
+   "pt": "Arroyo."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "Nope.",
+   "pt": "Não."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "I got better.",
+   "pt": "Já melhorei."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "42.",
+   "pt": "42."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "You deaf? Who are you?",
+   "pt": "Não está ouvindo? Quem é você?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "I’m the new guy?",
+   "pt": "Sou gente nova?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "Nope, never heard of ‘em.",
+   "pt": "Não, nunca ouvi falar."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "New guy, eh? Suppose you want your issue. Why don’t anybody ever tell me these things? What’s\r\n your name?",
+   "pt": "Gente nova, é? Vai querer o seu fardamento, imagino. Por que ninguém nunca me avisa essas coisas? Qual é o seu nome?"
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Huh? You ain’t nothing but static.",
+   "pt": "Hã? Você só faz chiado."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "[Player name]",
+   "pt": "[Nome do jogador]"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Not if I shoot first!",
+   "pt": "Não se eu atirar primeiro!"
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Wait a minute -— you’re not one of us! GUARDS!",
+   "pt": "Espera um pouco -- você não é do nosso pessoal! GUARDAS!"
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Look soldier, I already gave you your gear, so get on out of here.",
+   "pt": "Olha, soldado, já te dei o seu equipamento, então cai fora daqui."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Droog?",
+   "pt": "Droog?"
+  }
+ ]
+}

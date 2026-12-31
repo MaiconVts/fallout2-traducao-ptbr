@@ -1,0 +1,285 @@
+{
+ "arquivo": "DIALOG/ECTRAPPR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a dirty, unshaven man.",
+   "pt": "Você vê um homem sujo e com a barba por fazer."
+  },
+  {
+   "i": 1,
+   "n": 200,
+   "som": "",
+   "en": "You see a dirty, haggard woman.",
+   "pt": "Você vê uma mulher suja e de aspecto acabado."
+  },
+  {
+   "i": 2,
+   "n": 101,
+   "som": "",
+   "en": "Trapper.",
+   "pt": "Armadilheiro."
+  },
+  {
+   "i": 3,
+   "n": 102,
+   "som": "",
+   "en": "Best not get too close. Some of the critters in his clothes might be looking for a cleaner\r\n home.",
+   "pt": "Melhor não chegar muito perto. Uns bichinhos da roupa dele podem estar procurando um lar mais limpo."
+  },
+  {
+   "i": 4,
+   "n": 103,
+   "som": "",
+   "en": "Howdy. Don't come across people too often out here in trapper country. Whatcha want?",
+   "pt": "Opa. Não é sempre que se topa com gente aqui nas terras de caça. Que que cê quer?"
+  },
+  {
+   "i": 5,
+   "n": 104,
+   "som": "",
+   "en": "Do you have any gecko pelts for sale?",
+   "pt": "Você tem pele de lagartixa pra vender?"
+  },
+  {
+   "i": 6,
+   "n": 105,
+   "som": "",
+   "en": "Just passing through.",
+   "pt": "Só de passagem."
+  },
+  {
+   "i": 7,
+   "n": 106,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 8,
+   "n": 107,
+   "som": "",
+   "en": "Well, I reckon I might be able to sell ya my pelts. It'll save me the trouble of going into\r\n town.",
+   "pt": "Bom, acho que posso vender as minhas peles. Me poupa o trabalho de ir até a cidade."
+  },
+  {
+   "i": 9,
+   "n": 108,
+   "som": "",
+   "en": "What do you have?",
+   "pt": "O que você tem?"
+  },
+  {
+   "i": 10,
+   "n": 109,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 11,
+   "n": 110,
+   "som": "",
+   "en": "Ug.",
+   "pt": "Ug."
+  },
+  {
+   "i": 12,
+   "n": 111,
+   "som": "",
+   "en": "Here's what I got:",
+   "pt": "Olha o que eu tenho:"
+  },
+  {
+   "i": 13,
+   "n": 112,
+   "som": "",
+   "en": "regular gecko pelts.",
+   "pt": "peles de lagartixa comuns."
+  },
+  {
+   "i": 14,
+   "n": 113,
+   "som": "",
+   "en": "golden gecko pelts.",
+   "pt": "peles de lagartixa douradas."
+  },
+  {
+   "i": 15,
+   "n": 114,
+   "som": "",
+   "en": "I'll take all you got.",
+   "pt": "Vou levar tudo o que você tiver."
+  },
+  {
+   "i": 16,
+   "n": 115,
+   "som": "",
+   "en": "Maybe next time. Bye.",
+   "pt": "Quem sabe na próxima. Tchau."
+  },
+  {
+   "i": 17,
+   "n": 116,
+   "som": "",
+   "en": "Nice doing business with ya. See you around.",
+   "pt": "Foi bom fazer negócio. A gente se vê."
+  },
+  {
+   "i": 18,
+   "n": 117,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 19,
+   "n": 118,
+   "som": "",
+   "en": "Seems you're short on cash. How about you give me five minutes with yer woman. I'll make it\r\n worth your while.",
+   "pt": "Parece que você tá com pouco dinheiro. Que tal me dar cinco minutinhos com a sua mulher? Faço valer a pena."
+  },
+  {
+   "i": 20,
+   "n": 119,
+   "som": "",
+   "en": "Seems you're short on cash. How bout give'n me 5 minutes with yer man. You know what I mean. I can give you pelts in trade.",
+   "pt": "Parece que você tá com pouco dinheiro. Que tal me dar 5 minutinhos com o seu homem? Cê sabe do que tô falando. Posso pagar em pele."
+  },
+  {
+   "i": 21,
+   "n": 120,
+   "som": "",
+   "en": "Seems you're short on cash. Tell you what, I've been in these woods for a LONG time, if you\r\n catch my drift. I'll make it worth your while.",
+   "pt": "Parece que você tá com pouco dinheiro. Vou te dizer, faz MUITO tempo que tô metido nesses matos, se é que me entende. Faço valer a pena."
+  },
+  {
+   "i": 22,
+   "n": 121,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 23,
+   "n": 122,
+   "som": "",
+   "en": "Not a chance. Bye.",
+   "pt": "Nem pensar. Tchau."
+  },
+  {
+   "i": 24,
+   "n": 123,
+   "som": "",
+   "en": "[Miria will forgive you...eventually. But on the positive side, the trapper gave you some\r\n pelts.]",
+   "pt": "[Miria vai te perdoar... um dia. Mas, pelo lado bom, o armadilheiro te deu umas peles.]"
+  },
+  {
+   "i": 25,
+   "n": 124,
+   "som": "",
+   "en": "[Davin seems no worse for wear after the experience.]",
+   "pt": "[Davin não parece ter ficado pior depois da experiência.]"
+  },
+  {
+   "i": 26,
+   "n": 125,
+   "som": "",
+   "en": "[You feel dirty in more than one sense of the word - but you got some gecko pelts.]",
+   "pt": "[Você sente sujeira em mais de um sentido... mas conseguiu umas peles de lagartixa.]"
+  },
+  {
+   "i": 27,
+   "n": 126,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 28,
+   "n": 127,
+   "som": "",
+   "en": "[He holds up his right hand and says] How. Me mighty trapper. Hunt big geckos. Me no mean\r\n trespass on your land. Leave peacefully. [He hands you a gecko pelt as a gift.]",
+   "pt": "[Ele levanta a mão direita e diz] Hau. Mim grande caçador. Caçar lagartixa grande. Mim não querer invadir sua terra. Ir em paz. [Ele lhe dá uma pele de lagartixa de presente.]"
+  },
+  {
+   "i": 29,
+   "n": 128,
+   "som": "",
+   "en": "[END]",
+   "pt": "[FIM]"
+  },
+  {
+   "i": 30,
+   "n": 129,
+   "som": "",
+   "en": "I've got no more business with you.",
+   "pt": "Não tenho mais nada pra tratar com você."
+  },
+  {
+   "i": 31,
+   "n": 130,
+   "som": "",
+   "en": "Yellow bellied sapsucker!",
+   "pt": "Seu pica-pau cagão!"
+  },
+  {
+   "i": 32,
+   "n": 131,
+   "som": "",
+   "en": "This is my hunting territory. Leave!",
+   "pt": "Este é o meu território de caça. Fora!"
+  },
+  {
+   "i": 33,
+   "n": 132,
+   "som": "",
+   "en": "I'll skin you alive!",
+   "pt": "Vou te esfolar vivo!"
+  },
+  {
+   "i": 34,
+   "n": 133,
+   "som": "",
+   "en": "I'm gonna use your head as a trophy.",
+   "pt": "Vou usar a sua cabeça como troféu."
+  },
+  {
+   "i": 35,
+   "n": 134,
+   "som": "",
+   "en": "One regular gecko pelt: $",
+   "pt": "Uma pele de lagartixa comum: $"
+  },
+  {
+   "i": 36,
+   "n": 135,
+   "som": "",
+   "en": "One golden gecko pelt: $",
+   "pt": "Uma pele de lagartixa dourada: $"
+  },
+  {
+   "i": 37,
+   "n": 136,
+   "som": "",
+   "en": "OK, warden. You win.",
+   "pt": "Tá bom, guarda-florestal. Você venceu."
+  },
+  {
+   "i": 38,
+   "n": 137,
+   "som": "",
+   "en": "Lucky for you, I have to go check my traps.",
+   "pt": "Sorte sua que preciso ir olhar as minhas armadilhas."
+  },
+  {
+   "i": 39,
+   "n": 138,
+   "som": "",
+   "en": "I think I hear Mom callin' me.",
+   "pt": "Acho que tô ouvindo a minha mãe me chamar."
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "arquivo": "DIALOG/NCHELI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see several crates filled with chemicals.",
+   "pt": "Você vê várias caixas cheias de produtos químicos."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see several crates filled with chemicals. You can't identify the chemicals, but they have\r\n been packed *very* carefully.",
+   "pt": "Você vê várias caixas cheias de produtos químicos. Não dá para identificar quais são, mas foram embalados com *muito* cuidado."
+  },
+  {
+   "i": 2,
+   "n": 175,
+   "som": "",
+   "en": "You see a Vertibird.",
+   "pt": "Você vê um Vertibird."
+  },
+  {
+   "i": 3,
+   "n": 199,
+   "som": "",
+   "en": "You see a Vertibird...an advanced form of helicopter. Unfortunately, you have no idea how\r\n to operate it. ",
+   "pt": "Você vê um Vertibird... um tipo avançado de helicóptero. Infelizmente, você não faz ideia de como se opera. "
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "(These guys give me the creeps...)",
+   "pt": "(Esses caras me dão arrepios...)"
+  },
+  {
+   "i": 5,
+   "n": 0,
+   "som": "",
+   "en": "(Shut up. Here they come.)",
+   "pt": "(Cala a boca. Lá vêm eles.)"
+  },
+  {
+   "i": 6,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* Do you have the cargo we requested? *Zzzttt**",
+   "pt": "*Zztttt* Vocês têm a carga que solicitamos? *Zzzttt**"
+  },
+  {
+   "i": 7,
+   "n": 0,
+   "som": "",
+   "en": "Yes, the chemicals are all here. You can check them if you like.",
+   "pt": "Sim, os produtos químicos estão todos aqui. Podem conferir, se quiserem."
+  },
+  {
+   "i": 8,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* That will not be necessary. *Zzzttt**",
+   "pt": "*Zztttt* Isso não será necessário. *Zzzttt**"
+  },
+  {
+   "i": 9,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* You know what will happen if the chemicals do not meet the specifications we requested.\r\n *Zzzttt**",
+   "pt": "*Zztttt* Vocês sabem o que acontecerá se os produtos químicos não atenderem às especificações que solicitamos. *Zzzttt**"
+  },
+  {
+   "i": 10,
+   "n": 0,
+   "som": "",
+   "en": "Right, of course. Uh, and you brought the lightbringers...?",
+   "pt": "Certo, claro. Ahn, e vocês trouxeram os lança-luz...?"
+  },
+  {
+   "i": 11,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* The laser weapons are in our cargo bay. *Zzzttt**",
+   "pt": "*Zztttt* As armas laser estão no nosso compartimento de carga. *Zzzttt**"
+  },
+  {
+   "i": 12,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* To insure your cooperation, we will transmit the arming sequence for them once the\r\n chemicals are loaded. *Zzzttt**",
+   "pt": "*Zztttt* Para garantir sua cooperação, transmitiremos a sequência de ativação delas assim que os produtos forem carregados. *Zzzttt**"
+  },
+  {
+   "i": 13,
+   "n": 0,
+   "som": "",
+   "en": "Uh...well...all right then. Load her up, boys --",
+   "pt": "Ahn... bom... tudo bem então. Carreguem ela, rapazes --"
+  },
+  {
+   "i": 14,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* No. *Zzzttt**",
+   "pt": "*Zztttt* Não. *Zzzttt**"
+  },
+  {
+   "i": 15,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* We will load the cargo. *Zzzttt**",
+   "pt": "*Zztttt* Nós carregaremos a carga. *Zzzttt**"
+  },
+  {
+   "i": 16,
+   "n": 0,
+   "som": "",
+   "en": "Uh, right...right. Of course. Give them room, boys.",
+   "pt": "Ahn, certo... certo. Claro. Abram espaço pra eles, rapazes."
+  },
+  {
+   "i": 17,
+   "n": 0,
+   "som": "",
+   "en": "All right; we're good here. The rest of you guards...you, too, newbie...head back to Reno.\r\n We'll meet up with you.",
+   "pt": "Muito bem, aqui tá tudo certo. O resto dos guardas... e você aí que chegou agora, também... voltem pra Reno. A gente se encontra lá."
+  },
+  {
+   "i": 18,
+   "n": 250,
+   "som": "",
+   "en": "Look! Someone's been watching us!",
+   "pt": "Olha! Tem alguém espiando a gente!"
+  },
+  {
+   "i": 19,
+   "n": 0,
+   "som": "",
+   "en": "Kill them!",
+   "pt": "Matem!"
+  },
+  {
+   "i": 20,
+   "n": 0,
+   "som": "",
+   "en": "Looks like we got us a spy...!",
+   "pt": "Parece que tem gente espionando a gente...!"
+  },
+  {
+   "i": 21,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* Mission aborted. Cargo failsafe sequence engaged. *Zzzttt**",
+   "pt": "*Zztttt* Missão abortada. Sequência de segurança da carga acionada. *Zzzttt**"
+  },
+  {
+   "i": 22,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* Terminate hostiles, then return to base. *Zzzttt**",
+   "pt": "*Zztttt* Eliminar hostis e retornar à base. *Zzzttt**"
+  },
+  {
+   "i": 23,
+   "n": 300,
+   "som": "",
+   "en": "Don't get near those armored fellas. They'll carve you up.",
+   "pt": "Não chega perto desses caras de armadura. Eles te retalham."
+  },
+  {
+   "i": 24,
+   "n": 0,
+   "som": "",
+   "en": "Get back in position.",
+   "pt": "Volta pra sua posição."
+  },
+  {
+   "i": 25,
+   "n": 0,
+   "som": "",
+   "en": "Stop twitching...those armored guys don't like it much.",
+   "pt": "Para de se mexer... os caras de armadura não gostam muito disso."
+  },
+  {
+   "i": 26,
+   "n": 350,
+   "som": "",
+   "en": "Dammit! What are you doing, dipshit?!",
+   "pt": "Droga! O que cê tá fazendo, seu merda?!"
+  },
+  {
+   "i": 27,
+   "n": 0,
+   "som": "",
+   "en": "Get back to your post! What the hell are you do --?!",
+   "pt": "Volta pro seu posto! Que diabo cê tá faz --?!"
+  },
+  {
+   "i": 28,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* Mission aborted. Cargo failsafe sequence engaged. *Zzzttt**",
+   "pt": "*Zztttt* Missão abortada. Sequência de segurança da carga acionada. *Zzzttt**"
+  },
+  {
+   "i": 29,
+   "n": 0,
+   "som": "",
+   "en": "*Zztttt* Terminate hostiles, then return to base. *Zzzttt**",
+   "pt": "*Zztttt* Eliminar hostis e retornar à base. *Zzzttt**"
+  },
+  {
+   "i": 30,
+   "n": 400,
+   "som": "",
+   "en": "[Looks like there is a door. Open it and climb in?]",
+   "pt": "[Parece que há uma porta. Abrir e entrar?]"
+  },
+  {
+   "i": 31,
+   "n": 0,
+   "som": "",
+   "en": "Yup",
+   "pt": "Sim"
+  },
+  {
+   "i": 32,
+   "n": 0,
+   "som": "",
+   "en": "Wander off",
+   "pt": "Sair andando"
+  },
+  {
+   "i": 33,
+   "n": 0,
+   "som": "",
+   "en": "Board the Vertibird.",
+   "pt": "Embarcar no Vertibird."
+  },
+  {
+   "i": 34,
+   "n": 0,
+   "som": "",
+   "en": "Leave it alone.",
+   "pt": "Deixar para lá."
+  },
+  {
+   "i": 35,
+   "n": 450,
+   "som": "",
+   "en": "[The door seals behind you, and the Vertibird takes off! You can't open the door!]",
+   "pt": "[A porta se lacra atrás de você, e o Vertibird decola! Não dá para abrir a porta!]"
+  },
+  {
+   "i": 36,
+   "n": 0,
+   "som": "",
+   "en": "Uh-oh",
+   "pt": "Ih, deu ruim"
+  },
+  {
+   "i": 37,
+   "n": 0,
+   "som": "",
+   "en": "Oh, shit...",
+   "pt": "Ah, merda..."
+  },
+  {
+   "i": 38,
+   "n": 500,
+   "som": "",
+   "en": "These crates are filled with heavy metal canisters. Judging from the care packing them,\r\n you suspect that they contain some sort of hazardous chemicals. ",
+   "pt": "Estas caixas estão cheias de pesados recipientes de metal. A julgar pelo cuidado na embalagem, você suspeita que contêm algum tipo de produto químico perigoso. "
+  }
+ ]
+}

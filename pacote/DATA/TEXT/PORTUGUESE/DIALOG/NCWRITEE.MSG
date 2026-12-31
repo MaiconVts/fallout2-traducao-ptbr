@@ -1,0 +1,196 @@
+# QUICK LOOK
+{100}{}{Você vê um dos filhos do Wright.}
+{101}{}{Você vê uma das filhas do Wright.}
+
+# 0. LOOK [MALE]
+{150}{}{Você vê um rapaz com cara de raiva. Ele se esforça para parecer durão.}
+{151}{}{Você vê um dos filhos do Wright. Parece carregar algumas armas e ter pouca idade para saber o que fazer com elas.}
+{152}{}{Você vê um dos filhos do Wright. Ele tenta te encarar feio, sem sucesso.}
+{153}{}{Você vê um dos filhos do Wright. Ele parece que preferia estar fazendo outra coisa... qualquer coisa... em outro lugar.}
+# 1. LOOK [FEMALE]
+{160}{}{Você vê uma moça com expressão severa. Ela tenta parecer durona.}
+{161}{}{Você vê uma das filhas do Wright. Ela carrega algumas armas e parece ter pouca idade para saber o que fazer com elas.}
+{162}{}{Você vê uma das filhas do Wright. Ela te ignora, mas baixa a mão até o coldre de modo significativo.}
+{163}{}{Você vê uma das filhas do Wright. Ela parece mais brava que uma cascavel.}
+{164}{}{Você vê uma das filhas do Wright. Ela parece mais brava que uma cascavel. Por algum motivo, isso te excita.}
+
+# 2. CLICK/FLOAT DIALOGUE: ENCLAVE DESTROYED IS TRUE
+{200}{}{::Comemora::}
+{201}{}{::Bate palmas::}
+{202}{}{::Assobia::}
+{203}{}{(Canta.) "We don't need another hero, we don't need to know the way home..."}
+{204}{}{Ei! }
+{1204}{}{! Que surra no traseiro do Enclave... quer dizer, na bunda!}
+{205}{}{Que jeito de arrebentar o Enclave, }
+{1205}{}{. Isso exigiu muita coragem.}
+{206}{}{Você deve ter precisado de mais força que o Tommy the Balls pra quebrar o Enclave daquele jeito.}
+{207}{}{Esses caras do Enclave parecem uns filhos da mãe de verdade.}
+{208}{}{Eles iam soltar um VÍRUS novo no ar? Desgraçados. Tomara que você tenha metido bala em uns por mim.}
+{209}{}{Achei que o Presidente fosse um mito, um bicho-papão pra assustar criança.}
+{210}{}{Você tá com cara de quem foi até o inferno e voltou. Relaxa um pouco. Você merece.}
+{211}{}{Vai jogar o jogo de novo com outro personagem? Recomendo um tipo explorador.}
+{212}{}{F.E.V.? O que é isso?}
+{213}{}{New Reno foi projetada por Chris Avellone e roteirizada por Tom French. O Tom toca numa banda. O Chris toca sozinho.}
+{214}{}{Tomara que eu seja um personagem importante no Fallout 3, tipo a Tandi ou o Ian. Ser capanga é um saco.}
+{215}{}{Ouvi dizer que você arrebentou aquele Enclave lá no Sul. Quanta coragem.}
+
+# 3. FLOAT DIALOGUE: POWER ARMOR
+{225}{}{Como é que você vai ao banheiro com essa coisa?}
+
+# 4. FLOAT/CLICK DIALOGUE: PLAYER = FEMALE/MALE, MADE MAN, FA=WRIGHT [ARMED]
+{230}{}{Deixa essa arma fora da vista das crianças, tá?}
+{231}{}{Não fica exibindo essa arma perto das crianças, tá?}
+
+# 5. FLOAT/CLICK DIALOGUE: PLAYER = FEMALE/MALE, MADE MAN, FA=WRIGHT [SNEAK]
+{235}{}{Você quase me mata de susto, chegando de fininho desse jeito!}
+{236}{}{Por que você tá se esgueirando desse jeito?}
+{237}{}{Opa! Para de tentar virar sombra... quase atirei em você, pelo amor de Deus! Ai, ai.}
+
+# 6. FLOAT/CLICK [MALE, MADE MAN, FA = WRIGHT, NORM]
+{240}{}{Fala, }
+{1240}{}{. O que anda aprontando?}
+{241}{}{Calor danado, né,}
+{1241}{}{?}
+{242}{}{Fala, }
+{1242}{}{. Como vão as coisas?}
+
+# 7. FLOAT/CLICK [MALE, MADE MAN, FA = NOT WRIGHT, ARMED]
+{245}{}{É um da família }
+{1245}{}{ - e tá armado! Chama os outros!}
+
+# 8. FLOAT/CLICK [FEMALE, MADE MAN, FA = NOT WRIGHT, ARMED]
+{250}{}{É um da família }
+{1250}{}{ - e tá armada! Chama os outros!}
+
+# 9. FLOAT/CLICK [MALE/FEMALE, MADE MAN, FA = NOT WRIGHT, SNEAK]
+{255}{}{É um da família }
+{1255}{}{ se esgueirando por aí! Chama os outros!}
+
+# 10. FLOAT/CLICK [MALE/FEMALE, MADE MAN, FA = NOT WRIGHT]
+{260}{}{Some daqui antes que a gente te encha de buraco!}
+{261}{}{Some daqui! Você e a sua família não têm nada que fazer aqui!}
+
+# 11. FLOAT/CLICK [SLAVER, ARMED]
+{265}{}{Larga a arma, escravagista, ou a gente atira!}
+
+# 12. FLOAT/CLICK [SLAVER, SNEAK]
+{270}{}{Por que diabos você tá se esgueirando? Tá querendo levar tiro, escravagista?}
+
+# 13. FLOAT/CLICK [FEMALE/MALE, PRIZEFIGHTER/PORN STAR/NO REP, ARMED]
+{275}{}{Larga a arma! Agora!}
+{276}{}{Abaixa essa arma, ou a gente atira!}
+{277}{}{Guarda essa arma, ou a gente atira!}
+
+# 14. FLOAT/CLICK [FEMALE/MALE, PRIZEFIGHTER/PORN STAR/NO REP, SNEAK]
+{280}{}{Por que você tá se esgueirando? Assim vai levar tiro.}
+{281}{}{Por que diabos... quer dizer, por que raios você tá se esgueirando? Tá querendo levar tiro?}
+
+# 15. FLOAT AND CLICK (ANY) TO [COMPANION: ROBOBRAIN]
+{285}{}{Isso é algum tipo de caça-níquel que tá te seguindo?}
+{286}{}{Isso é um robô caça-níquel?}
+{287}{}{Tem um cérebro dentro desse robô? Eca.}
+{288}{}{Isso aí é algum tipo de vitrine ambulante de cérebro?}
+{289}{}{Isso é um robô? Nunca vi um desses antes.}
+
+# 16. FLOAT (ANY) TO [COMPANION: MARCUS]
+{295}{}{Me diz que aquilo não é um mutante.}
+{296}{}{Isso é um mutante?}
+{297}{}{Puta merda de brahmin. Mutante em New Reno. Só pode ser encrenca...}
+{298}{}{Esse mutante é um baita de um desgraçado de grande.}
+{299}{}{É melhor esse seu mutante se cuidar por aqui, ouviu?}
+
+# 17. FLOAT/CLICK [FEMALE/MALE, NORM]
+{305}{}{O que você quer?}
+{306}{}{Precisa de alguma coisa?}
+{307}{}{Calor danado...}
+{308}{}{New Reno fica mais feia a cada dia...}
+{309}{}{O que você tá fazendo por aqui?}
+{310}{}{Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui.}
+{311}{}{Cuidado onde pisa por aqui, parceiro. Isto é território da Família Wright.}
+
+# 19. CLICK DIALOGUE: POWER ARMOR
+{320}{}{Você devia ir brincar com as crianças usando essa armadura. Elas iam adorar.}
+{321}{}{Não pisa em nenhum dos pequenos com essa armadura, ouviu?}
+{322}{}{Não tá com calor aí dentro?}
+{323}{}{Uma geladeira ambulante. Agora já vi de tudo.}
+{324}{}{Tá procurando um lava-jato?}
+{325}{}{Você parece que saiu de um jogo de robôs de combate. Este é o Fallout 2. Será que você abriu a pasta errada no HD?}
+{326}{}{Como é que você vai ao banheiro com essa coisa?}
+
+# 20. CLICK [FEMALE/MALE, MADE MAN, FA = WRIGHT OR PRIZEFIGHTER]
+{335}{}{Como vai, }
+{1335}{}{? Teve problema com alguém na cidade?}
+{336}{}{Bom ter você na família, ahn, mesmo que você não seja da família, sabe? Ahn... deixa pra lá.}
+{337}{}{Ouvi que o Tommy the Balls tá de volta na cidade. Que medo.}
+{338}{}{Nós, os Wright, somos a família mais forte porque SOMOS família.}
+{339}{}{Pena o que aconteceu com meu irmãozinho. Era um bom menino, mas tem Jet na cidade inteira, difícil escapar...}
+{340}{}{O pai disse que vai esganar a gente se um dia souber que usamos Jet.}
+{341}{}{O pai ainda tá abalado, então toma cuidado quando for falar com ele, ouviu?}
+{342}{}{O Chris vai levar uma surra se continuar se enfiando no puteiro.}
+{343}{}{Calor danado...}
+{344}{}{Faz um tempo que não vejo a mãe. Se ver ela, não fala nada dos alambiques, tá?}
+{345}{}{O Keith desmontou o piano semana passada e montou de volta. Menino esperto.}
+{346}{}{A gente vai caçar escorpião radioativo de novo daqui a uns dias.}
+{347}{}{Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui.}
+{348}{}{Cuidado com as crianças por aqui, elas vivem se enfiando no meio das pernas.}
+{349}{}{Pode me ensinar a lutar também?}
+{350}{}{É você que luta, }
+{1350}{}{, né? Você manda bem no ringue, nunca vi igual por estas bandas.}
+{351}{}{Você luta bem. Devia falar com o pai... quer dizer, com o chefe, sobre um serviço.}
+{352}{}{Um braço forte cairia bem na cidade, se você tiver interesse.}
+{353}{}{Quando você vai lutar de novo?}
+{354}{}{Eu apostava em você, mas a mãe fica tão puta quando a gente joga.}
+{355}{}{Te fizeram resistente, sem dúvida.}
+{356}{}{Cuidado com o Masticator, tá? Ele é malvado. Arranca sua orelha antes de olhar pra você.}
+
+# 22. CLICK [PORN STAR]
+{360}{}{A mãe diz que você é uma ferramenta do diabo. Ou que você tem a ferramenta do diabo. Alguma coisa assim.}
+{361}{}{Melhor não ficar por aí... a mãe pode te ver e começar a pregar.}
+{362}{}{E aí, como é fazer filme? A mãe não me deixa ir ver os seus.}
+{363}{}{Não conta pras crianças o que você faz.}
+{364}{}{A mãe vai ter um chilique se te ver. Ela é tão histérica.}
+{365}{}{Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui.}
+{366}{}{Nós, os Wright, somos a família mais forte porque SOMOS família.}
+{367}{}{Pena o que aconteceu com meu irmãozinho. Era um bom menino, mas tem Jet na cidade inteira, difícil escapar...}
+{368}{}{O pai disse que vai esganar a gente se um dia souber que usamos Jet.}
+{369}{}{O pai ainda tá abalado, então toma cuidado quando for falar com ele, ouviu?}
+{370}{}{O Chris vai levar uma surra se continuar se enfiando no puteiro.}
+{371}{}{Calor danado...}
+{372}{}{O Keith desmontou o piano semana passada e montou de volta. Menino esperto.}
+{373}{}{A gente vai caçar escorpião radioativo de novo daqui a uns dias.}
+{374}{}{Você tá MESMO falando com Deus quando transa no palco?}
+{375}{}{A mãe diz que você é uma ferramenta do diabo.}
+{376}{}{A mãe diz que você é uma meretriz. Uma rameira descarada. Não faço ideia do que ela tá falando.}
+
+# 24. [FEMALE/MALE/, NO REP/SLAVER, REACTION NEUTRAL +]
+{385}{}{Veio ver o pai por causa de negócios? Bom, boa sorte, acho que ele não tá contratando ninguém agora.}
+{386}{}{Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui.}
+{387}{}{Cuidado onde pisa por aqui, parceiro. Isto é território da Família Wright.}
+
+# 25. CLICK [SLAVER, BAD REACTION]
+{390}{}{Melhor dar o fora... a gente não gosta nada de escravagista.}
+{391}{}{Nem PENSE em sequestrar alguém aqui. Se você causar problema, a gente te estripa.}
+{392}{}{Só mantenha distância, escravagista. Se tem negócio com o pai, faça e depois vaza.}
+{393}{}{É bom você não ter trazido narco nenhum, senão o pai te mata. E depois EU te mato.}
+{394}{}{Tô de olho em você, escravagista, então cuidado com o que faz, ouviu?}
+{395}{}{Encosta em alguma dessas crianças, escravagista, e te dou tanto tiro que você sai voando das botas.}
+{396}{}{Encosta em alguma dessas crianças, escravagista, e eu te mato.}
+{397}{}{Se tá procurando bebida, escravagista, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui.}
+{398}{}{Machuque qualquer Wright, escravagista, e a nossa Família não vai sossegar até o seu couro estar apodrecendo em Golgotha.}
+{399}{}{Veio ver o pai por causa de negócios? Acho que o pai não faz negócio com escravagista. Melhor cair fora.}
+
+# 26. [FEMALE/MALE, NO REP, REACTION < NEUTRAL]
+{410}{}{Melhor dar o fora... sem ofensa, mas o pai não gosta muito de tribal.}
+{411}{}{Nem PENSE em causar problema. Nós, os Wright, somos mais numerosos que você por... ahn, por muito.}
+{412}{}{Só mantenha distância. Se tem negócio, faça e depois vaza.}
+{413}{}{É bom você não ter trazido narco nenhum, senão o pai te mata. E depois EU te mato.}
+{414}{}{Tô de olho em você, então cuidado com o que faz, ouviu?}
+{415}{}{De onde você é? Faz tempo que não vejo gente do seu tipo por aqui.}
+{416}{}{Se tá procurando bebida, vai até a estação de trem, no lado norte da cidade... a gente não vende aqui.}
+{417}{}{Machuque qualquer Wright, e a Família não vai sossegar até o seu couro estar apodrecendo em Golgotha.}
+{418}{}{Veio ver o pai por causa de negócios? Boa sorte, acho que ele não tá contratando ninguém agora.}
+
+# 27. CLICK/FLOAT: LENNY
+{425}{}{Esse necrótico não devia estar por aqui. É melhor mandar ele de volta pra Gecko.}
+{426}{}{É bom não trazer esse necrótico perto das crianças. Elas podem pegar envenenamento por radiação.}
+{427}{}{Sugiro que você e o seu amigo necrótico caiam fora antes que dê confusão.}

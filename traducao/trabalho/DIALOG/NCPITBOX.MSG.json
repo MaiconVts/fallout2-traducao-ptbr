@@ -1,0 +1,1020 @@
+{
+ "arquivo": "DIALOG/NCPITBOX.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the casino pit boss.",
+   "pt": "Você vê o chefe de mesa do cassino."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a well-dressed man. He is surveying the casino.",
+   "pt": "Você vê um homem bem vestido. Ele observa o cassino."
+  },
+  {
+   "i": 2,
+   "n": 0,
+   "som": "",
+   "en": "You see a pit boss. He is surveying the casino.",
+   "pt": "Você vê um chefe de mesa. Ele observa o cassino."
+  },
+  {
+   "i": 3,
+   "n": 0,
+   "som": "",
+   "en": "He is surveying the casino.",
+   "pt": "Ele observa o cassino."
+  },
+  {
+   "i": 4,
+   "n": 200,
+   "som": "",
+   "en": "Uh…you'll need to remove that armor.",
+   "pt": "Ahn... vai precisar tirar essa armadura."
+  },
+  {
+   "i": 5,
+   "n": 0,
+   "som": "",
+   "en": "Uh, sir…or ma'am…you'll need to remove that armor.",
+   "pt": "Ahn, senhor... ou senhora... vai precisar tirar essa armadura."
+  },
+  {
+   "i": 6,
+   "n": 0,
+   "som": "",
+   "en": "Sir…ma'am…you can't wear that in the casino.",
+   "pt": "Senhor... senhora... não pode usar isso no cassino."
+  },
+  {
+   "i": 7,
+   "n": 210,
+   "som": "",
+   "en": "Uh, why are you sneaking around, sir?",
+   "pt": "Ahn, por que o senhor está se esgueirando por aí?"
+  },
+  {
+   "i": 8,
+   "n": 0,
+   "som": "",
+   "en": "Uh, are you undercover, sir?",
+   "pt": "Ahn, o senhor está disfarçado?"
+  },
+  {
+   "i": 9,
+   "n": 220,
+   "som": "",
+   "en": "Uh, why are you sneaking around, ma'am?",
+   "pt": "Ahn, por que a senhora está se esgueirando por aí?"
+  },
+  {
+   "i": 10,
+   "n": 0,
+   "som": "",
+   "en": "Uh, are you undercover, ma'am?",
+   "pt": "Ahn, a senhora está disfarçada?"
+  },
+  {
+   "i": 11,
+   "n": 230,
+   "som": "",
+   "en": "Good evening, [MM], sir.",
+   "pt": "Boa noite, [MM], senhor."
+  },
+  {
+   "i": 12,
+   "n": 0,
+   "som": "",
+   "en": "Evening, [MM], sir.",
+   "pt": "Noite, [MM], senhor."
+  },
+  {
+   "i": 13,
+   "n": 240,
+   "som": "",
+   "en": "Good evening, [MM], ma'am.",
+   "pt": "Boa noite, [MM], senhora."
+  },
+  {
+   "i": 14,
+   "n": 0,
+   "som": "",
+   "en": "Evening, [MM], ma'am.",
+   "pt": "Noite, [MM], senhora."
+  },
+  {
+   "i": 15,
+   "n": 250,
+   "som": "",
+   "en": "Good day, [MM], sir.",
+   "pt": "Bom dia, [MM], senhor."
+  },
+  {
+   "i": 16,
+   "n": 260,
+   "som": "",
+   "en": "Good day, [MM], ma'am.",
+   "pt": "Bom dia, [MM], senhora."
+  },
+  {
+   "i": 17,
+   "n": 270,
+   "som": "",
+   "en": "Friend, you're walking into the wrong casino.",
+   "pt": "Escuta, você está entrando no cassino errado."
+  },
+  {
+   "i": 18,
+   "n": 0,
+   "som": "",
+   "en": "You better leave. Now.",
+   "pt": "Melhor sair. Agora."
+  },
+  {
+   "i": 19,
+   "n": 0,
+   "som": "",
+   "en": "This ain't the place to be gambling with your life. You better leave.",
+   "pt": "Aqui não é lugar de apostar com a própria vida. Melhor ir embora."
+  },
+  {
+   "i": 20,
+   "n": 0,
+   "som": "",
+   "en": "Bitch, you're walking into the wrong casino.",
+   "pt": "Sua vadia, você está entrando no cassino errado."
+  },
+  {
+   "i": 21,
+   "n": 280,
+   "som": "",
+   "en": "Sir, I'm sorry, you'll have to secure that weapon.",
+   "pt": "Perdão, senhor, vai precisar guardar essa arma."
+  },
+  {
+   "i": 22,
+   "n": 290,
+   "som": "",
+   "en": "Ma'am, I'm sorry, you'll have to secure that weapon.",
+   "pt": "Perdão, senhora, vai precisar guardar essa arma."
+  },
+  {
+   "i": 23,
+   "n": 300,
+   "som": "",
+   "en": "Honey, I'm sorry, you can't carry weapons into the casino. [Smiles.] You're deadly enough as it is.",
+   "pt": "Docinho, me desculpe, não pode entrar com arma no cassino. [Sorri.] Você já é perigosa o bastante."
+  },
+  {
+   "i": 24,
+   "n": 310,
+   "som": "",
+   "en": "Honey, with a body like that, you won't be able to sneak anywhere.",
+   "pt": "Docinho, com um corpo desses, você não vai conseguir se esgueirar em lugar nenhum."
+  },
+  {
+   "i": 25,
+   "n": 320,
+   "som": "",
+   "en": "Tribal, you better secure that weapon right *now.*",
+   "pt": "Tribal, é bom guardar essa arma *agora.*"
+  },
+  {
+   "i": 26,
+   "n": 330,
+   "som": "",
+   "en": "Tribal, you better stop that sneaking around shit right *now.*",
+   "pt": "Tribal, é bom parar com essa merda de se esgueirar *agora.*"
+  },
+  {
+   "i": 27,
+   "n": 340,
+   "som": "",
+   "en": "[To Myron] Hey, hey…Myron! Ain't seen you outside the lab in a long time.",
+   "pt": "[Para Myron] Ei, ei... Myron! Faz tempo que não te vejo fora do laboratório."
+  },
+  {
+   "i": 28,
+   "n": 0,
+   "som": "",
+   "en": "[To Myron] You here to sample some of the new merchandise, Myron?",
+   "pt": "[Para Myron] Veio experimentar a mercadoria nova, Myron?"
+  },
+  {
+   "i": 29,
+   "n": 0,
+   "som": "",
+   "en": "[To Myron] Hey! Come on in, Myron.",
+   "pt": "[Para Myron] Ei! Pode entrar, Myron."
+  },
+  {
+   "i": 30,
+   "n": 350,
+   "som": "",
+   "en": "[Nods at Marcus.] No mutants. He waits outside.",
+   "pt": "[Aponta Marcus com a cabeça.] Nada de mutante. Ele espera lá fora."
+  },
+  {
+   "i": 31,
+   "n": 0,
+   "som": "",
+   "en": "[Nods at Marcus.] I don't care if your friend one of the Ex-Men, mutants wait outside.",
+   "pt": "[Aponta Marcus com a cabeça.] Não quero saber se seu amigo é um dos Ex-Men, mutante espera lá fora."
+  },
+  {
+   "i": 32,
+   "n": 0,
+   "som": "",
+   "en": "[Glares at Marcus.] That mutant freak ain't allowed in here.",
+   "pt": "[Encara Marcus.] Essa aberração mutante não entra aqui."
+  },
+  {
+   "i": 33,
+   "n": 360,
+   "som": "",
+   "en": "No droids.",
+   "pt": "Nada de droide."
+  },
+  {
+   "i": 34,
+   "n": 0,
+   "som": "",
+   "en": "We don't serve droids.",
+   "pt": "Não atendemos droides."
+  },
+  {
+   "i": 35,
+   "n": 0,
+   "som": "",
+   "en": "No droids. They wait outside.",
+   "pt": "Nada de droide. Eles esperam lá fora."
+  },
+  {
+   "i": 36,
+   "n": 370,
+   "som": "",
+   "en": "I'm not s'posed ta chat while on duty, but I'm glad you kicked the Enclave's ass.",
+   "pt": "Eu não devia ficar de papo em serviço, mas que bom que você chutou a bunda do Enclave."
+  },
+  {
+   "i": 37,
+   "n": 0,
+   "som": "",
+   "en": "Hey, [X]. Take a rest from saving the world and have some fun.",
+   "pt": "Ei, [X]. Dá um tempo de salvar o mundo e vai se divertir."
+  },
+  {
+   "i": 38,
+   "n": 380,
+   "som": "",
+   "en": "Need some more chips at table three…",
+   "pt": "Precisa de mais fichas na mesa três..."
+  },
+  {
+   "i": 39,
+   "n": 0,
+   "som": "",
+   "en": "Good crowd today…",
+   "pt": "Movimento bom hoje..."
+  },
+  {
+   "i": 40,
+   "n": 390,
+   "som": "",
+   "en": "Need some more chips at table three…",
+   "pt": "Precisa de mais fichas na mesa três..."
+  },
+  {
+   "i": 41,
+   "n": 0,
+   "som": "",
+   "en": "Good crowd tonight…",
+   "pt": "Movimento bom esta noite..."
+  },
+  {
+   "i": 42,
+   "n": 400,
+   "som": "",
+   "en": "Hey, [X]! Heard yer the one who kicked the Enclave back to the stone age! [Becomes formal.] I've been instructed to give you some chips, courtesy of the casino. Enjoy yourself, sir.",
+   "pt": "Ei, [X]! Soube que foi o senhor que mandou o Enclave de volta pra idade da pedra! [Fica formal.] Recebi ordem de lhe entregar umas fichas, cortesia do cassino. Divirta-se, senhor."
+  },
+  {
+   "i": 43,
+   "n": 0,
+   "som": "",
+   "en": "Hey, [X]! Heard yer the one who kicked the Enclave back to the stone age! [Becomes formal.] I've been instructed to give you some chips, courtesy of the casino. Enjoy yourself, ma'am. [Winks.]",
+   "pt": "Ei, [X]! Soube que foi a senhora que mandou o Enclave de volta pra idade da pedra! [Fica formal.] Recebi ordem de lhe entregar umas fichas, cortesia do cassino. Divirta-se, senhora. [Pisca.]"
+  },
+  {
+   "i": 44,
+   "n": 0,
+   "som": "",
+   "en": "Hey, [X]. [Smiles.] What's up, chief? Something I can do for you? Get you a drink, get you a waitress?",
+   "pt": "Ei, [X]. [Sorri.] E aí, chefia? Posso fazer alguma coisa por você? Trazer uma bebida, uma garçonete?"
+  },
+  {
+   "i": 45,
+   "n": 0,
+   "som": "",
+   "en": "Hey, [X]. [Smiles.] Prettiest girl at the casino. Something I can do for you, ma'am? Get you a drink? A private table?",
+   "pt": "Ei, [X]. [Sorri.] A garota mais bonita do cassino. Posso fazer alguma coisa pela senhora? Uma bebida? Uma mesa reservada?"
+  },
+  {
+   "i": 46,
+   "n": 0,
+   "som": "",
+   "en": "[The pit boss doesn't take his eyes away from the casino floor.] What can I do for you, pal?",
+   "pt": "[O chefe de mesa não tira os olhos do salão.] O que posso fazer por você, parceiro?"
+  },
+  {
+   "i": 47,
+   "n": 0,
+   "som": "",
+   "en": "[The pit boss doesn't take his eyes away from the casino floor.] What can I do for you, hon?",
+   "pt": "[O chefe de mesa não tira os olhos do salão.] O que posso fazer por você, meu bem?"
+  },
+  {
+   "i": 48,
+   "n": 0,
+   "som": "",
+   "en": "Fooooooo foo foo fooooo",
+   "pt": "Fuuuuuuu fu fu fuuuuu"
+  },
+  {
+   "i": 49,
+   "n": 0,
+   "som": "",
+   "en": "Wander off [Leave.]",
+   "pt": "Sair andando à toa [Sair.]"
+  },
+  {
+   "i": 50,
+   "n": 0,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 51,
+   "n": 0,
+   "som": "",
+   "en": "What casino is this?",
+   "pt": "Que cassino é este?"
+  },
+  {
+   "i": 52,
+   "n": 0,
+   "som": "",
+   "en": "Can you tell me a little about the casino?",
+   "pt": "Pode me falar um pouco sobre o cassino?"
+  },
+  {
+   "i": 53,
+   "n": 0,
+   "som": "",
+   "en": "You know somebody named Pretty Boy Lloyd?",
+   "pt": "Conhece alguém chamado Pretty Boy Lloyd?"
+  },
+  {
+   "i": 54,
+   "n": 0,
+   "som": "",
+   "en": "Who's that old guy at the slot machine?",
+   "pt": "Quem é aquele velho no caça-níquel?"
+  },
+  {
+   "i": 55,
+   "n": 0,
+   "som": "",
+   "en": "That comic you got on stage is weak. Mind if I try?",
+   "pt": "Esse comediante que você botou no palco é fraco. Posso tentar?"
+  },
+  {
+   "i": 56,
+   "n": 0,
+   "som": "",
+   "en": "Thanks. Do you need a dancer for the night? I'm open for a limited engagement.",
+   "pt": "Valeu. Precisa de alguém pra dançar esta noite? Estou disponível por tempo limitado."
+  },
+  {
+   "i": 57,
+   "n": 0,
+   "som": "",
+   "en": "Thanks, I will. [Leave.]",
+   "pt": "Valeu, vou sim. [Sair.]"
+  },
+  {
+   "i": 58,
+   "n": 0,
+   "som": "",
+   "en": "Nothing, thanks. Sorry to bother you. [Leave.]",
+   "pt": "Nada, valeu. Desculpe incomodar. [Sair.]"
+  },
+  {
+   "i": 59,
+   "n": 0,
+   "som": "",
+   "en": "Just checking on things. Carry on. [Leave.]",
+   "pt": "Só dando uma olhada nas coisas. Pode continuar. [Sair.]"
+  },
+  {
+   "i": 60,
+   "n": 420,
+   "som": "",
+   "en": "Hey, look who's here! Hey, [PS]. [Smiles.] Welcome to [CN]. Love your films.",
+   "pt": "Ei, olha quem está aqui! Ei, [PS]. [Sorri.] Boas-vindas ao [CN]. Adoro seus filmes."
+  },
+  {
+   "i": 61,
+   "n": 0,
+   "som": "",
+   "en": "Fooooooo foo foo fooooo",
+   "pt": "Fuuuuuuu fu fu fuuuuu"
+  },
+  {
+   "i": 62,
+   "n": 0,
+   "som": "",
+   "en": "Wander off [Leave.]",
+   "pt": "Sair andando à toa [Sair.]"
+  },
+  {
+   "i": 63,
+   "n": 0,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 64,
+   "n": 0,
+   "som": "",
+   "en": "What casino is this?",
+   "pt": "Que cassino é este?"
+  },
+  {
+   "i": 65,
+   "n": 0,
+   "som": "",
+   "en": "Can you tell me a little about the casino?",
+   "pt": "Pode me falar um pouco sobre o cassino?"
+  },
+  {
+   "i": 66,
+   "n": 0,
+   "som": "",
+   "en": "You know somebody named Pretty Boy Lloyd?",
+   "pt": "Conhece alguém chamado Pretty Boy Lloyd?"
+  },
+  {
+   "i": 67,
+   "n": 0,
+   "som": "",
+   "en": "Who's that old guy at the slot machine?",
+   "pt": "Quem é aquele velho no caça-níquel?"
+  },
+  {
+   "i": 68,
+   "n": 0,
+   "som": "",
+   "en": "Thanks. Do you need a dancer for the night? I'm open for a limited engagement.",
+   "pt": "Valeu. Precisa de alguém pra dançar esta noite? Estou disponível por tempo limitado."
+  },
+  {
+   "i": 69,
+   "n": 0,
+   "som": "",
+   "en": "Thanks, I'm flattered. Just stopped by to say hello. [Leave.]",
+   "pt": "Valeu, que honra. Só passei pra dar um oi. [Sair.]"
+  },
+  {
+   "i": 70,
+   "n": 440,
+   "som": "",
+   "en": "Shoot. What d'you want to know?",
+   "pt": "Manda. O que quer saber?"
+  },
+  {
+   "i": 71,
+   "n": 0,
+   "som": "",
+   "en": "Fooooooo foo foo fooooo",
+   "pt": "Fuuuuuuu fu fu fuuuuu"
+  },
+  {
+   "i": 72,
+   "n": 0,
+   "som": "",
+   "en": "Wander off [Leave.]",
+   "pt": "Sair andando à toa [Sair.]"
+  },
+  {
+   "i": 73,
+   "n": 0,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 74,
+   "n": 0,
+   "som": "",
+   "en": "What casino is this?",
+   "pt": "Que cassino é este?"
+  },
+  {
+   "i": 75,
+   "n": 0,
+   "som": "",
+   "en": "Can you tell me a little about the casino?",
+   "pt": "Pode me falar um pouco sobre o cassino?"
+  },
+  {
+   "i": 76,
+   "n": 0,
+   "som": "",
+   "en": "You know somebody named Pretty Boy Lloyd?",
+   "pt": "Conhece alguém chamado Pretty Boy Lloyd?"
+  },
+  {
+   "i": 77,
+   "n": 0,
+   "som": "",
+   "en": "Who's that old guy at the slot machine?",
+   "pt": "Quem é aquele velho no caça-níquel?"
+  },
+  {
+   "i": 78,
+   "n": 0,
+   "som": "",
+   "en": "That comic you got on stage is weak. Mind if I try?",
+   "pt": "Esse comediante que você botou no palco é fraco. Posso tentar?"
+  },
+  {
+   "i": 79,
+   "n": 0,
+   "som": "",
+   "en": "Thanks. Do you need a dancer for the night? I'm open for a limited engagement.",
+   "pt": "Valeu. Precisa de alguém pra dançar esta noite? Estou disponível por tempo limitado."
+  },
+  {
+   "i": 80,
+   "n": 0,
+   "som": "",
+   "en": "Nothing, thanks. Sorry to bother you. [Leave.]",
+   "pt": "Nada, valeu. Desculpe incomodar. [Sair.]"
+  },
+  {
+   "i": 81,
+   "n": 0,
+   "som": "",
+   "en": "Just checking on things. Carry on. [Leave.]",
+   "pt": "Só dando uma olhada nas coisas. Pode continuar. [Sair.]"
+  },
+  {
+   "i": 82,
+   "n": 460,
+   "som": "",
+   "en": "Uh, you better run along now, sir.",
+   "pt": "Ahn, é melhor ir andando, senhor."
+  },
+  {
+   "i": 83,
+   "n": 0,
+   "som": "",
+   "en": "Uh, you better run along now, ma'am.",
+   "pt": "Ahn, é melhor ir andando, senhora."
+  },
+  {
+   "i": 84,
+   "n": 0,
+   "som": "",
+   "en": "[Sneers.] Get outta here, retard.",
+   "pt": "[Com desdém.] Some daqui, retardado."
+  },
+  {
+   "i": 85,
+   "n": 0,
+   "som": "",
+   "en": "Mom says I was speshal",
+   "pt": "Mamãe diz que eu sou ispecial"
+  },
+  {
+   "i": 86,
+   "n": 0,
+   "som": "",
+   "en": "Wander off [Leave.]",
+   "pt": "Sair andando à toa [Sair.]"
+  },
+  {
+   "i": 87,
+   "n": 470,
+   "som": "",
+   "en": "Yeah, yer Mom said I was special, too. Now take a hike…maybe she's along Virgin street somewhere.",
+   "pt": "É, sua mãe disse que eu também era especial. Agora vaza... vai ver ela está lá pela Virgin Street."
+  },
+  {
+   "i": 88,
+   "n": 0,
+   "som": "",
+   "en": "Oh goodie! Bye bye [Leave.]",
+   "pt": "Oba! Tchauzinho [Sair.]"
+  },
+  {
+   "i": 89,
+   "n": 0,
+   "som": "",
+   "en": "Wander off [Leave.]",
+   "pt": "Sair andando à toa [Sair.]"
+  },
+  {
+   "i": 90,
+   "n": 480,
+   "som": "",
+   "en": "I'm the pit boss. [Looks slightly irritated.] Now what can I do for you?",
+   "pt": "Sou o chefe de mesa. [Parece um pouco irritado.] E então, o que posso fazer por você?"
+  },
+  {
+   "i": 91,
+   "n": 0,
+   "som": "",
+   "en": "I run the floor of the casino here. You need anything, just ask.",
+   "pt": "Eu mando no salão do cassino. Precisando de qualquer coisa, é só pedir."
+  },
+  {
+   "i": 92,
+   "n": 0,
+   "som": "",
+   "en": "What casino is this?",
+   "pt": "Que cassino é este?"
+  },
+  {
+   "i": 93,
+   "n": 0,
+   "som": "",
+   "en": "Can you tell me a little about the casino?",
+   "pt": "Pode me falar um pouco sobre o cassino?"
+  },
+  {
+   "i": 94,
+   "n": 0,
+   "som": "",
+   "en": "Nothing, thanks. Sorry to bother you.",
+   "pt": "Nada, valeu. Desculpe incomodar."
+  },
+  {
+   "i": 95,
+   "n": 490,
+   "som": "",
+   "en": "This is [CN]. Need anything, just ask.",
+   "pt": "Este é o [CN]. Precisando de qualquer coisa, é só pedir."
+  },
+  {
+   "i": 96,
+   "n": 0,
+   "som": "",
+   "en": "This is [CN]. At least, last time I checked the sign outside the door. [Frowns.] Now what can I do for you?",
+   "pt": "Este é o [CN]. Pelo menos era, da última vez que olhei a placa lá fora. [Franze a testa.] E então, o que posso fazer por você?"
+  },
+  {
+   "i": 97,
+   "n": 0,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 98,
+   "n": 0,
+   "som": "",
+   "en": "Can you tell me a little about the casino?",
+   "pt": "Pode me falar um pouco sobre o cassino?"
+  },
+  {
+   "i": 99,
+   "n": 0,
+   "som": "",
+   "en": "Nothing, thanks. Sorry to bother you.",
+   "pt": "Nada, valeu. Desculpe incomodar."
+  },
+  {
+   "i": 100,
+   "n": 500,
+   "som": "",
+   "en": "Best goddamn casino in town…but I am a little biased. [Laughs.] Anything else you want to know?",
+   "pt": "O melhor cassino da porra da cidade... mas sou um pouco suspeito pra falar. [Ri.] Quer saber mais alguma coisa?"
+  },
+  {
+   "i": 101,
+   "n": 0,
+   "som": "",
+   "en": "Best goddamn casino in town, best goddamn tables…now why don't you run along now, check 'em out? All right?",
+   "pt": "O melhor cassino da porra da cidade, as melhores mesas... agora por que você não vai lá conferir, hein? Certo?"
+  },
+  {
+   "i": 102,
+   "n": 0,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 103,
+   "n": 0,
+   "som": "",
+   "en": "Who owns this casino?",
+   "pt": "Quem é o dono deste cassino?"
+  },
+  {
+   "i": 104,
+   "n": 0,
+   "som": "",
+   "en": "Okay, thanks. Sorry to bother you. [Leave.]",
+   "pt": "Tá bom, valeu. Desculpe incomodar. [Sair.]"
+  },
+  {
+   "i": 105,
+   "n": 510,
+   "som": "",
+   "en": "The [CA] family. They pumped a lot of life into this place, made it a real night spot, a shining jewel in New Reno.",
+   "pt": "A família [CA]. Botaram muita vida neste lugar, fizeram dele uma noitada de verdade, uma joia brilhando em New Reno."
+  },
+  {
+   "i": 106,
+   "n": 0,
+   "som": "",
+   "en": "The [CA] Family. [Glances at you.] That a problem? Cause if you ain't here to gamble, then this ain't the place for you. Understand?",
+   "pt": "A Família [CA]. [Te olha de relance.] Algum problema? Porque se você não veio apostar, este não é o seu lugar. Entendeu?"
+  },
+  {
+   "i": 107,
+   "n": 0,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 108,
+   "n": 0,
+   "som": "",
+   "en": "Can you tell me a little about the casino?",
+   "pt": "Pode me falar um pouco sobre o cassino?"
+  },
+  {
+   "i": 109,
+   "n": 0,
+   "som": "",
+   "en": "I see. Thanks for your time. [Leave.]",
+   "pt": "Entendi. Valeu pelo seu tempo. [Sair.]"
+  },
+  {
+   "i": 110,
+   "n": 520,
+   "som": "",
+   "en": "That guy? Old Man McGee? Crazy sumabitch…he's been playing that machine there for the past few years, waiting for the big jackpot. His life fortune must be sitting in that thing, but it won't give him a single chip.",
+   "pt": "Aquele? O Velho McGee? Filho da mãe maluco... faz uns anos que ele joga naquela máquina, esperando o prêmio grande. A fortuna da vida dele deve estar dentro daquele troço, mas ela não dá uma ficha sequer pra ele."
+  },
+  {
+   "i": 111,
+   "n": 0,
+   "som": "",
+   "en": "That guy? Old Man McGee? Crazy sumabitch, that's for sure. Heh. Sure was pissed about you winning his fortune. I'd be careful around him.",
+   "pt": "Aquele? O Velho McGee? Filho da mãe maluco, isso é certo. He. Ficou puto de você ter levado a fortuna dele. Eu tomaria cuidado perto dele."
+  },
+  {
+   "i": 112,
+   "n": 0,
+   "som": "",
+   "en": "Is the machine rigged?",
+   "pt": "A máquina é viciada?"
+  },
+  {
+   "i": 113,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 114,
+   "n": 0,
+   "som": "",
+   "en": "Thanks for the information. [Leave.]",
+   "pt": "Valeu pela informação. [Sair.]"
+  },
+  {
+   "i": 115,
+   "n": 530,
+   "som": "",
+   "en": "[Shakes his head.] Nope, it's just stubborn…just like him. [Shrugs.] It could probably use a little repair work, but we ain't got no slot mechanics that can fix that damn thing.",
+   "pt": "[Balança a cabeça.] Não, é só teimosa... que nem ele. [Dá de ombros.] Até que precisava de um conserto, mas a gente não tem mecânico de caça-níquel que arrume aquela joça."
+  },
+  {
+   "i": 116,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 117,
+   "n": 0,
+   "som": "",
+   "en": "Interesting. Thanks for the information. [Leave.]",
+   "pt": "Interessante. Valeu pela informação. [Sair.]"
+  },
+  {
+   "i": 118,
+   "n": 540,
+   "som": "",
+   "en": "Yeah, that son of a bitch came in here about a week ago, ripped off one table of about a thousand chips, then bailed. Don't know where he is now, but he used to have a room at the Desperado.",
+   "pt": "É, aquele filho da puta apareceu aqui faz uma semana, raspou umas mil fichas de uma mesa e se mandou. Não sei onde está agora, mas ele tinha um quarto no Desperado."
+  },
+  {
+   "i": 119,
+   "n": 0,
+   "som": "",
+   "en": "Yeah, some guy by that name was rentin' one of th' rooms upstairs...204. He was all paid up, but he bailed a few days ago and nobody saw him leave.",
+   "pt": "É, um sujeito com esse nome alugava um dos quartos lá em cima... o 204. Estava tudo pago, mas ele se mandou faz uns dias e ninguém viu sair."
+  },
+  {
+   "i": 120,
+   "n": 0,
+   "som": "",
+   "en": "Mr. Salvatore mentioned that there was a specific dealer that Lloyd won the money from. Who was that?",
+   "pt": "O Sr. Salvatore falou que o Lloyd ganhou o dinheiro de um carteador específico. Quem era?"
+  },
+  {
+   "i": 121,
+   "n": 0,
+   "som": "",
+   "en": "I had some other questions…",
+   "pt": "Eu tinha outras perguntas..."
+  },
+  {
+   "i": 122,
+   "n": 0,
+   "som": "",
+   "en": "Thanks for the information. [Leave.]",
+   "pt": "Valeu pela informação. [Sair.]"
+  },
+  {
+   "i": 123,
+   "n": 550,
+   "som": "",
+   "en": "Nikki? [Scans the floor.] Yeah, she's over there, at the middle table. Is there some sort of problem?",
+   "pt": "Nikki? [Corre os olhos pelo salão.] É, ela está ali, na mesa do meio. Tem algum problema?"
+  },
+  {
+   "i": 124,
+   "n": 0,
+   "som": "",
+   "en": "No problem. Just wanted to meet her. I had some other questions…",
+   "pt": "Problema nenhum. Só queria conhecer. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 125,
+   "n": 0,
+   "som": "",
+   "en": "Thanks for the information. [Leave.]",
+   "pt": "Valeu pela informação. [Sair.]"
+  },
+  {
+   "i": 126,
+   "n": 560,
+   "som": "",
+   "en": "Her name *was* Nikki. She used to work here but she got aced…not too long ago.",
+   "pt": "O nome dela *era* Nikki. Trabalhava aqui, mas foi apagada... não faz muito tempo."
+  },
+  {
+   "i": 127,
+   "n": 0,
+   "som": "",
+   "en": "Hmmm. Do you mind if I ask you some other questions…?",
+   "pt": "Hmmm. Se importa se eu fizer outras perguntas...?"
+  },
+  {
+   "i": 128,
+   "n": 0,
+   "som": "",
+   "en": "Interesting. Thanks for the information. [Leave.]",
+   "pt": "Interessante. Valeu pela informação. [Sair.]"
+  },
+  {
+   "i": 129,
+   "n": 570,
+   "som": "",
+   "en": "Her name was Nikki. She used to work here but she took off not too long ago. Just packed her shit and bailed.",
+   "pt": "O nome dela era Nikki. Trabalhava aqui, mas deu no pé não faz muito tempo. Juntou as tralhas e se mandou."
+  },
+  {
+   "i": 130,
+   "n": 0,
+   "som": "",
+   "en": "Do you mind if I ask you some other questions…",
+   "pt": "Se importa se eu fizer outras perguntas..."
+  },
+  {
+   "i": 131,
+   "n": 0,
+   "som": "",
+   "en": "Interesting. Thanks for the information. [Leave.]",
+   "pt": "Interessante. Valeu pela informação. [Sair.]"
+  },
+  {
+   "i": 132,
+   "n": 580,
+   "som": "",
+   "en": "Sure, be good for business. Dressing room's in the back…",
+   "pt": "Claro, vai ser bom pro movimento. O camarim fica nos fundos..."
+  },
+  {
+   "i": 133,
+   "n": 0,
+   "som": "",
+   "en": "[Perform.]",
+   "pt": "[Apresentar-se.]"
+  },
+  {
+   "i": 134,
+   "n": 0,
+   "som": "",
+   "en": "Not right now. I had some other questions…",
+   "pt": "Agora não. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 135,
+   "n": 0,
+   "som": "",
+   "en": "Not right now, but I'll be back. [Leave.]",
+   "pt": "Agora não, mas eu volto. [Sair.]"
+  },
+  {
+   "i": 136,
+   "n": 590,
+   "som": "",
+   "en": "[Shakes his head.] No, we're still recovering from your last gig. You might want to check some of the other casinos.",
+   "pt": "[Balança a cabeça.] Não, a gente ainda está se recuperando da sua última apresentação. Quem sabe você tenta outro cassino."
+  },
+  {
+   "i": 137,
+   "n": 0,
+   "som": "",
+   "en": "All right, thanks. Say, I had some other questions…",
+   "pt": "Tá, valeu. Olha, eu tinha outras perguntas..."
+  },
+  {
+   "i": 138,
+   "n": 0,
+   "som": "",
+   "en": "Okay…though I *will* be back. [Leave.]",
+   "pt": "Tá... mas eu *vou* voltar. [Sair.]"
+  },
+  {
+   "i": 139,
+   "n": 600,
+   "som": "",
+   "en": "You count up the evening's tally. [C] = chips. Not a bad haul.",
+   "pt": "Você conta a féria da noite. [C] = fichas. Nada mal."
+  },
+  {
+   "i": 140,
+   "n": 0,
+   "som": "",
+   "en": "The leather was a nice touch.",
+   "pt": "O couro deu um toque especial."
+  },
+  {
+   "i": 141,
+   "n": 0,
+   "som": "",
+   "en": "That ball gag you had with you didn't hurt, either.",
+   "pt": "Aquela mordaça de bola que você trouxe também não atrapalhou."
+  },
+  {
+   "i": 142,
+   "n": 0,
+   "som": "",
+   "en": "[Done.]",
+   "pt": "[Pronto.]"
+  },
+  {
+   "i": 143,
+   "n": 610,
+   "som": "",
+   "en": "Yeah, he stinks worse than brahmin shit. Still, you…? [Looks you up and down skeptically.] Aw, why the hell not. A little improv ain't gonna hurt, but it's a rough crowd…better hope you're good.",
+   "pt": "É, ele fede mais que bosta de brahmin. Mas você...? [Te mede de cima a baixo, desconfiado.] Ah, que se dane. Um improvisozinho não mata ninguém, mas a plateia é dureza... torça pra mandar bem."
+  },
+  {
+   "i": 144,
+   "n": 0,
+   "som": "",
+   "en": "Oh, I'm good…just watch me go.",
+   "pt": "Ah, eu mando bem... é só olhar."
+  }
+ ]
+}

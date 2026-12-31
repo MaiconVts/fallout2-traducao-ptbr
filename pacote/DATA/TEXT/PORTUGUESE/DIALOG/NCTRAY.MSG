@@ -1,0 +1,382 @@
+# 0. QUICK LOOK
+{100}{}{Você vê um negro bonitão... ahn, não, pera. Você vê o T-Ray.}
+
+# 0. LOOK
+{150}{}{Você vê um negro muito musculoso, de óculos grossos, barba rala e marra.}
+{151}{}{Você vê o T-Ray. Ele fica bem bonito naquele jeans.}
+{152}{}{Você vê o T-Ray. De vez em quando ele contrai e apalpa o bíceps, sussurrando "caramba" pra si mesmo.}
+{153}{}{Mal dá pra enxergar o T-Ray no meio de tanta marra.}
+
+# 1. FLOAT DIALOGUES (ENCLAVE_DESTROYED = TRUE and PLAYER HAD SEX WITH T-RAY) (WTG)
+{200}{}{Ei, não foi culpa minha se a camisinha que a gente usou tava furada.}
+{201}{}{Opa! Eu não tava me gabando pra todo mundo que a gente transou. Sério! Deve ter sido outra pessoa.}
+{202}{}{CARAMBA, mulher. Depois que eu pego esse corpinho, você sai e salva o mundo. Isso é o poder do T-Ray.}
+
+# 2. FLOAT DIALOGUES (ENCLAVE_DESTROYED = TRUE and PLAYER KNOWS T-RAY) (WTG)
+{210}{}{Tô contando pra todo mundo que eu e você somos GRUDADOS. Que quando eu dou a ordem, é como se fosse você mandando.}
+{211}{}{Sua sorte é que eu tava por perto pra salvar sua pele, senão o Enclave tinha te comido no CAFÉ DA MANHÃ.}
+{212}{}{Fala, lenda. Não esquece de contar pra todo mundo que o T-Ray é o seu cara, falou?}
+
+# 3. FLOAT DIALOGUES (ENCLAVE_DESTROYED = TRUE) (WTG)
+{220}{}{Opa, estamos na presença da realeza. Abram alas pra lenda.}
+{221}{}{Sabe, você podia ter passado aqui antes de sair e fazer aquela parada, aí eu te ajudava a apagar o Presidente.}
+{222}{}{Eu também teria ido no Enclave, só que tava tempo demais no telefone.}
+
+# 4. FLOAT DIALOGUES (POWER ARMOR) (WTG)
+{230}{}{Quantos cavalos essa coisa que você tá usando tem?}
+{231}{}{Como é que você vai ao banheiro com essa coisa?}
+{232}{}{Tem chance de me emprestar essa armadura um tiquinho? Não vou desmontar, só quero pegar emprestada.}
+
+# 5. FLOAT (NORMAL)
+{250}{}{Se não é o sistema, vindo me oprimir de novo.}
+{251}{}{É, o Impala é um bom carro, mas não é um Omni.}
+{252}{}{Toda vez que eu faço amor com você, é lava quente...}
+{253}{}{Caramba, esse carro tá precisando de uma corda de latão em volta da placa.}
+{254}{}{O motor ainda tá bom.}
+{255}{}{O interior fede como se alguém tivesse cagado lá dentro.}
+{256}{}{O interior fede a cu de lagartixa.}
+{257}{}{Pra que diabos um carro precisa ANDAR?}
+{258}{}{O carro não precisa andar pra te levar aonde você precisa ir, tá ligado?}
+{259}{}{Meu carro não é rápido, mas minha pegada é.}
+{260}{}{Não acredito que meu tijolão é tão GRANDE desse jeito.}
+{261}{}{Sou dotado que nem um brahmin de duas cabeças.}
+{262}{}{O Highwayman tem sistema totalmente analógico, mais de 800 cavalos, de 0 a 60 em menos de um segundo.}
+{263}{}{Rápido? O Highwayman vai de 0 a 60 em menos de um segundo.}
+{264}{}{O Highwayman tem a força: mais de 800, pra falar a verdade.}
+{265}{}{O Highwayman tem sistema totalmente analógico e nada de computador. Nenhuma dessas frescuras.}
+{266}{}{O Highwayman é uma belezura de carro; a Chryslus sabia mesmo como fazer.}
+{267}{}{Eu dou uma chance pra peça... digo, pra paz.}
+{268}{}{Vou dar uma chance pra sua peça.}
+
+# 6. INTRO (WTG)
+{275}{}{Quem é você? O que tá fazendo aqui?}
+{276}{}{Caramba. Olha quem entrou aqui... parece que aquele treino de braço tá finalmente dando resultado. O que posso fazer por você, docinho?}
+{277}{}{Você de novo? O que você quer AGORA?}
+{278}{}{Caramba, mulher... você de novo? O que você quer AGORA? Não quero ouvir nenhuma merda sobre eu ter te engravidado...}
+{279}{}{}
+{280}{}{ ir aonde }
+{281}{}{ ir}
+{282}{}{Sair andando à toa}
+{283}{}{Onde você arranjou esse Highwayman? Gostei do visual.}
+{284}{}{Esse carro que você tem na garagem é meu.}
+{285}{}{Foi você que roubou meu carro, babaca?}
+{286}{}{Sou tenente do Bishop, }
+{5286}{}{. Vim buscar o carro.}
+{287}{}{Sou um dos tenentes do Bishop. Vim buscar o carro dele.}
+{288}{}{Vim coletar as baterias grátis do Sr. Bishop.}
+{289}{}{Dá pra incrementar o Highwayman?}
+{290}{}{Posso comprar umas baterias de você?}
+{291}{}{Nada. Tô indo.}
+
+# 7. ME GO WHERE ME GO (6, 17)
+{300}{}{Cara, isso aqui NÃO é banheiro, e pode ter certeza que você não vai entrar. Agora vaza.}
+{301}{}{Garota, isso aqui NÃO é banheiro, e pode ter certeza que você não vai entrar. Agora vaza.}
+{302}{}{Quer FAZER? Aqui? Bom... (Te olha de cima a baixo) ...um homem tem que fazer quem um homem tem que fazer. Vamos ao negóciu.}
+{303}{}{Aham}
+{304}{}{Nã-não}
+{306}{}{Ir ao que interessa.}
+{307}{}{Ahn, não, valeu. Mudei de ideia. Tchau.}
+
+# 8. UH-HUH (7)
+{320}{}{Então falou...}
+{321}{}{Nã-nã-nã}
+
+# 9. NUH-UH (7, 17, 31, 35)
+{330}{}{Ah, então você tava só BRINCANDO com o T-Ray? Então tá. Cai fora, mulher... tenho mina melhor pra ocupar meu tempo.}
+{331}{}{O tempo não para de passar, passar, passar... rumo ao futuuuuro}
+{333}{}{Acho que se você conseguir pegar cachorro, pode fazer o que quiser com eles. Tchau.}
+{334}{}{Não me surpreende que você transe com cachorro. Tchau.}
+
+# 10. I LIKE THAT HIGHWAYMAN IN THE GARAGE (6)
+{340}{}{O Highwayman lá fora? CLARO que você gostou do visual dela. É uma máquina linda, uma aquisição recente... a gente vai dar um trato nela, fazer uns ajustes e depois vender pro velho Bishop.}
+{341}{}{"Ajustes"? Que tipo de ajustes?}
+{342}{}{Vender ela pro BISHOP? Olha, idiota... o Bishop tá mor... ahn, quer dizer, eu cubro a oferta do Bishop.}
+{343}{}{Vender ela pro Bishop? Porra, eu cubro a oferta do Bishop e ainda boto mais.}
+{344}{}{Que coincidência. Sou tenente do Bishop, }
+{346}{}{Na verdade, você não vai vender esse carro pra ninguém. O carro é meu.}
+{347}{}{Parece um bom negócio. Até mais.}
+
+# 11. ADJUSTMENTS? WHAT KIND OF ADJUSTMENTS? (10)
+{360}{}{Turbinar o motor, limpar o interior, botar uma corda de latão em volta da placa - e tirar um pouco dessa merda do porta-malas, abrir espaço. Quando a gente terminar, vai valer uma nota boa de fichas pro Sr. Bishop.}
+{361}{}{Vender ela pro Bishop? Eu cubro a oferta do Bishop e ainda boto mais.}
+{362}{}{Que coincidência. Sou um dos tenentes do Bishop: }
+{365}{}{Beleza. Até mais então.}
+
+# 12. I CAN MEET BISHOP'S OFFER (10, 11, 13)
+{375}{}{Você vai cobrir a oferta do BISHOP? É muita grana, cara. MUITA ficha. Fora que ele é um dos maiorais de Reno, sabe? Se eu arranjar essa máquina pra ele, tem... BENEFÍCIOS extras.}
+{376}{}{Você vai cobrir a oferta do BISHOP? É muita grana, mulher. MUITA ficha. Fora que ele é um dos maiorais de Reno, sabe? Se eu arranjar essa máquina pra ele, tem... BENEFÍCIOS extras.}
+{377}{}{Tô ouvindo...}
+{378}{}{1000 fichas mudam sua opinião?}
+{379}{}{750 fichas mudam sua opinião?}
+{380}{}{500 fichas mudam sua opinião?}
+{381}{}{Na verdade, não tenho fichas suficientes pra fazer uma oferta agora...}
+{382}{}{Que tal uma noite comigo, T-Ray? Você nunca vai ter coisa melhor.}
+{383}{}{Minha oferta é esta: eu te deixo inteiro se você me devolver o MEU carro agora mesmo.}
+{384}{}{Deixa pra lá... tenho que ir.}
+
+# 13. THAT'S NOT ENOUGH (12)
+{395}{}{Cara, essa quantia não dá nem pra mudar minha roupa, quanto mais minha opinião. }
+{396}{}{Mulher, essa quantia não dá nem pra mudar minha roupa, quanto mais minha opinião. }
+{397}{}{Você deve achar que carro é barato.}
+{398}{}{Então vamos renegociar.}
+{399}{}{Olha, não posso fazer uma oferta agora, mas assim que eu juntar as fichas...}
+{401}{}{Não, mas a sua vida é. Eu te deixo inteiro se você me devolver o MEU carro agora mesmo.}
+{402}{}{Não tenho tempo pra isso agora. Tchau.}
+
+# 14. SLEEP OFFER REJECTED FOR BATTERIES (27, 53)
+{420}{}{Não, já tenho um cachorro pra quem dou um osso, e não tô querendo abrir um canil. Pelo seu jeito, você não tem nada que valha o meu tempo.}
+{421}{}{Quem perde é você. Então me deixa ver o seu estoque.}
+{422}{}{Quer saber? Tô de SACO CHEIO de ouvir você e suas baboseiras. Vou te picar em tantos pedaços que você vai poder abrir um açougue.}
+{423}{}{Então tá. Vou nessa.}
+
+# 15. SLEEP OFFER REJECTED FOR HIGHWAYMAN (12, 13)
+{436}{}{Então dane-se a negociação. Me devolve o MEU carro, agora. Senão...}
+{437}{}{Chega. Vou te picar em tantos pedaços que você vai poder abrir um açougue.}
+
+# 16. SLEEP OFFER CONSIDERED (12, 13)
+{445}{}{(Os olhos dele deslizam pelo seu corpo.) Não sei se você vale TUDO isso, mulher. Estamos falando de um HIGHWAYMAN...}
+{446}{}{Ah, eu valho tudo isso. E mais um pouco.}
+
+# 17. INTRO SEX DEAL, CONSUMMATED (16)
+{455}{}{Que eu seja amaldiçoado por ser besta... fechado, então. Eu me divirto um pouco, e aí você pode sair dirigindo o Highwayman.}
+{456}{}{Então vamos logo.}
+{457}{}{Dane-se a negociação. Me devolve o MEU carro, agora. Senão...}
+{458}{}{Mudei de ideia. Acho que vou só te matar.}
+{459}{}{Esquece. Vou nessa.}
+
+# 18. END OF DEAL (12, 13)
+{470}{}{Olha, por que você tá me fazendo perder tempo? Se não tem as fichas, não tem nada o que fazer aqui. Tenho mais o que fazer do que ficar batendo papo com gente mão de vaca.}
+{471}{}{A única coisa barata aqui é a sua vida. Eu te deixo inteiro se você me devolver o MEU carro agora.}
+{472}{}{Sabe, essa foi a sua última chance. Agora eu vou simplesmente te MATAR.}
+
+# 19. IT'S MY CAR (6, 10, 11, 12, 13, 15, 16, 17, 18)
+{485}{}{SEU carro? }
+{486}{}{Cara, você nem sabe do que diabos tá falando. }
+{487}{}{Mulher, você nem sabe do que diabos tá falando. }
+{488}{}{Aquele Highwayman era sucata, largado por aí, e adivinha? Agora é nosso. Claro que, se você tem um PROBLEMA com isso, a gente resolve aqui e agora...}
+{489}{}{É, tenho um problema com isso. Vamos nessa, moleque do desmanche...}
+{490}{}{O que você tá fazendo com o carro?}
+{491}{}{Não, tudo bem. Pode ficar com a porra do Highwayman. Uma merda mesmo. Gasta 'tricidade demais, fede a lagartixa por dentro, o porta-malas é pequeno... mas pra você deve ser perfeito. Falou.}
+{492}{}{Não, não tenho problema com isso... por enquanto. Até.}
+
+# 20. SMELLS LIKE SHIT ANYWAY . . . (19)
+{500}{}{Opa, segura aí! *Uma merda? Fede a lagartixa?* }
+{501}{}{Cara, que tipo de Jet você andou tomando? }
+{502}{}{Mulher, que tipo de Jet você andou tomando? }
+{503}{}{Isso é um HIGHWAYMAN. Não só anda, como, depois que eu der um jeito nele, vai ronronar que nem mulher embaixo de mim.}
+{504}{}{Tô de saco cheio de te ouvir. Come chumbo, moleque do desmanche...}
+{505}{}{O que você tá consertando no carro?}
+{506}{}{Tanto faz. Tô fora.}
+
+# 21. DON'T WANT NO TROUBLE (19)
+{520}{}{É, foi o que eu PENSEI. Melhor ir correndo antes que a mamãe fique preocupada.}
+{521}{}{Não, na verdade é a SUA mãe que fica preocupada quando não tô por perto pra satisfazer ela.}
+{522}{}{Deixar pra lá e sair de mansinho.}
+
+# 22. BOUGHT HIGHWAYMAN, STRAIGHT-UP (12)
+{530}{}{Então tá. Fechado. (Passa os olhos rápido pelo dinheiro e embolsa.) O Highwayman é todinho seu. Não tá com carga de bateria, claro, e não tem nenhum dos opcionais especiais que eu ia botar...}
+{531}{}{De que opcionais você tá falando?}
+{532}{}{Tô de saco cheio dessa enrolação de merda. Come chumbo, moleque do desmanche...}
+{533}{}{Ah, mas você já me deu TANTO. Tô indo.}
+
+# 23. SEX FOR HIGHWAYMAN (7)
+{540}{}{(T-Ray limpa o suor do corpo.) Puta merda, mulher. Então tá, o Highwayman é todinho seu. Não tem nenhum dos opcionais especiais que eu ia botar...}
+{541}{}{*Uf-uf* De que opcionais você...*uf-uf*... tá falando?}
+{542}{}{Tô de saco cheio dessa...*uf-*uf*... enrolação de merda. Come...*arf*... chumbo, moleque do desmanche...}
+{543}{}{Eu...*uf-uf*... peguei meu carro de volta, e eu...*uf-uf*... não quero mais que você encoste nele. Tô... indo.}
+
+# 24. WHAT FIX-UPS? (6, 19, 22, 33, 54)
+{550}{}{Claro que dá. Posso turbinar o carregador da bateria, dar um trato no motor, limpar um pouco o interior, dar um brilho, botar uma corda de latão em volta da placa - e tirar um pouco dessa merda do porta-malas, abrir mais espaço. 500 fichas.}
+{551}{}{Sabe, turbinar o carregador da bateria, dar um trato no motor, limpar um pouco o interior, dar um brilho, botar uma corda de latão em volta da placa - e tirar um pouco dessa merda do porta-malas, abrir mais espaço. Te interessa? Só 500 fichas.}
+{552}{}{Claro. Toma 500 fichas.}
+{553}{}{Que tal 300 fichas?}
+{554}{}{Não tenho tanto assim agora. Que tal eu trazer quando tiver o dinheiro?}
+{555}{}{Que tal mais um pouco de amor gostoso?}
+{556}{}{Que tal o meu corpo? Te interessa?}
+{558}{}{Tô de SACO CHEIO dessa enrolação de merda. Come chumbo, moleque do desmanche...}
+{559}{}{Não quero mais que você encoste no meu carro. Tô indo.}
+
+# 25. END OF ADDITIONS DEAL (24, 26, 30)
+{575}{}{Fechado. (Pega o dinheiro) Tá tudo resolvido. E olha: se precisar de bateria, vem falar comigo que eu te arranjo.}
+{576}{}{Posso ver o que você tem em estoque agora?}
+{577}{}{Então tá, valeu. Até mais, T-Ray.}
+
+# 26. NO 300 (24)
+{590}{}{(Balança a cabeça.) Não, isso não dá. 500 ou nada.}
+
+# 27. CAN I COME BACK (24, 26, 30)
+{615}{}{Claro que pode. Tá tudo certo. E olha: se precisar de bateria pra ele, vem falar comigo que eu te arranjo.}
+{616}{}{Na verdade, preciso de umas baterias agora mesmo.}
+{617}{}{Umas baterias iam bem, mas sabe de uma? Não tô a fim de pagar em fichas... você teria interesse em... OUTRA coisa?}
+{619}{}{Então tá. Até mais.}
+
+# 28. SEX FOR BATTERIES, NO BATTERIES (27)
+{630}{}{(Dá de ombros) Foi mal, não temos bateria agora... volta daqui a uma ou duas semanas, pode ser que apareça alguma. Claro que... a gente podia fazer negóciu DE QUALQUER JEITO...}
+{631}{}{Tudo bem.}
+{632}{}{Desculpa, só quando é negócio MESMO. Até, T-Ray.}
+
+# 29. SEX FOR BATTERIES, HAVE BATTERIES (27)
+{640}{}{Caramba, mulher! Te dei amor gostoso faz cinco minutos! Tá querendo me MATAR?}
+{641}{}{Ô, segura aí...}
+{642}{}{Vai, preciso de uma recarga, e só o SEU amor gostoso resolve.}
+{643}{}{Então deixa pra lá. Fica assim, então.}
+
+# 30. REJECTION, SUPER CAR (24, 26)
+{650}{}{Não, já tenho um cachorro pra quem dou um osso, e não tô querendo abrir um canil. Pelo seu jeito, você não tem nada que valha o meu tempo. Dar um trato no Highwayman vai custar 500 fichas.}
+{651}{}{Então tá. Toma 500 fichas.}
+{653}{}{Quer saber? Tô de SACO CHEIO de ouvir suas baboseiras. Vou acabar com você.}
+
+# 31. SWEET LOVE FOR BATTERIES (29, 53)
+{660}{}{(Te segura antes que você vire as costas.) Ó, espera um minutinho, mulher. Eu não disse que não TINHA amor gostoso pra você. Vamos ao negóciu.}
+{661}{}{(Te olha de cima a baixo.) Um homem tem que fazer quem um homem tem que fazer. Vamos ao negóciu.}
+{662}{}{Ir ao "negóciu".}
+{663}{}{Não, mudei de ideia. Tchau.}
+
+# 33. ENCLAVE_DESTROYED (WTG)
+{670}{}{Ei! O grande herói dá as caras nas quebradas do T-Ray! Chega mais, chega mais... }
+{671}{}{Ei, docinho. Voltou pra relaxar com o Ray depois de arrebentar o mundo? }
+{672}{}{Ó... tenho um negócio que pode te interessar pro seu carro... SE você ainda tiver ele.}
+{673}{}{Qui é isso}
+{675}{}{O que você tem pro carro?}
+
+# 34. SWEET LOVE…AGAIN? SUPER CAR (24, 26)
+{690}{}{Caramba, mulher! Te dei amor gostoso faz cinco minutos! Tá querendo me MATAR?}
+{691}{}{Quer DE NOVO? Caramba, mulher! Suas pernas não fecham NUNCA?}
+{692}{}{Bom...}
+{693}{}{Vai, preciso de um conserto, e só o SEU amor gostoso resolve.}
+
+# 35. SWEET LOVE FOR SUPER CAR (34)
+
+# 37. I'M ONE OF BISHOP'S MEN - DON'T BELIEVE (6, 10, 11)
+{710}{}{(Te analisa, franze a testa) É, claro que é. Eu conheço TODOS os tenentes do Bishop, e você não é nenhum deles. (Indica a porta.) Some daqui antes que eu perca a paciência.}
+{711}{}{Eu SOU um dos tenentes do Bishop. E aí, vamos negociar ou não?}
+{712}{}{Tô indo, tô indo...}
+
+# 38. I'M ONE OF BISHOP'S MEN - WE GONNA DEAL OR WHAT (37)
+{720}{}{(Faz cara de deboche) É, vamos negociar, sim. Tomara que você não tenha família pra sentir a sua falta...}
+{721}{}{Tomara que você tenha uma família capaz de achar todos os seus pedaços.}
+
+# 39. I'M ONE OF BISHOP'S MEN - BELIEVE (6, 10, 11)
+{730}{}{(Te analisa.) Você é um dos tenentes do Bishop?! Não... se fosse, seria um pouco mais alto, um pouco mais... (faz cara de dúvida) ...sinistro.}
+{731}{}{(Te analisa.) Você é }
+{5731}{}{?! Ouvi dizer que }
+{6731}{}{ tinha um pouco mais de altura, um pouco mais... (faz cara de dúvida) ...de marra.}
+{732}{}{Sou de verdade. Tá me desafiando?}
+{733}{}{Meu nome é }
+{5733}{}{. Tá me desafiando?}
+{734}{}{Não acredite em tudo que ouve. Vamos falar do carro do Sr. Bishop.}
+{735}{}{Esquece essa conversa. Tô indo.}
+
+# 40. I'M ONE OF BISHOP'S MEN (39)
+{745}{}{(Levanta as mãos fingindo se render) Não, não, só tava zoando com você.}
+{746}{}{Vamos falar do carro do Sr. Bishop.}
+{747}{}{Da próxima vez é melhor tomar cuidado. Tô indo.}
+
+# 41. I'M ONE OF BISHOP'S MEN (39, 40)
+{755}{}{Beleza, beleza... o esquema é o seguinte: a gente faz todos os upgrades, dá um trato nela e entrega pro Sr. Bishop rapidinho. O preço... (Dá de ombros, sorri) ...a questão é: como se PODE botar preço num Highwayman desses?}
+{756}{}{Continue.}
+{757}{}{Não tenho TEMPO pra essa sua baboseira. Qual é o resumo?}
+{758}{}{Tem razão. Não dá. Vou levar o carro comigo, e o Sr. Bishop vai deixar você continuar operando aqui.}
+{759}{}{Não tenho tempo pra isso. Tô indo.}
+
+# 42. GO ON. (41)
+{770}{}{Do meu ponto de vista, este Highwayman... provavelmente o último da espécie em funcionamento... vale no MÍNIMO 3000 fichas... mas sabe de uma? (Pisca) Tô disposto a me desfazer dessa belezura por 2700 fichas, considerando o estado. Claro que a gente teria que conversar sobre BENEFÍCIOS extras: privilégios no clube, entrada grátis no puteiro...}
+{771}{}{2700? Fechado. Aqui está.}
+{772}{}{O Sr. Bishop está disposto a oferecer 1500 fichas.}
+{773}{}{2700? Não, não... o Sr. Bishop leva por 900 fichas.}
+{774}{}{Tenho uma contraproposta. Levo o carro de graça, e o Sr. Bishop permite que você continue operando aqui.}
+{775}{}{Vou avisar o Sr. Bishop e volto com a resposta.}
+
+# 43. OKAY, 2700 chipS. (42)
+{780}{}{(T-Ray pisca e depois abre um sorriso lento e largo enquanto você passa as fichas.) Ó, gosto de negócio fechado rápido e sem complicação; prazer fazer negóciu com você, prazer fazer negóciu... agora, sobre aqueles benefícios extras...?}
+{781}{}{Isso você vai ter que discutir com o Sr. Bishop. O Sr. Bishop tem um último pedido: baterias grátis da sua oficina. Eu vou fazer as coletas.}
+{782}{}{Os outros benefícios você vai ter que discutir com o próprio Sr. Bishop. Não deixe de ir falar com ele armado e gritando alto sobre o que ele te deve. Ele respeita homem assim.}
+{783}{}{Você vai ter que falar com o Sr. Bishop sobre os benefícios extras. Adeus.}
+
+# 44. 1500 chipS (42)
+{790}{}{Cara, essa quantia não dá nem pra mudar minha roupa! }
+{791}{}{Mulher, essa quantia não dá nem pra mudar minha roupa! }
+{792}{}{Quê, o Bishop acha que carro é BARATO?!}
+{793}{}{Por acaso você sente que está sendo tratado... injustamente?}
+{794}{}{O Sr. Bishop fez uma oferta GENEROSA de 1500 fichas. Você não vai gostar da próxima.}
+{795}{}{Então talvez uma oferta de 900 fichas lhe agrade mais. O Sr. Bishop vai ficar contente em saber que seu trabalho sai tão barato.}
+{797}{}{Como a oferta generosa dele foi recusada, tenho instruções de levar o carro de graça.}
+{798}{}{Cansei dessa conversa. Volto depois.}
+
+# 45. 900 chipS (42, 44)
+{810}{}{Novecen... cara, tá de brincadeira?! }
+{811}{}{Novecen... mulher, tá de brincadeira?! }
+{812}{}{Corta essa baboseira! Isso é um HIGHWAYMAN. Não se fabrica mais em LUGAR NENHUM, sacou? Tem OUTRAS famílias dispostas a pagar, se aquele mão de vaca do Bishop não quiser...}
+{816}{}{Então você está negociando com outras famílias? O Sr. Bishop vai se interessar em saber disso.}
+{817}{}{Como é? Do que você acabou de chamar o Sr. Bishop?}
+{818}{}{Cansei disso. A gente conversa depois.}
+
+# 46. I'M TAKING THE CAR (41, 42, 44, 45)
+{830}{}{(T-Ray congela. Por um segundo, você acha que ele vai atacar, mas depois relaxa.) Cara, isso é sacanagem. }
+{831}{}{(T-Ray congela. Por um segundo, você acha que ele vai atacar, mas depois relaxa.) Mulher, isso é sacanagem. }
+{832}{}{O que eu já fiz pro Bishop pra merecer isso? Hein?}
+{834}{}{Eu resolveria isso com o Sr. Bishop. Ah... o Sr. Bishop tem um último pedido: ele gostaria de baterias grátis da sua oficina. Eu vou fazer as coletas.}
+{835}{}{Com certeza foi alguma coisa. Ele não vai muito com a sua cara. Foi um prazer fazer negócio com você.}
+
+# 47. PERHAPS YOU THINK YOU ARE BEING TREATED UNFAIRLY (44, 45, 46)
+{845}{}{Não, não, nada disso...! Eu e o Sr. Bishop, a gente tá na mesma sintonia, sem problema. Ele me tratou bem, e pode dizer isso pra ele, falou? Mas... ahn... e aqueles benefícios extras que eu falei...?}
+{846}{}{Isso você vai ter que discutir com o Sr. Bishop. O Sr. Bishop tem um último pedido: ele gostaria de baterias grátis da sua oficina. Eu vou fazer as coletas.}
+{847}{}{Os outros benefícios você vai ter que discutir com o Sr. Bishop. Não deixe de ir falar com ele armado e gritando alto sobre o que ele te deve. Ele respeita homem assim.}
+
+# 48. FREE BATTERIES . . . (43, 46, 47)
+{855}{}{(O sorriso de T-Ray some.) Falou... claro, claro... sem problema.}
+{856}{}{Excelente. Me dê todas as baterias que você tem em estoque agora.}
+{857}{}{(Sair.)}
+
+# 49. LEAVE . . . NO FREE BATTERIES (43, 46, 47)
+{865}{}{Vou dar, vou dar... ó, fala pro seu chefe que ele pode comprar bateria de mim também. Vivo achando umas novas por aqui.}
+{866}{}{Sério? Me deixa ver o que você tem em estoque.}
+
+# 50. BISHOP BATTERIES, NONE (6, 33, 48, 54)
+{875}{}{Não temos bateria agora; a maioria dos carros que a gente desmontou não rendeu porra nenhuma. Dá uma ou duas semanas, falou?}
+{876}{}{Tá bom. Vou deixar passar. Desta vez. Até.}
+
+# 51. BISHOP BATTERIES, YES (6, 33, 51, 54)
+{885}{}{(Os ombros de T-Ray caem um pouco.) Beleza, beleza. Toma aí. É tudo que eu tenho.}
+{886}{}{Tá bom. Volto daqui a duas semanas pro próximo lote. Deixa pronto pro Sr. Bishop.}
+
+# 52. BUY BATTERIES, NONE (6, 33, 54)
+{896}{}{Ok. Tento de novo mais tarde.}
+
+# 53. BISHOP BATTERIES, YES (6, 33, 54)
+{905}{}{Claro, temos algumas.}
+{906}{}{Posso dar uma olhada no seu estoque?}
+{907}{}{Bom, eu queria muito uma, mas não quero pagar. Tem alguma OUTRA coisa que eu possa fazer pra pagar?}
+{909}{}{Só olhando. A gente se vê.}
+
+# 54. RAM-PLATES (33)
+{915}{}{Placas antigravidade! Essas belezuras deixam você VOAR pelos Ermos, e têm um chip de energia reciclada, então quase não gastam carga. Que tal? Quer?}
+{916}{}{Mim gostar mim levar}
+{918}{}{Parece bom. Vou levar.}
+{919}{}{Agora não. Vim coletar as baterias grátis do Sr. Bishop.}
+{920}{}{Agora não. Dá pra incrementar o Highwayman sem botar as placas antigravidade?}
+{921}{}{Agora não. Em vez disso, posso comprar umas baterias de você?}
+{922}{}{Não, no momento não. Talvez depois. Até.}
+
+# 55. RAM-PLATES (54)
+{930}{}{(T-Ray passa uma hora ou duas na oficina. Quando sai, as placas antigravidade já estão instaladas.)}
+{931}{}{Valeu, T-Ray. Agradeço. Vou lá testar.}
+
+# 56. FLOAT (HERO)
+{940}{}{Fica à vontade, lenda.}
+{941}{}{O que é meu é seu. Conta pra todo mundo que eu disse isso também.}
+{942}{}{Caramba. Você salva o mundo e AINDA tem que mexer nas tralhas dos outros.}
+
+# 57. FLOAT (WARNING)
+{950}{}{Sai de perto das minhas tralhas.}
+{951}{}{Da próxima vez que encostar nas minhas tralhas, vai levar uma surra.}
+
+{1000}{}{Você recuperou o carro sem usar de violência.}
+{1001}{}{Você passou a perna no T-Ray.}
+{1002}{}{Você recebeu um suprimento grátis de baterias de carro.}
+
+# EXPLODING T-RAY
+{1100}{}{Sexo...demais...vou...explodir...}
+
+{2000}{}{Você conseguiu uma bateria para o Highwayman.}
+{2010}{}{Você conseguiu o upgrade do Highwayman.}

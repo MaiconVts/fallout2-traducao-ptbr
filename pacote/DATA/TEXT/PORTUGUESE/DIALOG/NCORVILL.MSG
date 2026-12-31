@@ -1,0 +1,324 @@
+# 0. QUICK LOOK
+{100}{}{Você vê Orville Wright.}
+
+# 0. LOOK
+{150}{}{Você vê um cavalheiro bem-vestido. Ele parece estar sempre puto. Deve ser por isso que o cabelo castanho dele está ficando grisalho nas pontas.}
+{151}{}{Você vê Orville Wright resmungando. Parece que ele vai arrancar o que sobrou do próprio cabelo.}
+{152}{}{Você vê Orville Wright resmungando. Ele parece chateado e não para de suspirar.}
+
+# 1. THIEF WARNING MESSAGE (WTG)
+{200}{}{Sai daí!}
+
+# 2. COMBAT MESSAGES (WTG)
+{210}{}{Crianças, saiam daí! É um matador!}
+{211}{}{Cê vai morrer, seu filho duma égua.}
+{212}{}{Entrar na minha casa, é...}
+{213}{}{Então eles mandam você pra fazer o serviço sujo...}
+{214}{}{Seu matador de meia-tigela, este é o teu último serviço...}
+
+# 3. FLOAT COMMENTS (WTG)
+{220}{}{Casamento não é palavra. É pena de prisão perpétua.}
+{221}{}{Salvatores malditos...}
+{222}{}{Cadê aqueles moleques danados...}
+{223}{}{Alguém viu o Christopher? Fala pra esse menino que quero ver ele. Agora.}
+{224}{}{Será que o nosso casamento tem valor na lei...}
+{225}{}{O lucro caiu neste trimestre... melhor começar a batizar a birita.}
+{226}{}{Preciso de mais álcool etílico. E de menos Ethyl Wright...}
+{227}{}{Os Salvatores andam quietos...}
+{228}{}{Cadê o diabo daquela mulher? Ethyl! Ethyl!}
+{229}{}{Tenho que parar de xingar perto das crianças...}
+{230}{}{A gente vai ter que aumentar a distribuição se quiser continuar no mapa de Reno...}
+{231}{}{Se o Christopher me responder atravessado mais uma vez...}
+{232}{}{Traz o meu livro.}
+{233}{}{Pobre Richard...}
+{234}{}{É pedir demais um pouco de paz e sossego?!! Baixa esse barulho!}
+
+# 4. INTRO (PERMISSION = TRUE) (WTG)
+{240}{}{(As rugas cobrem o rosto deste velho... parece que qualquer expressão além de uma carranca é estranha pra ele. Restam só uns fios castanhos no seu cabelo grisalho e grosso.) }
+{241}{}{Desembucha, tribal. Quem é você e que que você quer?}
+{242}{}{Desembucha, escravagista. Quem é você e que que você quer?}
+{243}{}{Mim }
+{244}{}{Bugalu bugalu}
+{245}{}{Tu Buuu Ruuu Tuuuuu}
+{246}{}{Cuti Cuti Cuuuu}
+{247}{}{Quem diabo tu}
+{248}{}{Sou só gente de passagem... procurando serviço.}
+{249}{}{Meu nome é }
+{250}{}{Na verdade, acho que entrei na sala errada. Já vou indo.}
+
+# 5. RETARD SPEAK (4)
+{260}{}{(Fecha a cara.) Some da minha frente. Aparece aqui de novo, e eu mando te fuzilarem, tá me ouvindo?}
+{262}{}{Ã-ã}
+{263}{}{Tu beijar mamãe com essa boca?}
+{264}{}{Melhor NÃO atirar em mim. Atirar em mim só me deixar BRAVO}
+{265}{}{Ir embora e achar outra pessoa pra falar que não ser tão malvada}
+
+# 6. WRIGHT ANGRY, NOT GONNA TAKE ANYMORE BULLSHIT (WTG, 5, 14, 19, 32, 34)
+{275}{}{(Quando vê você, o rosto do Sr. Wright se contrai num rosnado e ele começa a gritar.) }
+{276}{}{(O rosto do Sr. Wright se contrai num rosnado e ele começa a gritar.) }
+{277}{}{Rapazes! Temos visita procurando um pedacinho de terra em Golgotha! Cheguem aqui!}
+{278}{}{Vem cá, rapazes! Mim querer brincar}
+{279}{}{Eita, peraí...!}
+{280}{}{AGORA CHEGA! Tô de saco cheio das tuas merdas. Você vai morrer antes que os teus meninos cheguem.}
+{281}{}{Eles não vão chegar a tempo de salvar a tua vida...}
+{282}{}{Com licença. Eu e a saída temos um compromisso.}
+
+# 7. ACTUALLY, I SEEM TO HAVE ENTERED THE WRONG ROOM. PARDON ME. (4, 8, 9, 10, 13, 14, 16, 17, 43)
+{290}{}{É, quem sabe é MELHOR cê ir embora, e rápido. Se ainda estiver aqui em cinco segundos, eu mando te fuzilarem, tá me ouvindo?}
+{291}{}{É, parece que cê pegou essa mania de entrar e sair. Melhor a gente cuidar desse teu problema.}
+{292}{}{Já vou indo.}
+{293}{}{Como assim --?}
+{294}{}{Foi o que eu pensei. Hora de você morrer.}
+
+# 8. I AM A SIMPLE TRAVELER (4)
+{300}{}{Não brinca? (Faz cara de desprezo.) Pois é um prazer, "gente de passagem". Que bom que passou aqui, muita gentileza sua. (O desprezo vira carranca enquanto ele te mede.) Procurando serviço na família Wright, é?}
+{301}{}{Não brinca? (Faz cara de desprezo.) Pois é um prazer, ESCRAVAGISTA. Que bom que passou aqui, muita gentileza sua. (O desprezo vira uma carranca.) A gente não faz negócio com gente da tua laia, ouviu? Agora some!}
+{302}{}{Sim, eu --}
+{303}{}{Na verdade, acho que entrei na sala errada. Com licença.}
+{304}{}{Segura aí, que eu ainda não TERMINEI de falar com você. Eu...}
+{305}{}{Tudo bem. Parece que vou indo.}
+
+# 9. I AM (4)
+{310}{}{Não brinca? (Faz cara de desprezo.) Pois é um prazer, "}
+{311}{}{Sim, eu --}
+
+# 10. I'M LOOKING FOR A JOB. (8, 9)
+{320}{}{Acontece que a MINHA família É a família Wright. O sangue fala mais alto e coisa e tal. (Fecha a cara.) }
+{321}{}{Que que te faz pensar que eu ia querer lixo tribal que nem você na minha família? Já tenho todo o matador que preciso.}
+{322}{}{Que que te faz pensar que eu preciso de um rabo tribal que nem você na minha família? Já tenho puta suficiente pra chupar o norte inteiro da Califórnia.}
+{323}{}{Então me faça um teste. Deixe eu provar o que valho.}
+{324}{}{Parece que vim ao lugar errado. Já vou indo.}
+
+# 11. GIVE ME A TEST (10)
+{330}{}{(Fica te estudando um momento.) Tá certo. Quem sabe você não ser da família seja uma coisa boa. (A carranca some.) Cê tem filho?}
+{331}{}{Que eu saiba, não.}
+{332}{}{Que eu saiba, não. Acho que eu lembraria.}
+
+# 12. NOT TO MY KNOWLEDGE (11)
+{340}{}{Um dos meus filhos... meu menino, o Richard, faleceu faz pouco. Overdose de narco. Jet.}
+{341}{}{Como posso ajudar?}
+{342}{}{Ahn... não vejo bem como eu posso --}
+
+# 13. HOW CAN I HELP? (12)
+{350}{}{Quero saber qual traficante deu essa MERDA pro Richard e forçou ele a tomar. Toda vez que mando os meus rapazes descobrir, eles não acham nada. Quem sabe alguém que não tenha sangue Wright consiga umas respostas.}
+{351}{}{Ahn, "forçou ele a tomar"?}
+{352}{}{Aceito o serviço.}
+{353}{}{Não, esse serviço não faz o meu estilo. Melhor eu ir.}
+
+# 14. FORCED HIM TO TAKE IT? (13)
+{360}{}{(O rosto fica vermelho.) Os meus rapazes são limpos, e sabem ficar longe dessa merda, senão eu mato eles. Aí DE REPENTE, o Richie tem uma overdose. Alguém meteu uma tonelada de Jet nele, tanto que saía fumaça pelo nariz.}
+{361}{}{Bom... isso não quer dizer que a culpa seja de outra pessoa. Seu filho pode ter tomado demais. Jet vicia muito.}
+{362}{}{Hmmm. Aceito o serviço.}
+
+# 15. I'LL DO IT (13, 14)
+{370}{}{(Assente.) Tá certo então. Agora olha: Se achar o filho da puta que matou o meu menino, não encosta nele... só volta e me CONTA o nome do defunto. (Os olhos faíscam.) EU cuido do resto.}
+{371}{}{Não falamos de preço.}
+{372}{}{Alguma pista?}
+{373}{}{Achar quem deu o Jet pra ele, não machucar a pessoa, só voltar e te contar. Entendi.}
+
+# 16. TALKED PRICE (13)
+{380}{}{Cê tá certo, a gente não falou de preço, porque cê não fez nada ALÉM de falar. Tô te deixando provar o teu valor. Faz o serviço, e não precisa se preocupar com dinheiro. Te dou a minha palavra de Wright.}
+{383}{}{Então deixa pra lá. Só otário trabalha de graça. Tô fora.}
+
+# 17. LEADS? (15, 16)
+{390}{}{(Os olhos faíscam.) Não... todo mundo tem medo demais de falar... com um Wright, pelo menos. Se eu fosse você, ia "interrogar" uns traficantes de narco de Reno, ver o que eles sabem. Aquele Jet veio de ALGUM lugar.}
+{391}{}{Algum traficante que você suspeita?}
+{393}{}{Olha, esse serviço não faz o meu estilo. Melhor eu ir.}
+
+# 18. YOU FIND OUT WHO KILLED MY SON? (WTG)
+{400}{}{Cê de novo. Descobriu quem matou o meu menino?}
+{401}{}{Ainda não. Estou trabalhando nisso.}
+{402}{}{É, foi o Jules, o traficante na entrada da cidade.}
+{403}{}{Jagged Jimmy J, o traficante da 2nd Street.}
+{404}{}{Aquele velho coroca, o Renesco, o Rocketman.}
+{405}{}{O Lil' Jesus Mordino. Ele vende Jet.}
+{406}{}{Seu filho não morreu de overdose. Ele foi envenenado.}
+
+# 19. NAMED A KILLER, EXCEPT KILLER DEAD (18, 47)
+{415}{}{Ah, é? Dizem que o desgraçado JÁ tá morto, mas não tô te contando novidade. Eu TE DISSE pra não encostar nele - cê fez merda. Agora, VOCÊ vai morrer.}
+{416}{}{Espera --}
+{417}{}{Ah, é, bom --}
+
+# 20. NAMED A KILLER, KILLER IS ALIVE (18, 47)
+{425}{}{Esse desgraçado viu os últimos dias dele. Ao amanhecer, vai tá morto. Mas vai levar um tempo LONGO pra morrer...}
+{426}{}{Agora, sobre o preço pelo meu serviço...}
+{427}{}{Não é menos do que ele merece.}
+{428}{}{Ahn, mas o Renesco não deu o Jet pro Richard... ele nem sabia pra quem era... foram os SALVATORES que envenenaram o seu filho.}
+
+# 21. PRICE (20, 50, 51)
+{435}{}{Eu te devo... te devo. }
+{436}{}{Bom, antes de entrar em detalhes, vamos acertar as contas primeiro... }
+{437}{}{Aqui tá um dinheirinho pelo teu trabalho, mais um pouco de munição, birita do meu estoque particular... e outro serviço, se cê tiver interesse.}
+{438}{}{Tenho interesse.}
+{439}{}{Não, valeu. A gente se vê.}
+
+# 22. NOT YET (MURDER) (18, 52)
+{445}{}{Se cê voltar aqui de novo sem ter feito o que pedi, eu vou te ver pendurado em Golgotha, tribal. NINGUÉM desperdiça o meu tempo. Tá me entendendo?}
+{446}{}{Se cê acha que pode me enrolar nessa, tribal, tá muito enganado. JÁ CHEGA das tuas merdas. (Começa a gritar.) Rapazes! Cheguem aqui!}
+{447}{}{Entendido.}
+{448}{}{Não sou a pessoa certa pra este serviço, Sr. Wright. Ache outra.}
+{449}{}{Que se foda o serviço, que se foda o seu filho drogado morto, e que se foda você. Tô fora.}
+{451}{}{AGORA CHEGA! Tô de saco cheio das tuas merdas. Cê vai se juntar ao meu filho drogado morto no inferno.}
+{453}{}{Some daqui.}
+
+# 24. WHAT KIND OF PROPOSITION? (21, 29)
+{465}{}{Acontece que, não faz muito tempo, achei um mapa que mostra uma base militar velha nas montanhas não muito longe daqui. Cê acha um jeito de entrar lá, e eu cuido de você...}
+{466}{}{Okei Dokei Seu Orvílio}
+{467}{}{ ir. }
+{468}{}{Tudo bem. Vou lá conferir.}
+{469}{}{Por que eu deveria ir? Você já não mandou alguém?}
+{470}{}{Não me interessa, valeu. Adeus.}
+# extra 24
+{471}{}{Já achei um jeito de entrar na base. Tem um monte de armas velhas e equipamento militar lá, tudo de graça.}
+{472}{}{Já achei um jeito de entrar na base. O problema é que houve um... acidente... a base está contaminada.}
+
+# 25. YOU ALREADY SENT SOMEONE, DIDN'T YOU . . . (24)
+{480}{}{(A expressão do Sr. Wright se fecha por um momento, depois ele bufa.) Heh. Não é bem assim. Os sujeitos de quem peguei o mapa tão mortos. Era um bando durão, mas foram todos pro saco tentando entrar na base.}
+{481}{}{Eles nem chegaram a ENTRAR?}
+
+# 26. YOU ALREADY SENT SOMEONE, DIDN'T YOU . . . (25)
+{485}{}{É, o único sobrevivente disse... pouco antes da sua morte infeliz... disse que tinha umas torres com metralhadoras gigantes guardando a entrada. Acabaram com a maior parte dos rapazes dele.}
+{486}{}{O que aconteceu com o sobrevivente?}
+{487}{}{Hmmmm. Então vou ter que tomar cuidado. Aceito o serviço.}
+{488}{}{Esquece. Ninguém disse que seria tão perigoso.}
+
+# 27. WHAT HAPPENED TO THE ONLY SURVIVOR? (26)
+{495}{}{Ah, o velho Sam Pritchard? História triste. Ficou bêbado uma noite, falou pro meu rapaz Keith que tinha achado essa "base", e antes que cê se dê conta, ele me desenha um mapa e MORRE. Agora tá dormindo em Golgotha.}
+{496}{}{Parece que Reno anda cheia de histórias tristes ultimamente. Aceito o serviço.}
+{497}{}{Sabe, são histórias assim que me fazem perceber que não posso mesmo aceitar este serviço. Até mais, Wright.}
+
+# 28. REFUSE (21, 26, 27, 29)
+{505}{}{(Balança a cabeça.) Que pena. Se mudar de ideia, volta e fala comigo.}
+{506}{}{Vou fazer isso.}
+
+# 29. CHANGE YER MIND ABOUT THE BASE? (WTG)
+{515}{}{(O Wright sorri quando vê você.) Mudou de ideia sobre aquela proposta que eu tinha?}
+{516}{}{Que proposta era essa mesmo?}
+{517}{}{Não, só passei pra dar um oi. Já vou indo.}
+
+# 30. AGREE CRACK OPEN BASE (24, 26, 27)
+{525}{}{(Assente e sorri.) Tá certo então. Volta quando achar um jeito de entrar, e eu te recompenso bem. Agora, quanto à localização da base... vai pro norte, depois... (Dá a você as coordenadas da base militar.)}
+{526}{}{Tudo bem. Vou lá conferir. Quando achar um jeito de entrar, eu volto.}
+
+# 31. YOU FIND THAT ARMY BASE? (X)
+{535}{}{Ah, é você. Tem notícia boa pra mim? Achou um jeito de entrar naquela base militar?}
+{536}{}{Se voltou sem ter feito o que pedi, cê vai se ver numa dor daquelas.}
+{537}{}{Ainda não.}
+{538}{}{Sim. Consegui entrar e achei um monte de armas velhas e equipamento militar lá. Está tudo lá, de graça. Agora, sobre o meu pagamento...}
+{539}{}{Entrei na base, mas houve um... acidente... a base está contaminada.}
+{540}{}{Desculpe. Volto quando entrar na base militar.}
+{541}{}{Que se foda o serviço, e que se foda você. Tô fora.}
+
+# 32. NOT YET. (31)
+{550}{}{Se cê não FEZ o que pedi, que DIABO tá fazendo de volta aqui?! Preciso que cê arrombe aquela base, então não volta enquanto não fizer!}
+{551}{}{Tudo bem. Volto quando entrar na base militar.}
+
+# 34. SORRY . . . (WARNING) (31)
+{560}{}{Se cê voltar aqui de novo sem ter feito o que pedi, eu vou te ver pendurado em Golgotha, tribal. NINGUÉM desperdiça o meu tempo. Tá me entendendo?}
+{561}{}{Desculpe? DESCULPE?! Dessa vez não cola, tribal. Se cê acha que pode desperdiçar o meu tempo, tá enganado. Arrumo outra pessoa pra ocupar o teu lugar. (Grita pra porta.) Rapazes! Cheguem aqui!}
+{562}{}{Entendido. Volto quando tiver feito o serviço.}
+
+# 35. MADE MAN (31)
+{575}{}{. Gostei, gostei. Tem estilo. Agora cê passa na Cat's Paw e na New Reno Arms, que eles cuidam de você. Se quiser birita de graça, passa na estação de trem também. Eu te arrumo.}
+{576}{}{Valeu. Vou fazer isso.}
+
+# 37. REWARD/LOSS (SIERRA ARMY BASE) (31)
+{580}{}{(Os olhos brilham.) Mandou bem, }
+{581}{}{Um "acidente"? Ah, diabo, não quero nem saber. Some daqui e não volta nunca mais.}
+{582}{}{Valeu, Sr. Wright. Se agora sou gente feita, então quero que me chamem de...}
+{583}{}{Tudo bem então.}
+
+{584}{}{E como cê quer que a gente te chame?}
+
+# 38. REP: MADE MAN INTRO (WTG)
+{590}{}{(Sorri quando vê você.) }
+{591}{}{Claro. Como vão as coisas, Sr. Wright?}
+{592}{}{Claro. Só passei pra dar um oi, Sr. Wright. Se cuida, senhor.}
+
+# 39. HOW ARE THINGS WITH YOU, MR. WRIGHT? (38)
+{600}{}{(Dá uma risadinha.) Nada mal, nada mal. Minha mulher continua um demônio, mas isso não é novidade. As alegrias do casamento.}
+{601}{}{Entendo. Bom, só passei pra dar um oi, Sr. Wright. Se cuide, senhor.}
+
+# 40. MY WIFE JUST BUSTED UP ONE OF MY CELLS (38)
+{610}{}{Bravo? Se tô, a diaba da minha mulher surtou em cima de um dos meus alambiques. Não sei como ela descobriu, mas...}
+{611}{}{Bravo? Se tô, algum filho duma égua de quinta destruiu um dos meus alambiques. Não sei como ele conseguiu, mas...}
+{612}{}{Bravo? Se tô, os meus fregueses tão caindo... literalmente. Tem alguma coisa errada com o álcool, e acho que tá matando gente. Será que o processo de fermentação é venenoso...}
+{613}{}{Ela deve ter só topado com ele. Pura sorte, sem dúvida! Acho que ninguém contou pra ela, não. Muito improvável.}
+{614}{}{Bom, essas máquinas velhas quebram o tempo todo! Acho que ninguém fez de propósito. Muito improvável.}
+{615}{}{Bom, com certeza não pode ter nada a ver com veneno de escorpião radioativo vazando pros tonéis de um rabo de escorpião cortado que jogaram lá dentro. Eu não ficaria remoendo isso.}
+
+# 41. MY SON GOT A GUN FROM SOMEWHERE (38)
+{620}{}{Engraçado você perguntar. Meu filho arrumou uma arma em algum lugar... acho que é alguma das outras famílias, tentando fazer ele dar um tiro em si mesmo ou no velho dele. Quando eu pegar o desgraçado...}
+{621}{}{Ahn, uma arma? Sério? O senhor tem razão, provavelmente foi uma das outras famílias que deu pra ele. Mas vai ser difícil achar quem foi. Eu não daria bola.}
+
+# 42. PROB NOTHING . . . (40, 41)
+{625}{}{(Assente.) Deve não ser nada. Ah, bom...}
+{626}{}{Claro. Ah, bom, só passei pra dar um oi, Sr. Wright. Se cuide, senhor.}
+
+# 43. PUSHERS YOU SUSPECT? . . . (17)
+{630}{}{(Franze a testa.) Do jeito que eu vejo, deve ter sido um traficante dos Mordinos... aquela família maldita controla quase todo o Jet de Reno. Eu daria uma sondada no Desperado, pra ver que traficantes rondam por lá.}
+
+# 44. POISONED . . . (18)
+{640}{}{Qu -? "Envenenado"? Do que diabo você tá falando?}
+{641}{}{Examinei o corpo do seu filho. Não foi o Jet que matou ele... o corpo ainda tinha traços de veneno de escorpião radioativo.}
+{642}{}{Achei este frasco de Jet que o Richard usou... quer dizer, que usaram no Richard. Tinha traços de veneno de escorpião radioativo no cartucho.}
+{643}{}{Achei um frasco de Jet que o Richard usou... quer dizer, que usaram no Richard. Tinha traços de veneno de escorpião radioativo no cartucho.}
+{644}{}{Ele foi envenenado com veneno de escorpião radioativo. A overdose de Jet foi só pra encobrir o envenenamento.}
+
+# 45. MY SON'S BODY . . . (44, 52)
+{650}{}{"Examinou o corpo do meu filho"?}
+{651}{}{É, tive que abrir a cova dele pra fazer uma autópsia.}
+{652}{}{Ahn... sabe, NÃO examinei. Me expressei mal. "Corpo do filho"? Eu quis dizer "o corpo de alguém". Sim, era isso que eu queria dizer.}
+{653}{}{Talvez não seja a melhor hora pra falar disso. Depois a gente conversa.}
+
+# 46. SON'S BODY, DEAD . . . (45)
+{660}{}{Seu necrófago filho da puta...}
+{661}{}{Sua vadia necrófaga...}
+{662}{}{ cê acaba de ganhar um pedaço de terra em Golgotha. SE acharem todos os pedaços. (Começa a gritar.) Rapazes! Cheguem aqui! E tragam as facas!}
+{663}{}{Segura aí! A gente não pode conversar?}
+{664}{}{Você vai precisar de mais que facas pra me derrubar...}
+{665}{}{Com licença. A saída e eu temos um compromisso.}
+
+# 47. VENOM FOUND . . . (44)
+{670}{}{Supondo que eu acredite nisso por um segundo... e não tô dizendo que ACREDITO... então quem ENVENENOU o meu filho? E por que se deram ao trabalho de encher ele de Jet?}
+{671}{}{Dizem que foram os Salvatores. Eles encheram ele de Jet batizado com veneno de escorpião radioativo e deixaram pra você encontrar.}
+{672}{}{Não sei qual dos Salvatores fez isso. O Renesco batizou um Jet pra eles, sem saber que iam usar pra envenenar o seu filho.}
+{673}{}{Não sei.}
+
+# 48. VENOM FOUND . . . (20, 47)
+{680}{}{E por que diabo eles fariam isso?}
+{681}{}{Do jeito que eu vejo, os Mordinos controlam o Jet de Reno. Naturalmente, o senhor culparia eles por uma overdose de narco... e aí ia ter guerra. SE os dois não se eliminassem, pelo menos iam sair enfraquecidos da briga. Isso facilita a vida dos Salvatores... aí eles só teriam que se preocupar com os Bishops.}
+{682}{}{Não sei. Talvez o senhor devesse perguntar a eles.}
+
+# 49. SOLUTION . . . (48)
+{690}{}{(Fica olhando pra você por um bom tempo, depois solta uma risadinha seca.) Cê me dá uma resposta, e eu não posso fazer nada a respeito. Os Salvatores... porra. (Respira fundo.)}
+{691}{}{Qual é o problema?}
+{692}{}{"Não pode fazer nada a respeito"? Como assim?}
+
+# 50. PROBLEM . . . (49)
+{700}{}{Sabe com o que aqueles Salvatores desgraçados tão ARMADOS? Aquelas malditas lança-luz. UM Salvatore com um troço daqueles mata a minha família inteira sem piscar. Pra vencer isso, eu ia precisar de...}
+{701}{}{O quê?}
+{702}{}{Não se preocupe, já dei uma rasteira nos Salvatores.}
+
+# 51. SALVATORES . . . (50)
+{710}{}{Há! Os de Reno, talvez, mas cê tem muito que aprender sobre as famílias... ainda tem Salvatore rondando fora de Reno, e mesmo que sobre um só, já é problema. Pra vencer eles, eu ia precisar de...}
+
+# 52. I DON'T KNOW . . . (47)
+{720}{}{(A carranca se fecha.) Isso tá com cheiro de um monte de bosta de brahmin...}
+{721}{}{Não acredita em mim? Olha, examinei o corpo do seu filho, e ele FEDIA a veneno de escorpião radioativo.}
+{722}{}{Olha, acredite em mim... seu filho foi ENVENENADO. Não sei por quem, mas alguém se deu muito trabalho pra fazer parecer overdose de Jet.}
+
+{750}{}{Você resolveu o assassinato.}
+{775}{}{Você apontou um suspeito na morte de Richard Wright.}
+{800}{}{Você identificou corretamente quem matou Richard Wright e o motivo.}
+{825}{}{Você virou gente feita da família Wright.}
+
+# END LINES
+{5243}{}{!}
+{5249}{}{. Tenho interesse num serviço.}
+{5261}{}{!}
+{5310}{}{." Que bom que passou aqui, muita gentileza sua. (O desprezo vira uma carranca.) Procurando serviço na família Wright, é?}
+{5467}{}{ arrombar base. }
+{6467}{}{ esmagar!}
+{5580}{}{. Vai na Cat's Paw e na New Reno Arms... diz que fui eu que mandei, e eles te arrumam. Cê é da família agora... gente feita, e toda Reno vai saber.}
+{5590}{}{... todo mundo tá te tratando bem? Sem problema?}

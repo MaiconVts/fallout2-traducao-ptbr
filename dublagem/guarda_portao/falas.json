@@ -1,0 +1,75 @@
+{
+ "_nota": "Gerado de traducao/trabalho/DIALOG/CCGGUARD.MSG.json por pipeline/falas_do_msg.py. 'som' = arquivo em SOUND/SPEECH/<pasta do jogo>/<som>.ACM.",
+ "falas": [
+  {
+   "som": "gate1",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Alto! Isto é propriedade federal. Entrada proibida sem a devida autorização."
+  },
+  {
+   "som": "gate2",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Você é meio devagar, né?? Bom, é só ir andando e não voltar aqui. Aí fica tudo bem. Entendeu?"
+  },
+  {
+   "som": "gate3",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: devagar",
+   "texto": "Ninguém pode... Droga. Precisar passe pra entrar. Você não ter passe. Você ir embora. Você não ir embora, você se machucar. Entender?"
+  },
+  {
+   "som": "gate14",
+   "estilo": "conforme o sentido e a emoção da fala; comece dizendo a palavra 'Não' com clareza, sem omiti-la",
+   "texto": "Não me venha com desculpas! Ou você me mostra o passe, ou me dá a senha!"
+  },
+  {
+   "som": "gate5",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Sugiro que saia desta instalação imediatamente e não volte aqui sem a devida autorização. Fui claro?"
+  },
+  {
+   "som": "gate6a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Entendo. Pode me dizer a senha?"
+  },
+  {
+   "som": "gate6b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Entendo. Todo recruta novo deve se apresentar para o serviço sem companhia. Sugiro que saia desta instalação imediatamente e não volte aqui com a sua comitiva. Fui claro?"
+  },
+  {
+   "som": "gate7a",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: pausa",
+   "texto": "Um momento. Certo, está tudo conferido. Apresente-se ao sargento instrutor. Passe pelo portão, depois do canil, é a primeira porta à direita."
+  },
+  {
+   "som": "gate7b",
+   "estilo": "conforme o sentido e a emoção da fala; incluir de forma audível: resmunga",
+   "texto": "Malditos milicos, cada hora mais burros."
+  },
+  {
+   "som": "gate8a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Alto! Ah. Vejo que você voltou, e sem companhia desta vez. Muito bem, recruta, qual é a senha?"
+  },
+  {
+   "som": "gate8b",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Alto! Você de novo. Vejo que ainda está com o seu grupo. Sugiro que saia desta instalação imediatamente e não volte mais. Fui claro?"
+  },
+  {
+   "som": "gate9",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Alto! De volta, é? É bom que desta vez você tenha o passe ou saiba a senha. E então, estou esperando."
+  },
+  {
+   "som": "gate10",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Este é o último aviso. Sugiro que saia desta instalação imediatamente e não volte mais. Fui claro?"
+  },
+  {
+   "som": "gate11a",
+   "estilo": "conforme o sentido e a emoção da fala",
+   "texto": "Alto! Você de novo? Você teve o seu aviso. Alarme! Invasão no portão!"
+  }
+ ]
+}

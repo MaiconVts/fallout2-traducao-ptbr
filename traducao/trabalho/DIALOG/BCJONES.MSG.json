@@ -1,0 +1,481 @@
+{
+ "arquivo": "DIALOG/BCJONES.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a short man carrying a book in his hands.",
+   "pt": "Você vê um homem baixo segurando um livro."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Doc Jones, the doctor.",
+   "pt": "Você vê Doc Jones, o médico."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a short man with a book called \"So, You Want to be a Doctor.\"",
+   "pt": "Você vê um homem baixo com um livro chamado \"Então Você Quer Ser Médico\"."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hello, I'm Doc Jones. You can call me Doc. What can I help you with?",
+   "pt": "Olá, eu sou o Doc Jones. Pode me chamar de Doc. Em que posso ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Got owie. You fix?",
+   "pt": "Ter dodói. Você consertar?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Feel icky. You fix?",
+   "pt": "Sentir ruim. Você consertar?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Me gimp, you fix?",
+   "pt": "Eu mancar, você consertar?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Got questions. Okay?",
+   "pt": "Ter pergunta. Tá?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Sorry, me go.",
+   "pt": "Desculpa, eu ir."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm injured. Can you help me?",
+   "pt": "Estou com ferimentos. Pode me ajudar?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I feel ill. Can you help me?",
+   "pt": "Não estou me sentindo bem. Pode me ajudar?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm crippled. Can you help me?",
+   "pt": "Estou com um membro aleijado. Pode me ajudar?"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I wanted to ask you some questions.",
+   "pt": "Eu queria fazer umas perguntas."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Just saying hello.",
+   "pt": "Só passei pra dar um oi."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Why, certainly. Here, we'll give you a shot of this -- this'll sting a bit -- now a bandage,\r\n and there, you're all set.",
+   "pt": "Mas é claro. Aqui, vamos aplicar uma injeção disso -- vai arder um pouco -- agora um curativo, e pronto, está tudo certo."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Me thank. Bye.",
+   "pt": "Eu agradecer. Tchau."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Thanks, Doc. I feel much better.",
+   "pt": "Valeu, Doc. Já me sinto bem melhor."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Why, certainly. Here, you'll need to drink this -- all of it, I know it tastes foul. Now, just\r\n lie down on the bed over there, and I'll wake you in the morning.",
+   "pt": "Mas é claro. Aqui, você vai ter que beber isto -- tudo, sei que o gosto é horrível. Agora é só deitar naquela cama ali, que eu acordo você de manhã."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Me feel good. Bye.",
+   "pt": "Eu sentir bom. Tchau."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Thanks Doc, that did the trick.",
+   "pt": "Valeu, Doc, foi tiro e queda."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'm sorry, but I don't have the proper facilities to perform surgery. I'd suggest you go to one\r\n of the bigger cities and see a surgeon. Try Vault City. It's north of here.",
+   "pt": "Sinto muito, mas não tenho instalações adequadas pra fazer cirurgia. Sugiro que você vá a uma das cidades maiores procurar um cirurgião. Tente Vault City. Fica ao norte daqui."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Okay. Bye",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "All right. Thanks anyway.",
+   "pt": "Tudo bem. Valeu mesmo assim."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "What would you like to know?",
+   "pt": "O que você gostaria de saber?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "You work Darion?",
+   "pt": "Você trabalhar Darion?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You leave here when want?",
+   "pt": "Você sair daqui quando querer?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "What you know about Darion?",
+   "pt": "Que você saber de Darion?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "How you be here?",
+   "pt": "Como você vir parar aqui?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "You say Darion got doggie?",
+   "pt": "Você falar Darion ter cachorrinho?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Me go now.",
+   "pt": "Eu ir agora."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Do you work for Darion?",
+   "pt": "Você trabalha pro Darion?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Can you leave here if you want?",
+   "pt": "Você pode sair daqui quando quiser?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "What can you tell me about Darion?",
+   "pt": "O que você pode me contar sobre o Darion?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "How did you come to be here in the first place?",
+   "pt": "Como foi que você veio parar aqui?"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You mentioned Darion has a dog?",
+   "pt": "Você falou que o Darion tem um cachorro?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Thanks for the information. I'll be heading out now.",
+   "pt": "Valeu pelas informações. Já vou indo."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Well, yes and no. It's not by choice. I'm a prisoner here. Darion is getting up there in years\r\n and he needs a dedicated physician to look after him. The Khans keep me here for his needs. I'd rather\r\n be here for the people in the town above. They have no medical help at all, and there is a lot I can\r\n do to aid them.",
+   "pt": "Bom, sim e não. Não é por escolha. Sou um prisioneiro aqui. O Darion já está ficando velho e precisa de um médico só pra cuidar dele. Os Khans me mantêm aqui pras necessidades dele. Eu preferia estar lá em cima, com o povo da cidade. Eles não têm assistência médica nenhuma, e eu poderia ajudar muito."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Okay. Need know more.",
+   "pt": "Tá. Precisar saber mais."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "That's very commendable of you.",
+   "pt": "É muito digno da sua parte."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "I see. I'll be going now.",
+   "pt": "Entendi. Já vou indo."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "They're squatters! Let 'em die. Get on with your life.",
+   "pt": "São posseiros! Que morram. Vai cuidar da sua vida."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "No, I'm pretty much trapped here. I can't even leave to refill my medical supplies. Darion\r\n sends out for anything I need.",
+   "pt": "Não, estou praticamente preso aqui. Não posso sair nem pra repor meus suprimentos médicos. O Darion manda buscar tudo de que eu preciso."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Me got it. Go now.",
+   "pt": "Eu sacar. Ir agora."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Need ask more.",
+   "pt": "Precisar perguntar mais."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "I guess you just aren't a trustworthy enough person to be allowed freedom.",
+   "pt": "Pelo visto você não é uma pessoa de confiança o bastante pra ter liberdade."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "All right. I'm sorry, but I have to get going.",
+   "pt": "Tudo bem. Sinto muito, mas preciso ir."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I'm sorry to hear that.",
+   "pt": "Sinto muito por isso."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Darion is a mental case, plain and simple. He's got more spooks in his head than his dog has\r\n fleas. As far as I can figure it, he was a member of another gang called the Khans. They kidnapped\r\n this girl, Tandi, and held her for ransom. Her father didn't take kindly to that, and hired some merc\r\n to get her back. Darion was the only one to come out alive.",
+   "pt": "O Darion é um caso de loucura, pura e simples. Ele tem mais fantasmas na cabeça do que o cachorro dele tem pulgas. Pelo que entendi, ele fazia parte de outra gangue chamada Khans. Eles sequestraram uma garota, a Tandi, pra pedir resgate. O pai dela não gostou nada disso e contratou um mercenário pra trazê-la de volta. O Darion foi o único que saiu vivo."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Uh... what you said.",
+   "pt": "Hã... isso aí que você falou."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Got go now.",
+   "pt": "Ter que ir agora."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Uh-huh. Well, I'll be leaving now.",
+   "pt": "Aham. Bom, já vou saindo."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Wow; I'm impressed with your knowledge.",
+   "pt": "Uau; o quanto você sabe me impressiona."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Sounds like my kind of guy.",
+   "pt": "Parece ser dos meus."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I was kidnapped. I was traveling from Vault City to New Reno for a well-deserved vacation. Went\r\n to bed one night and woke up bound and gagged the next morning. A week or so later, I was here. Been\r\n here ever since.",
+   "pt": "Fui sequestrado. Eu estava viajando de Vault City pra New Reno, pra umas férias bem merecidas. Fui dormir uma noite e acordei na manhã seguinte com amarras e mordaça. Mais ou menos uma semana depois, eu estava aqui. E aqui fiquei desde então."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Ugh.",
+   "pt": "Argh."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Thanks. Me be leave now.",
+   "pt": "Valeu. Eu ir embora agora."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "The weak are often the prey of the strong.",
+   "pt": "Quem é fraco costuma ser presa de quem é forte."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "I'm sorry to hear that.",
+   "pt": "Sinto muito por isso."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Interesting, but I need to get going.",
+   "pt": "Interessante, mas preciso ir."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Yeah, he's got a dog. Personally, I think it's the meanest, most vile creature on the face of\r\n the earth. It seems to love Darion, though, so I guess it can't be all that bad.",
+   "pt": "É, ele tem um cachorro. Pessoalmente, acho que é a criatura mais malvada e asquerosa da face da Terra. Mas parece que ele ama o Darion, então acho que não pode ser de todo ruim."
+  },
+  {
+   "i": 61,
+   "n": 162,
+   "som": "",
+   "en": "Uh, bye.",
+   "pt": "Hã, tchau."
+  },
+  {
+   "i": 62,
+   "n": 163,
+   "som": "",
+   "en": "I see. Well, thanks for the warning.",
+   "pt": "Entendi. Bom, valeu pelo aviso."
+  },
+  {
+   "i": 63,
+   "n": 164,
+   "som": "",
+   "en": "Ah. Well, I've got to go.",
+   "pt": "Ah. Bom, preciso ir."
+  },
+  {
+   "i": 64,
+   "n": 165,
+   "som": "",
+   "en": "I'll not help someone like you. Go away.",
+   "pt": "Não vou ajudar alguém como você. Vá embora."
+  },
+  {
+   "i": 65,
+   "n": 166,
+   "som": "",
+   "en": "Okay, well, you take care, and come back if you need anything.",
+   "pt": "Tá bom, então se cuide, e volte se precisar de alguma coisa."
+  },
+  {
+   "i": 66,
+   "n": 167,
+   "som": "",
+   "en": "Done.",
+   "pt": "Pronto."
+  },
+  {
+   "i": 67,
+   "n": 168,
+   "som": "",
+   "en": "Now he's paranoid. He believes that Tandi is out to get him. He's obsessed with revenge, and he\r\n wants Tandi dead. He's riddled with guilt 'cause he hid and lived, rather than dying with his\r\n gang... and the list goes on and on.",
+   "pt": "Agora ele está paranoico. Acha que a Tandi quer pegá-lo. Está obcecado por vingança e quer a Tandi morta. A culpa o corrói porque ele se escondeu e sobreviveu, em vez de morrer com a gangue... e a lista não para por aí."
+  }
+ ]
+}

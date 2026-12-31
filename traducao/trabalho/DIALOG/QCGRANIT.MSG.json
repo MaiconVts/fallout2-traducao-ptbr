@@ -1,0 +1,453 @@
+{
+ "arquivo": "DIALOG/QCGRANIT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a trooper wearing Enclave power armor.",
+   "pt": "Você vê um soldado com uma armadura potente do Enclave."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Sergeant Granite.",
+   "pt": "Você vê o sargento Granite."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a trooper with sergeant's chevrons on his shoulder.",
+   "pt": "Você vê um soldado com divisas de sargento no ombro."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Let's get that lunatic.",
+   "pt": "Vamos pegar aquele lunático."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Yeah, lemme at 'im!",
+   "pt": "É, deixa ele comigo!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Lock and load. Let's go!",
+   "pt": "Armas prontas. Vamos nessa!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Ready to rock.",
+   "pt": "Pronto pra quebrar tudo."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Let's take that freak down!",
+   "pt": "Vamos derrubar aquela aberração!"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Slag 'im.",
+   "pt": "Derrete ele."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm good to go.",
+   "pt": "Tô pronto."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Let's rock!",
+   "pt": "Vamos pro pau!"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I'm gonna light that freak up!",
+   "pt": "Vou tacar fogo naquela aberração!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I don't take to killing idjits.",
+   "pt": "Não sou de matar idiota."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You can go.",
+   "pt": "Pode ir."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I didn't see nuthin'.",
+   "pt": "Eu não vi nadinha."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "These are not the droids we are looking for.",
+   "pt": "Estes não são os droides que estamos procurando."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Move along.",
+   "pt": "Vai andando."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I'm tired of the killing.",
+   "pt": "Cansei de tanta matança."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Go on, get!",
+   "pt": "Anda, some!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Stand easy, lads.",
+   "pt": "Descansar, rapazes."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Watch yourself out there, mutie.",
+   "pt": "Se cuida lá fora, mutante."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Good luck, mutant. You're gonna need it.",
+   "pt": "Boa sorte, mutante. Você vai precisar."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Halt! What are you doing here?",
+   "pt": "Alto! O que você está fazendo aqui?"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I'm trying to get back to my people.",
+   "pt": "Estou tentando voltar pro meu povo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "None of your business.",
+   "pt": "Não é da sua conta."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "I don't have time for your questions.",
+   "pt": "Não tenho tempo pras suas perguntas."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Just who are you?",
+   "pt": "Quem é você, afinal?"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Well, you know that freak, Agent Horrigan, just stormed past here. He's waiting for someone to try and make a break for it.",
+   "pt": "Bom, sabe aquela aberração, o Agente Horrigan? Acabou de passar por aqui igual um furacão. Está esperando alguém tentar fugir."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Who's that?",
+   "pt": "Quem é esse?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I think you're wrong on that one. Let's just say I'm making it my business. Now, just what the hell are you doing here?",
+   "pt": "Acho que nisso você se engana. Digamos que eu estou fazendo ser da minha conta. Agora, que diabos você está fazendo aqui?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I'm trying to get back to the boat so I can escape with my tribe.",
+   "pt": "Estou tentando voltar pro barco pra escapar com a minha tribo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Well, you just better make time.",
+   "pt": "Bom, então é melhor fazer tempo."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Why? What do you mean?",
+   "pt": "Por quê? Como assim?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I don't make time. I make corpses and you're next.",
+   "pt": "Eu não faço tempo. Faço cadáveres, e o próximo é você."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Have it your way, but don't say we didn't try to warn ya.",
+   "pt": "Você é quem sabe, mas não diga que a gente não tentou avisar."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Warn me? About what?",
+   "pt": "Me avisar? Sobre o quê?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Yeah, I'm warned all right. Time to die, Enclave scum.",
+   "pt": "É, estou avisado, sim. Hora de morrer, escória do Enclave."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "He's some genetically engineered freak is what he is. Used to be the president's bodyguard. Secret Service agent Frank Horrigan. Now he's more than half machine.",
+   "pt": "É uma aberração fabricada por engenharia genética, é isso que ele é. Era guarda-costas do presidente. Agente do Serviço Secreto Frank Horrigan. Agora é mais da metade máquina."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Sounds like bad news.",
+   "pt": "Parece encrenca."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I've killed worse than that. He'll just be another stain in a few minutes.",
+   "pt": "Já matei coisa pior. Daqui a uns minutos ele vai ser só mais uma mancha."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Gee, you've got me shaking in my boots. Shut up. ",
+   "pt": "Nossa, estou tremendo nas bases. Cala a boca. "
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Oh, that he is, and worse. He's going to mop the floor with you. He's tough, fast, and just plain mean. I've seen what he likes to do to mutants and it ain't pretty.",
+   "pt": "Ah, isso ele é, e coisa pior. Ele vai limpar o chão com você. É forte, rápido e simplesmente ruim. Já vi o que ele gosta de fazer com mutantes e não é bonito."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I'm not a mutant and…uh, what did he do?",
+   "pt": "Eu não sou mutante e... ahn, o que ele fez?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I don't like to talk about it. It gives me nightmares. Let's just say that those walls aren't covered with *rust* exactly.",
+   "pt": "Não gosto de falar disso. Me dá pesadelos. Digamos que aquelas paredes não estão cobertas exatamente de *ferrugem*."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Sounds like I'm going to have a hard time getting past him.",
+   "pt": "Pelo jeito vai ser difícil passar por ele."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "That's the understatement of the year. I pity ya, pal, really do.",
+   "pt": "É o eufemismo do ano. Tenho pena de você, de verdade."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Pity me? You should feel bad for yourself. Your powerplant's control computer got fried and now you're headed for a meltdown. You're all dead men unless…",
+   "pt": "Pena de mim? Devia ter pena de você. O computador de controle da sua usina fritou e agora vocês estão a caminho de um derretimento do reator. Vocês todos vão morrer, a não ser que..."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I don't need your pity. I just need you to die.",
+   "pt": "Não preciso da sua pena. Só preciso que você morra."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "I've got things to do. You're all dead men anyway. Try to enjoy your last few minutes on this earth. Smoke 'em if you got 'em. Goodbye.",
+   "pt": "Tenho coisas a fazer. Vocês vão morrer de qualquer jeito. Tentem aproveitar os últimos minutos nesta terra. Fumem o que tiverem. Adeus."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Unless what?!?",
+   "pt": "A não ser que o quê?!?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Unless you help me get past Horrigan to get to my ship.",
+   "pt": "A não ser que você me ajude a passar pelo Horrigan pra chegar ao meu navio."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Never mind. I don't have time to discuss this. Goodbye.",
+   "pt": "Deixa pra lá. Não tenho tempo de discutir isso. Adeus."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Oh, yeah. Tell me another one. If the reactor's scragged how come the light's are still on? Huh, smartie? Heh, heh, tell me another one.",
+   "pt": "Ah, tá. Conta outra. Se o reator já era, como é que as luzes continuam acesas? Hein, gênio? He, he, conta outra."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "That's just the *emergency* lighting. Hey, I saw where the computer *was.* It's not broken, it's *gone.* I'm telling you, you're all goin' down for the count unless….",
+   "pt": "Isso é só a iluminação de *emergência*. Olha, eu vi onde o computador *ficava.* Ele não está quebrado, ele *sumiu.* Estou dizendo, vocês todos vão pro saco, a não ser que..."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I don't have time to argue about this any more. Hope you're all strong swimmers. Goodbye.",
+   "pt": "Não tenho mais tempo pra discutir isso. Espero que todos sejam bons nadadores. Adeus."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Don't you tell a pretty story. You make me laugh. Y'know, I think you might even last over the one-minute mark with Horrigan. That'd be a new record. Good luck, mutie.",
+   "pt": "Que história bonita você conta. Você me faz rir. Sabe, acho que você pode até durar mais de um minuto contra o Horrigan. Seria um novo recorde. Boa sorte, mutante."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "Gee, aren't you generous. I better warm up first. On you and your squad.",
+   "pt": "Nossa, quanta generosidade. É melhor eu fazer um aquecimento antes. Em você e no seu pelotão."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "You better hope that armor floats. Goodbye.",
+   "pt": "É melhor torcer para essa armadura boiar. Adeus."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Okay, okay. I can't talk for everyone, but my squad and I will do our best to help you put that freak Horrigan away for good. I don't wanna drown like no rat.",
+   "pt": "Tá bom, tá bom. Não posso falar por todo mundo, mas o meu pelotão e eu vamos fazer o possível pra ajudar você a acabar de vez com aquela aberração do Horrigan. Não quero morrer afogado feito rato."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Good thinking. Let's go get him. We've got to get out of here.",
+   "pt": "Bem pensado. Vamos pegá-lo. Temos que sair daqui."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Sergeant Granite of EC Company.",
+   "pt": "Sargento Granite, da Companhia EC."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "EC Company?",
+   "pt": "Companhia EC?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Enclave Control Company. We're responsible for perimeter defense, *usually* that is.",
+   "pt": "Companhia de Controle do Enclave. Somos responsáveis pela defesa do perímetro, *em geral*, quer dizer."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Oh, I see. What do you mean *usually?*",
+   "pt": "Ah, entendi. Como assim *em geral?*"
+  }
+ ]
+}

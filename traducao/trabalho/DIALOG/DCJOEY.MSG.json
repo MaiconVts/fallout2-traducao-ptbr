@@ -1,0 +1,831 @@
+{
+ "arquivo": "DIALOG/DCJOEY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a thug.",
+   "pt": "Você vê um bandidinho."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Joey.",
+   "pt": "Você vê Joey."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "This guy doesn't look too friendly.",
+   "pt": "Esse cara não parece muito amistoso."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "[TALK]",
+   "pt": "[Falar]"
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "I’m gonna cut you up, fucker!",
+   "pt": "Vou te retalhar, desgraça!"
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "Yeah? Come on and try.",
+   "pt": "É? Vem tentar."
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "Hey, wait just one minute!",
+   "pt": "Ei, espera um minuto!"
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": "I’d think twice if I were you.",
+   "pt": "No seu lugar, eu pensaria duas vezes."
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "What do you want? Why shouldn’t I just kill you rather than listen\r\n to your bullshit after what you've done?",
+   "pt": "O que você quer? Por que eu não devia te matar em vez de ouvir a sua lorota, depois do que você fez?"
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "I want to talk to you about a ghost that comes around here at night.",
+   "pt": "Quero falar sobre um fantasma que aparece por aqui à noite."
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "Did you take a locket from the haunted house?",
+   "pt": "Você pegou um medalhão da casa mal-assombrada?"
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "Never mind. I'll just kick your ass instead.",
+   "pt": "Deixa pra lá. Vou é chutar o seu traseiro."
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "Nothing. Just passing through.",
+   "pt": "Nada. Só de passagem."
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "What the hell are you talking about?",
+   "pt": "Que diabos você está falando?"
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": "Did you steal a locket from that haunted house?",
+   "pt": "Você roubou um medalhão daquela casa mal-assombrada?"
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "Nothing. Never mind.",
+   "pt": "Nada. Deixa pra lá."
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "Forget it. I’ll kill you now and sort out the pieces later.",
+   "pt": "Esquece. Vou te matar agora e separar os pedaços depois."
+  },
+  {
+   "i": 17,
+   "n": 165,
+   "som": "",
+   "en": "I-I don’t know what you’re talking about.",
+   "pt": "E-eu não sei do que você está falando."
+  },
+  {
+   "i": 18,
+   "n": 166,
+   "som": "",
+   "en": "Oh, I think you do! You stole a dead girl’s locket, and now her spirit can't rest.",
+   "pt": "Ah, sabe sim! Você roubou o medalhão de uma menina morta, e agora o espírito dela não consegue descansar."
+  },
+  {
+   "i": 19,
+   "n": 167,
+   "som": "",
+   "en": "Then I’ll take it by force.",
+   "pt": "Então vou tomar à força."
+  },
+  {
+   "i": 20,
+   "n": 168,
+   "som": "",
+   "en": "T-That's f-fucking crazy! Y-you must h-have been r-really fucked up on some of Tubby's shit. I-I n-never s-saw no g-ghost w-when I stayed t-there- just a bad trip, wasn't f-fucking real.",
+   "pt": "I-isso é m-muito doido! V-você deve t-ter tomado algum b-bagulho do Tubby. E-eu n-nunca v-vi f-fantasma nenhum q-quando fiquei l-lá- foi só uma viagem ruim, não era de v-verdade."
+  },
+  {
+   "i": 21,
+   "n": 169,
+   "som": "",
+   "en": "Look, I’ll buy it from you.",
+   "pt": "Olha, eu compro de você."
+  },
+  {
+   "i": 22,
+   "n": 170,
+   "som": "",
+   "en": "Give it to me or you can join her.",
+   "pt": "Me dá isso ou você vai se juntar a ela."
+  },
+  {
+   "i": 23,
+   "n": 171,
+   "som": "",
+   "en": "If you don’t return it now, she’ll come after you. And she can’t\r\n be stopped.",
+   "pt": "Se não devolver agora, ela vem atrás de você. E ninguém consegue pará-la."
+  },
+  {
+   "i": 24,
+   "n": 172,
+   "som": "",
+   "en": "Huh? Oh yeah. Yeah. T-That's for damn sure. You're gonna have to fork over some bucks for sure. You ain't gettin' this for free! $50 or beat it!",
+   "pt": "Hã? Ah, é. É. C-com certeza. Vai ter que soltar uma grana, com certeza. Não vai levar de graça! $50 ou some!"
+  },
+  {
+   "i": 25,
+   "n": 173,
+   "som": "",
+   "en": "Okay, here’s the money.",
+   "pt": "Tá, aqui está o dinheiro."
+  },
+  {
+   "i": 26,
+   "n": 174,
+   "som": "",
+   "en": "Take $20 and be happy I don’t just take it from you.",
+   "pt": "Pega $20 e agradece por eu não tomar de você."
+  },
+  {
+   "i": 27,
+   "n": 175,
+   "som": "",
+   "en": "Nah, I changed my mind. See ya.",
+   "pt": "Não, mudei de ideia. Tchau."
+  },
+  {
+   "i": 28,
+   "n": 176,
+   "som": "",
+   "en": "Give it to me or I kill you for it.",
+   "pt": "Me dá ou te mato por isso."
+  },
+  {
+   "i": 29,
+   "n": 177,
+   "som": "",
+   "en": "Here. Now just leave me alone.",
+   "pt": "Toma. Agora me deixa em paz."
+  },
+  {
+   "i": 30,
+   "n": 178,
+   "som": "",
+   "en": "Gladly.",
+   "pt": "Com prazer."
+  },
+  {
+   "i": 31,
+   "n": 179,
+   "som": "",
+   "en": "Don’t let me catch you doing this again!",
+   "pt": "Que eu não te pegue fazendo isso de novo!"
+  },
+  {
+   "i": 32,
+   "n": 180,
+   "som": "",
+   "en": "H-Hey! You don’t have the money! Get the hell out of here!",
+   "pt": "E-ei! Você não tem o dinheiro! Cai fora daqui!"
+  },
+  {
+   "i": 33,
+   "n": 181,
+   "som": "",
+   "en": "Oops. I’ll come back.",
+   "pt": "Ops. Eu volto."
+  },
+  {
+   "i": 34,
+   "n": 182,
+   "som": "",
+   "en": "Then I guess I have to kill you.",
+   "pt": "Então acho que vou ter que te matar."
+  },
+  {
+   "i": 35,
+   "n": 183,
+   "som": "",
+   "en": "Hey. How's it goin'?",
+   "pt": "E aí. Como vai?"
+  },
+  {
+   "i": 36,
+   "n": 184,
+   "som": "",
+   "en": "OK, and you?",
+   "pt": "Tudo bem, e você?"
+  },
+  {
+   "i": 37,
+   "n": 185,
+   "som": "",
+   "en": "Not so good.",
+   "pt": "Não muito bem."
+  },
+  {
+   "i": 38,
+   "n": 186,
+   "som": "",
+   "en": "Did you take a locket from that haunted house?",
+   "pt": "Você pegou um medalhão daquela casa mal-assombrada?"
+  },
+  {
+   "i": 39,
+   "n": 187,
+   "som": "",
+   "en": "What do you know about that ghost that comes around here at night?",
+   "pt": "O que você sabe sobre o fantasma que aparece por aqui à noite?"
+  },
+  {
+   "i": 40,
+   "n": 188,
+   "som": "",
+   "en": "Hey, man, I’m Joey. What're you doin' on my turf?",
+   "pt": "Aí, cara, sou o Joey. O que você tá fazendo no meu pedaço?"
+  },
+  {
+   "i": 41,
+   "n": 189,
+   "som": "",
+   "en": "Your turf? I don’t think so.",
+   "pt": "Seu pedaço? Acho que não."
+  },
+  {
+   "i": 42,
+   "n": 190,
+   "som": "",
+   "en": "Maybe I’m looking for you.",
+   "pt": "Talvez eu esteja te procurando."
+  },
+  {
+   "i": 43,
+   "n": 191,
+   "som": "",
+   "en": "Just leaving. Bye.",
+   "pt": "Já estou indo. Tchau."
+  },
+  {
+   "i": 44,
+   "n": 192,
+   "som": "",
+   "en": "Looking for some information.",
+   "pt": "Procurando informação."
+  },
+  {
+   "i": 45,
+   "n": 193,
+   "som": "",
+   "en": "Hey, baby cakes. You looking for Joey? Here I am.",
+   "pt": "E aí, docinho. Procurando o Joey? Aqui estou."
+  },
+  {
+   "i": 46,
+   "n": 194,
+   "som": "",
+   "en": "No. Go away.",
+   "pt": "Não. Sai fora."
+  },
+  {
+   "i": 47,
+   "n": 195,
+   "som": "",
+   "en": "Maybe. What are you offering me?",
+   "pt": "Talvez. O que você tem a oferecer?"
+  },
+  {
+   "i": 48,
+   "n": 196,
+   "som": "",
+   "en": "I want some information.",
+   "pt": "Quero informação."
+  },
+  {
+   "i": 49,
+   "n": 197,
+   "som": "",
+   "en": "No, sorry. I have to go now.",
+   "pt": "Não, foi mal. Tenho que ir agora."
+  },
+  {
+   "i": 50,
+   "n": 198,
+   "som": "",
+   "en": "Hey, I got some jet. It’s great stuff and brand new from Reno. Want some?",
+   "pt": "Ei, tenho Jet. Coisa boa, novinho de Reno. Quer um pouco?"
+  },
+  {
+   "i": 51,
+   "n": 199,
+   "som": "",
+   "en": "No way!",
+   "pt": "Nem pensar!"
+  },
+  {
+   "i": 52,
+   "n": 200,
+   "som": "",
+   "en": "How much?",
+   "pt": "Quanto?"
+  },
+  {
+   "i": 53,
+   "n": 201,
+   "som": "",
+   "en": "No, I want information.",
+   "pt": "Não, quero informação."
+  },
+  {
+   "i": 54,
+   "n": 202,
+   "som": "",
+   "en": "I have to go. Bye.",
+   "pt": "Tenho que ir. Tchau."
+  },
+  {
+   "i": 55,
+   "n": 203,
+   "som": "",
+   "en": "How about you and I get it on?",
+   "pt": "Que tal a gente se divertir?"
+  },
+  {
+   "i": 56,
+   "n": 204,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 57,
+   "n": 205,
+   "som": "",
+   "en": "Not if you were the last nonmutated man on the planet.",
+   "pt": "Nem que você fosse o último homem não mutante do planeta."
+  },
+  {
+   "i": 58,
+   "n": 206,
+   "som": "",
+   "en": "Er, no... I don’t think so. I need something else.",
+   "pt": "Ahn, não... acho que não. Preciso de outra coisa."
+  },
+  {
+   "i": 59,
+   "n": 207,
+   "som": "",
+   "en": "You’ll be coming back.",
+   "pt": "Você vai voltar."
+  },
+  {
+   "i": 60,
+   "n": 208,
+   "som": "",
+   "en": "Maybe.",
+   "pt": "Talvez."
+  },
+  {
+   "i": 61,
+   "n": 209,
+   "som": "",
+   "en": "Don’t count on it.",
+   "pt": "Pode esperar sentado."
+  },
+  {
+   "i": 62,
+   "n": 210,
+   "som": "",
+   "en": "Wait! Can I ask you something?",
+   "pt": "Espera! Posso perguntar uma coisa?"
+  },
+  {
+   "i": 63,
+   "n": 211,
+   "som": "",
+   "en": "Nobody talks to me like that!",
+   "pt": "Ninguém fala assim comigo!"
+  },
+  {
+   "i": 64,
+   "n": 212,
+   "som": "",
+   "en": "I just did. You do anything more than talk?",
+   "pt": "Pois acabei de falar. Você faz alguma coisa além de falar?"
+  },
+  {
+   "i": 65,
+   "n": 213,
+   "som": "",
+   "en": "Whatever. Are you selling anything or just making small talk?",
+   "pt": "Que seja. Está vendendo alguma coisa ou só jogando conversa fora?"
+  },
+  {
+   "i": 66,
+   "n": 214,
+   "som": "",
+   "en": "My apologies. I’m actually looking around and don’t know the area.",
+   "pt": "Peço desculpas. Na verdade, só estou dando uma olhada e não conheço a área."
+  },
+  {
+   "i": 67,
+   "n": 215,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 68,
+   "n": 216,
+   "som": "",
+   "en": "I’m looking for a locket.",
+   "pt": "Estou procurando um medalhão."
+  },
+  {
+   "i": 69,
+   "n": 217,
+   "som": "",
+   "en": "I need to know more about that haunted house.",
+   "pt": "Preciso saber mais sobre aquela casa mal-assombrada."
+  },
+  {
+   "i": 70,
+   "n": 218,
+   "som": "",
+   "en": "What’s the deal with the old church and those guards?",
+   "pt": "Qual é a da velha igreja e daqueles guardas?"
+  },
+  {
+   "i": 71,
+   "n": 219,
+   "som": "",
+   "en": "Nothing you can provide.",
+   "pt": "Nada que você possa oferecer."
+  },
+  {
+   "i": 72,
+   "n": 220,
+   "som": "",
+   "en": "Have you heard of Vault 13?",
+   "pt": "Já ouviu falar do Refúgio 13?"
+  },
+  {
+   "i": 73,
+   "n": 221,
+   "som": "",
+   "en": "Um, never mind. See you around.",
+   "pt": "Hum, deixa pra lá. A gente se vê."
+  },
+  {
+   "i": 74,
+   "n": 222,
+   "som": "",
+   "en": "Oh, you mean Tyler and his gang? They guard some shit that comes in from Vault City. Big fucking crates. Once in a while you see them get picked up by caravans heading to New Reno.",
+   "pt": "Ah, você quer dizer o Tyler e a turma dele? Eles guardam umas tralhas que chegam de Vault City. Uns caixotes do caralho. De vez em quando dá pra ver as caravanas que vão pra New Reno levando."
+  },
+  {
+   "i": 75,
+   "n": 223,
+   "som": "",
+   "en": "Can I ask you more about them?",
+   "pt": "Posso perguntar mais sobre eles?"
+  },
+  {
+   "i": 76,
+   "n": 224,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 77,
+   "n": 225,
+   "som": "",
+   "en": "OK, thanks. Bye.",
+   "pt": "Tá, valeu. Tchau."
+  },
+  {
+   "i": 78,
+   "n": 226,
+   "som": "",
+   "en": "What else you wanna know?",
+   "pt": "O que mais quer saber?"
+  },
+  {
+   "i": 79,
+   "n": 227,
+   "som": "",
+   "en": "Who’s Tyler?",
+   "pt": "Quem é Tyler?"
+  },
+  {
+   "i": 80,
+   "n": 228,
+   "som": "",
+   "en": "Where’s New Reno?",
+   "pt": "Onde fica New Reno?"
+  },
+  {
+   "i": 81,
+   "n": 229,
+   "som": "",
+   "en": "So, what are they guarding?",
+   "pt": "E o que eles estão guardando?"
+  },
+  {
+   "i": 82,
+   "n": 230,
+   "som": "",
+   "en": "I want to ask you about something else.",
+   "pt": "Quero perguntar sobre outra coisa."
+  },
+  {
+   "i": 83,
+   "n": 231,
+   "som": "",
+   "en": "That’s it. Bye.",
+   "pt": "É só isso. Tchau."
+  },
+  {
+   "i": 84,
+   "n": 232,
+   "som": "",
+   "en": "Tyler's just some weasel who screwed all the rest of us out of a sweet deal with\r\n Metzger, but fuck that shit! I don't fucking care anymore. I could kick his fucking ass though.\r\n Lara and him still have some really bad blood. Something about Tyler and her brother.",
+   "pt": "O Tyler é só um verme que ferrou com todo o resto da gente num negócio bom com o Metzger, mas dane-se essa merda! Não tô mais nem aí. Se bem que eu dava um pau nele. A Lara e ele ainda têm uma rixa feia. Alguma coisa entre o Tyler e o irmão dela."
+  },
+  {
+   "i": 85,
+   "n": 233,
+   "som": "",
+   "en": "That could be useful. Can I ask you more about them?",
+   "pt": "Isso pode ser útil. Posso perguntar mais sobre eles?"
+  },
+  {
+   "i": 86,
+   "n": 234,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 87,
+   "n": 235,
+   "som": "",
+   "en": "OK, thanks. Bye.",
+   "pt": "Tá, valeu. Tchau."
+  },
+  {
+   "i": 88,
+   "n": 236,
+   "som": "",
+   "en": "New Reno is down to the south a long ways, then east some. There's a lot\r\n of action to be made there, but it's pretty fucking dangerous too. I might head back\r\n some day. Here, I can show you where it's at on that fancy screen thing of yours.",
+   "pt": "New Reno fica lá bem pro sul, e depois um pouco pro leste. Tem muito agito por lá, mas é perigoso pra caralho também. Um dia talvez eu volte. Ó, posso te mostrar onde fica nessa sua telinha chique."
+  },
+  {
+   "i": 89,
+   "n": 237,
+   "som": "",
+   "en": "I think I can find it now. Can I ask you more about them?",
+   "pt": "Acho que agora consigo achar. Posso perguntar mais sobre eles?"
+  },
+  {
+   "i": 90,
+   "n": 238,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 91,
+   "n": 239,
+   "som": "",
+   "en": "OK, thanks. Bye.",
+   "pt": "Tá, valeu. Tchau."
+  },
+  {
+   "i": 92,
+   "n": 240,
+   "som": "",
+   "en": "Hell if I know.",
+   "pt": "Sei lá, porra."
+  },
+  {
+   "i": 93,
+   "n": 241,
+   "som": "",
+   "en": "Interesting. Can I ask you more about them?",
+   "pt": "Interessante. Posso perguntar mais sobre eles?"
+  },
+  {
+   "i": 94,
+   "n": 242,
+   "som": "",
+   "en": "Can I ask you something else?",
+   "pt": "Posso perguntar outra coisa?"
+  },
+  {
+   "i": 95,
+   "n": 243,
+   "som": "",
+   "en": "OK, thanks. Bye.",
+   "pt": "Tá, valeu. Tchau."
+  },
+  {
+   "i": 96,
+   "n": 244,
+   "som": "",
+   "en": "For you, I will sell jet for $500.",
+   "pt": "Pra você, vendo Jet por $500."
+  },
+  {
+   "i": 97,
+   "n": 245,
+   "som": "",
+   "en": "No, thanks. Bye.",
+   "pt": "Não, valeu. Tchau."
+  },
+  {
+   "i": 98,
+   "n": 246,
+   "som": "",
+   "en": "No, thanks, but I would like to ask you something.",
+   "pt": "Não, valeu, mas quero perguntar uma coisa."
+  },
+  {
+   "i": 99,
+   "n": 247,
+   "som": "",
+   "en": "That’s too much!",
+   "pt": "É muito caro!"
+  },
+  {
+   "i": 100,
+   "n": 248,
+   "som": "",
+   "en": "OK, I’ll buy it.",
+   "pt": "Tá, vou comprar."
+  },
+  {
+   "i": 101,
+   "n": 249,
+   "som": "",
+   "en": "If you don’t have the money, come back when you can afford it. Don't let me see\r\n you buying from anyone else or I'll kick your fucking ass. I'm the only one with the pure\r\n uncut shit, shipped directly from New Reno. ",
+   "pt": "Se não tem o dinheiro, volta quando puder pagar. Não me deixa te ver comprando de outro, senão te arrebento. Sou o único com a parada pura, sem batizar, direto de New Reno. "
+  },
+  {
+   "i": 102,
+   "n": 250,
+   "som": "",
+   "en": "Wait, I’ll buy it.",
+   "pt": "Espera, vou comprar."
+  },
+  {
+   "i": 103,
+   "n": 251,
+   "som": "",
+   "en": "Well, can I ask you something?",
+   "pt": "Bom, posso perguntar uma coisa?"
+  },
+  {
+   "i": 104,
+   "n": 252,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 105,
+   "n": 253,
+   "som": "",
+   "en": "OK, I’ll drop the price to $350, but no less! That’s my final offer. You got to pay\r\n top dollar for the good shit. Don't buy from Tubby or any of those losers. They cut their\r\n shit. I'm the only one for miles that can get a hold of the best stuff.",
+   "pt": "Tá, baixo pra $350, mas nem um centavo a menos! É minha oferta final. Coisa boa se paga caro. Não compra do Tubby nem desses otários. Eles batizam a parada. Sou o único num raio de milhas que consegue a melhor."
+  },
+  {
+   "i": 106,
+   "n": 254,
+   "som": "",
+   "en": "Forget it. Can I ask you something?",
+   "pt": "Esquece. Posso perguntar uma coisa?"
+  },
+  {
+   "i": 107,
+   "n": 255,
+   "som": "",
+   "en": "OK, I’ll buy it.",
+   "pt": "Tá, vou comprar."
+  },
+  {
+   "i": 108,
+   "n": 256,
+   "som": "",
+   "en": "Never mind. Bye.",
+   "pt": "Deixa pra lá. Tchau."
+  },
+  {
+   "i": 109,
+   "n": 257,
+   "som": "",
+   "en": "Vault... Vault... Vault 13? Nope, never heard of it. Don't tell me they've come up\r\n with another new chem! Nothing can beat jet!",
+   "pt": "Refúgio... Refúgio... Refúgio 13? Não, nunca ouvi falar. Não me diz que inventaram outro narco novo! Nada bate o Jet!"
+  },
+  {
+   "i": 110,
+   "n": 258,
+   "som": "",
+   "en": "No, you moron.",
+   "pt": "Não, sua anta."
+  },
+  {
+   "i": 111,
+   "n": 259,
+   "som": "",
+   "en": "No, it’s a place. Can I ask something else?",
+   "pt": "Não, é um lugar. Posso perguntar outra coisa?"
+  },
+  {
+   "i": 112,
+   "n": 260,
+   "som": "",
+   "en": "Yes, a wonderful chem.",
+   "pt": "Sim, um narco maravilhoso."
+  },
+  {
+   "i": 113,
+   "n": 261,
+   "som": "",
+   "en": "No, bye.",
+   "pt": "Não, tchau."
+  },
+  {
+   "i": 114,
+   "n": 262,
+   "som": "",
+   "en": "Joey here isn't much of a conversationalist.",
+   "pt": "O Joey aqui não é muito de conversa."
+  },
+  {
+   "i": 115,
+   "n": 300,
+   "som": "",
+   "en": "Probably not. Bye.",
+   "pt": "Acho que não. Tchau."
+  },
+  {
+   "i": 116,
+   "n": 350,
+   "som": "",
+   "en": "You been sleeping? Turns out that Lara's a mean little bitch after all. She gunned Tyler down. I hear Metzger was in on it. Well, I better get back to… work.",
+   "pt": "Andou dormindo? No fim das contas, a Lara é uma vaca das ruins. Meteu bala no Tyler. Ouvi dizer que o Metzger tava metido. Bom, tenho que voltar ao... trabalho."
+  },
+  {
+   "i": 117,
+   "n": 351,
+   "som": "",
+   "en": "You been sleeping? Turns out that Lara was a mean little bitch after all- too bad she's dead. Whipped out Tyler's group. Her gang's running things over there now, last I heard.",
+   "pt": "Andou dormindo? No fim das contas, a Lara era uma vaca das ruins- pena que morreu. Acabou com o grupo do Tyler. Pelo que ouvi, a gangue dela é que manda lá agora."
+  }
+ ]
+}

@@ -1,0 +1,572 @@
+{
+ "arquivo": "DIALOG/HCSEYMOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a spore plant.",
+   "pt": "Você vê uma planta de esporos."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Seymour the spore plant.",
+   "pt": "Você vê Seymour, a planta de esporos."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a spore plant that somehow radiates an aura of intelligence.",
+   "pt": "Você vê uma planta de esporos que, de algum jeito, irradia uma aura de inteligência."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hi! Nice weather we've been having, huh?",
+   "pt": "Oi! Que tempo bom, hein?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Yoo talk?",
+   "pt": "Cê fala?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Rrr?",
+   "pt": "Hein?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Excuse me, but is this the plant that's talking?",
+   "pt": "Com licença, mas é esta a planta que está falando?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Are you connected with that scientist in any way?",
+   "pt": "Você tem alguma ligação com aquele cientista?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Yes, I do talk. Better than some people, it seems. I'd smile at you right now, but I just don't have a mouth. [it laughs] Say, could you do me a big favor?",
+   "pt": "Sim, eu falo. Melhor que certas pessoas, pelo visto. Eu sorriria pra você agora, mas é que não tenho boca. [ri] Escuta, você poderia me fazer um grande favor?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "'Es.",
+   "pt": "'Im."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Nuh.",
+   "pt": "Não."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I'm looking for a better place to be. Right here is nice and all, but frankly, these plants aren't much for conversation.  I was thinking over there, by the building with all the ghouls in it... Would you replant me?",
+   "pt": "Estou procurando um lugar melhor pra ficar. Aqui é legal e tudo, mas, francamente, essas plantas não são muito de conversa. Eu estava pensando ali, perto do prédio com todos os necróticos... Você me replantaria?"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "'Es!",
+   "pt": "'Im!"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Nuh!",
+   "pt": "Não!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I think not.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Great! All you have to do is find a shovel, dig me up, and plant me over there. When you do, I'll tell you a secret.",
+   "pt": "Ótimo! É só achar uma pá, me desenterrar e me plantar ali. Quando fizer isso, te conto um segredo."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Okay!",
+   "pt": "Tá-bão!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Nuh uh.",
+   "pt": "Nã-não."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "All right. Well, um... I'll be waiting here for you. Not like I really have a choice, you know. So long!",
+   "pt": "Tudo bem. Bom, hã... Vou ficar aqui esperando. Não que eu tenha muita escolha, sabe. Até!"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Byeeee!",
+   "pt": "Tchaaaau!"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "If you should happen to change your mind, you know where to find me. I've put down roots here. Ha ha ha! Just a little plant humor for you. Oh, don't let me keep you. So long!",
+   "pt": "Se por acaso mudar de ideia, sabe onde me achar. Criei raízes aqui. Ha ha ha! Só um pouco de humor vegetal pra você. Ah, não quero te prender. Até!"
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Well said, well said! How delightful to see a homo sapiens use its brain to its fullest extent. My dear friend, would you be willing to do me a favor?",
+   "pt": "Muito bem dito, muito bem dito! Que delícia ver um homo sapiens usando o cérebro em toda a sua capacidade. Cara amizade, você se disporia a me fazer um favor?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "'Es.",
+   "pt": "'Im."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Nuh!",
+   "pt": "Não!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Why, yes! Yes, it is! Very astute, friend, very astute. I can see you didn't germinate yesterday! My fine-stemmed companion, would you be so kind as to do me a favor?",
+   "pt": "Ora, sim! Sim, é! Muito perspicaz, amizade, muito perspicaz. Dá pra ver que você não germinou ontem! Cara companhia de caule fino, teria a gentileza de me fazer um favor?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I don't think so.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Deee-lightful! I'm very, very pleased. Just find yourself a shovel and come on back. When you're done, maybe I can tell you a secret. My friend, I do hope you continue to flower.",
+   "pt": "Que deleeeeite! Estou muito, muito contente. É só achar uma pá e voltar. Quando terminar, talvez eu possa te contar um segredo. Cara amizade, espero mesmo que continue florescendo."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Um, right. So long.",
+   "pt": "Hum, certo. Até."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I changed my mind.",
+   "pt": "Mudei de ideia."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Oh, yes, the Professor. He grew me from a tiny spore and nurtured me... but I realized from an early age that if I were to act as smart as I truly\r\n am, he'd cut me into pieces to examine me.  So, I played dumb and got planted out here. It's nice... but I'd like to branch out a little.\r\n Y'know, maybe get planted someplace else...",
+   "pt": "Ah, sim, o Professor. Ele me cultivou a partir de um esporo minúsculo e cuidou de mim... mas percebi desde cedo que, se eu demonstrasse a inteligência que tenho de verdade, ele ia me cortar em pedaços pra me examinar. Então, me fiz de planta burra e me plantaram aqui fora. É legal... mas eu queria criar novos ramos. Sabe, talvez ser plantado em outro lugar..."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "\"Branch out.\" Indeed.",
+   "pt": "\"Criar novos ramos.\" Pois é."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Right. What do you want?",
+   "pt": "Certo. O que você quer?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Uh... huh. I gotta go. Bye.",
+   "pt": "Aham... hum. Preciso ir. Tchau."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "So does he still have the scorpion? That thing is a mean chess player... it has a lot of bark and plenty of bite,\r\n if you know what I mean... but I know how to beat him. If you do me a favor, I'll tell you how.",
+   "pt": "Então ele ainda tem o escorpião? Aquele bicho é um enxadrista danado... é casca grossa e não é só folha, se é que você me entende... mas eu sei como vencê-lo. Se me fizer um favor, te conto como."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Really? How?",
+   "pt": "Sério? Como?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "That's fascinating. A chess-playing plant. How prosaic. Goodbye.",
+   "pt": "Que fascinante. Uma planta que joga xadrez. Que prosaico. Adeus."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "My fine friend, if you will replant me near the ghouls' home over there, I will be happy to impart my deep-rooted knowledge of chess.",
+   "pt": "Cara amizade, se me replantar perto da casa dos necróticos ali, terei prazer em transmitir o meu conhecimento profundamente enraizado sobre xadrez."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "It's a deal.",
+   "pt": "Fechado."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "No thanks. I'll handle the scorpion on my own.",
+   "pt": "Não, valeu. Eu me viro com o escorpião."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Ahh, my friend, you have returned. This is quite a delightful place here. The shade is perfect, and the company is simply dazzling. That Typhon, what a kidder! He really makes my intellectual sap flow!",
+   "pt": "Ahh, cara amizade, você voltou. Este é um lugar bem agradável. A sombra é perfeita e a companhia é simplesmente deslumbrante. Aquele Typhon, que piadista! Ele faz mesmo a minha seiva intelectual correr!"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Chess?",
+   "pt": "Xadrez?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "What was that you mentioned about chess?",
+   "pt": "O que foi que você falou sobre xadrez?"
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Well, it was about how to beat the professor's scorpion at chess. My friend, it is simplicity itself.\r\n The Flying Liver Attack is like a flytrap to that bug - it walks right into it and then can't extricate itself. I guarantee your success.",
+   "pt": "Bom, era sobre como vencer o escorpião do professor no xadrez. Cara amizade, é a simplicidade em pessoa. O Ataque do Fígado Voador é como uma dioneia pra aquele bicho: ele cai direitinho e depois não consegue se soltar. Garanto o seu sucesso."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "'Anks! Bye!",
+   "pt": "Bigado! Tchau!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "I appreciate the information! Bye!",
+   "pt": "Agradeço a informação! Tchau!"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "My friend! Has the sun been shining upon you? How does your day flower? Are you ready for the move? I certainly am!",
+   "pt": "Cara amizade! O sol tem brilhado sobre você? Como floresce o seu dia? Está tudo pronto pra mudança? Eu com certeza estou!"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "'Es!",
+   "pt": "'Im!"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Nuh uh! No move!",
+   "pt": "Nã-não! Sem mudança!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Let's go.",
+   "pt": "Vamos."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "I've changed my mind. I don't want to help you.",
+   "pt": "Mudei de ideia. Não quero te ajudar."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I'm so excited I could release a spore cloud all over myself! Let's go!",
+   "pt": "Estou tão animado que podia soltar uma nuvem de esporos em cima de mim mesmo! Vamos!"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "-done-",
+   "pt": "-pronto-"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "That's a pity, that's a pity indeed. I do hope you'll change your mind at some point. Perhaps the pollen of your\r\n indecision will blow my way again. Good day.",
+   "pt": "Que pena, que pena mesmo. Espero que mude de ideia algum dia. Quem sabe o pólen da sua indecisão volte a soprar pro meu lado. Bom dia."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Uh.",
+   "pt": "Hã."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Good day indeed.",
+   "pt": "Bom dia mesmo."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Oooh... the soil here feels so... different. Cleaner, somehow. Probably because I don't have to share it with\r\n those other plants.  Ahhh. Oh! Yes! If you ever run across the Professor and his scorpion, remember this chess\r\n maneuver: It's called the Flying Liver Attack, and the scorpion cannot stand against it.",
+   "pt": "Ooooh... a terra aqui é tão... diferente. Mais limpa, de certa forma. Provavelmente porque não preciso dividir com aquelas outras plantas. Ahhh. Ah! Sim! Se algum dia você topar com o Professor e o escorpião dele, lembre desta manobra de xadrez: chama-se Ataque do Fígado Voador, e o escorpião não resiste a ela."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "'Anks!",
+   "pt": "Bigado!"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Thanks. I'll try that out. Bye!",
+   "pt": "Valeu. Vou experimentar. Tchau!"
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "I would also like to tell you that I happen to know the ghoul Typhon inside this building knows the whereabouts\r\n of a treasure trove. Perhaps that might be useful to you someday.",
+   "pt": "Também queria te contar que, por acaso, sei que o necrótico Typhon, dentro deste prédio, sabe onde há um esconderijo de tesouro. Talvez isso te seja útil algum dia."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "'Anks! Byee!",
+   "pt": "Bigado! Tchaau!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Have you had time to reconsider? Would you like to help me?",
+   "pt": "Já teve tempo de repensar? Gostaria de me ajudar?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "'Es!",
+   "pt": "'Im!"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Nuh!",
+   "pt": "Não!"
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I think not.",
+   "pt": "Acho que não."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "Alas, you do not appear to have a shovel. Until you can find one, I can't go. I await your return with bated pistil.",
+   "pt": "Ai de mim, você não parece ter uma pá. Até conseguir uma, não posso ir. Aguardo o seu retorno com o pistilo na mão."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "Psst! Hey! Hey, pal! Over here!",
+   "pt": "Psiu! Ei! Ei, camarada! Aqui!"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "C'mere! I promise I won't hurt you.",
+   "pt": "Chega aqui! Prometo que não te machuco."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Come on. You scared of a plant?",
+   "pt": "Vamos lá. Está com medo de uma planta?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "Over here! Let's get to it!",
+   "pt": "Aqui! Vamos logo com isso!"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Yes, I'm a talking plant. Get over it and talk to me.",
+   "pt": "Sim, sou uma planta que fala. Supera e conversa comigo."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Whoa, friend. Don't just start digging. We've got to strategize the move first. Let's talk it over.",
+   "pt": "Epa, amizade. Não vá logo cavando. Primeiro precisamos traçar a estratégia da mudança. Vamos conversar."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "You replanted Seymour by the old-ghouls home.",
+   "pt": "Você replantou o Seymour perto da casa dos velhos necróticos."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Haf shuvl! Plant now!",
+   "pt": "Tem pá! Plantar já!"
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "It just so happens I have a shovel right here. Let's go.",
+   "pt": "Por acaso tenho uma pá bem aqui. Vamos."
+  }
+ ]
+}

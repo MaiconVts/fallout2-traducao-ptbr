@@ -1,0 +1,600 @@
+{
+ "arquivo": "DIALOG/HCLIZ.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a woman wearing a perpetual scowl.",
+   "pt": "Você vê uma mulher com uma carranca permanente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Liz, the manager of the General Store.",
+   "pt": "Você vê Liz, a gerente do Armazém."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a middle-aged woman whose scowl has eroded her face. She looks like one of those\r\n people who takes a perverse pleasure in a hard life.",
+   "pt": "Você vê uma mulher de meia-idade cuja carranca desgastou o rosto. Parece ser daquelas pessoas que sentem um prazer perverso numa vida dura."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hi. I’m Liz. What do you want?",
+   "pt": "Oi. Eu sou Liz. O que você quer?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Now what?",
+   "pt": "E agora?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Nggg! Nnnnnng!",
+   "pt": "Nggg! Nnnnnng!"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Me nget ssssstUFF!",
+   "pt": "Mim nquer COOOOIsa!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I’d like to buy something.",
+   "pt": "Quero comprar uma coisa."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "What can you tell me about this town?",
+   "pt": "O que você pode me dizer sobre esta cidade?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I want to kill something. What’s around?",
+   "pt": "Quero matar alguma coisa. O que tem por aí?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "What’s up with the guns in your basement?",
+   "pt": "Qual é a das armas no seu porão?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I understand you have a surplus of weapons. I need some.",
+   "pt": "Soube que você tem armas sobrando. Preciso de algumas."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Nothing.",
+   "pt": "Nada."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Oh, god… another addle-headed mutant baby. When will someone just shoot these things?",
+   "pt": "Ai, meu Deus... mais um bebê mutante abobado. Quando é que alguém vai simplesmente dar um tiro nesses trecos?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Gurgle.",
+   "pt": "Gugu."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Speak slowly and clearly and I’ll see if I can help you.",
+   "pt": "Fale devagar e com clareza, que eu vejo se posso ajudar."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Nn! Stuff! Me!",
+   "pt": "Nn! Coisa! Mim!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Dood bye!",
+   "pt": "Té logo!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "You want to buy something?",
+   "pt": "Você quer comprar alguma coisa?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Yes!",
+   "pt": "Sim!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "No no no.",
+   "pt": "Não não não."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "All right. What do you want?",
+   "pt": "Tá bom. O que você quer?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Barter.",
+   "pt": "Negociar."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Don’t forget the service charge.",
+   "pt": "Não esqueça a taxa de serviço."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Tank yoo!",
+   "pt": "Bigado!"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You want to buy something? Fine. This is what I’ve got.",
+   "pt": "Quer comprar alguma coisa? Tudo bem. É isto que eu tenho."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "One other thing...",
+   "pt": "Mais uma coisa..."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Thanks. See ya.",
+   "pt": "Valeu. Até mais."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "It’s a boring little mining town filled with all sorts of undesirables. You want a guided tour,\r\n talk to Steve or someone.",
+   "pt": "É uma cidadezinha mineradora sem graça, cheia de tudo que é tipo indesejável. Se quer um passeio guiado, fala com o Steve ou alguém."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Wow, a crabby one. I have more questions.",
+   "pt": "Uau, que rabugice. Tenho mais perguntas."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Okay. Bye.",
+   "pt": "Tá. Tchau."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "What’d you have in mind for killing?",
+   "pt": "O que você tinha em mente pra matar?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Radscorpions, rats, that sort of thing.",
+   "pt": "Escorpiões radioativos, ratos, esse tipo de coisa."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Oh, the occasional humanoid.",
+   "pt": "Ah, um ou outro humanoide."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You. Die, bitch.",
+   "pt": "Você. Morre, sua vaca."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Bad guys.",
+   "pt": "Gente ruim."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "No one. Forget it.",
+   "pt": "Ninguém. Esquece."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Who told you about that?? I mean… of course not! Don’t be ridiculous!",
+   "pt": "Quem te contou sobre isso?? Quer dizer... claro que não! Deixa de bobagem!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Relax. Jacob told me.",
+   "pt": "Calma. O Jacob me contou."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Yeah, well, it’s all over town and it’s an open secret.",
+   "pt": "É, bom, a cidade inteira sabe, é um segredo de polichinelo."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Your secret’s safe. I got it from a reliable source.",
+   "pt": "Seu segredo está seguro. Soube de fonte confiável."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "You might try the caves or the area near the homes. I understand there are plenty of monsters\r\n there.",
+   "pt": "Você pode tentar as cavernas ou a área perto das casas. Ouvi dizer que tem um monte de monstros lá."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Humanoids, eh? Any humanoids in particular?",
+   "pt": "Humanoides, é? Algum em particular?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Humans.",
+   "pt": "Humanos."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Ghouls.",
+   "pt": "Necróticos."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Mutants.",
+   "pt": "Mutantes."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Just kidding.",
+   "pt": "Brincadeira."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "What’s your definition of a bad guy?",
+   "pt": "Qual é a sua definição de gente ruim?"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Anyone I don’t like. Humanoids, mostly.",
+   "pt": "Qualquer um de quem eu não goste. Humanoides, na maioria."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Anyone who gets in my way.",
+   "pt": "Qualquer um que se meta no meu caminho."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "It’s a pretty fluid definition.",
+   "pt": "É uma definição bem flexível."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Oh, well, if you got it from a reliable source, then yeah. Are you going to put an end to the\r\n mutants’ domination?",
+   "pt": "Ah, bom, se você soube de fonte confiável, então tá. Você vai pôr fim ao domínio dos mutantes?"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Yep.",
+   "pt": "Vou."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Then I guess I’d better start cleaning up the loose ends.",
+   "pt": "Então acho melhor eu começar a amarrar as pontas soltas."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "-done- ",
+   "pt": "-pronto- "
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "I don’t support killin’ in this store. Get out.",
+   "pt": "Não apoio matança nesta loja. Sai."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Yeah, whatever. Bitch.",
+   "pt": "Tá, que seja. Vaca."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Ghouls are useful slaves. They ain’t got enough minds of their own to be people, but they ain’t\r\n worth killin’, either. I don’t support the killin’ of ghouls.",
+   "pt": "Necróticos são escravos úteis. Não têm cabeça o bastante pra serem gente, mas também não vale a pena matar. Não apoio matança de necróticos."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "Fine. I want something else.",
+   "pt": "Tá. Quero outra coisa."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Whatever. Bye.",
+   "pt": "Que seja. Tchau."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "If you’re really interested in killing mutants, maybe you ought to go talk to Jacob the chemist.",
+   "pt": "Se você está mesmo a fim de matar mutantes, talvez deva ir falar com Jacob, o químico."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "Jacob, eh? Will do.",
+   "pt": "Jacob, é? Pode deixar."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Thought you might be. Now get along.",
+   "pt": "Achei que ia querer. Agora vai andando."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "In that case, take the hidden passage in the floor in my room down to the stronghold. I got a\r\n small arsenal down there. Git going.",
+   "pt": "Nesse caso, pegue a passagem secreta no chão do meu quarto e desça até o esconderijo. Tenho um pequeno arsenal lá embaixo. Vai logo."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "Coincidentally, I got rid of all the guns I had except what you see here. Help you with\r\n somethin’ else?",
+   "pt": "Por coincidência, me livrei de todas as armas que tinha, menos as que você está vendo aqui. Posso ajudar em mais alguma coisa?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "I ain’t sellin’ to you. Get out of my store.",
+   "pt": "Não vendo pra você. Sai da minha loja."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "-done - ",
+   "pt": "-pronto- "
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "The store is closed. We open at eight.",
+   "pt": "A loja está fechada. Abrimos às oito."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Hey! Get away from there!",
+   "pt": "Ei! Sai daí!"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "That's it! You asked for it!",
+   "pt": "Chega! Você pediu!"
+  },
+  {
+   "i": 76,
+   "n": 178,
+   "som": "",
+   "en": "I don't care if you got it from God himself! I'm just gonna make damn sure nobody else finds out.",
+   "pt": "Não quero saber se o próprio Deus te contou! Vou garantir de uma vez que ninguém mais descubra."
+  },
+  {
+   "i": 77,
+   "n": 179,
+   "som": "",
+   "en": "Hey! Don't go down there!",
+   "pt": "Ei! Não desce aí!"
+  },
+  {
+   "i": 78,
+   "n": 180,
+   "som": "",
+   "en": "I'm not going to warn you again. Stay away from there!",
+   "pt": "Não vou avisar de novo. Fica longe daí!"
+  },
+  {
+   "i": 79,
+   "n": 181,
+   "som": "",
+   "en": "That's it! Get over here!",
+   "pt": "Chega! Vem aqui!"
+  },
+  {
+   "i": 80,
+   "n": 182,
+   "som": "",
+   "en": "What else are you going to bother me with?",
+   "pt": "Com o que mais você vai me encher?"
+  },
+  {
+   "i": 81,
+   "n": 183,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 82,
+   "n": 184,
+   "som": "",
+   "en": "[continue]",
+   "pt": "[continuar]"
+  },
+  {
+   "i": 83,
+   "n": 185,
+   "som": "",
+   "en": "Hey! Who the hell is out there?",
+   "pt": "Ei! Quem diabos está aí fora?"
+  },
+  {
+   "i": 84,
+   "n": 186,
+   "som": "",
+   "en": "I don't know who you are, but I'm comin' for ya'.",
+   "pt": "Não sei quem você é, mas vou te pegar."
+  }
+ ]
+}

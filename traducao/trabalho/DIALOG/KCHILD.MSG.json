@@ -1,0 +1,698 @@
+{
+ "arquivo": "DIALOG/KCHILD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see one of Klamath's Children.",
+   "pt": "Você vê uma das crianças de Klamath."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see one of Klamath's Children.",
+   "pt": "Você vê uma das crianças de Klamath."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "Don't eat me!",
+   "pt": "Não me come!"
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "Eeeee! The boogy-monster!",
+   "pt": "Iiiiii! O bicho-papão!"
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "Daddy says you're a bad person.",
+   "pt": "Papai falou que você é do mal."
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "Aieeee! Run away!",
+   "pt": "Aaaai! Corre!"
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "You're scaring me.",
+   "pt": "Você tá me assustando."
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": "Stop looking at me.",
+   "pt": "Para de olhar pra mim."
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "I'm not supposed to talk to tribals.",
+   "pt": "Eu não posso falar com gente de tribo."
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "You're just like the Duntons.",
+   "pt": "Você é que nem os Dunton."
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "My mom said you'll eat me if I'm bad.",
+   "pt": "Minha mãe falou que você vai me comer se eu for malcriado."
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "I'm not afraid of you!",
+   "pt": "Eu não tenho medo de você!"
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "Help meee!",
+   "pt": "Socorrooo!"
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "It's after me!",
+   "pt": "Tá atrás de mim!"
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": "Please don't hurt me!",
+   "pt": "Por favor, não me machuca!"
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "Stay away from me!",
+   "pt": "Fica longe de mim!"
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "Eeeeeeeee!",
+   "pt": "Iiiiiiiii!"
+  },
+  {
+   "i": 17,
+   "n": 165,
+   "som": "",
+   "en": "I hate you!",
+   "pt": "Eu te odeio!"
+  },
+  {
+   "i": 18,
+   "n": 166,
+   "som": "",
+   "en": "Mommy, mommy, mommy!",
+   "pt": "Mamãe, mamãe, mamãe!"
+  },
+  {
+   "i": 19,
+   "n": 167,
+   "som": "",
+   "en": "Leave me alone!",
+   "pt": "Me deixa em paz!"
+  },
+  {
+   "i": 20,
+   "n": 168,
+   "som": "",
+   "en": "You stink!",
+   "pt": "Você fede!"
+  },
+  {
+   "i": 21,
+   "n": 170,
+   "som": "",
+   "en": "Hello there.",
+   "pt": "Oi."
+  },
+  {
+   "i": 22,
+   "n": 171,
+   "som": "",
+   "en": "Want to play house?",
+   "pt": "Quer brincar de casinha?"
+  },
+  {
+   "i": 23,
+   "n": 172,
+   "som": "",
+   "en": "Do you really poke a bone through your nose?",
+   "pt": "Você enfia mesmo um osso no nariz?"
+  },
+  {
+   "i": 24,
+   "n": 173,
+   "som": "",
+   "en": "How come you're so funny looking?",
+   "pt": "Por que você tem essa cara tão engraçada?"
+  },
+  {
+   "i": 25,
+   "n": 174,
+   "som": "",
+   "en": "My mom says you're primitive.",
+   "pt": "Minha mãe diz que você é gente primitiva."
+  },
+  {
+   "i": 26,
+   "n": 175,
+   "som": "",
+   "en": "Has your tribe stopped eating people?",
+   "pt": "A sua tribo já parou de comer gente?"
+  },
+  {
+   "i": 27,
+   "n": 176,
+   "som": "",
+   "en": "Who dressed you so funny?",
+   "pt": "Quem te vestiu desse jeito engraçado?"
+  },
+  {
+   "i": 28,
+   "n": 177,
+   "som": "",
+   "en": "I'll bet you're nicer than you look.",
+   "pt": "Aposto que você é mais legal do que parece."
+  },
+  {
+   "i": 29,
+   "n": 178,
+   "som": "",
+   "en": "Let's play tag. You're it.",
+   "pt": "Vamos brincar de pega-pega. Tá com você."
+  },
+  {
+   "i": 30,
+   "n": 179,
+   "som": "",
+   "en": "You don't smell that bad.",
+   "pt": "Você nem fede tanto assim."
+  },
+  {
+   "i": 31,
+   "n": 180,
+   "som": "",
+   "en": "Have you seen my invisible friend?",
+   "pt": "Você viu o meu amigo invisível?"
+  },
+  {
+   "i": 32,
+   "n": 181,
+   "som": "",
+   "en": "I want to travel the world when I'm as old as you.",
+   "pt": "Eu quero viajar o mundo quando tiver a sua idade."
+  },
+  {
+   "i": 33,
+   "n": 182,
+   "som": "",
+   "en": "You’re a nice tribal, not like the others.",
+   "pt": "Você é gente de tribo legal, não é que nem os outros."
+  },
+  {
+   "i": 34,
+   "n": 183,
+   "som": "",
+   "en": "I bet you do to bathe.",
+   "pt": "Aposto que você toma banho, sim."
+  },
+  {
+   "i": 35,
+   "n": 184,
+   "som": "",
+   "en": "You’re smarter than Torr.",
+   "pt": "Sua cabeça funciona melhor que a do Torr."
+  },
+  {
+   "i": 36,
+   "n": 185,
+   "som": "",
+   "en": "Is that blade you have really sharp?",
+   "pt": "Essa sua lâmina é bem afiada?"
+  },
+  {
+   "i": 37,
+   "n": 186,
+   "som": "",
+   "en": "I want to be just like you when I grow up.",
+   "pt": "Quero ser que nem você quando crescer."
+  },
+  {
+   "i": 38,
+   "n": 187,
+   "som": "",
+   "en": "My dog loves drymeat.",
+   "pt": "Meu cachorro adora carne seca."
+  },
+  {
+   "i": 39,
+   "n": 188,
+   "som": "",
+   "en": "I’ve got a shiny pebble.",
+   "pt": "Eu tenho uma pedrinha brilhante."
+  },
+  {
+   "i": 40,
+   "n": 189,
+   "som": "",
+   "en": "Have you seen my invisible friend?",
+   "pt": "Você viu o meu amigo invisível?"
+  },
+  {
+   "i": 41,
+   "n": 190,
+   "som": "",
+   "en": "Can I join your tribe?",
+   "pt": "Posso entrar pra sua tribo?"
+  },
+  {
+   "i": 42,
+   "n": 191,
+   "som": "",
+   "en": "You're nice.",
+   "pt": "Você é legal."
+  },
+  {
+   "i": 43,
+   "n": 192,
+   "som": "",
+   "en": "You look funny.",
+   "pt": "Você tem uma cara engraçada."
+  },
+  {
+   "i": 44,
+   "n": 193,
+   "som": "",
+   "en": "Whatcha wearing?",
+   "pt": "Que roupa é essa?"
+  },
+  {
+   "i": 45,
+   "n": 194,
+   "som": "",
+   "en": "I want a brahmin ride!",
+   "pt": "Quero andar de brahmin!"
+  },
+  {
+   "i": 46,
+   "n": 195,
+   "som": "",
+   "en": "Are you from far away?",
+   "pt": "Você é de longe?"
+  },
+  {
+   "i": 47,
+   "n": 196,
+   "som": "",
+   "en": "Weeee! Ha Ha Ha!",
+   "pt": "Iupiii! Ha ha ha!"
+  },
+  {
+   "i": 48,
+   "n": 197,
+   "som": "",
+   "en": "Don't leave!",
+   "pt": "Não vai embora!"
+  },
+  {
+   "i": 49,
+   "n": 198,
+   "som": "",
+   "en": "Do you have some food?",
+   "pt": "Você tem comida?"
+  },
+  {
+   "i": 50,
+   "n": 199,
+   "som": "",
+   "en": "Am I bothering you?",
+   "pt": "Tô te incomodando?"
+  },
+  {
+   "i": 51,
+   "n": 200,
+   "som": "",
+   "en": "Where ya going?",
+   "pt": "Aonde você vai?"
+  },
+  {
+   "i": 52,
+   "n": 201,
+   "som": "",
+   "en": "Can I come with you?",
+   "pt": "Posso ir com você?"
+  },
+  {
+   "i": 53,
+   "n": 202,
+   "som": "",
+   "en": "How old are you?",
+   "pt": "Quantos anos você tem?"
+  },
+  {
+   "i": 54,
+   "n": 203,
+   "som": "",
+   "en": "What's your name?",
+   "pt": "Qual é o seu nome?"
+  },
+  {
+   "i": 55,
+   "n": 204,
+   "som": "",
+   "en": "Do you like kids?",
+   "pt": "Você gosta de criança?"
+  },
+  {
+   "i": 56,
+   "n": 205,
+   "som": "",
+   "en": "What is that?",
+   "pt": "O que é isso?"
+  },
+  {
+   "i": 57,
+   "n": 206,
+   "som": "",
+   "en": "Do you wanna play a game?",
+   "pt": "Quer jogar um jogo?"
+  },
+  {
+   "i": 58,
+   "n": 207,
+   "som": "",
+   "en": "Whatcha doing?",
+   "pt": "O que você tá fazendo?"
+  },
+  {
+   "i": 59,
+   "n": 208,
+   "som": "",
+   "en": "Have you seen any bugs?",
+   "pt": "Você viu algum inseto?"
+  },
+  {
+   "i": 60,
+   "n": 209,
+   "som": "",
+   "en": "Where did you get that?",
+   "pt": "Onde você arrumou isso?"
+  },
+  {
+   "i": 61,
+   "n": 210,
+   "som": "",
+   "en": "Can I have that?",
+   "pt": "Me dá isso?"
+  },
+  {
+   "i": 62,
+   "n": 211,
+   "som": "",
+   "en": "What do you do?",
+   "pt": "O que você faz?"
+  },
+  {
+   "i": 63,
+   "n": 212,
+   "som": "",
+   "en": "I can run fast. Wanna see?",
+   "pt": "Eu corro rápido. Quer ver?"
+  },
+  {
+   "i": 64,
+   "n": 213,
+   "som": "",
+   "en": "Watch me! Watch me!",
+   "pt": "Olha eu! Olha eu!"
+  },
+  {
+   "i": 65,
+   "n": 214,
+   "som": "",
+   "en": "Mommy says I talk to much.",
+   "pt": "A mamãe diz que eu falo demais."
+  },
+  {
+   "i": 66,
+   "n": 215,
+   "som": "",
+   "en": "Where is your home?",
+   "pt": "Onde é a sua casa?"
+  },
+  {
+   "i": 67,
+   "n": 216,
+   "som": "",
+   "en": "Heeee! Heeee!",
+   "pt": "Hiiii! Hiiii!"
+  },
+  {
+   "i": 68,
+   "n": 217,
+   "som": "",
+   "en": "Are you gonna stay here?",
+   "pt": "Você vai ficar aqui?"
+  },
+  {
+   "i": 69,
+   "n": 218,
+   "som": "",
+   "en": "Do you have kids?",
+   "pt": "Você tem filhos?"
+  },
+  {
+   "i": 70,
+   "n": 219,
+   "som": "",
+   "en": "Why did you come here?",
+   "pt": "Por que você veio pra cá?"
+  },
+  {
+   "i": 71,
+   "n": 220,
+   "som": "",
+   "en": "I like you.",
+   "pt": "Eu gosto de você."
+  },
+  {
+   "i": 72,
+   "n": 221,
+   "som": "",
+   "en": "Do you like me?",
+   "pt": "Você gosta de mim?"
+  },
+  {
+   "i": 73,
+   "n": 222,
+   "som": "",
+   "en": "Are you married?",
+   "pt": "Você tem marido ou mulher?"
+  },
+  {
+   "i": 74,
+   "n": 223,
+   "som": "",
+   "en": "One, two, three - weee!",
+   "pt": "Um, dois, três - iupi!"
+  },
+  {
+   "i": 75,
+   "n": 1000,
+   "som": "",
+   "en": "Elder",
+   "pt": "Anciã"
+  },
+  {
+   "i": 76,
+   "n": 1001,
+   "som": "",
+   "en": "Founder",
+   "pt": "Fundador"
+  },
+  {
+   "i": 77,
+   "n": 1002,
+   "som": "",
+   "en": "Vault Dweller",
+   "pt": "Habitante do Refúgio"
+  },
+  {
+   "i": 78,
+   "n": 1003,
+   "som": "",
+   "en": "Arroyo",
+   "pt": "Arroyo"
+  },
+  {
+   "i": 79,
+   "n": 1004,
+   "som": "",
+   "en": "Klamath",
+   "pt": "Klamath"
+  },
+  {
+   "i": 80,
+   "n": 1005,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 81,
+   "n": 1006,
+   "som": "",
+   "en": "Chosen One",
+   "pt": "Alma Escolhida"
+  },
+  {
+   "i": 82,
+   "n": 1007,
+   "som": "",
+   "en": "Shaman",
+   "pt": "Xamã"
+  },
+  {
+   "i": 83,
+   "n": 1008,
+   "som": "",
+   "en": "Hakunin",
+   "pt": "Hakunin"
+  },
+  {
+   "i": 84,
+   "n": 1009,
+   "som": "",
+   "en": "Healing Powder",
+   "pt": "Pó curativo"
+  },
+  {
+   "i": 85,
+   "n": 1010,
+   "som": "",
+   "en": "Bridge",
+   "pt": "Ponte"
+  },
+  {
+   "i": 86,
+   "n": 1011,
+   "som": "",
+   "en": "Mynoc",
+   "pt": "Mynoc"
+  },
+  {
+   "i": 87,
+   "n": 1100,
+   "som": "",
+   "en": "The Elder is your mother and our leader.",
+   "pt": "A Anciã é sua mãe e nossa líder."
+  },
+  {
+   "i": 88,
+   "n": 1101,
+   "som": "",
+   "en": "Our great ancestor who gave us knowledge.",
+   "pt": "Nosso grande ancestral, que nos deu o conhecimento."
+  },
+  {
+   "i": 89,
+   "n": 1102,
+   "som": "",
+   "en": "The first to fight and win over chaos.",
+   "pt": "O primeiro a lutar e a vencer o caos."
+  },
+  {
+   "i": 90,
+   "n": 1103,
+   "som": "",
+   "en": "That would be our beautiful village.",
+   "pt": "Seria a nossa bela aldeia."
+  },
+  {
+   "i": 91,
+   "n": 1104,
+   "som": "",
+   "en": "That’s trading outpost a few days east of here.",
+   "pt": "É um posto de comércio a uns dias de viagem a leste daqui."
+  },
+  {
+   "i": 92,
+   "n": 1105,
+   "som": "",
+   "en": "The Vault is heaven.",
+   "pt": "O Refúgio é o paraíso."
+  },
+  {
+   "i": 93,
+   "n": 1106,
+   "som": "",
+   "en": "You are the Chosen One.",
+   "pt": "Você é a Alma Escolhida."
+  },
+  {
+   "i": 94,
+   "n": 1107,
+   "som": "",
+   "en": "He heals us with his herbs and magic. He is in the north part\r\n of our village.",
+   "pt": "Ele nos cura com suas ervas e magia. Fica na parte norte da aldeia."
+  },
+  {
+   "i": 95,
+   "n": 1108,
+   "som": "",
+   "en": "He heals us with his herbs and magic. He is in the north part\r\n of our village.",
+   "pt": "Ele nos cura com suas ervas e magia. Fica na parte norte da aldeia."
+  },
+  {
+   "i": 96,
+   "n": 1109,
+   "som": "",
+   "en": "It is a magic powder which will heal you, but will make you\r\n sleepy.",
+   "pt": "É um pó mágico que cura, mas dá sono."
+  },
+  {
+   "i": 97,
+   "n": 1110,
+   "som": "",
+   "en": "The Great Bridge exits our village in the south.",
+   "pt": "A Grande Ponte é a saída sul da nossa aldeia."
+  },
+  {
+   "i": 98,
+   "n": 1111,
+   "som": "",
+   "en": "He guards the bridge leading into our village.",
+   "pt": "Ele guarda a ponte que leva à nossa aldeia."
+  }
+ ]
+}

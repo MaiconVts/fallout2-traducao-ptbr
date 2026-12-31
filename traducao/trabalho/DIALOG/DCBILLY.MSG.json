@@ -1,0 +1,747 @@
+{
+ "arquivo": "DIALOG/DCBILLY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a patron of the Hole.",
+   "pt": "Você vê um freguês do Hole."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "This fellow sure isn't very attractive.",
+   "pt": "Esse sujeito não é nada bonito."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "This guy's only got one tooth.",
+   "pt": "Esse cara só tem um dente."
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "[TALK]",
+   "pt": "[Falar]"
+  },
+  {
+   "i": 4,
+   "n": 153,
+   "som": "",
+   "en": "Your wife sure is pretty!",
+   "pt": "Sua mulher é bem bonita!"
+  },
+  {
+   "i": 5,
+   "n": 154,
+   "som": "",
+   "en": "Get away from us.",
+   "pt": "Sai de perto da gente."
+  },
+  {
+   "i": 6,
+   "n": 155,
+   "som": "",
+   "en": "You like her, huh?",
+   "pt": "Gostou dela, hein?"
+  },
+  {
+   "i": 7,
+   "n": 156,
+   "som": "",
+   "en": "Yes, she is.",
+   "pt": "É bonita, sim."
+  },
+  {
+   "i": 8,
+   "n": 157,
+   "som": "",
+   "en": "Yup.",
+   "pt": "Pois é."
+  },
+  {
+   "i": 9,
+   "n": 158,
+   "som": "",
+   "en": "I sure would like to do her.",
+   "pt": "Bem que eu queria pegar ela."
+  },
+  {
+   "i": 10,
+   "n": 159,
+   "som": "",
+   "en": "Go right ahead.",
+   "pt": "Vai fundo."
+  },
+  {
+   "i": 11,
+   "n": 160,
+   "som": "",
+   "en": "OK. That’ll be $50.",
+   "pt": "Tá. São $50."
+  },
+  {
+   "i": 12,
+   "n": 161,
+   "som": "",
+   "en": "Sure, but it’ll cost you $200.",
+   "pt": "Claro, mas vai custar $200."
+  },
+  {
+   "i": 13,
+   "n": 162,
+   "som": "",
+   "en": "No way! Get away from us!",
+   "pt": "Nem pensar! Sai de perto da gente!"
+  },
+  {
+   "i": 14,
+   "n": 163,
+   "som": "",
+   "en": "OK.",
+   "pt": "Tá."
+  },
+  {
+   "i": 15,
+   "n": 164,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 16,
+   "n": 165,
+   "som": "",
+   "en": "Alright! Now come with Billy, sweetie.",
+   "pt": "Beleza! Agora vem com o Billy, doçura."
+  },
+  {
+   "i": 17,
+   "n": 166,
+   "som": "",
+   "en": "Now go away.",
+   "pt": "Agora vai embora."
+  },
+  {
+   "i": 18,
+   "n": 167,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 19,
+   "n": 168,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 20,
+   "n": 169,
+   "som": "",
+   "en": "Aw, shucks.",
+   "pt": "Ah, poxa."
+  },
+  {
+   "i": 21,
+   "n": 170,
+   "som": "",
+   "en": "[done]",
+   "pt": "[Fim]"
+  },
+  {
+   "i": 22,
+   "n": 171,
+   "som": "",
+   "en": "I am plumb tuckered out.",
+   "pt": "Estou morto de cansaço."
+  },
+  {
+   "i": 23,
+   "n": 172,
+   "som": "",
+   "en": "I’ll come back.",
+   "pt": "Eu volto depois."
+  },
+  {
+   "i": 24,
+   "n": 173,
+   "som": "",
+   "en": "OK.",
+   "pt": "Tá."
+  },
+  {
+   "i": 25,
+   "n": 174,
+   "som": "",
+   "en": "You sure are a pretty thing.",
+   "pt": "Que coisinha linda você é."
+  },
+  {
+   "i": 26,
+   "n": 175,
+   "som": "",
+   "en": "Get away from me.",
+   "pt": "Sai de perto de mim."
+  },
+  {
+   "i": 27,
+   "n": 176,
+   "som": "",
+   "en": "Give me $200 and you can spend some time with me.",
+   "pt": "Me dá $200 e você pode passar um tempo comigo."
+  },
+  {
+   "i": 28,
+   "n": 177,
+   "som": "",
+   "en": "I cost $50, Mac.",
+   "pt": "Eu custo $50, meu chapa."
+  },
+  {
+   "i": 29,
+   "n": 178,
+   "som": "",
+   "en": "Hee hee. Thanks.",
+   "pt": "Hi hi. Valeu."
+  },
+  {
+   "i": 30,
+   "n": 179,
+   "som": "",
+   "en": "I don’t have enough money.",
+   "pt": "Não tenho dinheiro suficiente."
+  },
+  {
+   "i": 31,
+   "n": 180,
+   "som": "",
+   "en": "Ok, $50 then.",
+   "pt": "Então tá, $50."
+  },
+  {
+   "i": 32,
+   "n": 181,
+   "som": "",
+   "en": "Too bad for you.",
+   "pt": "Azar o seu."
+  },
+  {
+   "i": 33,
+   "n": 182,
+   "som": "",
+   "en": "See you around.",
+   "pt": "A gente se vê."
+  },
+  {
+   "i": 34,
+   "n": 183,
+   "som": "",
+   "en": "Don’t bother me. I’m scoping for nice-looking chicks.",
+   "pt": "Não me atrapalha. Estou de olho em umas gatinhas."
+  },
+  {
+   "i": 35,
+   "n": 184,
+   "som": "",
+   "en": "Good luck. You’ll need it.",
+   "pt": "Boa sorte. Você vai precisar."
+  },
+  {
+   "i": 36,
+   "n": 185,
+   "som": "",
+   "en": "What am I, chopped liver?",
+   "pt": "E eu sou o quê, resto de feira?"
+  },
+  {
+   "i": 37,
+   "n": 186,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 38,
+   "n": 187,
+   "som": "",
+   "en": "Oooh. OK. Bye.",
+   "pt": "Uuuh. Tá. Tchau."
+  },
+  {
+   "i": 39,
+   "n": 188,
+   "som": "",
+   "en": "[looks you up and down] No. I like chopped liver.",
+   "pt": "[olha você de cima a baixo] Não. Eu gosto de resto de feira."
+  },
+  {
+   "i": 40,
+   "n": 189,
+   "som": "",
+   "en": "I don’t need this from you!",
+   "pt": "Não preciso ouvir isso de você!"
+  },
+  {
+   "i": 41,
+   "n": 190,
+   "som": "",
+   "en": "Excuse me, I have to go.",
+   "pt": "Com licença, tenho que ir."
+  },
+  {
+   "i": 42,
+   "n": 191,
+   "som": "",
+   "en": "Too bad. I thought you were cute.",
+   "pt": "Que pena. Achei que você era uma graça."
+  },
+  {
+   "i": 43,
+   "n": 203,
+   "som": "",
+   "en": "I want my money back.",
+   "pt": "Quero meu dinheiro de volta."
+  },
+  {
+   "i": 44,
+   "n": 204,
+   "som": "",
+   "en": "I ain't giving you anything but a hole in the head.",
+   "pt": "A única coisa que vou te dar é um buraco na cabeça."
+  },
+  {
+   "i": 45,
+   "n": 205,
+   "som": "",
+   "en": "OK, here you go.",
+   "pt": "Tá, aqui está."
+  },
+  {
+   "i": 46,
+   "n": 225,
+   "som": "",
+   "en": "I don't have it.",
+   "pt": "Não tenho."
+  },
+  {
+   "i": 47,
+   "n": 206,
+   "som": "",
+   "en": "Hey.",
+   "pt": "Ei."
+  },
+  {
+   "i": 48,
+   "n": 207,
+   "som": "",
+   "en": "Oh come on, give ",
+   "pt": "Ah, qual é, dá pro "
+  },
+  {
+   "i": 49,
+   "n": 208,
+   "som": "",
+   "en": " another chance here.",
+   "pt": " mais uma chance aí."
+  },
+  {
+   "i": 50,
+   "n": 209,
+   "som": "",
+   "en": "I can see you don't want to talk to me. I'm leaving.",
+   "pt": "Já vi que você não quer falar comigo. Estou indo."
+  },
+  {
+   "i": 51,
+   "n": 210,
+   "som": "",
+   "en": "I gave you your chance and you blew it.",
+   "pt": "Te dei sua chance e você estragou."
+  },
+  {
+   "i": 52,
+   "n": 211,
+   "som": "",
+   "en": "OK, but just one more chance.",
+   "pt": "Tá, mas só mais uma chance."
+  },
+  {
+   "i": 53,
+   "n": 212,
+   "som": "",
+   "en": "That's my boy.",
+   "pt": "Assim é que se fala."
+  },
+  {
+   "i": 54,
+   "n": 213,
+   "som": "",
+   "en": "I'm just gonna have to kill you, then.",
+   "pt": "Então vou ter que te matar."
+  },
+  {
+   "i": 55,
+   "n": 220,
+   "som": "",
+   "en": "Hey, Frankie, I'm gonna just borrow the back room for a little while.",
+   "pt": "Ei, Frankie, só vou pegar o quarto dos fundos um pouquinho emprestado."
+  },
+  {
+   "i": 56,
+   "n": 221,
+   "som": "",
+   "en": "Hey, Frankie, look what I snagged.",
+   "pt": "Ei, Frankie, olha só o que eu arranjei."
+  },
+  {
+   "i": 57,
+   "n": 222,
+   "som": "",
+   "en": "Uh, Frankie, if anyone's... uh... looking for me, I'll be in back.",
+   "pt": "Hã, Frankie, se alguém... hã... procurar por mim, estou nos fundos."
+  },
+  {
+   "i": 58,
+   "n": 223,
+   "som": "",
+   "en": "Follow me.",
+   "pt": "Vem comigo."
+  },
+  {
+   "i": 59,
+   "n": 224,
+   "som": "",
+   "en": "It's gonna have to wait. I'll talk to you later.",
+   "pt": "Vai ter que esperar. Falo com você depois."
+  },
+  {
+   "i": 60,
+   "n": 300,
+   "som": "",
+   "en": "Damn, I'm fucked flat.",
+   "pt": "Caramba, estou acabado."
+  },
+  {
+   "i": 61,
+   "n": 301,
+   "som": "",
+   "en": "Wahoo.",
+   "pt": "Uhuu."
+  },
+  {
+   "i": 62,
+   "n": 302,
+   "som": "",
+   "en": "That was... was... WOW!!!",
+   "pt": "Isso foi... foi... UAU!!!"
+  },
+  {
+   "i": 63,
+   "n": 303,
+   "som": "",
+   "en": "You could set her ass on fire.",
+   "pt": "Dava pra botar fogo naquela bunda."
+  },
+  {
+   "i": 64,
+   "n": 304,
+   "som": "",
+   "en": "Damn that parted my hair - well, what little I have.",
+   "pt": "Caramba, me repartiu o cabelo - bom, o pouco que tenho."
+  },
+  {
+   "i": 65,
+   "n": 305,
+   "som": "",
+   "en": "Sure beats a roll with Dave.",
+   "pt": "Dá de dez numa rolada com o Dave."
+  },
+  {
+   "i": 66,
+   "n": 320,
+   "som": "",
+   "en": "Not bad... Not bad...",
+   "pt": "Nada mal... Nada mal..."
+  },
+  {
+   "i": 67,
+   "n": 321,
+   "som": "",
+   "en": "I might even pay for that again.",
+   "pt": "Era capaz até de pagar por isso de novo."
+  },
+  {
+   "i": 68,
+   "n": 322,
+   "som": "",
+   "en": "Mmmm...",
+   "pt": "Hummm..."
+  },
+  {
+   "i": 69,
+   "n": 323,
+   "som": "",
+   "en": "Not bad, not bad.",
+   "pt": "Nada mal, nada mal."
+  },
+  {
+   "i": 70,
+   "n": 324,
+   "som": "",
+   "en": "We'll have to do that again and work on our... flexability.",
+   "pt": "Vamos ter que fazer de novo e trabalhar a nossa... flecsibilidade."
+  },
+  {
+   "i": 71,
+   "n": 350,
+   "som": "",
+   "en": "Looks like I'm going to be getting Handy again.",
+   "pt": "Parece que vou ter que apelar pra mão de novo."
+  },
+  {
+   "i": 72,
+   "n": 351,
+   "som": "",
+   "en": "Don't let the door hit your DRY ASS on the way out!",
+   "pt": "Não deixa a porta bater na sua BUNDA SECA na saída!"
+  },
+  {
+   "i": 73,
+   "n": 352,
+   "som": "",
+   "en": "Time to finish what you couldn't even start!",
+   "pt": "Hora de terminar o que você nem conseguiu começar!"
+  },
+  {
+   "i": 74,
+   "n": 370,
+   "som": "",
+   "en": "Oh, that's nice.",
+   "pt": "Ah, que gostoso."
+  },
+  {
+   "i": 75,
+   "n": 371,
+   "som": "",
+   "en": "Billy likes that.",
+   "pt": "O Billy gosta disso."
+  },
+  {
+   "i": 76,
+   "n": 372,
+   "som": "",
+   "en": "Ohhhh yeah.",
+   "pt": "Ahhhh, é."
+  },
+  {
+   "i": 77,
+   "n": 373,
+   "som": "",
+   "en": "Nice.",
+   "pt": "Bom."
+  },
+  {
+   "i": 78,
+   "n": 374,
+   "som": "",
+   "en": "Jeezus and ramona.",
+   "pt": "Jesus, Maria e José."
+  },
+  {
+   "i": 79,
+   "n": 375,
+   "som": "",
+   "en": "Good Gracious.",
+   "pt": "Nossa Senhora."
+  },
+  {
+   "i": 80,
+   "n": 376,
+   "som": "",
+   "en": "I shoulda packed a box of tissue.",
+   "pt": "Eu devia ter trazido uma caixa de lenços."
+  },
+  {
+   "i": 81,
+   "n": 377,
+   "som": "",
+   "en": "Hmmm, who should I imagine now.",
+   "pt": "Hmmm, quem é que eu vou imaginar agora?"
+  },
+  {
+   "i": 82,
+   "n": 390,
+   "som": "",
+   "en": "Hey, can't you see I'm busy in here?",
+   "pt": "Ei, não está vendo que estou ocupado aqui?"
+  },
+  {
+   "i": 83,
+   "n": 391,
+   "som": "",
+   "en": "Hey, hey, get the hell out.",
+   "pt": "Ei, ei, cai fora daqui."
+  },
+  {
+   "i": 84,
+   "n": 392,
+   "som": "",
+   "en": "Hey, you couldn't finish the job, so get out.",
+   "pt": "Ei, você não deu conta do recado, então sai."
+  },
+  {
+   "i": 85,
+   "n": 393,
+   "som": "",
+   "en": "Can you get me a mop and come back in 5?",
+   "pt": "Me traz um esfregão e volta em 5?"
+  },
+  {
+   "i": 86,
+   "n": 400,
+   "som": "",
+   "en": "Billy, you better not have made a mess on that mattress again!",
+   "pt": "Billy, é bom não ter feito sujeira naquele colchão de novo!"
+  },
+  {
+   "i": 87,
+   "n": 401,
+   "som": "",
+   "en": "Hey Billy, you need a mop?",
+   "pt": "Ei, Billy, precisa de um esfregão?"
+  },
+  {
+   "i": 88,
+   "n": 402,
+   "som": "",
+   "en": "Billy, your fly's down. AGAIN!",
+   "pt": "Billy, sua braguilha está aberta. DE NOVO!"
+  },
+  {
+   "i": 89,
+   "n": 403,
+   "som": "",
+   "en": "Yo Billy, don't forget to change your pants later.",
+   "pt": "Aí, Billy, não esquece de trocar de calça depois."
+  },
+  {
+   "i": 90,
+   "n": 404,
+   "som": "",
+   "en": "Billy, you been eating doughnuts?",
+   "pt": "Billy, andou comendo rosquinha?"
+  },
+  {
+   "i": 91,
+   "n": 410,
+   "som": "",
+   "en": "Uhhh.",
+   "pt": "Ahhh."
+  },
+  {
+   "i": 92,
+   "n": 411,
+   "som": "",
+   "en": "Shucks",
+   "pt": "Poxa"
+  },
+  {
+   "i": 93,
+   "n": 412,
+   "som": "",
+   "en": "Jeesh",
+   "pt": "Credo"
+  },
+  {
+   "i": 94,
+   "n": 413,
+   "som": "",
+   "en": "He, he, heee...",
+   "pt": "He, he, heee..."
+  },
+  {
+   "i": 95,
+   "n": 414,
+   "som": "",
+   "en": "Huh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 96,
+   "n": 500,
+   "som": "",
+   "en": "*SPIT, SPIT* Eccchhhh...",
+   "pt": "*CUSPE, CUSPE* Ecccchhhh..."
+  },
+  {
+   "i": 97,
+   "n": 510,
+   "som": "",
+   "en": "Hey buddy, care to \"rent\" that fine ho of yours?",
+   "pt": "Ei, parceiro, quer \"alugar\" essa sua putinha gostosa?"
+  },
+  {
+   "i": 98,
+   "n": 511,
+   "som": "",
+   "en": "Can't this wait? I've got to get a drink.",
+   "pt": "Não dá pra esperar? Preciso de uma bebida."
+  },
+  {
+   "i": 99,
+   "n": 512,
+   "som": "",
+   "en": "Yeah, if you want to talk to me, I'll be at The Hole.",
+   "pt": "É, se quiser falar comigo, vou estar no Hole."
+  },
+  {
+   "i": 100,
+   "n": 513,
+   "som": "",
+   "en": "How about you meet me at The Hole and I buy you a drink?",
+   "pt": "Que tal me encontrar no Hole que eu te pago uma bebida?"
+  },
+  {
+   "i": 101,
+   "n": 520,
+   "som": "",
+   "en": "Sorry, I'm a hurry to get home. I just got some new porn in.",
+   "pt": "Foi mal, estou com pressa pra chegar em casa. Chegou pornô novo."
+  },
+  {
+   "i": 102,
+   "n": 523,
+   "som": "",
+   "en": "I'm uhhh, tired, please let me go home and uhhh, sleep...",
+   "pt": "Estou, hã, sem pique, me deixa ir pra casa e, hã, dormir..."
+  },
+  {
+   "i": 103,
+   "n": 522,
+   "som": "",
+   "en": "I'm going over to Dave's. He's got a whole porn wing!",
+   "pt": "Vou pra casa do Dave. Ele tem uma ala inteira de pornô!"
+  },
+  {
+   "i": 104,
+   "n": 530,
+   "som": "",
+   "en": "Uhhh, no thanks. I don't have money to piss away on that again.",
+   "pt": "Hã, não, valeu. Não tenho dinheiro pra torrar nisso de novo."
+  },
+  {
+   "i": 105,
+   "n": 540,
+   "som": "",
+   "en": "Alright, I'll give your ass a try again.",
+   "pt": "Beleza, vou dar outra chance pra essa sua bunda."
+  }
+ ]
+}

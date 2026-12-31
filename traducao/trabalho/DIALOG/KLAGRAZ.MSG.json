@@ -1,0 +1,26 @@
+{
+ "arquivo": "DIALOG/KLAGRAZ.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You have entered a grazing area for brahmin.",
+   "pt": "Você entrou num pasto de brahmin."
+  },
+  {
+   "i": 1,
+   "n": 200,
+   "som": "",
+   "en": "You have successfully protected the brahmin.",
+   "pt": "Você protegeu os brahmin com sucesso."
+  },
+  {
+   "i": 2,
+   "n": 202,
+   "som": "",
+   "en": "You failed to help Torr protect all the brahmin.",
+   "pt": "Você não conseguiu ajudar o Torr a proteger todos os brahmin."
+  }
+ ]
+}

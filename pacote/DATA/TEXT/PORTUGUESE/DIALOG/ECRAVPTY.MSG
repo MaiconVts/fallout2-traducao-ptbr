@@ -1,0 +1,78 @@
+{100}{}{Essa pessoa parece estar balançando um pouco.}
+{101}{}{Você vê o barman da festa.}
+{102}{}{Parece que ele andou provando a própria mercadoria.}
+{202}{}{Parece que ela andou provando a própria mercadoria.}
+{103}{}{O quê... quê... quêqui vai querê. [Hic.]}
+{104}{}{Nuka-Cola [$6]}
+{105}{}{Cerveja [$15]}
+{106}{}{Bebida [$30]}
+{107}{}{Hoje nada. Valeu.}
+{108}{}{Ug.}
+{109}{}{Ohhhh... isso num é bom de bebê não. [Ele entrega a sua bebida.]}
+{110}{}{[Fim]}
+{111}{}{Toma aí. Tá meio quentinha porque num deu tempo de esfriá. Tô vendendo o troço mais rápido do que consigo fazê. [Está quente, é amarelo, é...]}
+{112}{}{[Fim]}
+{113}{}{[Você sente as paredes do estômago se dissolverem ao dar um gole grande.]}
+{114}{}{[Fim]}
+{115}{}{Eita... [hic] acho que ocê já bebeu demais.}
+{116}{}{[Fim]}
+{117}{}{Ahh, cara! Ocê num tem dinheiro que chega! Volta quando arranjá um pouco.}
+{118}{}{[Fim]}
+{119}{}{Ele tem um ar meio alucinado.}
+{120}{}{Você vê um viciado.}
+{121}{}{Ele parece meio agitado.}
+{122}{}{Quecêquer? Tenhotudo!}
+{123}{}{Mentats [$560]}
+{124}{}{Anabol [$400]}
+{125}{}{Psycho [$800]}
+{126}{}{Hoje nada. Valeu.}
+{127}{}{Ug.}
+{128}{}{Queótimo! Medáodinheiroecaiforadaqui. Tenhoumnegócioprotocar.}
+{129}{}{[Fim]}
+{130}{}{Comodizoditado. Semgranasemchamego. Ah. Issoéprasexo. Quetalsemtutusembagulho. Voltaquandotiverumtrocado.}
+{131}{}{[Fim]}
+{132}{}{Hehehe! Parecequeunsmentatsiamteajudar. Medá$1000.}
+{133}{}{[Dar $1000 ao homem]}
+{134}{}{Mim ir.}
+{135}{}{AHÉ! Issoaquivaitelevantardevez!}
+{136}{}{[FIM]}
+
+#Drunk: sets the sex flag
+{150}{}{Ei, até que você é uma graça; qual é o seu nome?}
+{151}{}{Um pouquinho mais pra cima. Ahh, isso.}
+{152}{}{Bora... cair na dança?}
+{153}{}{Nã... nã... nã... nã-nã não.}
+{154}{}{Olha só. Isso.}
+#Drunk: the sex flag is set and you got some
+{155}{}{Agora vai embora.}
+{156}{}{Me deixa ficar bebum aqui.}
+{157}{}{Vai dançar... em outro canto.}
+#prop Drunk
+{158}{}{Que tal eu e você sairmos do meio da galera?}
+{159}{}{Ahn, bora!}
+{160}{}{Nã, tô bebum.}
+{161}{}{[Burp] ::sorriso::}
+
+#Addict: set the sex flag
+{170}{}{Ei, quer ir ali atrás daquela moita?}
+{171}{}{Você já fez isso na brisa?}
+{172}{}{Eu podia te mostrar as estrelas, neném.}
+{173}{}{Você sabe que eu quero um chamego.}
+{174}{}{Eu tinha esperança de esbarrar em alguém com pique.}
+#Addict: the set flag is set and you got some
+{175}{}{Isso já me bastou.}
+{176}{}{Ei, tem um cigarro?}
+{177}{}{Ei, não vai se apegar demais... eu gosto da minha liberdade.}
+#prop Addict
+{178}{}{Você tem a elegância de uma pantera, e eu quero você.}
+{179}{}{Vamos?}
+{180}{}{Agora não; tenho que tomar um pico.}
+{181}{}{Fechar as escotilhas. Vamos entrar.}
+
+{200}{}{Não seja babaca!}
+{201}{}{Vai fazer festa em outro lugar.}
+{202}{}{Quem deixou você entrar?}
+
+{203}{}{Isso não é legal!}
+{204}{}{Fica frio, cara.}
+{205}{}{Relaxa, mano!}

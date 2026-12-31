@@ -1,0 +1,362 @@
+{
+ "arquivo": "DIALOG/GCRGHOUL.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see someone whose skin has been very badly burnt.",
+   "pt": "Você vê alguém com a pele muito queimada."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a ghoul citizen of Gecko.",
+   "pt": "Você vê um necrótico morador de Gecko."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see someone whose skin seems to have been burned with radiation. That much radiation looks\r\n as though it should have killed 'em, but it seems well enough.",
+   "pt": "Você vê alguém cuja pele parece ter sido queimada por radiação. Tanta radiação assim parece que deveria ter matado a criatura, mas ela aparenta estar bem."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "Hello. Do you need some supplies?",
+   "pt": "Olá. Precisa de suprimentos?"
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "If you want supplies, you’ll need a requisition form.",
+   "pt": "Se quiser suprimentos, vai precisar de um formulário de requisição."
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "If you need something here, you better talk to Jeremy.",
+   "pt": "Se precisar de alguma coisa aqui, é melhor falar com o Jeremy."
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "Jeremy takes care of all the supply requests.",
+   "pt": "O Jeremy cuida de todos os pedidos de suprimento."
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "You better talk to Jeremy. He hates it when people get stuff behind his back.",
+   "pt": "É melhor falar com o Jeremy. Ele odeia quando pegam coisa pelas costas dele."
+  },
+  {
+   "i": 8,
+   "n": 115,
+   "som": "",
+   "en": "I can’t help you unless you talk to Jeremy first.",
+   "pt": "Não posso te ajudar sem você falar com o Jeremy antes."
+  },
+  {
+   "i": 9,
+   "n": 116,
+   "som": "",
+   "en": "Talk to Jeremy. You know the rules.",
+   "pt": "Fala com o Jeremy. Você sabe as regras."
+  },
+  {
+   "i": 10,
+   "n": 120,
+   "som": "",
+   "en": "I think some of these old gauges are broken.",
+   "pt": "Acho que uns desses medidores velhos estão quebrados."
+  },
+  {
+   "i": 11,
+   "n": 121,
+   "som": "",
+   "en": "I just hit the console to get it working again.",
+   "pt": "Só dei um tapa no console pra ele voltar a funcionar."
+  },
+  {
+   "i": 12,
+   "n": 122,
+   "som": "",
+   "en": "I don’t think this machine ever worked right.",
+   "pt": "Acho que essa máquina nunca funcionou direito."
+  },
+  {
+   "i": 13,
+   "n": 123,
+   "som": "",
+   "en": "I’m proud to be on reactor duty.",
+   "pt": "Tenho orgulho de estar no turno do reator."
+  },
+  {
+   "i": 14,
+   "n": 124,
+   "som": "",
+   "en": "It feels best in here when the gauges are all in the red.",
+   "pt": "Aqui fica mais gostoso quando os medidores estão todos no vermelho."
+  },
+  {
+   "i": 15,
+   "n": 125,
+   "som": "",
+   "en": "I hope we get another uranium shipment from Broken Hills soon.",
+   "pt": "Tomara que logo chegue outra remessa de urânio de Broken Hills."
+  },
+  {
+   "i": 16,
+   "n": 126,
+   "som": "",
+   "en": "We’re starting to run low on uranium.",
+   "pt": "Nosso urânio está começando a acabar."
+  },
+  {
+   "i": 17,
+   "n": 127,
+   "som": "",
+   "en": "I’m harnessing the power of the atom. What’re you doing?",
+   "pt": "Estou domando o poder do átomo. O que você está fazendo?"
+  },
+  {
+   "i": 18,
+   "n": 128,
+   "som": "",
+   "en": "Getting nice and toasty in here now.",
+   "pt": "Agora está ficando bem quentinho aqui."
+  },
+  {
+   "i": 19,
+   "n": 129,
+   "som": "",
+   "en": "After a while, you don’t need to look at the gauges.",
+   "pt": "Depois de um tempo, nem precisa olhar os medidores."
+  },
+  {
+   "i": 20,
+   "n": 130,
+   "som": "",
+   "en": "I’m so bored -— none of these gauges work, anyhow.",
+   "pt": "Que tédio -- nenhum desses medidores funciona mesmo."
+  },
+  {
+   "i": 21,
+   "n": 131,
+   "som": "",
+   "en": "Leak? What leak?",
+   "pt": "Vazamento? Que vazamento?"
+  },
+  {
+   "i": 22,
+   "n": 140,
+   "som": "",
+   "en": "This is the best place to live in all of Gecko.",
+   "pt": "Este é o melhor lugar pra morar em Gecko inteira."
+  },
+  {
+   "i": 23,
+   "n": 141,
+   "som": "",
+   "en": "Nothing warms these old bones better than a hefty dose of roentgens.",
+   "pt": "Nada esquenta melhor esses ossos velhos do que uma boa dose de roentgens."
+  },
+  {
+   "i": 24,
+   "n": 142,
+   "som": "",
+   "en": "Mmm, it’s so warm and toasty in here all the time. I love it.",
+   "pt": "Mmm, aqui é tão quentinho e gostoso o tempo todo. Adoro."
+  },
+  {
+   "i": 25,
+   "n": 143,
+   "som": "",
+   "en": "Surprised to see you here, smoothskin.",
+   "pt": "Que surpresa te ver aqui, pele lisa."
+  },
+  {
+   "i": 26,
+   "n": 144,
+   "som": "",
+   "en": "Most smoothskins are afraid of a little bit of radiation.",
+   "pt": "A maioria das peles lisas tem medo de um pouquinho de radiação."
+  },
+  {
+   "i": 27,
+   "n": 145,
+   "som": "",
+   "en": "A day without leakage is like a day without sunshine.",
+   "pt": "Um dia sem vazamento é como um dia sem sol."
+  },
+  {
+   "i": 28,
+   "n": 146,
+   "som": "",
+   "en": "Sure glad I got these choice digs.",
+   "pt": "Que sorte eu ter arrumado esse cantinho de primeira."
+  },
+  {
+   "i": 29,
+   "n": 147,
+   "som": "",
+   "en": "Be it ever so humble...",
+   "pt": "Por mais humilde que seja..."
+  },
+  {
+   "i": 30,
+   "n": 148,
+   "som": "",
+   "en": "Without this reactor, everyone here would die.",
+   "pt": "Sem este reator, todo mundo aqui morreria."
+  },
+  {
+   "i": 31,
+   "n": 149,
+   "som": "",
+   "en": "Sure hope those Vault City-types don’t kill all of us.",
+   "pt": "Tomara que aquela gente de Vault City não mate todo mundo."
+  },
+  {
+   "i": 32,
+   "n": 150,
+   "som": "",
+   "en": "Thank you, thank you, thank you.",
+   "pt": "Obrigado, obrigado, obrigado."
+  },
+  {
+   "i": 33,
+   "n": 151,
+   "som": "",
+   "en": "Thanks for repairing our reactor.",
+   "pt": "Obrigado por consertar o nosso reator."
+  },
+  {
+   "i": 34,
+   "n": 152,
+   "som": "",
+   "en": "Our home’s safe now, thanks to you.",
+   "pt": "A nossa casa está segura agora, graças a você."
+  },
+  {
+   "i": 35,
+   "n": 153,
+   "som": "",
+   "en": "Our reactor’s purring like a kitten now. Thanks.",
+   "pt": "O nosso reator está ronronando que nem um gatinho. Valeu."
+  },
+  {
+   "i": 36,
+   "n": 154,
+   "som": "",
+   "en": "The reactor is running much better now.",
+   "pt": "O reator está funcionando bem melhor agora."
+  },
+  {
+   "i": 37,
+   "n": 160,
+   "som": "",
+   "en": "I can’t believe that Vault City helped us.",
+   "pt": "Não acredito que Vault City ajudou a gente."
+  },
+  {
+   "i": 38,
+   "n": 161,
+   "som": "",
+   "en": "Thanks for getting our reactor running so well.",
+   "pt": "Obrigado por botar o nosso reator pra funcionar tão bem."
+  },
+  {
+   "i": 39,
+   "n": 162,
+   "som": "",
+   "en": "I’m glad the reactor’s working better.",
+   "pt": "Que bom que o reator está funcionando melhor."
+  },
+  {
+   "i": 40,
+   "n": 163,
+   "som": "",
+   "en": "It’s cooler in here lately.",
+   "pt": "Anda mais fresco aqui ultimamente."
+  },
+  {
+   "i": 41,
+   "n": 164,
+   "som": "",
+   "en": "Does it feel colder in here?",
+   "pt": "Ficou mais frio aqui?"
+  },
+  {
+   "i": 42,
+   "n": 170,
+   "som": "",
+   "en": "What the heck are you sneaking around here for?",
+   "pt": "Que diabo você está fazendo se esgueirando por aqui?"
+  },
+  {
+   "i": 43,
+   "n": 171,
+   "som": "",
+   "en": "Uh, I can still see you, you know.",
+   "pt": "Ahn, ainda dá pra te ver, sabia?"
+  },
+  {
+   "i": 44,
+   "n": 172,
+   "som": "",
+   "en": "Do you always walk that strangely?",
+   "pt": "Você sempre anda assim esquisito?"
+  },
+  {
+   "i": 45,
+   "n": 173,
+   "som": "",
+   "en": "I thought I heard an elephant trampling around here somewhere. Oh, it’s you.",
+   "pt": "Achei que ouvi um elefante pisoteando por aqui. Ah, é você."
+  },
+  {
+   "i": 46,
+   "n": 174,
+   "som": "",
+   "en": "We’re watching you, smoothskin.",
+   "pt": "Estamos de olho em você, pele lisa."
+  },
+  {
+   "i": 47,
+   "n": 175,
+   "som": "",
+   "en": "You better not be up to something.",
+   "pt": "É bom você não estar aprontando."
+  },
+  {
+   "i": 48,
+   "n": 176,
+   "som": "",
+   "en": "If something goes wrong, your sneaking ass is the one that’s going to be blamed.",
+   "pt": "Se alguma coisa der errado, a culpa vai cair no seu traseiro sorrateiro."
+  },
+  {
+   "i": 49,
+   "n": 177,
+   "som": "",
+   "en": "Guards! There’s some smoothskin here trying to be sneaky.",
+   "pt": "Guardas! Tem pele lisa aqui tentando se esgueirar."
+  },
+  {
+   "i": 50,
+   "n": 178,
+   "som": "",
+   "en": "You must be up to no good.",
+   "pt": "Você só pode estar aprontando."
+  }
+ ]
+}

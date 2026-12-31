@@ -1,0 +1,140 @@
+# 0. QUICK LOOK
+{100}{}{Você vê Keith Wright.}
+
+# 0. LOOK [MALE]
+{150}{}{Você vê um jovem magro, de rosto pálido e cabelo loiro comprido e escorrido. Ele olha para você desconfiado.}
+{151}{}{Você vê Keith Wright. Ele olha para você desconfiado.}
+
+# 1. FLOAT DIALOGUE: WARNING (WTG)
+{200}{}{Quem é você?}
+{201}{}{Que cê quer?}
+
+# 2. FLOAT DIALOGUE: WARNING - KNOWS PLAYER BUT NOT MADE MAN (WTG)
+
+# 3. FLOAT DIALOGUE: WARNING - PLAYER IS MADE MAN (WTG)
+{220}{}{Ei, }
+
+# 4. INTRO (WARNING) (WTG)
+{230}{}{Chega mais perto daquela porta pra ver se não se arrepende.}
+
+# 5. FLOAT (DAD IS DEAD) (WTG)
+{240}{}{Ainda não acredito que o Pai morreu. Tinha tanta coisa que eu queria dizer pra ele...}
+
+# 6. INTRO (NORMAL) (WTG)
+{250}{}{Escravagista, tu veio parar no lado errado da cidade. Se não começar a se explicá, vai arrumar uma encrenca das grandes.}
+{251}{}{Eu não te conheço, meu Pai não te conhece, e se não começar a explicá, nem vai fazer diferença.}
+{252}{}{Como é que vai, }
+{253}{}{Valeu por descobrir quem matou o Richard, }
+{254}{}{Que cê quer agora?}
+{255}{}{Matéria. Homem é Matéria!}
+{256}{}{Jabawokee Ding Dong}
+{257}{}{Sair andando}
+{258}{}{Estou procurando trabalho. A Família Wright está contratando?}
+{259}{}{Estou procurando trabalho. O Chris me mandou. A Família Wright está contratando?}
+{262}{}{Ei, Keith. Encontrei a sua mãe.}
+{263}{}{Pode me falar do seu irmão Richard?}
+{264}{}{Deixa pra lá. Desculpe incomodar.}
+
+# 7. RETARD (6)
+{280}{}{Some daqui, cabeça de vento. Se falar comigo de novo, te encho de buraco.}
+{281}{}{Buraco buraco buraco no meu sapato}
+{282}{}{Shamma Lamma DING DONG}
+
+# 8. HOLES HOLES HOLES IN MY SOLES (7)
+{290}{}{Some daqui! Não vou avisar de novo!}
+{291}{}{Di novo, meu ovo, um montão de din-din}
+{292}{}{DING DONG! DING DONG!}
+
+# 9. A-GIN, MY SHIN, LOTS OF DIN-DIN (8)
+{300}{}{Eu avisei, tapado...}
+{301}{}{Hã?}
+
+# 10. WHO ARE YOU? (6, 11)
+{310}{}{Eu sou o Keith Wright, da Família Wright. Agora, vai me dizer o que tá fazendo aqui?}
+{312}{}{O Chris me disse pra dar uma passada. Estou procurando trabalho. Pode me ajudar?}
+{313}{}{Keith Wright, é? Encontrei a sua mãe.}
+{315}{}{Que lugar é este?}
+
+# 11. WHAT IS THIS PLACE (6, 10)
+{325}{}{Esta é a CASA da Família Wright. Agora, vai me dizer o que tá fazendo aqui?}
+
+# 12. CHRIS TOLD ME TO STOP BY . . . (6, 10, 11)
+{335}{}{O Chris te mandou, é?}
+{336}{}{Isso mesmo. Ele disse que talvez você tivesse trabalho pra mim.}
+
+# 13. I'M LOOKING FOR A JOB . . . [GOOD RESPONSE] (6, 10, 11)
+{345}{}{Não sei se vai adiantar, mas acho que posso perguntar pro Pai...}
+{346}{}{Se puder, eu agradeço.}
+
+# 14. I'M LOOKING FOR A JOB . . . [BAD RESPONSE] (6, 10, 11)
+{355}{}{Que nada... a gente não contrata capanga que nem as outras famílias, pelo menos não agora. }
+{356}{}{Que nada... a gente não se mete com lixo escravagista que nem as outras famílias. }
+{357}{}{É melhor ir andando.}
+{358}{}{Não vou embora antes de ver o Sr. Wright.}
+{359}{}{Tudo bem, então.}
+
+# 15. I'M NOT LEAVING UNTIL I SEE MR. WRIGHT. (14)
+{365}{}{Que nada, acho que cê VAI embora, sim, porque tem cara de quem gosta de viver. Agora cai fora.}
+{366}{}{Eu NÃO vou embora.}
+{367}{}{Tudo bem.}
+
+# 16. I'M NOT LEAVING. (15)
+{375}{}{Eu AVISEI...}
+{376}{}{Quer provar DISTO, HEIN?! Quer provar DISTO?! Então vem b --}
+
+# 17. TELL ME ABOUT MOM (6, 10)
+{380}{}{Ahn... o que tem ela? Arrumou confusão de novo?}
+{381}{}{Não. Isso acontece muito?}
+{383}{}{Não, foi só curiosidade. Até mais, Keith.}
+
+# 18. NO. IS THAT A COMMON OCCURRENCE? (17)
+{390}{}{Às vezes. Ela vive pregando e berrando contra os males da bebida, do jogo e de quase tudo. Às vezes dá um bafafá danado, e o Pai fica bem brabo.}
+{391}{}{A sua mãe faz ideia do que a sua família faz?}
+{392}{}{Aposto. Bom, valeu por conversar comigo, Keith.}
+
+# 19. DOES YOUR MOM HAVE ANY IDEA WHAT YOUR FAMILY DOES? (17, 18)
+{400}{}{Que nada, não sabe nem da metade. Acha que o Pai é todo certinho e dentro da lei, mas não é esperta que chegue pra sacar o que ele anda fazendo. Se ela achasse aquele alambique embaixo da estação de trem, ia armar o maior barraco, ia sim.}
+{401}{}{Entendo. Valeu, Keith.}
+
+# 20. MOM = AFTER WRECKED STILLS (17)
+{410}{}{(Balança a cabeça.) Dessa vez ela aprontou, arrebentou os alambiques do Pai e tudo. Os empregados tavam com medo demais pra segurar ela, o Pai teve um chilique, e ela deu outro de volta nele. (Dá de ombros.) Vai demorar pro Pai se reerguer.}
+
+# 21. CAN YOU TELL ME ABOUT RICHARD? (6, 10)
+{420}{}{Bom garoto. Desgraça, se um dia a gente descobrir quem fez isso com ele...}
+{421}{}{Alguma ideia de quem pode ter feito isso?}
+{422}{}{Bom, tomara que vocês achem o assassino. Tchau, Keith.}
+
+# 22. ANY IDEAS WHO MIGHT'VE DONE IT? (21)
+{430}{}{Um monte de família vende Jet, podia ter sido qualquer uma. Os Mordinos têm mais traficante de Jet, porque fazem mais Jet. Eu aposto que foi um deles.}
+{431}{}{De que traficantes você desconfia?}
+{432}{}{Pode me falar um pouco do Richard?}
+
+# 23. WHAT DEALERS ARE SUSPECT? (22, 24)
+{440}{}{Uma cambada: o Jagged Jimmy J na 2nd Street, aquele velho filho da puta do Renesco no West End... e o Jules também vende, lá na entrada da cidade, mas mais pra turista otário. E tem o Little Jesus Mordino.}
+{441}{}{Little Jesus Mordino?}
+{442}{}{Pode me contar um pouco mais sobre o Richard?}
+{443}{}{Valeu pela informação, Keith.}
+
+# 24. CAN YOU TELL ME A LITTLE MORE ABOUT RICHARD? (22, 23, 27)
+{450}{}{Garoto quieto, garoto limpo. Não se metia em encrenca, e pra um Wright isso já é muita coisa. A gente enterrou ele nas planícies do Golgotha faz um tempo, mas mesmo assim a Mãe não quer que mexam no quarto dele. É difícil pra ela desapegar, sabe?}
+{451}{}{Qual era o quarto dele? Acha que a sua mãe se importaria se eu olhasse lá dentro?}
+{452}{}{Desconfia de algum traficante que possa ter dado o Jet pra ele?}
+{454}{}{Enterrado no Golgotha, é? Hmmm. Valeu pela informação, Keith.}
+
+# 25. CAN I LOOK AROUND HIS ROOM? (24)
+{460}{}{O quarto dele? É o vazio do lado do quarto da Mãe, o segundo descendo da cozinha. Quanto a fuçar lá... bom... olha, não demora... e não bagunça, senão a Mãe mete um pente inteiro em alguém se descobrir.}
+{461}{}{Valeu, Keith. Não vou demorar.}
+
+# 26. JOB, SUCCESS . . . (12, 13)
+{470}{}{Guenta aí. (Bate na porta atrás dele.) Pai? (Ele enfia a cabeça lá dentro, ouve-se um resmungo, depois volta e aponta a porta com o queixo.) Pode entrar, mas cuidado. O Pai tá num humor do cão.}
+{471}{}{Valeu.}
+
+# 27. LIL' JESUS (23)
+{480}{}{É o filho do Big Jesus. Um desgraçado, isso sim. Pode ter pego o Richard sozinho e entupido ele de Jet só de pirraça. Se tá atrás dele, dá uma olhada no Desperado. O Little Jesus fica por lá com o velho dele.}
+
+
+
+# END LINES
+{1220}{}{. Que que tá pegando?}
+{1252}{}{ . Tão te tratando direito? Posso fazer alguma coisa por você?}
+{1253}{}{. A gente te deve uma grande, e os Wrights sempre pagam o que devem. O que posso fazer por você?}

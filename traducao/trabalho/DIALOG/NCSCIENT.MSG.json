@@ -1,0 +1,348 @@
+{
+ "arquivo": "DIALOG/NCSCIENT.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a scientist.",
+   "pt": "Você vê um cientista."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "You see a stern-looking man with a clipboard and a hypodermic. He ignores you.",
+   "pt": "Você vê um homem de ar severo com uma prancheta e uma seringa. Ele te ignora."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "He looks extremely tired and irritable.",
+   "pt": "Ele parece extremamente cansado e irritado."
+  },
+  {
+   "i": 3,
+   "n": 152,
+   "som": "",
+   "en": "You see a tired -looking woman. She is checking a clipboard and looking around as\r\n if she has forgotten something.",
+   "pt": "Você vê uma mulher de ar cansado. Ela confere uma prancheta e olha em volta como se tivesse esquecido alguma coisa."
+  },
+  {
+   "i": 4,
+   "n": 153,
+   "som": "",
+   "en": "She is filling a hypodermic, grumbling slightly to herself.",
+   "pt": "Ela enche uma seringa, resmungando baixinho."
+  },
+  {
+   "i": 5,
+   "n": 154,
+   "som": "",
+   "en": "Hello Myron, sir.",
+   "pt": "Olá, Sr. Myron."
+  },
+  {
+   "i": 6,
+   "n": 155,
+   "som": "",
+   "en": "Myron...sir, do you have a minute…?",
+   "pt": "Myron... senhor, tem um minuto...?"
+  },
+  {
+   "i": 7,
+   "n": 156,
+   "som": "",
+   "en": "Any more word when new slaves will be delivered, Myron, sir?",
+   "pt": "Alguma notícia de quando vão entregar escravos novos, Sr. Myron?"
+  },
+  {
+   "i": 8,
+   "n": 157,
+   "som": "",
+   "en": "Myron...sir, these new results are very promising…",
+   "pt": "Myron... senhor, estes novos resultados são muito promissores..."
+  },
+  {
+   "i": 9,
+   "n": 158,
+   "som": "",
+   "en": "Myron? A minute of your time, sir?",
+   "pt": "Myron? Um minuto do seu tempo, senhor?"
+  },
+  {
+   "i": 10,
+   "n": 159,
+   "som": "",
+   "en": "Where the hell is Myron…",
+   "pt": "Onde diabos está o Myron..."
+  },
+  {
+   "i": 11,
+   "n": 160,
+   "som": "",
+   "en": "Get Myron up here. He has to see this.",
+   "pt": "Tragam o Myron aqui em cima. Ele precisa ver isto."
+  },
+  {
+   "i": 12,
+   "n": 161,
+   "som": "",
+   "en": "Wish these slaves would shut up…",
+   "pt": "Queria que esses escravos calassem a boca..."
+  },
+  {
+   "i": 13,
+   "n": 162,
+   "som": "",
+   "en": "Where did I leave that syringe…",
+   "pt": "Onde foi que deixei aquela seringa..."
+  },
+  {
+   "i": 14,
+   "n": 163,
+   "som": "",
+   "en": "Has anyone seen Subject 31? He was here just a second ago.",
+   "pt": "Alguém viu o Indivíduo 31? Ele estava aqui agorinha."
+  },
+  {
+   "i": 15,
+   "n": 164,
+   "som": "",
+   "en": "Have the slaves bring more of the Jet Beta.",
+   "pt": "Mande os escravos trazerem mais do Jet Beta."
+  },
+  {
+   "i": 16,
+   "n": 165,
+   "som": "",
+   "en": "Test results from Jet Beta are very promising, but…",
+   "pt": "Os resultados do Jet Beta são muito promissores, mas..."
+  },
+  {
+   "i": 17,
+   "n": 166,
+   "som": "",
+   "en": "\"High\" lasts 15 min to an hour…calculate one dose/hour period…hmmmmnnn.",
+   "pt": "O \"barato\" dura de 15 min a uma hora... calcular uma dose/hora... hmmmmnnn."
+  },
+  {
+   "i": 18,
+   "n": 167,
+   "som": "",
+   "en": "Subject 12 still keeps having bleeding in the lungs…",
+   "pt": "O Indivíduo 12 continua com sangramento nos pulmões..."
+  },
+  {
+   "i": 19,
+   "n": 168,
+   "som": "",
+   "en": "That's the fifth time Subject 12 has had seizures…up the dose, see what happens…",
+   "pt": "É a quinta vez que o Indivíduo 12 tem convulsões... aumente a dose, veja o que acontece..."
+  },
+  {
+   "i": 20,
+   "n": 169,
+   "som": "",
+   "en": "Well, what SORT of hallucinations was he having?",
+   "pt": "Bom, que TIPO de alucinação ele estava tendo?"
+  },
+  {
+   "i": 21,
+   "n": 170,
+   "som": "",
+   "en": "Check that one's heart rate. If it's still within tolerable limits, up the dosage.",
+   "pt": "Meça o batimento cardíaco daquele. Se ainda estiver nos limites toleráveis, aumente a dosagem."
+  },
+  {
+   "i": 22,
+   "n": 171,
+   "som": "",
+   "en": "Why did the slave in the control group kill herself? We weren't even testing her!",
+   "pt": "Por que a escrava do grupo de controle se matou? A gente nem estava testando ela!"
+  },
+  {
+   "i": 23,
+   "n": 200,
+   "som": "",
+   "en": "Tests are proceeding as scheduled, Myron.",
+   "pt": "Os testes seguem conforme o cronograma, Myron."
+  },
+  {
+   "i": 24,
+   "n": 201,
+   "som": "",
+   "en": "This new strain of Jet is extremely habit-forming, sir. The slaves are almost\r\n willing to kill each other for it.",
+   "pt": "Essa nova linhagem de Jet vicia de um jeito extremo, senhor. Os escravos quase se matam por ela."
+  },
+  {
+   "i": 25,
+   "n": 202,
+   "som": "",
+   "en": "The slaves would rather take Jet than eat, it's so potent.",
+   "pt": "O Jet é tão potente que os escravos preferem tomar isso a comer."
+  },
+  {
+   "i": 26,
+   "n": 203,
+   "som": "",
+   "en": "Who are these people with you, Myron? New subjects?",
+   "pt": "Quem são essas pessoas com o senhor, Myron? Cobaias novas?"
+  },
+  {
+   "i": 27,
+   "n": 204,
+   "som": "",
+   "en": "The third test group seem to be doing the best of all the groups, Myron, sir.",
+   "pt": "O terceiro grupo de teste parece estar indo melhor que todos os outros, Sr. Myron."
+  },
+  {
+   "i": 28,
+   "n": 205,
+   "som": "",
+   "en": "Myron, I think the next test group should include at least three children, sir.",
+   "pt": "Myron, acho que o próximo grupo de teste devia incluir pelo menos três crianças, senhor."
+  },
+  {
+   "i": 29,
+   "n": 206,
+   "som": "",
+   "en": "Myron, sir, Subject 46 had a heart attack; we are restricting doses to six times\r\n a day from now on.",
+   "pt": "Sr. Myron, o Indivíduo 46 teve um ataque cardíaco; de agora em diante vamos limitar as doses a seis por dia."
+  },
+  {
+   "i": 30,
+   "n": 207,
+   "som": "",
+   "en": "Myron? We need a new shipment of hypodermics from Vault City, soon. We can't\r\n keep re-using these.",
+   "pt": "Myron? Precisamos logo de um novo carregamento de seringas de Vault City. Não dá pra continuar reusando estas."
+  },
+  {
+   "i": 31,
+   "n": 208,
+   "som": "",
+   "en": "Myron, at last! Any more word when new slaves will be delivered, sir?",
+   "pt": "Myron, até que enfim! Alguma notícia de quando vão entregar escravos novos, senhor?"
+  },
+  {
+   "i": 32,
+   "n": 209,
+   "som": "",
+   "en": "Myron, sir, we moved three slaves from the control group into the test group because\r\n of those respiratory failures we had last week.",
+   "pt": "Sr. Myron, passamos três escravos do grupo de controle para o grupo de teste por causa daquelas falhas respiratórias da semana passada."
+  },
+  {
+   "i": 33,
+   "n": 210,
+   "som": "",
+   "en": "Myron, sir...we had to shoot one slave for trying to escape. What a waste.",
+   "pt": "Sr. Myron... tivemos que atirar num escravo que tentou fugir. Que desperdício."
+  },
+  {
+   "i": 34,
+   "n": 211,
+   "som": "",
+   "en": "Myron...this new mild hallucinogen you've developed is promising, but it is not as habit-forming as jet…",
+   "pt": "Myron... esse novo alucinógeno leve que você desenvolveu é promissor, mas não vicia tanto quanto o Jet..."
+  },
+  {
+   "i": 35,
+   "n": 212,
+   "som": "",
+   "en": "If you have any suggestions, please write it on a piece of paper and then put it right\r\n in the trash bin over there.",
+   "pt": "Se tiver alguma sugestão, escreva num pedaço de papel e jogue direto naquela lixeira ali."
+  },
+  {
+   "i": 36,
+   "n": 213,
+   "som": "",
+   "en": "Yes, yes, what?",
+   "pt": "Sim, sim, o que é?"
+  },
+  {
+   "i": 37,
+   "n": 214,
+   "som": "",
+   "en": "We won't be able to get results if you keep interrupting us.",
+   "pt": "Não vamos conseguir resultados se você ficar nos interrompendo."
+  },
+  {
+   "i": 38,
+   "n": 215,
+   "som": "",
+   "en": "Seems they let everyone and their mother run through here nowadays…",
+   "pt": "Parece que hoje em dia deixam qualquer um e a mãe passar por aqui..."
+  },
+  {
+   "i": 39,
+   "n": 216,
+   "som": "",
+   "en": "What do you want?",
+   "pt": "O que você quer?"
+  },
+  {
+   "i": 40,
+   "n": 217,
+   "som": "",
+   "en": "Please excuse me, *I* have work to do.",
+   "pt": "Com licença, mas *eu* tenho trabalho a fazer."
+  },
+  {
+   "i": 41,
+   "n": 218,
+   "som": "",
+   "en": "If you have questions, talk to the guards, not me.",
+   "pt": "Se tiver perguntas, fale com os guardas, não comigo."
+  },
+  {
+   "i": 42,
+   "n": 219,
+   "som": "",
+   "en": "Yes, I'm certain that whatever you need is of *great* importance, but I have duties\r\n of my own.",
+   "pt": "Sim, tenho certeza de que o que você precisa é de *grande* importância, mas tenho os meus próprios deveres."
+  },
+  {
+   "i": 43,
+   "n": 220,
+   "som": "",
+   "en": "Are you authorized to be in here?",
+   "pt": "Você tem autorização pra estar aqui?"
+  },
+  {
+   "i": 44,
+   "n": 221,
+   "som": "",
+   "en": "Who allowed you in here?",
+   "pt": "Quem deixou você entrar aqui?"
+  },
+  {
+   "i": 45,
+   "n": 222,
+   "som": "",
+   "en": "When Myron hears strangers were entering the lab…",
+   "pt": "Quando o Myron souber que tem gente estranha entrando no laboratório..."
+  },
+  {
+   "i": 46,
+   "n": 223,
+   "som": "",
+   "en": "Do you have those test results I asked for…oh, sorry. Thought you were a lab tech.",
+   "pt": "Você tem aqueles resultados de teste que eu pedi... ah, desculpa. Achei que você era do laboratório."
+  },
+  {
+   "i": 47,
+   "n": 224,
+   "som": "",
+   "en": "Too busy to talk right now, sorry.",
+   "pt": "Sem tempo pra conversar agora, desculpa."
+  },
+  {
+   "i": 48,
+   "n": 225,
+   "som": "",
+   "en": "Need a new crop of slaves soon…these ones are running out of steam.",
+   "pt": "Vamos precisar de uma nova leva de escravos logo... esses estão ficando sem gás."
+  }
+ ]
+}

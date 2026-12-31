@@ -1,0 +1,164 @@
+# 0. Look Primitive
+{100}{}{Você vê um homem grande, de aparência primitiva.}
+{125}{}{Ele tem cortes e hematomas pelo corpo todo.}
+
+{150}{}{Você vê uma mulher primitiva e esguia.}
+{175}{}{Parece que ela apanhou.}
+
+# 1. Look Nomad
+{200}{}{Você vê um homem maltrapilho.}
+{225}{}{Ele não parece muito saudável.}
+
+{250}{}{Você vê uma cativa.}
+{275}{}{Ela está imunda e parece desnutrida.}
+
+# 2. CF: Freed
+{300}{}{Não machucar, por favor!}
+{301}{}{A gente ir agora?}
+{302}{}{Não falar. Precisar correr.}
+{303}{}{Valeu por ajudar.}
+{304}{}{Valeu demais!}
+{305}{}{Você é um anjo.}
+{306}{}{O que você está fazendo? Temos que ir.}
+{307}{}{Por favor, ajude a gente a fugir.}
+
+# 3. CF: PC is Slaver
+{320}{}{Você ruim!}
+{321}{}{A gente não falar você.}
+{322}{}{A gente ficar livre.}
+{323}{}{Você não prender a gente.}
+{324}{}{Você escravagista!}
+{325}{}{Por que vocês, escravagistas, fazem isso?}
+{326}{}{Como você pode trabalhar pra essa gente?}
+{327}{}{A gente não é primitivo!}
+{328}{}{Você não tem moral nenhuma?}
+{329}{}{O que vai acontecer com a gente?}
+{330}{}{O que a gente fez de errado?}
+{331}{}{Deixe a gente em paz, escravagista!}
+{332}{}{Não me machuque!}
+{333}{}{Saia de perto de mim!}
+
+# 4. CF: PC is Not Slaver
+{350}{}{Quem você?}
+{351}{}{Você não escravagista.}
+{352}{}{Você não machucar?}
+{353}{}{Amizade?}
+{354}{}{Você ajudar?}
+{355}{}{O que vai acontecer com a gente?}
+{356}{}{Pegaram você também?}
+{357}{}{A gente não é primitivo!}
+{358}{}{Quem essa gente pensa que é?}
+{359}{}{Por favor, ajude a gente!}
+{360}{}{Me tire daqui.}
+
+# 5. BGF: Not Free
+{380}{}{Você não prender a gente aqui!}
+{381}{}{Não ter direito!}
+{382}{}{A gente não mau!}
+{383}{}{A gente ajudar?}
+{384}{}{Soltar a gente!}
+{385}{}{Não gostar.}
+{386}{}{Lugar ruim.}
+{387}{}{Por que gente má fazer isso?}
+{388}{}{A gente não escravo!}
+{389}{}{A gente não fazer nada errado.}
+{390}{}{Soltar!}
+{391}{}{O que acontecer?}
+{392}{}{Barulho grande?}
+{393}{}{Quem brigar?}
+{394}{}{O que houve?}
+{395}{}{Acontecer algo?}
+{396}{}{Alguém ajude a gente!}
+{397}{}{Ei! Ninguém me ouve?}
+{398}{}{Isso é errado!}
+{399}{}{A gente não fez nada!}
+{400}{}{Tirem a gente daqui!}
+{401}{}{Alguém tire a gente daqui!}
+{402}{}{O que foi que a gente fez?}
+{403}{}{A gente não fez nada.}
+{404}{}{A gente não merece isso.}
+{405}{}{Esses desgraçados!}
+{406}{}{Ajudem a gente!}
+{407}{}{Me deixem sair!}
+{408}{}{A gente não é escravo!}
+{409}{}{A gente não é primitivo! Deixem a gente sair daqui!}
+{410}{}{O que está acontecendo?}
+{411}{}{Tem alguém aí pra salvar a gente?}
+{412}{}{Aqui!}
+{413}{}{Socorro! Não abandonem a gente!}
+{414}{}{O que foi aquele tiroteio todo?}
+{415}{}{O que está havendo?}
+
+# 7. BGF: Fleeing
+{420}{}{Ahhh!}
+{421}{}{Ug!}
+{422}{}{Não parem!}
+{423}{}{Isso!}
+{424}{}{Vou pro lugar mais longe possível daqui.}
+{425}{}{Continuem andando!}
+{426}{}{Liberdade! Liberdade, finalmente!}
+
+# 8. Metzger is Dead (From Where to go)
+{440}{}{Que barulho alto de arma? O que você querer?}
+{441}{}{Ei! Que tiroteio todo foi aquele? Os escravagistas morreram?}
+{442}{}{Ei! Que tiroteio todo foi aquele? O que está havendo?}
+{443}{}{Era a saideira do Metzger.}
+{444}{}{Ah, nada. Só passei pra ver como vocês estão. Tchau.}
+{445}{}{Vocês estão livres pra ir. O Metzger morreu.}
+{446}{}{Você livre.}
+{447}{}{ amigo. Ele matar Mezgur. Você ir agora.}
+{448}{}{ amiga. Ela matar Mezgur. Você ir agora.}
+
+# 9. Metzger is Dead (From 8)
+{460}{}{Ele morrer? Eu agradecer! A gente ir rápido. Tchau. Você amizade.}
+{461}{}{O quê? O Metzger morreu? Ah, valeu demais! É melhor a gente ir antes que apareçam outros. Valeu de novo.}
+{462}{}{De nada. Agora saiam daqui.}
+{463}{}{Se cuidem.}
+{464}{}{De nada.}
+
+# 10. Metzger Dead, Next Times (From Where to go)
+{480}{}{O que você querer?}
+{481}{}{O que você quer?}
+{482}{}{Ah, nada.}
+
+# 11. Bullet (From 8)
+{500}{}{Hã?}
+{501}{}{Deixa pra lá. Vocês estão livres pra ir. O Metzger morreu.}
+
+# 12. You Free (From 8)
+{510}{}{Hã? Livre? Homens maus sumir? A gente ir agora! Valeu. Você amizade! Tchau!}
+{511}{}{Livre? O quê? Você matou todos eles? Valeu demais! É melhor a gente ir enquanto pode. Valeu de novo, você é um anjo!}
+
+# 13. NPC Sold to Slavery (From WTG)
+{520}{}{Vai pro inferno!}
+{521}{}{Apodreça no inferno!}
+{522}{}{Você vai pagar por isso.}
+{523}{}{Por que você ainda fala comigo?}
+{524}{}{Me deixe em paz.}
+{525}{}{Não quero falar com você.}
+{526}{}{Como você pôde?!}
+{527}{}{Nunca mais quero te ver.}
+{528}{}{Isso não vai mudar nada.}
+{529}{}{Vou seguir meu caminho, se não se importa.}
+{530}{}{Por favor, só me deixe ir embora.}
+{531}{}{Só me deixe seguir meu caminho.}
+{532}{}{Ainda não quero falar com você.}
+{533}{}{Me deixe em paz.}
+{534}{}{Sem chance.}
+{535}{}{Você acha que isso conserta as coisas?}
+
+# 6. BGF: Just Freed
+{600}{}{A gente ir?}
+{601}{}{Não machucar?}
+{602}{}{Vai!}
+{603}{}{Casa!}
+{604}{}{Livre?}
+{605}{}{Hã?}
+{606}{}{O quê?}
+{607}{}{Você disse livre?}
+{608}{}{Tô fora daqui!}
+{609}{}{Vamos!}
+{610}{}{Pessoal! A gente está livre!}
+{611}{}{Iaaahuuu!}
+
+{700}{}{Você solta os escravos dos cercados.}

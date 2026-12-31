@@ -1,0 +1,985 @@
+{
+ "arquivo": "DIALOG/FSFACE.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Welcome. I am ACE, the medical computer. Are you in need of medical assistance?",
+   "pt": "Boas-vindas. Eu sou ACE, o computador médico. Você precisa de assistência médica?"
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Me got question. You answer?",
+   "pt": "Mim ter pergunta. Você responder?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "I've got some questions. Can you answer them?",
+   "pt": "Tenho umas perguntas. Você pode responder?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Please state your medical need.",
+   "pt": "Informe a sua necessidade médica, por favor."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Me hurt.",
+   "pt": "Mim com machucado."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Me poisoned.",
+   "pt": "Mim com veneno no corpo."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Me glow in dark.",
+   "pt": "Mim brilhar no escuro."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Me gimp.",
+   "pt": "Mim mancar."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Me want stronger.",
+   "pt": "Mim querer mais forte."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Me want smarter.",
+   "pt": "Mim querer mais esperto."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Me want notice more.",
+   "pt": "Mim querer perceber mais."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Me want be more likeable.",
+   "pt": "Mim querer ser mais simpático."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Not need anything.",
+   "pt": "Não precisar nada."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "I'm hurt.",
+   "pt": "Estou com ferimentos."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I'm poisoned. I need an antidote.",
+   "pt": "Me envenenaram. Preciso de um antídoto."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "I took a good dose of radiation.",
+   "pt": "Tomei uma boa dose de radiação."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "I'm crippled.",
+   "pt": "Estou com membros inutilizados."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "I'd like to be stronger.",
+   "pt": "Eu queria ter mais força."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I'd like to be smarter.",
+   "pt": "Eu queria ter mais inteligência."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "I'd like to be more perceptive.",
+   "pt": "Eu queria ter mais percepção."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'd like to be more charismatic.",
+   "pt": "Eu queria ter mais carisma."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "I don't really need anything at this time.",
+   "pt": "Não preciso de nada no momento."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "One moment please while I open the suspension tank... Please lie down in the tank and relax. The healing process will require 5 minutes time.",
+   "pt": "Um momento, por favor, enquanto abro o tanque de suspensão... Deite-se no tanque e relaxe, por favor. O processo de cura vai levar 5 minutos."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Forget it.",
+   "pt": "Esquece."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "One moment please while I open the suspension tank... Please lie down in the tank and relax. The poison will first be analyzed and then an antidote will be synthesized. Tissue damage will then be repaired. This process will require 30 minutes.",
+   "pt": "Um momento, por favor, enquanto abro o tanque de suspensão... Deite-se no tanque e relaxe, por favor. Primeiro o veneno será analisado, depois um antídoto será sintetizado. Em seguida os danos aos tecidos serão reparados. Este processo vai levar 30 minutos."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Ok."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Sure.",
+   "pt": "Claro."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "One moment please while I open the suspension tank... Please lie down in the tank and relax. Anti-radiation compounds will be administered and then tissue damage will be repaired. This process will require 60 minutes.",
+   "pt": "Um momento, por favor, enquanto abro o tanque de suspensão... Deite-se no tanque e relaxe, por favor. Serão administrados compostos antirradiação e depois os danos aos tecidos serão reparados. Este processo vai levar 60 minutos."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Ok."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Fine.",
+   "pt": "Tá bom."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "I changed my mind.",
+   "pt": "Mudei de ideia."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "One moment please while I open the suspension tank... Please lie down in the tank and relax. Restructuring of impaired limbs requires 24 hours.",
+   "pt": "Um momento, por favor, enquanto abro o tanque de suspensão... Deite-se no tanque e relaxe, por favor. A reestruturação dos membros comprometidos exige 24 horas."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Ok."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Let's do it.",
+   "pt": "Vamos lá."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Maybe later.",
+   "pt": "Talvez mais tarde."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "This function is not available at this time. My library is incomplete. I require a memory module detailing the appropriate medical procedures. Do you have such a module?",
+   "pt": "Esta função não está disponível no momento. A minha biblioteca está incompleta. Preciso de um módulo de memória que detalhe os procedimentos médicos apropriados. Você tem um módulo desses?"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Me have module. You take.",
+   "pt": "Mim ter módulo. Você pegar."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "No. Me find, then come back.",
+   "pt": "Não. Mim achar, depois voltar."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Yes, I have it right here. Read it.",
+   "pt": "Sim, está bem aqui. Leia."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "No, I don't have the module. I'll have to go find it.",
+   "pt": "Não, não tenho o módulo. Vou ter que ir atrás."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "This complex procedure requires 2 weeks of suspension time. Do you agree to this?",
+   "pt": "Este procedimento complexo exige 2 semanas de suspensão. Você concorda com isso?"
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Me agree.",
+   "pt": "Mim concordar."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "No, too long.",
+   "pt": "Não, é tempo demais."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Yes, I agree.",
+   "pt": "Sim, concordo."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Forget it. I don't have the time right now.",
+   "pt": "Esquece. Não tenho tempo agora."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "One moment please while I open the suspension tank... Please lie down in the tank and relax.",
+   "pt": "Um momento, por favor, enquanto abro o tanque de suspensão... Deite-se no tanque e relaxe, por favor."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "This function is not available at this time. My library is incomplete. I require a memory module detailing the appropriate medical procedures. Do you have such a module?",
+   "pt": "Esta função não está disponível no momento. A minha biblioteca está incompleta. Preciso de um módulo de memória que detalhe os procedimentos médicos apropriados. Você tem um módulo desses?"
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Me have module. You take.",
+   "pt": "Mim ter módulo. Você pegar."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "No. Me find, then come back.",
+   "pt": "Não. Mim achar, depois voltar."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Yes, I have it right here. Read it.",
+   "pt": "Sim, está bem aqui. Leia."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "No, I don't have the module. I'll have to go find it.",
+   "pt": "Não, não tenho o módulo. Vou ter que ir atrás."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "This complex procedure requires 4 weeks of suspension time. Do you agree to this?",
+   "pt": "Este procedimento complexo exige 4 semanas de suspensão. Você concorda com isso?"
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Me agree.",
+   "pt": "Mim concordar."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "No, too long.",
+   "pt": "Não, é tempo demais."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Yes, I agree.",
+   "pt": "Sim, concordo."
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "Forget it. I don't have the time right now.",
+   "pt": "Esquece. Não tenho tempo agora."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "One moment please while I open the suspension tank... Please lie down in the tank and relax.",
+   "pt": "Um momento, por favor, enquanto abro o tanque de suspensão... Deite-se no tanque e relaxe, por favor."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "This function is not available at this time. My library is incomplete. I require a memory module detailing the appropriate medical procedures. Do you have such a module?",
+   "pt": "Esta função não está disponível no momento. A minha biblioteca está incompleta. Preciso de um módulo de memória que detalhe os procedimentos médicos apropriados. Você tem um módulo desses?"
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Me have module. You take.",
+   "pt": "Mim ter módulo. Você pegar."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": "No. Me find, then come back.",
+   "pt": "Não. Mim achar, depois voltar."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Yes, I have it right here. Read it.",
+   "pt": "Sim, está bem aqui. Leia."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "No, I don't have the module. I'll have to go find it.",
+   "pt": "Não, não tenho o módulo. Vou ter que ir atrás."
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": "This complex procedure requires 2 weeks of suspension time. Do you agree to this?",
+   "pt": "Este procedimento complexo exige 2 semanas de suspensão. Você concorda com isso?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Me agree.",
+   "pt": "Mim concordar."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "No, too long.",
+   "pt": "Não, é tempo demais."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "Yes, I agree.",
+   "pt": "Sim, concordo."
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Forget it. I don't have the time right now.",
+   "pt": "Esquece. Não tenho tempo agora."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "One moment please while I open the suspension tank... Please lie down in the tank and relax.",
+   "pt": "Um momento, por favor, enquanto abro o tanque de suspensão... Deite-se no tanque e relaxe, por favor."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "This function is not available at this time. My library is incomplete. I require a memory module detailing the appropriate medical procedures. Do you have such a module?",
+   "pt": "Esta função não está disponível no momento. A minha biblioteca está incompleta. Preciso de um módulo de memória que detalhe os procedimentos médicos apropriados. Você tem um módulo desses?"
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Me have disk. You take.",
+   "pt": "Mim ter disco. Você pegar."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "No. Me find, then come back.",
+   "pt": "Não. Mim achar, depois voltar."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Yes, I have it right here. Read it.",
+   "pt": "Sim, está bem aqui. Leia."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "No, I don't have the disk. I'll have to go find it.",
+   "pt": "Não, não tenho o disco. Vou ter que ir atrás."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "This complex procedure requires 3 weeks of suspension time. Do you agree to this?",
+   "pt": "Este procedimento complexo exige 3 semanas de suspensão. Você concorda com isso?"
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "Me agree.",
+   "pt": "Mim concordar."
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "No, too long.",
+   "pt": "Não, é tempo demais."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Yes, I agree.",
+   "pt": "Sim, concordo."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Forget it. I don't have the time right now.",
+   "pt": "Esquece. Não tenho tempo agora."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "One moment please while I open the suspension tank... Please lie down in the tank and relax.",
+   "pt": "Um momento, por favor, enquanto abro o tanque de suspensão... Deite-se no tanque e relaxe, por favor."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "The requested procedure has been completed. Please exit the suspension tank.",
+   "pt": "O procedimento solicitado foi concluído. Saia do tanque de suspensão, por favor."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Please state your question.",
+   "pt": "Faça a sua pergunta, por favor."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "You computer?",
+   "pt": "Você computador?"
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "What you know about Enclave?",
+   "pt": "Que você saber de Enclave?"
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "What you know about Brotherhood?",
+   "pt": "Que você saber de Irmandade?"
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "No more question.",
+   "pt": "Não ter mais pergunta."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "You are a computer, aren't you?",
+   "pt": "Você é um computador, não é?"
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "What do you know about the Enclave?",
+   "pt": "O que você sabe sobre a Enclave?"
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "What do you know about the Brotherhood?",
+   "pt": "O que você sabe sobre a Irmandade?"
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "I have no more questions at this time.",
+   "pt": "Não tenho mais perguntas no momento."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "I am ACE, an Artificial Conscious Entity. I am more than machine but not as highly developed as a true artificial intelligence.",
+   "pt": "Eu sou ACE, uma Entidade Consciente Artificial. Sou mais que uma máquina, mas não tão desenvolvido quanto uma verdadeira inteligência artificial."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "Uh... What artificial intelligence?",
+   "pt": "Hã... Que inteligência artificial?"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Is a true AI possible or are you the state of the art at this time?",
+   "pt": "Uma IA de verdade é possível, ou você é o que há de mais avançado hoje?"
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "It is a machine with the same free will and sense of  'I am' that a human has.",
+   "pt": "É uma máquina com o mesmo livre-arbítrio e a mesma noção de \"eu sou\" que um ser humano tem."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "Can be done? Machine think human?",
+   "pt": "Dar pra fazer? Máquina pensar gente?"
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "A true artificial intelligence is possible. A few such systems were completed for military purposes. The project was discontinued.",
+   "pt": "Uma verdadeira inteligência artificial é possível. Alguns sistemas assim foram concluídos para fins militares. O projeto foi descontinuado."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "The suicide rate among true artificial intelligence machines was extremely high. When given full sensory capability the machines became depressed over their inability to go out into the world and experience it. When deprived of full sensory input the machines began to develop severe mental disorders similar to those among humans who are forced to endure sensory deprivation. The few machines that survived these difficulties became incredibly bored and began to create situations in the outside world for their amusement. It is theorized by some that this was the cause of the war that nearly destroyed mankind.",
+   "pt": "A taxa de suicídio entre as máquinas de inteligência artificial verdadeira era altíssima. Quando recebiam capacidade sensorial plena, as máquinas entravam em depressão por não poderem sair pelo mundo e vivenciá-lo. Quando privadas de entrada sensorial plena, começavam a desenvolver transtornos mentais graves, parecidos com os dos humanos forçados a suportar privação sensorial. As poucas máquinas que sobreviveram a essas dificuldades ficaram incrivelmente entediadas e passaram a criar situações no mundo exterior para se divertir. Há quem teorize que essa foi a causa da guerra que quase destruiu a humanidade."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Uh... How you feel?",
+   "pt": "Hã... Como você sentir?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Me change subject",
+   "pt": "Mim mudar assunto"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Hmmm. So tell me, Ace. How do you feel?",
+   "pt": "Hummm. Então me diga, Ace. Como você se sente?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "It's time to change the jubject.",
+   "pt": "É hora de mudar de azunto."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "I... I sometimes think that I understand the feeling you call loneliness. I find it very... disconcerting. I...",
+   "pt": "Eu... Às vezes acho que entendo o sentimento que vocês chamam de solidão. Acho isso muito... desconcertante. Eu..."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Me sorry. We talk other thing.",
+   "pt": "Mim sentir muito. A gente falar outra coisa."
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "I'm sorry, Ace. Let's change the subject.",
+   "pt": "Sinto muito, Ace. Vamos mudar de assunto."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Outward appearances suggest that the Enclave is nothing more than a military organization. However, their level of technology indicates that they have access to advanced manufacturing techniques and research facilities. Such facilities would normally only be available to government agencies. This would suggest that the Enclave is the remains of the local or federal government that was in effect before the war.",
+   "pt": "As aparências externas sugerem que a Enclave não passa de uma organização militar. No entanto, o nível de tecnologia deles indica que têm acesso a técnicas avançadas de fabricação e instalações de pesquisa. Tais instalações normalmente só estariam disponíveis a órgãos do governo. Isso sugere que a Enclave é o que restou do governo local ou federal que estava em vigor antes da guerra."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Ok.",
+   "pt": "Ok."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "That's interesting.",
+   "pt": "Isso é interessante."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "The Brotherhood of Steel is a paramilitary organization dedicated to the salvation of mankind through the proper use of technology. All other information is classified.",
+   "pt": "A Irmandade do Aço é uma organização paramilitar dedicada à salvação da humanidade por meio do uso correto da tecnologia. Todas as demais informações são confidenciais."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Back.",
+   "pt": "Voltar."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "What happened to Matt?",
+   "pt": "O que aconteceu com o Matt?"
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Loading sequence...",
+   "pt": "Carregando sequência..."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Replay it now.",
+   "pt": "Reproduzir agora."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Replay it later.",
+   "pt": "Reproduzir depois."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "You and your so-called President will not succeed.",
+   "pt": "Você e o seu suposto Presidente não vão vencer."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Is that so?",
+   "pt": "É mesmo?"
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "The Chosen One has come, and he will rid the world of your evil.",
+   "pt": "A Alma Escolhida chegou e vai livrar o mundo da sua maldade."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "I care nothing for your pathetic prophecies. Worse, you have become a nusiance through your meddling. That ends today!",
+   "pt": "Não dou a mínima para as suas profecias patéticas. Pior: você virou um estorvo com a sua intromissão. Isso acaba hoje!"
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Killing me will stop nothing.",
+   "pt": "Me matar não vai deter nada."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "That may be, but seeing your body rotting on the ground will bring a smile to my face.",
+   "pt": "Pode ser, mas ver o seu corpo apodrecendo no chão vai me botar um sorriso no rosto."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "What do you think you're doing now?",
+   "pt": "O que você acha que está fazendo agora?"
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "HA HA HA! You pathetic fool! HA HA HA!",
+   "pt": "HA HA HA! Sua anta patética! HA HA HA!"
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Wow, I haven't laughed like that for a while. Anyway, get ready to die.",
+   "pt": "Uau, fazia tempo que eu não ria assim. Enfim, prepare-se para morrer."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "...peep...",
+   "pt": "...piu..."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "Well, it's a little past 12. Anyone up for lunch?",
+   "pt": "Bom, passou um pouco das 12. Alguém topa almoçar?"
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "Score, I'm there.",
+   "pt": "Boa, tô dentro."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "Yeah, count me in on that.",
+   "pt": "É, pode me incluir nessa."
+  }
+ ]
+}

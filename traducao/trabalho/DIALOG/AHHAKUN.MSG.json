@@ -1,0 +1,1349 @@
+{
+ "arquivo": "DIALOG/AHHAKUN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "Before you stands Hakunin, the village shaman. He appraises you with his crazy eyes from somewhere in the world only he inhabits…..",
+   "pt": "Diante de você está Hakunin, o xamã da aldeia. Ele avalia você com seus olhos de louco, de algum canto de um mundo que só ele habita..."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Hakunin lying on the ground. He's badly wounded.",
+   "pt": "Você vê Hakunin caído no chão. Ele está gravemente ferido."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see Hakunin. He's very near death.",
+   "pt": "Você vê Hakunin. Ele está muito perto da morte."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Hakunin is badly burned. He smells like roast chicken, looks like burnt meatloaf, and you don't know how he's managed to stay alive this long.",
+   "pt": "Hakunin está muito queimado. Tem cheiro de frango assado, cara de bolo de carne queimado, e você não sabe como ele conseguiu sobreviver tanto tempo."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "hak001",
+   "en": "Greetings, Chosen. Why does the earth before me warm to the touch of your passing?",
+   "pt": "Saudações, Alma Escolhida. Por que a terra diante de mim se aquece ao toque da sua passagem?"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Uh? ",
+   "pt": "Hã? "
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "I've come to say goodbye. I'm leaving on my holy quest. ",
+   "pt": "Vim me despedir. Estou partindo na minha missão sagrada. "
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I'm heading out. I was hoping just this once you'd talk like a real person. ",
+   "pt": "Estou indo. Eu esperava que, só desta vez, você falasse feito gente. "
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You are doing just way too many chems. I'm outta here. ",
+   "pt": "Você anda usando Narcos demais. Fui. "
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "I'm hurt. Can you heal me?",
+   "pt": "Estou com ferimentos. Você pode me curar?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "There were some pretty nasty plants infesting your garden- I've taken care of them for you.",
+   "pt": "Umas plantas bem nojentas estavam infestando a sua horta. Já dei um jeito nelas pra você."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "hak001a",
+   "en": "Please reveal to clouded eyes the purpose of your passage.",
+   "pt": "Por favor, revele a estes olhos enevoados o propósito da sua passagem."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Uh? ",
+   "pt": "Hã? "
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I've come to say goodbye. I'm leaving on my holy quest. ",
+   "pt": "Vim me despedir. Estou partindo na minha missão sagrada. "
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I'm heading out. I was hoping just this once you'd talk like a real person. ",
+   "pt": "Estou indo. Eu esperava que, só desta vez, você falasse feito gente. "
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "You are doing just way too many chems. I'm outta here. ",
+   "pt": "Você anda usando Narcos demais. Fui. "
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "There were some pretty nasty plants infesting your garden- I've taken care of them for you.",
+   "pt": "Umas plantas bem nojentas estavam infestando a sua horta. Já dei um jeito nelas pra você."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "hak002",
+   "en": "The Earth sings with the news of a champion upon the land.... Perhaps, before you go, you would bestow a kindness?",
+   "pt": "A Terra canta a notícia de que agora há quem lute por ela... Quem sabe, antes de partir, você faria uma gentileza?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Sure. What do you need?",
+   "pt": "Claro. Do que você precisa?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "It depends… what'll you give me?",
+   "pt": "Depende... o que você me dá em troca?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "hak002a",
+   "en": "The views of the world are many - a lesson you will learn soon.... Perhaps, before you reap the experiences of life, you would bestow a kindness?",
+   "pt": "São muitas as formas de ver o mundo. Uma lição que você logo vai aprender... Quem sabe, antes de colher as experiências da vida, você faria uma gentileza?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Did you just ask me to do you a favor? If so, sure, why not?",
+   "pt": "Você acabou de me pedir um favor? Se foi isso, claro, por que não?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'll do something for you, but since I have to work this hard just to understand you, this task will cost.",
+   "pt": "Faço algo por você, mas, já que dá tanto trabalho só pra entender o que você diz, essa tarefa vai ter preço."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "hak003",
+   "en": "A blessing on you, for you are truly a child of nature. Would you please use your special talents and rid my garden of the plants of dark soul?",
+   "pt": "Bênçãos para você, pois você é de fato cria da natureza. Poderia, por favor, usar seus talentos especiais e livrar minha horta das plantas de alma sombria?"
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Uh-huh. ",
+   "pt": "Arrã. "
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Nuh-uh. Youuu. Giv. Hed hurt.",
+   "pt": "Não-não. Vocêêê. Dá. Cabeça dói."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "hak004",
+   "en": "May your aura grace my presence when you are... Oh, come to my door when you're done and I'll give you something good.",
+   "pt": "Que a sua aura agracie minha presença quando você... Ah, venha até a minha porta quando terminar e eu lhe darei uma coisa boa."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Urgh.",
+   "pt": "Urgh."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "hak005",
+   "en": "The plants of dark soul have infested my garden again. Many seasons have touched my bones and I am too frail for that fight which is eternal in nature. I ask that you be my champion.",
+   "pt": "As plantas de alma sombria infestaram minha horta outra vez. Muitas estações já tocaram meus ossos, e estou frágil demais para essa luta, que é eterna por natureza. Peço que você lute por mim."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I don't think so. I need to start my quest right away.",
+   "pt": "Acho que não. Preciso começar minha missão agora mesmo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I know you're not a bad guy, but I've got a headache already, so I think I'll have to pass.",
+   "pt": "Sei que você não é má pessoa, mas já estou com dor de cabeça, então vou ter que passar."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Forget it. I'm the future leader of this tribe and it would be undignified for me to do your gardening for you.",
+   "pt": "Esquece. Um dia eu vou liderar esta tribo, e não fica nada bem eu cuidar da sua horta."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I'd be honored, holy one.",
+   "pt": "Seria uma honra, ó sagrado."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Did you just ask me to weed your garden? If that's the case, okay.",
+   "pt": "Você acabou de me pedir pra capinar sua horta? Se for isso, tudo bem."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "For a price.",
+   "pt": "Por um preço."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "hak006",
+   "en": "To ask payment for a gift will bring you less than the gift itself.  I will give you such and add the lesson of your self-disappointment at the receiving.",
+   "pt": "Pedir pagamento por um presente lhe trará menos do que o próprio presente. Eu o darei a você, e junto darei a lição de se decepcionar consigo ao recebê-lo."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Good enough. Where's the garden?",
+   "pt": "Por mim, tudo bem. Onde fica a horta?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "You know, a nice gift would be to SPEAK ENGLISH!",
+   "pt": "Sabe, um belo presente seria você FALAR A MINHA LÍNGUA!"
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "What if I give you a lesson in disappointment and leave right now? Bye.",
+   "pt": "E se eu te der uma lição de decepção e for embora agora mesmo? Tchau."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Well, if that's your attitude, I don't think I'm interested. Goodbye.",
+   "pt": "Bom, se a sua atitude é essa, acho que não me interessa. Adeus."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "hak006a",
+   "en": "If we speak the same words, do we mean the same thing? Do words always carry the same touch of a soul?",
+   "pt": "Se dizemos as mesmas palavras, queremos dizer a mesma coisa? As palavras sempre carregam o mesmo toque de uma alma?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Oh, yeah. Much better. And the lesson I learned is to shut up and just ask where the garden is.",
+   "pt": "Ah, sim. Bem melhor. E a lição que eu aprendi é calar a boca e só perguntar onde fica a horta."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "Let's try the word, \"goodbye.\" It means I'm leaving. ",
+   "pt": "Vamos testar a palavra \"adeus\". Ela quer dizer que estou indo embora. "
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "hak007",
+   "en": "Surely you remember it is to the northeast, foolish one.",
+   "pt": "Você certamente se lembra de que fica a nordeste, cabeça de vento."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Thank you for your help.",
+   "pt": "Agradeço a sua ajuda."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Thanks. I actually understood that.",
+   "pt": "Valeu. Essa eu até entendi."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Are you calling me a fool? I don't think I want to help you, after all. ",
+   "pt": "Está me chamando de cabeça de vento? Pensando bem, acho que não quero te ajudar. "
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "I'll be back for my payment soon.",
+   "pt": "Logo eu volto pra buscar meu pagamento."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "hak008",
+   "en": "The burden you carry now will grow ever heavier.",
+   "pt": "O fardo que você carrega agora vai ficar cada vez mais pesado."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "hak009",
+   "en": "May the gods bless your efforts, Chosen. May your aura grace my presence when the earth breathes clean again.",
+   "pt": "Que os deuses abençoem seu esforço, Alma Escolhida. Que a sua aura agracie minha presença quando a terra voltar a respirar limpa."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I take it you want to see me again when I'm done... You could have just said so, you know.",
+   "pt": "Pelo jeito você quer me ver de novo quando eu terminar... Era só ter dito isso, sabia?"
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "hak010",
+   "en": "Ha! The founder's spirit lives in you. Focus in to fortify the self to expand the greatness to enable such to touch the world. Of course, the rewards will be more than those of the spirit. ",
+   "pt": "Rá! O espírito de quem nos fundou vive em você. Volte-se para dentro para fortalecer o ser, para expandir a grandeza, para que ela possa tocar o mundo. É claro que as recompensas serão mais do que as do espírito. "
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Sounds good. I'll be back when I'm done.",
+   "pt": "Parece bom. Volto quando terminar."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "So, I'm getting an actual thing in payment. Good enough. See ya later.",
+   "pt": "Então vou receber uma coisa de verdade como pagamento. Por mim, tudo bem. Até mais."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "I think you've been playing with those plants way too much. To avoid your fate, I'm staying away from the garden.",
+   "pt": "Acho que você andou brincando demais com essas plantas. Pra não acabar como você, vou ficar longe da horta."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "hak011",
+   "en": "Time can neither be wasted or saved- it must always be now. The actions create the fabric of your life.",
+   "pt": "O tempo não pode ser desperdiçado nem poupado. Ele precisa ser sempre agora. São os atos que tecem o pano da sua vida."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Uh, right. Like I said, I've got to go. Goodbye. ",
+   "pt": "Hã, certo. Como eu disse, preciso ir. Adeus. "
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "You know, talking to you makes me wonder about that time can't be wasted idea. I'm outta here. ",
+   "pt": "Sabe, conversar com você me faz duvidar dessa ideia de que o tempo não pode ser desperdiçado. Fui. "
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "If only I had your wisdom, wise one. Forgive me- of course I'll take care of it for you.",
+   "pt": "Quem me dera ter a sua sabedoria, ó sábio. Perdoe-me. É claro que cuido disso pra você."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "hak012",
+   "en": "You may bear the mantle of the Chosen, but your dark soul cries from within.",
+   "pt": "Você pode vestir o manto da Alma Escolhida, mas a sua alma sombria grita lá dentro."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "I beg your forgiveness, holy one. How can I cleanse my soul? ",
+   "pt": "Imploro o seu perdão, ó sagrado. Como posso purificar minha alma? "
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "That's right, Hakunin, and you'd be a real wise man not to forget it.",
+   "pt": "Isso mesmo, Hakunin, e seria muita sabedoria sua não esquecer disso."
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "My head aches from within listening to you. I'm gone.",
+   "pt": "Minha cabeça dói por dentro de te escutar. Fui."
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Booka!",
+   "pt": "Buka!"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "hak013",
+   "en": "Cleanse your soul as you would banish demons from my garden.",
+   "pt": "Purifique sua alma como quem expulsa demônios da minha horta."
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "It shall be done, wise one. I will come seek your forgiveness after I have purified your garden.",
+   "pt": "Assim será feito, ó sábio. Virei buscar o seu perdão depois de purificar a sua horta."
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "You're trying to say that weeding your garden will be good for me, right? Well, okay, I'll give it a try.",
+   "pt": "Você está tentando dizer que capinar sua horta vai me fazer bem, é isso? Tá bom, vou tentar."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I kinda like my soul the way it is. Bye.",
+   "pt": "Eu até que gosto da minha alma do jeito que ela é. Tchau."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "I'm not worthy. I'll take my leave now.",
+   "pt": "Não mereço tanto. Agora peço licença."
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "hak014",
+   "en": "Chosen, once again the wholeness of your being is like a land blessed.",
+   "pt": "Alma Escolhida, mais uma vez a inteireza do seu ser é como uma terra abençoada."
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "You mean I'm better, right?",
+   "pt": "Quer dizer que eu melhorei, é isso?"
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "hak015",
+   "en": "To make one whole instills a sense of fullness that you would be well to understand, Chosen.",
+   "pt": "Devolver a inteireza a alguém traz uma sensação de plenitude que lhe faria bem compreender, Alma Escolhida."
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Wait, don't tell me. I'm better and you felt good doing it, right? Thanks.",
+   "pt": "Espera, não me diga. Eu melhorei e você se sentiu bem fazendo isso, certo? Valeu."
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "You are wise and kind, Holy One.",
+   "pt": "Você é sábio e bondoso, ó Sagrado."
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "hak017",
+   "en": "In what way may I touch the chosen soul, Seed of the Dweller?",
+   "pt": "De que modo posso tocar a alma escolhida, ó Semente do Habitante do Refúgio?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "Uh, where exactly is your garden?",
+   "pt": "Hã, onde exatamente fica a sua horta?"
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I'm hurt. Can you heal me?",
+   "pt": "Estou com ferimentos. Você pode me curar?"
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Oh, nothing. Goodbye.",
+   "pt": "Ah, nada. Adeus."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "hak018",
+   "en": "Ahh. You return the spirit of the Dweller to the world and bring a smile to the soul of an old man in passing. For this, I give you powders of healing. Remember, they fog the mind as they cleanse the body.",
+   "pt": "Ahh. Você devolve ao mundo o espírito do Habitante do Refúgio e, de passagem, leva um sorriso à alma de um velho. Por isso, eu lhe dou pós de cura. Lembre-se: eles enevoam a mente enquanto purificam o corpo."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "hak018a",
+   "en": "And also, will I mix the broc flower with the xander root together whenever you bring both to me. May your pathways be true and your heart follow suit. ",
+   "pt": "E também misturarei a flor de broc com a raiz de xander sempre que você me trouxer as duas. Que seus caminhos sejam verdadeiros e que o seu coração faça o mesmo. "
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Where can I find these things?",
+   "pt": "Onde eu acho essas coisas?"
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "I'm almost sorry to go. I can just about understand you now. Bye.",
+   "pt": "Quase me dá pena de ir. Já estou quase entendendo o que você diz. Tchau."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "hak019",
+   "en": "Ah, Chosen, my garden is well- how is yours?",
+   "pt": "Ah, Alma Escolhida, minha horta vai bem. E a sua, como vai?"
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I'm all right.",
+   "pt": "Estou bem."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "I need healing.",
+   "pt": "Preciso de cura."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Where did you say the plants were?",
+   "pt": "Onde você disse que estavam as plantas?"
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "I don't have a garden- what the hell are you talking about this time?",
+   "pt": "Eu não tenho horta nenhuma. De que diabos você está falando desta vez?"
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "I'd like you to make some healing powder for me.",
+   "pt": "Quero que você prepare um pó curativo pra mim."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Oh, never mind. I've got to go.",
+   "pt": "Ah, deixa pra lá. Preciso ir."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "Ow?",
+   "pt": "Ai?"
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Ooog! Bak!",
+   "pt": "Uuug! Bak!"
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "hak020",
+   "en": "The pleasure of these words fills me. Alas, the gods whisper for my ear. Goodbye.",
+   "pt": "O prazer destas palavras me preenche. Ai de mim, os deuses sussurram pedindo meu ouvido. Adeus."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Still mixing the herbs, huh? See you later.",
+   "pt": "Ainda misturando as ervas, hein? Até mais."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "hak021",
+   "en": "We all have gardens. May your journeys act as tending. Be well. I must seek audience with the gods now.",
+   "pt": "Todos nós temos hortas. Que as suas jornadas sirvam para cuidar da sua. Fique bem. Agora preciso buscar audiência com os deuses."
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "See ya.",
+   "pt": "Até mais."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "I'm betting you carry your audience with you wherever you go. Be well.",
+   "pt": "Aposto que você carrega a sua audiência com você aonde quer que vá. Fique bem."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "hak022",
+   "en": "Look to the north, Chosen, and the way will be open.",
+   "pt": "Olhe para o norte, Alma Escolhida, e o caminho estará aberto."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Okay. Thanks.",
+   "pt": "Tá. Valeu."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "hak023",
+   "en": "I am honored to serve the Chosen.",
+   "pt": "É uma honra para mim servir à Alma Escolhida."
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "hak024",
+   "en": "Such is life. Two creates a third. You will need both xander root and broc flower for the healing powder.",
+   "pt": "Assim é a vida. Dois criam um terceiro. Você vai precisar da raiz de xander e também da flor de broc para o pó curativo."
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "Oh. Thanks",
+   "pt": "Ah. Valeu."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Poo.",
+   "pt": "Pô."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "hak025",
+   "en": "May this be of no use.",
+   "pt": "Que você nunca precise disto."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "Okay. Thanks.",
+   "pt": "Tá. Valeu."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "Uh!",
+   "pt": "Hã!"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "hak026",
+   "en": "You are well.",
+   "pt": "Você está bem."
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "Thank you.",
+   "pt": "Agradeço."
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "No lessons? No incomprehensible speeches? You sure you're okay?",
+   "pt": "Sem lições? Sem discursos incompreensíveis? Tem certeza de que você está bem?"
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "hak027",
+   "en": "Welcome, Chosen. Bless us with words that the GECK will be found soon. Our village ails, our need is great, our time, short.",
+   "pt": "Boas-vindas, Alma Escolhida. Conceda-nos a bênção de ouvir que o G.E.C.K. logo será encontrado. Nossa aldeia padece, nossa necessidade é grande, nosso tempo, curto."
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Nuh.",
+   "pt": "Nã."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "And your ability to speak normally, non-existent. I'm still trying.",
+   "pt": "E a sua capacidade de falar normal, inexistente. Continuo tentando."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "I'm on it. ",
+   "pt": "Deixa comigo. "
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "Get off my back, old man. I'm doing the best I can.",
+   "pt": "Larga do meu pé, velho. Estou fazendo o melhor que posso."
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "I'm still looking, holy one. I hope to have the GECK soon.",
+   "pt": "Ainda estou procurando, ó sagrado. Espero ter o G.E.C.K. em breve."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "hak028a",
+   "en": "May the Earth cushion the steps you must take.",
+   "pt": "Que a Terra amacie os passos que você precisa dar."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "hak028b",
+   "en": "May the Waters soothe your journey.",
+   "pt": "Que as Águas suavizem a sua jornada."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "hak028c",
+   "en": "May the Wind guide you to your goal.",
+   "pt": "Que o Vento guie você até o seu objetivo."
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "hak028d",
+   "en": "May the Fire toast your bottom until you get this done.",
+   "pt": "Que o Fogo toste o seu traseiro até você resolver isso."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Say what?!",
+   "pt": "Como é que é?!"
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Uh.",
+   "pt": "Hã."
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Huh?!",
+   "pt": "Hein?!"
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "hak029",
+   "en": "Welcome back, Chosen. I see by your face the salvation of the GECK is not yet ours. Be tireless as the ant before our reserves run out. You are our last hope.",
+   "pt": "Que bom que você voltou, Alma Escolhida. Vejo no seu rosto que a salvação do G.E.C.K. ainda não é nossa. Seja incansável como a formiga, antes que nossas reservas se acabem. Você é nossa última esperança."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Arrã."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "I'm trying. I'd like to see the ant covering the miles I am.",
+   "pt": "Estou tentando. Queria ver essa formiga andar tantos quilômetros quanto eu."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "I'm doing my best.",
+   "pt": "Estou fazendo o melhor que posso."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "I'll double my efforts, holy one. I will not let you down.",
+   "pt": "Vou redobrar meus esforços, ó sagrado. Não vou decepcionar você."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Yeah, yeah. I've heard it all before.",
+   "pt": "Tá, tá. Já ouvi tudo isso antes."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "hak030",
+   "en": "Chosen - the village cries in desperation. The children are weak with hunger. Please, we can not hold out much longer.",
+   "pt": "Alma Escolhida, a aldeia clama em desespero. As crianças estão fracas de fome. Por favor, não vamos aguentar muito mais."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Arrã."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "I'm trying. I'm trying! Give me a break!",
+   "pt": "Estou tentando. Estou tentando! Me dá um tempo!"
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "I'll find the GECK, holy one. You have my word.",
+   "pt": "Vou encontrar o G.E.C.K., ó sagrado. Você tem a minha palavra."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "I'll do my best to find the GECK.",
+   "pt": "Vou fazer o possível pra encontrar o G.E.C.K."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "hak031",
+   "en": "Chosen, the sands of time are but a few grains. Please. Bring the GECK soon and make the future of the village like the beach of the ocean. Quickly, before the last grain falls.",
+   "pt": "Alma Escolhida, restam só alguns grãos nas areias do tempo. Por favor. Traga logo o G.E.C.K. e faça o futuro da aldeia ser como a areia da praia do oceano. Depressa, antes que o último grão caia."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "Uh-huh.",
+   "pt": "Arrã."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "All right. I'm off to find it.",
+   "pt": "Tudo bem. Estou indo atrás dele."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "Life's a beach, huh?",
+   "pt": "A vida é uma praia, hein?"
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "I will find the GECK, holy one. I will not let our people down.",
+   "pt": "Vou encontrar o G.E.C.K., ó sagrado. Não vou decepcionar nosso povo."
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "hak032",
+   "en": "Chosen, the spirits of our ancestors guide me to a world of dreams that I may touch thoughts. Our village suffers without the holy GECK. Your hands hold our lives as a father holds his children.",
+   "pt": "Alma Escolhida, os espíritos dos ancestrais me guiam ao mundo dos sonhos para que eu toque pensamentos. Nossa aldeia sofre sem o sagrado G.E.C.K. Suas mãos seguram nossas vidas como um pai segura os filhos."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "hak033",
+   "en": "Once again my spirit touches you from the void, Chosen. Our crops fail, our reserves are meager. Return to us with the GECK. Your failure is our last light.",
+   "pt": "Do vazio, meu espírito toca você outra vez. Alma Escolhida, as colheitas se perdem, as reservas são escassas. Volte para nós com o G.E.C.K. Se você falhar, nossa luz se apaga."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "hak034",
+   "en": "Chosen. The village weakens. It is harder to touch your dreams. You must hurry or we will all...",
+   "pt": "Alma Escolhida. A aldeia enfraquece. Está mais difícil tocar seus sonhos. Depressa, ou todos nós vamos..."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "hak035",
+   "en": "Chosen? Chosen? Do you hear me? The village dies. All of our futures die, too. We have little left in both time and essence... Hurry.  Hurry...",
+   "pt": "Alma Escolhida? Alma Escolhida? Você me ouve? A aldeia morre. Todo o nosso futuro morre também. Resta-nos pouco tempo e pouca essência. Depressa. Depressa..."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "hak101",
+   "en": "Chosen - the shadow of darkness arrived before you.",
+   "pt": "Alma Escolhida, a sombra das trevas chegou antes de você."
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "Owwww!",
+   "pt": "Aiiii!"
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "What happened?",
+   "pt": "O que aconteceu?"
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "You look bad. Let me help.",
+   "pt": "Você está mal. Deixa eu ajudar."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "hak102",
+   "en": "Child of Nature, how could we put such a burden on your shoulders? (sigh) Your people have been taken.",
+   "pt": "Cria da Natureza, como pudemos pôr tamanho fardo sobre os seus ombros? [suspiro] Seu povo foi levado."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "Uhh?",
+   "pt": "Hãã?"
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "hak103",
+   "en": "Yes. Gone. Many dark souls came, riding the metal birds like a flock of hungry chittick bugs, hiding their evil in shiny skins. ",
+   "pt": "Sim. Se foram. Muitas almas sombrias vieram, montadas nos pássaros de metal como um bando de insetos chittick famintos, escondendo sua maldade em peles brilhantes. "
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "Ooo! Shiny Purty!",
+   "pt": "Ooo! Brilhoso bunitu!"
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "hak104",
+   "en": "No! Not shiny pretty! They kidnapped our people and took them to the southwest.",
+   "pt": "Não! Nada de brilhoso bonito! Eles raptaram nosso povo e o levaram para o sudoeste."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "Ow.",
+   "pt": "Ai."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "hak105",
+   "en": "Yes. Great sadness and pain. I stand between worlds to tell you, Chosen. Save your people.",
+   "pt": "Sim. Grande tristeza e dor. Estou entre os mundos para lhe contar, Alma Escolhida. Salve seu povo."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "Uh?",
+   "pt": "Hã?"
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "hak106",
+   "en": "Chosen, please let my words touch you. Go southwest. South and west.  Save our people. Save our people.",
+   "pt": "Alma Escolhida, por favor, deixe minhas palavras tocarem você. Vá para o sudoeste. Sul e oeste. Salve nosso povo. Salve nosso povo."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "Uh-huh..",
+   "pt": "Arrã.."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "hak107",
+   "en": "Thank the ancestors. Now my soul my join the eternal song. Safe journey, Chosen.",
+   "pt": "Graças aos ancestrais. Agora minha alma pode se juntar à canção eterna. Boa viagem, Alma Escolhida."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "",
+   "en": "Go?",
+   "pt": "Ir?"
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "hak108",
+   "en": "Go!...",
+   "pt": "Vá!..."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "Bye bye.",
+   "pt": "Tchau tchau."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "hak109",
+   "en": "Dark souls came. They took everyone.",
+   "pt": "Almas sombrias vieram. Levaram todo mundo."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "Dark souls? What do you mean?",
+   "pt": "Almas sombrias? Como assim?"
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "hak110",
+   "en": "A rush of wind came. On it were great dragonflies that spat flame. Evil men crawled from the beasts' bellies and brought death to our warriors.",
+   "pt": "Veio uma rajada de vento. Nela vinham grandes libélulas que cuspiam fogo. Homens maus rastejaram para fora da barriga das feras e trouxeram a morte aos nossos guerreiros."
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "Our warriors couldn't stop them?",
+   "pt": "Nossos guerreiros não conseguiram detê-los?"
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "hak112",
+   "en": "The spirit was willing, but the spearheads were weak. The evil ones burned our warriors with the lights of hell.",
+   "pt": "O espírito era forte, mas as pontas das lanças eram fracas. Os malignos queimaram nossos guerreiros com as luzes do inferno."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "They killed everyone?",
+   "pt": "Mataram todo mundo?"
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "hak113",
+   "en": "All were dead or taken. My spirit returned to flesh only to reveal the truth to the Chosen.",
+   "pt": "Todos foram mortos ou levados. Meu espírito voltou à carne apenas para revelar a verdade à Alma Escolhida."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "What happened to the ones taken?",
+   "pt": "O que aconteceu com quem foi levado?"
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "hak114",
+   "en": "The beasts swallowed all, then took to the winds.",
+   "pt": "As feras engoliram todos e depois ganharam os ventos."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "Uh, which way were the winds that they followed going?",
+   "pt": "Hã, e pra que lado iam os ventos que elas seguiram?"
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "hak115",
+   "en": "Did you never listen when I taught you the yearly dance of the wind spirits? South, of course.",
+   "pt": "Você nunca prestou atenção quando lhe ensinei a dança anual dos espíritos do vento? Para o sul, é claro."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "Your descriptions were so vivid and powerful, great Hakunin, that I was often stricken senseless for the duration of your lessons.",
+   "pt": "Suas descrições eram tão vivas e poderosas, grande Hakunin, que muitas vezes eu perdia os sentidos enquanto duravam as suas lições."
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "Oh, those winds. Of course. ",
+   "pt": "Ah, esses ventos. Claro. "
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "hak116",
+   "en": "Yes, they traveled the wind south. I overheard the dark souls speaking. They planned to rest their beasts at a place named Navarro before crossing the great basin of our earth-mother's tears.",
+   "pt": "Sim, eles viajaram no vento para o sul. Ouvi as almas sombrias conversando. Pretendiam descansar suas feras num lugar chamado Navarro, antes de cruzar a grande bacia das lágrimas da nossa mãe-terra."
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "What shall I do?",
+   "pt": "O que devo fazer?"
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "Basin of tears?",
+   "pt": "Bacia de lágrimas?"
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "hak117",
+   "en": "For me, nothing. Chosen, you must seek the fold of the dark ones and rescue our people.",
+   "pt": "Por mim, não faça nada. Alma Escolhida, você precisa procurar o covil dos sombrios e resgatar nosso povo."
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "I will try.",
+   "pt": "Vou tentar."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "hak118",
+   "en": "You are the Chosen. You must do.",
+   "pt": "Você é a Alma Escolhida. Você tem que conseguir."
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "Hakunin?",
+   "pt": "Hakunin?"
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "First time I understood what you meant.",
+   "pt": "É a primeira vez que entendo o que você quis dizer."
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "hak120",
+   "en": "An ocean of tears, cried by a mother for her children.",
+   "pt": "Um oceano de lágrimas, derramadas por uma mãe pelos filhos."
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "",
+   "en": "Oh, the ocean. But what shall I do?",
+   "pt": "Ah, o oceano. Mas o que devo fazer?"
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "hak121",
+   "en": "A strange mist stole their minds and sent them to the land of Sleep. The evil ones walked among the dreamers, yet did not dream.",
+   "pt": "Uma névoa estranha roubou suas mentes e os mandou para a terra do Sono. Os malignos caminharam entre os que sonhavam, mas não sonharam."
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": "And then?",
+   "pt": "E depois?"
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "hak122",
+   "en": "Too many seasons and too many wounds, Chosen. Instead, you must listen.",
+   "pt": "Estações demais e feridas demais, Alma Escolhida. Em vez disso, você precisa escutar."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "All right.",
+   "pt": "Está bem."
+  }
+ ]
+}

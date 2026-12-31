@@ -1,0 +1,1510 @@
+{
+ "arquivo": "DIALOG/GCLENNY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an especially short, older ghoul.",
+   "pt": "Você vê um necrótico mais velho e especialmente baixinho."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Lenny, Harold’s assistant.",
+   "pt": "Você vê Lenny, o assistente do Harold."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a short, older ghoul. He appears to be preoccupied.",
+   "pt": "Você vê um necrótico baixo e mais velho. Ele parece preocupado."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "Hello there, my name’s Lenny. H’how can I h’help you?",
+   "pt": "Olá, meu nome é Lenny. C'como p'posso a'ajudar?"
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "Hello ag’gain. How c’can I help you?",
+   "pt": "Olá de n'novo. C'como p'posso ajudar?"
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "I hear that you’re the Descendant of the Vault Dweller. You know, I met the Vault Dweller once.",
+   "pt": "Ouvi dizer que você é Descendente do Habitante do Refúgio. Sabe, eu conheci o Habitante do Refúgio uma vez."
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "Hello there. I j’just can’t g’get over h’how much you look like the Vault Dweller. Wh’what\r\n c’can I do for you?",
+   "pt": "Olá. É q'que eu não c'consigo me c'conformar c'como você p'parece com o Habitante do Refúgio. O q'que p'posso f'fazer por você?"
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "Grenny? Heewo.",
+   "pt": "Wenny? Oá."
+  },
+  {
+   "i": 8,
+   "n": 115,
+   "som": "",
+   "en": "What do you do here?",
+   "pt": "O que você faz aqui?"
+  },
+  {
+   "i": 9,
+   "n": 116,
+   "som": "",
+   "en": "I’m wounded. Can you help me?",
+   "pt": "Estou com ferimentos. Pode me ajudar?"
+  },
+  {
+   "i": 10,
+   "n": 117,
+   "som": "",
+   "en": "One of my friends is hurt. Can you help them?",
+   "pt": "Alguém do meu grupo se machucou. Pode ajudar?"
+  },
+  {
+   "i": 11,
+   "n": 118,
+   "som": "",
+   "en": "My friends are hurt. Can you help them?",
+   "pt": "O pessoal do meu grupo se machucou. Pode ajudar?"
+  },
+  {
+   "i": 12,
+   "n": 119,
+   "som": "",
+   "en": "Lenny, have you ever heard of something called a Garden of Eden Creation Kit?",
+   "pt": "Lenny, você já ouviu falar de uma coisa chamada Gerador do Éden Contido em Kit?"
+  },
+  {
+   "i": 13,
+   "n": 120,
+   "som": "",
+   "en": "You met my ancestor?",
+   "pt": "Você conheceu o meu ancestral?"
+  },
+  {
+   "i": 14,
+   "n": 121,
+   "som": "",
+   "en": "I’m just looking around. Goodbye.",
+   "pt": "Só estou dando uma olhada. Tchau."
+  },
+  {
+   "i": 15,
+   "n": 122,
+   "som": "",
+   "en": "Can you provide healing.",
+   "pt": "Você pode fazer curativos?"
+  },
+  {
+   "i": 16,
+   "n": 125,
+   "som": "",
+   "en": "Yes. What do you need?",
+   "pt": "Sim. Do que você precisa?"
+  },
+  {
+   "i": 17,
+   "n": 126,
+   "som": "",
+   "en": "I guess I don't need anything right now.",
+   "pt": "Acho que não preciso de nada agora."
+  },
+  {
+   "i": 18,
+   "n": 130,
+   "som": "",
+   "en": "Y’you sh’shouldn’t have left your village. G’go home now.",
+   "pt": "V'você não d'devia ter saído da sua aldeia. V'volta pra casa agora."
+  },
+  {
+   "i": 19,
+   "n": 131,
+   "som": "",
+   "en": "Home? Goobye.",
+   "pt": "Casa? Tchau."
+  },
+  {
+   "i": 20,
+   "n": 140,
+   "som": "",
+   "en": "Y’you sh’should go home.",
+   "pt": "V'você d'devia ir pra casa."
+  },
+  {
+   "i": 21,
+   "n": 141,
+   "som": "",
+   "en": "I c’can’t take time for you.",
+   "pt": "Não p'posso p'perder tempo com você."
+  },
+  {
+   "i": 22,
+   "n": 142,
+   "som": "",
+   "en": "Sh’shoo. Go away!",
+   "pt": "X'xô. Vai embora!"
+  },
+  {
+   "i": 23,
+   "n": 150,
+   "som": "",
+   "en": "A G’garden of Eden C’creation K’kit? I heard that Vault City had one of those. That’s the only\r\n one I’ve ever heard of, though.",
+   "pt": "Um G'gerador do Éden C'contido em K'kit? Ouvi dizer que Vault City tinha um desses. Mas é o único de que já ouvi falar."
+  },
+  {
+   "i": 24,
+   "n": 151,
+   "som": "",
+   "en": "I’m wounded. Can you help me?",
+   "pt": "Estou com ferimentos. Pode me ajudar?"
+  },
+  {
+   "i": 25,
+   "n": 152,
+   "som": "",
+   "en": "One of my friends is hurt. Can you help them?",
+   "pt": "Alguém do meu grupo se machucou. Pode ajudar?"
+  },
+  {
+   "i": 26,
+   "n": 153,
+   "som": "",
+   "en": "Well, my ancestor, the Vault Dweller, said that Vault 13 owes us one. I need to find it.",
+   "pt": "Bom, o Habitante do Refúgio, de quem eu descendo, dizia que o Refúgio 13 nos deve uma. Preciso achar o lugar."
+  },
+  {
+   "i": 27,
+   "n": 154,
+   "som": "",
+   "en": "I guess that’s all I need to know. Goodbye.",
+   "pt": "Acho que é só isso que preciso saber. Tchau."
+  },
+  {
+   "i": 28,
+   "n": 160,
+   "som": "",
+   "en": "W’well, I h’help H’harold mostly. Wh’when people get hurt, I h’help them out.",
+   "pt": "B'bom, eu mais é a'ajudo o H'harold. Q'quando alguém se m'machuca, eu a'ajudo."
+  },
+  {
+   "i": 29,
+   "n": 161,
+   "som": "",
+   "en": "Help Harold do what?",
+   "pt": "Ajuda o Harold a fazer o quê?"
+  },
+  {
+   "i": 30,
+   "n": 162,
+   "som": "",
+   "en": "Let me ask you something else.",
+   "pt": "Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 31,
+   "n": 163,
+   "som": "",
+   "en": "You can heal people?",
+   "pt": "Você sabe curar as pessoas?"
+  },
+  {
+   "i": 32,
+   "n": 164,
+   "som": "",
+   "en": "I’m wounded. Can you help me?",
+   "pt": "Estou com ferimentos. Pode me ajudar?"
+  },
+  {
+   "i": 33,
+   "n": 165,
+   "som": "",
+   "en": "One of my friends is hurt. Can you help them?",
+   "pt": "Alguém do meu grupo se machucou. Pode ajudar?"
+  },
+  {
+   "i": 34,
+   "n": 166,
+   "som": "",
+   "en": "I’ll have to keep that in mind, if I get hurt. Thanks. Goodbye.",
+   "pt": "Vou lembrar disso, se eu me machucar. Valeu. Tchau."
+  },
+  {
+   "i": 35,
+   "n": 170,
+   "som": "",
+   "en": "L’let me t’take a look at that. I th’think I c’can help you.",
+   "pt": "D'deixa eu d'dar uma olhada nisso. A'acho que p'posso ajudar."
+  },
+  {
+   "i": 36,
+   "n": 171,
+   "som": "",
+   "en": "Isn’t this going to cost me anything?",
+   "pt": "Isso não vai me custar nada?"
+  },
+  {
+   "i": 37,
+   "n": 172,
+   "som": "",
+   "en": "Thanks, Lenny. Let me ask you something else.",
+   "pt": "Valeu, Lenny. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 38,
+   "n": 173,
+   "som": "",
+   "en": "Thanks, Lenny. Goodbye.",
+   "pt": "Valeu, Lenny. Tchau."
+  },
+  {
+   "i": 39,
+   "n": 174,
+   "som": "",
+   "en": "I c'can h'help you. B'but it'll c'cost you $30. F'for supplies.",
+   "pt": "Eu p'posso a'ajudar. M'mas vai c'custar $30. P'pelos suprimentos."
+  },
+  {
+   "i": 40,
+   "n": 175,
+   "som": "",
+   "en": "I don't think I need your help right now. Goodbye.",
+   "pt": "Acho que não preciso da sua ajuda agora. Tchau."
+  },
+  {
+   "i": 41,
+   "n": 180,
+   "som": "",
+   "en": "Well, your f’friend c’could use a little h’help. I c’can h’help them though.",
+   "pt": "Bom, essa sua c'companhia bem que p'precisa de uma a'ajudinha. Mas eu p'posso ajudar."
+  },
+  {
+   "i": 42,
+   "n": 181,
+   "som": "",
+   "en": "L’look’s like you f’found some kind of trouble to g’get into. I c’can fix them up, though.",
+   "pt": "P'parece que você a'achou uma e'encrenca pra se m'meter. Mas eu p'posso remendar."
+  },
+  {
+   "i": 43,
+   "n": 182,
+   "som": "",
+   "en": "Isn’t this going to cost me anything?",
+   "pt": "Isso não vai me custar nada?"
+  },
+  {
+   "i": 44,
+   "n": 183,
+   "som": "",
+   "en": "Thanks Lenny. Let me ask you something else.",
+   "pt": "Valeu, Lenny. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 45,
+   "n": 184,
+   "som": "",
+   "en": "Thanks Lenny. Goodbye.",
+   "pt": "Valeu, Lenny. Tchau."
+  },
+  {
+   "i": 46,
+   "n": 185,
+   "som": "",
+   "en": "Your f'friend is hurt. I can f'fix 'em up f'for $30. I n'need the m'money for s'supplies.",
+   "pt": "Essa sua c'companhia se m'machucou. Eu p'posso remendar p'por $30. P'preciso do d'dinheiro pros s'suprimentos."
+  },
+  {
+   "i": 47,
+   "n": 186,
+   "som": "",
+   "en": "What have you f'folks been up to. L'looks l'like you c'could really use some healing. I\r\n n'need to charge you $60 to heal everyone.",
+   "pt": "O que v'vocês andaram a'aprontando? P'parece que vocês p'precisam mesmo de c'curativos. P'preciso cobrar $60 pra c'curar todo mundo."
+  },
+  {
+   "i": 48,
+   "n": 187,
+   "som": "",
+   "en": "Your f'friend looks ok to me.",
+   "pt": "Pra m'mim essa sua c'companhia está ótima."
+  },
+  {
+   "i": 49,
+   "n": 190,
+   "som": "",
+   "en": "W’well. I didn’t actually m’meet the V’vault Dweller. But I saw them. Once. ",
+   "pt": "B'bom. Na verdade eu não c'conheci o H'habitante do Refúgio. Mas eu v'vi. Uma vez. "
+  },
+  {
+   "i": 50,
+   "n": 191,
+   "som": "",
+   "en": "You saw the Vault Dweller? Where?",
+   "pt": "Você viu o Habitante do Refúgio? Onde?"
+  },
+  {
+   "i": 51,
+   "n": 192,
+   "som": "",
+   "en": "Oh, I see. Well, I’ve got places to go, things to kill. Goodbye.",
+   "pt": "Ah, entendi. Bom, tenho lugares pra ir e coisas pra matar. Tchau."
+  },
+  {
+   "i": 52,
+   "n": 200,
+   "som": "",
+   "en": "Well, b’before the W’war I w’was a doctor.",
+   "pt": "Bom, a'antes da G'guerra eu e'era médico."
+  },
+  {
+   "i": 53,
+   "n": 201,
+   "som": "",
+   "en": "Before the war? But that must have been almost 160 years ago.",
+   "pt": "Antes da guerra? Mas isso deve ter sido há quase 160 anos."
+  },
+  {
+   "i": 54,
+   "n": 202,
+   "som": "",
+   "en": "Oh; well, that explains it. Thanks. Goodbye.",
+   "pt": "Ah; bom, isso explica. Valeu. Tchau."
+  },
+  {
+   "i": 55,
+   "n": 210,
+   "som": "",
+   "en": "That's t’true. B’but the radiation seems to have g’given us g’ghouls a longer life-span.\r\n ‘Course, it took almost eveything else away.",
+   "pt": "É v'verdade. M'mas parece que a radiação d'deu pra nós, n'necróticos, uma vida mais longa. C'claro que t'tirou quase todo o resto."
+  },
+  {
+   "i": 56,
+   "n": 211,
+   "som": "",
+   "en": "Took things away?",
+   "pt": "Tirou coisas?"
+  },
+  {
+   "i": 57,
+   "n": 212,
+   "som": "",
+   "en": "Everything seems to have good and bad mixed together. Goodbye.",
+   "pt": "Tudo parece ter coisa boa e coisa ruim misturada. Tchau."
+  },
+  {
+   "i": 58,
+   "n": 220,
+   "som": "",
+   "en": "W’well, y’yes. We look l’like f’friggin’ f’freaks. We d’don’t have any skin, for Chrisakes.",
+   "pt": "B'bom, t'tirou. A gente p'parece um bando de a'aberrações do c'cacete. A g'gente não tem pele, p'pelo amor de Deus."
+  },
+  {
+   "i": 59,
+   "n": 221,
+   "som": "",
+   "en": "Well, I guess you have seen better days.",
+   "pt": "Bom, acho que você já viu dias melhores."
+  },
+  {
+   "i": 60,
+   "n": 222,
+   "som": "",
+   "en": "As a group, you’re not the most attractive bunch on the planet. Goodbye.",
+   "pt": "No conjunto, vocês não são a turma mais atraente do planeta. Tchau."
+  },
+  {
+   "i": 61,
+   "n": 230,
+   "som": "",
+   "en": "Y’you c’could say that. I’d trade in all those years to b’be a n’normal person again.",
+   "pt": "D'dá pra d'dizer que sim. Eu t'trocava todos esses anos pra s'ser uma p'pessoa normal de novo."
+  },
+  {
+   "i": 62,
+   "n": 231,
+   "som": "",
+   "en": "Well, not much hope of that, I suppose.",
+   "pt": "Bom, não tem muita esperança disso, eu acho."
+  },
+  {
+   "i": 63,
+   "n": 232,
+   "som": "",
+   "en": "I bet you would. Goodbye.",
+   "pt": "Aposto que trocava. Tchau."
+  },
+  {
+   "i": 64,
+   "n": 240,
+   "som": "",
+   "en": "If those f’fools in Vault City w’would share their medical technology, I’m sure we could\r\n c’cleanse the excess r’radiation and heal ourselves.",
+   "pt": "Se aqueles i'idiotas de Vault City d'dividissem a tecnologia médica deles, tenho certeza de que a g'gente conseguia limpar o excesso de r'radiação e se curar."
+  },
+  {
+   "i": 65,
+   "n": 241,
+   "som": "",
+   "en": "They won’t help you?",
+   "pt": "Eles não querem te ajudar?"
+  },
+  {
+   "i": 66,
+   "n": 242,
+   "som": "",
+   "en": "I think I’ve heard enough. Goodbye.",
+   "pt": "Acho que já ouvi o bastante. Tchau."
+  },
+  {
+   "i": 67,
+   "n": 250,
+   "som": "",
+   "en": "Y’you’ve been to Vault City? Then you t’tell me wh’what you think the chances of g'getting\r\n h’help from those bigots is. M’might as well watch a p’paper dog chase an asbestos c’cat through hell.",
+   "pt": "V'você já esteve em Vault City? Então me d'diz qual você a'acha que é a chance de c'conseguir a'ajuda daqueles fanáticos. É m'mais fácil ver um c'cachorro de papel c'correr atrás de um g'gato de amianto pelo inferno."
+  },
+  {
+   "i": 68,
+   "n": 251,
+   "som": "",
+   "en": "I’m sorry to hear that, but I think you’re right. Let me ask you about something else.",
+   "pt": "É uma pena, mas acho que você tem razão. Deixa eu te perguntar outra coisa."
+  },
+  {
+   "i": 69,
+   "n": 252,
+   "som": "",
+   "en": "I’m sorry to hear that. Goodbye.",
+   "pt": "É uma pena. Tchau."
+  },
+  {
+   "i": 70,
+   "n": 260,
+   "som": "",
+   "en": "N’no. L’life’s too short -- heh, heh -- well, for m’most people -- to sweat the s’small stuff.\r\n Know what? It’s all small stuff. This is f’free.",
+   "pt": "N'não. A v'vida é curta demais -- he, he -- bom, pra m'maioria -- pra esquentar com c'coisa pequena. Sabe de uma? É t'tudo coisa pequena. Essa é de g'graça."
+  },
+  {
+   "i": 71,
+   "n": 261,
+   "som": "",
+   "en": "Thanks Lenny.",
+   "pt": "Valeu, Lenny."
+  },
+  {
+   "i": 72,
+   "n": 270,
+   "som": "",
+   "en": "I’it w’was a long time ago. In a place called N’necropolis. A lot of us g’ghouls lived there.\r\n One, day I saw someone running through the city.",
+   "pt": "F'foi há muito tempo. Num lugar chamado N'necropolis. Um monte de n'necróticos morava lá. Um d'dia vi alguém passar correndo pela cidade."
+  },
+  {
+   "i": 73,
+   "n": 271,
+   "som": "",
+   "en": "Running?",
+   "pt": "Correndo?"
+  },
+  {
+   "i": 74,
+   "n": 272,
+   "som": "",
+   "en": "Well, I think I’ve had enough of your hazy memories for now. Goodbye.",
+   "pt": "Bom, acho que por ora já chega das suas lembranças nebulosas. Tchau."
+  },
+  {
+   "i": 75,
+   "n": 280,
+   "som": "",
+   "en": "Yes, running. You see, we ghouls c’can’t run too much anymore. So, I knew it was an outsider when I saw\r\n them. They ran by so close I could have touched them. I wish that I had joined the Vault Dweller.…",
+   "pt": "É, correndo. Veja, a gente, n'necrótico, já não c'consegue correr muito. Então eu s'soube que era gente de fora assim que vi. Passou tão perto que eu p'podia ter encostado. Eu queria ter me j'juntado ao Habitante do Refúgio..."
+  },
+  {
+   "i": 76,
+   "n": 281,
+   "som": "",
+   "en": "You wanted to join my grandsire?",
+   "pt": "Você queria se juntar ao meu ancestral?"
+  },
+  {
+   "i": 77,
+   "n": 282,
+   "som": "",
+   "en": "Yeah, as though my ancestor would let a fleshless freak like you do anything with them. Goodbye.",
+   "pt": "É, até parece que o Habitante do Refúgio ia deixar uma aberração sem carne como você fazer qualquer coisa junto. Tchau."
+  },
+  {
+   "i": 78,
+   "n": 283,
+   "som": "",
+   "en": "Uh, well, I'd love to hear the whole story but I've got things to do. Goodbye.",
+   "pt": "Ahn, bom, eu adoraria ouvir a história toda, mas tenho o que fazer. Tchau."
+  },
+  {
+   "i": 79,
+   "n": 290,
+   "som": "",
+   "en": "Yes. I h’had the chance of a lifetime and I blew it.",
+   "pt": "É. Eu t'tive a chance da minha vida e j'joguei fora."
+  },
+  {
+   "i": 80,
+   "n": 291,
+   "som": "",
+   "en": "What do you mean?",
+   "pt": "Como assim?"
+  },
+  {
+   "i": 81,
+   "n": 292,
+   "som": "",
+   "en": "Well, those are the breaks. Goodbye.",
+   "pt": "Bom, são coisas da vida. Tchau."
+  },
+  {
+   "i": 82,
+   "n": 300,
+   "som": "",
+   "en": "L'later, I h’heard that the Vault Dweller had fixed our water system. The V’vault Dweller saved\r\n us -- all of us. Do you understand? It didn’t matter that we were ghouls. For once it didn’t matter.\r\n We w’were people again. W’worth saving.",
+   "pt": "D'depois, ouvi dizer que o Habitante do Refúgio tinha c'consertado o nosso sistema de água. O H'habitante do Refúgio salvou a gente -- todos nós. V'você entende? Não importou que a gente era necrótico. Pela primeira vez não importou. A gente v'voltou a ser gente. G'gente que v'valia a pena salvar."
+  },
+  {
+   "i": 83,
+   "n": 301,
+   "som": "",
+   "en": "My ancestor was the founder of our tribe. That memory is revered amongst my people.",
+   "pt": "O Habitante do Refúgio fundou a nossa tribo. Essa memória é venerada pelo meu povo."
+  },
+  {
+   "i": 84,
+   "n": 302,
+   "som": "",
+   "en": "Well, I’m only interested in saving my tribe. The rest of the world can fend for itself. Goodbye.",
+   "pt": "Bom, eu só quero saber de salvar a minha tribo. O resto do mundo que se vire. Tchau."
+  },
+  {
+   "i": 85,
+   "n": 310,
+   "som": "",
+   "en": "Later, I heard that the Vault Dweller destroyed the source of the m’mutant army. The Vault\r\n D’dweller saved all of us. Human and ghoul alike… I could have been a part of that, but I lacked the\r\n c’courage. I’ve never forgiven m’myself.",
+   "pt": "Mais tarde, ouvi dizer que o Habitante do Refúgio destruiu a fonte do exército de m'mutantes. O H'habitante do Refúgio salvou todo mundo. Humano e necrótico... Eu p'podia ter feito parte disso, mas me faltou c'coragem. Eu nunca me p'perdoei."
+  },
+  {
+   "i": 86,
+   "n": 311,
+   "som": "",
+   "en": "I am following in my ancestor’s footsteps. Would you like another chance? Will you join me?",
+   "pt": "Estou seguindo os passos do Habitante do Refúgio. Quer uma segunda chance? Vem comigo?"
+  },
+  {
+   "i": 87,
+   "n": 312,
+   "som": "",
+   "en": "I’m sure that the work you do here amongst the ghouls has value and meaning. It was good to\r\n hear of my ancestor. Let me ask you something.",
+   "pt": "Tenho certeza de que o seu trabalho aqui entre os necróticos tem valor e sentido. Foi bom ouvir sobre o Habitante do Refúgio. Deixa eu te perguntar uma coisa."
+  },
+  {
+   "i": 88,
+   "n": 313,
+   "som": "",
+   "en": "Well, a lot of people are cowards deep down inside. It's not something to be overly ashamed of.\r\n You're just weak. Goodbye.",
+   "pt": "Bom, muita gente é covarde lá no fundo. Não é coisa pra se ter tanta vergonha. Você só é fraco. Tchau."
+  },
+  {
+   "i": 89,
+   "n": 314,
+   "som": "",
+   "en": "Often the right path is not obvious. We all have our special purpose here. Thanks for telling\r\n me of my ancestor. Goodbye.",
+   "pt": "Muitas vezes o caminho certo não é óbvio. Todos temos o nosso propósito aqui. Valeu por me contar sobre o meu ancestral. Tchau."
+  },
+  {
+   "i": 90,
+   "n": 320,
+   "som": "",
+   "en": "I'm h'happier than a bull b'brahmin in a pasture-full o' cows! I'd b'be honored to j'join you.\r\n I m'may be old and I cain't m'move t'too darn fast, leastwasy not for too long, b'but I kin sure p'patch you up when y'you need it.",
+   "pt": "Tô mais f'feliz que um t'touro B'brahmin num pasto cheio de v'vaca! Vai s'ser uma h'honra ir com você. P'posso estar velho e não c'consigo andar r'rápido demais, pelo menos não por muito t'tempo, m'mas com c'certeza p'posso te remendar q'quando você p'precisar."
+  },
+  {
+   "i": 91,
+   "n": 321,
+   "som": "",
+   "en": "I am glad that you can join me. I’m sure that your healing skills will come in handy.",
+   "pt": "Que bom que você pode vir comigo. Tenho certeza de que o seu talento de cura vai ser útil."
+  },
+  {
+   "i": 92,
+   "n": 322,
+   "som": "",
+   "en": "Hmm, this might be too arduous for one of your advanced age. I think\r\n you should stay here. I’m sorry. Goodbye.",
+   "pt": "Hmm, isso pode ser puxado demais pra alguém da sua idade avançada. Acho que você devia ficar aqui. Desculpa. Tchau."
+  },
+  {
+   "i": 93,
+   "n": 330,
+   "som": "",
+   "en": "I have work to do here. I c’cannot join you.",
+   "pt": "Tenho trabalho a fazer aqui. Não p'posso ir com você."
+  },
+  {
+   "i": 94,
+   "n": 331,
+   "som": "",
+   "en": "You are n’not at all like your ancestor. Y’you disgrace their m’memory.",
+   "pt": "V'você não tem n'nada a ver com o Habitante do Refúgio. V'você desonra essa m'memória."
+  },
+  {
+   "i": 95,
+   "n": 332,
+   "som": "",
+   "en": "Y’you have m’much to learn about life. I d’do not like what y’you have learned so far.",
+   "pt": "V'você tem m'muito que aprender sobre a vida. N'não gosto do que v'você aprendeu até agora."
+  },
+  {
+   "i": 96,
+   "n": 333,
+   "som": "",
+   "en": "I am saddened to hear that you cannot join me.",
+   "pt": "Fico triste de saber que você não pode vir comigo."
+  },
+  {
+   "i": 97,
+   "n": 334,
+   "som": "",
+   "en": "Jeez, you’d think a piece of rotting meat like you would leap at the chance to get out of this\r\n glowing cesspool of a town. Goodbye.",
+   "pt": "Nossa, era de se esperar que um pedaço de carne podre como você pulasse na chance de sair dessa fossa brilhante de cidade. Tchau."
+  },
+  {
+   "i": 98,
+   "n": 340,
+   "som": "",
+   "en": "I h’help H’harold administer the town. Th’there’s always more p’paperwork to do.",
+   "pt": "Eu a'ajudo o H'harold a administrar a cidade. S'sempre tem mais p'papelada pra fazer."
+  },
+  {
+   "i": 99,
+   "n": 341,
+   "som": "",
+   "en": "What else did you say you did here?",
+   "pt": "O que mais você disse que fazia aqui?"
+  },
+  {
+   "i": 100,
+   "n": 342,
+   "som": "",
+   "en": "I guess that’s all I need to know for now. Goodbye.",
+   "pt": "Acho que é só isso que preciso saber por enquanto. Tchau."
+  },
+  {
+   "i": 101,
+   "n": 350,
+   "som": "",
+   "en": "You d’didn’t have enough m’money... b’but I helped y’you out anyway. J’jist c’cant stand to see\r\n p’people in p’pain.",
+   "pt": "V'você não tinha d'dinheiro suficiente... m'mas eu te a'ajudei assim mesmo. É q'que não a'aguento ver g'gente com d'dor."
+  },
+  {
+   "i": 102,
+   "n": 351,
+   "som": "",
+   "en": "I can’t thank you enough, Lenny. I need some more information from you, though.",
+   "pt": "Não tenho como te agradecer, Lenny. Mas preciso de mais informações suas."
+  },
+  {
+   "i": 103,
+   "n": 352,
+   "som": "",
+   "en": "Thanks, Lenny. I definitely owe you one. Goodbye.",
+   "pt": "Valeu, Lenny. Te devo uma, com certeza. Tchau."
+  },
+  {
+   "i": 104,
+   "n": 360,
+   "som": "",
+   "en": "There are s’so many p’people here. You d’don’t need my h’help, anymore. G’good-luck to you.",
+   "pt": "Tem t'tanta g'gente aqui. Você não p'precisa mais da minha a'ajuda. B'boa sorte."
+  },
+  {
+   "i": 105,
+   "n": 370,
+   "som": "",
+   "en": "I never th’thought I’d live to see the d’day when I’d be ashamed to b’be p’part of what you’re\r\n doing. You’re a d’disgrace to the Vault Dweller’s m’memory. B’dee-ya, b’dee-ya, goodbye.",
+   "pt": "Nunca p'pensei que ia viver pra ver o d'dia em que eu ia ter vergonha de f'fazer parte do que você está fazendo. Você é uma d'desonra pra m'memória do Habitante do Refúgio. Tch'tchau, tch'tchau, adeus."
+  },
+  {
+   "i": 106,
+   "n": 371,
+   "som": "",
+   "en": "Y’know, I th’thought it w’would be nice to t’travel around with y’you. But you’re j’jist an\r\n ornery and c’cantankerous as a bull b’brahmin with a c’cactus up it’s ass. And you don’t s’smell much\r\n b’better, either. B’dee-ya, b’dee-ya, goodbye.",
+   "pt": "S'sabe, eu a'achei que ia ser bom v'viajar por aí com você. Mas você é t'tão birrento e r'rabugento quanto um t'touro B'brahmin com um c'cacto enfiado no rabo. E o c'cheiro também não é muito m'melhor, não. Tch'tchau, tch'tchau, adeus."
+  },
+  {
+   "i": 107,
+   "n": 372,
+   "som": "",
+   "en": "I’m sorry to see you go, Lenny.",
+   "pt": "Que pena que você vai embora, Lenny."
+  },
+  {
+   "i": 108,
+   "n": 373,
+   "som": "",
+   "en": "You can’t handle it, huh? Well, you better just drag your half-rotten carcass away before I make\r\n up my mind as to whether snuffing you is worth a cartridge or not.",
+   "pt": "Não aguenta o tranco, é? Então arrasta logo essa carcaça meio podre daqui antes que eu decida se acabar com você vale o cartucho ou não."
+  },
+  {
+   "i": 109,
+   "n": 374,
+   "som": "",
+   "en": "*Burp* Yeah, whatever. I guess you’ve got other things to do, like spending all of your free\r\n time trying to remember what it was like to have skin that didn’t look like three month old roadkill\r\n in July. Get out of here, you fucking freak.",
+   "pt": "*Burp* É, tanto faz. Acho que você tem outras coisas pra fazer, tipo passar todo o seu tempo livre tentando lembrar como era ter uma pele que não parecesse bicho atropelado há três meses no sol de julho. Some daqui, sua aberração do caralho."
+  },
+  {
+   "i": 110,
+   "n": 375,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 111,
+   "n": 380,
+   "som": "",
+   "en": "Wh’what d’do you w’want me to do?",
+   "pt": "O q'que v'você quer que eu f'faça?"
+  },
+  {
+   "i": 112,
+   "n": 381,
+   "som": "",
+   "en": "Lenny, I know you’re really trying. But please get out of my way.",
+   "pt": "Lenny, sei que você está mesmo se esforçando. Mas, por favor, sai do meu caminho."
+  },
+  {
+   "i": 113,
+   "n": 382,
+   "som": "",
+   "en": "I need you to fight differently, Lenny.",
+   "pt": "Preciso que você lute de outro jeito, Lenny."
+  },
+  {
+   "i": 114,
+   "n": 383,
+   "som": "",
+   "en": "I need you to wait here.",
+   "pt": "Preciso que você espere aqui."
+  },
+  {
+   "i": 115,
+   "n": 384,
+   "som": "",
+   "en": "Physician, heal thyself.",
+   "pt": "Médico, cura-te a ti mesmo."
+  },
+  {
+   "i": 116,
+   "n": 385,
+   "som": "",
+   "en": "I need some healing Lenny.",
+   "pt": "Preciso de um curativo, Lenny."
+  },
+  {
+   "i": 117,
+   "n": 386,
+   "som": "",
+   "en": "I need you to heal some of our friends here.",
+   "pt": "Preciso que você cure uns dos nossos aqui."
+  },
+  {
+   "i": 118,
+   "n": 387,
+   "som": "",
+   "en": "I need you to heal us.",
+   "pt": "Preciso que você cure a gente."
+  },
+  {
+   "i": 119,
+   "n": 388,
+   "som": "",
+   "en": "How are you doing, old-timer?",
+   "pt": "Como você está, veterano?"
+  },
+  {
+   "i": 120,
+   "n": 389,
+   "som": "",
+   "en": "I don’t need anything else from you right now, Lenny.",
+   "pt": "Não preciso de mais nada de você agora, Lenny."
+  },
+  {
+   "i": 121,
+   "n": 400,
+   "som": "",
+   "en": "You want me to f’fight d’differently?",
+   "pt": "Quer q'que eu l'lute d'diferente?"
+  },
+  {
+   "i": 122,
+   "n": 401,
+   "som": "",
+   "en": "I want you to change your distance.",
+   "pt": "Quero que você mude a sua distância."
+  },
+  {
+   "i": 123,
+   "n": 402,
+   "som": "",
+   "en": "I want you to use your best weapon.",
+   "pt": "Quero que você use a sua melhor arma."
+  },
+  {
+   "i": 124,
+   "n": 403,
+   "som": "",
+   "en": "I want you to use your best armor",
+   "pt": "Quero que você use a sua melhor armadura."
+  },
+  {
+   "i": 125,
+   "n": 404,
+   "som": "",
+   "en": "I want you to fight differently.",
+   "pt": "Quero que você lute de outro jeito."
+  },
+  {
+   "i": 126,
+   "n": 405,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 127,
+   "n": 410,
+   "som": "",
+   "en": "H’how, f’far do you want m’me to be? You know it's hard for me to c’catch up.",
+   "pt": "A q'que d'distância você quer q'que eu fique? Você sabe que é d'difícil pra mim a'acompanhar."
+  },
+  {
+   "i": 128,
+   "n": 411,
+   "som": "",
+   "en": "I want you to stay only a short distance away from me.",
+   "pt": "Quero que você fique só a uma distância curta de mim."
+  },
+  {
+   "i": 129,
+   "n": 412,
+   "som": "",
+   "en": "I want you to stay at medium distance.",
+   "pt": "Quero que você fique a uma distância média."
+  },
+  {
+   "i": 130,
+   "n": 413,
+   "som": "",
+   "en": "I want you to stay at long distance.",
+   "pt": "Quero que você fique a uma distância longa."
+  },
+  {
+   "i": 131,
+   "n": 414,
+   "som": "",
+   "en": "I need you to scout ahead.",
+   "pt": "Preciso que você vá na frente como batedor."
+  },
+  {
+   "i": 132,
+   "n": 415,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 133,
+   "n": 420,
+   "som": "",
+   "en": "Wh’what d’do you want me to d’do?",
+   "pt": "O q'que v'você quer que eu f'faça?"
+  },
+  {
+   "i": 134,
+   "n": 421,
+   "som": "",
+   "en": "I want you to fight defensively for now.",
+   "pt": "Quero que você lute na defensiva por enquanto."
+  },
+  {
+   "i": 135,
+   "n": 422,
+   "som": "",
+   "en": "I need you to fight normally.",
+   "pt": "Preciso que você lute normalmente."
+  },
+  {
+   "i": 136,
+   "n": 423,
+   "som": "",
+   "en": "I need you to fight aggressively.",
+   "pt": "Preciso que você lute com agressividade."
+  },
+  {
+   "i": 137,
+   "n": 424,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 138,
+   "n": 430,
+   "som": "",
+   "en": "I g’guess you c’can teach an old d’dog new tricks. What a k’kick.",
+   "pt": "P'pelo visto dá pra e'ensinar truque novo a c'cachorro v'velho. Que b'barato."
+  },
+  {
+   "i": 139,
+   "n": 431,
+   "som": "",
+   "en": "I j’jist c’can’t seem to g’get the hang of it, somehow.",
+   "pt": "Eu s'simplesmente não c'consigo p'pegar o j'jeito, sei lá."
+  },
+  {
+   "i": 140,
+   "n": 432,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 141,
+   "n": 440,
+   "som": "",
+   "en": "Oh, Okay. I’ll w’wait right here until you g’get back. G’give me a chance to r’rest my aching\r\n j’joints.",
+   "pt": "Ah, tá. Vou e'esperar aqui até você v'voltar. M'me dá a chance de d'descansar as j'juntas doídas."
+  },
+  {
+   "i": 142,
+   "n": 441,
+   "som": "",
+   "en": "You do that, Lenny. Goodbye.",
+   "pt": "Faz isso, Lenny. Tchau."
+  },
+  {
+   "i": 143,
+   "n": 442,
+   "som": "",
+   "en": "You should wait here; oh, and another thing...",
+   "pt": "Você devia esperar aqui; ah, e mais uma coisa..."
+  },
+  {
+   "i": 144,
+   "n": 443,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 145,
+   "n": 450,
+   "som": "",
+   "en": "I g’gotta g’get a b'bigger g’gun.",
+   "pt": "P'preciso arrumar uma a'arma m'maior."
+  },
+  {
+   "i": 146,
+   "n": 451,
+   "som": "",
+   "en": "Use your best weapon, Lenny.",
+   "pt": "Use a sua melhor arma, Lenny."
+  },
+  {
+   "i": 147,
+   "n": 461,
+   "som": "",
+   "en": "Put your best armor on, Lenny.",
+   "pt": "Vista a sua melhor armadura, Lenny."
+  },
+  {
+   "i": 148,
+   "n": 462,
+   "som": "",
+   "en": "Lenny, after you put on your best armor, there’s something else I need you to do for me.",
+   "pt": "Lenny, depois de vestir a melhor armadura, tem outra coisa que preciso que você faça pra mim."
+  },
+  {
+   "i": 149,
+   "n": 463,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 150,
+   "n": 470,
+   "som": "",
+   "en": "That’s a g’good idea. I w’was wondering when we’d s’stop for that. I’m h’hurtin’ fer c’certain.",
+   "pt": "B'boa ideia. Eu tava me p'perguntando quando a g'gente ia p'parar pra isso. Tô d'dolorido, c'com certeza."
+  },
+  {
+   "i": 151,
+   "n": 471,
+   "som": "",
+   "en": "Y’you ought to l’let m’me take a l’look at those w’wounds o’ yours.",
+   "pt": "V'você devia me d'deixar dar uma o'olhada nesses seus f'ferimentos."
+  },
+  {
+   "i": 152,
+   "n": 472,
+   "som": "",
+   "en": "Seems l’like someone n’needs m’me to sow ‘em up ag’gain.",
+   "pt": "P'parece que alguém p'precisa que eu c'costure de novo."
+  },
+  {
+   "i": 153,
+   "n": 473,
+   "som": "",
+   "en": "Go ahead and heal yourself.",
+   "pt": "Pode se curar."
+  },
+  {
+   "i": 154,
+   "n": 474,
+   "som": "",
+   "en": "Heal yourself, and then there’s something else I need you to do.",
+   "pt": "Se cure, e depois tem outra coisa que preciso que você faça."
+  },
+  {
+   "i": 155,
+   "n": 475,
+   "som": "",
+   "en": "Go ahead and heal me, please.",
+   "pt": "Pode me curar, por favor."
+  },
+  {
+   "i": 156,
+   "n": 476,
+   "som": "",
+   "en": "Heal me, and then there’s something else I need you to do.",
+   "pt": "Me cure, e depois tem outra coisa que preciso que você faça."
+  },
+  {
+   "i": 157,
+   "n": 477,
+   "som": "",
+   "en": "Go ahead and heal us.",
+   "pt": "Pode curar a gente."
+  },
+  {
+   "i": 158,
+   "n": 478,
+   "som": "",
+   "en": "Heal us, and then there’s something else I need you to do.",
+   "pt": "Cure a gente, e depois tem outra coisa que preciso que você faça."
+  },
+  {
+   "i": 159,
+   "n": 479,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 160,
+   "n": 480,
+   "som": "",
+   "en": "I c’cain’t d’do that. I’m not really much of a scout.",
+   "pt": "Isso eu não c'consigo. N'não sou muito de b'batedor, não."
+  },
+  {
+   "i": 161,
+   "n": 481,
+   "som": "",
+   "en": "Oh, okay. Never mind.",
+   "pt": "Ah, tá. Deixa pra lá."
+  },
+  {
+   "i": 162,
+   "n": 490,
+   "som": "",
+   "en": "I’ll s’stick c’close to you.",
+   "pt": "Vou ficar g'grudado em você."
+  },
+  {
+   "i": 163,
+   "n": 491,
+   "som": "",
+   "en": "Stay close now, Lenny.",
+   "pt": "Fica perto agora, Lenny."
+  },
+  {
+   "i": 164,
+   "n": 492,
+   "som": "",
+   "en": "Stay close, and there’s something else I need you to do for me too.",
+   "pt": "Fica perto, e tem outra coisa que preciso que você faça pra mim também."
+  },
+  {
+   "i": 165,
+   "n": 493,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 166,
+   "n": 500,
+   "som": "",
+   "en": "I g’guess we d’don’t want to m’make too easy a t’target huh?",
+   "pt": "A g'gente não quer virar um a'alvo fácil d'demais, né?"
+  },
+  {
+   "i": 167,
+   "n": 501,
+   "som": "",
+   "en": "Don’t get too close, Lenny. I want to make them work at hitting us.",
+   "pt": "Não chega muito perto, Lenny. Quero que eles suem pra acertar a gente."
+  },
+  {
+   "i": 168,
+   "n": 502,
+   "som": "",
+   "en": "Don’t close up too much. There’s something else I need you to do for me, too.",
+   "pt": "Não se aproxime demais. Tem outra coisa que preciso que você faça pra mim também."
+  },
+  {
+   "i": 169,
+   "n": 503,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 170,
+   "n": 510,
+   "som": "",
+   "en": "Okay, I’ll s’stay a b’bit farther off. S’seems like people mostly want to k’kill you, anyways.",
+   "pt": "Tá, vou ficar um p'pouco mais longe. P'parece que o pessoal quer mais é m'matar você mesmo."
+  },
+  {
+   "i": 171,
+   "n": 511,
+   "som": "",
+   "en": "I need you to keep back for your own safety. It has absolutely nothing to do with the way you\r\n smell.",
+   "pt": "Preciso que você fique pra trás, pela sua segurança. Não tem absolutamente nada a ver com o seu cheiro."
+  },
+  {
+   "i": 172,
+   "n": 512,
+   "som": "",
+   "en": "Before we spread out I need you to do something else for me, as well.",
+   "pt": "Antes da gente se espalhar, preciso que você faça outra coisa pra mim também."
+  },
+  {
+   "i": 173,
+   "n": 513,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 174,
+   "n": 520,
+   "som": "",
+   "en": "I’ve g’gotten pretty g’good at looking out f’fer myself o’er the years.",
+   "pt": "Eu fiquei b'bem bom em me c'cuidar s'sozinho ao longo dos anos."
+  },
+  {
+   "i": 175,
+   "n": 521,
+   "som": "",
+   "en": "I just need you to be careful when we get into fights.",
+   "pt": "Só preciso que você tome cuidado quando a gente entrar em briga."
+  },
+  {
+   "i": 176,
+   "n": 522,
+   "som": "",
+   "en": "I want to make sure that nothing happens to you. Heck, you’re an antique. One more thing, though…",
+   "pt": "Quero garantir que não aconteça nada com você. Caramba, você é uma antiguidade. Mas mais uma coisa..."
+  },
+  {
+   "i": 177,
+   "n": 523,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 178,
+   "n": 530,
+   "som": "",
+   "en": "Only way to d’do it.",
+   "pt": "É o ú'único jeito."
+  },
+  {
+   "i": 179,
+   "n": 531,
+   "som": "",
+   "en": "Just fight the way you normally would, and we should be fine.",
+   "pt": "É só lutar do jeito que você sempre luta, que vai dar certo."
+  },
+  {
+   "i": 180,
+   "n": 532,
+   "som": "",
+   "en": "Just loosen up and fight normally. One more thing...",
+   "pt": "Relaxa e luta normalmente. Mais uma coisa..."
+  },
+  {
+   "i": 181,
+   "n": 533,
+   "som": "",
+   "en": "Never mind.",
+   "pt": "Deixa pra lá."
+  },
+  {
+   "i": 182,
+   "n": 540,
+   "som": "",
+   "en": "I c’can’t do that. J’jist fighting at all is about all th’these old b’bones kin handle.",
+   "pt": "Isso eu não c'consigo. Só de l'lutar já é quase tudo que esses o'ossos velhos a'aguentam."
+  },
+  {
+   "i": 183,
+   "n": 541,
+   "som": "",
+   "en": "OK. Never mind.",
+   "pt": "Tá. Deixa pra lá."
+  },
+  {
+   "i": 184,
+   "n": 1000,
+   "som": "",
+   "en": "Wh’what d’do you w’want me to do?",
+   "pt": "O q'que v'você quer que eu f'faça?"
+  },
+  {
+   "i": 185,
+   "n": 1100,
+   "som": "",
+   "en": "I'm d'doing fine.",
+   "pt": "Tô i'indo bem."
+  },
+  {
+   "i": 186,
+   "n": 1200,
+   "som": "",
+   "en": "I have a minor w'wound but I can keep g'going.",
+   "pt": "Tô com um f'ferimento leve, mas p'posso continuar."
+  },
+  {
+   "i": 187,
+   "n": 1300,
+   "som": "",
+   "en": "That’s a g’good idea. I w’was wondering when we’d s’stop for that. I’m h’hurtin’ fer c’certain.",
+   "pt": "B'boa ideia. Eu tava me p'perguntando quando a g'gente ia p'parar pra isso. Tô d'dolorido, c'com certeza."
+  },
+  {
+   "i": 188,
+   "n": 1400,
+   "som": "",
+   "en": "I need healing now or I'm g'gonna die.",
+   "pt": "P'preciso de curativo agora ou v'vou morrer."
+  },
+  {
+   "i": 189,
+   "n": 1500,
+   "som": "",
+   "en": "Oh, okay. I’ll w’wait right here until you g’get back. G’give me a chance to r’rest my aching\r\n j’joints.",
+   "pt": "Ah, tá. Vou e'esperar aqui até você v'voltar. M'me dá a chance de d'descansar as j'juntas doídas."
+  },
+  {
+   "i": 190,
+   "n": 1600,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 191,
+   "n": 1700,
+   "som": "",
+   "en": "I’ll s’stick c’close to you.",
+   "pt": "Vou ficar g'grudado em você."
+  },
+  {
+   "i": 192,
+   "n": 1800,
+   "som": "",
+   "en": "I g’guess we d’don’t want to m’make too easy a t’target huh?",
+   "pt": "A g'gente não quer virar um a'alvo fácil d'demais, né?"
+  },
+  {
+   "i": 193,
+   "n": 1900,
+   "som": "",
+   "en": "Okay, I’ll s’stay a b’bit farther off. S’seems like people mostly want to k’kill you, anyways.",
+   "pt": "Tá, vou ficar um p'pouco mais longe. P'parece que o pessoal quer mais é m'matar você mesmo."
+  },
+  {
+   "i": 194,
+   "n": 2000,
+   "som": "",
+   "en": "There are s’so many p’people here. You d’don’t need my h’help anymore. G’good-luck to you.",
+   "pt": "Tem t'tanta g'gente aqui. Você não p'precisa mais da minha a'ajuda. B'boa sorte."
+  },
+  {
+   "i": 195,
+   "n": 2100,
+   "som": "",
+   "en": "I never th’thought I’d live to see the d’day when I’d be ashamed to b’be p’part of what you’re\r\n doing. You’re a d’disgrace to the Vault Dweller’s m’memory. B’dee-ya, b’dee-ya, goodbye.",
+   "pt": "Nunca p'pensei que ia viver pra ver o d'dia em que eu ia ter vergonha de f'fazer parte do que você está fazendo. Você é uma d'desonra pra m'memória do Habitante do Refúgio. Tch'tchau, tch'tchau, adeus."
+  },
+  {
+   "i": 196,
+   "n": 2200,
+   "som": "",
+   "en": "I w'wasn't sure you'd come back.",
+   "pt": "Eu não t'tinha certeza de que você ia voltar."
+  },
+  {
+   "i": 197,
+   "n": 2300,
+   "som": "",
+   "en": "What's with the rush all the time?",
+   "pt": "Pra que tanta pressa o tempo todo?"
+  },
+  {
+   "i": 198,
+   "n": 2301,
+   "som": "",
+   "en": "Oh, sorry. I'll get out of your way.",
+   "pt": "Ah, desculpa. Vou sair do seu caminho."
+  },
+  {
+   "i": 199,
+   "n": 2302,
+   "som": "",
+   "en": "Rush, rush, rush. OK, take it easy, I'm moving. Sorry, I didn't mean to get in your way.",
+   "pt": "Pressa, pressa, pressa. Tá, calma, estou saindo. Desculpa, não queria atrapalhar."
+  },
+  {
+   "i": 200,
+   "n": 2303,
+   "som": "",
+   "en": "I'm sorry, I just can't move any faster. I'll get out of your way then.",
+   "pt": "Desculpa, eu não consigo ir mais rápido. Então vou sair do seu caminho."
+  },
+  {
+   "i": 201,
+   "n": 2304,
+   "som": "",
+   "en": "Oh, okay, I'll lurch out of your way.",
+   "pt": "Ah, tá, vou capengar pra fora do seu caminho."
+  },
+  {
+   "i": 202,
+   "n": 2305,
+   "som": "",
+   "en": "I'll just stagger over here then.",
+   "pt": "Então vou cambalear até ali."
+  },
+  {
+   "i": 203,
+   "n": 2306,
+   "som": "",
+   "en": "I don't mean to be an obstacle.",
+   "pt": "Não quero ser um estorvo."
+  },
+  {
+   "i": 204,
+   "n": 2307,
+   "som": "",
+   "en": "Oh, sorry.",
+   "pt": "Ah, desculpa."
+  },
+  {
+   "i": 205,
+   "n": 3000,
+   "som": "",
+   "en": "Too many bad things happen around you. I am leaving before something happens to me.",
+   "pt": "Acontece coisa ruim demais perto de você. Vou embora antes que aconteça alguma comigo."
+  },
+  {
+   "i": 206,
+   "n": 3001,
+   "som": "",
+   "en": "I'm not going to help a childkiller. Goodbye.",
+   "pt": "Não vou ajudar quem mata criança. Tchau."
+  },
+  {
+   "i": 207,
+   "n": 3002,
+   "som": "",
+   "en": "You scare me with your bloodlust. I will not follow you anymore.",
+   "pt": "A sua sede de sangue me assusta. Não vou mais te seguir."
+  },
+  {
+   "i": 208,
+   "n": 3003,
+   "som": "",
+   "en": "I don't want anything to do with a slaver. Goodbye.",
+   "pt": "Não quero nada com quem trafica escravos. Tchau."
+  },
+  {
+   "i": 209,
+   "n": 3004,
+   "som": "",
+   "en": "You are a traitor! You destroyed our power plant. I will not help you.",
+   "pt": "Você traiu a gente! Destruiu a nossa usina. Não vou te ajudar."
+  },
+  {
+   "i": 210,
+   "n": 3005,
+   "som": "",
+   "en": "I d'don't want anything to d'do with you.",
+   "pt": "Eu n'não quero nada com v'você."
+  },
+  {
+   "i": 211,
+   "n": 4000,
+   "som": "",
+   "en": "Well, okay, but I sure don't want to be left all alone here.",
+   "pt": "Bom, tá, mas eu é que não quero ficar aqui sem companhia."
+  },
+  {
+   "i": 212,
+   "n": 4001,
+   "som": "",
+   "en": "All right, if you think it's really a good idea.",
+   "pt": "Tudo bem, se você acha mesmo uma boa ideia."
+  },
+  {
+   "i": 213,
+   "n": 4002,
+   "som": "",
+   "en": "Well, I don't like to use weapons unless I really have to, but I suppose I could use a knife, I think. I can use a pistol, at least I used to be able to. If I really had to, I think I could handle a submachine gun. If only they weren't so loud. I'm a healer, not a fighter.",
+   "pt": "Bom, eu não gosto de usar arma a não ser que precise mesmo, mas acho que dava pra usar uma faca. Sei usar uma pistola, pelo menos já soube. Se precisasse mesmo, acho que daria conta de uma submetralhadora. Se ao menos não fizessem tanto barulho. Eu curo, não luto."
+  },
+  {
+   "i": 214,
+   "n": 4003,
+   "som": "",
+   "en": "Gosh I hope I won't need that.",
+   "pt": "Nossa, espero que eu não precise disso."
+  }
+ ]
+}

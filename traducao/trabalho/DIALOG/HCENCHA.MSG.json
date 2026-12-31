@@ -1,0 +1,565 @@
+{
+ "arquivo": "DIALOG/HCENCHA.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a person clad in black leather armor, wearing a grim expression and carrying a powerful\r\n gun.",
+   "pt": "Você vê uma pessoa de armadura de couro preta, com expressão fechada e uma arma poderosa."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see ",
+   "pt": "Você vê "
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a caravan guard, covered in the dust of the trail and sweat of combat; you infer this\r\n to mean that the caravan routes are growing more dangerous these days.",
+   "pt": "Você vê alguém que faz a guarda de caravanas, na poeira da trilha e no suor do combate; você deduz que as rotas de caravanas andam ficando mais perigosas."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Help you?",
+   "pt": "Precisa de ajuda?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Aggle ok too!",
+   "pt": "Aglé bão tamém!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Me work ‘yere?",
+   "pt": "Mim trabaia 'qui?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Yes, I’m looking for the caravan master.",
+   "pt": "Sim, estou procurando o mestre de caravanas."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I was wondering if I could ask you a few questions about Chad.",
+   "pt": "Eu queria saber se posso fazer umas perguntas sobre o Chad."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Who are you?",
+   "pt": "Quem é você?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Sorry about Chad. Who’s the new boss?",
+   "pt": "Sinto muito pelo Chad. Quem é a nova chefia?"
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "No, thanks.",
+   "pt": "Não, valeu."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "If you’re looking for work, you might want to talk to Bill, the guy inside there. In-SIDE. He\r\n might understand you. Good luck!",
+   "pt": "Se está procurando trabalho, talvez seja bom falar com o Bill, o cara ali dentro. DEN-TRO. Talvez ele te entenda. Boa sorte!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Duhhhh…",
+   "pt": "Dãããã..."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "That’d be ",
+   "pt": "Seria "
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "You got questions, maybe I got answers. Whaddya wanna know?",
+   "pt": "Você tem perguntas, talvez eu tenha respostas. O que quer saber?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "What’s he like?",
+   "pt": "Como ele é?"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Can he be trusted?",
+   "pt": "Dá pra confiar nele?"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Where does he get his money?",
+   "pt": "De onde ele tira o dinheiro?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "What’s his history?",
+   "pt": "Qual é a história dele?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Forget it. See you later.",
+   "pt": "Esquece. Até depois."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Me? I’m ",
+   "pt": "Eu? Sou "
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "You’re sorry about Chad? Ha! Made a nice profit, did you? The new boss is ",
+   "pt": "Sente muito pelo Chad? Ha! Lucrou bem, hein? A nova chefia é "
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "In that case, you wanna talk to Bill, the Outfitter of Broken Hills. He can hook you up.",
+   "pt": "Nesse caso, é melhor falar com o Bill, o dono da loja de equipamentos de Broken Hills. Ele pode te arranjar."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Thanks.",
+   "pt": "Valeu."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "All right. See ya, then.",
+   "pt": "Tudo bem. Até mais, então."
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "What’s he like? Well, he’s friendly, but abrasive. He’s a good boss, and usually fair to us. He\r\n doesn’t treat us badly or anything, if that’s what you mean. Any more questions?",
+   "pt": "Como ele é? Bom, é simpático, mas abrasivo. É um bom chefe e costuma ser justo com a gente. Não nos trata mal nem nada, se é isso que quer saber. Mais alguma pergunta?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I always kind of assumed he’d brought it with him -- and plenty of it, at that. It’s not the\r\n sort of thing you ask a guy, you know. Any more questions?",
+   "pt": "Sempre meio que presumi que ele trouxe o dinheiro junto... e bastante, aliás. Não é o tipo de coisa que se pergunta a alguém, sabe. Mais alguma pergunta?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Well, he’s a little shady, I guess… but then, so are most people these days. Any other questions?",
+   "pt": "Bom, ele é meio suspeito, acho... mas, enfim, quase todo mundo é hoje em dia. Mais alguma pergunta?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I have no idea what his history is. I mean, just about all of us caravan guards are drifters\r\n who came here for the job. Figure he’s another one who had to vacate someplace else in a hurry. Any\r\n more questions?",
+   "pt": "Não faço ideia da história dele. Quer dizer, quase todo mundo que faz a guarda de caravanas é andarilho que veio pelo emprego. Imagino que ele seja mais um que teve que sair de algum lugar às pressas. Mais alguma pergunta?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Because I’m the new boss, I’m probably about the only person here who doesn’t hate you. What\r\n can I do for you?",
+   "pt": "Como agora a chefia é minha, sou provavelmente a única pessoa aqui que não te odeia. O que posso fazer por você?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "I want a job.",
+   "pt": "Quero um trabalho."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "You skimming off the top?",
+   "pt": "Andam desviando uma parte?"
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "When’s the next caravan leave?",
+   "pt": "Quando sai a próxima caravana?"
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Nothing, thanks.",
+   "pt": "Nada, valeu."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Talk to Bill, just like always.",
+   "pt": "Fala com o Bill, como sempre."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tudo bem."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "After what happened to Chad? I don’t think so. Anything else?",
+   "pt": "Depois do que aconteceu com o Chad? Acho que não. Mais alguma coisa?"
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "We’re here. Here’s your $500. If you want to come back, we leave at the end of the day.  You’ll\r\n earn the money on the way back, too, if you want it. One way or another, though, we’re leaving then.",
+   "pt": "Chegamos. Aqui estão os seus $500. Se quiser voltar, a gente sai no fim do dia. Você ganha o dinheiro na volta também, se quiser. De um jeito ou de outro, é quando vamos partir."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "See ya.",
+   "pt": "Até mais."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "You ready to leave?",
+   "pt": "Podemos partir?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Thanks. Here’s your $500. You want a new job, talk to Bill.",
+   "pt": "Valeu. Aqui estão os seus $500. Se quiser um novo serviço, fala com o Bill."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "You sick loser! You’re gonna die now!",
+   "pt": "Fracasso doentio! Você vai morrer agora!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Umm…",
+   "pt": "Hmm..."
+  },
+  {
+   "i": 46,
+   "n": 150,
+   "som": "",
+   "en": ", the caravan guard.",
+   "pt": ", que faz a guarda da caravana."
+  },
+  {
+   "i": 47,
+   "n": 151,
+   "som": "",
+   "en": ". I’m a guard for Bill’s caravans. Anything else?",
+   "pt": ". Faço a guarda das caravanas do Bill. Mais alguma coisa?"
+  },
+  {
+   "i": 48,
+   "n": 152,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 49,
+   "n": 153,
+   "som": "",
+   "en": ". Should be around here somewhere. Looking for a job?",
+   "pt": ". Deve estar por aqui em algum lugar. Procurando serviço?"
+  },
+  {
+   "i": 50,
+   "n": 154,
+   "som": "",
+   "en": ". Good luck working with him. Jerk.",
+   "pt": ". Boa sorte trabalhando pra ele. Babaca."
+  },
+  {
+   "i": 51,
+   "n": 200,
+   "som": "",
+   "en": "Chad",
+   "pt": "Chad"
+  },
+  {
+   "i": 52,
+   "n": 201,
+   "som": "",
+   "en": "Hatch",
+   "pt": "Hatch"
+  },
+  {
+   "i": 53,
+   "n": 202,
+   "som": "",
+   "en": "Stark",
+   "pt": "Stark"
+  },
+  {
+   "i": 54,
+   "n": 203,
+   "som": "",
+   "en": "Darin",
+   "pt": "Darin"
+  },
+  {
+   "i": 55,
+   "n": 204,
+   "som": "",
+   "en": "Michael",
+   "pt": "Michael"
+  },
+  {
+   "i": 56,
+   "n": 205,
+   "som": "",
+   "en": "Harry",
+   "pt": "Harry"
+  },
+  {
+   "i": 57,
+   "n": 206,
+   "som": "",
+   "en": "Jake",
+   "pt": "Jake"
+  },
+  {
+   "i": 58,
+   "n": 207,
+   "som": "",
+   "en": "Matt",
+   "pt": "Matt"
+  },
+  {
+   "i": 59,
+   "n": 208,
+   "som": "",
+   "en": "Ted",
+   "pt": "Ted"
+  },
+  {
+   "i": 60,
+   "n": 209,
+   "som": "",
+   "en": "Clay",
+   "pt": "Clay"
+  },
+  {
+   "i": 61,
+   "n": 210,
+   "som": "",
+   "en": "Scott",
+   "pt": "Scott"
+  },
+  {
+   "i": 62,
+   "n": 211,
+   "som": "",
+   "en": "Prentiss",
+   "pt": "Prentiss"
+  },
+  {
+   "i": 63,
+   "n": 212,
+   "som": "",
+   "en": "Eddie",
+   "pt": "Eddie"
+  },
+  {
+   "i": 64,
+   "n": 213,
+   "som": "",
+   "en": "John",
+   "pt": "John"
+  },
+  {
+   "i": 65,
+   "n": 214,
+   "som": "",
+   "en": "Max",
+   "pt": "Max"
+  },
+  {
+   "i": 66,
+   "n": 301,
+   "som": "",
+   "en": "Tawni",
+   "pt": "Tawni"
+  },
+  {
+   "i": 67,
+   "n": 302,
+   "som": "",
+   "en": "Kim",
+   "pt": "Kim"
+  },
+  {
+   "i": 68,
+   "n": 303,
+   "som": "",
+   "en": "Urs",
+   "pt": "Urs"
+  },
+  {
+   "i": 69,
+   "n": 304,
+   "som": "",
+   "en": "Susan",
+   "pt": "Susan"
+  },
+  {
+   "i": 70,
+   "n": 305,
+   "som": "",
+   "en": "Cindy",
+   "pt": "Cindy"
+  },
+  {
+   "i": 71,
+   "n": 306,
+   "som": "",
+   "en": "Jen",
+   "pt": "Jen"
+  },
+  {
+   "i": 72,
+   "n": 307,
+   "som": "",
+   "en": "Lisa",
+   "pt": "Lisa"
+  },
+  {
+   "i": 73,
+   "n": 308,
+   "som": "",
+   "en": "Buffy",
+   "pt": "Buffy"
+  },
+  {
+   "i": 74,
+   "n": 309,
+   "som": "",
+   "en": "Heather",
+   "pt": "Heather"
+  },
+  {
+   "i": 75,
+   "n": 310,
+   "som": "",
+   "en": "Cathy",
+   "pt": "Cathy"
+  },
+  {
+   "i": 76,
+   "n": 311,
+   "som": "",
+   "en": "Lori",
+   "pt": "Lori"
+  },
+  {
+   "i": 77,
+   "n": 312,
+   "som": "",
+   "en": "Mary",
+   "pt": "Mary"
+  },
+  {
+   "i": 78,
+   "n": 313,
+   "som": "",
+   "en": "Julie",
+   "pt": "Julie"
+  },
+  {
+   "i": 79,
+   "n": 314,
+   "som": "",
+   "en": "Sarah",
+   "pt": "Sarah"
+  }
+ ]
+}

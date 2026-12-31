@@ -1,0 +1,47 @@
+{
+ "arquivo": "DIALOG/BSCOMP5.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a computer terminal.",
+   "pt": "Você vê um terminal de computador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the power center computer terminal.",
+   "pt": "Você vê o terminal de computador do centro de energia."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a standard computer terminal. It appears to be functional and ready for input.",
+   "pt": "Você vê um terminal de computador comum. Parece estar funcionando e pronto pra receber comandos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This terminal monitors the power generator. It indicates that everything is functioning\r\n normally.",
+   "pt": "Este terminal monitora o gerador de energia. Ele indica que tudo está funcionando normalmente."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This terminal monitors the power generator. It indicates that the unit is off line due to a\r\n malfunction of some sort.",
+   "pt": "Este terminal monitora o gerador de energia. Ele indica que a unidade está fora do ar por algum tipo de defeito."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Done.",
+   "pt": "Pronto."
+  }
+ ]
+}

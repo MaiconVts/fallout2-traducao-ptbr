@@ -1,0 +1,1755 @@
+{
+ "arquivo": "DIALOG/VCANDY.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a scruffy-looking man in a dirty brown shirt. His arms are covered with a bright red rash, which he scratches frequently.",
+   "pt": "Você vê um homem desalinhado, de camisa marrom suja. Os braços estão cobertos de uma irritação vermelho-vivo, que ele coça a toda hora."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see \"Doctor\" Andrew.",
+   "pt": "Você vê o \"Doutor\" Andrew."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a scruffy-looking man in a dirty brown shirt. His arms are covered with a bright red rash, which he scratches frequently.",
+   "pt": "Você vê um homem desalinhado, de camisa marrom suja. Os braços estão cobertos de uma irritação vermelho-vivo, que ele coça a toda hora."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Looks like you've seen some fighting, friend.",
+   "pt": "Pelo jeito andou rolando briga, hein."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Whoa...looks like you've seen some serious action, friend.",
+   "pt": "Uau... pelo jeito a coisa foi feia pro seu lado, hein."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Whoa...looks like you've been in some heavy fighting, friend.",
+   "pt": "Uau... pelo jeito você se meteu numa briga da pesada, hein."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Holy...! You're bleeding all over the floor!",
+   "pt": "Minha nossa...! Você está sangrando no chão todo!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "You here to get patched up?",
+   "pt": "Veio pra levar um remendo?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Patssshh.",
+   "pt": "Patssshh."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Nup.",
+   "pt": "Naum."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Yeah, I could use some medical attention.",
+   "pt": "É, um atendimento médico viria a calhar."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Um, I need a growth removed. My sixth toe.",
+   "pt": "Hum, preciso tirar um caroço. O meu sexto dedo do pé."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "Actually, my friend here could use some medical attention.",
+   "pt": "Na verdade, quem precisa de atendimento é quem está comigo."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Actually, my friends here could use some medical attention.",
+   "pt": "Na verdade, o pessoal que está comigo precisa de atendimento."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Uh, what is this place again?",
+   "pt": "Ãhn, que lugar é este mesmo?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "I found some combat implant schematics in the Vault City medical database. Could you perform the operation?",
+   "pt": "Achei uns esquemas de implantes de combate no banco de dados médico de Vault City. Você pode fazer a operação?"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Not right now. It looks worse than it is.",
+   "pt": "Agora não. Parece pior do que é."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "No, I'm fine. Just stopping by.",
+   "pt": "Não, estou bem. Só passei pra dar um oi."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "All right...from the looks of it, it's gonna cost ",
+   "pt": "Tudo bem... pelo jeito, vai custar "
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": " bucks. You got the cash, then you're good to go.",
+   "pt": " pratas. Se tiver a grana, pode mandar ver."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "No guarantees with the ol' Doc in the back room, of course...",
+   "pt": "Sem garantias com o velho Doutor lá na sala dos fundos, é claro..."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Patshhh? Patshh! Take moneee, fixx leaks.",
+   "pt": "Patshhh? Patshh! Pega dinheeeiro, concerta vazamentu."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Bye-bye.",
+   "pt": "Tchauzinho."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "Not nuff moneee. Bye-bye.",
+   "pt": "Dinheeeiro num dá. Tchauzinho."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tá certo."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "That's pretty steep. How about ",
+   "pt": "Isso é bem salgado. Que tal "
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Never mind. How about my friend instead?",
+   "pt": "Deixa pra lá. E quem está comigo?"
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Never mind. How about my friends instead?",
+   "pt": "Deixa pra lá. E o pessoal que está comigo?"
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "I found some combat implant schematics in the Vault City medical database. Could you perform the operation?",
+   "pt": "Achei uns esquemas de implantes de combate no banco de dados médico de Vault City. Você pode fazer a operação?"
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "I don't have enough. I'll be back when I have some more cash.",
+   "pt": "Não tenho o bastante. Volto quando tiver mais grana."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "No, thanks. Maybe some other time.",
+   "pt": "Não, valeu. Quem sabe outra hora."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Well...all right. That sounds fair.",
+   "pt": "Bom... tá bom. Parece justo."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "Let's get to it, then. I'll just hook you up to the ol' Doctor here...slip your arms into the slots there, and I'll tighten the braces and secure the clamps...",
+   "pt": "Então vamos lá. Vou só te ligar no velho Doutor aqui... enfia os braços nos encaixes ali, que eu aperto as correias e prendo as presilhas..."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Fade out for 3 Seconds",
+   "pt": "Escurecer por 3 segundos"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "All right! Knew the ol' Doctor wouldn't let me down.",
+   "pt": "Beleza! Eu sabia que o velho Doutor não ia me deixar na mão."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Me wanna ride agin! Agin!",
+   "pt": "Mim querer andar di novu! Di novu!"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "Buyhye.",
+   "pt": "Tschau."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Can you cure my friend here?",
+   "pt": "Você pode curar quem está comigo?"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Can you cure my friends here?",
+   "pt": "Você pode curar o pessoal que está comigo?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "I found some combat implant schematics in the Vault City medical database. Could you perform the operation?",
+   "pt": "Achei uns esquemas de implantes de combate no banco de dados médico de Vault City. Você pode fazer a operação?"
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "I feel much better, thanks.",
+   "pt": "Estou me sentindo muito melhor, valeu."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "Uh, well now, that might not be the safest thing for you, friend. Seems like you already took a few trips in the ol' Doctor from the way you talk. But if you want to...",
+   "pt": "Ãhn, olha, isso talvez não seja o mais seguro pra você, viu. Pelo seu jeito de falar, parece que já fez uns passeios no velho Doutor. Mas se você quiser..."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "Fade out for 3 Seconds",
+   "pt": "Escurecer por 3 segundos"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Uh...how you feel? Any better? Any worse?",
+   "pt": "Ãhn... como você está se sentindo? Melhorou? Piorou?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Agin! Agin! Agin!",
+   "pt": "Di novu! Di novu! Di novu!"
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "Me feel like maxxx hup puints incrise so me fine for nowww. Buhyyee.",
+   "pt": "Mim sente que os pontos de vida maxxx subiu então mim tá bem por agoraaa. Tschauuu."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "Uh, well, I warned you...",
+   "pt": "Ãhn, bom, eu te avisei..."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Fade out for 3 Seconds",
+   "pt": "Escurecer por 3 segundos"
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Uh-oh. Looks like the ol' Doctor took a pound of flesh this time.",
+   "pt": "Ih. Pelo jeito o velho Doutor arrancou um naco de carne desta vez."
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Urrrhkkk...me hurt...insighde...me never want ta ride in bad thin agin...",
+   "pt": "Urrrhkkk... mim doer... pur dentu... mim nunca mais quer andar naqueli coiza rúim..."
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "Well, now I ain't a mechanic, so I can't help that brain whazzit you got with you. Sorry, friend.",
+   "pt": "Olha, eu não sou mecânico, então não posso dar jeito nesse negócio de cérebro que está com você. Foi mal."
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Can you heal me instead?",
+   "pt": "Em vez disso, pode me curar?"
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "I see. Say, I had some questions I wanted to ask you...",
+   "pt": "Entendo. Olha, eu tinha umas perguntas pra te fazer..."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Oh, well. Thanks anyway.",
+   "pt": "Ah, tá. Valeu mesmo assim."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "All right...from the looks of it, it's gonna cost ",
+   "pt": "Tudo bem... pelo jeito, vai custar "
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": " bucks. You got the cash, then you're good to go.",
+   "pt": " pratas. Se tiver a grana, pode mandar ver."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "No guarantees with the ol' Doctor in the back room, of course . . .",
+   "pt": "Sem garantias com o velho Doutor lá na sala dos fundos, é claro . . ."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tá certo."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "That's pretty steep. How about ",
+   "pt": "Isso é bem salgado. Que tal "
+  },
+  {
+   "i": 63,
+   "n": 163,
+   "som": "",
+   "en": "?",
+   "pt": "?"
+  },
+  {
+   "i": 64,
+   "n": 164,
+   "som": "",
+   "en": "Never mind. How about me instead?",
+   "pt": "Deixa pra lá. E eu, em vez disso?"
+  },
+  {
+   "i": 65,
+   "n": 165,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 66,
+   "n": 166,
+   "som": "",
+   "en": "I found some combat implant schematics in the Vault City medical database. Could you perform the operation?",
+   "pt": "Achei uns esquemas de implantes de combate no banco de dados médico de Vault City. Você pode fazer a operação?"
+  },
+  {
+   "i": 67,
+   "n": 167,
+   "som": "",
+   "en": "I don't have enough. I'll be back when I have some more cash.",
+   "pt": "Não tenho o bastante. Volto quando tiver mais grana."
+  },
+  {
+   "i": 68,
+   "n": 168,
+   "som": "",
+   "en": "I've changed my mind. Maybe some other time.",
+   "pt": "Mudei de ideia. Quem sabe outra hora."
+  },
+  {
+   "i": 69,
+   "n": 169,
+   "som": "",
+   "en": "Well, now...tell you what. ",
+   "pt": "Olha, só... vamos fazer o seguinte. "
+  },
+  {
+   "i": 70,
+   "n": 170,
+   "som": "",
+   "en": " bucks for the whole lot of you, and we'll call it even. What do you say?",
+   "pt": " pratas pela turma toda, e fica por isso mesmo. Que me diz?"
+  },
+  {
+   "i": 71,
+   "n": 171,
+   "som": "",
+   "en": "All right.",
+   "pt": "Tá certo."
+  },
+  {
+   "i": 72,
+   "n": 172,
+   "som": "",
+   "en": "I don't know. That's a little steep. How about ",
+   "pt": "Sei não. Está meio salgado. Que tal "
+  },
+  {
+   "i": 73,
+   "n": 173,
+   "som": "",
+   "en": " bucks?",
+   "pt": " pratas?"
+  },
+  {
+   "i": 74,
+   "n": 174,
+   "som": "",
+   "en": "Can you heal just me instead?",
+   "pt": "Em vez disso, pode curar só a mim?"
+  },
+  {
+   "i": 75,
+   "n": 175,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 76,
+   "n": 176,
+   "som": "",
+   "en": "I found some combat implant schematics in the Vault City medical database. Could you perform the operation?",
+   "pt": "Achei uns esquemas de implantes de combate no banco de dados médico de Vault City. Você pode fazer a operação?"
+  },
+  {
+   "i": 77,
+   "n": 177,
+   "som": "",
+   "en": "I don't have enough. I'll be back when I have some more cash.",
+   "pt": "Não tenho o bastante. Volto quando tiver mais grana."
+  },
+  {
+   "i": 78,
+   "n": 178,
+   "som": "",
+   "en": "I've changed my mind. Maybe some other time.",
+   "pt": "Mudei de ideia. Quem sabe outra hora."
+  },
+  {
+   "i": 79,
+   "n": 179,
+   "som": "",
+   "en": "Well...all right. That sounds fair.",
+   "pt": "Bom... tá bom. Parece justo."
+  },
+  {
+   "i": 80,
+   "n": 180,
+   "som": "",
+   "en": "Let's get to it, then. I'll just hook up the ol' Doctor here...have 'em lay down, and I'll tighten the braces and secure the clamps...",
+   "pt": "Então vamos lá. Vou ligar o velho Doutor aqui... manda eles deitarem, que eu aperto as correias e prendo as presilhas..."
+  },
+  {
+   "i": 81,
+   "n": 181,
+   "som": "",
+   "en": "Fade out for 3 Seconds",
+   "pt": "Escurecer por 3 segundos"
+  },
+  {
+   "i": 82,
+   "n": 182,
+   "som": "",
+   "en": "There, all stitched up! Knew the ol' Doctor still had some life left in 'im.",
+   "pt": "Pronto, tudo costurado! Eu sabia que o velho Doutor ainda tinha um restinho de vida."
+  },
+  {
+   "i": 83,
+   "n": 183,
+   "som": "",
+   "en": "Thanks. Say, there was another thing I needed...",
+   "pt": "Valeu. Olha, eu precisava de mais uma coisa..."
+  },
+  {
+   "i": 84,
+   "n": 184,
+   "som": "",
+   "en": "Much appreciated. We may be back.",
+   "pt": "Valeu demais. Talvez a gente volte."
+  },
+  {
+   "i": 85,
+   "n": 185,
+   "som": "",
+   "en": "This here's the common body shop for Vault City. Me an' the ol' Doctor in the back patch up whoever needs some attention.",
+   "pt": "Isto aqui é a oficina de corpos de Vault City. Eu e o velho Doutor lá nos fundos remendamos quem precisar de atenção."
+  },
+  {
+   "i": 86,
+   "n": 186,
+   "som": "",
+   "en": "\"Ol' Doctor?\"",
+   "pt": "\"Velho Doutor?\""
+  },
+  {
+   "i": 87,
+   "n": 187,
+   "som": "",
+   "en": "I see. Say, I had some other questions for you...",
+   "pt": "Entendo. Olha, eu tinha outras perguntas pra você..."
+  },
+  {
+   "i": 88,
+   "n": 188,
+   "som": "",
+   "en": "Hmmm. Maybe I'll be back when I need your services.",
+   "pt": "Hmmm. Talvez eu volte quando precisar dos seus serviços."
+  },
+  {
+   "i": 89,
+   "n": 189,
+   "som": "",
+   "en": "Yeah, the \"Auto-Doctor\" in the back room there. It's a loaner from the city.",
+   "pt": "É, o \"Autodoc\" lá na sala dos fundos. É emprestado da cidade."
+  },
+  {
+   "i": 90,
+   "n": 190,
+   "som": "",
+   "en": "It can be a little ornery sometimes, but mostly it does its job. Mostly.",
+   "pt": "Às vezes ele é meio turrão, mas na maior parte faz o serviço. Na maior parte."
+  },
+  {
+   "i": 91,
+   "n": 191,
+   "som": "",
+   "en": "Been running a lot smoother lately, which is good. Cuts down on repeat visitors.",
+   "pt": "Anda rodando bem mais liso ultimamente, o que é bom. Diminui a freguesia repetida."
+  },
+  {
+   "i": 92,
+   "n": 192,
+   "som": "",
+   "en": "Yeah, I replaced some of the cables and cleaned out the interior. It shouldn't give you any more trouble.",
+   "pt": "É, troquei uns cabos e limpei o interior. Não deve te dar mais problema."
+  },
+  {
+   "i": 93,
+   "n": 193,
+   "som": "",
+   "en": "I see. Say, I had some other questions for you...",
+   "pt": "Entendo. Olha, eu tinha outras perguntas pra você..."
+  },
+  {
+   "i": 94,
+   "n": 194,
+   "som": "",
+   "en": "Ornery, huh? Maybe I'll go take a look at it...",
+   "pt": "Turrão, é? Talvez eu vá dar uma olhada nele..."
+  },
+  {
+   "i": 95,
+   "n": 195,
+   "som": "",
+   "en": "Good to hear it. Talk to you later, Andrew.",
+   "pt": "Bom saber. Até mais, Andrew."
+  },
+  {
+   "i": 96,
+   "n": 196,
+   "som": "",
+   "en": "Eh...well...thank you very much. That was decent of you to volunteer to fix it like that.",
+   "pt": "É... bom... valeu demais. Foi muita decência se oferecer pra consertar assim."
+  },
+  {
+   "i": 97,
+   "n": 197,
+   "som": "",
+   "en": "Oh, it wasn't a volunteer job. I expect some money for my services.",
+   "pt": "Ah, não foi serviço voluntário. Espero receber pelos meus serviços."
+  },
+  {
+   "i": 98,
+   "n": 198,
+   "som": "",
+   "en": "Any chance I could get some sort of discount?",
+   "pt": "Será que rola algum desconto?"
+  },
+  {
+   "i": 99,
+   "n": 199,
+   "som": "",
+   "en": "No problem. Glad to help.",
+   "pt": "Sem problema. Que bom ajudar."
+  },
+  {
+   "i": 100,
+   "n": 200,
+   "som": "",
+   "en": "Hell, no! I didn't ask you to fix it, so you don't get jack. I wouldn't push your luck as long as the guards are in earshot.",
+   "pt": "Nem pensar! Eu não pedi pra você consertar, então não leva porcaria nenhuma. Não abuse da sorte enquanto os guardas puderem ouvir."
+  },
+  {
+   "i": 101,
+   "n": 201,
+   "som": "",
+   "en": "Go ahead. Call them. They won't get here in time to save your ass.",
+   "pt": "Vai, chama eles. Não vão chegar a tempo de salvar a sua pele."
+  },
+  {
+   "i": 102,
+   "n": 202,
+   "som": "",
+   "en": "Well, then. You're welcome.",
+   "pt": "Pois então. De nada."
+  },
+  {
+   "i": 103,
+   "n": 203,
+   "som": "",
+   "en": "So...was there something else I could help you with?",
+   "pt": "Então... tem mais alguma coisa em que eu possa ajudar?"
+  },
+  {
+   "i": 104,
+   "n": 204,
+   "som": "",
+   "en": "What can I help you with?",
+   "pt": "Em que posso ajudar?"
+  },
+  {
+   "i": 105,
+   "n": 205,
+   "som": "",
+   "en": "I could use some medical attention.",
+   "pt": "Um atendimento médico viria a calhar."
+  },
+  {
+   "i": 106,
+   "n": 206,
+   "som": "",
+   "en": "Um, I need a growth removed. My sixth toe.",
+   "pt": "Hum, preciso tirar um caroço. O meu sexto dedo do pé."
+  },
+  {
+   "i": 107,
+   "n": 207,
+   "som": "",
+   "en": "My friend here could use some medical attention.",
+   "pt": "Quem está comigo precisa de atendimento."
+  },
+  {
+   "i": 108,
+   "n": 208,
+   "som": "",
+   "en": "My friends here could use some medical attention.",
+   "pt": "O pessoal que está comigo precisa de atendimento."
+  },
+  {
+   "i": 109,
+   "n": 209,
+   "som": "",
+   "en": "What is this place?",
+   "pt": "Que lugar é este?"
+  },
+  {
+   "i": 110,
+   "n": 210,
+   "som": "",
+   "en": "What is this place again?",
+   "pt": "Que lugar é este mesmo?"
+  },
+  {
+   "i": 111,
+   "n": 211,
+   "som": "",
+   "en": "I found some combat implant schematics in the Vault City medical database. Could you perform the operation?",
+   "pt": "Achei uns esquemas de implantes de combate no banco de dados médico de Vault City. Você pode fazer a operação?"
+  },
+  {
+   "i": 112,
+   "n": 212,
+   "som": "",
+   "en": "Nothing more today, actually.",
+   "pt": "Por hoje é só, na verdade."
+  },
+  {
+   "i": 113,
+   "n": 213,
+   "som": "",
+   "en": "Combat implants? What do you mean?",
+   "pt": "Implantes de combate? Como assim?"
+  },
+  {
+   "i": 114,
+   "n": 214,
+   "som": "",
+   "en": "Well, according to the schematics I saw, you can graft dermal plates and thermal dissipators to a person's skeleton using the following procedure...",
+   "pt": "Bom, segundo os esquemas que eu vi, dá pra enxertar placas dérmicas e dissipadores térmicos no esqueleto de uma pessoa com o seguinte procedimento..."
+  },
+  {
+   "i": 115,
+   "n": 215,
+   "som": "",
+   "en": "Huh. Well, I suppose with help from the ol' Doctor I could do that operation. Course, I'd need some impact plates and dissipators first...might be able to pry some out of a suit of combat armor, if you can find one.",
+   "pt": "Hã. Bom, imagino que com a ajuda do velho Doutor eu conseguiria fazer essa operação. Claro que primeiro eu ia precisar de umas placas de impacto e de uns dissipadores... talvez dê pra arrancar de uma Armadura de Combate, se você achar uma."
+  },
+  {
+   "i": 116,
+   "n": 216,
+   "som": "",
+   "en": "Can you give me the information on some of the implants?",
+   "pt": "Você pode me passar informações sobre alguns dos implantes?"
+  },
+  {
+   "i": 117,
+   "n": 217,
+   "som": "",
+   "en": "I've got a suit of combat armor right here. Can you give me the information on some of the implants?",
+   "pt": "Tenho uma Armadura de Combate bem aqui. Você pode me passar informações sobre alguns dos implantes?"
+  },
+  {
+   "i": 118,
+   "n": 218,
+   "som": "",
+   "en": "Hmmm. All right then. Say, I needed something else...",
+   "pt": "Hmmm. Tudo bem então. Olha, eu precisava de outra coisa..."
+  },
+  {
+   "i": 119,
+   "n": 219,
+   "som": "",
+   "en": "Thanks. I may be back.",
+   "pt": "Valeu. Talvez eu volte."
+  },
+  {
+   "i": 120,
+   "n": 220,
+   "som": "",
+   "en": "Heh! You're serious then, I see. Well, now, this is a risky venture. The Citizens find out I'm using the ol' Doctor for this, an' they'll take it right back.",
+   "pt": "Heh! Então é sério, pelo visto. Olha, é um negócio arriscado. Se os Cidadãos descobrirem que estou usando o velho Doutor pra isso, pegam ele de volta na hora."
+  },
+  {
+   "i": 121,
+   "n": 221,
+   "som": "",
+   "en": "I see. How much for the implants?",
+   "pt": "Entendo. Quanto custam os implantes?"
+  },
+  {
+   "i": 122,
+   "n": 222,
+   "som": "",
+   "en": "Never mind then. I needed something else, though.",
+   "pt": "Então deixa pra lá. Mas eu precisava de outra coisa."
+  },
+  {
+   "i": 123,
+   "n": 223,
+   "som": "",
+   "en": "Forget it, then. Maybe some other time.",
+   "pt": "Então esquece. Quem sabe outra hora."
+  },
+  {
+   "i": 124,
+   "n": 224,
+   "som": "",
+   "en": "Depends what you want. You want low impact, high impact, low thermal, or high thermal? Each one's got its price tag.",
+   "pt": "Depende do que você quer. Quer impacto leve, impacto pesado, térmico leve ou térmico pesado? Cada um tem a sua etiqueta de preço."
+  },
+  {
+   "i": 125,
+   "n": 225,
+   "som": "",
+   "en": "Which one? Low impact, high impact, low thermal, or high thermal?",
+   "pt": "Qual? Impacto leve, impacto pesado, térmico leve ou térmico pesado?"
+  },
+  {
+   "i": 126,
+   "n": 226,
+   "som": "",
+   "en": "Low impact.",
+   "pt": "Impacto leve."
+  },
+  {
+   "i": 127,
+   "n": 227,
+   "som": "",
+   "en": "High impact.",
+   "pt": "Impacto pesado."
+  },
+  {
+   "i": 128,
+   "n": 228,
+   "som": "",
+   "en": "Low thermal.",
+   "pt": "Térmico leve."
+  },
+  {
+   "i": 129,
+   "n": 229,
+   "som": "",
+   "en": "High thermal.",
+   "pt": "Térmico pesado."
+  },
+  {
+   "i": 130,
+   "n": 230,
+   "som": "",
+   "en": "Nevermind. I had some other questions...",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 131,
+   "n": 231,
+   "som": "",
+   "en": "Forget it. I have to be going.",
+   "pt": "Esquece. Preciso ir."
+  },
+  {
+   "i": 132,
+   "n": 232,
+   "som": "",
+   "en": "Standard Dermal Impact Armor takes the kick outta most explosions, punches, kicks, stuff like that. Say, 5%. I'll need to strip some Combat Armor for the plates, and it'll take two days to do the grafts. 7K oughta cover it.",
+   "pt": "A Armadura Dérmica Balística padrão tira a força da maioria das explosões, socos, chutes, coisas assim. Uns 5%. Vou precisar desmontar uma Armadura de Combate pras placas, e os enxertos levam dois dias. 7 mil devem cobrir."
+  },
+  {
+   "i": 133,
+   "n": 233,
+   "som": "",
+   "en": "Sounds good. Here's the Combat Armor and the cash.",
+   "pt": "Parece bom. Aqui está a Armadura de Combate e a grana."
+  },
+  {
+   "i": 134,
+   "n": 234,
+   "som": "",
+   "en": "7000? Uh, 5000 bucks is all I have.",
+   "pt": "7000? Ãhn, 5000 pratas é tudo que eu tenho."
+  },
+  {
+   "i": 135,
+   "n": 235,
+   "som": "",
+   "en": "Hmmm. Tell me about the other implants.",
+   "pt": "Hmmm. Me fale dos outros implantes."
+  },
+  {
+   "i": 136,
+   "n": 236,
+   "som": "",
+   "en": "Never mind. I had some other questions...",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 137,
+   "n": 237,
+   "som": "",
+   "en": "I'll come back when I have more money.",
+   "pt": "Volto quando tiver mais dinheiro."
+  },
+  {
+   "i": 138,
+   "n": 238,
+   "som": "",
+   "en": "I'll come back when I get a set of Combat Armor.",
+   "pt": "Volto quando conseguir um conjunto de Armadura de Combate."
+  },
+  {
+   "i": 139,
+   "n": 239,
+   "som": "",
+   "en": "I see. Maybe some other time.",
+   "pt": "Entendo. Quem sabe outra hora."
+  },
+  {
+   "i": 140,
+   "n": 240,
+   "som": "",
+   "en": "Well, technically, \"high impact\" is standard Dermal Impact Armor with extra assault-issue impact plates crammed under your skin.",
+   "pt": "Bom, tecnicamente, o \"impacto pesado\" é a Armadura Dérmica Balística padrão com placas de impacto extras, de assalto, socadas debaixo da pele."
+  },
+  {
+   "i": 141,
+   "n": 241,
+   "som": "",
+   "en": "So you're gonna need the basic dermal graft first.",
+   "pt": "Então você vai precisar primeiro do enxerto dérmico básico."
+  },
+  {
+   "i": 142,
+   "n": 242,
+   "som": "",
+   "en": "Okay, what's involved?",
+   "pt": "Certo, e o que envolve?"
+  },
+  {
+   "i": 143,
+   "n": 243,
+   "som": "",
+   "en": "Tell me about the other implants.",
+   "pt": "Me fale dos outros implantes."
+  },
+  {
+   "i": 144,
+   "n": 244,
+   "som": "",
+   "en": "Never mind. I had some other questions.",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas."
+  },
+  {
+   "i": 145,
+   "n": 245,
+   "som": "",
+   "en": "I see. Maybe some other time.",
+   "pt": "Entendo. Quem sabe outra hora."
+  },
+  {
+   "i": 146,
+   "n": 246,
+   "som": "",
+   "en": "Well, I'm gonna need another set of combat armor to get the extra assault plates. Good thing is, the plates'll double the strength of the original grafts, so they'll absorb 10% of the kick. Except...",
+   "pt": "Bom, vou precisar de mais uma Armadura de Combate pra tirar as placas de assalto extras. O bom é que as placas dobram a resistência dos enxertos originais, então vão absorver 10% da pancada. Só que..."
+  },
+  {
+   "i": 147,
+   "n": 247,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 148,
+   "n": 248,
+   "som": "",
+   "en": "Tell me about the other implants.",
+   "pt": "Me fale dos outros implantes."
+  },
+  {
+   "i": 149,
+   "n": 249,
+   "som": "",
+   "en": "Never mind. I had some other questions.",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas."
+  },
+  {
+   "i": 150,
+   "n": 250,
+   "som": "",
+   "en": "I see. Maybe some other time.",
+   "pt": "Entendo. Quem sabe outra hora."
+  },
+  {
+   "i": 151,
+   "n": 251,
+   "som": "",
+   "en": "It'll take a stretch, a few days at least, assuming the ol' Doctor don't mess it up. An' it's expensive. 40K, as I see it. Plus...well, it ain't gonna help your looks none.",
+   "pt": "Vai demorar um bocado, uns dias pelo menos, isso se o velho Doutor não fizer besteira. E é caro. 40 mil, pelas minhas contas. Além disso... bom, não vai ajudar nem um pouco a sua aparência."
+  },
+  {
+   "i": 152,
+   "n": 252,
+   "som": "",
+   "en": "How much will it hurt my looks?",
+   "pt": "Quanto vai prejudicar a minha aparência?"
+  },
+  {
+   "i": 153,
+   "n": 253,
+   "som": "",
+   "en": "Tell me about the other implants.",
+   "pt": "Me fale dos outros implantes."
+  },
+  {
+   "i": 154,
+   "n": 254,
+   "som": "",
+   "en": "Never mind. I had some other questions.",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas."
+  },
+  {
+   "i": 155,
+   "n": 255,
+   "som": "",
+   "en": "I see. Maybe some other time.",
+   "pt": "Entendo. Quem sabe outra hora."
+  },
+  {
+   "i": 156,
+   "n": 256,
+   "som": "",
+   "en": "All the curves you got are gonna become right angles, near as I can tell.",
+   "pt": "Todas as curvas que você tem vão virar ângulos retos, pelo que dá pra ver."
+  },
+  {
+   "i": 157,
+   "n": 257,
+   "som": "",
+   "en": "You're gonna be all blocky-looking when I'm done.",
+   "pt": "Você vai ficar com um visual todo quadradão quando eu terminar."
+  },
+  {
+   "i": 158,
+   "n": 258,
+   "som": "",
+   "en": "Shoving all those plates into your body means your charisma's gonna take a hit. You still game?",
+   "pt": "Enfiar essas placas todas no seu corpo quer dizer que o seu carisma vai levar um baque. Ainda topa?"
+  },
+  {
+   "i": 159,
+   "n": 259,
+   "som": "",
+   "en": "Oh, what the hell. Here's the cash and the combat armor.",
+   "pt": "Ah, que se dane. Aqui está a grana e a Armadura de Combate."
+  },
+  {
+   "i": 160,
+   "n": 260,
+   "som": "",
+   "en": "I don't know. 40K's pretty steep. I do have $30,000 on me, though.",
+   "pt": "Sei não. 40 mil é bem salgado. Mas tenho $30.000 comigo."
+  },
+  {
+   "i": 161,
+   "n": 261,
+   "som": "",
+   "en": "Tell me about the other implants.",
+   "pt": "Me fale dos outros implantes."
+  },
+  {
+   "i": 162,
+   "n": 262,
+   "som": "",
+   "en": "Never mind. I had some other questions.",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas."
+  },
+  {
+   "i": 163,
+   "n": 263,
+   "som": "",
+   "en": "I'll come back when I have more money.",
+   "pt": "Volto quando tiver mais dinheiro."
+  },
+  {
+   "i": 164,
+   "n": 264,
+   "som": "",
+   "en": "I'll come back when I get a suit of Combat Armor.",
+   "pt": "Volto quando conseguir um conjunto de Armadura de Combate."
+  },
+  {
+   "i": 165,
+   "n": 265,
+   "som": "",
+   "en": "I see. Maybe some other time.",
+   "pt": "Entendo. Quem sabe outra hora."
+  },
+  {
+   "i": 166,
+   "n": 266,
+   "som": "",
+   "en": "The Phoneix Impants take the bite outta fire, lasers and plasma burns...about 5%. I'll need to strip some combat armor for the thermal membranes, and it'll take two days for the operation. 10K oughta cover it.",
+   "pt": "Os Implantes Fênix tiram a força de queimaduras de fogo, laser e plasma... uns 5%. Vou precisar desmontar uma Armadura de Combate pras membranas térmicas, e a operação leva dois dias. 10 mil devem cobrir."
+  },
+  {
+   "i": 167,
+   "n": 267,
+   "som": "",
+   "en": "Sounds good. Here's the armor and the cash.",
+   "pt": "Parece bom. Aqui está a armadura e a grana."
+  },
+  {
+   "i": 168,
+   "n": 268,
+   "som": "",
+   "en": "$10,000's a bit out of my league. How about $8000?",
+   "pt": "$10.000 está meio fora do meu alcance. Que tal $8000?"
+  },
+  {
+   "i": 169,
+   "n": 269,
+   "som": "",
+   "en": "Tell me about the other implants.",
+   "pt": "Me fale dos outros implantes."
+  },
+  {
+   "i": 170,
+   "n": 270,
+   "som": "",
+   "en": "Never mind. I had some other questions.",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas."
+  },
+  {
+   "i": 171,
+   "n": 271,
+   "som": "",
+   "en": "I'll come back when I have more money.",
+   "pt": "Volto quando tiver mais dinheiro."
+  },
+  {
+   "i": 172,
+   "n": 272,
+   "som": "",
+   "en": "I'll come back when I get a suit of combat armor.",
+   "pt": "Volto quando conseguir um conjunto de Armadura de Combate."
+  },
+  {
+   "i": 173,
+   "n": 273,
+   "som": "",
+   "en": "I see. Maybe some other time.",
+   "pt": "Entendo. Quem sabe outra hora."
+  },
+  {
+   "i": 174,
+   "n": 274,
+   "som": "",
+   "en": "Well, technically, \"high thermal\" is standard Phoenix Armor with some thermal dissipators layered over the membranes.",
+   "pt": "Bom, tecnicamente, o \"térmico pesado\" é o implante Fênix padrão com uns dissipadores térmicos aplicados sobre as membranas."
+  },
+  {
+   "i": 175,
+   "n": 275,
+   "som": "",
+   "en": "So you're gonna need the basic Phoenix implant graft first.",
+   "pt": "Então você vai precisar primeiro do enxerto Fênix básico."
+  },
+  {
+   "i": 176,
+   "n": 276,
+   "som": "",
+   "en": "Okay, what's involved?",
+   "pt": "Certo, e o que envolve?"
+  },
+  {
+   "i": 177,
+   "n": 277,
+   "som": "",
+   "en": "Tell me about the other implants.",
+   "pt": "Me fale dos outros implantes."
+  },
+  {
+   "i": 178,
+   "n": 278,
+   "som": "",
+   "en": "Never mind. I had some other questions.",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas."
+  },
+  {
+   "i": 179,
+   "n": 279,
+   "som": "",
+   "en": "I see. Maybe some other time.",
+   "pt": "Entendo. Quem sabe outra hora."
+  },
+  {
+   "i": 180,
+   "n": 280,
+   "som": "",
+   "en": "Well, I'm gonna need to scavenge thermal dissipators from another set of combat armor. Good thing is, the dissipators'll double the thermal resistance, absorbing 10% of the bite. But...",
+   "pt": "Bom, vou precisar catar dissipadores térmicos de mais uma Armadura de Combate. O bom é que os dissipadores dobram a resistência térmica, absorvendo 10% da queimadura. Mas..."
+  },
+  {
+   "i": 181,
+   "n": 281,
+   "som": "",
+   "en": "Yes?",
+   "pt": "Sim?"
+  },
+  {
+   "i": 182,
+   "n": 282,
+   "som": "",
+   "en": "Tell me about the other implants.",
+   "pt": "Me fale dos outros implantes."
+  },
+  {
+   "i": 183,
+   "n": 283,
+   "som": "",
+   "en": "Never mind. I had some other questions.",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas."
+  },
+  {
+   "i": 184,
+   "n": 284,
+   "som": "",
+   "en": "I see. Maybe some other time.",
+   "pt": "Entendo. Quem sabe outra hora."
+  },
+  {
+   "i": 185,
+   "n": 285,
+   "som": "",
+   "en": "It's gonna make your skin blister. Bad. You'll look a lot like that bubbly pre-war packaging material, so don't expect to be getting too many dates after this. And it's gonna cost you. 50K. Up front.",
+   "pt": "Vai encher a sua pele de bolhas. Feio. Você vai ficar bem parecendo aquele plástico-bolha de antes da guerra, então não espere muitos encontros depois disso. E vai custar. 50 mil. Adiantado."
+  },
+  {
+   "i": 186,
+   "n": 286,
+   "som": "",
+   "en": "What the hell. Here's the cash...and another set of combat armor.",
+   "pt": "Que se dane. Aqui está a grana... e mais uma Armadura de Combate."
+  },
+  {
+   "i": 187,
+   "n": 287,
+   "som": "",
+   "en": "40,000 and it's a deal.",
+   "pt": "40.000 e fechado."
+  },
+  {
+   "i": 188,
+   "n": 288,
+   "som": "",
+   "en": "Tell me about the other implants.",
+   "pt": "Me fale dos outros implantes."
+  },
+  {
+   "i": 189,
+   "n": 289,
+   "som": "",
+   "en": "Never mind. I had some other questions.",
+   "pt": "Deixa pra lá. Eu tinha outras perguntas."
+  },
+  {
+   "i": 190,
+   "n": 290,
+   "som": "",
+   "en": "I'll come back when I have more money.",
+   "pt": "Volto quando tiver mais dinheiro."
+  },
+  {
+   "i": 191,
+   "n": 291,
+   "som": "",
+   "en": "I'll come back when I have another set of combat armor.",
+   "pt": "Volto quando tiver mais uma Armadura de Combate."
+  },
+  {
+   "i": 192,
+   "n": 292,
+   "som": "",
+   "en": "I see. Maybe some other time.",
+   "pt": "Entendo. Quem sabe outra hora."
+  },
+  {
+   "i": 193,
+   "n": 293,
+   "som": "",
+   "en": "Well...that sounds fair.",
+   "pt": "Bom... parece justo."
+  },
+  {
+   "i": 194,
+   "n": 294,
+   "som": "",
+   "en": "All right, let me just bolt you into the ol' Doctor here...hope the anesthesia reservoir ain't clogged again...maybe you better bite down on this piece of brahmin hide just in case.",
+   "pt": "Certo, deixa eu te aparafusar no velho Doutor aqui... tomara que o reservatório de anestesia não esteja entupido de novo... é melhor morder este pedaço de couro de brahmin, por via das dúvidas."
+  },
+  {
+   "i": 195,
+   "n": 295,
+   "som": "",
+   "en": "Uh...okay. I mean, the Auto-Doc has regularly scheduled maintenance times, right? Heh-heh. How bad could it be?",
+   "pt": "Ãhn... tá. Quer dizer, o Autodoc tem manutenção programada em dia, né? Heh-heh. Não pode ser tão ruim assim, pode?"
+  },
+  {
+   "i": 196,
+   "n": 296,
+   "som": "",
+   "en": "You know what? Forget it. I don't want to run the risk that the \"ol' Doctor's\" not up to it.",
+   "pt": "Quer saber? Esquece. Não quero correr o risco de o \"velho Doutor\" não dar conta."
+  },
+  {
+   "i": 197,
+   "n": 297,
+   "som": "",
+   "en": "Aieeeeeeeeeee!",
+   "pt": "Aiiiiiiiiiiii!"
+  },
+  {
+   "i": 198,
+   "n": 298,
+   "som": "",
+   "en": "Wait 2 Seconds.",
+   "pt": "Esperar 2 segundos."
+  },
+  {
+   "i": 199,
+   "n": 299,
+   "som": "",
+   "en": "Uh-oh.",
+   "pt": "Ih."
+  },
+  {
+   "i": 200,
+   "n": 300,
+   "som": "",
+   "en": "Player explodes in gruesome death animation.",
+   "pt": "O jogador explode numa animação de morte medonha."
+  },
+  {
+   "i": 201,
+   "n": 301,
+   "som": "",
+   "en": "Wait 2 Seconds.",
+   "pt": "Esperar 2 segundos."
+  },
+  {
+   "i": 202,
+   "n": 302,
+   "som": "",
+   "en": "Looks like the ol' Doctor wasn't up to it, after all...",
+   "pt": "Pelo jeito o velho Doutor não deu conta, no fim das contas..."
+  },
+  {
+   "i": 203,
+   "n": 303,
+   "som": "",
+   "en": "Wait 2 Seconds",
+   "pt": "Esperar 2 segundos"
+  },
+  {
+   "i": 204,
+   "n": 304,
+   "som": "",
+   "en": "Nice boots on this one, though. Maybe I can sell them...",
+   "pt": "Mas que botas bacanas. Talvez eu consiga vender..."
+  },
+  {
+   "i": 205,
+   "n": 305,
+   "som": "",
+   "en": "Goto Death Screen",
+   "pt": "Ir para a tela de morte"
+  },
+  {
+   "i": 206,
+   "n": 306,
+   "som": "",
+   "en": "Well...that sounds fair.",
+   "pt": "Bom... parece justo."
+  },
+  {
+   "i": 207,
+   "n": 307,
+   "som": "",
+   "en": "All right, let me just bolt you into the ol' Doctor here...hope the anesthesia reservoir ain't clogged again...maybe you better bite down on this piece of brahmin hide just in case.",
+   "pt": "Certo, deixa eu te aparafusar no velho Doutor aqui... tomara que o reservatório de anestesia não esteja entupido de novo... é melhor morder este pedaço de couro de brahmin, por via das dúvidas."
+  },
+  {
+   "i": 208,
+   "n": 308,
+   "som": "",
+   "en": "Fade out for 3 Seconds",
+   "pt": "Escurecer por 3 segundos"
+  },
+  {
+   "i": 209,
+   "n": 309,
+   "som": "",
+   "en": "Well, they're in, I guess. Uh, about the swelling and soreness, I'm pretty sure that both are just temporary side effects. Oh, that stabbing sensation you feel when you move your arms and legs should fade in a few weeks.",
+   "pt": "Bom, estão no lugar, eu acho. Ãhn, sobre o inchaço e a dor, tenho quase certeza de que os dois são só efeitos colaterais temporários. Ah, essa sensação de facada quando você mexe os braços e as pernas deve sumir em algumas semanas."
+  },
+  {
+   "i": 210,
+   "n": 310,
+   "som": "",
+   "en": "Can you hear me? Whew. I didn't think there was any room left for those impact plates, but I was able to pry a lot of muscle tissue and cartilage out of the way. They're in a jar over there, if you want a souvenir.",
+   "pt": "Está me ouvindo? Ufa. Achei que não ia sobrar espaço pras placas de impacto, mas consegui afastar um bocado de músculo e cartilagem. Estão num pote ali, se você quiser uma lembrancinha."
+  },
+  {
+   "i": 211,
+   "n": 311,
+   "som": "",
+   "en": "Mercy...that was trial and error surgery if I ever saw it. I ended up having to amputate some of your nerve endings...that's the burning and itching sensation you're feeling right now. It'll probably fade in a few weeks.",
+   "pt": "Misericórdia... nunca vi uma cirurgia tão na base da tentativa e erro. Acabei tendo que amputar umas terminações nervosas suas... é essa queimação e coceira que você está sentindo agora. Deve passar em algumas semanas."
+  },
+  {
+   "i": 212,
+   "n": 312,
+   "som": "",
+   "en": "I hope to heaven you can hear me right now. Look, when you regain feeling in your extremities, you'll feel an incredible itching sensation all over. Don't scratch! If you do, those pus-crusts over the drainage incisions'll burst and leave scars. Give 'em a few weeks to heal, okay?",
+   "pt": "Peço aos céus que você esteja me ouvindo. Olha, quando recuperar a sensibilidade nos braços e pernas, vai sentir uma coceira incrível pelo corpo todo. Não coce! Se coçar, as crostas de pus sobre as incisões de drenagem vão estourar e deixar cicatriz. Dê umas semanas pra sarar, tá?"
+  },
+  {
+   "i": 213,
+   "n": 313,
+   "som": "",
+   "en": "Fanks. Kuh uh ast yew sum mewr kesstions?",
+   "pt": "Valeu. Pussu fazer mais umas pregunta?"
+  },
+  {
+   "i": 214,
+   "n": 314,
+   "som": "",
+   "en": "Fanks, Adrew. Bye.",
+   "pt": "Valeu, Adrew. Tchau."
+  },
+  {
+   "i": 215,
+   "n": 315,
+   "som": "",
+   "en": "Well...all right. That sounds fair.",
+   "pt": "Bom... tá bom. Parece justo."
+  },
+  {
+   "i": 216,
+   "n": 316,
+   "som": "",
+   "en": "Let's get to it, then. I'll just hook up the ol' Doctor here...let me tighten the braces and secure the clamps...",
+   "pt": "Então vamos lá. Vou ligar o velho Doutor aqui... deixa eu apertar as correias e prender as presilhas..."
+  },
+  {
+   "i": 217,
+   "n": 317,
+   "som": "",
+   "en": "Fade out for 3 Seconds",
+   "pt": "Escurecer por 3 segundos"
+  },
+  {
+   "i": 218,
+   "n": 318,
+   "som": "",
+   "en": "Hmmph. Looks like the ol' Doctor's being stubborn again. Piece of junk...still, I was glad I was able to pop the clamps before it started the exploratory surgery routine. Maybe it'll work better next time.",
+   "pt": "Hmmpf. Pelo jeito o velho Doutor está de birra de novo. Tralha velha... pelo menos consegui soltar as presilhas antes de ele começar a rotina de cirurgia exploratória. Quem sabe funcione melhor da próxima vez."
+  },
+  {
+   "i": 219,
+   "n": 319,
+   "som": "",
+   "en": "Wha...? I want my money back!",
+   "pt": "Quê...? Quero o meu dinheiro de volta!"
+  },
+  {
+   "i": 220,
+   "n": 320,
+   "som": "",
+   "en": "Oh, well, I hope so. Look, I needed something else...",
+   "pt": "Ah, bom, tomara. Olha, eu precisava de outra coisa..."
+  },
+  {
+   "i": 221,
+   "n": 321,
+   "som": "",
+   "en": "Yeah, maybe. I'm leaving.",
+   "pt": "É, talvez. Vou embora."
+  },
+  {
+   "i": 222,
+   "n": 322,
+   "som": "",
+   "en": "Sorry, no guarantees, no refunds. You take your chances. If you got a problem with it, take it up with the guards.",
+   "pt": "Lamento, sem garantias, sem reembolso. É por sua conta e risco. Se não gostou, reclame com os guardas."
+  },
+  {
+   "i": 223,
+   "n": 323,
+   "som": "",
+   "en": "Give me my money back right now, or I'll put you in the \"ol' Doctor.\"",
+   "pt": "Devolva o meu dinheiro agora mesmo, ou eu te enfio no \"velho Doutor\"."
+  },
+  {
+   "i": 224,
+   "n": 324,
+   "som": "",
+   "en": "Forget it then. I needed something else...",
+   "pt": "Então esquece. Eu precisava de outra coisa..."
+  },
+  {
+   "i": 225,
+   "n": 325,
+   "som": "",
+   "en": "Whatever. I'm leaving.",
+   "pt": "Tanto faz. Vou embora."
+  },
+  {
+   "i": 226,
+   "n": 326,
+   "som": "",
+   "en": "Well, I can try. No guarantees with the ol' Doctor in the back room, of course. It's gonna cost you...and there's no telling if the operation'll take. Might grow back.",
+   "pt": "Bom, posso tentar. Sem garantias com o velho Doutor lá na sala dos fundos, é claro. Vai te custar... e não dá pra saber se a operação vai pegar. Pode crescer de novo."
+  },
+  {
+   "i": 227,
+   "n": 327,
+   "som": "",
+   "en": "I don't care. I want it off before it grows into a new me.",
+   "pt": "Não me importa. Quero isso fora antes que cresça e vire outro eu."
+  },
+  {
+   "i": 228,
+   "n": 328,
+   "som": "",
+   "en": "Never mind then. I had some other questions...",
+   "pt": "Então deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 229,
+   "n": 329,
+   "som": "",
+   "en": "Forget it, then. Maybe I'll be back.",
+   "pt": "Então esquece. Talvez eu volte."
+  },
+  {
+   "i": 230,
+   "n": 330,
+   "som": "",
+   "en": "Hmmmmm. Five hundred, and we'll call it a deal. I'm not authorized to perform amputations with the Auto-Doc, and it'll be my job if they find out.",
+   "pt": "Hmmmmm. Quinhentos e negócio fechado. Não tenho autorização pra fazer amputação com o Autodoc, e perco o emprego se descobrirem."
+  },
+  {
+   "i": 231,
+   "n": 331,
+   "som": "",
+   "en": "Fine. Five hundred. Now get the damn thing off.",
+   "pt": "Beleza. Quinhentos. Agora tira essa porcaria."
+  },
+  {
+   "i": 232,
+   "n": 332,
+   "som": "",
+   "en": "That's a little steep. How about $300?",
+   "pt": "Está meio salgado. Que tal $300?"
+  },
+  {
+   "i": 233,
+   "n": 333,
+   "som": "",
+   "en": "Never mind then. I had some other questions...",
+   "pt": "Então deixa pra lá. Eu tinha outras perguntas..."
+  },
+  {
+   "i": 234,
+   "n": 334,
+   "som": "",
+   "en": "Forget it, then. Maybe I'll be back.",
+   "pt": "Então esquece. Talvez eu volte."
+  },
+  {
+   "i": 235,
+   "n": 335,
+   "som": "",
+   "en": "Forget it. I don't have that kind of cash right now. I may be back.",
+   "pt": "Esquece. Não tenho essa grana agora. Talvez eu volte."
+  },
+  {
+   "i": 236,
+   "n": 336,
+   "som": "",
+   "en": "Well...all right. That sounds fair.",
+   "pt": "Bom... tá bom. Parece justo."
+  },
+  {
+   "i": 237,
+   "n": 337,
+   "som": "",
+   "en": "Let's get to it, then. I'll just hook up the ol' Doctor here...have 'em lay down, and I'll tighten the braces and secure the clamps...",
+   "pt": "Então vamos lá. Vou ligar o velho Doutor aqui... manda eles deitarem, que eu aperto as correias e prendo as presilhas..."
+  },
+  {
+   "i": 238,
+   "n": 338,
+   "som": "",
+   "en": "Fade out for 3 Seconds",
+   "pt": "Escurecer por 3 segundos"
+  },
+  {
+   "i": 239,
+   "n": 339,
+   "som": "",
+   "en": "That little friend of yours should be gone now. I hope. It's hard to squeeze out all of that mutated pus out of the bone marrow. Anyway, here you go.",
+   "pt": "Aquele seu amiguinho já deve ter ido embora. Espero. É difícil espremer todo aquele pus mutante da medula óssea. Enfim, aqui está."
+  },
+  {
+   "i": 240,
+   "n": 340,
+   "som": "",
+   "en": "Glad that's taken care of then. Say, there was another thing I needed...",
+   "pt": "Que bom que isso está resolvido. Olha, eu precisava de mais uma coisa..."
+  },
+  {
+   "i": 241,
+   "n": 341,
+   "som": "",
+   "en": "It better not grow back this time. I mean it.",
+   "pt": "É melhor que não cresça de novo desta vez. É sério."
+  },
+  {
+   "i": 242,
+   "n": 342,
+   "som": "",
+   "en": "Much appreciated. I may be back.",
+   "pt": "Valeu demais. Talvez eu volte."
+  },
+  {
+   "i": 243,
+   "n": 343,
+   "som": "",
+   "en": "You have gained +2 Max HP.",
+   "pt": "Você ganhou +2 de PV máximo."
+  },
+  {
+   "i": 244,
+   "n": 344,
+   "som": "",
+   "en": "You have gained +4 Max HP.",
+   "pt": "Você ganhou +4 de PV máximo."
+  },
+  {
+   "i": 245,
+   "n": 345,
+   "som": "",
+   "en": "You have lost -2 Max HP.",
+   "pt": "Você perdeu -2 de PV máximo."
+  },
+  {
+   "i": 246,
+   "n": 346,
+   "som": "",
+   "en": "Uh, well, okay...but I warned you last time that it might not be safe.",
+   "pt": "Ãhn, bom, tá... mas eu avisei da última vez que podia não ser seguro."
+  },
+  {
+   "i": 247,
+   "n": 347,
+   "som": "",
+   "en": " bucks for the whole lot of you, and we'll call it even. The procedure won't work on your robot brain, buddy. What do you say?",
+   "pt": " pratas pela turma toda, e fica por isso mesmo. O procedimento não vai funcionar no seu cérebro de robô. Que me diz?"
+  },
+  {
+   "i": 248,
+   "n": 348,
+   "som": "",
+   "en": "Cool! I've always wanted to look like Kryten! Here's the cash and the combat armor.",
+   "pt": "Massa! Sempre quis ficar igual ao Kryten! Aqui está a grana e a Armadura de Combate."
+  },
+  {
+   "i": 249,
+   "n": 349,
+   "som": "",
+   "en": "All right.  Here we go.",
+   "pt": "Tudo bem.  Lá vamos nós."
+  }
+ ]
+}

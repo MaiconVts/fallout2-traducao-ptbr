@@ -1,0 +1,775 @@
+{
+ "arquivo": "DIALOG/KCSAJAG.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a short, swarthy man smiling at you.",
+   "pt": "Você vê um homem baixinho e moreno sorrindo pra você."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Sajag, the owner and barman of the Golden Gecko.",
+   "pt": "Você vê Sajag, dono e taverneiro do Golden Gecko."
+  },
+  {
+   "i": 2,
+   "n": 110,
+   "som": "",
+   "en": "Hello there, stranger. Welcome to the Golden Gecko Tavern, Hotel, and Trading Post. I’m Sajag;\r\n I run the place. What can I get for you?",
+   "pt": "Olá, visitante. Boas-vindas ao Golden Gecko: taverna, hotel e posto de troca. Sou o Sajag; eu toco o lugar. O que vai ser?"
+  },
+  {
+   "i": 3,
+   "n": 111,
+   "som": "",
+   "en": "Oh eh oh?",
+   "pt": "Ô é ô?"
+  },
+  {
+   "i": 4,
+   "n": 112,
+   "som": "",
+   "en": "Grink! (point at glass)",
+   "pt": "Grinc! (aponta pro copo)"
+  },
+  {
+   "i": 5,
+   "n": 113,
+   "som": "",
+   "en": "I’ll have a drink.",
+   "pt": "Vou querer uma bebida."
+  },
+  {
+   "i": 6,
+   "n": 114,
+   "som": "",
+   "en": "I’d like to buy a round of drinks for the whole bar, to introduce myself.",
+   "pt": "Quero pagar uma rodada pro bar inteiro, pra me apresentar."
+  },
+  {
+   "i": 7,
+   "n": 115,
+   "som": "",
+   "en": "I’d like to trade.",
+   "pt": "Quero negociar."
+  },
+  {
+   "i": 8,
+   "n": 116,
+   "som": "",
+   "en": "I’d like a room for the night.",
+   "pt": "Quero um quarto pra passar a noite."
+  },
+  {
+   "i": 9,
+   "n": 120,
+   "som": "",
+   "en": "Well, if it’s not another dang idiot. Just like Torr. Get the hell out of my bar.",
+   "pt": "Ora, se não é mais uma anta. Igual o Torr. Some do meu bar."
+  },
+  {
+   "i": 10,
+   "n": 130,
+   "som": "",
+   "en": "You’re our kind of people. You came to the right tavern to spend your money. What can I do for\r\n you, pal?",
+   "pt": "Você é dos nossos. Veio na taverna certa pra gastar o seu dinheiro. O que posso fazer por você, camarada?"
+  },
+  {
+   "i": 11,
+   "n": 131,
+   "som": "",
+   "en": "You don’t seem to be too popular in this part of town. Well, maybe the jury’s still out on you.\r\n How can I help you?",
+   "pt": "Parece que você não é muito popular nesse pedaço da cidade. Bom, talvez o júri ainda não tenha decidido. Em que posso ajudar?"
+  },
+  {
+   "i": 12,
+   "n": 132,
+   "som": "",
+   "en": "I need some beer.",
+   "pt": "Preciso de cerveja."
+  },
+  {
+   "i": 13,
+   "n": 133,
+   "som": "",
+   "en": "I would like to buy a round of drinks for everyone in the bar.",
+   "pt": "Quero pagar uma rodada pra todo mundo no bar."
+  },
+  {
+   "i": 14,
+   "n": 134,
+   "som": "",
+   "en": "I’d like to trade.",
+   "pt": "Quero negociar."
+  },
+  {
+   "i": 15,
+   "n": 135,
+   "som": "",
+   "en": "I’d like a room for the night.",
+   "pt": "Quero um quarto pra passar a noite."
+  },
+  {
+   "i": 16,
+   "n": 136,
+   "som": "",
+   "en": "Thanks for your help. Goodbye.",
+   "pt": "Valeu pela ajuda. Adeus."
+  },
+  {
+   "i": 17,
+   "n": 137,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 18,
+   "n": 140,
+   "som": "",
+   "en": "One tall mug of Golden Gecko Piss coming up. Only $5 for the best beer north of Redding.",
+   "pt": "Saindo uma canecona de Mijo de Lagartixa Dourada. Só $5 pela melhor cerveja ao norte de Redding."
+  },
+  {
+   "i": 19,
+   "n": 141,
+   "som": "",
+   "en": "You poured me a mug of piss!?!",
+   "pt": "Você me serviu uma caneca de mijo!?!"
+  },
+  {
+   "i": 20,
+   "n": 142,
+   "som": "",
+   "en": "Thanks for the beer. I need some information though.",
+   "pt": "Valeu pela cerveja. Mas preciso de uma informação."
+  },
+  {
+   "i": 21,
+   "n": 143,
+   "som": "",
+   "en": "Thanks. That’s all I need for now. Goodbye.",
+   "pt": "Valeu. Por agora é só. Adeus."
+  },
+  {
+   "i": 22,
+   "n": 150,
+   "som": "",
+   "en": "A round of piss for the whole bar then! Huzzah! That’ll be $30. (Big smile)",
+   "pt": "Uma rodada de mijo pro bar inteiro, então! Viva! São $30. (Sorrisão)"
+  },
+  {
+   "i": 23,
+   "n": 151,
+   "som": "",
+   "en": "Everyone in here is drinking lizard piss!?!",
+   "pt": "Todo mundo aqui está bebendo mijo de lagartixa!?!"
+  },
+  {
+   "i": 24,
+   "n": 152,
+   "som": "",
+   "en": "Hope everyone enjoys the beer. Sajag, I need some information.",
+   "pt": "Espero que todo mundo aproveite a cerveja. Sajag, preciso de uma informação."
+  },
+  {
+   "i": 25,
+   "n": 153,
+   "som": "",
+   "en": "Enjoy your piss, everyone. Goodbye.",
+   "pt": "Aproveitem o mijo, pessoal. Adeus."
+  },
+  {
+   "i": 26,
+   "n": 160,
+   "som": "",
+   "en": "Looks as though you don’t have enough money for that right now. Sorry, friend. No credit here.\r\n (smiles)",
+   "pt": "Pelo jeito você não tem dinheiro pra isso agora. Foi mal, camarada. Aqui não tem fiado. (sorri)"
+  },
+  {
+   "i": 27,
+   "n": 161,
+   "som": "",
+   "en": "Just like one of your kind to try and get something for nothing. No money, no service; now get\r\n out.",
+   "pt": "Bem típico da sua laia querer levar alguma coisa de graça. Sem dinheiro, sem serviço; agora fora."
+  },
+  {
+   "i": 28,
+   "n": 170,
+   "som": "",
+   "en": "Relax, pal; it’s just what we call the beer here. (chuckles) This is the Golden Gecko, remember?",
+   "pt": "Calma, camarada; é só o nome que a gente dá pra cerveja aqui. (dá uma risadinha) Aqui é o Golden Gecko, a Lagartixa Dourada, lembra?"
+  },
+  {
+   "i": 29,
+   "n": 171,
+   "som": "",
+   "en": "It’s just beer. Golden Gecko, Gecko Piss? Are you slow or what? (shakes his head) Tribals,\r\n sheesh.",
+   "pt": "É só cerveja. Lagartixa Dourada, Mijo de Lagartixa? Tá devagar das ideias? (balança a cabeça) Esses tribais, vou te contar."
+  },
+  {
+   "i": 30,
+   "n": 172,
+   "som": "",
+   "en": "Oh. Heh, heh; well, back at Arroyo we actually...Uh, never mind.",
+   "pt": "Ah. He, he; é que lá em Arroyo a gente até... Ahn, deixa pra lá."
+  },
+  {
+   "i": 31,
+   "n": 173,
+   "som": "",
+   "en": "Oh, I get it. Well, aren’t you folks clever.",
+   "pt": "Ah, entendi. Nossa, como vocês são espertos."
+  },
+  {
+   "i": 32,
+   "n": 174,
+   "som": "",
+   "en": "I’m not drinking piss! I don’t care where it’s being served or what you call it!",
+   "pt": "Não vou beber mijo! Não quero saber onde servem nem que nome dão!"
+  },
+  {
+   "i": 33,
+   "n": 180,
+   "som": "",
+   "en": "Well, now that we’ve got first things first out of the way...how can I help you? (smiles)",
+   "pt": "Bom, agora que o mais importante está resolvido... em que posso ajudar? (sorri)"
+  },
+  {
+   "i": 34,
+   "n": 181,
+   "som": "",
+   "en": "Nice of you to drink with us lowlifes. (snickers) Just what do you want anyway?",
+   "pt": "Que gentileza beber com a gente, a ralé. (ri baixinho) Mas o que você quer, afinal?"
+  },
+  {
+   "i": 35,
+   "n": 182,
+   "som": "",
+   "en": "I think I’ll have another drink.",
+   "pt": "Acho que vou tomar mais uma."
+  },
+  {
+   "i": 36,
+   "n": 183,
+   "som": "",
+   "en": "I’d like to buy a round of drinks for all my new friends here.",
+   "pt": "Quero pagar uma rodada pra todo mundo que virou amizade minha aqui."
+  },
+  {
+   "i": 37,
+   "n": 184,
+   "som": "",
+   "en": "I have some questions for you.",
+   "pt": "Tenho umas perguntas para você."
+  },
+  {
+   "i": 38,
+   "n": 185,
+   "som": "",
+   "en": "I think that’s all I need for now, thanks.",
+   "pt": "Acho que é só isso por agora, valeu."
+  },
+  {
+   "i": 39,
+   "n": 190,
+   "som": "",
+   "en": "Well information’s what it’s all about, pal. What do you want to know about?",
+   "pt": "Bom, informação é o que há, camarada. Você quer saber de quê?"
+  },
+  {
+   "i": 40,
+   "n": 191,
+   "som": "",
+   "en": "Yeah? What the heck do you want to know about?",
+   "pt": "É? E que diabo você quer saber?"
+  },
+  {
+   "i": 41,
+   "n": 192,
+   "som": "",
+   "en": "Are there any other settlements nearby?",
+   "pt": "Tem outros povoados por perto?"
+  },
+  {
+   "i": 42,
+   "n": 193,
+   "som": "",
+   "en": "Are there any traders here in Klamath?",
+   "pt": "Tem algum comerciante aqui em Klamath?"
+  },
+  {
+   "i": 43,
+   "n": 194,
+   "som": "",
+   "en": "Anything unusual going on here in Klamath?",
+   "pt": "Tem alguma coisa fora do comum acontecendo aqui em Klamath?"
+  },
+  {
+   "i": 44,
+   "n": 195,
+   "som": "",
+   "en": "I’m looking for a job. Any leads?",
+   "pt": "Estou procurando trabalho. Alguma dica?"
+  },
+  {
+   "i": 45,
+   "n": 196,
+   "som": "",
+   "en": "Where can I get healing supplies?",
+   "pt": "Onde consigo material de cura?"
+  },
+  {
+   "i": 46,
+   "n": 197,
+   "som": "",
+   "en": "I’m looking for something called a Garden of Eden Creation Kit. Know where I might find such a\r\n thing?",
+   "pt": "Estou procurando uma coisa chamada Gerador do Éden Contido em Kit. Sabe onde posso achar isso?"
+  },
+  {
+   "i": 47,
+   "n": 198,
+   "som": "",
+   "en": "That’s all I need to know for now. But there’s something else I need.",
+   "pt": "Por agora é tudo que preciso saber. Mas preciso de outra coisa."
+  },
+  {
+   "i": 48,
+   "n": 199,
+   "som": "",
+   "en": "I guess, that’s enough info for now.",
+   "pt": "Acho que já é informação suficiente por agora."
+  },
+  {
+   "i": 49,
+   "n": 210,
+   "som": "",
+   "en": "Hey there, friend. A little bird told me that you know where old Whiskey Bob has his still. I\r\n sure would like to know where that is.",
+   "pt": "Opa, camarada. Um passarinho me contou que você sabe onde o velho Whiskey Bob esconde o alambique. Eu queria muito saber onde fica."
+  },
+  {
+   "i": 50,
+   "n": 211,
+   "som": "",
+   "en": "You’re mistaken. I’ve never met anyone named Whiskey.",
+   "pt": "Você se enganou. Nunca conheci ninguém chamado Whiskey."
+  },
+  {
+   "i": 51,
+   "n": 212,
+   "som": "",
+   "en": "I don’t think I want to tell you that.",
+   "pt": "Acho que não quero te contar isso."
+  },
+  {
+   "i": 52,
+   "n": 213,
+   "som": "",
+   "en": "Why do you want to know where that is?",
+   "pt": "Por que você quer saber onde fica?"
+  },
+  {
+   "i": 53,
+   "n": 214,
+   "som": "",
+   "en": "I might know that. What’s it worth to you?",
+   "pt": "Pode ser que eu saiba. Quanto vale pra você?"
+  },
+  {
+   "i": 54,
+   "n": 215,
+   "som": "",
+   "en": "Can’t stand a little competition, huh?",
+   "pt": "Não aguenta uma concorrenciazinha, é?"
+  },
+  {
+   "i": 55,
+   "n": 220,
+   "som": "",
+   "en": "Forget I mentioned it then. Not a big thing. (smiles)",
+   "pt": "Então esquece que falei. Não é nada de mais. (sorri)"
+  },
+  {
+   "i": 56,
+   "n": 230,
+   "som": "",
+   "en": "Well, Bob’s getting in the way of certain business partners. I don’t mind the competition.\r\n (grins) But they sure do. I’ll pay $50 to a smart cookie that can tell me where the still is. No other\r\n action required. (smiles)",
+   "pt": "Bom, o Bob está atrapalhando uns parceiros de negócio meus. Eu não ligo pra concorrência. (arreganha um sorriso) Mas eles ligam, e como. Pago $50 pra quem for esperto e me disser onde fica o alambique. Não precisa fazer mais nada. (sorri)"
+  },
+  {
+   "i": 57,
+   "n": 231,
+   "som": "",
+   "en": "The story is that Bob’s homemade hootch is making people sick. I’ll pay $50 just to know where\r\n the still is, and then we can get the town council to shut him down. (smiles warmly)",
+   "pt": "A história é que o goró caseiro do Bob está deixando o povo doente. Pago $50 só pra saber onde fica o alambique, e aí a gente manda o conselho da cidade fechar o negócio dele. (sorri, caloroso)"
+  },
+  {
+   "i": 58,
+   "n": 232,
+   "som": "",
+   "en": "$50 is a good price -- especially when I don’t need to do anything myself to get it.\r\n (you give directions to the still)",
+   "pt": "$50 é um bom preço -- ainda mais quando não preciso fazer nada pra ganhar. (você explica o caminho até o alambique)"
+  },
+  {
+   "i": 59,
+   "n": 233,
+   "som": "",
+   "en": "I don’t think I should tell you where the still is.",
+   "pt": "Acho que não devo te contar onde fica o alambique."
+  },
+  {
+   "i": 60,
+   "n": 234,
+   "som": "",
+   "en": "I just don’t think Bob’s whiskey is making people sick.",
+   "pt": "Só não acredito que o uísque do Bob esteja deixando alguém doente."
+  },
+  {
+   "i": 61,
+   "n": 235,
+   "som": "",
+   "en": "I’ll tell you where it is for $50. But, I want to hear more about your business partners.\r\n (you give directions to the still)",
+   "pt": "Te conto onde fica por $50. Mas quero saber mais sobre esses seus parceiros de negócio. (você explica o caminho até o alambique)"
+  },
+  {
+   "i": 62,
+   "n": 240,
+   "som": "",
+   "en": "Thanks for the information, friend. I’ll make sure it’s put to good use. (smiles) Here’s your\r\n $50 and a piss on the house, too. Anything else I can help you with?",
+   "pt": "Valeu pela informação, camarada. Vou fazer bom uso dela. (sorri) Aqui estão os seus $50, e um mijo por conta da casa. Posso ajudar em mais alguma coisa?"
+  },
+  {
+   "i": 63,
+   "n": 241,
+   "som": "",
+   "en": "I think I’d like to have a nice piss to celebrate.",
+   "pt": "Acho que quero tomar um bom mijo pra comemorar."
+  },
+  {
+   "i": 64,
+   "n": 242,
+   "som": "",
+   "en": "How about a piss for all of my friends here?",
+   "pt": "Que tal um mijo pra todo mundo que é da minha turma aqui?"
+  },
+  {
+   "i": 65,
+   "n": 243,
+   "som": "",
+   "en": "I have some questions that I’d like to ask you.",
+   "pt": "Tenho umas perguntas que queria te fazer."
+  },
+  {
+   "i": 66,
+   "n": 244,
+   "som": "",
+   "en": "That’s all I need for now. Goodbye.",
+   "pt": "Por agora é só. Adeus."
+  },
+  {
+   "i": 67,
+   "n": 250,
+   "som": "",
+   "en": "Well, let’s just say that I have connections with some important people south of here -- in the\r\n Den.",
+   "pt": "Bom, digamos que tenho contato com umas pessoas importantes ao sul daqui -- no Den."
+  },
+  {
+   "i": 68,
+   "n": 251,
+   "som": "",
+   "en": "Well, I’ll keep that in mind. Thanks for the money.",
+   "pt": "Bom, vou lembrar disso. Valeu pelo dinheiro."
+  },
+  {
+   "i": 69,
+   "n": 260,
+   "som": "",
+   "en": "I’ve got all kinds of things right here, kid: healing supplies, booze, all kinds of stuff. I've\r\n got special sources, ya' might say. Always willing to look at a good gecko pelt, too.",
+   "pt": "Tenho de tudo aqui, criança: material de cura, goró, tudo quanto é coisa. Tenho fontes especiais, por assim dizer. E estou sempre a fim de ver um bom couro de lagartixa."
+  },
+  {
+   "i": 70,
+   "n": 261,
+   "som": "",
+   "en": "Let me see what you’ve got.",
+   "pt": "Deixa eu ver o que você tem."
+  },
+  {
+   "i": 71,
+   "n": 262,
+   "som": "",
+   "en": "I guess I don’t need anything right now. But I do have some questions.",
+   "pt": "Acho que não preciso de nada agora. Mas tenho umas perguntas."
+  },
+  {
+   "i": 72,
+   "n": 263,
+   "som": "",
+   "en": "Special sources? Then you should be able to give me a really good price.",
+   "pt": "Fontes especiais? Então você deve conseguir me fazer um preço ótimo."
+  },
+  {
+   "i": 73,
+   "n": 270,
+   "som": "",
+   "en": "Always plenty of rooms here for our friends. Only going to cost you $20 for eight hours of safe\r\n and comfortable shut-eye. A whole room to yourself. Have a party.",
+   "pt": "Sempre tem quarto de sobra pra quem é dos nossos. Só $20 por oito horas de sono seguro e confortável. Um quarto inteirinho só seu. Faça a festa."
+  },
+  {
+   "i": 74,
+   "n": 271,
+   "som": "",
+   "en": "We don’t have any rooms here, pal. Sorry, full up.",
+   "pt": "Aqui não temos quarto, camarada. Foi mal, está lotado."
+  },
+  {
+   "i": 75,
+   "n": 272,
+   "som": "",
+   "en": "$20 sounds like a fair price to me. I’ll take it.",
+   "pt": "$20 me parece um preço justo. Fechado."
+  },
+  {
+   "i": 76,
+   "n": 273,
+   "som": "",
+   "en": "I don’t think I’ll take you up on that offer just now, Sajag. What about something else?",
+   "pt": "Acho que não vou aceitar essa oferta agora, Sajag. Que tal outra coisa?"
+  },
+  {
+   "i": 77,
+   "n": 280,
+   "som": "",
+   "en": "Hey pal, thanks for the information. My friends down in the Den aren’t worried about any\r\n competition anymore. (evil grin)",
+   "pt": "E aí, camarada, valeu pela informação. Meus amigos lá no Den não estão mais preocupados com concorrência nenhuma. (sorriso maldoso)"
+  },
+  {
+   "i": 78,
+   "n": 281,
+   "som": "",
+   "en": "Thanks for the information, friend. The town council, um, voted, to shut down Whiskey Bob’s\r\n still. He won’t be poisoning anyone else for a while. (sincere looking smile)",
+   "pt": "Valeu pela informação, camarada. O conselho da cidade, hum, votou por fechar o alambique do Whiskey Bob. Ele não vai envenenar mais ninguém por um tempo. (sorriso de aparência sincera)"
+  },
+  {
+   "i": 79,
+   "n": 282,
+   "som": "",
+   "en": "I’m glad that I was able to help; of course, the $50 didn’t hurt, either.",
+   "pt": "Que bom que pude ajudar; claro que os $50 também não fizeram mal."
+  },
+  {
+   "i": 80,
+   "n": 283,
+   "som": "",
+   "en": "Well, I’m sure I’ll sleep easier knowing that Klamath is safe from Bob’s hooch.",
+   "pt": "Bom, com certeza vou dormir mais em paz sabendo que Klamath está a salvo do goró do Bob."
+  },
+  {
+   "i": 81,
+   "n": 284,
+   "som": "",
+   "en": "No skin off my back, pal.",
+   "pt": "Pra mim não faz diferença, camarada."
+  },
+  {
+   "i": 82,
+   "n": 290,
+   "som": "",
+   "en": "Well, let’s see. All sorts of things going on in town lately. (counts on his fingers) There’s\r\n brahmin-mutilating bugmen, rodents of unusual size, a walking spirit, and a missing hunter. Klamath’s\r\n become a real hot spot lately.",
+   "pt": "Bom, vejamos. Tem muita coisa acontecendo na cidade ultimamente. (conta nos dedos) Tem homem-inseto mutilando brahmin, roedores de tamanho incomum, um espírito andante e um caçador sumido. Klamath anda bem agitada."
+  },
+  {
+   "i": 83,
+   "n": 291,
+   "som": "",
+   "en": "Tell me about the brahmin-mutilating bugmen, please.",
+   "pt": "Me fale dos homens-inseto que mutilam brahmin, por favor."
+  },
+  {
+   "i": 84,
+   "n": 292,
+   "som": "",
+   "en": "Tell me about the RUS's, please.",
+   "pt": "Me fale dos RTIs, por favor."
+  },
+  {
+   "i": 85,
+   "n": 293,
+   "som": "",
+   "en": "Tell me about the walking spirit, please.",
+   "pt": "Me fale do espírito andante, por favor."
+  },
+  {
+   "i": 86,
+   "n": 294,
+   "som": "",
+   "en": "I’m not surprised that a hunter’s gone missing with all this excitement, but tell me about him,\r\n too.",
+   "pt": "Não me espanta um caçador sumir com toda essa agitação, mas me fale dele também."
+  },
+  {
+   "i": 87,
+   "n": 295,
+   "som": "",
+   "en": "I’d like to ask about other things.",
+   "pt": "Queria perguntar sobre outras coisas."
+  },
+  {
+   "i": 88,
+   "n": 296,
+   "som": "",
+   "en": "I don’t want to know about anything else.",
+   "pt": "Não quero saber de mais nada."
+  },
+  {
+   "i": 89,
+   "n": 300,
+   "som": "",
+   "en": "Well, the Dunton brothers are always looking for someone to do their dirty work for them. And\r\n for that matter, Torr, the Buckner boy, is scared to go tend the brahmin at night on account of the\r\n bugmen.",
+   "pt": "Bom, os irmãos Dunton estão sempre atrás de alguém pra fazer o serviço sujo deles. E, aliás, o Torr, o menino dos Buckner, tem medo de cuidar dos brahmin à noite por causa dos homens-inseto."
+  },
+  {
+   "i": 90,
+   "n": 301,
+   "som": "",
+   "en": "Thanks; I have another question for you.",
+   "pt": "Valeu; tenho outra pergunta pra você."
+  },
+  {
+   "i": 91,
+   "n": 302,
+   "som": "",
+   "en": "I guess that’s all I need to know. But I do need something else.",
+   "pt": "Acho que é tudo que preciso saber. Mas preciso de outra coisa."
+  },
+  {
+   "i": 92,
+   "n": 303,
+   "som": "",
+   "en": "That’s all I need for now. Goodbye.",
+   "pt": "Por agora é só. Adeus."
+  },
+  {
+   "i": 93,
+   "n": 310,
+   "som": "",
+   "en": "There are a couple of settlements nearby. There are some tribals northwest of us -— but I ‘spose\r\n you know about them. (smiles) Then there’s the Den a few days south of here -- that’s the closest --\r\n and there’s a mining town called Redding quite a ways to the southWest.",
+   "pt": "Tem uns dois povoados por perto. Tem uns tribais a noroeste daqui -- mas imagino que você saiba deles. (sorri) Depois tem o Den, a uns dias ao sul -- é o mais perto -- e uma cidade mineradora chamada Redding, bem longe a sudoeste."
+  },
+  {
+   "i": 94,
+   "n": 320,
+   "som": "",
+   "en": "Not too many traders in town. Just Vic, that I can think of. He’s got a house in the east\r\n part of town. He used to trade prewar stuff at the Den and to tribals. Haven’t seen him for a bit,\r\n though.",
+   "pt": "Não tem muito comerciante na cidade. Só o Vic, que eu lembre. Ele tem uma casa na parte leste da cidade. Vendia coisa de antes da guerra no Den e pros tribais. Mas faz um tempinho que não vejo ele."
+  },
+  {
+   "i": 95,
+   "n": 330,
+   "som": "",
+   "en": "Well, I don't have prices like this for just anybody. It's not easy to get this stuff from the\r\n Den.",
+   "pt": "Bom, não faço esses preços pra qualquer um. Não é fácil conseguir essas coisas do Den."
+  },
+  {
+   "i": 96,
+   "n": 331,
+   "som": "",
+   "en": "I’d like to make you one of my special friends, sweetheart. (grins) It’s not easy to get this\r\n stuff from the Den. Tell you what -— I’ll give you a special price on what I’ve got.",
+   "pt": "Quero que você seja uma das minhas amizades especiais, meu bem. (arreganha um sorriso) Não é fácil conseguir essas coisas do Den. Vou te dizer -- faço um preço especial no que tenho."
+  },
+  {
+   "i": 97,
+   "n": 340,
+   "som": "",
+   "en": "I don’t know what you’re talking about, pal. Do you want to trade or not?",
+   "pt": "Não sei do que você está falando, camarada. Quer negociar ou não?"
+  },
+  {
+   "i": 98,
+   "n": 341,
+   "som": "",
+   "en": "Yeah, sure I want to trade. Sorry for asking.",
+   "pt": "É, claro que quero negociar. Desculpa perguntar."
+  },
+  {
+   "i": 99,
+   "n": 342,
+   "som": "",
+   "en": "I guess I don’t want to trade with you after all.",
+   "pt": "Acho que não quero negociar com você, afinal."
+  },
+  {
+   "i": 100,
+   "n": 343,
+   "som": "",
+   "en": "You’ve got connections to the Den. Come on - I know you can make me a better deal.",
+   "pt": "Você tem contatos no Den. Qual é - sei que dá pra fazer um negócio melhor pra mim."
+  },
+  {
+   "i": 101,
+   "n": 350,
+   "som": "",
+   "en": "Well, they say critters that look like man-sized bugs walking around on two legs are\r\n tearing open brahmin in the middle of the night. Only Torr’s caught a good look at them though. Scary,\r\n huh?",
+   "pt": "Bom, dizem que uns bichos que parecem insetos do tamanho de gente, andando em duas pernas, estão rasgando os brahmin no meio da noite. Mas só o Torr deu uma boa olhada neles. Assustador, né?"
+  },
+  {
+   "i": 102,
+   "n": 360,
+   "som": "",
+   "en": "Some say that there’s a gigantic rat, the size of a Corvega, that rules over all the rats over\r\n in Trapper Town (west of downtown). They say that it lives in an old mine underneath Trapper Town and\r\n that all the other rats bring it any shiny objects that they find. (licks his lips) Mmm, Shiny baubles.",
+   "pt": "Tem quem diga que existe um rato gigantesco, do tamanho de um Corvega, que manda em todos os ratos lá de Trapper Town (a oeste do centro). Dizem que ele vive numa mina velha debaixo de Trapper Town e que os outros ratos levam pra ele tudo que acham de brilhante. (lambe os beiços) Hmm, bugigangas brilhantes."
+  },
+  {
+   "i": 103,
+   "n": 370,
+   "som": "",
+   "en": "Well, west of town there’s a canyon. A few months back there was a bright light coming from there\r\n and then critters started disappearing. Tracks lead into the canyon, but none lead out. Spooky, huh?\r\n Some have heard a weird whining sound echoing off the canyon walls there, too.",
+   "pt": "Bom, a oeste da cidade tem um desfiladeiro. Uns meses atrás saiu uma luz forte de lá, e aí os bichos começaram a sumir. Tem rastro entrando no desfiladeiro, mas nenhum saindo. Sinistro, né? Tem quem tenha ouvido um zumbido esquisito ecoando nas paredes de lá também."
+  },
+  {
+   "i": 104,
+   "n": 380,
+   "som": "",
+   "en": "Well, Smiley was one of the best trappers there ever was. He up and left Mrs. Buckner one day,\r\n and said he was going to find where all the golden geckos come from. Said he’d be rich if he could\r\n find it. But he hasn’t come back -- and that was a while back, too.",
+   "pt": "Bom, o Smiley foi um dos melhores armadilheiros que já existiu. Um dia largou a Sra. Buckner e disse que ia achar de onde vêm as lagartixas douradas. Disse que ia ficar rico se achasse. Mas não voltou -- e já faz um bom tempo."
+  },
+  {
+   "i": 105,
+   "n": 381,
+   "som": "",
+   "en": "That’s incredible. Tell me more local news.",
+   "pt": "Que incrível. Me conta mais novidade daqui."
+  },
+  {
+   "i": 106,
+   "n": 382,
+   "som": "",
+   "en": "That’s all I need to know for now.",
+   "pt": "Por agora é tudo que preciso saber."
+  },
+  {
+   "i": 107,
+   "n": 390,
+   "som": "",
+   "en": "Garden of Eden, huh? Well, Jenny’s the closest I’ve been to the Garden of Eden. Only a few\r\n dollars to create that. (smiles) Sounds nice, but I don’t know where you’d find it. ",
+   "pt": "Jardim do Éden, é? Bom, o mais perto que cheguei do Jardim do Éden foi a Jenny. Só uns trocados pra gerar um. (sorri) Parece uma beleza, mas não sei onde você ia achar. "
+  },
+  {
+   "i": 108,
+   "n": 391,
+   "som": "",
+   "en": "Well, that’s not quite what I was looking for. Let me ask you something else.",
+   "pt": "Bom, não era bem isso que eu estava procurando. Deixa eu perguntar outra coisa."
+  },
+  {
+   "i": 109,
+   "n": 392,
+   "som": "",
+   "en": "That’s all I need to know for now.",
+   "pt": "Por agora é tudo que preciso saber."
+  }
+ ]
+}

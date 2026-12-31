@@ -1,0 +1,170 @@
+# 0. QUICK LOOK [FEMALE]
+{100}{}{Você vê a pesquisadora-chefe, Marjorie Reed.}
+
+# 0. LOOK [FEMALE]
+{150}{}{Você vê uma mulher com ar cansado. Tem a cabeça raspada e usa um jaleco branco.}
+{151}{}{Você vê Marjorie Reed. Ela enche uma seringa, resmungando baixinho.}
+
+# 1. FLOAT (COMPANION = MYRON)
+{200}{}{Oi, Myron.}
+{201}{}{Myron, tem um minuto...?}
+{202}{}{Alguma notícia de quando vão entregar escravos novos, Myron?}
+{203}{}{Myron, esses resultados novos são muito promissores...}
+{204}{}{Myron, um minuto do seu tempo?}
+
+# 2. FLOAT (NORMAL)
+{215}{}{Onde diabos está o Myron...}
+{216}{}{Tragam o Myron aqui em cima. Ele precisa ver isto.}
+{217}{}{Queria que esses escravos calassem a boca...}
+{218}{}{Onde foi que deixei aquela seringa...}
+{219}{}{Alguém viu o Nº 31? Estava aqui agorinha.}
+{220}{}{Mande os escravos trazerem mais do Jet Beta.}
+{221}{}{Os resultados do Jet Beta são muito promissores, mas...}
+{222}{}{O "barato" dura de 15 min a uma hora... calcular uma dose/hora... hmmmmnnn.}
+{223}{}{O Nº 12 continua tendo sangramento nasal...}
+{224}{}{É a quinta vez que o Nº 12 tem convulsão... aumentem a dose, vejam o que acontece...}
+{225}{}{Bom, que TIPO de alucinação ele estava tendo?}
+{226}{}{Meça o batimento cardíaco daquele. Se ainda estiver nos limites toleráveis, aumente a dosagem.}
+{227}{}{Por que a escrava do grupo de controle se matou? A gente nem estava testando ela!}
+{228}{}{Os malditos guardas mal dão conta do próprio rabo...}
+
+# 3. CLICK (COMPANION = MYRON)
+{235}{}{Olá, Sr. Myron. Os testes estão seguindo o cronograma.}
+{236}{}{Sr. Myron, essa nova variante de Jet vicia demais. Os escravos quase se matam por ela.}
+{237}{}{Sr. Myron, o senhor vai gostar de saber que os escravos preferem tomar Jet a comer, de tão potente.}
+{238}{}{Quem são essas pessoas com o senhor, Myron? Cobaias novas?}
+{239}{}{Sr. Myron, o terceiro grupo de teste parece estar se saindo melhor que todos.}
+{240}{}{Sr. Myron, se tiver um momento... acho que o próximo grupo de teste devia incluir pelo menos três crianças, senhor.}
+{241}{}{Sr. Myron, o Nº 46 teve um ataque cardíaco; a partir de hoje vamos restringir as doses a seis vezes por dia.}
+{242}{}{Sr. Myron, por favor... precisamos de uma remessa nova de seringas de Vault City. Não dá pra continuar reaproveitando estas.}
+{243}{}{Alguma notícia de quando vão entregar escravos novos, Sr. Myron?}
+{244}{}{Sr. Myron, passamos três escravos do grupo de controle pro grupo de teste por causa daquelas paradas respiratórias da semana passada.}
+{245}{}{Myron, má notícia, senhor. Tivemos que atirar num escravo que tentou fugir. Que desperdício.}
+{246}{}{Myron, esse alucinógeno novo que você desenvolveu é promissor, mas não vicia tanto quanto o Jet...}
+
+# 4. INTRO (WTG)
+{250}{}{(A mulher careca nem levanta os olhos da prancheta.) Sim?}
+{251}{}{Não!}
+{252}{}{Sim!}
+{253}{}{He-he. Você careca. Você parece homem}
+{254}{}{Delenn?}
+{255}{}{Sair andando à toa}
+{256}{}{Quem é você?}
+{257}{}{Desculpe, achei que você fosse outra mulher careca de prancheta. Já vou indo.}
+
+# 5. RETARD (4)
+{265}{}{(A mulher levanta os olhos e encara você.) Você é uma das cobaias de controle? Como se importasse... Guardas! Detenham essa cobaia!}
+{266}{}{Cadê escravo? Mim não vê nenhum}
+
+# 6. WHO ARE YOU? (4)
+{275}{}{Olha, estou MUITO ocupada, então se não se importa... [Ergue os olhos da prancheta para você e fecha a cara.] QUEM é você? Como entrou aqui?}
+{276}{}{Olha, estou MUITO ocupada, então se não se importa... [Ergue os olhos da prancheta para você e fecha a cara.] Você de novo? O que quer agora?}
+{277}{}{Sua braguilha está aberta. He-he... pegou? Eu me mato de rir.}
+{278}{}{Faço parte do pessoal novo designado pra cá.}
+{279}{}{Estou procurando o Myron. Ele está por aí?}
+{280}{}{Essa prancheta tem resultados de teste? Posso ver?}
+{282}{}{Deixa pra lá. Desculpe incomodar.}
+
+# 7. DOOR WAS OPEN (6)
+{295}{}{Esta área não é aberta a... visitantes. Saia ou chamo os guardas.}
+{296}{}{Mas olha, eu tinha umas perguntas pra você...}
+{298}{}{Essa prancheta tem resultados de teste? Posso ver? Também sou meio que da área de pesquisa.}
+{300}{}{Muito bem. Desculpe incomodar.}
+
+# 8. BUT HEY. . . (7, 24)
+{310}{}{Guardas! Guardas, detenham essa pessoa!}
+
+# 9. I'M ONE OF THE NEW PERSONNEL (6, 7)
+{315}{}{MAIS guardas. Rá! Como se adiantasse... olha, quem te mandou pra cá DEVIA ter dado instruções. Fale com os outros guardas pra saber sua função. Agora vá.}
+{316}{}{Não faço parte da guarda; sou do novo pessoal de pesquisa. Tem alguma tarefa pra mim?}
+{317}{}{Com licença, mas eu esperava que VOCÊ pudesse me mostrar o lugar. Vi você parada aqui e me senti na OBRIGAÇÃO de vir falar. Quem sabe depois do passeio a gente janta...?}
+{318}{}{Valeu. Você ajudou muito.}
+
+# 10. I'M ONE OF THE NEW RESEARCHERS (6, 7, 9)
+{325}{}{Você é da PESQUISA...? Hmmmm. Nunca vi você antes. O que sabe sobre pesquisa farmacêutica?}
+{326}{}{Ahn, o bastante. É só sentar e me ver em ação.}
+{327}{}{Sei bastante sobre a composição e a fabricação de compostos neuroquímicos básicos, e acho que posso ajudar nos seus estudos.}
+{328}{}{Preciso ir.}
+
+# 11. I'M ONE OF THE NEW RESEARCHERS (10)
+{335}{}{Rá! Acho que vou ver você indo embora, e pronto. Saia antes que eu chame os guardas.}
+{336}{}{Tudo bem.}
+{337}{}{Estou indo... ::resmunga:: ...sua vadia careca.}
+
+# 12. I KNOW QUITE A BIT ABOUT BASE NEUROCHEMCIAL COMPOUNDS . . . (10)
+{345}{}{Hmmmm. Então tá. Vou te resumir o que fazemos aqui: testamos os efeitos e a potência de uma metanfetamina chamada Jet.}
+{346}{}{Entendi. E como vai a pesquisa?}
+{347}{}{Acho que peguei a ideia. Vou examinar o resto da área de testes por conta própria.}
+
+# 13. I SEE. AND HOW IS THE RESEARCH COMING? (12, 22, 25)
+{355}{}{Não muito bem. Nosso cronograma é apertado, e precisamos purificar logo o processo de fabricação do Jet.}
+{356}{}{Por quê? O Jet já parece viciar o bastante.}
+{357}{}{Por que o cronograma apertado?}
+{358}{}{Parece um trabalho duro. Olha, preciso resolver um negócio rapidinho - já volto.}
+
+# 14. WHY THE TIGHT SCHEDULE? (13)
+{365}{}{Ninguém falou com todas as letras, mas deve ser por causa da distribuição de Jet em Redding. O Jet é potente o *bastante,* mas tem muito espaço pra melhorar, e os "chefões" querem aumentar a dependência em Redding.}
+{366}{}{Qual é o lance com Redding?}
+{367}{}{Bom, boa sorte com o cronograma.}
+
+# 15. WHY? JET SEEMS ADDICTIVE ENOUGH ALREADY . . . (13)
+{375}{}{É potente o *bastante,* mas dá pra melhorar. Os "chefões" querem aumentar a distribuição de Jet em Redding, e querem a taxa de dependência o mais perto possível de 100%. Vamos ter que fazer muita hora extra.}
+{377}{}{Valeu pela informação. Volto mais tarde.}
+
+# 16. WHAT'S THE DEAL WITH REDDING? (14, 15)
+{385}{}{É viciar os mineiros de Redding em Jet, e quem controla o Jet controla Redding. Jogada de poder clássica.}
+{386}{}{Então... quem é que controla os narcos?}
+
+# 17. SO WHO DOES CONTROL THE DRUGS? (16)
+{395}{}{Quem controla os narcos? Os Mordino. Claro que foi o Myron que fez toda a base da composição do Jet. A gente faz mais o trabalho de acabamento.}
+{396}{}{O Myron é seu chefe?}
+
+# 18. MYRON'S OUR BOSS? (17)
+{405}{}{DÁ pra chamar assim. Ele é esperto, isso eu reconheço, mas não liga muito pro que acontece aqui em cima. Fica quase sempre no cofre do porão... sem visitas, tirando a fila de prostitutas. Típico líder de projeto.}
+{406}{}{Posso falar com ele?}
+{407}{}{É, mas o marketing é pior. Enfim, valeu pela informação. Volto mais tarde.}
+
+# 19. COULD I SEE HIM? (18)
+{415}{}{Suponho que sim... vou te dar um crachá temporário; é só mostrar aos guardas. Seja breve, o Myron não gosta que fiquem muito tempo.}
+{416}{}{Suponho que sim... vou te dar um crachá temporário; é só mostrar aos guardas. Seja breve, o Myron não gosta que fiquem muito tempo... se bem que talvez abra uma exceção no seu caso.}
+{417}{}{Valeu pelo crachá. Até mais.}
+
+# 20. EXCUSE ME FOR BEING FORWARD (FEMALE) (9)
+{425}{}{Olha, estou MUITO ocupada, então se não se importa...}
+{426}{}{Olha, eu... eu estou, ahn, muito ocupada, então se me der licença...}
+{427}{}{Deixa pra lá, então...}
+{428}{}{Valeu mesmo assim.}
+{429}{}{Valeu mesmo assim... ::resmunga:: ...sua bola de bilhar metida.}
+
+# 21. EXCUSE ME FOR BEING FORWARD (GOOD) (9)
+{435}{}{Isso... hmm... fico MUITO lisonjeada, mas também estou muito ocupada no momento... então... ahn...}
+{436}{}{Bom, se importa se eu passar e te buscar depois do trabalho, então? Sem pressão... só um jantar, uma conversa. Você tem cara de quem precisa de uma pausa do trabalho. As coisas aqui devem te ocupar muito.}
+{437}{}{Bom, eu tinha que perguntar. Valeu mesmo assim.}
+
+# 22. DO YOU MIND IF I PICKED YOU UP AFTER WORK . . .? (21)
+{445}{}{Ah, não TÃO ocupada assim... he... bom, não, bem ocupada. Quer dizer, é quase tudo teste químico de rotina, e de vez em quando um escravo perde a cabeça...}
+{446}{}{Injetar metanfetamina experimental de propósito em gente escravizada não faz você questionar a sua própria humanidade?}
+{447}{}{Uau. Parece perigoso. Você já se machucou? Morrem muitos pacientes?}
+{448}{}{Teste químico? Sério? E como vão as coisas?}
+{449}{}{Parece interessante, mas preciso ir... ahn, mas eu volto.}
+
+# 23. DON'T YOU EVER QUESTION YOUR HUMANITY? (22)
+{455}{}{Isso foi alguma tentativa fraca de piada?}
+{456}{}{Só perguntando. Quer dizer, e se você tivesse sido vendida como escrava, trazida pra cá e entupida de narco?}
+{457}{}{Ahn, sim. Preciso ir.}
+
+# 24. PUMPED FULL OF DRUGS? (23)
+{465}{}{Eu estou DESTE lado das baias, eles estão DAQUELE lado. Já que estamos nas hipóteses, VOCÊ gostaria de descobrir como é estar no lugar deles? Temos uma ou duas baias sobrando.}
+{466}{}{Agora espere um minuto...}
+{467}{}{Ahn, não, valeu. Desculpe incomodar.}
+
+# 25. PATIENT FATALTIES (22)
+{475}{}{Mortes de escravos? Algumas. A maioria overdose acidental - quase sempre culpa de um técnico - ou ferimentos autoinfligidos. Alguns tomam Jet demais, e aí querem MUITO voar.}
+{476}{}{Fora isso, como vão os testes químicos?}
+{477}{}{Imagino. Bom, valeu pela informação. Você ajudou muito.}
+
+# 26. ACTUALLY, I WAS LOOKING FOR MYRON (6)
+{485}{}{Procure lá embaixo, no laboratório. A porta vigiada. Se vir ele, diga pra subir quando tiver um tempo. SE não estiver ocupado demais.}
+
+# GET BADGE MESSAGE
+{1000}{}{Você recebe um crachá temporário de Marjorie.}

@@ -1,0 +1,719 @@
+{
+ "arquivo": "DIALOG/DCCUSTMR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a customer.",
+   "pt": "Você vê um cliente."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a townsperson.",
+   "pt": "Você vê alguém da cidade."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "He looks like he's headed somewhere.",
+   "pt": "Ele parece estar indo pra algum lugar."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "She looks like she's headed somewhere.",
+   "pt": "Ela parece estar indo pra algum lugar."
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "He's busy drinking and talking to other customers.",
+   "pt": "Ele está ocupado bebendo e conversando com outros fregueses."
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "She seems to be busy talking.",
+   "pt": "Ela parece estar ocupada conversando."
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "He's looking over Tubby's shelves.",
+   "pt": "Ele está olhando as prateleiras do Tubby."
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": "She seems to be looking around Tubby's store.",
+   "pt": "Ela parece estar olhando a loja do Tubby."
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "You don't see anything unusual about him.",
+   "pt": "Você não nota nada de estranho nele."
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "You don't see anything unusual about her.",
+   "pt": "Você não nota nada de estranho nela."
+  },
+  {
+   "i": 10,
+   "n": 200,
+   "som": "",
+   "en": "Get away from me!",
+   "pt": "Sai de perto de mim!"
+  },
+  {
+   "i": 11,
+   "n": 201,
+   "som": "",
+   "en": "Leave me alone!",
+   "pt": "Me deixa em paz!"
+  },
+  {
+   "i": 12,
+   "n": 202,
+   "som": "",
+   "en": "Don't touch me!",
+   "pt": "Não encosta em mim!"
+  },
+  {
+   "i": 13,
+   "n": 203,
+   "som": "",
+   "en": "Stop it!",
+   "pt": "Para com isso!"
+  },
+  {
+   "i": 14,
+   "n": 204,
+   "som": "",
+   "en": "What are you doing?",
+   "pt": "O que você está fazendo?"
+  },
+  {
+   "i": 15,
+   "n": 300,
+   "som": "",
+   "en": "Sorry, can't talk now.",
+   "pt": "Foi mal, não posso conversar agora."
+  },
+  {
+   "i": 16,
+   "n": 301,
+   "som": "",
+   "en": "Where was I going again?",
+   "pt": "Pra onde eu ia mesmo?"
+  },
+  {
+   "i": 17,
+   "n": 302,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 18,
+   "n": 303,
+   "som": "",
+   "en": "Excuse me.",
+   "pt": "Com licença."
+  },
+  {
+   "i": 19,
+   "n": 304,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 20,
+   "n": 305,
+   "som": "",
+   "en": "Becky's place is the best, and not just cuz of the prices.",
+   "pt": "O bar da Becky é o melhor, e não só pelos preços."
+  },
+  {
+   "i": 21,
+   "n": 306,
+   "som": "",
+   "en": "You here for the drinks or the tables?",
+   "pt": "Veio pelas bebidas ou pelas mesas?"
+  },
+  {
+   "i": 22,
+   "n": 307,
+   "som": "",
+   "en": "All we need now are some troubadours.",
+   "pt": "Só falta agora uns cantadores."
+  },
+  {
+   "i": 23,
+   "n": 308,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 24,
+   "n": 309,
+   "som": "",
+   "en": "You a gambler?",
+   "pt": "Você é de jogo?"
+  },
+  {
+   "i": 25,
+   "n": 310,
+   "som": "",
+   "en": "How's the outside world?",
+   "pt": "Como anda o mundo lá fora?"
+  },
+  {
+   "i": 26,
+   "n": 311,
+   "som": "",
+   "en": "Frankie's a scum bag. He's mean to Becky for no reason.",
+   "pt": "O Frankie é um escroto. Trata mal a Becky sem motivo."
+  },
+  {
+   "i": 27,
+   "n": 312,
+   "som": "",
+   "en": "You a friend of Becky?",
+   "pt": "Você é amizade da Becky?"
+  },
+  {
+   "i": 28,
+   "n": 313,
+   "som": "",
+   "en": "Grab a drink, friend!",
+   "pt": "Pega uma bebida, parceiro!"
+  },
+  {
+   "i": 29,
+   "n": 314,
+   "som": "",
+   "en": "Drink up! Drinks are cheap!",
+   "pt": "Bebe aí! A bebida é barata!"
+  },
+  {
+   "i": 30,
+   "n": 315,
+   "som": "",
+   "en": "There's no way these are watered down.",
+   "pt": "Não tem como essas bebidas serem batizadas."
+  },
+  {
+   "i": 31,
+   "n": 316,
+   "som": "",
+   "en": "That Dyer sure knows her stuff.",
+   "pt": "Essa Dyer sabe mesmo o que faz."
+  },
+  {
+   "i": 32,
+   "n": 317,
+   "som": "",
+   "en": "Nothing like good drinks and good company.",
+   "pt": "Nada como boa bebida e boa companhia."
+  },
+  {
+   "i": 33,
+   "n": 318,
+   "som": "",
+   "en": "Only trouble with Becky's drinks is you tend to drink to many!",
+   "pt": "O único problema das bebidas da Becky é que a gente acaba bebendo demais!"
+  },
+  {
+   "i": 34,
+   "n": 319,
+   "som": "",
+   "en": "Becky… I mean Rebecca sure is a sweetheart.",
+   "pt": "A Becky... quer dizer, a Rebecca é mesmo um amor."
+  },
+  {
+   "i": 35,
+   "n": 320,
+   "som": "",
+   "en": "If anyone ever lays a finger on her, they'll regret it.",
+   "pt": "Se alguém encostar um dedo nela, vai se arrepender."
+  },
+  {
+   "i": 36,
+   "n": 321,
+   "som": "",
+   "en": "This is some good stuff.",
+   "pt": "Coisa boa essa aqui."
+  },
+  {
+   "i": 37,
+   "n": 340,
+   "som": "",
+   "en": "We should kill you for what you did.",
+   "pt": "A gente devia te matar pelo que você fez."
+  },
+  {
+   "i": 38,
+   "n": 341,
+   "som": "",
+   "en": "I don't know what she did to you but she didn't deserve to die.",
+   "pt": "Não sei o que ela fez contra você, mas ela não merecia morrer."
+  },
+  {
+   "i": 39,
+   "n": 342,
+   "som": "",
+   "en": "Maybe we should head to New Reno, since Becky's is closed.",
+   "pt": "Acho que a gente devia ir pra New Reno, já que o bar da Becky fechou."
+  },
+  {
+   "i": 40,
+   "n": 343,
+   "som": "",
+   "en": "I miss Becky's smile.",
+   "pt": "Sinto falta do sorriso da Becky."
+  },
+  {
+   "i": 41,
+   "n": 344,
+   "som": "",
+   "en": "No more cheap booze.",
+   "pt": "Acabou a bebida barata."
+  },
+  {
+   "i": 42,
+   "n": 345,
+   "som": "",
+   "en": "The Den isn't the same without Becky's.",
+   "pt": "O Den não é o mesmo sem o bar da Becky."
+  },
+  {
+   "i": 43,
+   "n": 360,
+   "som": "",
+   "en": "Frankie's is truly a hole… in the wall, that is.",
+   "pt": "O do Frankie é um verdadeiro buraco... na parede."
+  },
+  {
+   "i": 44,
+   "n": 361,
+   "som": "",
+   "en": "I like the Hole better than Becky's.",
+   "pt": "Gosto mais do Hole que do bar da Becky."
+  },
+  {
+   "i": 45,
+   "n": 362,
+   "som": "",
+   "en": "We call this place the Hole.",
+   "pt": "A gente chama esse lugar de Hole, o buraco."
+  },
+  {
+   "i": 46,
+   "n": 363,
+   "som": "",
+   "en": "Take a seat. Oh, wait. Maybe not.",
+   "pt": "Senta aí. Ah, espera. Melhor não."
+  },
+  {
+   "i": 47,
+   "n": 364,
+   "som": "",
+   "en": "Frankie's has action. Becky's is just a money pit.",
+   "pt": "No Frankie tem agito. O da Becky só come o nosso dinheiro."
+  },
+  {
+   "i": 48,
+   "n": 365,
+   "som": "",
+   "en": "Frankie sure doesn't like Becky.",
+   "pt": "O Frankie com certeza não vai com a cara da Becky."
+  },
+  {
+   "i": 49,
+   "n": 366,
+   "som": "",
+   "en": "Frankie says Becky's drinks are watered down.",
+   "pt": "O Frankie diz que as bebidas da Becky são batizadas."
+  },
+  {
+   "i": 50,
+   "n": 367,
+   "som": "",
+   "en": "How's it going?",
+   "pt": "E aí, beleza?"
+  },
+  {
+   "i": 51,
+   "n": 368,
+   "som": "",
+   "en": "Frankie knows how to party.",
+   "pt": "O Frankie sabe fazer uma festa."
+  },
+  {
+   "i": 52,
+   "n": 369,
+   "som": "",
+   "en": "Becky's tables are rigged! Well, that's what Frankie says.",
+   "pt": "As mesas da Becky são viciadas! Bom, é o que o Frankie diz."
+  },
+  {
+   "i": 53,
+   "n": 370,
+   "som": "",
+   "en": "Bottoms up!",
+   "pt": "Vira tudo!"
+  },
+  {
+   "i": 54,
+   "n": 390,
+   "som": "",
+   "en": "Damn, I warned Frankie about how he treated people.",
+   "pt": "Caramba, eu avisei o Frankie sobre o jeito como tratava as pessoas."
+  },
+  {
+   "i": 55,
+   "n": 391,
+   "som": "",
+   "en": "Frankie should have watched his temper.",
+   "pt": "O Frankie devia ter controlado o gênio."
+  },
+  {
+   "i": 56,
+   "n": 392,
+   "som": "",
+   "en": "Now where we going to hang out?",
+   "pt": "E agora, onde a gente vai se reunir?"
+  },
+  {
+   "i": 57,
+   "n": 393,
+   "som": "",
+   "en": "Too bad Frankie's gone. He knew how to party.",
+   "pt": "Pena que o Frankie se foi. Ele sabia fazer uma festa."
+  },
+  {
+   "i": 58,
+   "n": 394,
+   "som": "",
+   "en": "You got quite a temper. What'd Frankie do to you?",
+   "pt": "Você tem um gênio, hein? O que o Frankie te fez?"
+  },
+  {
+   "i": 59,
+   "n": 395,
+   "som": "",
+   "en": "Frankie insult your mom or something?",
+   "pt": "O Frankie xingou a sua mãe, foi?"
+  },
+  {
+   "i": 60,
+   "n": 410,
+   "som": "",
+   "en": "I'm just looking around.",
+   "pt": "Só estou olhando."
+  },
+  {
+   "i": 61,
+   "n": 411,
+   "som": "",
+   "en": "I'm not sure what I'm looking for.",
+   "pt": "Não sei bem o que estou procurando."
+  },
+  {
+   "i": 62,
+   "n": 412,
+   "som": "",
+   "en": "Tubby sure goes through a lot of Jet.",
+   "pt": "O Tubby gasta um bocado de Jet."
+  },
+  {
+   "i": 63,
+   "n": 413,
+   "som": "",
+   "en": "You see anything good?",
+   "pt": "Achou alguma coisa boa?"
+  },
+  {
+   "i": 64,
+   "n": 414,
+   "som": "",
+   "en": "Not much here.",
+   "pt": "Não tem muita coisa aqui."
+  },
+  {
+   "i": 65,
+   "n": 415,
+   "som": "",
+   "en": "Tubby needs to get some better suppliers.",
+   "pt": "O Tubby precisa arranjar uns fornecedores melhores."
+  },
+  {
+   "i": 66,
+   "n": 416,
+   "som": "",
+   "en": "You need chems? Tubby is normally well stocked.",
+   "pt": "Precisa de narco? O Tubby costuma ter bastante."
+  },
+  {
+   "i": 67,
+   "n": 430,
+   "som": "",
+   "en": "What did you kill Tubby for?",
+   "pt": "Por que você matou o Tubby?"
+  },
+  {
+   "i": 68,
+   "n": 431,
+   "som": "",
+   "en": "No great loss, but Tubby was the only real shop in town.",
+   "pt": "Não é grande perda, mas o Tubby era a única loja de verdade da cidade."
+  },
+  {
+   "i": 69,
+   "n": 432,
+   "som": "",
+   "en": "What'd Tubby do to piss you off?",
+   "pt": "O que o Tubby fez pra te irritar?"
+  },
+  {
+   "i": 70,
+   "n": 433,
+   "som": "",
+   "en": "Tubby sold you some bad shit, didn't he?",
+   "pt": "O Tubby te vendeu bagulho estragado, foi?"
+  },
+  {
+   "i": 71,
+   "n": 434,
+   "som": "",
+   "en": "The rumor is you whacked Tubby because of a bad deal or something.",
+   "pt": "Dizem que você apagou o Tubby por causa de um negócio ruim ou coisa assim."
+  },
+  {
+   "i": 72,
+   "n": 435,
+   "som": "",
+   "en": "Not surprised really. A lot of people have been sore with Tubby lately.",
+   "pt": "Na verdade, não me surpreende. Muita gente andava com raiva do Tubby ultimamente."
+  },
+  {
+   "i": 73,
+   "n": 440,
+   "som": "",
+   "en": "Nothing I'm interested in today…",
+   "pt": "Hoje não tem nada que me interesse..."
+  },
+  {
+   "i": 74,
+   "n": 441,
+   "som": "",
+   "en": "Oh, hi. Just talking to my good friend Flick.",
+   "pt": "Ah, oi. Só conversando com meu bom amigo Flick."
+  },
+  {
+   "i": 75,
+   "n": 442,
+   "som": "",
+   "en": "What are you doing in here?",
+   "pt": "O que você está fazendo aqui?"
+  },
+  {
+   "i": 76,
+   "n": 443,
+   "som": "",
+   "en": "You a friend of Flick's, too?",
+   "pt": "Você também é amizade do Flick?"
+  },
+  {
+   "i": 77,
+   "n": 444,
+   "som": "",
+   "en": "I didn't do anything.",
+   "pt": "Não fiz nada."
+  },
+  {
+   "i": 78,
+   "n": 445,
+   "som": "",
+   "en": "What are you staring at?",
+   "pt": "O que você está olhando?"
+  },
+  {
+   "i": 79,
+   "n": 446,
+   "som": "",
+   "en": "Just pretend you don't see me.",
+   "pt": "Faz de conta que não está me vendo."
+  },
+  {
+   "i": 80,
+   "n": 447,
+   "som": "",
+   "en": "Don't mind me.",
+   "pt": "Não liga pra mim."
+  },
+  {
+   "i": 81,
+   "n": 460,
+   "som": "",
+   "en": "Damn. You killed Flick.",
+   "pt": "Caramba. Você matou o Flick."
+  },
+  {
+   "i": 82,
+   "n": 461,
+   "som": "",
+   "en": "Flick rip you off?",
+   "pt": "O Flick te passou a perna?"
+  },
+  {
+   "i": 83,
+   "n": 462,
+   "som": "",
+   "en": "Flick's been into some dangerous work.",
+   "pt": "O Flick andava metido em serviço perigoso."
+  },
+  {
+   "i": 84,
+   "n": 463,
+   "som": "",
+   "en": "That sucks about Flick.",
+   "pt": "Que droga o que aconteceu com o Flick."
+  },
+  {
+   "i": 85,
+   "n": 464,
+   "som": "",
+   "en": "Wonder what all those kids are going to do now that Flick is dead.",
+   "pt": "O que será que todas aquelas crianças vão fazer, agora que o Flick morreu?"
+  },
+  {
+   "i": 86,
+   "n": 465,
+   "som": "",
+   "en": "Surprised Flick lasted this long.",
+   "pt": "Surpresa nenhuma o Flick ter durado até aqui."
+  },
+  {
+   "i": 87,
+   "n": 480,
+   "som": "",
+   "en": "We call this home.",
+   "pt": "A gente chama isso aqui de lar."
+  },
+  {
+   "i": 88,
+   "n": 481,
+   "som": "",
+   "en": "Most of us grew up on Mom's cooking.",
+   "pt": "A maioria de nós cresceu comendo a comida da Mamãe."
+  },
+  {
+   "i": 89,
+   "n": 482,
+   "som": "",
+   "en": "I've known Mom since I was a kid.",
+   "pt": "Conheço a Mamãe desde criança."
+  },
+  {
+   "i": 90,
+   "n": 483,
+   "som": "",
+   "en": "Mom takes care of everyone in the Den.",
+   "pt": "A Mamãe cuida de todo mundo no Den."
+  },
+  {
+   "i": 91,
+   "n": 484,
+   "som": "",
+   "en": "Mom can make a sandwich out of anything.",
+   "pt": "A Mamãe faz um sanduíche de qualquer coisa."
+  },
+  {
+   "i": 92,
+   "n": 485,
+   "som": "",
+   "en": "I hope you get to know Mom as well as us.",
+   "pt": "Espero que você conheça a Mamãe tão bem quanto a gente."
+  },
+  {
+   "i": 93,
+   "n": 486,
+   "som": "",
+   "en": "Great company, great food. What else could you ask for?",
+   "pt": "Ótima companhia, ótima comida. O que mais se pode querer?"
+  },
+  {
+   "i": 94,
+   "n": 487,
+   "som": "",
+   "en": "Cheers!",
+   "pt": "Saúde!"
+  },
+  {
+   "i": 95,
+   "n": 488,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 96,
+   "n": 500,
+   "som": "",
+   "en": "How could you have hurt poor old Mom?",
+   "pt": "Como você pôde machucar a pobre Mamãe?"
+  },
+  {
+   "i": 97,
+   "n": 501,
+   "som": "",
+   "en": "I've known, I mean, knew Mom all my life.",
+   "pt": "Conheço, quer dizer, conhecia a Mamãe a vida inteira."
+  },
+  {
+   "i": 98,
+   "n": 502,
+   "som": "",
+   "en": "What did she ever do to you?",
+   "pt": "O que ela te fez?"
+  },
+  {
+   "i": 99,
+   "n": 503,
+   "som": "",
+   "en": "Murderer! Poor Mom…",
+   "pt": "Monstro! Coitada da Mamãe..."
+  },
+  {
+   "i": 100,
+   "n": 504,
+   "som": "",
+   "en": "Why did you have to do that?",
+   "pt": "Por que você fez isso?"
+  },
+  {
+   "i": 101,
+   "n": 505,
+   "som": "",
+   "en": "You heartless monster!",
+   "pt": "Seu monstro sem coração!"
+  }
+ ]
+}

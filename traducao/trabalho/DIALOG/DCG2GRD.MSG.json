@@ -1,0 +1,404 @@
+{
+ "arquivo": "DIALOG/DCG2GRD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a gangster.",
+   "pt": "Você vê um gângster."
+  },
+  {
+   "i": 1,
+   "n": 150,
+   "som": "",
+   "en": "He seems to be a member of Lara's gang.",
+   "pt": "Ele parece ser da gangue da Lara."
+  },
+  {
+   "i": 2,
+   "n": 151,
+   "som": "",
+   "en": "She seems to be a member of Lara's gang.",
+   "pt": "Ela parece ser da gangue da Lara."
+  },
+  {
+   "i": 3,
+   "n": 200,
+   "som": "",
+   "en": "Wise guy.",
+   "pt": "Olha a gracinha."
+  },
+  {
+   "i": 4,
+   "n": 201,
+   "som": "",
+   "en": "There you are.",
+   "pt": "Aí está você."
+  },
+  {
+   "i": 5,
+   "n": 202,
+   "som": "",
+   "en": "Pay back.",
+   "pt": "Hora do troco."
+  },
+  {
+   "i": 6,
+   "n": 203,
+   "som": "",
+   "en": "Come here.",
+   "pt": "Vem cá."
+  },
+  {
+   "i": 7,
+   "n": 204,
+   "som": "",
+   "en": "I'm not through with you.",
+   "pt": "Ainda não terminei com você."
+  },
+  {
+   "i": 8,
+   "n": 205,
+   "som": "",
+   "en": "Bitch.",
+   "pt": "Vaca."
+  },
+  {
+   "i": 9,
+   "n": 225,
+   "som": "",
+   "en": "Wonder how long things will last around here with Metzger gone?",
+   "pt": "Quanto tempo será que as coisas vão durar por aqui sem o Metzger?"
+  },
+  {
+   "i": 10,
+   "n": 226,
+   "som": "",
+   "en": "So, Metzger's finally dead?",
+   "pt": "Então o Metzger finalmente morreu?"
+  },
+  {
+   "i": 11,
+   "n": 227,
+   "som": "",
+   "en": "Was that your handiwork?",
+   "pt": "Foi obra sua?"
+  },
+  {
+   "i": 12,
+   "n": 228,
+   "som": "",
+   "en": "The Den'll never be the same again.",
+   "pt": "O Den nunca mais vai ser o mesmo."
+  },
+  {
+   "i": 13,
+   "n": 240,
+   "som": "",
+   "en": "I can't believe it, we actually beat them!",
+   "pt": "Não acredito, a gente venceu eles de verdade!"
+  },
+  {
+   "i": 14,
+   "n": 241,
+   "som": "",
+   "en": "Metzger's got to show us respect now.",
+   "pt": "Agora o Metzger tem que respeitar a gente."
+  },
+  {
+   "i": 15,
+   "n": 242,
+   "som": "",
+   "en": "We sure showed them.",
+   "pt": "A gente mostrou pra eles."
+  },
+  {
+   "i": 16,
+   "n": 243,
+   "som": "",
+   "en": "We gave 'em our own brand of justice.",
+   "pt": "Fizemos justiça do nosso jeito."
+  },
+  {
+   "i": 17,
+   "n": 244,
+   "som": "",
+   "en": "We couldn't have done it without you!",
+   "pt": "Não teríamos conseguido sem você!"
+  },
+  {
+   "i": 18,
+   "n": 245,
+   "som": "",
+   "en": "Thank you for your help!",
+   "pt": "Valeu pela ajuda!"
+  },
+  {
+   "i": 19,
+   "n": 246,
+   "som": "",
+   "en": "We did it!",
+   "pt": "A gente conseguiu!"
+  },
+  {
+   "i": 20,
+   "n": 247,
+   "som": "",
+   "en": "You screwing around with us?",
+   "pt": "Está de sacanagem com a gente?"
+  },
+  {
+   "i": 21,
+   "n": 248,
+   "som": "",
+   "en": "Better watch you step.",
+   "pt": "É melhor olhar onde pisa."
+  },
+  {
+   "i": 22,
+   "n": 249,
+   "som": "",
+   "en": "Lara's the only reason we don't string you up right now.",
+   "pt": "A Lara é o único motivo de a gente não te enforcar agora mesmo."
+  },
+  {
+   "i": 23,
+   "n": 250,
+   "som": "",
+   "en": "What were you trying to pull?",
+   "pt": "O que você estava tentando aprontar?"
+  },
+  {
+   "i": 24,
+   "n": 251,
+   "som": "",
+   "en": "Coward.",
+   "pt": "Covarde."
+  },
+  {
+   "i": 25,
+   "n": 252,
+   "som": "",
+   "en": "You make me sick.",
+   "pt": "Você me dá nojo."
+  },
+  {
+   "i": 26,
+   "n": 253,
+   "som": "",
+   "en": "Get lost",
+   "pt": "Some daqui"
+  },
+  {
+   "i": 27,
+   "n": 254,
+   "som": "",
+   "en": "Beat it.",
+   "pt": "Cai fora."
+  },
+  {
+   "i": 28,
+   "n": 255,
+   "som": "",
+   "en": "We're ready when you are.",
+   "pt": "Quando você quiser, a gente está pronto."
+  },
+  {
+   "i": 29,
+   "n": 256,
+   "som": "",
+   "en": "It's about time we pay them back.",
+   "pt": "Já era hora de dar o troco."
+  },
+  {
+   "i": 30,
+   "n": 257,
+   "som": "",
+   "en": "I hate waiting.",
+   "pt": "Odeio esperar."
+  },
+  {
+   "i": 31,
+   "n": 258,
+   "som": "",
+   "en": "Lets go already.",
+   "pt": "Vamos logo."
+  },
+  {
+   "i": 32,
+   "n": 259,
+   "som": "",
+   "en": "You ready yet?",
+   "pt": "Já está na hora?"
+  },
+  {
+   "i": 33,
+   "n": 260,
+   "som": "",
+   "en": "Just let Lara know when it's time.",
+   "pt": "É só avisar a Lara quando for a hora."
+  },
+  {
+   "i": 34,
+   "n": 270,
+   "som": "",
+   "en": "You looking to join up?",
+   "pt": "Está querendo entrar pro grupo?"
+  },
+  {
+   "i": 35,
+   "n": 271,
+   "som": "",
+   "en": "You must be here to see Lara.",
+   "pt": "Você deve ter vindo ver a Lara."
+  },
+  {
+   "i": 36,
+   "n": 272,
+   "som": "",
+   "en": "How's it going?",
+   "pt": "Como vão as coisas?"
+  },
+  {
+   "i": 37,
+   "n": 273,
+   "som": "",
+   "en": "Lara's the person you should be talking to.",
+   "pt": "É com a Lara que você deve falar."
+  },
+  {
+   "i": 38,
+   "n": 274,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 39,
+   "n": 275,
+   "som": "",
+   "en": "You here to see Lara?",
+   "pt": "Veio ver a Lara?"
+  },
+  {
+   "i": 40,
+   "n": 300,
+   "som": "",
+   "en": "Hi.",
+   "pt": "Oi."
+  },
+  {
+   "i": 41,
+   "n": 301,
+   "som": "",
+   "en": "How's it going?",
+   "pt": "Como vão as coisas?"
+  },
+  {
+   "i": 42,
+   "n": 302,
+   "som": "",
+   "en": "Hope things are going good.",
+   "pt": "Tomara que esteja tudo indo bem."
+  },
+  {
+   "i": 43,
+   "n": 303,
+   "som": "",
+   "en": "So you might be able to help us out?",
+   "pt": "Então talvez você possa ajudar a gente?"
+  },
+  {
+   "i": 44,
+   "n": 304,
+   "som": "",
+   "en": "Good to see you.",
+   "pt": "Bom te ver."
+  },
+  {
+   "i": 45,
+   "n": 305,
+   "som": "",
+   "en": "We'll pay back Tyler soon…",
+   "pt": "Logo a gente dá o troco no Tyler..."
+  },
+  {
+   "i": 46,
+   "n": 306,
+   "som": "",
+   "en": "Any new developments?",
+   "pt": "Alguma novidade?"
+  },
+  {
+   "i": 47,
+   "n": 310,
+   "som": "",
+   "en": "Thanks for the help. To bad about Lara.",
+   "pt": "Valeu pela ajuda. Pena o que houve com a Lara."
+  },
+  {
+   "i": 48,
+   "n": 311,
+   "som": "",
+   "en": "We finally got em!",
+   "pt": "Finalmente pegamos eles!"
+  },
+  {
+   "i": 49,
+   "n": 312,
+   "som": "",
+   "en": "We couldn't have done this without you.",
+   "pt": "Não teríamos conseguido sem você."
+  },
+  {
+   "i": 50,
+   "n": 313,
+   "som": "",
+   "en": "At least Lara went out in fight.",
+   "pt": "Pelo menos a Lara caiu lutando."
+  },
+  {
+   "i": 51,
+   "n": 314,
+   "som": "",
+   "en": "I can't believe Lara didn't make it.",
+   "pt": "Não acredito que a Lara não sobreviveu."
+  },
+  {
+   "i": 52,
+   "n": 315,
+   "som": "",
+   "en": "We sure showed Metzger who's best.",
+   "pt": "A gente mostrou pro Metzger quem é melhor."
+  },
+  {
+   "i": 53,
+   "n": 316,
+   "som": "",
+   "en": "Metzger's better off with us.",
+   "pt": "O Metzger está melhor com a gente."
+  },
+  {
+   "i": 54,
+   "n": 350,
+   "som": "",
+   "en": "You said it!",
+   "pt": "Falou e disse!"
+  },
+  {
+   "i": 55,
+   "n": 351,
+   "som": "",
+   "en": "They're dead meat!",
+   "pt": "Eles são carne morta!"
+  },
+  {
+   "i": 56,
+   "n": 352,
+   "som": "",
+   "en": "We're going to kick some serious ass!",
+   "pt": "A gente vai arrebentar de verdade!"
+  }
+ ]
+}

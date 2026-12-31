@@ -1,0 +1,35 @@
+#
+# Item.c messages
+#
+{1}{}{Você ganhou %d %s.}
+{2}{}{Você perdeu %d %s.}
+{3}{}{Você se sente melhor.}
+{4}{}{Você sofre um infarto fatal por overdose de narcos.}
+{5}{}{%s está sem cargas.}
+{6}{}{%s: ligado.}
+{7}{}{%s: desligado.}
+{8}{}{Você passa o contador Geiger pelo corpo. O contador de rem marca: %d}
+{9}{}{Este item só pode ser usado pela barra de interface.}
+{10}{}{Nada acontece.}
+
+
+# Fallout 2:
+{50}{}{Isso não pareceu fazer muita coisa.}
+
+
+#
+# Fallout 2
+#
+{500}{}{Não há luz suficiente para recarregar este item.}
+#
+{600}{}{%s sucumbe aos efeitos adversos dos narcos.}
+
+# Weapon Damage strings
+{800}{}{Leve}
+{801}{}{Médio}
+{802}{}{Pesado}
+{803}{}{Extremo}
+# Weapon Range strings
+{820}{}{Curto}
+{821}{}{Médio}
+{822}{}{Longo}

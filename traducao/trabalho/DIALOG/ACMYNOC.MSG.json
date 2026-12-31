@@ -1,0 +1,978 @@
+{
+ "arquivo": "DIALOG/ACMYNOC.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see the bridge guard.",
+   "pt": "Você vê o guarda da ponte."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Mynoc, the bridge guard.",
+   "pt": "Você vê Mynoc, o guarda da ponte."
+  },
+  {
+   "i": 2,
+   "n": 150,
+   "som": "",
+   "en": "Before you stands a large warrior of your village,\r\n holding a spear.",
+   "pt": "Diante de você há um guerreiro grandalhão da sua aldeia, segurando uma lança."
+  },
+  {
+   "i": 3,
+   "n": 151,
+   "som": "",
+   "en": "[TALK]",
+   "pt": "[FALAR]"
+  },
+  {
+   "i": 4,
+   "n": 152,
+   "som": "",
+   "en": "Hello, Chosen One. Off to find the GECK?",
+   "pt": "Olá, Alma Escolhida. Saindo pra achar o G.E.C.K.?"
+  },
+  {
+   "i": 5,
+   "n": 153,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 6,
+   "n": 154,
+   "som": "",
+   "en": "Yes. But before I go, I would like to ask you some\r\n questions.",
+   "pt": "Sim. Mas antes de ir, quero fazer umas perguntas."
+  },
+  {
+   "i": 7,
+   "n": 155,
+   "som": "",
+   "en": "Not just yet. I’m going to look around a little\r\n bit more.",
+   "pt": "Ainda não. Vou dar mais uma olhada por aí."
+  },
+  {
+   "i": 8,
+   "n": 156,
+   "som": "",
+   "en": "Well, may the gods watch over you.",
+   "pt": "Bom, que os deuses velem por você."
+  },
+  {
+   "i": 9,
+   "n": 157,
+   "som": "",
+   "en": "Thank you, goodbye.",
+   "pt": "Valeu, adeus."
+  },
+  {
+   "i": 10,
+   "n": 158,
+   "som": "",
+   "en": "What do you want to know?",
+   "pt": "O que você quer saber?"
+  },
+  {
+   "i": 11,
+   "n": 159,
+   "som": "",
+   "en": "What can you tell me of the men who trade with our\r\n village?",
+   "pt": "O que pode me dizer sobre os homens que fazem comércio com a nossa aldeia?"
+  },
+  {
+   "i": 12,
+   "n": 160,
+   "som": "",
+   "en": "What can you tell me about this object I have from\r\n a vault?",
+   "pt": "O que pode me dizer sobre este objeto de um refúgio que tenho aqui?"
+  },
+  {
+   "i": 13,
+   "n": 161,
+   "som": "",
+   "en": "Nothing, never mind.",
+   "pt": "Nada, deixa pra lá."
+  },
+  {
+   "i": 14,
+   "n": 162,
+   "som": "",
+   "en": "Very well, but don't waste too much time. Without the GECK,\r\n we're doomed.",
+   "pt": "Muito bem, mas não perca muito tempo. Sem o G.E.C.K., estamos perdidos."
+  },
+  {
+   "i": 15,
+   "n": 163,
+   "som": "",
+   "en": "I know, don’t worry -- I’ve got it all under control.",
+   "pt": "Eu sei, não se preocupa -- tá tudo sob controle."
+  },
+  {
+   "i": 16,
+   "n": 164,
+   "som": "",
+   "en": "Why?",
+   "pt": "Por quê?"
+  },
+  {
+   "i": 17,
+   "n": 165,
+   "som": "",
+   "en": "I must be going. Goodbye.",
+   "pt": "Preciso ir. Adeus."
+  },
+  {
+   "i": 18,
+   "n": 166,
+   "som": "",
+   "en": "The traders? They come from Klamath about every two months. There\r\n won't be another here for a month or more, but Klamath's only a few days\r\n east of here.",
+   "pt": "Os comerciantes? Vêm de Klamath mais ou menos a cada dois meses. Não vai aparecer outro aqui por um mês ou mais, mas Klamath fica só a uns dias de viagem a leste."
+  },
+  {
+   "i": 19,
+   "n": 167,
+   "som": "",
+   "en": "Thank you. Goodbye.",
+   "pt": "Valeu. Adeus."
+  },
+  {
+   "i": 20,
+   "n": 168,
+   "som": "",
+   "en": "What can you tell me about this object I have from\r\n the sacred vault?",
+   "pt": "O que pode me dizer sobre este objeto do refúgio sagrado que tenho aqui?"
+  },
+  {
+   "i": 21,
+   "n": 169,
+   "som": "",
+   "en": "Looks like a metal water gourd. Maybe the\r\n vault sent it to us as an omen.",
+   "pt": "Parece um cantil de metal. Talvez o refúgio tenha mandado isso pra gente como presságio."
+  },
+  {
+   "i": 22,
+   "n": 170,
+   "som": "",
+   "en": "Can you tell me who brought this item to our village?",
+   "pt": "Pode me dizer quem trouxe este item pra nossa aldeia?"
+  },
+  {
+   "i": 23,
+   "n": 171,
+   "som": "",
+   "en": "Thank you. I must going. Goodbye.",
+   "pt": "Valeu. Eu preciso ir. Adeus."
+  },
+  {
+   "i": 24,
+   "n": 172,
+   "som": "",
+   "en": "I hope you do.",
+   "pt": "Espero que encontre."
+  },
+  {
+   "i": 25,
+   "n": 173,
+   "som": "",
+   "en": "Your overconfidence makes all of us suffer! Goodbye!",
+   "pt": "Sua confiança exagerada faz todo mundo sofrer! Adeus!"
+  },
+  {
+   "i": 26,
+   "n": 174,
+   "som": "",
+   "en": "Goodbye.",
+   "pt": "Adeus."
+  },
+  {
+   "i": 27,
+   "n": 175,
+   "som": "",
+   "en": "Why? Look around you -- our village dies. The gardens wither and\r\n every day children and old ones collapse. You must bring Eden to us before\r\n it is too late!",
+   "pt": "Por quê? Olhe ao redor -- nossa aldeia está morrendo. As hortas murcham, e todo dia crianças e velhos desabam. Você precisa nos trazer o Éden antes que seja tarde!"
+  },
+  {
+   "i": 28,
+   "n": 176,
+   "som": "",
+   "en": "And I will take care of it.  Goodbye.",
+   "pt": "E eu vou cuidar disso. Adeus."
+  },
+  {
+   "i": 29,
+   "n": 177,
+   "som": "",
+   "en": "I am the Chosen One -- I \"must\" do only as I\r\n please. Goodbye.",
+   "pt": "Eu sou a Alma Escolhida -- eu só \"preciso\" fazer o que me der vontade. Adeus."
+  },
+  {
+   "i": 30,
+   "n": 178,
+   "som": "",
+   "en": "I don't remember his name, just that he was old and loud -- too\r\n loud for proper manners -- but he knew many things. He was from Klamath, east\r\n like I said.",
+   "pt": "Não lembro o nome dele, só que era velho e barulhento -- barulhento demais pra quem tem modos -- mas sabia muita coisa. Era de Klamath, a leste, como eu disse."
+  },
+  {
+   "i": 31,
+   "n": 179,
+   "som": "",
+   "en": "Thank you, goodbye.",
+   "pt": "Valeu, adeus."
+  },
+  {
+   "i": 32,
+   "n": 180,
+   "som": "",
+   "en": "Are you still here? You must go find the GECK. Staying here\r\n doesn't help us.",
+   "pt": "Ainda está aqui? Você precisa ir achar o G.E.C.K. Ficar aqui não ajuda ninguém."
+  },
+  {
+   "i": 33,
+   "n": 181,
+   "som": "",
+   "en": "This bridge is all you need to worry about,\r\n friend. I can take care of myself.",
+   "pt": "Essa ponte é a única coisa com que você precisa se preocupar, amigo. Eu sei me cuidar."
+  },
+  {
+   "i": 34,
+   "n": 182,
+   "som": "",
+   "en": "I was just heading out. Goodbye, my friend.",
+   "pt": "Já estava de saída. Adeus, meu amigo."
+  },
+  {
+   "i": 35,
+   "n": 183,
+   "som": "",
+   "en": "I will speak to you no longer, insubordinate pig!",
+   "pt": "Não falo mais com você, lixo insolente!"
+  },
+  {
+   "i": 36,
+   "n": 184,
+   "som": "",
+   "en": "I would like to ask you another question.",
+   "pt": "Quero fazer mais uma pergunta."
+  },
+  {
+   "i": 37,
+   "n": 185,
+   "som": "",
+   "en": "That was quick! Have you found the holy Vault 13?",
+   "pt": "Que rapidez! Encontrou o sagrado Refúgio 13?"
+  },
+  {
+   "i": 38,
+   "n": 186,
+   "som": "",
+   "en": "Yes.",
+   "pt": "Sim."
+  },
+  {
+   "i": 39,
+   "n": 187,
+   "som": "",
+   "en": "No, not yet.",
+   "pt": "Não, ainda não."
+  },
+  {
+   "i": 40,
+   "n": 188,
+   "som": "",
+   "en": "You have? Wonderful! Did you bring back the\r\n GECK?",
+   "pt": "Encontrou? Maravilha! Trouxe o G.E.C.K.?"
+  },
+  {
+   "i": 41,
+   "n": 189,
+   "som": "",
+   "en": "No.",
+   "pt": "Não."
+  },
+  {
+   "i": 42,
+   "n": 190,
+   "som": "",
+   "en": "No. I haven’t spoken to the people of the vault yet.",
+   "pt": "Não. Ainda não falei com o povo do refúgio."
+  },
+  {
+   "i": 43,
+   "n": 191,
+   "som": "",
+   "en": "I don’t believe that’s any business of yours, my friend.",
+   "pt": "Não acho que isso seja da sua conta, meu amigo."
+  },
+  {
+   "i": 44,
+   "n": 192,
+   "som": "",
+   "en": "No? Chosen One, three old ones have died since you left. You must\r\n not waste any more time.",
+   "pt": "Não? Alma Escolhida, três velhos morreram desde que você partiu. Você não pode perder mais tempo."
+  },
+  {
+   "i": 45,
+   "n": 193,
+   "som": "",
+   "en": "I’ll find it, don’t worry.",
+   "pt": "Vou encontrar, não se preocupa."
+  },
+  {
+   "i": 46,
+   "n": 194,
+   "som": "",
+   "en": "I’m getting sick of your constant nagging.",
+   "pt": "Já estou de saco cheio dessa sua cobrança."
+  },
+  {
+   "i": 47,
+   "n": 195,
+   "som": "",
+   "en": "Well, why are you talking to me? Talk to them, and get the GECK.",
+   "pt": "Então por que está falando comigo? Fale com eles e consiga o G.E.C.K."
+  },
+  {
+   "i": 48,
+   "n": 196,
+   "som": "",
+   "en": "I will -- all in good time, my friend.",
+   "pt": "Vou falar -- tudo no seu tempo, meu amigo."
+  },
+  {
+   "i": 49,
+   "n": 197,
+   "som": "",
+   "en": "I’m getting sick of your constant nagging.",
+   "pt": "Já estou de saco cheio dessa sua cobrança."
+  },
+  {
+   "i": 50,
+   "n": 198,
+   "som": "",
+   "en": "What news of the GECK, Chosen One?",
+   "pt": "Que notícias há do G.E.C.K., Alma Escolhida?"
+  },
+  {
+   "i": 51,
+   "n": 199,
+   "som": "",
+   "en": "I have found the vault!",
+   "pt": "Encontrei o refúgio!"
+  },
+  {
+   "i": 52,
+   "n": 200,
+   "som": "",
+   "en": "I have not been able to find Vault 13.",
+   "pt": "Não consegui encontrar o Refúgio 13."
+  },
+  {
+   "i": 53,
+   "n": 201,
+   "som": "",
+   "en": "Well, look, it's the Chosen One.",
+   "pt": "Ora, vejam só, é a Alma Escolhida."
+  },
+  {
+   "i": 54,
+   "n": 202,
+   "som": "",
+   "en": "Hello.",
+   "pt": "Olá."
+  },
+  {
+   "i": 55,
+   "n": 203,
+   "som": "",
+   "en": "Shut up.",
+   "pt": "Cala a boca."
+  },
+  {
+   "i": 56,
+   "n": 204,
+   "som": "",
+   "en": "Can I ask you a question?",
+   "pt": "Posso fazer uma pergunta?"
+  },
+  {
+   "i": 57,
+   "n": 205,
+   "som": "",
+   "en": "No, I've no time for you.",
+   "pt": "Não, não tenho tempo pra você."
+  },
+  {
+   "i": 58,
+   "n": 206,
+   "som": "",
+   "en": "Whatever. Good bye.",
+   "pt": "Tanto faz. Adeus."
+  },
+  {
+   "i": 59,
+   "n": 207,
+   "som": "",
+   "en": "Oh well. See you around.",
+   "pt": "Ah, tá. A gente se vê."
+  },
+  {
+   "i": 60,
+   "n": 208,
+   "som": "",
+   "en": "Go die.",
+   "pt": "Vai morrer."
+  },
+  {
+   "i": 61,
+   "n": 209,
+   "som": "",
+   "en": "Greetings, dull one! See bridge? You cross, you be careful.\r\n Bridge dangerous. You not want to fall. Okay?",
+   "pt": "Saudações, cabeça oca! Ver ponte? Você atravessar, você ter cuidado. Ponte perigosa. Você não querer cair. Certo?"
+  },
+  {
+   "i": 62,
+   "n": 210,
+   "som": "",
+   "en": "Umm... Hunh?",
+   "pt": "Hum... Hã?"
+  },
+  {
+   "i": 63,
+   "n": 211,
+   "som": "",
+   "en": "Wretch! You have failed the village!",
+   "pt": "Desgraça! Você falhou com a aldeia!"
+  },
+  {
+   "i": 64,
+   "n": 212,
+   "som": "",
+   "en": "You betray us. For that you'll die!",
+   "pt": "Você nos traiu. Por isso vai morrer!"
+  },
+  {
+   "i": 65,
+   "n": 213,
+   "som": "",
+   "en": "You are a traitor to your own people.",
+   "pt": "Você traiu o seu próprio povo."
+  },
+  {
+   "i": 66,
+   "n": 214,
+   "som": "",
+   "en": "Why do you do this?",
+   "pt": "Por que você faz isso?"
+  },
+  {
+   "i": 67,
+   "n": 215,
+   "som": "",
+   "en": "The Elder was wrong. You are evil.",
+   "pt": "A Anciã se enganou. Você tem o mal dentro de si."
+  },
+  {
+   "i": 68,
+   "n": 300,
+   "som": "",
+   "en": "My father taught me how to make stronger blades than most. Get me a piece\r\n of flint and I'll fix your spear, too. You'll need it in the wilderness.",
+   "pt": "Meu pai me ensinou a fazer lâminas mais fortes que a maioria. Me traga um pedaço de pederneira que eu conserto a sua lança também. Você vai precisar dela nos Ermos."
+  },
+  {
+   "i": 69,
+   "n": 301,
+   "som": "",
+   "en": "Where would I get some of this flint?",
+   "pt": "Onde eu arranjo essa tal pederneira?"
+  },
+  {
+   "i": 70,
+   "n": 302,
+   "som": "",
+   "en": "They say your aunt Morlis has been hoarding a piece. She's so\r\n ill-tempered I don't think anyone's asked her. Of course, the witch will want\r\n something in return.",
+   "pt": "Dizem que sua tia Morlis anda guardando um pedaço. Ela é tão mal-humorada que acho que ninguém pediu. Claro que a bruxa vai querer alguma coisa em troca."
+  },
+  {
+   "i": 71,
+   "n": 303,
+   "som": "",
+   "en": "Thanks. Goodbye.",
+   "pt": "Valeu. Adeus."
+  },
+  {
+   "i": 72,
+   "n": 304,
+   "som": "",
+   "en": "Did you talk your aunt out of her flint?",
+   "pt": "Conseguiu tirar a pederneira da sua tia?"
+  },
+  {
+   "i": 73,
+   "n": 305,
+   "som": "",
+   "en": "Yes, I have some right here.",
+   "pt": "Sim, tenho um pedaço aqui."
+  },
+  {
+   "i": 74,
+   "n": 306,
+   "som": "",
+   "en": "Not yet.",
+   "pt": "Ainda não."
+  },
+  {
+   "i": 75,
+   "n": 307,
+   "som": "",
+   "en": "It's a good piece. Give me your spear.",
+   "pt": "É um bom pedaço. Me dê a sua lança."
+  },
+  {
+   "i": 76,
+   "n": 308,
+   "som": "",
+   "en": "Here you go.",
+   "pt": "Aqui está."
+  },
+  {
+   "i": 77,
+   "n": 309,
+   "som": "",
+   "en": "I guess I don't have one.",
+   "pt": "Acho que não tenho lança."
+  },
+  {
+   "i": 78,
+   "n": 310,
+   "som": "",
+   "en": "Now, you put the pieces like so...",
+   "pt": "Agora, você encaixa as peças assim..."
+  },
+  {
+   "i": 79,
+   "n": 311,
+   "som": "",
+   "en": "The Chosen One without a spear? Well, you'll have to take one of\r\n mine. Now, let's get to work...",
+   "pt": "A Alma Escolhida sem lança? Bom, vai ter que levar uma das minhas. Agora, mãos à obra..."
+  },
+  {
+   "i": 80,
+   "n": 312,
+   "som": "",
+   "en": "Here is your new spear.",
+   "pt": "Aqui está a sua lança nova."
+  },
+  {
+   "i": 81,
+   "n": 313,
+   "som": "",
+   "en": "Thank you, my friend -- this will help a lot.",
+   "pt": "Valeu, meu amigo -- isso vai ajudar muito."
+  },
+  {
+   "i": 82,
+   "n": 314,
+   "som": "",
+   "en": "Yes, but I was wondering about your spear. It looks a little\r\n different.",
+   "pt": "Sim, mas eu queria saber da sua lança. Parece um pouco diferente."
+  },
+  {
+   "i": 83,
+   "n": 400,
+   "som": "",
+   "en": "Welcome home, Chosen One! Did you find the vault? Have you returned with the GECK?",
+   "pt": "Boas-vindas ao lar, Alma Escolhida! Encontrou o refúgio? Voltou com o G.E.C.K.?"
+  },
+  {
+   "i": 84,
+   "n": 401,
+   "som": "",
+   "en": "Me not find yet.",
+   "pt": "Eu não achar ainda."
+  },
+  {
+   "i": 85,
+   "n": 402,
+   "som": "",
+   "en": "No, I haven't found it yet.",
+   "pt": "Não, ainda não encontrei."
+  },
+  {
+   "i": 86,
+   "n": 403,
+   "som": "",
+   "en": "I'm not in the mood for your questions. Goodbye.",
+   "pt": "Não estou a fim das suas perguntas. Adeus."
+  },
+  {
+   "i": 87,
+   "n": 404,
+   "som": "",
+   "en": "Things are not going well, Chosen One. The drought is getting worse and our crops are\r\n sure to fail. We are trying to salvage what we can to build up our food reserves.",
+   "pt": "As coisas não vão bem, Alma Escolhida. A seca está piorando e a colheita com certeza vai se perder. Estamos tentando salvar o que der pra aumentar as reservas de comida."
+  },
+  {
+   "i": 88,
+   "n": 405,
+   "som": "",
+   "en": "Why no trade with other village?",
+   "pt": "Por que não trocar com outra aldeia?"
+  },
+  {
+   "i": 89,
+   "n": 406,
+   "som": "",
+   "en": "Me doing best me can. Me find GECK. Me return.",
+   "pt": "Eu fazer melhor que eu poder. Eu achar G.E.C.K. Eu voltar."
+  },
+  {
+   "i": 90,
+   "n": 407,
+   "som": "",
+   "en": "Why can't we trade with other villages for the food we need? ",
+   "pt": "Por que não podemos trocar com outras aldeias a comida de que precisamos? "
+  },
+  {
+   "i": 91,
+   "n": 408,
+   "som": "",
+   "en": "I'm doing my best. When I find the GECK I'll return with it.",
+   "pt": "Estou fazendo o que posso. Quando achar o G.E.C.K., eu volto com ele."
+  },
+  {
+   "i": 92,
+   "n": 409,
+   "som": "",
+   "en": "We are a simple people and have little to offer in trade. The few towns that we have\r\n contacted while you were away have shown no interest in helping us.",
+   "pt": "Somos um povo simples e temos pouco a oferecer em troca. As poucas cidades que procuramos enquanto você estava fora não mostraram interesse em nos ajudar."
+  },
+  {
+   "i": 93,
+   "n": 410,
+   "som": "",
+   "en": "Me see.",
+   "pt": "Eu entender."
+  },
+  {
+   "i": 94,
+   "n": 411,
+   "som": "",
+   "en": "I see.",
+   "pt": "Entendo."
+  },
+  {
+   "i": 95,
+   "n": 412,
+   "som": "",
+   "en": "You are our hope, Chosen One. Please do not fail us!",
+   "pt": "Você é a nossa esperança, Alma Escolhida. Por favor, não nos decepcione!"
+  },
+  {
+   "i": 96,
+   "n": 413,
+   "som": "",
+   "en": "It is good to see you, Chosen One. How fares your quest?",
+   "pt": "Que bom te ver, Alma Escolhida. Como vai a sua missão?"
+  },
+  {
+   "i": 97,
+   "n": 414,
+   "som": "",
+   "en": "Me still look.",
+   "pt": "Eu ainda procurar."
+  },
+  {
+   "i": 98,
+   "n": 415,
+   "som": "",
+   "en": "I'm still looking.",
+   "pt": "Ainda estou procurando."
+  },
+  {
+   "i": 99,
+   "n": 416,
+   "som": "",
+   "en": "I don't want to talk about it.",
+   "pt": "Não quero falar sobre isso."
+  },
+  {
+   "i": 100,
+   "n": 417,
+   "som": "",
+   "en": "You must hurry. Things are getting worse here at home. Soon there will be little food and\r\n the Elder speaks of rationing what we have. I fear for the future of Arroyo.",
+   "pt": "Você precisa se apressar. As coisas estão piorando aqui em casa. Logo vai haver pouca comida, e a Anciã fala em racionar o que temos. Temo pelo futuro de Arroyo."
+  },
+  {
+   "i": 101,
+   "n": 418,
+   "som": "",
+   "en": "Chosen One! Please tell me that you have completed your quest. Our village is dying, and so\r\n are our people. ",
+   "pt": "Alma Escolhida! Por favor, diga que completou a missão. Nossa aldeia está morrendo, e nosso povo também. "
+  },
+  {
+   "i": 102,
+   "n": 419,
+   "som": "",
+   "en": "No, me still look.",
+   "pt": "Não, eu ainda procurar."
+  },
+  {
+   "i": 103,
+   "n": 420,
+   "som": "",
+   "en": "No, I'm still looking.",
+   "pt": "Não, ainda estou procurando."
+  },
+  {
+   "i": 104,
+   "n": 421,
+   "som": "",
+   "en": "How are things?",
+   "pt": "Como vão as coisas?"
+  },
+  {
+   "i": 105,
+   "n": 422,
+   "som": "",
+   "en": "I am sorry, Chosen One, but I am beginning to question my faith in you. The very lives of\r\n our people are in your hands. Please find the holy Thirteen and return to us with the GECK!",
+   "pt": "Sinto muito, Alma Escolhida, mas começo a duvidar da minha fé em você. A vida do nosso povo está nas suas mãos. Por favor, encontre o Treze sagrado e volte com o G.E.C.K.!"
+  },
+  {
+   "i": 106,
+   "n": 423,
+   "som": "",
+   "en": "Our crops fail, the brahmin die, everyone goes hungry now. The cries of the children at night\r\n allow no one any sleep. We are becoming a desperate people.",
+   "pt": "A colheita se perde, os brahmin morrem, agora todo mundo passa fome. O choro das crianças à noite não deixa ninguém dormir. Estamos virando um povo desesperado."
+  },
+  {
+   "i": 107,
+   "n": 424,
+   "som": "",
+   "en": "Me continue look.",
+   "pt": "Eu continuar procurar."
+  },
+  {
+   "i": 108,
+   "n": 425,
+   "som": "",
+   "en": "I'll do what I can.",
+   "pt": "Vou fazer o que puder."
+  },
+  {
+   "i": 109,
+   "n": 426,
+   "som": "",
+   "en": "Once again you return to us, Chosen One. Not empty-handed, I hope?",
+   "pt": "Mais uma vez você volta pra nós, Alma Escolhida. Não de mãos vazias, espero?"
+  },
+  {
+   "i": 110,
+   "n": 427,
+   "som": "",
+   "en": "Me sorry, no find GECK yet.",
+   "pt": "Eu sentir muito, não achar G.E.C.K. ainda."
+  },
+  {
+   "i": 111,
+   "n": 428,
+   "som": "",
+   "en": "I'm sorry, I still haven't found the GECK.",
+   "pt": "Sinto muito, ainda não encontrei o G.E.C.K."
+  },
+  {
+   "i": 112,
+   "n": 429,
+   "som": "",
+   "en": "I've had enough of this.",
+   "pt": "Pra mim já chega disso."
+  },
+  {
+   "i": 113,
+   "n": 430,
+   "som": "",
+   "en": "People are dying here while you stroll about the lands. Perhaps you should be searching\r\n elsewhere instead of returning here.",
+   "pt": "Tem gente morrendo aqui enquanto você passeia por aí. Talvez você devesse procurar em outro lugar em vez de voltar pra cá."
+  },
+  {
+   "i": 114,
+   "n": 500,
+   "som": "",
+   "en": "Have you talked to the Elder yet?",
+   "pt": "Já falou com a Anciã?"
+  },
+  {
+   "i": 115,
+   "n": 1000,
+   "som": "",
+   "en": "Elder",
+   "pt": "Anciã"
+  },
+  {
+   "i": 116,
+   "n": 1001,
+   "som": "",
+   "en": "Founder",
+   "pt": "Fundador"
+  },
+  {
+   "i": 117,
+   "n": 1002,
+   "som": "",
+   "en": "Vault Dweller",
+   "pt": "Habitante do Refúgio"
+  },
+  {
+   "i": 118,
+   "n": 1003,
+   "som": "",
+   "en": "Arroyo",
+   "pt": "Arroyo"
+  },
+  {
+   "i": 119,
+   "n": 1004,
+   "som": "",
+   "en": "Klamath",
+   "pt": "Klamath"
+  },
+  {
+   "i": 120,
+   "n": 1005,
+   "som": "",
+   "en": "Vault",
+   "pt": "Refúgio"
+  },
+  {
+   "i": 121,
+   "n": 1006,
+   "som": "",
+   "en": "Chosen One",
+   "pt": "Alma Escolhida"
+  },
+  {
+   "i": 122,
+   "n": 1007,
+   "som": "",
+   "en": "Shaman",
+   "pt": "Xamã"
+  },
+  {
+   "i": 123,
+   "n": 1008,
+   "som": "",
+   "en": "Hakunin",
+   "pt": "Hakunin"
+  },
+  {
+   "i": 124,
+   "n": 1009,
+   "som": "",
+   "en": "Healing Powder",
+   "pt": "Pó curativo"
+  },
+  {
+   "i": 125,
+   "n": 1010,
+   "som": "",
+   "en": "Bridge",
+   "pt": "Ponte"
+  },
+  {
+   "i": 126,
+   "n": 1011,
+   "som": "",
+   "en": "Mynoc",
+   "pt": "Mynoc"
+  },
+  {
+   "i": 127,
+   "n": 1100,
+   "som": "",
+   "en": "The Elder is your mother and our leader.",
+   "pt": "A Anciã é sua mãe e nossa líder."
+  },
+  {
+   "i": 128,
+   "n": 1101,
+   "som": "",
+   "en": "Our great ancestor who gave us knowledge.",
+   "pt": "Nosso grande ancestral, que nos deu o conhecimento."
+  },
+  {
+   "i": 129,
+   "n": 1102,
+   "som": "",
+   "en": "The first to fight and win over chaos.",
+   "pt": "O primeiro a lutar e a vencer o caos."
+  },
+  {
+   "i": 130,
+   "n": 1103,
+   "som": "",
+   "en": "That would be our beautiful village.",
+   "pt": "Seria a nossa bela aldeia."
+  },
+  {
+   "i": 131,
+   "n": 1104,
+   "som": "",
+   "en": "That’s a trading outpost a few days east of here.",
+   "pt": "É um posto de comércio a uns dias de viagem a leste daqui."
+  },
+  {
+   "i": 132,
+   "n": 1105,
+   "som": "",
+   "en": "The Vault is heaven.",
+   "pt": "O Refúgio é o paraíso."
+  },
+  {
+   "i": 133,
+   "n": 1106,
+   "som": "",
+   "en": "You are the Chosen One.",
+   "pt": "Você é a Alma Escolhida."
+  },
+  {
+   "i": 134,
+   "n": 1107,
+   "som": "",
+   "en": "He heals us with his herbs and magic. He is in the\r\n north part of our village.",
+   "pt": "Ele nos cura com suas ervas e magia. Fica na parte norte da aldeia."
+  },
+  {
+   "i": 135,
+   "n": 1108,
+   "som": "",
+   "en": "He heals us with his herbs and magic. He is in the\r\n north part of our village.",
+   "pt": "Ele nos cura com suas ervas e magia. Fica na parte norte da aldeia."
+  },
+  {
+   "i": 136,
+   "n": 1109,
+   "som": "",
+   "en": "It is a magic powder which will heal you, but will\r\n make you sleepy.",
+   "pt": "É um pó mágico que cura, mas dá sono."
+  },
+  {
+   "i": 137,
+   "n": 1110,
+   "som": "",
+   "en": "The Great Bridge exits our village in the south.",
+   "pt": "A Grande Ponte é a saída sul da nossa aldeia."
+  },
+  {
+   "i": 138,
+   "n": 1111,
+   "som": "",
+   "en": "That would be me.",
+   "pt": "Seria eu."
+  }
+ ]
+}

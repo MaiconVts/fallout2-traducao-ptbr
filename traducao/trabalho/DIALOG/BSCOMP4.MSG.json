@@ -1,0 +1,124 @@
+{
+ "arquivo": "DIALOG/BSCOMP4.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a computer terminal.",
+   "pt": "Você vê um terminal de computador."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the security computer terminal.",
+   "pt": "Você vê o terminal de computador da segurança."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a standard computer terminal. It appears to be functional and ready for input.",
+   "pt": "Você vê um terminal de computador comum. Parece estar funcionando e pronto pra receber comandos."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "This terminal monitors the force field generators. It indicates that everything is functioning\r\n normally.",
+   "pt": "Este terminal monitora os geradores do campo de força. Ele indica que tudo está funcionando normalmente."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "This terminal monitors the force field generators. It indicates that the unit is off line due\r\n to power failure.",
+   "pt": "Este terminal monitora os geradores do campo de força. Ele indica que a unidade está fora do ar por falta de energia."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Turn the force field off.",
+   "pt": "Desligar o campo de força."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Turn the force field on.",
+   "pt": "Ligar o campo de força."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Done.",
+   "pt": "Pronto."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You give the command to deactivate the force field.",
+   "pt": "Você dá o comando para desativar o campo de força."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "You can't seem to get around the security codes to deactivate the force field.",
+   "pt": "Você não consegue contornar os códigos de segurança para desativar o campo de força."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Done.",
+   "pt": "Pronto."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "You give the command to activate the force field.",
+   "pt": "Você dá o comando para ativar o campo de força."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You can't seem to get around the security codes to activate the force field.",
+   "pt": "Você não consegue contornar os códigos de segurança para ativar o campo de força."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "Done.",
+   "pt": "Pronto."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "This terminal monitors the force field generators. It indicates that the force field is off.",
+   "pt": "Este terminal monitora os geradores do campo de força. Ele indica que o campo de força está desligado."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "This terminal monitors the force field generators. It indicates that the force field has been\r\n temporarily disabled.",
+   "pt": "Este terminal monitora os geradores do campo de força. Ele indica que o campo de força foi temporariamente desativado."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "This terminal monitors the force field generators. It indicates that the force field has been\r\n compromised.",
+   "pt": "Este terminal monitora os geradores do campo de força. Ele indica que o campo de força foi comprometido."
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+# 0. QUICK LOOK
+{100}{}{Você vê um guarda.}
+
+# 0. LOOK
+{150}{}{Você vê um guarda entediado. Parece que ele queria estar em qualquer outro lugar.}
+{151}{}{Você vê um dos guardas entediados do Myron.}
+{152}{}{Você vê um dos guardas entediados do Myron. Parece que ele queria estar em qualquer outro lugar.}
+
+# 1. FLOAT [TOUCH LOCKER] (WTG)
+{200}{}{Mexe nas minhas coisas de novo, e eu te mato.}
+
+# 2. FLOAT [TOUCH DOOR AND MYRON_PERMISSION = TRUE] (WTG)
+{205}{}{Pode entrar. Tá tudo certo.}
+{206}{}{Vai lá. Tá liberado.}
+
+# 3. FLOAT [TOUCH DOOR] (WTG)
+{210}{}{Encosta nessa porta de novo, e vai voltar com um toco.}
+{211}{}{Sai daí.}
+
+# 4. COMPANION: MYRON (X)
+{215}{}{E aí, Myron. Vai dar uma volta?}
+{216}{}{Se cuida, Myron.}
+{217}{}{Não vai se meter em encrenca, Myron, beleza?}
+{218}{}{Não vai muito longe, Myron.}
+
+# 5. FLOAT [MADE MAN]
+{225}{}{Ei, }
+{5225}{}{! E aí?}
+
+# 6. FLOAT [MADE MAN, NOT MORDINO, ARMED]
+{230}{}{É um dos }
+{5230}{}{s! Passa fogo!}
+
+# 7. FLOAT/CLICK [MALE, MADE MAN, NOT SAME FAMILY]
+{235}{}{Cê tem uns cojones, aparecendo por aqui. Sugiro que perca eles e vá andando.}
+{236}{}{Cê tá com cara de um }
+
+# 8. CLICK [FEMALE, MADE MAN, NOT SAME FAMILY]
+{240}{}{Não era melhor voltar pro teu }
+{241}{}{Cê tá com cara de uma }
+
+# 9. FLOAT [ARMED, MALE, NO REP]
+{245}{}{Guarda essa arma... a não ser que cê QUEIRA encrenca.}
+
+# 10. FLOAT [SNEAK, MALE, NO REP]
+{250}{}{Intruso!}
+
+# 11. FLOAT [COMPANION: ROBOBRAIN]
+{260}{}{Tira essa lata de lixo com rodas daqui.}
+{261}{}{Aqui não entra robô. Cai fora.}
+{262}{}{Esse robô vai virar sucata se ficar.}
+
+# 12. FLOAT [COMPANION: MARCUS]
+{270}{}{*Bem* que eu senti cheiro de mutante. Tira ele daqui antes que a gente se irrite.}
+{271}{}{Cê é amante de mutante? O lugar dele é LÁ FORA. Senão...}
+{272}{}{Esse mutante tá querendo virar alvo de treino? Se ficar por aí, vai conseguir o que quer.}
+
+# 13. FLOAT [COMPANION: LENNY]
+{280}{}{*Bem* que eu senti cheiro de coisa podre. Tira esse teu necrótico daqui.}
+{281}{}{Tira esse necrótico fedorento filho da puta daqui. Agora.}
+{282}{}{Se esse necrótico não sair daqui num minuto, vai ficar mais morto do que já tá.}
+
+# 14. [PORN STAR, FEMALE OR FEMALE, CHR > 5] (WTG)
+{290}{}{::Uau.:: Olha SÓ pra ISSO.}
+{291}{}{Ei, chica, tá procurando companhia?}
+{292}{}{Quer perder um tempinho com a gente, chica?}
+{293}{}{::Uiva que nem lobo quando te vê:: Auuuuuuu!}
+
+# 15. [SLAVER] (WTG)
+{300}{}{Que diabo cê quer, escravagista? Os escravos ficam lá em cima.}
+
+# 16. FLOAT [MYRON_LEFT_STABLES] (WTG)
+{305}{}{Que que aconteceu com o Myron?}
+
+# 17. FLOAT [NORMAL] (WTG)
+{310}{}{O Myron ainda tá dormindo pra passar o barato?}
+{311}{}{Que tédio.}
+{312}{}{Viu a luta ontem à noite?}
+{313}{}{Não vejo a hora desse turno acabar.}
+
+# 18. INTRO (WTG)
+{320}{}{Posso ajudar, amigo? Essa área é proibida.}
+{321}{}{Ora, ora, ora... temos uma estrela entre nós. Cê tem hora marcada com o Myron, chica?}
+{322}{}{Posso ajudar, chica? Essa área é proibida.}
+{323}{}{(O guarda sorri e te olha de cima a baixo.) Tem hora marcada com o Myron, chica?}
+{324}{}{Mim querer paz mundial}
+{325}{}{Mim querer passar da porta}
+{326}{}{Quem tu}
+{327}{}{Sair andando}
+{328}{}{Proibida? O que tem atrás daquela porta?}
+{329}{}{Vim falar com o Myron.}
+{330}{}{Vim falar com o Myron. Tenho um crachá.}
+{331}{}{Vim falar com o Myron. Eu e ele temos um "compromisso especial", entende?}
+{332}{}{Tenho, sim. Vai me deixar aqui parada, bonitão, ou já cansou de olhar?}
+{333}{}{Perdão? Que hora marcada?}
+{334}{}{Desculpa, sala errada. Já vou indo.}
+
+# 19. RETARD (18)
+{350}{}{Fugiu da tua baia, é? Melhor voltar com essa bunda lá pra cima antes que a gente te meta numa jaula.}
+{351}{}{MIM QUERER PAZ MUNDIAL MIM QUERER PAZ MUNDIAL}
+{352}{}{MIM DIZER MIM QUERER PASSAR DA PORTA}
+{353}{}{QUEM TU}
+{354}{}{Sair arrastando os pés}
+
+# 20. LOUD RETARD (19)
+{360}{}{(Prepara a arma.) Vou adorar isso. Faz pelo menos uma hora que não bato num escravo...}
+{361}{}{(Prepara a arma.) Vou adorar isso. Faz dois dias que não mato ninguém...}
+{362}{}{TU QUEM SE MACHUCAR}
+{363}{}{ ESMAGAR}
+{364}{}{Tenta correr.}
+{365}{}{Escuta aqui, cê tá pra levar a maior surra da tua vida.}
+
+# 21. WHAT'S BEHIND THAT DOOR? (18, 30)
+{370}{}{(Faz cara de desprezo.) Foi mal. É só "pra quem precisa saber". Agora vaza... amigo.}
+{371}{}{(Faz cara de desprezo.) Foi mal. É só "pra quem precisa saber". Agora vaza, chica.}
+{374}{}{Me deixa passar. Tenho que passar daquela porta.}
+{375}{}{Tá bom, tá bom.}
+
+# 22. I'M HERE TO SEE MYRON (18, 21, 30)
+{380}{}{Ah, TEM, é? Ora, caramba, por que não falou antes? A gente podia ter pulado essa conversa toda, e eu já podia ter te mandado à merda desde o começo.}
+{381}{}{O Myron está me esperando. É melhor me deixar falar com ele, ou você vai ouvir falar disso depois.}
+
+# 23. MYRON'S EXPECTING ME (22, 29)
+{390}{}{Naum. Cê não vai falar com ele. Agora vaza antes que cê me irrite.}
+{391}{}{Pode pelo menos dar um recado meu pra ele?}
+
+# 24. MYRON'S EXPECTING ME  2 (21, 22, 23)
+{400}{}{Nada. Agora VAZA, seu merdinha.}
+{401}{}{Vou ficar aqui até vocês me deixarem entrar. Aliás, queria ver vocês TENTAREM me tirar.}
+{402}{}{Vou ficar aqui até vocês me deixarem entrar. Aliás, queria ver os seus sacos de merda TENTAREM me tirar.}
+{404}{}{Tudo bem.}
+
+# 25. I'M STAYING (24)
+{411}{}{Nem eu...}
+{412}{}{Defenda-se.}
+
+# 26. MYRON + BADGE (18, 21, 22, 23, 24, 29, 30)
+{425}{}{É? Deixa eu ver. Hmmmm. (Confere o crachá e dá de ombros.) Tá bom, mas seja rápido. O Myron tá ocupado e não gosta de ser incomodado.}
+{426}{}{Entendi.}
+
+# 27. SURE DO (18)
+{435}{}{(Os olhos sobem e descem pelo seu corpo.) É, por enquanto... heh heh... mas pode ser que eu precise de OUTRA enchida um pouco mais tarde. Quando cê terminar lá dentro, quer dizer.}
+{436}{}{Vou... lembrar disso. Posso entrar?}
+{437}{}{A gente vê, tá?}
+
+# 28. CAN I HEAD ON IN? (27, 31)
+{445}{}{Claro, docinho. Vai lá.}
+{446}{}{É, vai lá.}
+{447}{}{Valeu.}
+
+# 29. SKANKY REFUSAL (18)
+{455}{}{Você? Há! Chica, a não ser que o Myron tenha ficado cego de repente, cê não entra aí. Eu conheço o gosto dele, né? Ele não tem interesse em puta esquisitona mendigando Jet.}
+{457}{}{Olha, vim falar com o Myron. Tenho um crachá.}
+{458}{}{Já vou indo.}
+
+# 30. APPOINTMENT? (18)
+{465}{}{Ah, foi mal. Achei que era outra pessoa. Que que cê quer, chica?}
+{466}{}{O que tem atrás daquela porta?}
+
+# 31. MADE MAN OR PERMISSION (WTG)
+{475}{}{O Myron tá te esperando?}
+{5476}{}{! O Myron tá bem atrás daquela porta. Ele tá te esperando?}
+{477}{}{Sim. Posso entrar? Temos negócios a tratar.}
+{478}{}{Não, agora não. Se cuidem, rapazes.}
+
+# 32. MYRON AIN'T AROUND (WTG)
+{485}{}{O Myron não tá.}
+{5486}{}{, e aí? Ah, ei... o Myron não tá.}
+{487}{}{Posso entrar mesmo assim?}
+
+# 33. MYRON AIN'T AROUND 2 (32)
+{495}{}{(Dá de ombros.) Pouco me importa. Se quiser esperar ele, vai em frente. Não sei quando ele volta... nem se ele vai voltar.}
+
+# END LINES
+{5236}{}{ homem que não sabe quando vai morrer.}
+{5240}{}{ canil, puta?}
+{5241}{}{ vadia que não sabe quando vai morrer.}

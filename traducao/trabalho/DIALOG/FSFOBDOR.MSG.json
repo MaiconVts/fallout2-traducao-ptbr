@@ -1,0 +1,33 @@
+{
+ "arquivo": "DIALOG/FSFOBDOR.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a door.",
+   "pt": "Você vê uma porta."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a door.",
+   "pt": "Você vê uma porta."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a door. There doesn't seem to be a lock on it like a normal doors.",
+   "pt": "Você vê uma porta. Não parece ter fechadura como as portas normais."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You produce no effect.",
+   "pt": "Você não produz nenhum efeito."
+  }
+ ]
+}

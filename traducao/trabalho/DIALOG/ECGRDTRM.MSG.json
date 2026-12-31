@@ -1,0 +1,54 @@
+{
+ "arquivo": "DIALOG/ECGRDTRM.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a terminal with a functioning water chip.",
+   "pt": "Você vê um terminal com um chip de água funcionando."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a terminal with a malfunctioning water chip.",
+   "pt": "Você vê um terminal com um chip de água defeituoso."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You have broken the water chip... it might be anywhere from 100 to 150 days before this\r\n Vault runs out of water. For some reason, this thought comforts you.",
+   "pt": "Você quebrou o chip de água... podem faltar de 100 a 150 dias para este Refúgio ficar sem água. Por algum motivo, esse pensamento consola você."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Whoops.",
+   "pt": "Ops."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "*Beep*",
+   "pt": "*Bip*"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "*Bee-Oop*",
+   "pt": "*Bi-Up*"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "*Beep* *Bee-Oop*",
+   "pt": "*Bip* *Bi-Up*"
+  }
+ ]
+}

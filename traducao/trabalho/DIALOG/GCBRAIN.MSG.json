@@ -1,0 +1,1146 @@
+{
+ "arquivo": "DIALOG/GCBRAIN.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see an unusually large molerat.",
+   "pt": "Você vê um rato-toupeira de tamanho fora do comum."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see The Brain.",
+   "pt": "Você vê The Brain."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a huge, albino molerat. It seems to have a swollen cranium and is particularly\r\n intelligent looking.",
+   "pt": "Você vê um enorme rato-toupeira albino. Ele parece ter o crânio inchado e tem um ar especialmente inteligente."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "You are even more foolish than most of your kind to cross me. Now you must die.",
+   "pt": "Você é ainda mais idiota que a maioria da sua espécie por me desafiar. Agora tem que morrer."
+  },
+  {
+   "i": 4,
+   "n": 120,
+   "som": "",
+   "en": "I don’t know how you got in here -- but you must be able to find your way out the same way.",
+   "pt": "Não sei como você entrou aqui -- mas deve conseguir achar a saída do mesmo jeito."
+  },
+  {
+   "i": 5,
+   "n": 121,
+   "som": "",
+   "en": "I don’t have time for your pestering. I’m planning a way to take over the world. Go away.",
+   "pt": "Não tenho tempo para a sua amolação. Estou planejando um modo de dominar o mundo. Vá embora."
+  },
+  {
+   "i": 6,
+   "n": 122,
+   "som": "",
+   "en": "Don’t bother me. I won’t warn you again.",
+   "pt": "Não me incomode. Não vou avisar de novo."
+  },
+  {
+   "i": 7,
+   "n": 123,
+   "som": "",
+   "en": "That’s it. Zomak! Kill him for me!",
+   "pt": "Chega. Zomak! Mate essa criatura para mim!"
+  },
+  {
+   "i": 8,
+   "n": 130,
+   "som": "",
+   "en": "Renewal is at hand. But it won’t get any closer unless you get moving on repairing our Atomic\r\n Reactor. (to himself) Humans... they’re so disappointing. ",
+   "pt": "A Renovação está próxima. Mas não vai chegar mais perto se você não se mexer para consertar o nosso Reator Atômico. (para si mesmo) Humanos... são tão decepcionantes. "
+  },
+  {
+   "i": 9,
+   "n": 131,
+   "som": "",
+   "en": "Repair the Atomic Reactor?",
+   "pt": "Consertar o Reator Atômico?"
+  },
+  {
+   "i": 10,
+   "n": 132,
+   "som": "",
+   "en": "Oh yeah. Well, I’ll be going then. Goodbye.",
+   "pt": "Ah, é. Bom, então vou indo. Adeus."
+  },
+  {
+   "i": 11,
+   "n": 140,
+   "som": "",
+   "en": "I smell one of my Talismans on you, but I don’t remember giving you one.",
+   "pt": "Sinto em você o cheiro de um dos meus Talismãs, mas não me lembro de ter lhe dado um."
+  },
+  {
+   "i": 12,
+   "n": 141,
+   "som": "",
+   "en": "I found it.",
+   "pt": "Eu achei."
+  },
+  {
+   "i": 13,
+   "n": 142,
+   "som": "",
+   "en": "Uh, you must have forgotten.",
+   "pt": "Hã, você deve ter esquecido."
+  },
+  {
+   "i": 14,
+   "n": 143,
+   "som": "",
+   "en": "It’s just my aftershave. Old Mice —- do you like it?",
+   "pt": "É só a minha loção pós-barba. Old Mice —- gostou?"
+  },
+  {
+   "i": 15,
+   "n": 144,
+   "som": "",
+   "en": "I killed one of your drones and took it from his still warm corpse.",
+   "pt": "Matei um dos seus zangões e tirei do cadáver ainda quente."
+  },
+  {
+   "i": 16,
+   "n": 150,
+   "som": "",
+   "en": "Are you ready to become one of us?",
+   "pt": "Você topa se tornar um de nós?"
+  },
+  {
+   "i": 17,
+   "n": 151,
+   "som": "",
+   "en": "I was born ready. Where do I sign up?",
+   "pt": "Nasci para isso. Onde assino?"
+  },
+  {
+   "i": 18,
+   "n": 152,
+   "som": "",
+   "en": "You mean become a giant rat?",
+   "pt": "Você quer dizer virar um rato gigante?"
+  },
+  {
+   "i": 19,
+   "n": 153,
+   "som": "",
+   "en": "I don’t want any part of what you are.",
+   "pt": "Não quero nada a ver com o que você é."
+  },
+  {
+   "i": 20,
+   "n": 154,
+   "som": "",
+   "en": "Just who are us, uh, I mean, you?",
+   "pt": "Quem são exatamente nós, hã, quer dizer, vocês?"
+  },
+  {
+   "i": 21,
+   "n": 160,
+   "som": "",
+   "en": "In order to survive, both Gecko and Vault City will need to cooperate. Vault City needs the\r\n power from our Atomic Reactor in order to expand, and we need Vault City’s medical technology. Unless\r\n we cooperate, both cities will stagnate. Vault City needs to help us to repair our Powerplant.",
+   "pt": "Para sobreviver, tanto Gecko quanto Vault City vão precisar cooperar. Vault City precisa da energia do nosso Reator Atômico para se expandir, e nós precisamos da tecnologia médica de Vault City. Se não cooperarmos, as duas cidades vão estagnar. Vault City precisa nos ajudar a consertar a nossa Usina."
+  },
+  {
+   "i": 22,
+   "n": 161,
+   "som": "",
+   "en": "How are you going to get them to do that?",
+   "pt": "Como você vai conseguir que façam isso?"
+  },
+  {
+   "i": 23,
+   "n": 170,
+   "som": "",
+   "en": "I am known simply as The Brain. A tribute to my genius. Few things within Gecko, and only a few more\r\n without, escape my notice.",
+   "pt": "Sou conhecido simplesmente como The Brain. Um tributo à minha genialidade. Poucas coisas dentro de Gecko, e só algumas mais fora dela, escapam à minha atenção."
+  },
+  {
+   "i": 24,
+   "n": 171,
+   "som": "",
+   "en": "But you're just a giant rat.",
+   "pt": "Mas você é só um rato gigante."
+  },
+  {
+   "i": 25,
+   "n": 172,
+   "som": "",
+   "en": "You said something about joining you?",
+   "pt": "Você falou alguma coisa sobre me juntar a você?"
+  },
+  {
+   "i": 26,
+   "n": 180,
+   "som": "",
+   "en": "I don’t care where you got it. The real question is whether you intend to join us and wear it\r\n in earnest. ",
+   "pt": "Não me importa onde você o conseguiu. A verdadeira questão é se pretende se juntar a nós e usá-lo de coração. "
+  },
+  {
+   "i": 27,
+   "n": 181,
+   "som": "",
+   "en": "Join you? What do you mean?",
+   "pt": "Me juntar a você? Como assim?"
+  },
+  {
+   "i": 28,
+   "n": 182,
+   "som": "",
+   "en": "I’d rather clean your cage than join you.",
+   "pt": "Prefiro limpar a sua gaiola a me juntar a você."
+  },
+  {
+   "i": 29,
+   "n": 190,
+   "som": "",
+   "en": "Well, as part of my plan to rule the world, I intend to reward my ghoul followers by finding a\r\n way to restore their humanity.",
+   "pt": "Bem, como parte do meu plano para dominar o mundo, pretendo recompensar os meus seguidores necróticos encontrando uma forma de restaurar a humanidade deles."
+  },
+  {
+   "i": 30,
+   "n": 191,
+   "som": "",
+   "en": "How are you going to do that?",
+   "pt": "Como você vai fazer isso?"
+  },
+  {
+   "i": 31,
+   "n": 200,
+   "som": "",
+   "en": "When I unite Gecko and Vault City under my rulership, I will dedicate Vault City’s medical labs\r\n to finding a way to reverse the effects of radiation that turned the people into ghouls. They will be\r\n renewed, reborn as humans once again.",
+   "pt": "Quando eu unir Gecko e Vault City sob o meu governo, vou dedicar os laboratórios médicos de Vault City a achar um modo de reverter os efeitos da radiação que transformou as pessoas em necróticos. Elas serão renovadas, renascidas humanas mais uma vez."
+  },
+  {
+   "i": 32,
+   "n": 201,
+   "som": "",
+   "en": "That doesn’t sound so bad.",
+   "pt": "Não parece tão ruim."
+  },
+  {
+   "i": 33,
+   "n": 210,
+   "som": "",
+   "en": "The Ankh is a symbol of life. Once I’ve given you this talisman you’ll be one of us. And your\r\n comrades will be more likely to help you along the path towards Renewal. But be careful who you show\r\n it to.",
+   "pt": "O Ankh é um símbolo de vida. Depois que eu lhe der este talismã, você será dos nossos. E os seus camaradas terão mais disposição para ajudar você no caminho rumo à Renovação. Mas tenha cuidado a quem o mostra."
+  },
+  {
+   "i": 34,
+   "n": 211,
+   "som": "",
+   "en": "Are you ready to accept Renewal and wear my Ankh Talisman?",
+   "pt": "Topa aceitar a Renovação e usar o meu Talismã Ankh?"
+  },
+  {
+   "i": 35,
+   "n": 212,
+   "som": "",
+   "en": "OK, I’ll take your Ankh Talisman.",
+   "pt": "OK, eu aceito o seu Talismã Ankh."
+  },
+  {
+   "i": 36,
+   "n": 213,
+   "som": "",
+   "en": "I don’t want to Renew. I like myself just the way I am. I don’t want your talisman.",
+   "pt": "Não quero me Renovar. Gosto de mim do jeito que sou. Não quero o seu talismã."
+  },
+  {
+   "i": 37,
+   "n": 214,
+   "som": "",
+   "en": "Renewal? What do you mean?",
+   "pt": "Renovação? Como assim?"
+  },
+  {
+   "i": 38,
+   "n": 220,
+   "som": "",
+   "en": "Those fools in Vault City have only signed their death warrants by destroying our reactor.",
+   "pt": "Aqueles tolos de Vault City só assinaram a própria sentença de morte ao destruir o nosso reator."
+  },
+  {
+   "i": 39,
+   "n": 221,
+   "som": "",
+   "en": "Now I have to think of another way to take over the world. Just get out.",
+   "pt": "Agora tenho que pensar em outra forma de dominar o mundo. Suma daqui."
+  },
+  {
+   "i": 40,
+   "n": 222,
+   "som": "",
+   "en": "I’ve had enough of your clumsy meddling. Zomak! Kill this fool for me.",
+   "pt": "Já aguentei demais a sua intromissão desastrada. Zomak! Mate essa criatura tola para mim."
+  },
+  {
+   "i": 41,
+   "n": 230,
+   "som": "",
+   "en": "Repairing the reactor was an excellent first step. One more step is needed to ensure the\r\n survival of both Gecko and Vault City.",
+   "pt": "Consertar o reator foi um excelente primeiro passo. Falta mais um passo para garantir a sobrevivência de Gecko e de Vault City."
+  },
+  {
+   "i": 42,
+   "n": 231,
+   "som": "",
+   "en": "One more step?",
+   "pt": "Mais um passo?"
+  },
+  {
+   "i": 43,
+   "n": 232,
+   "som": "",
+   "en": "Aren’t you the concerned citizen all of a sudden.",
+   "pt": "De repente virou gente de consciência cívica, é?"
+  },
+  {
+   "i": 44,
+   "n": 233,
+   "som": "",
+   "en": "I think I’ve done more than enough. Goodbye.",
+   "pt": "Acho que já fiz mais que o suficiente. Adeus."
+  },
+  {
+   "i": 45,
+   "n": 234,
+   "som": "",
+   "en": "Just why is a giant talking rat so concerned about all of this?",
+   "pt": "E por que um rato gigante falante está tão preocupado com tudo isso?"
+  },
+  {
+   "i": 46,
+   "n": 240,
+   "som": "",
+   "en": "You have done well. Both Vault City and Gecko have reason to rejoice. With our reactor working\r\n at top efficiency, my plan to take over the world may near fruition. Now you may leave. I have work to\r\n do.",
+   "pt": "Você fez um bom trabalho. Tanto Vault City quanto Gecko têm motivos para se alegrar. Com o nosso reator funcionando com eficiência máxima, o meu plano de dominar o mundo está perto de se concretizar. Agora pode ir. Tenho trabalho a fazer."
+  },
+  {
+   "i": 47,
+   "n": 241,
+   "som": "",
+   "en": "Well, I sure didn’t do it for you. Goodbye.",
+   "pt": "Bom, certamente não foi por você que fiz isso. Adeus."
+  },
+  {
+   "i": 48,
+   "n": 242,
+   "som": "",
+   "en": "Big plans for an overbred rat. Goodbye.",
+   "pt": "Grandes planos para um rato crescido demais. Adeus."
+  },
+  {
+   "i": 49,
+   "n": 250,
+   "som": "",
+   "en": "Well, the reactor’s running -- but not very efficiently. We need to use Vault City’s central\r\n computer to analyze our reactor’s output report.",
+   "pt": "Bem, o reator está funcionando -- mas sem muita eficiência. Precisamos usar o computador central de Vault City para analisar o relatório de saída do nosso reator."
+  },
+  {
+   "i": 50,
+   "n": 251,
+   "som": "",
+   "en": "Vault City’s central computer. I’m sure that openminded people like that would be happy to help\r\n a giant mutated rat and a city full of ghouls.",
+   "pt": "O computador central de Vault City. Tenho certeza de que gente de cabeça aberta como aquela vai adorar ajudar um rato mutante gigante e uma cidade cheia de necróticos."
+  },
+  {
+   "i": 51,
+   "n": 252,
+   "som": "",
+   "en": "How do you propose to make that happen?",
+   "pt": "Como você propõe que isso aconteça?"
+  },
+  {
+   "i": 52,
+   "n": 260,
+   "som": "",
+   "en": "Concerned citizen? In a way. In order to take over the world, I have to make sure that there’s\r\n something worth taking over. I need to build a strong powerbase using Gecko and Vault City.",
+   "pt": "Consciência cívica? De certa forma. Para dominar o mundo, preciso garantir que haja alguma coisa que valha a pena dominar. Preciso construir uma base de poder forte usando Gecko e Vault City."
+  },
+  {
+   "i": 53,
+   "n": 261,
+   "som": "",
+   "en": "A rat plotting to take over the world?",
+   "pt": "Um rato tramando dominar o mundo?"
+  },
+  {
+   "i": 54,
+   "n": 270,
+   "som": "",
+   "en": "Well, despite your feelings about a rodent ruling the world, the actions I propose would benefit\r\n thousands of Vault City and Gecko’s citizens. You may not care for me or my motives, but the results\r\n are still well worth working towards.",
+   "pt": "Bem, apesar do que você sente sobre um roedor governar o mundo, as ações que proponho beneficiariam milhares de cidadãos de Vault City e de Gecko. Você pode não gostar de mim nem dos meus motivos, mas os resultados ainda valem bem o esforço."
+  },
+  {
+   "i": 55,
+   "n": 271,
+   "som": "",
+   "en": "Why don’t you tell me about this last step, and I’ll think about helping.",
+   "pt": "Por que você não me fala desse último passo, e eu penso em ajudar?"
+  },
+  {
+   "i": 56,
+   "n": 272,
+   "som": "",
+   "en": "It makes my flesh crawl to think that I’ve already helped you in some way. I’m leaving.\r\n Goodbye.",
+   "pt": "Me dá arrepios pensar que já ajudei você de algum jeito. Estou indo embora. Adeus."
+  },
+  {
+   "i": 57,
+   "n": 280,
+   "som": "",
+   "en": "Well, they will let you if you can show them how much it benefits them. We have an economic\r\n report that proves that optimizing the Gecko atomic powerplant will directly benefit Vault City. I'll\r\n let our comrades here in Gecko know of your mission.",
+   "pt": "Bem, vão deixar, se você conseguir mostrar o quanto isso os beneficia. Temos um relatório econômico que prova que otimizar a usina atômica de Gecko vai beneficiar Vault City diretamente. Vou avisar os nossos camaradas aqui em Gecko da sua missão."
+  },
+  {
+   "i": 58,
+   "n": 281,
+   "som": "",
+   "en": "They’ll give you the Hydroelectric Magnetosphere Regulator if you can prove that doing so benefits Vault City. I have prepared\r\n an economic report that details just how much repairing our powerplant benefits Vault City. I'll let\r\n our comrades here in Gecko know of your mission.",
+   "pt": "Vão lhe dar o Regulador de Magnetosfera Hidrelétrico se você conseguir provar que isso beneficia Vault City. Preparei um relatório econômico que detalha o quanto o conserto da nossa usina beneficia Vault City. Vou avisar os nossos camaradas aqui em Gecko da sua missão."
+  },
+  {
+   "i": 59,
+   "n": 282,
+   "som": "",
+   "en": "That’s great, but who in Vault City would even think of reading such a thing?",
+   "pt": "Ótimo, mas quem em Vault City pensaria em ler uma coisa dessas?"
+  },
+  {
+   "i": 60,
+   "n": 283,
+   "som": "",
+   "en": "Why don't you talk to that old windbag, that stinking sack Festus, in the Power Plant and\r\n see if he can dredge some useful information out of his rotting skull. He may know of a means of optimzing the Power Plant.\r\n I'll let our comrades here in Gecko know of your mission.",
+   "pt": "Por que você não vai falar com aquele velho falastrão, aquele saco fedorento do Festus, na Usina, e vê se ele consegue arrancar alguma informação útil daquele crânio podre? Talvez ele saiba um meio de otimizar a Usina. Vou avisar os nossos camaradas aqui em Gecko da sua missão."
+  },
+  {
+   "i": 61,
+   "n": 284,
+   "som": "",
+   "en": "That sounds like a good idea. Goodbye.",
+   "pt": "Parece uma boa ideia. Adeus."
+  },
+  {
+   "i": 62,
+   "n": 290,
+   "som": "",
+   "en": "I think that McClure is the only Councilmember in Vault City with enough brains to be able to\r\n see past his prejudices. He’ll make sure you get what you need.",
+   "pt": "Acho que McClure é o único membro do Conselho de Vault City com cérebro suficiente para enxergar além dos próprios preconceitos. Ele vai garantir que você consiga o que precisa."
+  },
+  {
+   "i": 63,
+   "n": 291,
+   "som": "",
+   "en": "No way, no how, am I going to be your message boy.",
+   "pt": "De jeito nenhum, nem a pau, vou levar e trazer recado seu."
+  },
+  {
+   "i": 64,
+   "n": 292,
+   "som": "",
+   "en": "Well, I guess it’s worth a shot. Where do I get the disk?",
+   "pt": "Bom, acho que vale a tentativa. Onde pego o disco?"
+  },
+  {
+   "i": 65,
+   "n": 300,
+   "som": "",
+   "en": "You need to go up above, to the junkyard. Look for a ghoul named Gordon. He has the Economic\r\n Data Disk that you need. You’ll have my talisman, so he’ll know to give you the disk.",
+   "pt": "Você precisa subir até o ferro-velho lá em cima. Procure um necrótico chamado Gordon. Ele tem o Holodisco de Dados Econômicos de que você precisa. Você estará com o meu talismã, então ele vai saber que deve lhe entregar o disco."
+  },
+  {
+   "i": 66,
+   "n": 301,
+   "som": "",
+   "en": "What talisman?",
+   "pt": "Que talismã?"
+  },
+  {
+   "i": 67,
+   "n": 310,
+   "som": "",
+   "en": "You’re sure you want to consign all the citizens of both cities to a slow death?",
+   "pt": "Tem certeza de que quer condenar todos os cidadãos das duas cidades a uma morte lenta?"
+  },
+  {
+   "i": 68,
+   "n": 311,
+   "som": "",
+   "en": "Well, I guess not. Okay, tell me where to get the disk.",
+   "pt": "Bom, acho que não. Tá, me diga onde pego o disco."
+  },
+  {
+   "i": 69,
+   "n": 312,
+   "som": "",
+   "en": "Better a slow death than to be ruled by a rat. Goodbye.",
+   "pt": "Antes uma morte lenta do que um rato mandando em mim. Adeus."
+  },
+  {
+   "i": 70,
+   "n": 320,
+   "som": "",
+   "en": "(Sniff, sniff) Hmmm, I smell the distinctive aroma of Cheezy Poofs on you. You don’t happen to\r\n have some to spare do you? I just love Cheezy Poofs.",
+   "pt": "(Funga, funga) Hummm, sinto em você o aroma inconfundível de Cheezy Poofs. Por acaso não teria uns sobrando, teria? Eu simplesmente amo Cheezy Poofs."
+  },
+  {
+   "i": 71,
+   "n": 321,
+   "som": "",
+   "en": "Hmm, nope. No Cheezy Poofs here.",
+   "pt": "Hum, não. Nada de Cheezy Poofs aqui."
+  },
+  {
+   "i": 72,
+   "n": 322,
+   "som": "",
+   "en": "I guess I could spare some Cheezy Poofs.",
+   "pt": "Acho que posso ceder uns Cheezy Poofs."
+  },
+  {
+   "i": 73,
+   "n": 330,
+   "som": "",
+   "en": "Now you’re one of us. Soon, I will take over the world and all of you will be Renewed.",
+   "pt": "Agora você é dos nossos. Em breve, vou dominar o mundo, e vocês todos serão Renovados."
+  },
+  {
+   "i": 74,
+   "n": 331,
+   "som": "",
+   "en": "Uh, yeah. Whatever you say.",
+   "pt": "Hã, tá. Você é quem manda."
+  },
+  {
+   "i": 75,
+   "n": 332,
+   "som": "",
+   "en": "That’s it. That’s enough. This stops right here. Someone’s gotta stomp you out of existence -—\r\n and that someone’s me.",
+   "pt": "Chega. Já deu. Isto acaba aqui. Alguém tem que esmagar você até sumir da existência -— e esse alguém sou eu."
+  },
+  {
+   "i": 76,
+   "n": 340,
+   "som": "",
+   "en": "Well, then, I suppose we have nothing more to say to one another. But you know that I cannot\r\n allow you to leave here alive, unless you’re one of us.",
+   "pt": "Bem, então suponho que não temos mais nada a dizer um ao outro. Mas você sabe que não posso permitir que saia daqui com vida, a não ser que seja dos nossos."
+  },
+  {
+   "i": 77,
+   "n": 341,
+   "som": "",
+   "en": "I’d rather die than join you.",
+   "pt": "Prefiro morrer a me juntar a você."
+  },
+  {
+   "i": 78,
+   "n": 342,
+   "som": "",
+   "en": "Hmm, maybe I’ve been hasty in my judgement.",
+   "pt": "Hum, talvez eu tenha me precipitado no julgamento."
+  },
+  {
+   "i": 79,
+   "n": 343,
+   "som": "",
+   "en": "Bring it on, Willard.",
+   "pt": "Pode vir, Willard."
+  },
+  {
+   "i": 80,
+   "n": 350,
+   "som": "",
+   "en": "You fool. Zomak! Kill this intruder for me.",
+   "pt": "Sua anta. Zomak! Mate essa criatura intrusa para mim."
+  },
+  {
+   "i": 81,
+   "n": 360,
+   "som": "",
+   "en": "You humans have such limited tolerances. I would have remained a normal rat if you humans\r\n hadn’t done your best to destroy the world. If it weren’t for the radiation, I wouldn’t be\r\n what I am today.",
+   "pt": "Vocês, humanos, têm uma tolerância tão limitada. Eu teria continuado a ser um rato normal se vocês, humanos, não tivessem feito de tudo para destruir o mundo. Se não fosse a radiação, eu não seria o que sou hoje."
+  },
+  {
+   "i": 82,
+   "n": 361,
+   "som": "",
+   "en": "And what’s that, exactly?",
+   "pt": "E o que é isso, exatamente?"
+  },
+  {
+   "i": 83,
+   "n": 370,
+   "som": "",
+   "en": "Now that everything’s been explained for you, are you ready to join us?",
+   "pt": "Agora que tudo foi explicado para você, topa se juntar a nós?"
+  },
+  {
+   "i": 84,
+   "n": 371,
+   "som": "",
+   "en": "Well, I suppose so.",
+   "pt": "Bom, acho que sim."
+  },
+  {
+   "i": 85,
+   "n": 372,
+   "som": "",
+   "en": "I’m convinced, alright. Convinced that I’ve got to get out of this nuthouse.",
+   "pt": "Você me convenceu, sim. Convenceu de que preciso dar o fora deste hospício."
+  },
+  {
+   "i": 86,
+   "n": 380,
+   "som": "",
+   "en": "I was just one of many normal rats in a advanced research lab. Then, one day, there were\r\n explosions. Our cages were broken open, and we were doused with some sort of fluid from a huge vat.",
+   "pt": "Eu era só mais um entre muitos ratos normais num laboratório de pesquisa avançada. Então, um dia, houve explosões. As nossas gaiolas se arrebentaram, e levamos um banho de algum tipo de fluido de um tonel enorme."
+  },
+  {
+   "i": 87,
+   "n": 381,
+   "som": "",
+   "en": "Then what?",
+   "pt": "E depois?"
+  },
+  {
+   "i": 88,
+   "n": 390,
+   "som": "",
+   "en": "I crawled outside. As I began to heal, I noticed that I had changed. I tried to communicate with\r\n people, but they all just tried to kill me. Humans are just too violent to survive under their own\r\n leadership -- but that’s another story. The first step is to repair the reactor.",
+   "pt": "Rastejei para fora. Quando comecei a me curar, percebi que tinha mudado. Tentei me comunicar com as pessoas, mas todas só tentavam me matar. Os humanos são simplesmente violentos demais para sobreviver sob a própria liderança -- mas isso é outra história. O primeiro passo é consertar o reator."
+  },
+  {
+   "i": 89,
+   "n": 391,
+   "som": "",
+   "en": "Repair the reactor?",
+   "pt": "Consertar o reator?"
+  },
+  {
+   "i": 90,
+   "n": 400,
+   "som": "",
+   "en": "Yes. You must get a Hydroelectric Magnetosphere Regulator from Vault City in order to repair the Gecko reactor. If you don’t,\r\n then Vault City will no doubt attack Gecko. Of course, by destroying the reactor, they will doom\r\n themselves in the long run, as well.",
+   "pt": "Sim. Você precisa conseguir em Vault City um Regulador de Magnetosfera Hidrelétrico para consertar o reator de Gecko. Se não conseguir, Vault City sem dúvida vai atacar Gecko. É claro que, ao destruir o reator, eles também vão se condenar no longo prazo."
+  },
+  {
+   "i": 91,
+   "n": 401,
+   "som": "",
+   "en": "Doom themselves? How do you mean?",
+   "pt": "Se condenar? Como assim?"
+  },
+  {
+   "i": 92,
+   "n": 402,
+   "som": "",
+   "en": "Why would Vault City give me a part for the Gecko Atomic Powerplant?",
+   "pt": "Por que Vault City me daria uma peça para a Usina Atômica de Gecko?"
+  },
+  {
+   "i": 93,
+   "n": 410,
+   "som": "",
+   "en": "You have to show them that it’s in their own best interest to do so. People are easily\r\n manipulated through self-interest.",
+   "pt": "Você precisa mostrar a eles que é do próprio interesse deles fazer isso. As pessoas são facilmente manipuladas pelo interesse próprio."
+  },
+  {
+   "i": 94,
+   "n": 411,
+   "som": "",
+   "en": "I don’t think the people in Vault City will give me a part for your atomic power plant.",
+   "pt": "Não acho que o pessoal de Vault City vá me dar uma peça para a sua usina atômica."
+  },
+  {
+   "i": 95,
+   "n": 420,
+   "som": "",
+   "en": "But right now, don’t you have something to do?",
+   "pt": "Mas agora mesmo você não tem alguma coisa para fazer?"
+  },
+  {
+   "i": 96,
+   "n": 421,
+   "som": "",
+   "en": "Uh, I guess I better get going on that atomic power plant thing. Goodbye.",
+   "pt": "Hã, acho melhor eu ir cuidar daquele negócio da usina atômica. Adeus."
+  },
+  {
+   "i": 97,
+   "n": 422,
+   "som": "",
+   "en": "I sure do. I need to get the heck out of here.",
+   "pt": "Tenho, sim. Preciso dar o fora daqui."
+  },
+  {
+   "i": 98,
+   "n": 430,
+   "som": "",
+   "en": "My nose is quite keen. I’m certain that you have Cheezy Poofs. Give me some right now. Please.",
+   "pt": "O meu olfato é muito apurado. Tenho certeza de que você tem Cheezy Poofs. Me dê uns agora mesmo. Por favor."
+  },
+  {
+   "i": 99,
+   "n": 431,
+   "som": "",
+   "en": "The only way you’re getting my Cheezy Poofs is from my cold and lifeless fingers.",
+   "pt": "O único jeito de você conseguir os meus Cheezy Poofs é tirando dos meus dedos frios e sem vida."
+  },
+  {
+   "i": 100,
+   "n": 432,
+   "som": "",
+   "en": "Oh, hey. What’s this in my pocket? I guess I do have some Cheezy Poofs after all. Whaddya know?",
+   "pt": "Ah, olha. O que é isto no meu bolso? Parece que tenho uns Cheezy Poofs, afinal. Quem diria?"
+  },
+  {
+   "i": 101,
+   "n": 440,
+   "som": "",
+   "en": "(crunch, munch, crunch) Mmmm, I love Cheezy Poofs, they’re so, well, uh, Cheesy. For that, you\r\n get to be a member of my special cult, and you can help me take over the world.",
+   "pt": "(croc, nhac, croc) Hmmm, eu amo Cheezy Poofs, eles são tão, bom, hã, queijosos. Por isso, você pode entrar para o meu culto especial e me ajudar a dominar o mundo."
+  },
+  {
+   "i": 102,
+   "n": 441,
+   "som": "",
+   "en": "(crunch, munch, crunch) Mmmm, I love Cheezy Poofs, they’re so, well, uh, Cheesy. I was wise to\r\n allow you to join my cult. Isn’t there something you should be doing right now?",
+   "pt": "(croc, nhac, croc) Hmmm, eu amo Cheezy Poofs, eles são tão, bom, hã, queijosos. Fiz bem em permitir que você entrasse para o meu culto. Não há alguma coisa que você devia estar fazendo agora?"
+  },
+  {
+   "i": 103,
+   "n": 442,
+   "som": "",
+   "en": "(crunch, munch, crunch) Mmmm, I love Cheezy Poofs, they’re so, well, uh, Cheesy.",
+   "pt": "(croc, nhac, croc) Hmmm, eu amo Cheezy Poofs, eles são tão, bom, hã, queijosos."
+  },
+  {
+   "i": 104,
+   "n": 443,
+   "som": "",
+   "en": "(crunch, munch, crunch) Mmmm, I love Cheezy Poofs, they’re so, well, uh, Cheesy.",
+   "pt": "(croc, nhac, croc) Hmmm, eu amo Cheezy Poofs, eles são tão, bom, hã, queijosos."
+  },
+  {
+   "i": 105,
+   "n": 444,
+   "som": "",
+   "en": "Okay.",
+   "pt": "Tá."
+  },
+  {
+   "i": 106,
+   "n": 450,
+   "som": "",
+   "en": "So be it. Zomak! Kill this fool for me. But be careful with the Cheezy Poofs!",
+   "pt": "Que seja. Zomak! Mate essa criatura tola para mim. Mas cuidado com os Cheezy Poofs!"
+  },
+  {
+   "i": 107,
+   "n": 460,
+   "som": "",
+   "en": "You have to use the Reactor Data disk on Vault City's Central Computer. You can either sneak\r\n in and use it or, if you have the Economic Data disk, you can go to McClure.",
+   "pt": "Você tem que usar o Holodisco do Reator no Computador Central de Vault City. Você pode entrar de fininho e usá-lo ou, se tiver o Holodisco de Dados Econômicos, pode procurar McClure."
+  },
+  {
+   "i": 108,
+   "n": 461,
+   "som": "",
+   "en": "Economic Data disk?",
+   "pt": "Holodisco de Dados Econômicos?"
+  },
+  {
+   "i": 109,
+   "n": 462,
+   "som": "",
+   "en": "Oh, okay.",
+   "pt": "Ah, tá."
+  },
+  {
+   "i": 110,
+   "n": 463,
+   "som": "",
+   "en": "Just bring the Analyzed Reactor Data disk to Festus and he'll input the data to get the\r\n reactor running efficiently.",
+   "pt": "É só levar o Holodisco do Reator com os dados analisados até Festus, e ele vai inserir os dados para o reator funcionar com eficiência."
+  },
+  {
+   "i": 111,
+   "n": 464,
+   "som": "",
+   "en": "Well, once you get a Hydroelectric Magnetosphere Regulator from Vault City, bring it back\r\n to the reactor. Then you can try to convince that pompous slug Festus to install the part, or use the\r\n repair robot to install the part, or you could even install the part yourself, of course - so long as\r\n someone does it we'll be all right.",
+   "pt": "Bem, quando conseguir um Regulador de Magnetosfera Hidrelétrico em Vault City, traga-o de volta até o reator. Aí você pode tentar convencer aquela lesma pomposa do Festus a instalar a peça, ou usar o robô de reparos para instalá-la, ou até instalar a peça por conta própria, claro - contanto que alguém faça, vai ficar tudo bem."
+  },
+  {
+   "i": 112,
+   "n": 465,
+   "som": "",
+   "en": "How can I get the part from Vault City?",
+   "pt": "Como consigo a peça em Vault City?"
+  },
+  {
+   "i": 113,
+   "n": 466,
+   "som": "",
+   "en": "Oh, I see. Well, thanks for the information. Goodbye.",
+   "pt": "Ah, entendi. Bom, valeu pela informação. Adeus."
+  },
+  {
+   "i": 114,
+   "n": 467,
+   "som": "",
+   "en": "Festus is the geezer that runs the atomic power plant. He's old, crotchety, and cantakerous, but\r\n he does actually know something about running the plant. His offices are over on the far southeast part\r\n the plant. Bring the data disk to him and he'll know how to use it.",
+   "pt": "Festus é o velhote que comanda a usina atômica. É velho, ranzinza e encrenqueiro, mas sabe de fato alguma coisa sobre tocar a usina. Os escritórios dele ficam no extremo sudeste da usina. Leve o disco de dados até ele, que ele vai saber como usar."
+  },
+  {
+   "i": 115,
+   "n": 468,
+   "som": "",
+   "en": "Oh, I get it. Okay. Thanks. Goodbye.",
+   "pt": "Ah, saquei. Tá. Valeu. Adeus."
+  },
+  {
+   "i": 116,
+   "n": 500,
+   "som": "",
+   "en": "(musing to himself) So many things pass away. Times are not what they were. (sigh) I feel that my\r\n sole remaining kin has died. Mad, though he was, I wish it were not so. I had hoped that\r\n he might find some happiness even in his dotage. (to you) Well, enough of my sad musings.",
+   "pt": "(divagando consigo mesmo) Tantas coisas passam. Os tempos já não são o que eram. (suspiro) Sinto que o único parente que me restava morreu. Por mais louco que ele fosse, eu queria que não fosse assim. Eu tinha esperança de que ele encontrasse alguma felicidade mesmo na caduquice. (para você) Bem, chega das minhas tristes divagações."
+  },
+  {
+   "i": 117,
+   "n": 501,
+   "som": "",
+   "en": "Uh, okay.",
+   "pt": "Hã, tá."
+  },
+  {
+   "i": 118,
+   "n": 504,
+   "som": "",
+   "en": "A Hydroelectric Magnetosphere Regulator. That's the part that you need to get from\r\n Vault City. Then you need to bring it back here and get it installed in the reactor.",
+   "pt": "Um Regulador de Magnetosfera Hidrelétrico. É essa a peça que você precisa conseguir em Vault City. Depois precisa trazê-la de volta e instalá-la no reator."
+  },
+  {
+   "i": 119,
+   "n": 505,
+   "som": "",
+   "en": "Get it installed in the reactor? How can I do that?",
+   "pt": "Instalar no reator? Como posso fazer isso?"
+  },
+  {
+   "i": 120,
+   "n": 506,
+   "som": "",
+   "en": "Oh, okay. Thanks.",
+   "pt": "Ah, tá. Valeu."
+  },
+  {
+   "i": 121,
+   "n": 510,
+   "som": "",
+   "en": "The reactor's optimization data has been recorded on the disk you have by Vault City's\r\n Central Computer. Now all you have to do is to bring the disk to that pompous windbag, Festus.\r\n Or I suppose that you could just use the disk on the reactor robot control terminal, if you can't\r\n bear talking to Festus.",
+   "pt": "Os dados de otimização do reator foram gravados pelo Computador Central de Vault City no disco que você tem. Agora é só levar o disco àquele falastrão pomposo, o Festus. Ou suponho que você possa simplesmente usar o disco no terminal de controle do robô do reator, se não aguentar falar com o Festus."
+  },
+  {
+   "i": 122,
+   "n": 511,
+   "som": "",
+   "en": "Festus? Who's he?",
+   "pt": "Festus? Quem é ele?"
+  },
+  {
+   "i": 123,
+   "n": 512,
+   "som": "",
+   "en": "Oh, okay. Thanks. Goodbye.",
+   "pt": "Ah, tá. Valeu. Adeus."
+  },
+  {
+   "i": 124,
+   "n": 600,
+   "som": "",
+   "en": "Renewal is at hand. But it won't get any closer unless you get moving on\r\n repairing our atomic reactor. (to himself) Humans... they're so disappointing.",
+   "pt": "A Renovação está próxima. Mas não vai chegar mais perto se você não se mexer para consertar o nosso reator atômico. (para si mesmo) Humanos... são tão decepcionantes."
+  },
+  {
+   "i": 125,
+   "n": 601,
+   "som": "",
+   "en": "Renewal is almost here, but it won't get any closer unless you use the\r\n Reactor's Data disk on Vault City's Central Computer. Phah! One would think that\r\n even a human could understand that much.",
+   "pt": "A Renovação está quase aqui, mas não vai chegar mais perto se você não usar o Holodisco do Reator no Computador Central de Vault City. Pfff! Seria de esperar que até um humano conseguisse entender isso."
+  },
+  {
+   "i": 126,
+   "n": 602,
+   "som": "",
+   "en": "You're so close to providing the means for Renewal to all of us. If you'd\r\n only give the Reactor Data disk that you've had analyzed to Festus.",
+   "pt": "Você está muito perto de proporcionar os meios de Renovação a todos nós. Se ao menos entregasse a Festus o Holodisco do Reator que mandou analisar."
+  },
+  {
+   "i": 127,
+   "n": 603,
+   "som": "",
+   "en": "You know that you need to get the Hydroelectric Magnetosphere Regulator\r\n from Vault City in order to install it in our atomic reactor. Sometimes I think\r\n that Renewal will never arrive as long as I have to depend upon humans.",
+   "pt": "Você sabe que precisa conseguir o Regulador de Magnetosfera Hidrelétrico em Vault City para instalá-lo no nosso reator atômico. Às vezes acho que a Renovação nunca vai chegar enquanto eu tiver que depender de humanos."
+  },
+  {
+   "i": 128,
+   "n": 604,
+   "som": "",
+   "en": "Repair the reactor? What do you mean?",
+   "pt": "Consertar o reator? Como assim?"
+  },
+  {
+   "i": 129,
+   "n": 605,
+   "som": "",
+   "en": "Use the Reactor Data disk? Just how am I going to do that?",
+   "pt": "Usar o Holodisco do Reator? E como é que eu vou fazer isso?"
+  },
+  {
+   "i": 130,
+   "n": 606,
+   "som": "",
+   "en": "I have to give it to Festus?",
+   "pt": "Tenho que entregar para o Festus?"
+  },
+  {
+   "i": 131,
+   "n": 607,
+   "som": "",
+   "en": "A Hydro-whatsits? Huh?",
+   "pt": "Um hidro-o-quê? Hã?"
+  },
+  {
+   "i": 132,
+   "n": 608,
+   "som": "",
+   "en": "What's that about the reactor?",
+   "pt": "Que história é essa do reator?"
+  },
+  {
+   "i": 133,
+   "n": 609,
+   "som": "",
+   "en": "Give it to who?",
+   "pt": "Entregar para quem?"
+  },
+  {
+   "i": 134,
+   "n": 610,
+   "som": "",
+   "en": "Oh yeah. Well, I'll be going then. Goodbye.",
+   "pt": "Ah, é. Bom, então vou indo. Adeus."
+  },
+  {
+   "i": 135,
+   "n": 620,
+   "som": "",
+   "en": "I am known simply as The Brain. A tribute to my genius. Few things within\r\n Gecko, and only a few more without, escape my notice.",
+   "pt": "Sou conhecido simplesmente como The Brain. Um tributo à minha genialidade. Poucas coisas dentro de Gecko, e só algumas mais fora dela, escapam à minha atenção."
+  },
+  {
+   "i": 136,
+   "n": 621,
+   "som": "",
+   "en": "But you're just a giant rat.",
+   "pt": "Mas você é só um rato gigante."
+  },
+  {
+   "i": 137,
+   "n": 622,
+   "som": "",
+   "en": "You said something about joining you?",
+   "pt": "Você falou alguma coisa sobre me juntar a você?"
+  },
+  {
+   "i": 138,
+   "n": 630,
+   "som": "",
+   "en": "The actions I propose would benefit thousands of Vault City and Gecko's\r\n citizens. You may not care for me, or my motives, but the results are still well\r\n worth working toward.",
+   "pt": "As ações que proponho beneficiariam milhares de cidadãos de Vault City e de Gecko. Você pode não gostar de mim nem dos meus motivos, mas os resultados ainda valem bem o esforço."
+  },
+  {
+   "i": 139,
+   "n": 631,
+   "som": "",
+   "en": "You've received the Reactor Data disk, now you have to use it.",
+   "pt": "Você recebeu o Holodisco do Reator, agora precisa usá-lo."
+  },
+  {
+   "i": 140,
+   "n": 632,
+   "som": "",
+   "en": "You've had the Reactor Data disk analyzed, now you have to do something with it.",
+   "pt": "Você mandou analisar o Holodisco do Reator, agora precisa fazer alguma coisa com ele."
+  },
+  {
+   "i": 141,
+   "n": 633,
+   "som": "",
+   "en": "Our atomic reactor needs a part if we have any hope of getting it to run\r\n efficiently.",
+   "pt": "O nosso reator atômico precisa de uma peça, se quisermos ter alguma esperança de fazê-lo funcionar com eficiência."
+  },
+  {
+   "i": 142,
+   "n": 634,
+   "som": "",
+   "en": "You've acquired the data that we need to optimize the atomic reactor. Now,\r\n all you have to do is give it to Festus.",
+   "pt": "Você obteve os dados de que precisamos para otimizar o reator atômico. Agora é só entregá-los a Festus."
+  },
+  {
+   "i": 143,
+   "n": 635,
+   "som": "",
+   "en": "Why don't you tell me about whatever it is that you're proposing.",
+   "pt": "Por que você não me fala dessa tal coisa que está propondo?"
+  },
+  {
+   "i": 144,
+   "n": 636,
+   "som": "",
+   "en": "Use the Reactor Data disk? How am I going to do that?",
+   "pt": "Usar o Holodisco do Reator? Como vou fazer isso?"
+  },
+  {
+   "i": 145,
+   "n": 637,
+   "som": "",
+   "en": "Well, I figured that, but what?",
+   "pt": "Bom, isso eu imaginei, mas o quê?"
+  },
+  {
+   "i": 146,
+   "n": 638,
+   "som": "",
+   "en": "A part? What kind of part?",
+   "pt": "Uma peça? Que tipo de peça?"
+  },
+  {
+   "i": 147,
+   "n": 639,
+   "som": "",
+   "en": "Why don't you tell me about this last step and I'll think about helping.",
+   "pt": "Por que você não me fala desse último passo, e eu penso em ajudar?"
+  },
+  {
+   "i": 148,
+   "n": 640,
+   "som": "",
+   "en": "Give it to who?",
+   "pt": "Entregar para quem?"
+  },
+  {
+   "i": 149,
+   "n": 641,
+   "som": "",
+   "en": "One more step?",
+   "pt": "Mais um passo?"
+  },
+  {
+   "i": 150,
+   "n": 650,
+   "som": "",
+   "en": "Well, despite your feelings about a rodent ruling the world, the actions I\r\n propose would benefit thousands of Vault City and Gecko citizens. You may not care\r\n for me or my motives but the results are still well worth working towards.",
+   "pt": "Bem, apesar do que você sente sobre um roedor governar o mundo, as ações que proponho beneficiariam milhares de cidadãos de Vault City e de Gecko. Você pode não gostar de mim nem dos meus motivos, mas os resultados ainda valem bem o esforço."
+  },
+  {
+   "i": 151,
+   "n": 651,
+   "som": "",
+   "en": "You've received the Reactor Data disk, now you have to do something with it.",
+   "pt": "Você recebeu o Holodisco do Reator, agora precisa fazer alguma coisa com ele."
+  },
+  {
+   "i": 152,
+   "n": 652,
+   "som": "",
+   "en": "You've had the Reactor Data disk analyzed, now you have to use it.",
+   "pt": "Você mandou analisar o Holodisco do Reator, agora precisa usá-lo."
+  },
+  {
+   "i": 153,
+   "n": 653,
+   "som": "",
+   "en": "Our atomic reactor needs a part if we have any hope of getting it to run\r\n efficiently.",
+   "pt": "O nosso reator atômico precisa de uma peça, se quisermos ter alguma esperança de fazê-lo funcionar com eficiência."
+  },
+  {
+   "i": 154,
+   "n": 654,
+   "som": "",
+   "en": "Why don't you tell me about those actions that you're proposing?",
+   "pt": "Por que você não me fala dessas ações que está propondo?"
+  },
+  {
+   "i": 155,
+   "n": 655,
+   "som": "",
+   "en": "Use the Reactor Data disk? How am I going to do that?",
+   "pt": "Usar o Holodisco do Reator? Como vou fazer isso?"
+  },
+  {
+   "i": 156,
+   "n": 656,
+   "som": "",
+   "en": "Well, I figured that, but what?",
+   "pt": "Bom, isso eu imaginei, mas o quê?"
+  },
+  {
+   "i": 157,
+   "n": 657,
+   "som": "",
+   "en": "Like what?",
+   "pt": "Como o quê?"
+  },
+  {
+   "i": 158,
+   "n": 658,
+   "som": "",
+   "en": "A part? What kind of part?",
+   "pt": "Uma peça? Que tipo de peça?"
+  },
+  {
+   "i": 159,
+   "n": 659,
+   "som": "",
+   "en": "Why don't you tell me about this last step and I'll think about helping?",
+   "pt": "Por que você não me fala desse último passo, e eu penso em ajudar?"
+  },
+  {
+   "i": 160,
+   "n": 670,
+   "som": "",
+   "en": "The reactor, always the reactor (sigh). Come back when you've made some\r\n progress on it.",
+   "pt": "O reator, sempre o reator (suspiro). Volte quando tiver feito algum progresso nele."
+  },
+  {
+   "i": 161,
+   "n": 671,
+   "som": "",
+   "en": "Come back later. I'm communing with a higher power, or something (sheesh).",
+   "pt": "Volte mais tarde. Estou em comunhão com um poder superior, ou coisa assim (afe)."
+  },
+  {
+   "i": 162,
+   "n": 700,
+   "som": "",
+   "en": "I have nothing more to say to you.",
+   "pt": "Não tenho mais nada a dizer a você."
+  }
+ ]
+}

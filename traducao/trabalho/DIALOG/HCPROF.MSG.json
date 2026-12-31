@@ -1,0 +1,565 @@
+{
+ "arquivo": "DIALOG/HCPROF.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a bemused man in a lab coat.",
+   "pt": "Você vê um homem aéreo de jaleco."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see the Professor. He looks like he's engaged in some madcap scheme.",
+   "pt": "Você vê o Professor. Parece estar metido em algum plano amalucado."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a bemused man in a lab coat surrounded by laboratory equipment. There's an insane gleam in his eye.",
+   "pt": "Você vê um homem aéreo de jaleco cercado de equipamento de laboratório. Há um brilho insano no olhar dele."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You again?",
+   "pt": "Você de novo?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "What is it you want? Out with it! I'm a busy man!",
+   "pt": "O que é que você quer? Desembucha! Sou um homem ocupado!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Noo beezy?",
+   "pt": "Cupado?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Test!",
+   "pt": "Teste!"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "Who are you? And what's with the scorpion?",
+   "pt": "Quem é você? E qual é a do escorpião?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "I'd like to take one of your tests.",
+   "pt": "Eu queria fazer um dos seus testes."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Nothing. Bye.",
+   "pt": "Nada. Tchau."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "Ah, a test subject! Would you like to take a test, my friend?",
+   "pt": "Ah, uma cobaia! Gostaria de fazer um teste, camarada?"
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Yes!",
+   "pt": "Sim!"
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "No!",
+   "pt": "Não!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "You wish to take a test, eh? Do you want to test your hands, your eyes, or your brains?",
+   "pt": "Você quer fazer um teste, é? Quer testar as mãos, os olhos ou o cérebro?"
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "'Ands!",
+   "pt": "Mãos!"
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "Yeyes!",
+   "pt": "Zóios!"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "Rains!",
+   "pt": "Célebro!"
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "None!",
+   "pt": "Nada!"
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Then why are you wasting my time? I told you I'm busy, didn't I? I have too much to do to stand around wasting time talking to people like ... why am I still talking to you? Good day!",
+   "pt": "Então por que está me fazendo perder tempo? Eu disse que estou ocupado, não disse? Tenho coisa demais pra fazer pra ficar aqui perdendo tempo conversando com gente feito... por que ainda estou falando com você? Passar bem!"
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Byeeeeee!",
+   "pt": "Tchaaaaau!"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Err... yeah. Bye.",
+   "pt": "Hã... é. Tchau."
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "You wish to take a test, eh? Do you want to test your manual dexterity, your perception, or your intelligence?",
+   "pt": "Você quer fazer um teste, é? Quer testar a destreza manual, a percepção ou a inteligência?"
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "I'd like to test my agility.",
+   "pt": "Quero testar a minha agilidade."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Let's test my eyes.",
+   "pt": "Vamos testar os meus olhos."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "How about my smarts?",
+   "pt": "E a minha esperteza?"
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "Hmm. None of them. Forget it.",
+   "pt": "Hmm. Nenhum deles. Esquece."
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Very well. I'll be matching you against the scorpion. You will both attempt to unlock those boxes. Good luck.",
+   "pt": "Muito bem. Vou colocar você contra o escorpião. Os dois vão tentar destrancar aquelas caixas. Boa sorte."
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Go!",
+   "pt": "Já!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "Let's do it.",
+   "pt": "Vamos nessa."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "Right. You'll stand behind this rail, and you and the scorpion will tell me the letters you read, from top to bottom, left to right.",
+   "pt": "Certo. Você fica atrás desta grade, e você e o escorpião vão me dizer as letras que leem, de cima pra baixo, da esquerda pra direita."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "Go!",
+   "pt": "Já!"
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "Got it. Let's go.",
+   "pt": "Entendi. Vamos."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "You and the scorpion will be playing a game of my own devising. I call it \"chess\". Are you ready?",
+   "pt": "Você e o escorpião vão jogar um jogo que eu mesmo inventei. Eu chamo de \"xadrez\". Está tudo pronto?"
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "'Es!",
+   "pt": "'Im!"
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Yep. I'm ready.",
+   "pt": "Sim. Tudo pronto."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "I am the Professor. What I do is applied intelligence testing. I create chemical compounds to increase intelligence. I'm trying some out on this radscorpion here, after my failure with the plant.",
+   "pt": "Eu sou o Professor. O que faço é teste de inteligência aplicada. Crio compostos químicos pra aumentar a inteligência. Estou testando alguns neste escorpião radioativo, depois do meu fracasso com a planta."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "You tried it out on a plant?",
+   "pt": "Você testou numa planta?"
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "I'd like to take a test.",
+   "pt": "Eu queria fazer um teste."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "Have you made anything that works?",
+   "pt": "Você já fez alguma coisa que funciona?"
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "I see. That's all I wanted to know. Bye.",
+   "pt": "Entendi. Era só o que eu queria saber. Tchau."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Of course I tried it out on a plant! I'm trying to increase intelligence from the ground up!",
+   "pt": "Claro que testei numa planta! Estou tentando aumentar a inteligência a partir da base!"
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "I see. Have you made anything that works?",
+   "pt": "Entendi. Você já fez alguma coisa que funciona?"
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "I'd like to take a test.",
+   "pt": "Eu queria fazer um teste."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "That's all I wanted to know.",
+   "pt": "Era só o que eu queria saber."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Yes, I have, thank you very much! You ever hear of \"Mentats\"? I helped develop a method for easy mass-production of that chem! And others! Lots of others!",
+   "pt": "Sim, fiz, muitíssimo obrigado! Já ouviu falar em \"Mentats\"? Ajudei a desenvolver um método pra produzir em massa com facilidade aquele narco! E outros! Um monte de outros!"
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "All right, all right. Say, I'd like to try out my skills against your scorpion.",
+   "pt": "Tá bom, tá bom. Olha, eu queria testar as minhas habilidades contra o seu escorpião."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "All right, I believe you. I'll just be leaving.",
+   "pt": "Tá bom, acredito em você. Vou indo, então."
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "How... how could you kill my scorpion like that? I was close... so close...",
+   "pt": "Como... como você pôde matar o meu escorpião assim? Eu estava perto... tão perto..."
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Shamble off",
+   "pt": "Sai arrastando os pés"
+  },
+  {
+   "i": 49,
+   "n": 200,
+   "som": "",
+   "en": "Woo hoo! Beat THAT, Mr. Exoskeleton.",
+   "pt": "Uhuu! Supera ESSA, Sr. Exoesqueleto."
+  },
+  {
+   "i": 50,
+   "n": 201,
+   "som": "",
+   "en": "Wooooooo Hoooo!",
+   "pt": "Uhuuuuuuul!"
+  },
+  {
+   "i": 51,
+   "n": 202,
+   "som": "",
+   "en": "Damn it!",
+   "pt": "Droga!"
+  },
+  {
+   "i": 52,
+   "n": 203,
+   "som": "",
+   "en": "Aaaargh!",
+   "pt": "Aaaargh!"
+  },
+  {
+   "i": 53,
+   "n": 204,
+   "som": "",
+   "en": "::click clack::",
+   "pt": "::clic clac::"
+  },
+  {
+   "i": 54,
+   "n": 205,
+   "som": "",
+   "en": "How the hell did you pick a lock with CLAWS?",
+   "pt": "Como diabos você arromba uma fechadura com GARRAS?"
+  },
+  {
+   "i": 55,
+   "n": 206,
+   "som": "",
+   "en": "How U pik wiff CLAWS?",
+   "pt": "Como cê abri com GARRA?"
+  },
+  {
+   "i": 56,
+   "n": 207,
+   "som": "",
+   "en": "::chitter::",
+   "pt": "::chiado de inseto::"
+  },
+  {
+   "i": 57,
+   "n": 208,
+   "som": "",
+   "en": "Well, that was a tie.",
+   "pt": "Bom, deu empate."
+  },
+  {
+   "i": 58,
+   "n": 209,
+   "som": "",
+   "en": "You lose. Scorpion: ",
+   "pt": "Você perdeu. Escorpião: "
+  },
+  {
+   "i": 59,
+   "n": 210,
+   "som": "",
+   "en": ", ",
+   "pt": ", "
+  },
+  {
+   "i": 60,
+   "n": 211,
+   "som": "",
+   "en": ": ",
+   "pt": ": "
+  },
+  {
+   "i": 61,
+   "n": 212,
+   "som": "",
+   "en": ".",
+   "pt": "."
+  },
+  {
+   "i": 62,
+   "n": 213,
+   "som": "",
+   "en": "Errr?",
+   "pt": "Hããã?"
+  },
+  {
+   "i": 63,
+   "n": 214,
+   "som": "",
+   "en": "You have proven that you are just as agile as the radscorpion.",
+   "pt": "Você provou que tem tanta agilidade quanto o escorpião radioativo."
+  },
+  {
+   "i": 64,
+   "n": 215,
+   "som": "",
+   "en": "Here, take these Mentats. You appear to need them.",
+   "pt": "Aqui, tome estes Mentats. Parece que você precisa."
+  },
+  {
+   "i": 65,
+   "n": 300,
+   "som": "",
+   "en": "E...Z...W...T...O...D...F...E..R...T...F...P...Y...J...M",
+   "pt": "E...Z...W...T...O...D...F...E..R...T...F...P...Y...J...M"
+  },
+  {
+   "i": 66,
+   "n": 301,
+   "som": "",
+   "en": "Yes, that's correct.",
+   "pt": "Sim, está certo."
+  },
+  {
+   "i": 67,
+   "n": 302,
+   "som": "",
+   "en": "M...O...O...Moo?",
+   "pt": "M...O...O...Muu?"
+  },
+  {
+   "i": 68,
+   "n": 303,
+   "som": "",
+   "en": "Uh...no, I'm sorry. That's way off.",
+   "pt": "Hã... não, sinto muito. Passou longe."
+  },
+  {
+   "i": 69,
+   "n": 304,
+   "som": "",
+   "en": "::chitter chitter:: ::click clack:: ::chirp (tail swing)::",
+   "pt": "::chiado chiado:: ::clic clac:: ::pio (balanço de cauda)::"
+  },
+  {
+   "i": 70,
+   "n": 305,
+   "som": "",
+   "en": "Correct! Good boy! Gooooood boy! Your Morse code skills are improving nicely.",
+   "pt": "Correto! Bom menino! Muuuuito bom menino! O seu código Morse está melhorando bastante."
+  },
+  {
+   "i": 71,
+   "n": 306,
+   "som": "",
+   "en": "You have proven that you are just as perceptive as the radscorpion.",
+   "pt": "Você provou que tem tanta percepção quanto o escorpião radioativo."
+  },
+  {
+   "i": 72,
+   "n": 400,
+   "som": "",
+   "en": "Checkmate ::click::",
+   "pt": "Xeque-mate ::clic::"
+  },
+  {
+   "i": 73,
+   "n": 401,
+   "som": "",
+   "en": "WHAT? You cheated!",
+   "pt": "O QUÊ? Você trapaceou!"
+  },
+  {
+   "i": 74,
+   "n": 402,
+   "som": "",
+   "en": "Ecmat?",
+   "pt": "Que mate?"
+  },
+  {
+   "i": 75,
+   "n": 403,
+   "som": "",
+   "en": "Don't be a sore loser.",
+   "pt": "Não seja mau perdedor."
+  },
+  {
+   "i": 76,
+   "n": 404,
+   "som": "",
+   "en": "and...checkmate!",
+   "pt": "e... xeque-mate!"
+  },
+  {
+   "i": 77,
+   "n": 405,
+   "som": "",
+   "en": "Chekmaaate!",
+   "pt": "Xequemaaate!"
+  },
+  {
+   "i": 78,
+   "n": 406,
+   "som": "",
+   "en": "::chitter:: Kill plant! ::click-clack-click::",
+   "pt": "::chiado:: Matar planta! ::clic-clac-clic::"
+  },
+  {
+   "i": 79,
+   "n": 407,
+   "som": "",
+   "en": "You have proven that you can subvert a radscorpion that is more intelligent than you.",
+   "pt": "Você provou que consegue passar a perna num escorpião radioativo com mais inteligência que você."
+  }
+ ]
+}

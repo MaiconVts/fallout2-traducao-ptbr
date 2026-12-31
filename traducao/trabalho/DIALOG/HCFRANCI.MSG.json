@@ -1,0 +1,796 @@
+{
+ "arquivo": "DIALOG/HCFRANCI.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a powerfully-built super-mutant. He looks bored.",
+   "pt": "Você vê um supermutante de porte imponente. Parece entediado."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Francis, the mutant arm wrestler.",
+   "pt": "Você vê Francis, o mutante da queda de braço."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a powerfully built super-mutant. He is clad in black leather, and boredom is written\r\n across his face.",
+   "pt": "Você vê um supermutante de porte imponente. Veste couro preto e o tédio está escrito na cara dele."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "Help you out with something?",
+   "pt": "Precisa de alguma ajuda?"
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Ook! Ook! Eep orp ook!",
+   "pt": "Uk! Uk! Ip orp uk!"
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "Hoo you?",
+   "pt": "Quein cê?"
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Hey, buddy. Who are you?",
+   "pt": "Ei, camarada. Quem é você?"
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "What’s there to do in this place?",
+   "pt": "O que há pra fazer neste lugar?"
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "Are you up for an arm-wrestle, Mr. Iron-Pecs?",
+   "pt": "Topa uma queda de braço, Sr. Peitoral de Aço?"
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Pal, I’ve got no idea what you’re trying to say. Sorry.",
+   "pt": "Camarada, não faço ideia do que você está tentando dizer. Foi mal."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "I’m Francis. I’m the arm-wrestling champ of this town. I’ve got a running bet that no one can\r\n beat me.",
+   "pt": "Eu sou Francis. Sou o campeão de queda de braço da cidade. Tenho uma aposta aberta de que ninguém me vence."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "I’m Francis, remember? The arm-wrestling champion of the town? I’ve got a running bet that no one can\r\n beat me.",
+   "pt": "Sou o Francis, lembra? O campeão de queda de braço da cidade? Tenho uma aposta aberta de que ninguém me vence."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "I beat you! Me! Me!",
+   "pt": "Mim ganha de cê! Mim! Mim!"
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "I’ll bet you haven’t had many takers.",
+   "pt": "Aposto que não apareceu muita gente topando."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I’ll bet I could.",
+   "pt": "Aposto que eu conseguiria."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "That good, huh?",
+   "pt": "Tão bom assim, é?"
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "What’s to do in town? Well, let’s see… there’s the saloon, the mines, the refinery, and the\r\n caravan. We haven’t got much time for fun here, and what we do have, we generally devote to drinking.\r\n Also, we work on human/mutant relations.",
+   "pt": "O que há pra fazer na cidade? Bom, deixa ver... tem o saloon, as minas, a refinaria e a caravana. Não temos muito tempo pra diversão aqui, e o que temos geralmente vai pra bebida. Também trabalhamos nas relações entre humanos e mutantes."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "How… exciting.",
+   "pt": "Que... empolgante."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "All right, thanks.",
+   "pt": "Tudo bem, valeu."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "Human/mutant relations? What do you mean?",
+   "pt": "Relações entre humanos e mutantes? Como assim?"
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "I’m always ready. You wanna go?",
+   "pt": "Eu sempre topo. Quer tentar?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "No, I’m just asking for my health.",
+   "pt": "Não, estou perguntando só pelo esporte."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Umm, no.",
+   "pt": "Hmm, não."
+  },
+  {
+   "i": 23,
+   "n": 123,
+   "som": "",
+   "en": "Of course I do.",
+   "pt": "Claro que topo."
+  },
+  {
+   "i": 24,
+   "n": 124,
+   "som": "",
+   "en": "[he sizes you up and gauges your musculature] I don’t think so, pal. It'd just be a waste of my time. Piss off.",
+   "pt": "[ele te mede de cima a baixo e avalia a sua musculatura] Acho que não, camarada. Seria só perda de tempo. Cai fora."
+  },
+  {
+   "i": 25,
+   "n": 125,
+   "som": "",
+   "en": "You think you can take me, eh? All right. You win, you get this power fist. I win, and you’re\r\n my gimp for a night. Do you want to do it now, or would you like to take some time to rest up?",
+   "pt": "Acha que consegue me ganhar, é? Tudo bem. Você vence e leva este Punho Potente. Eu venço e você é meu brinquedo por uma noite. Quer fazer agora ou prefere descansar um tempo?"
+  },
+  {
+   "i": 26,
+   "n": 126,
+   "som": "",
+   "en": "Rest! Rest!",
+   "pt": "Descansa! Descansa!"
+  },
+  {
+   "i": 27,
+   "n": 127,
+   "som": "",
+   "en": "Now. We now!",
+   "pt": "Já. Nóis já!"
+  },
+  {
+   "i": 28,
+   "n": 128,
+   "som": "",
+   "en": "I’d like to rest up first.",
+   "pt": "Quero descansar primeiro."
+  },
+  {
+   "i": 29,
+   "n": 129,
+   "som": "",
+   "en": "I’m game for it now.",
+   "pt": "Topo agora mesmo."
+  },
+  {
+   "i": 30,
+   "n": 130,
+   "som": "",
+   "en": "I changed my mind. I don’t want to wrestle you.",
+   "pt": "Mudei de ideia. Não quero disputar com você."
+  },
+  {
+   "i": 31,
+   "n": 131,
+   "som": "",
+   "en": "That’s the truth. Looks like there’s no one in this whole godforsaken wasteland who’ll go for it,\r\n either.",
+   "pt": "É a verdade. Parece que não tem ninguém neste fim de mundo que tope."
+  },
+  {
+   "i": 32,
+   "n": 132,
+   "som": "",
+   "en": "Pity, that. If I find anyone, I’ll send them your way. Bye.",
+   "pt": "Que pena. Se eu achar alguém, mando até você. Tchau."
+  },
+  {
+   "i": 33,
+   "n": 133,
+   "som": "",
+   "en": "Just because you’re strong doesn’t mean you’re smart, pal. Remember that.",
+   "pt": "Só porque você é forte não quer dizer que seja inteligente, camarada. Lembra disso."
+  },
+  {
+   "i": 34,
+   "n": 134,
+   "som": "",
+   "en": "Buddy, if you don’t like it here, there’s a whole world outside.",
+   "pt": "Camarada, se não gosta daqui, tem um mundo inteiro lá fora."
+  },
+  {
+   "i": 35,
+   "n": 135,
+   "som": "",
+   "en": "No problem. Anything else you need, feel free to ask Phil the bartender or someone else.",
+   "pt": "Sem problema. Se precisar de mais alguma coisa, fique à vontade pra perguntar ao barman Phil ou a outra pessoa."
+  },
+  {
+   "i": 36,
+   "n": 136,
+   "som": "",
+   "en": "Buddy, do you want to arm-wrestle or not? I haven’t got the time to waste with snitty remarks\r\n and cowards.",
+   "pt": "Camarada, você quer ou não disputar a queda de braço? Não tenho tempo a perder com comentários atravessados e covardes."
+  },
+  {
+   "i": 37,
+   "n": 137,
+   "som": "",
+   "en": "Yeah, sure. Let’s do it.",
+   "pt": "Tá, claro. Vamos nessa."
+  },
+  {
+   "i": 38,
+   "n": 138,
+   "som": "",
+   "en": "No, I don’t think so.",
+   "pt": "Não, acho que não."
+  },
+  {
+   "i": 39,
+   "n": 139,
+   "som": "",
+   "en": "You come on back and find me when you’re ready, then. I should be around.",
+   "pt": "Então volta e me procura quando estiver em forma. Devo estar por aqui."
+  },
+  {
+   "i": 40,
+   "n": 140,
+   "som": "",
+   "en": "Get out of here before my stupid brain decides to beat your face in.",
+   "pt": "Some daqui antes que o meu cérebro idiota resolva arrebentar a sua cara."
+  },
+  {
+   "i": 41,
+   "n": 141,
+   "som": "",
+   "en": "Backing out, eh? Coward. I figured as much.",
+   "pt": "Vai amarelar, é? Que covardia. Eu já imaginava."
+  },
+  {
+   "i": 42,
+   "n": 142,
+   "som": "",
+   "en": "All right, all right, I’ll do it.",
+   "pt": "Tá bom, tá bom, eu topo."
+  },
+  {
+   "i": 43,
+   "n": 143,
+   "som": "",
+   "en": "Yeah, whatever. See ya.",
+   "pt": "Tá, que seja. Até mais."
+  },
+  {
+   "i": 44,
+   "n": 144,
+   "som": "",
+   "en": "Well, pal, that’s the first time anyone’s ever beaten me in a fair contest. You win. Take this.\r\n Well done.",
+   "pt": "Bom, camarada, é a primeira vez que alguém me vence numa disputa justa. Você venceu. Toma. Muito bem."
+  },
+  {
+   "i": 45,
+   "n": 145,
+   "som": "",
+   "en": "You lost. No big surprise. Time to come on home with me.",
+   "pt": "Você perdeu. Nenhuma surpresa. Hora de vir pra casa comigo."
+  },
+  {
+   "i": 46,
+   "n": 146,
+   "som": "",
+   "en": "I tell you what, buddy, I ain’t seen an arm like that in ages. You use that right, you’ll go\r\n far. Enjoy the glove!",
+   "pt": "Vou te dizer, camarada, faz uma eternidade que não vejo um braço assim. Usando isso direito, você vai longe. Aproveite a luva!"
+  },
+  {
+   "i": 47,
+   "n": 147,
+   "som": "",
+   "en": "Didn’t you get enough of me before? Do you want to try again? Same deal?",
+   "pt": "Não teve o bastante de mim antes? Quer tentar de novo? Mesmo acordo?"
+  },
+  {
+   "i": 48,
+   "n": 148,
+   "som": "",
+   "en": "Yeah, let’s do it.",
+   "pt": "É, vamos nessa."
+  },
+  {
+   "i": 49,
+   "n": 149,
+   "som": "",
+   "en": "No, sorry.",
+   "pt": "Não, foi mal."
+  },
+  {
+   "i": 50,
+   "n": 150,
+   "som": "",
+   "en": "I’ve heard about you. I don’t associate with scum.",
+   "pt": "Já ouvi falar de você. Não me misturo com escória."
+  },
+  {
+   "i": 51,
+   "n": 151,
+   "som": "",
+   "en": "Buddy, thanks for stepping in to save our town. Let me buy you a drink.",
+   "pt": "Camarada, obrigado por se meter e salvar a nossa cidade. Deixa eu te pagar uma bebida."
+  },
+  {
+   "i": 52,
+   "n": 152,
+   "som": "",
+   "en": "Howdy, hero!",
+   "pt": "E aí, lenda!"
+  },
+  {
+   "i": 53,
+   "n": 153,
+   "som": "",
+   "en": "Scum! Die!",
+   "pt": "Escória! Morra!"
+  },
+  {
+   "i": 54,
+   "n": 154,
+   "som": "",
+   "en": "You may’ve noticed that we got both mutants and humans in the city. We’re trying to work it so\r\n that we all live in peace. Unfortunately, there are some who want to destroy that. Our leader, Marcus,\r\n helped found the city. Do you want to hear more?",
+   "pt": "Talvez você tenha notado que temos mutantes e humanos na cidade. Estamos tentando fazer com que todos vivam em paz. Infelizmente, há quem queira destruir isso. O nosso líder, Marcus, ajudou a fundar a cidade. Quer ouvir mais?"
+  },
+  {
+   "i": 55,
+   "n": 155,
+   "som": "",
+   "en": "Yeah, tell me more.",
+   "pt": "Sim, conta mais."
+  },
+  {
+   "i": 56,
+   "n": 156,
+   "som": "",
+   "en": "No, not really.",
+   "pt": "Não, não muito."
+  },
+  {
+   "i": 57,
+   "n": 157,
+   "som": "",
+   "en": "Frankly, I think you mutants are scum and these humans are traitors for working with you.",
+   "pt": "Francamente, acho que vocês, mutantes, são escória, e esses humanos são traidores por trabalharem com vocês."
+  },
+  {
+   "i": 58,
+   "n": 158,
+   "som": "",
+   "en": "Sometimes I worry about the people here... it's too hard for some of them to get past their\r\n fear. Word has it there's a shit storm coming down the pike - but that might just be rumor.",
+   "pt": "Às vezes me preocupo com a gente daqui... é difícil demais pra alguns superar o medo. Dizem que vem uma tempestade de merda por aí... mas pode ser só boato."
+  },
+  {
+   "i": 59,
+   "n": 159,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 60,
+   "n": 160,
+   "som": "",
+   "en": "All right. Well, if you need any more information, you know where to find me.",
+   "pt": "Tudo bem. Bom, se precisar de mais informação, você sabe onde me achar."
+  },
+  {
+   "i": 61,
+   "n": 161,
+   "som": "",
+   "en": "Sure. Thanks. Bye.",
+   "pt": "Claro. Valeu. Tchau."
+  },
+  {
+   "i": 62,
+   "n": 162,
+   "som": "",
+   "en": "Really? That’s a fascinating attitude. Too bad we didn’t crush your village when we controlled\r\n the wasteland. Get out of my sight, worm.",
+   "pt": "É mesmo? Que atitude fascinante. Pena que não esmagamos a sua aldeia quando mandávamos nos Ermos. Some da minha frente, verme."
+  },
+  {
+   "i": 63,
+   "n": 200,
+   "som": "",
+   "en": "-done-",
+   "pt": "-pronto-"
+  },
+  {
+   "i": 64,
+   "n": 201,
+   "som": "",
+   "en": "Bye.",
+   "pt": "Tchau."
+  },
+  {
+   "i": 65,
+   "n": 202,
+   "som": "",
+   "en": "Thanks. Bye.",
+   "pt": "Valeu. Tchau."
+  },
+  {
+   "i": 66,
+   "n": 203,
+   "som": "",
+   "en": "-more-",
+   "pt": "-mais-"
+  },
+  {
+   "i": 67,
+   "n": 204,
+   "som": "",
+   "en": "Sure. Thanks. Bye.",
+   "pt": "Claro. Valeu. Tchau."
+  },
+  {
+   "i": 68,
+   "n": 300,
+   "som": "",
+   "en": "Pal, I don't think you'd know how to use what I've got to offer. Come back when you've got a\r\n little more experience under your belt.",
+   "pt": "Camarada, acho que você não saberia usar o que eu tenho pra oferecer. Volta quando tiver um pouco mais de experiência nas costas."
+  },
+  {
+   "i": 69,
+   "n": 301,
+   "som": "",
+   "en": "You see a powerfully-built super-mutant. He is clad in black leather, and boredom is written\r\n across his face. He seems to have a massive gauntlet of some sort poking out of his pouch.",
+   "pt": "Você vê um supermutante de porte imponente. Veste couro preto e o tédio está escrito na cara dele. Parece ter uma manopla enorme saindo da bolsa."
+  },
+  {
+   "i": 70,
+   "n": 302,
+   "som": "",
+   "en": "You feel sore. You seem to be carrying a memento of your visit with Francis.",
+   "pt": "Seu corpo todo dói. Parece que você carrega uma lembrança da sua visita ao Francis."
+  },
+  {
+   "i": 71,
+   "n": 400,
+   "som": "",
+   "en": "Urrggghh!",
+   "pt": "Urrggghh!"
+  },
+  {
+   "i": 72,
+   "n": 401,
+   "som": "",
+   "en": "Arrrrr!",
+   "pt": "Arrrrr!"
+  },
+  {
+   "i": 73,
+   "n": 402,
+   "som": "",
+   "en": "Aiiigggggg.",
+   "pt": "Aiiigggggg."
+  },
+  {
+   "i": 74,
+   "n": 403,
+   "som": "",
+   "en": "Rnnrnrnrnnrrr.",
+   "pt": "Rnnrnrnrnnrrr."
+  },
+  {
+   "i": 75,
+   "n": 404,
+   "som": "",
+   "en": "Hagggahhhaaaggga.",
+   "pt": "Hagggahhhaaaggga."
+  },
+  {
+   "i": 76,
+   "n": 405,
+   "som": "",
+   "en": "Hominahominahomina.",
+   "pt": "Hominahominahomina."
+  },
+  {
+   "i": 77,
+   "n": 406,
+   "som": "",
+   "en": "Eeeeeccchhhh.",
+   "pt": "Eeeeeccchhhh."
+  },
+  {
+   "i": 78,
+   "n": 407,
+   "som": "",
+   "en": "Grunt!",
+   "pt": "Grunh!"
+  },
+  {
+   "i": 79,
+   "n": 408,
+   "som": "",
+   "en": "Groan!",
+   "pt": "Gemido!"
+  },
+  {
+   "i": 80,
+   "n": 409,
+   "som": "",
+   "en": "Ouchie!",
+   "pt": "Dodói!"
+  },
+  {
+   "i": 81,
+   "n": 410,
+   "som": "",
+   "en": "Ow! My arm!",
+   "pt": "Ai! Meu braço!"
+  },
+  {
+   "i": 82,
+   "n": 411,
+   "som": "",
+   "en": "Ha ha! Gotcha!",
+   "pt": "Ha ha! Te peguei!"
+  },
+  {
+   "i": 83,
+   "n": 500,
+   "som": "",
+   "en": "Over the top, Francis! Over the top!",
+   "pt": "Passa por cima, Francis! Passa por cima!"
+  },
+  {
+   "i": 84,
+   "n": 501,
+   "som": "",
+   "en": "Man, that's what I call an ARMs race! Hahahah!",
+   "pt": "Cara, isso é que é corrida BRAÇA-mentista! Hahahah!"
+  },
+  {
+   "i": 85,
+   "n": 502,
+   "som": "",
+   "en": "Geez, you guys should join the ARMy. Har Har Har!",
+   "pt": "Caramba, vocês deviam entrar pro Exército e BRAÇAr a causa. Har Har Har!"
+  },
+  {
+   "i": 86,
+   "n": 503,
+   "som": "",
+   "en": "I gotta HAND it to you, friend. You're WRISTing your life trying to beat Francis!",
+   "pt": "Tenho que dar uma MÃO pra você, camarada. Está botando a vida no PULSO tentando ganhar do Francis!"
+  },
+  {
+   "i": 87,
+   "n": 504,
+   "som": "",
+   "en": "Ouch! Right in the metacarpals!",
+   "pt": "Ai! Bem nos metacarpos!"
+  },
+  {
+   "i": 88,
+   "n": 505,
+   "som": "",
+   "en": "Hey, Francis! You should TRICEP-arating the arm from the shoulder.",
+   "pt": "Ei, Francis! Você devia TRÍCEPS-arar o braço do ombro."
+  },
+  {
+   "i": 89,
+   "n": 506,
+   "som": "",
+   "en": "This fight sure is HUMERUS! Guffaw Guffaw!",
+   "pt": "Essa luta é mesmo de ÚMERO um! Há há!"
+  },
+  {
+   "i": 90,
+   "n": 507,
+   "som": "",
+   "en": "Use your clavicle, Francis! Use your clavicle!",
+   "pt": "Usa a clavícula, Francis! Usa a clavícula!"
+  },
+  {
+   "i": 91,
+   "n": 508,
+   "som": "",
+   "en": "Uh oh... I'd better get out of 'ARM's way! Ha ha ha!",
+   "pt": "Ih... melhor eu sair de perto, senão sobra um BRAÇO pra mim! Ha ha ha!"
+  },
+  {
+   "i": 92,
+   "n": 509,
+   "som": "",
+   "en": "Look at them biceps go!",
+   "pt": "Olha esses bíceps trabalhando!"
+  },
+  {
+   "i": 93,
+   "n": 510,
+   "som": "",
+   "en": "I think I hear a tendon getting ready to pop...",
+   "pt": "Acho que estou ouvindo um tendão quase estourando..."
+  },
+  {
+   "i": 94,
+   "n": 511,
+   "som": "",
+   "en": "You know, a simple calculation of mass ratio would seem to favor Francis.",
+   "pt": "Sabe, um simples cálculo de relação de massas pareceria favorecer o Francis."
+  },
+  {
+   "i": 95,
+   "n": 512,
+   "som": "",
+   "en": "Francis! Fran-CIS! FRAN-CIS!",
+   "pt": "Francis! Fran-CIS! FRAN-CIS!"
+  },
+  {
+   "i": 96,
+   "n": 513,
+   "som": "",
+   "en": "Lick 'em, Francis! No, not with your tongue!",
+   "pt": "Arrasa, Francis! Não, não com a língua!"
+  },
+  {
+   "i": 97,
+   "n": 530,
+   "som": "",
+   "en": "All right Francis! You sure SHOULD-ER!",
+   "pt": "É isso, Francis! Pode botar o OMBRO nisso!"
+  },
+  {
+   "i": 98,
+   "n": 531,
+   "som": "",
+   "en": "Way to go Francis!",
+   "pt": "Manda ver, Francis!"
+  },
+  {
+   "i": 99,
+   "n": 532,
+   "som": "",
+   "en": "Whoa! I've never seen that happen before!",
+   "pt": "Caramba! Nunca vi isso acontecer!"
+  },
+  {
+   "i": 100,
+   "n": 599,
+   "som": "",
+   "en": "I found a note in the tunnels with the names Francis and Zaius on it. Looks like you've been committing some crimes.",
+   "pt": "Encontrei um bilhete nos túneis com os nomes Francis e Zaius. Parece que você anda cometendo uns crimes."
+  },
+  {
+   "i": 101,
+   "n": 600,
+   "som": "",
+   "en": "Damn it. Zaius left notes lying out again, eh? Well, human, let me tell you this: I\r\n knew there are people trying to kill mutants in this town, and I knew that Marcus would only\r\n arrest them with evidence. I just wanted to make it happen with as little bloodshed as possible.",
+   "pt": "Droga. O Zaius deixou bilhetes largados de novo, é? Bom, humano, vou te dizer: eu sabia que há gente tentando matar mutantes nesta cidade, e sabia que o Marcus só prenderia essa gente com provas. Eu só quis resolver com o mínimo de derramamento de sangue possível."
+  },
+  {
+   "i": 102,
+   "n": 601,
+   "som": "",
+   "en": "So you killed innocents, huh?",
+   "pt": "Então você matou inocentes, é?"
+  },
+  {
+   "i": 103,
+   "n": 602,
+   "som": "",
+   "en": "Sure. So what do you propose to do about it?",
+   "pt": "Claro. E o que você pretende fazer a respeito?"
+  },
+  {
+   "i": 104,
+   "n": 603,
+   "som": "",
+   "en": "Innocents? Ha! The people I killed were trying to kill ME! I just returned the favor\r\n  and made sure their deaths served another purpose - one that might further the cause of peace.",
+   "pt": "Inocentes? Ha! As pessoas que eu matei estavam tentando ME matar! Eu só retribuí o favor e garanti que as mortes servissem a outro propósito: um que talvez ajude a causa da paz."
+  },
+  {
+   "i": 105,
+   "n": 604,
+   "som": "",
+   "en": "But this way you're still nothing more than a criminal and a murderer - and I only\r\n have your word that there's a conspiracy.",
+   "pt": "Mas assim você continua sendo só um criminoso e um assassino... e eu só tenho a sua palavra de que há uma conspiração."
+  },
+  {
+   "i": 106,
+   "n": 605,
+   "som": "",
+   "en": "The only thing that'll satisfy the cause of peace is for all the murderers to die.\r\n And I'm going to do my part by killing you.",
+   "pt": "A única coisa que vai satisfazer a causa da paz é que todos os assassinos morram. E vou fazer a minha parte matando você."
+  },
+  {
+   "i": 107,
+   "n": 606,
+   "som": "",
+   "en": "If you talked to some of the people in town about your hatred of mutants,\r\n  you'd find out about the conspiracy. I know two wrongs don't make a right, but I call it self-defense.\r\n I did something wrong, and I admit it. I can't stay here. I'll set out to find a way to atone for my actions...\r\n That satisfy your sense of justice?",
+   "pt": "Se você conversasse com alguma gente da cidade sobre o seu ódio a mutantes, descobriria a conspiração. Sei que dois erros não fazem um acerto, mas chamo isso de legítima defesa. Fiz uma coisa errada e admito. Não posso ficar aqui. Vou partir em busca de um jeito de reparar o que fiz... Isso satisfaz o seu senso de justiça?"
+  },
+  {
+   "i": 108,
+   "n": 607,
+   "som": "",
+   "en": "It'll have to.",
+   "pt": "Vai ter que satisfazer."
+  },
+  {
+   "i": 109,
+   "n": 608,
+   "som": "",
+   "en": "No, it doesn't. I'm going to kill you myself.",
+   "pt": "Não, não satisfaz. Eu mesmo vou te matar."
+  },
+  {
+   "i": 110,
+   "n": 700,
+   "som": "",
+   "en": "You beat Francis at armwrestling.",
+   "pt": "Você venceu Francis na queda de braço."
+  },
+  {
+   "i": 111,
+   "n": 701,
+   "som": "",
+   "en": "You confronted Francis about the note to Zaius.",
+   "pt": "Você confrontou Francis sobre o bilhete a Zaius."
+  },
+  {
+   "i": 112,
+   "n": 800,
+   "som": "",
+   "en": "(Looking at the massive mutant, you realize you wouldn't have\r\n stood a chance. Time to walk away while you've still got your diginity.)",
+   "pt": "(Olhando o mutante enorme, você percebe que não teria a menor chance. Hora de sair andando enquanto ainda tem a sua dignidade.)"
+  }
+ ]
+}

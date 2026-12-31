@@ -1,0 +1,166 @@
+{
+ "arquivo": "DIALOG/RCNORD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see a plump, clerkish man.",
+   "pt": "Você vê um homem rechonchudo com cara de escriturário."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see Nording the pay-clerk.",
+   "pt": "Você vê Nording, o pagador."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see a nervous, plump, little pigeon of a man.",
+   "pt": "Você vê um sujeitinho nervoso e rechonchudo, parecendo um pombo."
+  },
+  {
+   "i": 3,
+   "n": 103,
+   "som": "",
+   "en": "You can't be paid for abandoning the caravan.",
+   "pt": "Não dá pra pagar quem abandonou a caravana."
+  },
+  {
+   "i": 4,
+   "n": 104,
+   "som": "",
+   "en": "Uh, there were some things missing from the caravan. NCR bylaws don't allow me to pay a\r\n thief. Sorry.",
+   "pt": "Ahn, sumiram umas coisas da caravana. O regulamento da NRC não me permite pagar ladrão. Foi mal."
+  },
+  {
+   "i": 5,
+   "n": 105,
+   "som": "",
+   "en": "A thief? I resemble that remark, you damn ingrate! I'm leaving. Goodbye.",
+   "pt": "Ladrão? Essa carapuça me serve, seu maldito ingrato! Estou indo. Adeus."
+  },
+  {
+   "i": 6,
+   "n": 106,
+   "som": "",
+   "en": "Someday soon, you'll regret crossing me. Goodbye.",
+   "pt": "Um dia desses você vai se arrepender de ter me contrariado. Adeus."
+  },
+  {
+   "i": 7,
+   "n": 107,
+   "som": "",
+   "en": "I cannot reward such a catastrophic caravan. You will receive nothing from me.",
+   "pt": "Não posso recompensar uma caravana tão catastrófica. Você não vai receber nada de mim."
+  },
+  {
+   "i": 8,
+   "n": 108,
+   "som": "",
+   "en": "You cheap bastard! You'll pay for stiffing me. Goodbye.",
+   "pt": "Seu muquirana desgraçado! Vai pagar por me dar calote. Adeus."
+  },
+  {
+   "i": 9,
+   "n": 109,
+   "som": "",
+   "en": "Well, sometimes you just get luckier than others. This was one of the unlucky times. Goodbye.",
+   "pt": "Bom, às vezes a gente dá mais sorte que os outros. Esta foi das vezes sem sorte. Adeus."
+  },
+  {
+   "i": 10,
+   "n": 110,
+   "som": "",
+   "en": "That was a very unprofitable caravan. I cannot give you more than $500 as your share.",
+   "pt": "Foi uma caravana bem pouco lucrativa. Não posso te dar mais que $500 como a sua parte."
+  },
+  {
+   "i": 11,
+   "n": 111,
+   "som": "",
+   "en": "Well, something is better than nothing, I guess. Goodbye.",
+   "pt": "Bom, é melhor que nada, acho. Adeus."
+  },
+  {
+   "i": 12,
+   "n": 112,
+   "som": "",
+   "en": "You lousy bastard! Nobody could have done a better job. You'll regret stiffing me. Goodbye.",
+   "pt": "Seu desgraçado nojento! Ninguém faria um serviço melhor. Vai se arrepender de me dar calote. Adeus."
+  },
+  {
+   "i": 13,
+   "n": 113,
+   "som": "",
+   "en": "That wasn't too bad at all. Here's your $1500. I don't know when we'll find someone else to run\r\n the caravan, but if we do you can work for us again.",
+   "pt": "Não foi nada mal. Aqui estão os seus $1500. Não sei quando vamos achar outra pessoa pra tocar a caravana, mas se acharmos você pode trabalhar com a gente de novo."
+  },
+  {
+   "i": 14,
+   "n": 114,
+   "som": "",
+   "en": "I don't think I ever want to spend so much time looking at the ass-end of a brahmin again. Goodbye.",
+   "pt": "Acho que não quero nunca mais passar tanto tempo olhando pro traseiro de um brahmin. Adeus."
+  },
+  {
+   "i": 15,
+   "n": 115,
+   "som": "",
+   "en": "That wasn't too bad at all. See you later. Goodbye.",
+   "pt": "Não foi nada mal. Até mais. Adeus."
+  },
+  {
+   "i": 16,
+   "n": 116,
+   "som": "",
+   "en": "That was a good run, even though you lost Stanwell. Into every life a little rain must fall.\r\n Here's your $100, plus $50 from Stanwell's share.",
+   "pt": "Foi uma boa viagem, mesmo que você tenha perdido o Stanwell. Em toda vida tem que cair um pouco de chuva. Aqui estão os seus $100, mais $50 da parte do Stanwell."
+  },
+  {
+   "i": 17,
+   "n": 117,
+   "som": "",
+   "en": "Nice to find someone who appreciates quality when he sees it. See you around, maybe. Goodbye.",
+   "pt": "Bom achar alguém que reconhece qualidade quando vê. A gente se vê, quem sabe. Adeus."
+  },
+  {
+   "i": 18,
+   "n": 118,
+   "som": "",
+   "en": "Always glad to make some extra money. Thanks, and goodbye.",
+   "pt": "Sempre bom ganhar um dinheirinho extra. Valeu, e adeus."
+  },
+  {
+   "i": 19,
+   "n": 119,
+   "som": "",
+   "en": "If you were in the NCR, you would be kept in a nice ward and not forced to make your own way in\r\n the world. At least we allowed you to travel safely. Goodbye.",
+   "pt": "Se você fosse da NRC, ia ficar numa ala bacana e não precisaria se virar no mundo por conta própria. Pelo menos deixamos você viajar em segurança. Adeus."
+  },
+  {
+   "i": 20,
+   "n": 120,
+   "som": "",
+   "en": "Ook?",
+   "pt": "Ook?"
+  },
+  {
+   "i": 21,
+   "n": 121,
+   "som": "",
+   "en": "Damn shame that Stanwell got himself killed off. My name's Nording. I'll settle the debt.",
+   "pt": "Uma pena que o Stanwell tenha se deixado matar. Meu nome é Nording. Vou acertar a dívida."
+  },
+  {
+   "i": 22,
+   "n": 122,
+   "som": "",
+   "en": "Uh, thanks.",
+   "pt": "Ahn, valeu."
+  }
+ ]
+}

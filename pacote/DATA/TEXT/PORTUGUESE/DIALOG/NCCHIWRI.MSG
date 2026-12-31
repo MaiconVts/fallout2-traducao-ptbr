@@ -1,0 +1,191 @@
+# 0. QUICK LOOK
+{100}{}{Você vê Chris Wright.}
+
+# 0. LOOK
+{150}{}{Você vê um jovem alto de moicano. Ele usa um monte de correntes e couro.}
+{151}{}{Você vê Chris Wright.}
+{152}{}{Você vê Chris Wright. Ele parece estar morrendo de tédio.}
+
+# 1. FLOAT DIALOGUE: ENCLAVE DESTROYED IS TRUE (WTG)
+{200}{}{Ei! }
+{201}{}{Isso aí, }
+{202}{}{Manda ver, }
+{203}{}{::Aclama::}
+{204}{}{::Aplaude::}
+{205}{}{::Assobia::}
+
+# 2. FLOAT DIALOGUE: POWER ARMOR (WTG)
+{215}{}{Como é que você vai ao banheiro com essa coisa no corpo?}
+
+# 3. FLOAT DIALOGUE: WARNING - PLAYER IS MADE MAN (WTG)
+{220}{}{E aí, }
+{221}{}{Tá um calor do cão, né, }
+{222}{}{E aí, }
+
+# 4. FLOAT/CLICK (DAD IS DEAD) (WTG)
+{230}{}{Ainda não acredito que o pai morreu. Tinha tanta coisa que eu queria dizer pra ele...}
+
+# 5. FLOAT/CLICK [MALE, MADE MAN, FA = WRIGHT, NORM] (WTG)
+{235}{}{Cai fora.}
+{236}{}{Cai fora. Tô falando sério.}
+{237}{}{Não tenho nada pra lhe dizer.}
+
+# 6. INTRO (NORMAL) (WTG)
+{245}{}{Fala?}
+{246}{}{Ei! Como vai, }
+{1246}{}{? Todo mundo está tratando você bem? Precisa de alguma coisa?}
+{247}{}{Ei, obrigado por ter descoberto quem matou o Richard, }
+{248}{}{. Fico lhe devendo muito, e a família Wright sempre paga suas dívidas. O que posso fazer por você?}
+{249}{}{Matéria. Homem é matéria!}
+{250}{}{Rubajube}
+{251}{}{Sair andando}
+{252}{}{Quem é você?}
+{253}{}{Na verdade, sim. Estou atrás de trabalho. A família Wright está contratando?}
+{254}{}{Olha, topei com a sua mãe.}
+{255}{}{Pode me falar do Richard?}
+{256}{}{Nada, valeu. Desculpe incomodar.}
+
+# 7.  RETARD (6)
+{265}{}{Cai fora, retardado. Não tenho tempo pra ficar fazendo linguagem de sinais com você.}
+{266}{}{Sair andando}
+
+# 8.  WHO ARE YOU? (6)
+{275}{}{Eu sou o Chris. Chris Wright. Da família Wright. Que bom que perguntou?}
+{276}{}{Na verdade, sim. Estou atrás de trabalho. A família Wright está contratando?}
+{277}{}{Família Wright? Quem é essa?}
+{278}{}{Chris Wright, é? Olha, topei com a sua mãe.}
+{279}{}{Pode me contar o que aconteceu com o seu irmão Richard?}
+{280}{}{Na verdade, não. Desculpe incomodar.}
+
+# 9. FAMILY WRIGHT? WHO'S THAT? (8, 10, 12)
+{290}{}{Nunca ouviu falar da família Wright? Deve ter ficado tempo demais no deserto. A família Wright é a maior família do crime de Reno. A gente vai mandar nesta cidade.}
+{291}{}{Sério? Parece que a família Wright está com todas as cartas na mão. Estão contratando?}
+{292}{}{Na verdade, fiquei com a impressão de que são uma das famílias mais fracas... quer dizer, só mexem com bebida, não têm cassino nem comércio de narco, e têm muito menos gente que as outras famílias.}
+{293}{}{Falando em família, topei com a sua mãe.}
+{294}{}{Pode me contar o que aconteceu com o seu irmão Richard?}
+{295}{}{Sério? Que interessante... bom, olha, preciso ir.}
+
+# 10. QUESTIONS (15, 16, 17, 18, 19, 20, 22, 25, 26, 28)
+{305}{}{Tipo o quê?}
+{306}{}{Pode me falar da família Wright?}
+{307}{}{A família Wright está contratando?}
+{308}{}{Topei com a sua mãe não faz muito tempo. Senhora simpática.}
+{309}{}{Pode me contar o que aconteceu com o seu irmão Richard?}
+{310}{}{Não, sem mais perguntas. É melhor eu ir.}
+
+# 11. INTRO (SLAVER) (WTG)
+{315}{}{(O rapaz se vira para você e olha você de cima a baixo. Os olhos param na marca em sua testa.) Ora, ora. (Ele faz uma cara de desprezo e cospe aos seus pés.) Por que não se faz útil e lambe isso, escravagista?}
+{316}{}{(O rapaz se vira para você e olha você de cima a baixo.) Ora, ora. (Ele faz uma cara de desprezo e cospe aos seus pés.) Por que não se faz útil e lambe isso, seu monte de bosta de cachorro [FA]?}
+{317}{}{Chutá-lo com a bota em que ele cuspiu.}
+{318}{}{Sair andando }
+{319}{}{Deixar pra lá e ir embora. Desta vez. }
+
+# 12. I'M LOOKING FOR A JOB . . . [GOOD RESPONSE] (6, 8, 9, 10)
+{325}{}{Bom... eu... quer dizer, a família Wright... a minha família... pode ter uma vaga. Não prometo nada, mas vá até a mansão ao sul daqui, procure o meu irmão Keith e diga que fui eu que mandei. O nome é Chris. Chris Wright.}
+{326}{}{Ahn, família Wright? Quem é essa?}
+{327}{}{Wright, é? Topei com a sua mãe.}
+{328}{}{Pode me contar o que aconteceu com o seu irmão Richard?}
+{329}{}{Valeu. Vou falar com ele.}
+
+# 13. I'M LOOKING FOR A JOB . . . [BAD RESPONSE] (6, 8, 9, 10)
+{335}{}{Não, não lembro de nenhum lugar contratando.  A maioria das famílias da cidade é bem fechada.}
+{336}{}{Tá bom então.}
+
+# 14. I RAN INTO YOUR MOM (NORMAL) (6, 9, 10, 11, 12)
+{345}{}{Ah, que ótimo. Ela fez um discurso pra você?}
+{346}{}{Um pouco. Você não gosta da sua mãe?}
+{347}{}{Não. Ela costuma fazer?}
+{348}{}{Na verdade, não. Olha, é melhor eu ir. }
+
+# 15. I RAN INTO YOUR MOM (INSULT) (9, 16)
+{355}{}{Isso é uma *piada?* Se é, passou um quilômetro da parte engraçada. Está querendo arrumar confusão com a família Wright, figura?}
+{356}{}{Arrumar confusão? Não, só *terminar* uma.}
+{357}{}{Não, desculpa. Não quis dizer isso. Olha, eu tinha outras perguntas...}
+{358}{}{Não, de jeito nenhum. Acho melhor eu ir. }
+
+# 16. DO YOU NOT LIKE YOUR MOM? (14)
+{365}{}{Ela só não presta atenção no que acontece ao redor. Amo ela e tudo, mas às vezes é cega que nem uma mula.}
+{366}{}{Bom, não faz muito tempo, ela invadiu o nosso alambique de bebida aqui e quebrou tudo, destruindo a safra inteira que era o nosso ganha-pão! Amo ela e tudo, mas às vezes é cega que nem uma mula.}
+{367}{}{He-he. E parece uma, também.}
+{368}{}{Cega? Como assim?}
+{369}{}{Ah. Eu tinha outras perguntas...}
+{370}{}{Acho que sim. Olha, é melhor eu ir. }
+
+# 17. WHAT DO YOU MEAN? (16)
+{380}{}{Ela sai por aí pregando sobre pecado e tal, mas nem sabe direito o que o pai faz. Ou sabe e finge que não.}
+{381}{}{O que o seu pai faz?}
+{382}{}{Hmmmm. Olha, eu tinha outras perguntas...}
+{383}{}{Interessante. Bom, preciso ir. }
+
+# 18. WHAT DOES YOUR DAD DO? (17)
+{390}{}{Faz bebida, contrabandeia armas, apaga quem fode com ele... coisa típica de família. A mãe ia ficar puta se prestasse atenção no que está acontecendo. E principalmente se achasse este alambique aqui.}
+{391}{}{Quão puta ela ficaria?}
+{392}{}{Hmmmm. Olha, eu tinha outras perguntas...}
+{393}{}{Interessante. Bom, preciso ir. }
+
+# 19. HOW PISSED? (18)
+{400}{}{Provavelmente puta o bastante pra destruir este lugar... no mínimo. Depois dava um esporro na gente e uns bons dias de pregação. He.}
+{401}{}{Interessante. Olha, eu tinha outras perguntas...}
+{402}{}{Hmmmmm. Valeu. }
+
+# 20. WHAT ABOUT RICHARD? (6, 8, 9, 10, 12)
+{410}{}{O Rich? Ah, você sabe, acharam ele como um desses viciados em Jet, morto numa das sarjetas. Pelo que a gente sabe, alguém encheu ele de narco até morrer.}
+{411}{}{"Alguém" deu demais pra ele? Como sabe que não foi overdose porque ele mesmo tomou demais?}
+{412}{}{Quem você acha que pode ter feito isso?}
+{413}{}{Sinto muito. Eu tinha outras perguntas...}
+{414}{}{Que coisa feia. Olha, preciso ir. }
+
+# 21. GAVE HIM TOO MUCH? (20)
+{420}{}{Porque ele era um garoto limpo... ISSO a mãe ensinou pra ele. E se você tiver vontade de dizer diferente, talvez a gente deva resolver isso aqui mesmo.}
+{421}{}{Não quis dizer isso. Desculpa ter tocado no assunto.}
+{422}{}{Não se feche à possibilidade de que ele estivesse usando. O Jet vicia demais.}
+{423}{}{Olha, CRIANÇA, se você sabe o que é bom pra você, vai parar de partir pra briga toda vez que uma verdadezinha aparece e morde a sua bunda.}
+{424}{}{Quem você acha que pode ter feito isso?}
+{425}{}{Não estou atrás de encrenca. Vou indo. }
+
+# 22. I'M SORRY. I DIDN'T MEAN IT LIKE THAT (21)
+{435}{}{É, só toma cuidado. Isso é motivo de briga pra qualquer Wright, então não sai falando essas coisas, tá?}
+{436}{}{Não se feche à possibilidade de que ele estivesse usando. O Jet vicia demais.}
+{437}{}{Olha, CRIANÇA, não começa comigo. Se você sabe o que é bom pra você, vai parar de querer partir pra briga toda vez que uma verdadezinha aparece e morde a sua bunda.}
+{438}{}{Desculpa, não quis ofender. Olha, eu tinha outras perguntas...}
+{439}{}{Entendido. É melhor eu ir. }
+
+# 23. APOLOGY FAILED (15, 21, 22)
+{445}{}{Cai fora. Não tenho mais nada pra lhe dizer.}
+{446}{}{Espera, só tinha mais uma pergunta...}
+{447}{}{Estou indo, estou indo. }
+
+# 24. IMPLY RICH KEPT TAKING DRUGS (15, 21, 22, 23)
+{455}{}{(Chris encara você por um instante e se atira em cima de você!)}
+{456}{}{Então é ASSIM que vai SER, é? TÁ BOM ENTÃO, VAMOS L --}
+
+# 25. WHO DO YOU THINK DID IT? (20, 21)
+{465}{}{Meu palpite são os Mordinos, um dos traficantes deles ou alguém da própria família Mordino. Os desgraçados fazem toneladas de Jet.}
+{466}{}{Entendi. Olha, eu tinha outras perguntas...}
+{467}{}{Qual dos traficantes você acha que vendeu pro Richard?}
+{468}{}{Entendi. É melhor eu ir. }
+
+# 26. WHO DO YOU THINK SOLD IT? (25)
+{475}{}{Pode ter sido qualquer um deles: o Jagged Jimmy J, aquele filho da puta cheio de cicatriz na esquina da Virgin Street, ou o Renesco, o "Rocketman", aquele sujeito escorregadio que vende Jet de dentro daquela carcaça fortificada lá no West Side.}
+{476}{}{Algum outro traficante?}
+{477}{}{Entendi. Olha, eu tinha outras perguntas...}
+
+# 27. WHO DO YOU THINK SOLD IT? (28)
+{485}{}{Ei, cara, obrigado a VOCÊ.}
+{486}{}{Ei, moça, obrigado a VOCÊ.}
+{487}{}{Descubra quem matou o meu irmão e a família Wright inteira vai lhe agradecer. E isso não é pouca coisa, entendeu?}
+{488}{}{Entendi. A gente se vê, Chris. }
+
+# 28. ANYBODY ELSE? (26)
+{495}{}{O Jules, na entrada da cidade, também vende Jet, mas vende mais pra turista... e tem o Little Jesus Mordino: pode ter empurrado narco pro Rich quando ele andava sozinho. Ele fica no Desperado.}
+{496}{}{Entendi. Olha, eu tinha outras perguntas...}
+{497}{}{Jagged Jimmy J, Renesco, o Rocketman, Jules e Little Jesus... vou conferir todos. Valeu pela informação, Chris. }
+
+
+# end lines
+{1200}{}{! Mandou bem chutando a bunda do Enclave!}
+{1201}{}{! Você é demais!}
+{1202}{}{!}
+{1220}{}{. O que anda fazendo?}
+{1221}{}{?}
+{1222}{}{. Como andam as coisas?}

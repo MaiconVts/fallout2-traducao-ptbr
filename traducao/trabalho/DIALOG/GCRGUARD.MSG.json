@@ -1,0 +1,432 @@
+{
+ "arquivo": "DIALOG/GCRGUARD.MSG",
+ "entradas": [
+  {
+   "i": 0,
+   "n": 100,
+   "som": "",
+   "en": "You see someone whose skin has been very badly burnt. It seem to be standing guard here.",
+   "pt": "Você vê alguém com a pele muito queimada. Parece estar montando guarda aqui."
+  },
+  {
+   "i": 1,
+   "n": 101,
+   "som": "",
+   "en": "You see a ghoul acting as a guard.",
+   "pt": "Você vê um necrótico fazendo papel de guarda."
+  },
+  {
+   "i": 2,
+   "n": 102,
+   "som": "",
+   "en": "You see someone whose skin seems to have been burned with radiation. That much radiation looks\r\n as though it should have killed them, but it they seem well enough. They look as though they’re\r\n standing guard here.",
+   "pt": "Você vê alguém cuja pele parece ter sido queimada por radiação. Tanta radiação assim parece que deveria ter matado a criatura, mas ela aparenta estar bem. Parece estar montando guarda aqui."
+  },
+  {
+   "i": 3,
+   "n": 110,
+   "som": "",
+   "en": "You better not try stealing again.",
+   "pt": "É melhor não tentar roubar de novo."
+  },
+  {
+   "i": 4,
+   "n": 111,
+   "som": "",
+   "en": "All you smoothskins are alike. You better not try stealing again.",
+   "pt": "Vocês, peles lisas, são tudo igual. É melhor não tentar roubar de novo."
+  },
+  {
+   "i": 5,
+   "n": 112,
+   "som": "",
+   "en": "Thought you might have left something in my pocket?",
+   "pt": "Achou que tinha esquecido alguma coisa no meu bolso?"
+  },
+  {
+   "i": 6,
+   "n": 113,
+   "som": "",
+   "en": "Cut that out, or I’ll cut you out.",
+   "pt": "Para com isso, ou eu paro com você."
+  },
+  {
+   "i": 7,
+   "n": 114,
+   "som": "",
+   "en": "I wouldn’t do that again, if I were you.",
+   "pt": "No seu lugar, eu não fazia isso de novo."
+  },
+  {
+   "i": 8,
+   "n": 115,
+   "som": "",
+   "en": "Cutting your hands off would only be a start.",
+   "pt": "Cortar as suas mãos fora seria só o começo."
+  },
+  {
+   "i": 9,
+   "n": 116,
+   "som": "",
+   "en": "Aren’t you the friendly one?",
+   "pt": "Que simpatia, hein?"
+  },
+  {
+   "i": 10,
+   "n": 117,
+   "som": "",
+   "en": "I’m just looking for a reason. Gonna give me one?",
+   "pt": "Só estou esperando um motivo. Vai me dar um?"
+  },
+  {
+   "i": 11,
+   "n": 120,
+   "som": "",
+   "en": "Just what the hell are you sneaking around for?",
+   "pt": "Por que diabos você está se esgueirando?"
+  },
+  {
+   "i": 12,
+   "n": 121,
+   "som": "",
+   "en": "If you’re going to sneak, you’re going to have to be a lot quieter than that.",
+   "pt": "Se vai se esgueirar, vai ter que fazer bem menos barulho que isso."
+  },
+  {
+   "i": 13,
+   "n": 122,
+   "som": "",
+   "en": "Oh, aren’t you the stealthy one.",
+   "pt": "Ah, que coisa mais sorrateira."
+  },
+  {
+   "i": 14,
+   "n": 123,
+   "som": "",
+   "en": "You’re good at your work. Uh huh.",
+   "pt": "Você é um talento no que faz. Aham."
+  },
+  {
+   "i": 15,
+   "n": 124,
+   "som": "",
+   "en": "Dumbass, just walk normally.",
+   "pt": "Ô, anta, anda normal."
+  },
+  {
+   "i": 16,
+   "n": 125,
+   "som": "",
+   "en": "Another escapee from the Ministry of Silly Walks.",
+   "pt": "Mais gente fugida do Ministério dos Passos Bobos."
+  },
+  {
+   "i": 17,
+   "n": 126,
+   "som": "",
+   "en": "I can see you. In fact, I’m crushing your head.",
+   "pt": "Eu estou te vendo. Aliás, estou esmagando a sua cabeça."
+  },
+  {
+   "i": 18,
+   "n": 127,
+   "som": "",
+   "en": "Does this mean you can’t see me, either?",
+   "pt": "Isso quer dizer que você também não me vê?"
+  },
+  {
+   "i": 19,
+   "n": 128,
+   "som": "",
+   "en": "What was that? This is not a charade. This requires total concentration.",
+   "pt": "O que foi isso? Isto não é jogo de mímica. Isto exige concentração total."
+  },
+  {
+   "i": 20,
+   "n": 129,
+   "som": "",
+   "en": "Uh, are you really trying to be quiet?",
+   "pt": "Ahn, você está mesmo tentando fazer silêncio?"
+  },
+  {
+   "i": 21,
+   "n": 130,
+   "som": "",
+   "en": "This door leads into a restricted area. You need a Yellow Keycard to get by.",
+   "pt": "Esta porta leva a uma área restrita. Você precisa de um Cartão Amarelo do Reator pra passar."
+  },
+  {
+   "i": 22,
+   "n": 131,
+   "som": "",
+   "en": "You need Yellow Authorization to get through here.",
+   "pt": "Você precisa de Autorização Amarela pra passar por aqui."
+  },
+  {
+   "i": 23,
+   "n": 132,
+   "som": "",
+   "en": "You should talk to Harold if you want a Yellow Keycard.",
+   "pt": "Fala com o Harold se quiser um Cartão Amarelo do Reator."
+  },
+  {
+   "i": 24,
+   "n": 133,
+   "som": "",
+   "en": "No key, no entry.",
+   "pt": "Sem chave, sem entrada."
+  },
+  {
+   "i": 25,
+   "n": 134,
+   "som": "",
+   "en": "Can’t go through this door without a Yellow Keycard, guy.",
+   "pt": "Sem Cartão Amarelo do Reator não passa por esta porta, não."
+  },
+  {
+   "i": 26,
+   "n": 140,
+   "som": "",
+   "en": "Glad to see you have authorization.",
+   "pt": "Que bom ver que você tem autorização."
+  },
+  {
+   "i": 27,
+   "n": 141,
+   "som": "",
+   "en": "Hello, smoothskin.",
+   "pt": "Olá, pele lisa."
+  },
+  {
+   "i": 28,
+   "n": 142,
+   "som": "",
+   "en": "If anything goes wrong, we’ll know who to blame.",
+   "pt": "Se alguma coisa der errado, a gente vai saber em quem botar a culpa."
+  },
+  {
+   "i": 29,
+   "n": 143,
+   "som": "",
+   "en": "Better watch it in there. It’s a bit hot for your kind.",
+   "pt": "É melhor tomar cuidado lá dentro. É um pouco quente pra gente da sua laia."
+  },
+  {
+   "i": 30,
+   "n": 144,
+   "som": "",
+   "en": "Well, that key looks like the right one.",
+   "pt": "Bom, essa chave parece ser a certa."
+  },
+  {
+   "i": 31,
+   "n": 150,
+   "som": "",
+   "en": "No key, no entry.",
+   "pt": "Sem chave, sem entrada."
+  },
+  {
+   "i": 32,
+   "n": 151,
+   "som": "",
+   "en": "This is a restricted area.",
+   "pt": "Esta é uma área restrita."
+  },
+  {
+   "i": 33,
+   "n": 152,
+   "som": "",
+   "en": "Better not be trying anything funny in here.",
+   "pt": "É bom não vir com gracinha aqui dentro."
+  },
+  {
+   "i": 34,
+   "n": 153,
+   "som": "",
+   "en": "You need a Red Keycard to enter this door.",
+   "pt": "Você precisa de um Cartão Vermelho do Reator pra passar por esta porta."
+  },
+  {
+   "i": 35,
+   "n": 154,
+   "som": "",
+   "en": "Better ask Harold for a Red Keycard if you want to get in here.",
+   "pt": "É melhor pedir um Cartão Vermelho do Reator pro Harold se quiser entrar aqui."
+  },
+  {
+   "i": 36,
+   "n": 160,
+   "som": "",
+   "en": "You just better watch it in here.",
+   "pt": "É bom tomar cuidado aqui dentro."
+  },
+  {
+   "i": 37,
+   "n": 161,
+   "som": "",
+   "en": "Welcome to the control area.",
+   "pt": "Boas-vindas à área de controle."
+  },
+  {
+   "i": 38,
+   "n": 162,
+   "som": "",
+   "en": "Don’t touch anything in there.",
+   "pt": "Não encosta em nada lá dentro."
+  },
+  {
+   "i": 39,
+   "n": 163,
+   "som": "",
+   "en": "If something goes wrong I there, we’re coming looking for you.",
+   "pt": "Se der alguma coisa errada lá dentro, a gente vai atrás de você."
+  },
+  {
+   "i": 40,
+   "n": 164,
+   "som": "",
+   "en": "Any problems -— we’re blaming you.",
+   "pt": "Qualquer problema -- a culpa é sua."
+  },
+  {
+   "i": 41,
+   "n": 170,
+   "som": "",
+   "en": "Kinda surprised to see a smoothskin like you here.",
+   "pt": "Meio que surpresa ver uma pele lisa como você aqui."
+  },
+  {
+   "i": 42,
+   "n": 171,
+   "som": "",
+   "en": "Looks like you’re starting to tan a little here.",
+   "pt": "Parece que você está começando a pegar um bronzeado aqui."
+  },
+  {
+   "i": 43,
+   "n": 172,
+   "som": "",
+   "en": "Mmm, just love that background leakage -— don’t you?",
+   "pt": "Mmm, adoro esse vazamento de fundo -- você não?"
+  },
+  {
+   "i": 44,
+   "n": 173,
+   "som": "",
+   "en": "Don’t touch anything in here.",
+   "pt": "Não encosta em nada aqui."
+  },
+  {
+   "i": 45,
+   "n": 174,
+   "som": "",
+   "en": "Keep your hands to yourself and we’ll do just fine.",
+   "pt": "Guarde as mãos pra você e a gente vai se dar bem."
+  },
+  {
+   "i": 46,
+   "n": 180,
+   "som": "",
+   "en": "No taking supplies without authorization.",
+   "pt": "Nada de pegar suprimentos sem autorização."
+  },
+  {
+   "i": 47,
+   "n": 181,
+   "som": "",
+   "en": "You can’t take anything out of here without a requisition.",
+   "pt": "Você não pode levar nada daqui sem requisição."
+  },
+  {
+   "i": 48,
+   "n": 182,
+   "som": "",
+   "en": "Talk to Jeremy or Harold if you want something.",
+   "pt": "Fala com o Jeremy ou o Harold se quiser alguma coisa."
+  },
+  {
+   "i": 49,
+   "n": 183,
+   "som": "",
+   "en": "Nothing gets out of here without a requisition.",
+   "pt": "Nada sai daqui sem requisição."
+  },
+  {
+   "i": 50,
+   "n": 184,
+   "som": "",
+   "en": "No requisition, no part.",
+   "pt": "Sem requisição, sem peça."
+  },
+  {
+   "i": 51,
+   "n": 190,
+   "som": "",
+   "en": "Watch your step here, smoothskin.",
+   "pt": "Olha onde pisa, pele lisa."
+  },
+  {
+   "i": 52,
+   "n": 191,
+   "som": "",
+   "en": "Aren’t you worried about the radiation here?",
+   "pt": "A radiação daqui não te preocupa?"
+  },
+  {
+   "i": 53,
+   "n": 192,
+   "som": "",
+   "en": "Just watch your step here.",
+   "pt": "Só olha onde pisa aqui."
+  },
+  {
+   "i": 54,
+   "n": 193,
+   "som": "",
+   "en": "If anything goes wrong, we’re coming to you first.",
+   "pt": "Se alguma coisa der errado, a gente vai primeiro em você."
+  },
+  {
+   "i": 55,
+   "n": 194,
+   "som": "",
+   "en": "Smile for the security cameras.",
+   "pt": "Sorria pras câmeras de segurança."
+  },
+  {
+   "i": 56,
+   "n": 200,
+   "som": "",
+   "en": "What the hell are you doing with that door?",
+   "pt": "Que diabo você está fazendo com essa porta?"
+  },
+  {
+   "i": 57,
+   "n": 201,
+   "som": "",
+   "en": "Knock it off, and just get out of here.",
+   "pt": "Para com isso e some daqui."
+  },
+  {
+   "i": 58,
+   "n": 202,
+   "som": "",
+   "en": "Gee, that sure doesn’t look like a keycard.",
+   "pt": "Nossa, isso aí não parece nem um pouco um cartão."
+  },
+  {
+   "i": 59,
+   "n": 203,
+   "som": "",
+   "en": "If you try that again, we’re going to have to kill you.",
+   "pt": "Se tentar isso de novo, a gente vai ter que te matar."
+  },
+  {
+   "i": 60,
+   "n": 204,
+   "som": "",
+   "en": "You have to be even dumber than you look to try that right in front of us.",
+   "pt": "Só com muito menos cérebro do que aparenta pra tentar isso bem na nossa frente."
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+# 0. Look
+{100}{}{Você vê Lara.}
+
+{150}{}{Ela é a líder desta gangue.}
+
+# 1. Start (From Where to go)
+{200}{}{Meu nome é Lara; eu mando nesta gangue. É bom não ter vindo arrumar encrenca, senão vai se ferrar feio.}
+{201}{}{Oi de novo. Precisa de alguma coisa?}
+{202}{}{Tem algum serviço?}
+{203}{}{Só dando uma olhada.}
+{204}{}{Estou procurando um comerciante chamado Vic.}
+{205}{}{Aruh.}
+{206}{}{Rara.}
+
+# 2. Dumb, bye (From 1, 26)
+{220}{}{Não temos médico na cidade e não posso ajudar.}
+{221}{}{Foi mal, ainda não entendi.}
+{222}{}{Ack.}
+
+# 3. Vic (From 1)
+{230}{}{O nome não me diz nada, mas também não fico vigiando quem entra e sai da cidade. Fala com a Becky. Todo mundo acaba passando por lá. Ela deve saber.}
+{231}{}{Tem algum serviço?}
+{232}{}{Valeu. Tchau.}
+
+# 4. Looking around (From 1)
+{240}{}{Se você não veio ao Den por um motivo específico, é melhor ir embora. Não é muito seguro por aqui.}
+{241}{}{Ah, tá.}
+{242}{}{Tem algum serviço?}
+{243}{}{Eu sei me virar.}
+{244}{}{Tá, valeu.}
+
+# 5. Handle (From 4)
+{250}{}{Sem dúvida. Senão você provavelmente nem teria chegado aqui com vida.}
+{251}{}{Hã, é, já me contaram. Você já disse isso.}
+{252}{}{Tem algum serviço?}
+{253}{}{Tá, valeu.}
+
+# 6. Got work? (From 1, 3-5)
+{260}{}{Bom, depende do que você sabe fazer. Tem uma coisa que me deixa com a pulga atrás da orelha. Se você conseguir descobrir, te pago um trocado.}
+{261}{}{Como eu disse, estou procurando mais informação sobre uma certa coisa... ou lugar. Vou pagar, claro.}
+{262}{}{Claro, o que é?}
+{263}{}{Talvez depois.}
+
+# 7. Bye, let me know if mind changes (From 6)
+{270}{}{Me avisa se mudar de ideia.}
+{271}{}{Está bem.}
+
+# 8. Setting Crates (From 6)
+{280}{}{Bom, tem uma igreja a leste daqui. O Metzger botou gente pra guardar o que tem lá dentro. Descubra o que é e eu te pago $200.}
+{281}{}{Essa foi fácil. Já sei.}
+{282}{}{Claro.}
+{283}{}{Vou ver o que consigo.}
+
+# 9. Thanks (From 8)
+{290}{}{Valeu. Não arrume briga... ainda. Eu tenho um plano.}
+{291}{}{Sem problema.}
+{292}{}{Já volto.}
+
+# 10. Crates Answered (From 8)
+{300}{}{O que é?}
+{301}{}{Compostos químicos brutos em caixotes grandes.}
+{302}{}{Contêineres grandes com algum tipo de produto químico.}
+{303}{}{Deixa eu conferir de novo.}
+
+# 11. Crates Answered (From 10, 18)
+{310}{}{Faz sentido, na verdade. Valeu. Toma o seu dinheiro.}
+{311}{}{Por quê?}
+{312}{}{Sem problema. Tchau.}
+
+# 12. Makes Sense? (From 11)
+{320}{}{Já vi caravanas de Vault City chegando, e depois parte da carga é levada por caravanas de New Reno.}
+{321}{}{E daí? Por que isso faz sentido?}
+{322}{}{Ah.}
+
+# 13. Makes Sense, Bye (From 12)
+{340}{}{New Reno é a capital dos narcos por aqui. Eles têm que arrumar a matéria-prima em algum lugar, certo? Pelo visto, estão pegando parte, ou tudo, em Vault City.}
+{341}{}{Onde fica New Reno?}
+{342}{}{Tá, valeu.}
+
+# 14. Located? (From 13)
+{350}{}{Não sei bem. Em algum lugar pro sul, acho. Nunca fui, só vejo as caravanas deles parando aqui de vez em quando - de vez em nunca.}
+{351}{}{Ah, tá. Valeu.}
+
+# 15. (From 11-14)
+{360}{}{Quer ganhar mais uma grana rápida e fácil? $50. Dinheiro fácil.}
+{361}{}{Claro.}
+{362}{}{Seja breve.}
+
+# 16. Set Ask (From 15)
+{370}{}{Preciso que você pergunte ao Metzger se por ele tudo bem o Tyler e eu acertarmos umas contas antigas. Ele vai entender.}
+{371}{}{Por que você quer que eu pergunte?}
+{372}{}{Se sobrar um tempo}
+{373}{}{Tá.}
+
+# 17. Why PC ask Metzger (From 16)
+{380}{}{Porque não quero que o Tyler veja ninguém do meu pessoal entrando ou saindo da casa do Metzger. Não quero entregar o jogo.}
+{381}{}{Não percebe? Se o Tyler me vir de repente conversando com o Metzger, pode farejar alguma coisa.}
+{382}{}{Vamos ver.}
+{383}{}{Tá.}
+
+# 18. On Crate Quest (From WTG)
+{390}{}{E aí, descobriu o que tem lá?}
+{391}{}{Compostos químicos brutos em caixotes grandes.}
+{392}{}{Contêineres grandes com algum tipo de produto químico.}
+{393}{}{Ainda não.}
+
+# 19. Ask/Permission (From WTG)
+{400}{}{E aí, já falou com ele? O que ele disse?}
+{401}{}{Ele disse que sim. Se vocês vencerem, podem ficar com o serviço deles, como antes.}
+{402}{}{Nah.}
+
+# 20. Permission Done (From 19)
+{410}{}{Ótimo. Era o que eu esperava. Ouvi dizer que ele anda reclamando deles. Toma o seu dinheiro.}
+{411}{}{Imagino que agora tenha mais alguma coisa?}
+{412}{}{Valeu. Tchau.}
+
+# 21. Wait, need info… (From 20)
+{420}{}{Tenho mais um serviço pra você. Não sei como você vai fazer, mas como você conseguiu entrar, talvez eles confiem em você.}
+{421}{}{Entrei escondido.}
+{422}{}{O que é?}
+
+# 22. Snuck (From 21)
+{430}{}{Com certeza você dá um jeito.}
+{431}{}{Tá, o que é?}
+
+# 23. Setting Find (From 20-22)
+{440}{}{Não dá pra pegar eles com a força que têm agora. Têm um dinheiro a mais e são um pouco mais numerosos. Se você achar alguma fraqueza pra equilibrar o jogo, ou alguma coisa que a gente possa explorar...}
+{441}{}{Hã? Achar uma fraqueza? Como é que eu faço isso?}
+{442}{}{Quanto?}
+{443}{}{Considere feito.}
+
+# 24. How Much? (From 23)
+{450}{}{A gente te dá $150. Não tem como a gente chegar perto o bastante pra descobrir por conta própria.}
+{451}{}{Se der tempo.}
+{452}{}{Tá.}
+
+# 25. Weakness??? (From 23)
+{460}{}{Não sei. Por isso estou pedindo a sua ajuda.}
+{461}{}{Vou tentar.}
+{462}{}{Isso é perda de tempo.}
+
+# 26. Find/Weakness report (From WTG)
+{470}{}{Achou alguma coisa?}
+{471}{}{Sim. Eles vão dar uma festa hoje à noite.}
+{472}{}{Ainda não. Eu aviso.}
+{473}{}{Gra.}
+{474}{}{Nah.}
+
+# 27. Skeleton crew(From 4)
+{480}{}{Excelente! Com certeza vão deixar pouca gente de guarda. Aí as chances ficam boas. Depois de atacar a igreja, a gente acaba com os da festa.}
+{481}{}{E o meu dinheiro?}
+
+# 28. Money ? (From WTG & 27)
+{490}{}{Acho que não. Você vai ter que vir com a gente se quiser o dinheiro. Não precisa lutar, é só pra garantir que não é armadilha. A gente te dá $300 no total.}
+{491}{}{Vamos nessa?}
+{492}{}{Tá, vamos nessa.}
+{493}{}{Preciso de um tempinho pra me preparar.}
+{494}{}{Nem pensar. Fique com o seu dinheiro!}
+
+# 29. Wait to fight. (From 28, 30)
+{500}{}{Tá, mas a gente tem que agir logo, então não demore, senão perde a chance.}
+{501}{}{Tá.}
+
+# 30. Coward (From WTG & 28)
+{510}{}{Você não precisa lutar. Dinheiro fácil.}
+{511}{}{Bom, mudou de ideia?}
+{512}{}{Vamos. Já me preparei.}
+{513}{}{Tá, já volto.}
+{514}{}{Não.}
+{515}{}{Uk}
+
+# 31. CF: No Show (From WTG)
+{520}{}{Por sua causa a gente perdeu a chance.}
+{521}{}{Covarde!}
+{522}{}{Você não leva nada.}
+{523}{}{Devia ser armadilha mesmo.}
+{524}{}{Foi mal, você não é de confiança.}
+{525}{}{Não dá pra confiar em você.}
+
+# 32. CF: 2 Won (From WTG)
+{530}{}{A gente conseguiu!}
+{531}{}{Valeu pela ajuda.}
+{532}{}{Um agradecimento especial pra você!}
+{533}{}{Finalmente dei o troco no Tyler pelo que ele fez com meu irmão.}
+{534}{}{Obrigada de novo.}
+
+# 33. CF: Metzger Dead (From WTG)
+{540}{}{Agora que o Metzger morreu, não sei o que vai acontecer.}
+{541}{}{Talvez a gente devesse juntar as coisas e ir embora.}
+{542}{}{Soube que o Metzger morreu? Agora não sei o que fazer.}
+{543}{}{O que vai ser do Den agora? Talvez algo melhor.}
+{544}{}{No fim, isso pode ser pra melhor.}
+
+# 34. CF: Hostile (From WTG)
+{550}{}{Sua peste!}
+{551}{}{Vadia!}
+
+# 35. CF:  Reward (From WTG)
+{560}{}{Valeu. Toma o seu dinheiro e mais $100.}
+
+# 36. Gang Dead (From WTG)
+{570}{}{Você matou o Tyler e os guardas? Como é que a gente vai provar o nosso valor pro Metzger? Agora ele nunca vai contratar a gente. Era a nossa única chance.}
+{571}{}{Não temos serviço. Alguém apagou os guardas do Metzger e agora ele não quer falar com a gente. Acha que fomos nós. Fazer o quê.}
+{572}{}{Desculpa.}
+{573}{}{Que pena.}
+{574}{}{Fui eu, e a próxima é você.}
+{575}{}{Ah. Tá, tchau.}
+{576}{}{Uhr?}
+{577}{}{Ugh.}
+
+# 37. Gang Dead Cont. (From 36)
+{590}{}{Eu disse que a gente ia junto. Como não tinha ninguém vigiando o lugar, foi saqueado, e agora o Metzger está furioso.}
+{591}{}{Eu disse pra achar uma fraqueza, não pra matar eles! Como não tinha ninguém vigiando o lugar, foi saqueado, e agora o Metzger está furioso.}
+{592}{}{Droga! Eu disse pra pedir pro Metzger não matar eles! Como não tinha ninguém vigiando o lugar, foi saqueado, e agora o Metzger está furioso.}
+{593}{}{Droga! Eu disse pra não atacar eles! Como não tinha ninguém vigiando o lugar, foi saqueado, e agora o Metzger está furioso.}
+{594}{}{Ah, bom, tenho que ir.}
+{595}{}{Que pena.}
+{596}{}{A próxima é você, vaca.}
+{597}{}{Humpf!}
+{598}{}{Você a próxima.}
+
+# 38. CF: Next times Gang Dead (From WTG)
+{610}{}{Você sabe mesmo estragar tudo, hein?}
+{611}{}{Não precisamos mais da sua ajuda.}
+{612}{}{Vá incomodar outra pessoa.}
+{613}{}{É melhor o Metzger não descontar nada na gente.}
+{614}{}{Sinto muito. Não posso te ajudar.}
+{615}{}{Não posso conversar. Estou tentando resolver o que fazer agora.}
+{616}{}{Espero que o Metzger não ache que a gente teve dedo nisso.}
+{617}{}{O que a gente vai fazer agora?}
+{618}{}{É melhor a gente ir embora logo, caso o Metzger ache que matamos os guardas dele.}
+{619}{}{Você já foi a New Reno? Talvez a gente vá pra lá - ou pro norte.}
+
+# 39. Running to Fight
+{650}{}{Beleza! Vamos! Todo mundo comigo!}
